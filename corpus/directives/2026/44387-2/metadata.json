@@ -1,0 +1,68 @@
+{
+  "id": 44387,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No 1154/2026 the Issuance of Start-up and Start-up Ecosystem Builder Designation",
+    "am": "የስታርታፕ እና የስታርታፕ ምህዳር ገንቢ ስያሜ አሰጣጥ መመሪያ ቁጥር 1154/2019"
+  },
+  "document_number": "1154/2026",
+  "date": "2026-11-04",
+  "date_ethiopian": "ጥቅምት 05÷ 2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%88%b5%e1%89%b3%e1%88%ad%e1%89%b3%e1%8d%95-%e1%8a%a5%e1%8a%93-%e1%8b%a8%e1%88%b5%e1%89%b3%e1%88%ad%e1%89%b3%e1%8d%95-%e1%88%9d%e1%88%85%e1%8b%b3%e1%88%ad-%e1%8c%88%e1%8a%95%e1%89%a2-2/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%88%b5%e1%89%b3%e1%88%ad%e1%89%b3%e1%8d%95-%e1%8a%a5%e1%8a%93-%e1%8b%a8%e1%88%b5%e1%89%b3%e1%88%ad%e1%89%b3%e1%8d%95-%e1%88%9d%e1%88%85%e1%8b%b3%e1%88%ad-%e1%8c%88%e1%8a%95%e1%89%a2-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/1154_Startup_and_Startup_Ecosystem_Builder_Designation_Issuance.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Innovation and Technology Transfer",
+      "Science & Technology",
+      "Technology & Innovation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4761,
+      4518,
+      4886,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/1154_Startup_and_Startup_Ecosystem_Builder_Designation_Issuance.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44387-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 286525,
+    "sha256": "c4c6f6f950ec7825bd830212416d925901b05cd8450d7d700150ed1fb98ed5a9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44387,
+    "path": "/directives/%e1%8b%a8%e1%88%b5%e1%89%b3%e1%88%ad%e1%89%b3%e1%8d%95-%e1%8a%a5%e1%8a%93-%e1%8b%a8%e1%88%b5%e1%89%b3%e1%88%ad%e1%89%b3%e1%8d%95-%e1%88%9d%e1%88%85%e1%8b%b3%e1%88%ad-%e1%8c%88%e1%8a%95%e1%89%a2-2/",
+    "featured_media": null,
+    "modified": "2026-11-04T15:01:02"
+  },
+  "paths": {
+    "dir": "directives/2026/44387-2",
+    "pdf": "directives/2026/44387-2/source.pdf",
+    "metadata": "directives/2026/44387-2/metadata.json",
+    "text": "directives/2026/44387-2/text.txt",
+    "content": "directives/2026/44387-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:04.999Z",
+  "content": {
+    "file": "directives/2026/44387-2/content.txt",
+    "chars": 1160
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 8316,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Institute of Biodiversity Conservation and Research Establishment Proclamation",
+    "am": "የሕይወታዊ ሐብት ጥበቃና ምርምር ኢንስቲትዩት ማቋቋሚ አዋጅ"
+  },
+  "document_number": "Proclamation No. 120/1998 · አዋጅ ቁጥር 120/1990",
+  "date": "1998-06-25",
+  "date_ethiopian": "ሰኔ 18፥ 1990",
+  "ethiopian_year": 1989,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/institute-of-biodiversity-conservation-and-research-establishment-proclamation-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/institute-of-biodiversity-conservation-and-research-establishment-proclamation-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-120-1990.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Biodiversity & Conservation",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4600,
+      26425,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-120-1990.pdf",
+    "source": "catalog",
+    "file": "law/1998/8316-institute-of-biodiversity-conservation-and-research-establis/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2053696,
+    "sha256": "048c603feb9fcfc490cf080150bf8a67d965c4b246b48b9a800fe5923fb2d41a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8316,
+    "path": "/law/institute-of-biodiversity-conservation-and-research-establishment-proclamation-proclamation/",
+    "featured_media": 8350,
+    "modified": "2025-04-24T22:58:12"
+  },
+  "paths": {
+    "dir": "law/1998/8316-institute-of-biodiversity-conservation-and-research-establis",
+    "pdf": "law/1998/8316-institute-of-biodiversity-conservation-and-research-establis/source.pdf",
+    "metadata": "law/1998/8316-institute-of-biodiversity-conservation-and-research-establis/metadata.json",
+    "text": "law/1998/8316-institute-of-biodiversity-conservation-and-research-establis/text.txt",
+    "content": "law/1998/8316-institute-of-biodiversity-conservation-and-research-establis/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:53:43.719Z",
+  "content": {
+    "file": "law/1998/8316-institute-of-biodiversity-conservation-and-research-establis/content.txt",
+    "chars": 1708
+  }
+}

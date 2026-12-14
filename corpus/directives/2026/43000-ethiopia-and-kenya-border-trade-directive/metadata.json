@@ -1,0 +1,62 @@
+{
+  "id": 43000,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopia and Kenya Border Trade Directive",
+    "am": "የኢትዮጵያ እና የኬንያ የጠረፍ ንግድ መመሪያ"
+  },
+  "document_number": "Directive No. 1144/2026",
+  "date": "2026-06-26",
+  "date_ethiopian": "ሰኔ 18÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopia-and-kenya-border-trade-directive/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopia-and-kenya-border-trade-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/06/1144_%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB_%E1%8A%A5%E1%8A%93_%E1%8B%A8%E1%8A%AC%E1%8A%95%E1%8B%AB_%E1%8B%A8%E1%8C%A0%E1%88%A8%E1%8D%8D_%E1%8A%95%E1%8C%8D%E1%8B%B5_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_1144_2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Relations & Trade",
+      "Trade Agreements"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4520,
+      4606,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/06/1144_%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB_%E1%8A%A5%E1%8A%93_%E1%8B%A8%E1%8A%AC%E1%8A%95%E1%8B%AB_%E1%8B%A8%E1%8C%A0%E1%88%A8%E1%8D%8D_%E1%8A%95%E1%8C%8D%E1%8B%B5_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_1144_2018.pdf",
+    "source": "catalog",
+    "file": "directives/2026/43000-ethiopia-and-kenya-border-trade-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 256823,
+    "sha256": "308de5ec33d8fa161a2766c4f7e1e799f1efdffe4565cbd94707a41dd1381cef"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 43000,
+    "path": "/directives/ethiopia-and-kenya-border-trade-directive/",
+    "featured_media": 43002,
+    "modified": "2026-07-06T09:12:36"
+  },
+  "paths": {
+    "dir": "directives/2026/43000-ethiopia-and-kenya-border-trade-directive",
+    "pdf": "directives/2026/43000-ethiopia-and-kenya-border-trade-directive/source.pdf",
+    "metadata": "directives/2026/43000-ethiopia-and-kenya-border-trade-directive/metadata.json",
+    "text": "directives/2026/43000-ethiopia-and-kenya-border-trade-directive/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:49.071Z"
+}

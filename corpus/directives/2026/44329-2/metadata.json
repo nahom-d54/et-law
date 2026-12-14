@@ -1,0 +1,66 @@
+{
+  "id": 44329,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No. 194/2026 Addis Ababa City Administration Fire and Disaster Risk Management Commission Emergency Period Humanitarian Relief Distribution Execution Directive",
+    "am": "የአዲስ አበባ ከተማ አስተዳድር የእሳትና አደጋ ስጋት ስራ አመራር ኮሚሽን የአስቸኳይ ጊዜ ሰብዓዊ ድጋፍ ስርጭት አፈፃፀም መመሪያ ቁጥር 194/2019"
+  },
+  "document_number": "194/2026",
+  "date": "2026-11-02",
+  "date_ethiopian": "194/2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b5%e1%88%ad-%e1%8b%a8%e1%8a%a5%e1%88%b3%e1%89%b5%e1%8a%93-2/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b5%e1%88%ad-%e1%8b%a8%e1%8a%a5%e1%88%b3%e1%89%b5%e1%8a%93-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/194_Emergency_Period_Humanitarian_Relief_Distribution_Execution.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Disaster Management & Humanitarian Aid",
+      "Social & Welfare"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4788,
+      4576,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/194_Emergency_Period_Humanitarian_Relief_Distribution_Execution.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44329-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 249455,
+    "sha256": "940e6521982c2a4f2e30019cbe58391563ef1dd020afdee9b74b214b693a3106"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44329,
+    "path": "/directives/%e1%8b%a8%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b5%e1%88%ad-%e1%8b%a8%e1%8a%a5%e1%88%b3%e1%89%b5%e1%8a%93-2/",
+    "featured_media": null,
+    "modified": "2026-11-02T12:19:39"
+  },
+  "paths": {
+    "dir": "directives/2026/44329-2",
+    "pdf": "directives/2026/44329-2/source.pdf",
+    "metadata": "directives/2026/44329-2/metadata.json",
+    "text": "directives/2026/44329-2/text.txt",
+    "content": "directives/2026/44329-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:03.933Z",
+  "content": {
+    "file": "directives/2026/44329-2/content.txt",
+    "chars": 1139
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 42674,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Forest Carbon Trading (Amendment) Directive",
+    "am": "የደን ካርበን ግብይት መመሪያ"
+  },
+  "document_number": "Directive No. 1141/2026",
+  "date": "2026-05-29",
+  "date_ethiopian": "ግንቦት 20፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/forest-carbon-trading-amendment-directive/",
+    "canonical": "https://justice.gov.et/am/directives/forest-carbon-trading-amendment-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/05/1141_Forest_Carbon_Trading_Amendment_Directive_Number_1141_2026.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture",
+      "Environment & Natural Resources"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4217,
+      4500,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/05/1141_Forest_Carbon_Trading_Amendment_Directive_Number_1141_2026.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42674-forest-carbon-trading-amendment-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 209692,
+    "sha256": "d5d39352560eea77bcd540cc8147ebeecc9ea0b989bb7711f18f737d308d294a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42674,
+    "path": "/directives/forest-carbon-trading-amendment-directive/",
+    "featured_media": 42679,
+    "modified": "2026-05-29T10:46:25"
+  },
+  "paths": {
+    "dir": "directives/2026/42674-forest-carbon-trading-amendment-directive",
+    "pdf": "directives/2026/42674-forest-carbon-trading-amendment-directive/source.pdf",
+    "metadata": "directives/2026/42674-forest-carbon-trading-amendment-directive/metadata.json",
+    "text": "directives/2026/42674-forest-carbon-trading-amendment-directive/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:44.753Z"
+}

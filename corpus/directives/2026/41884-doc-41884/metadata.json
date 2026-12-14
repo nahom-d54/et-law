@@ -1,0 +1,66 @@
+{
+  "id": 41884,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 178/2025 Local Street Study",
+    "am": "የውስጥ ለውስጥ መንገድ ጥናት መመሪያ ቁጥር 178/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No.178/2025",
+  "date": "2026-03-13",
+  "date_ethiopian": "ግንቦት 12፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8b%8d%e1%88%b5%e1%8c%a5-%e1%88%88%e1%8b%8d%e1%88%b5%e1%8c%a5-%e1%88%98%e1%8a%95%e1%8c%88%e1%8b%b5-%e1%8c%a5%e1%8a%93%e1%89%b5-%e1%88%98%e1%88%98%e1%88%aa%e1%8b%ab-%e1%89%81%e1%8c%a5/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8b%8d%e1%88%b5%e1%8c%a5-%e1%88%88%e1%8b%8d%e1%88%b5%e1%8c%a5-%e1%88%98%e1%8a%95%e1%8c%88%e1%8b%b5-%e1%8c%a5%e1%8a%93%e1%89%b5-%e1%88%98%e1%88%98%e1%88%aa%e1%8b%ab-%e1%89%81%e1%8c%a5/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/178-2017-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%8B%8D%E1%88%B5%E1%8C%A5-%E1%88%88%E1%8B%8D%E1%88%B5%E1%8C%A5-%E1%88%98%E1%8A%95%E1%8C%88%E1%8B%B5-%E1%8C%A5%E1%8A%93%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-178-2017-.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction",
+      "Construction & Urban Development",
+      "Construction & Urban Planning",
+      "Infrastructure & Construction"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4430,
+      4560,
+      4551,
+      4771,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/178-2017-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%8B%8D%E1%88%B5%E1%8C%A5-%E1%88%88%E1%8B%8D%E1%88%B5%E1%8C%A5-%E1%88%98%E1%8A%95%E1%8C%88%E1%8B%B5-%E1%8C%A5%E1%8A%93%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-178-2017-.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41884-doc-41884/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 609820,
+    "sha256": "64d3ee1384d72161064f7e927c825884fa0dcc3696de962587108810849997c9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41884,
+    "path": "/directives/%e1%8b%a8%e1%8b%8d%e1%88%b5%e1%8c%a5-%e1%88%88%e1%8b%8d%e1%88%b5%e1%8c%a5-%e1%88%98%e1%8a%95%e1%8c%88%e1%8b%b5-%e1%8c%a5%e1%8a%93%e1%89%b5-%e1%88%98%e1%88%98%e1%88%aa%e1%8b%ab-%e1%89%81%e1%8c%a5/",
+    "featured_media": 41886,
+    "modified": "2026-03-13T10:43:52"
+  },
+  "paths": {
+    "dir": "directives/2026/41884-doc-41884",
+    "pdf": "directives/2026/41884-doc-41884/source.pdf",
+    "metadata": "directives/2026/41884-doc-41884/metadata.json",
+    "text": "directives/2026/41884-doc-41884/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:48.020Z"
+}

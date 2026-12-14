@@ -1,0 +1,64 @@
+{
+  "id": 41811,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1105/2025 Secretariat of National Partnership Coalition on Migration Internal Structure and Operation",
+    "am": "የፍልሰት ብሔራዊ ትብብር ጥምረት የውስጥ አደረጃጀት እና አሰራርን ለመወሰን የወጣ መመሪያ ቁጥር 1105/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No. 1105/2025",
+  "date": "2026-03-12",
+  "date_ethiopian": "ጳጉሜ 04÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8d%8d%e1%88%8d%e1%88%b0%e1%89%b5-%e1%89%a5%e1%88%94%e1%88%ab%e1%8b%8a-%e1%89%b5%e1%89%a5%e1%89%a5%e1%88%ad-%e1%8c%a5%e1%88%9d%e1%88%a8%e1%89%b5-%e1%8b%a8%e1%8b%8d%e1%88%b5%e1%8c%a5/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8d%8d%e1%88%8d%e1%88%b0%e1%89%b5-%e1%89%a5%e1%88%94%e1%88%ab%e1%8b%8a-%e1%89%b5%e1%89%a5%e1%89%a5%e1%88%ad-%e1%8c%a5%e1%88%9d%e1%88%a8%e1%89%b5-%e1%8b%a8%e1%8b%8d%e1%88%b5%e1%8c%a5/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1105-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%89%A5%E1%88%94%E1%88%AB%E1%8B%8A-%E1%89%B5%E1%89%A5%E1%89%A5%E1%88%AD-%E1%8C%A5%E1%88%9D%E1%88%A8%E1%89%B5-%E1%8B%A8%E1%8B%8D%E1%88%B5%E1%8C%A5-%E1%8A%A0%E1%8B%B0%E1%88%A8%E1%8C%83%E1%8C%80%E1%89%B5-%E1%8A%A5%E1%8A%93-%E1%8A%A0%E1%88%B0%E1%88%AB%E1%88%AD%E1%8A%95-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Constitutional & Administrative",
+      "International & Regional",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4439,
+      4459,
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1105-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%89%A5%E1%88%94%E1%88%AB%E1%8B%8A-%E1%89%B5%E1%89%A5%E1%89%A5%E1%88%AD-%E1%8C%A5%E1%88%9D%E1%88%A8%E1%89%B5-%E1%8B%A8%E1%8B%8D%E1%88%B5%E1%8C%A5-%E1%8A%A0%E1%8B%B0%E1%88%A8%E1%8C%83%E1%8C%80%E1%89%B5-%E1%8A%A5%E1%8A%93-%E1%8A%A0%E1%88%B0%E1%88%AB%E1%88%AD%E1%8A%95-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41811-doc-41811/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 129439,
+    "sha256": "ec986a944fa110487b55b3fd3e3cba7e1944f479a7282cfa7883edb4d7728b8e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41811,
+    "path": "/directives/%e1%8b%a8%e1%8d%8d%e1%88%8d%e1%88%b0%e1%89%b5-%e1%89%a5%e1%88%94%e1%88%ab%e1%8b%8a-%e1%89%b5%e1%89%a5%e1%89%a5%e1%88%ad-%e1%8c%a5%e1%88%9d%e1%88%a8%e1%89%b5-%e1%8b%a8%e1%8b%8d%e1%88%b5%e1%8c%a5/",
+    "featured_media": 41813,
+    "modified": "2026-03-12T10:51:28"
+  },
+  "paths": {
+    "dir": "directives/2026/41811-doc-41811",
+    "pdf": "directives/2026/41811-doc-41811/source.pdf",
+    "metadata": "directives/2026/41811-doc-41811/metadata.json",
+    "text": "directives/2026/41811-doc-41811/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:18.208Z"
+}

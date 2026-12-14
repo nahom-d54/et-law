@@ -1,0 +1,61 @@
+{
+  "id": 8014,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Establishment of the Board of Trustee for Privatized Public Enterprises Proclamation",
+    "am": "ወደ ግል ይዞታ የተዛወሩ የመንግሥት የልማት ድርጅቶች ባለ አደራ ቦርድ ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 17/1996 · አዋጅ ቁጥር 17/1988",
+  "date": "1996-02-13",
+  "date_ethiopian": "የካቲት 5፥ 1988",
+  "ethiopian_year": 1988,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/establishment-of-the-board-of-trustee-for-privatized-public-enterprises-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/establishment-of-the-board-of-trustee-for-privatized-public-enterprises-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/1996/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-17-1988.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4443,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/1996/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-17-1988.pdf",
+    "source": "catalog",
+    "file": "law/1996/8014-establishment-of-the-board-of-trustee-for-privatized-public/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1263006,
+    "sha256": "48fe6c961d31e6573786faac86582cb0a84e831196fbacb18b330842ecc21ebf"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8014,
+    "path": "/law/establishment-of-the-board-of-trustee-for-privatized-public-enterprises-proclamation/",
+    "featured_media": 8016,
+    "modified": "2025-04-24T13:17:48"
+  },
+  "paths": {
+    "dir": "law/1996/8014-establishment-of-the-board-of-trustee-for-privatized-public",
+    "pdf": "law/1996/8014-establishment-of-the-board-of-trustee-for-privatized-public/source.pdf",
+    "metadata": "law/1996/8014-establishment-of-the-board-of-trustee-for-privatized-public/metadata.json",
+    "text": "law/1996/8014-establishment-of-the-board-of-trustee-for-privatized-public/text.txt",
+    "content": "law/1996/8014-establishment-of-the-board-of-trustee-for-privatized-public/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:51:47.752Z",
+  "content": {
+    "file": "law/1996/8014-establishment-of-the-board-of-trustee-for-privatized-public/content.txt",
+    "chars": 531
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 7358,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Reorganization of the Executive Organs of the Federal Democratic Republic of Ethiopia Proclamation",
+    "am": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ አስፈጻሚ አካላትን አደረጃጀት ለማሻሻል የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 256/2001 · አዋጅ ቁጥር 256/1994",
+  "date": "2001-10-12",
+  "date_ethiopian": "ጥቅምት 2፥ 1994",
+  "ethiopian_year": 1994,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/reorganization-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/reorganization-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-256-1994.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Ethiopian Constitution",
+      "Legislative Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4440,
+      4595,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-256-1994.pdf",
+    "source": "catalog",
+    "file": "law/2001/7358-reorganization-of-the-executive-organs-of-the-federal-democr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2286936,
+    "sha256": "e0750b84cbebbe6f31977135f2724265040ffbd1c2ab283da5f86c55d271c6c5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7358,
+    "path": "/law/reorganization-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
+    "featured_media": 7359,
+    "modified": "2025-04-27T06:56:37"
+  },
+  "paths": {
+    "dir": "law/2001/7358-reorganization-of-the-executive-organs-of-the-federal-democr",
+    "pdf": "law/2001/7358-reorganization-of-the-executive-organs-of-the-federal-democr/source.pdf",
+    "metadata": "law/2001/7358-reorganization-of-the-executive-organs-of-the-federal-democr/metadata.json",
+    "text": "law/2001/7358-reorganization-of-the-executive-organs-of-the-federal-democr/text.txt",
+    "content": "law/2001/7358-reorganization-of-the-executive-organs-of-the-federal-democr/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:37.465Z",
+  "content": {
+    "file": "law/2001/7358-reorganization-of-the-executive-organs-of-the-federal-democr/content.txt",
+    "chars": 494
+  }
+}

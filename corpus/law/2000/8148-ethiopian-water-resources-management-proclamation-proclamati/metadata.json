@@ -1,0 +1,55 @@
+{
+  "id": 8148,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Water Resources Management Proclamation",
+    "am": "የኢትዮጵያ የውሃ ሀብት አስተዳደር አዋጅ"
+  },
+  "document_number": "Proclamation No. 197/2000 · አዋጅ ቁጥር 197/1992",
+  "date": "2000-03-09",
+  "date_ethiopian": "የካቲት 30፥ 1992",
+  "ethiopian_year": 1992,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-water-resources-management-proclamation-proclamation-no-197-2000/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-water-resources-management-proclamation-proclamation-no-197-2000/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Water & Natural Resources Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4478,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8148,
+    "path": "/law/ethiopian-water-resources-management-proclamation-proclamation-no-197-2000/",
+    "featured_media": 8150,
+    "modified": "2025-04-25T14:13:32"
+  },
+  "paths": {
+    "dir": "law/2000/8148-ethiopian-water-resources-management-proclamation-proclamati",
+    "pdf": "law/2000/8148-ethiopian-water-resources-management-proclamation-proclamati/source.pdf",
+    "metadata": "law/2000/8148-ethiopian-water-resources-management-proclamation-proclamati/metadata.json",
+    "text": "law/2000/8148-ethiopian-water-resources-management-proclamation-proclamati/text.txt",
+    "content": "law/2000/8148-ethiopian-water-resources-management-proclamation-proclamati/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:55:38.469Z",
+  "content": {
+    "file": "law/2000/8148-ethiopian-water-resources-management-proclamation-proclamati/content.txt",
+    "chars": 415
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

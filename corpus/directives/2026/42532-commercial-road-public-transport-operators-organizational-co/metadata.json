@@ -1,0 +1,59 @@
+{
+  "id": 42532,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Commercial Road Public Transport Operators’ Organizational, Competency Assurance Licensing and Trip Implementation (Amendment) Directive",
+    "am": "የንግድ የመንገድ የሕዝብ ትራንስፖርት ኦፕሬተር አደረጃጀት ብቃት ማረጋገጫ ፈቃድ አሰጣጥ እና የስምሪት አፈጻጸም (ማሻሻያ) መመሪያ"
+  },
+  "document_number": "Directive Number 1136/2026",
+  "date": "2026-05-13",
+  "date_ethiopian": "ግንቦት 4÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/commercial-road-public-transport-operators-organizational-competency-assurance-licensing-and-trip-implementation-amendment-directive/",
+    "canonical": "https://justice.gov.et/am/directives/commercial-road-public-transport-operators-organizational-competency-assurance-licensing-and-trip-implementation-amendment-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/05/1136_2018_%E1%8B%A8%E1%8A%95%E1%8C%8D%E1%8B%B5_%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%88%E1%8B%B5_%E1%8B%A8%E1%88%95%E1%8B%9D%E1%89%A5_%E1%89%B5%E1%88%AB%E1%8A%95%E1%88%B5%E1%8D%96%E1%88%AD%E1%89%B5_%E1%8A%A6%E1%8D%95%E1%88%AC%E1%89%B0%E1%88%AD_%E1%8A%A0%E1%8B%B0%E1%88%A8%E1%8C%83%E1%8C%80%E1%89%B5_%E1%89%A5%E1%89%83%E1%89%B5_%E1%88%9B%E1%88%A8%E1%8C%8B%E1%8C%88%E1%8C%AB_%E1%8D%88%E1%89%83%E1%8B%B5_%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public and Private Transportation",
+      "Transport and Logistics"
+    ],
+    "regions": [],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      37520,
+      4553,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/05/1136_2018_%E1%8B%A8%E1%8A%95%E1%8C%8D%E1%8B%B5_%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%88%E1%8B%B5_%E1%8B%A8%E1%88%95%E1%8B%9D%E1%89%A5_%E1%89%B5%E1%88%AB%E1%8A%95%E1%88%B5%E1%8D%96%E1%88%AD%E1%89%B5_%E1%8A%A6%E1%8D%95%E1%88%AC%E1%89%B0%E1%88%AD_%E1%8A%A0%E1%8B%B0%E1%88%A8%E1%8C%83%E1%8C%80%E1%89%B5_%E1%89%A5%E1%89%83%E1%89%B5_%E1%88%9B%E1%88%A8%E1%8C%8B%E1%8C%88%E1%8C%AB_%E1%8D%88%E1%89%83%E1%8B%B5_%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42532-commercial-road-public-transport-operators-organizational-co/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 289441,
+    "sha256": "80b8c513c77acac6a46e45a22ee4304cf208162c8a119311ecb393a915b1ce9b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42532,
+    "path": "/directives/commercial-road-public-transport-operators-organizational-competency-assurance-licensing-and-trip-implementation-amendment-directive/",
+    "featured_media": 42534,
+    "modified": "2026-05-13T14:47:20"
+  },
+  "paths": {
+    "dir": "directives/2026/42532-commercial-road-public-transport-operators-organizational-co",
+    "pdf": "directives/2026/42532-commercial-road-public-transport-operators-organizational-co/source.pdf",
+    "metadata": "directives/2026/42532-commercial-road-public-transport-operators-organizational-co/metadata.json",
+    "text": "directives/2026/42532-commercial-road-public-transport-operators-organizational-co/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:36.950Z"
+}

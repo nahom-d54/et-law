@@ -1,0 +1,57 @@
+{
+  "id": 41919,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Implementation of Salary Payments for Temporary Employees Hired for Programs or Projects Implemented in Federal and Regional Government Offices with the Support of Development Partners",
+    "am": "በልማት አጋሮች ድጋፍ በፌዴራል እና በክልል የመንግስት መስሪያ ቤቶች በሚተገበሩ ፕሮግራሞች ወይም ፕሮጀክቶች ለሚቀጠሩ ጊዜያዊ ሰራተኞች የደመወዝ ክፍያ አተገባበር መመሪያ"
+  },
+  "document_number": "Directive No. 1125/2018",
+  "date": "2026-03-18",
+  "date_ethiopian": "መጋቢት 7÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-implementation-of-salary-payments-for-temporary-employees-hired-for-programs-or-projects-implemented-in-federal-and-regional-government-offices-with-the-support-of-development-partner/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-implementation-of-salary-payments-for-temporary-employees-hired-for-programs-or-projects-implemented-in-federal-and-regional-government-offices-with-the-support-of-development-partner/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1125_%E1%89%A0%E1%88%8D%E1%88%9B%E1%89%B5_%E1%8A%A0%E1%8C%8B%E1%88%AE%E1%89%BD_%E1%8B%B5%E1%8C%8B%E1%8D%8D_%E1%89%A0%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D_%E1%8A%A5%E1%8A%93_%E1%89%A0%E1%8A%AD%E1%88%8D%E1%88%8D_%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5_%E1%88%98%E1%88%B5%E1%88%AA%E1%8B%AB_%E1%89%A4%E1%89%B6%E1%89%BD_%E1%88%88%E1%88%9A%E1%89%B0%E1%8C%88%E1%89%A0%E1%88%A9_%E1%8D%95%E1%88%AE%E1%8C%8D%E1%88%AB%E1%88%9E%E1%89%BD_%E1%8B%88%E1%8B%AD%E1%88%9D.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Uncategorized Sector"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [],
+    "ids": [
+      48598,
+      4413
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1125_%E1%89%A0%E1%88%8D%E1%88%9B%E1%89%B5_%E1%8A%A0%E1%8C%8B%E1%88%AE%E1%89%BD_%E1%8B%B5%E1%8C%8B%E1%8D%8D_%E1%89%A0%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D_%E1%8A%A5%E1%8A%93_%E1%89%A0%E1%8A%AD%E1%88%8D%E1%88%8D_%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5_%E1%88%98%E1%88%B5%E1%88%AA%E1%8B%AB_%E1%89%A4%E1%89%B6%E1%89%BD_%E1%88%88%E1%88%9A%E1%89%B0%E1%8C%88%E1%89%A0%E1%88%A9_%E1%8D%95%E1%88%AE%E1%8C%8D%E1%88%AB%E1%88%9E%E1%89%BD_%E1%8B%88%E1%8B%AD%E1%88%9D.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41919-directive-on-the-implementation-of-salary-payments-for-tempo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 374454,
+    "sha256": "390b983f8cab24e2c20ce8982fdd71bf556ce781c963081047065e18a544b910"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41919,
+    "path": "/directives/directive-on-the-implementation-of-salary-payments-for-temporary-employees-hired-for-programs-or-projects-implemented-in-federal-and-regional-government-offices-with-the-support-of-development-partner/",
+    "featured_media": 41921,
+    "modified": "2026-03-30T11:40:23"
+  },
+  "paths": {
+    "dir": "directives/2026/41919-directive-on-the-implementation-of-salary-payments-for-tempo",
+    "pdf": "directives/2026/41919-directive-on-the-implementation-of-salary-payments-for-tempo/source.pdf",
+    "metadata": "directives/2026/41919-directive-on-the-implementation-of-salary-payments-for-tempo/metadata.json",
+    "text": "directives/2026/41919-directive-on-the-implementation-of-salary-payments-for-tempo/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:50.841Z"
+}

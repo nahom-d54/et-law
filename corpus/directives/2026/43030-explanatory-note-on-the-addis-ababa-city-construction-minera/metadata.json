@@ -1,0 +1,62 @@
+{
+  "id": 43030,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note On the Addis Ababa City Construction Minerals Licensing Directive",
+    "am": "የአዲስ አበባ ከተማ የኮንስትራክሽን ማዕድን ፈቃድ አፈጻጸም ረቂቅ መመሪያ ማብራሪያ"
+  },
+  "document_number": "Directive No.191/2026",
+  "date": "2026-07-06",
+  "date_ethiopian": "ሰኔ 26÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/explanatory-note-on-the-addis-ababa-city-construction-minerals-licensing-directive/",
+    "canonical": "https://justice.gov.et/am/directives/explanatory-note-on-the-addis-ababa-city-construction-minerals-licensing-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/07/191_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%8A%AE%E1%8A%95%E1%88%B5%E1%89%B5%E1%88%AB%E1%8A%AD%E1%88%BD%E1%8A%95_%E1%88%9B%E1%8B%95%E1%8B%B5%E1%8A%95_%E1%8D%88%E1%89%83%E1%8B%B5_%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction",
+      "Mining & Natural Resources"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4430,
+      4507,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/07/191_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%8A%AE%E1%8A%95%E1%88%B5%E1%89%B5%E1%88%AB%E1%8A%AD%E1%88%BD%E1%8A%95_%E1%88%9B%E1%8B%95%E1%8B%B5%E1%8A%95_%E1%8D%88%E1%89%83%E1%8B%B5_%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/43030-explanatory-note-on-the-addis-ababa-city-construction-minera/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 174254,
+    "sha256": "8e0ab6ad19e7d22bd93238bc7334c3bfe8621cc690f86e70fc55cc7d5d51e4ef"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 43030,
+    "path": "/directives/explanatory-note-on-the-addis-ababa-city-construction-minerals-licensing-directive/",
+    "featured_media": 43037,
+    "modified": "2026-07-06T18:01:33"
+  },
+  "paths": {
+    "dir": "directives/2026/43030-explanatory-note-on-the-addis-ababa-city-construction-minera",
+    "pdf": "directives/2026/43030-explanatory-note-on-the-addis-ababa-city-construction-minera/source.pdf",
+    "metadata": "directives/2026/43030-explanatory-note-on-the-addis-ababa-city-construction-minera/metadata.json",
+    "text": "directives/2026/43030-explanatory-note-on-the-addis-ababa-city-construction-minera/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:51.258Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": 41780,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1094/2026 to provide License for Accounting and Auditing Professionals and Registration of Professional Accountancy Body",
+    "am": "የሒሣብ እና የኦዲት ባለሙያዎች ፈቃድ አሰጣጥ እና የሒሣብ ሙያ ማኅበራት ምዝገባ መመሪያ ቁጥር 10965/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "DIRECTIVE NO.1096/2017",
+  "date": "2026-03-11",
+  "date_ethiopian": "ሐምሌ 09÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%88%92%e1%88%a3%e1%89%a5-%e1%8a%a5%e1%8a%93-%e1%8b%a8%e1%8a%a6%e1%8b%b2%e1%89%b5-%e1%89%a3%e1%88%88%e1%88%99%e1%8b%ab%e1%8b%8e%e1%89%bd-%e1%8d%88%e1%89%83%e1%8b%b5-%e1%8a%a0%e1%88%b0/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%88%92%e1%88%a3%e1%89%a5-%e1%8a%a5%e1%8a%93-%e1%8b%a8%e1%8a%a6%e1%8b%b2%e1%89%b5-%e1%89%a3%e1%88%88%e1%88%99%e1%8b%ab%e1%8b%8e%e1%89%bd-%e1%8d%88%e1%89%83%e1%8b%b5-%e1%8a%a0%e1%88%b0/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1096-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%88%92%E1%88%A3%E1%89%A5-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%8A%A6%E1%8B%B2%E1%89%B5-%E1%89%A3%E1%88%88%E1%88%99%E1%8B%AB%E1%8B%8E%E1%89%BD-%E1%8D%88%E1%89%83%E1%8B%B5-%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%88%92%E1%88%A3%E1%89%A5-%E1%88%99%E1%8B%AB-%E1%88%9B%E1%8A%85%E1%89%A0%E1%88%AB%E1%89%B5-%E1%88%9D%E1%8B%9D%E1%8C%88%E1%89%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management",
+      "Public Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4883,
+      4582,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1096-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%88%92%E1%88%A3%E1%89%A5-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%8A%A6%E1%8B%B2%E1%89%B5-%E1%89%A3%E1%88%88%E1%88%99%E1%8B%AB%E1%8B%8E%E1%89%BD-%E1%8D%88%E1%89%83%E1%8B%B5-%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%88%92%E1%88%A3%E1%89%A5-%E1%88%99%E1%8B%AB-%E1%88%9B%E1%8A%85%E1%89%A0%E1%88%AB%E1%89%B5-%E1%88%9D%E1%8B%9D%E1%8C%88%E1%89%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41780-doc-41780/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 250002,
+    "sha256": "3cb153ac6b6acd98a0d3797c71e324b64bd880ae48b561d306221b696faf609c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41780,
+    "path": "/directives/%e1%8b%a8%e1%88%92%e1%88%a3%e1%89%a5-%e1%8a%a5%e1%8a%93-%e1%8b%a8%e1%8a%a6%e1%8b%b2%e1%89%b5-%e1%89%a3%e1%88%88%e1%88%99%e1%8b%ab%e1%8b%8e%e1%89%bd-%e1%8d%88%e1%89%83%e1%8b%b5-%e1%8a%a0%e1%88%b0/",
+    "featured_media": 41782,
+    "modified": "2026-03-11T14:59:21"
+  },
+  "paths": {
+    "dir": "directives/2026/41780-doc-41780",
+    "pdf": "directives/2026/41780-doc-41780/source.pdf",
+    "metadata": "directives/2026/41780-doc-41780/metadata.json",
+    "text": "directives/2026/41780-doc-41780/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:56.295Z"
+}

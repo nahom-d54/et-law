@@ -1,0 +1,67 @@
+{
+  "id": 9015,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Mugher Cement Factory Re-Establishment Council of Ministers Regulation",
+    "am": "የሙገር ሲሚንቶ ፋብሪካን እንደገና ለማቋቋም የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulations No. 53/1999 · ደንብ ቁጥር 53/1991",
+  "date": "1999-07-30",
+  "date_ethiopian": "ሐምሌ 23፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/mugher-cement-factory-re-establishment-council-of-ministers-regulations-council-of-ministers-regulation-no-53-1999/",
+    "canonical": "https://justice.gov.et/am/law/mugher-cement-factory-re-establishment-council-of-ministers-regulations-council-of-ministers-regulation-no-53-1999/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-53-1991.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Corporate & Business Registration",
+      "Energy & Mining",
+      "Industry & Manufacturing"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4493,
+      4473,
+      4773,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-53-1991.pdf",
+    "source": "catalog",
+    "file": "law/1999/9015-mugher-cement-factory-re-establishment-council-of-ministers/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 170101,
+    "sha256": "b1df26e7303fe2b10d109ac6ba2be1b7a8fc711ef9f04dd7950288f31a6ef1ad"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9015,
+    "path": "/law/mugher-cement-factory-re-establishment-council-of-ministers-regulations-council-of-ministers-regulation-no-53-1999/",
+    "featured_media": 9017,
+    "modified": "2025-04-16T07:15:37"
+  },
+  "paths": {
+    "dir": "law/1999/9015-mugher-cement-factory-re-establishment-council-of-ministers",
+    "pdf": "law/1999/9015-mugher-cement-factory-re-establishment-council-of-ministers/source.pdf",
+    "metadata": "law/1999/9015-mugher-cement-factory-re-establishment-council-of-ministers/metadata.json",
+    "text": "law/1999/9015-mugher-cement-factory-re-establishment-council-of-ministers/text.txt",
+    "content": "law/1999/9015-mugher-cement-factory-re-establishment-council-of-ministers/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:54:42.189Z",
+  "content": {
+    "file": "law/1999/9015-mugher-cement-factory-re-establishment-council-of-ministers/content.txt",
+    "chars": 290
+  }
+}

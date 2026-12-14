@@ -1,0 +1,68 @@
+{
+  "id": 44424,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No 1158/2026 ANTI-DOPING RULES",
+    "am": "ፀረ-አበረታች ቅመሞች መመሪያ ቁጥር 1158/2019"
+  },
+  "document_number": "1158/2026",
+  "date": "2026-11-05",
+  "date_ethiopian": "ጥቅምት 05÷ 2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8d%80%e1%88%a8-%e1%8a%a0%e1%89%a0%e1%88%a8%e1%89%b3%e1%89%bd-%e1%89%85%e1%88%98%e1%88%9e%e1%89%bd-%e1%88%98%e1%88%98%e1%88%aa%e1%8b%ab-%e1%89%81%e1%8c%a5%e1%88%ad-1158-2019directive-no-11-2/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8d%80%e1%88%a8-%e1%8a%a0%e1%89%a0%e1%88%a8%e1%89%b3%e1%89%bd-%e1%89%85%e1%88%98%e1%88%9e%e1%89%bd-%e1%88%98%e1%88%98%e1%88%aa%e1%8b%ab-%e1%89%81%e1%8c%a5%e1%88%ad-1158-2019directive-no-11-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/1158-ANTI-DOPING-RULES-No.-1158-2026.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health",
+      "Health & Pharmaceuticals",
+      "Health & Safety"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4219,
+      4470,
+      4572,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/1158-ANTI-DOPING-RULES-No.-1158-2026.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44424-1158-2019directive-no-11-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 947866,
+    "sha256": "93b3acf4446e6798afd5803f4562273e149120f1c8fecea00d99d32989fb1575"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44424,
+    "path": "/directives/%e1%8d%80%e1%88%a8-%e1%8a%a0%e1%89%a0%e1%88%a8%e1%89%b3%e1%89%bd-%e1%89%85%e1%88%98%e1%88%9e%e1%89%bd-%e1%88%98%e1%88%98%e1%88%aa%e1%8b%ab-%e1%89%81%e1%8c%a5%e1%88%ad-1158-2019directive-no-11-2/",
+    "featured_media": null,
+    "modified": "2026-11-05T11:07:04"
+  },
+  "paths": {
+    "dir": "directives/2026/44424-1158-2019directive-no-11-2",
+    "pdf": "directives/2026/44424-1158-2019directive-no-11-2/source.pdf",
+    "metadata": "directives/2026/44424-1158-2019directive-no-11-2/metadata.json",
+    "text": "directives/2026/44424-1158-2019directive-no-11-2/text.txt",
+    "content": "directives/2026/44424-1158-2019directive-no-11-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:05.544Z",
+  "content": {
+    "file": "directives/2026/44424-1158-2019directive-no-11-2/content.txt",
+    "chars": 884
+  }
+}

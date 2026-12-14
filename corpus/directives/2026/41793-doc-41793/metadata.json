@@ -1,0 +1,62 @@
+{
+  "id": 41793,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1099/2026 A Directive to amend Tax Invoices Usage and Administration",
+    "am": "የታክስ ደረሰኝ አጠቃቀም እና አስተዳደር መመሪያ ቁጥር 165/2013 ለማሻሻል የወጣ መመሪያ ቁጥር መመሪያ ቁጥር 1099/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "DIRECTIVE NO.1099/2017",
+  "date": "2026-03-11",
+  "date_ethiopian": "ሐምሌ 17÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%89%b3%e1%8a%ad%e1%88%b5-%e1%8b%b0%e1%88%a8%e1%88%b0%e1%8a%9d-%e1%8a%a0%e1%8c%a0%e1%89%83%e1%89%80%e1%88%9d-%e1%8a%a5%e1%8a%93-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%89%b3%e1%8a%ad%e1%88%b5-%e1%8b%b0%e1%88%a8%e1%88%b0%e1%8a%9d-%e1%8a%a0%e1%8c%a0%e1%89%83%e1%89%80%e1%88%9d-%e1%8a%a5%e1%8a%93-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1099-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%8B%B0%E1%88%A8%E1%88%B0%E1%8A%9D-%E1%8A%A0%E1%8C%A0%E1%89%83%E1%89%80%E1%88%9D-%E1%8A%A5%E1%8A%93-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB%E1%8A%95-%E1%88%88%E1%88%9B%E1%88%BB%E1%88%BB%E1%88%8D-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Accounting & Taxation",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4890,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1099-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%8B%B0%E1%88%A8%E1%88%B0%E1%8A%9D-%E1%8A%A0%E1%8C%A0%E1%89%83%E1%89%80%E1%88%9D-%E1%8A%A5%E1%8A%93-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB%E1%8A%95-%E1%88%88%E1%88%9B%E1%88%BB%E1%88%BB%E1%88%8D-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41793-doc-41793/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2416357,
+    "sha256": "b07102dcd9f4fceb868e3eb3b32e2e1e5cbe486aa37a262a4748fef182e32376"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41793,
+    "path": "/directives/%e1%8b%a8%e1%89%b3%e1%8a%ad%e1%88%b5-%e1%8b%b0%e1%88%a8%e1%88%b0%e1%8a%9d-%e1%8a%a0%e1%8c%a0%e1%89%83%e1%89%80%e1%88%9d-%e1%8a%a5%e1%8a%93-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad/",
+    "featured_media": 41795,
+    "modified": "2026-03-11T15:33:03"
+  },
+  "paths": {
+    "dir": "directives/2026/41793-doc-41793",
+    "pdf": "directives/2026/41793-doc-41793/source.pdf",
+    "metadata": "directives/2026/41793-doc-41793/metadata.json",
+    "text": "directives/2026/41793-doc-41793/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:59.331Z"
+}

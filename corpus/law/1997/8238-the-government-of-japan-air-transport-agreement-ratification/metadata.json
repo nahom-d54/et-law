@@ -1,0 +1,63 @@
+{
+  "id": 8238,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Government of Japan Air Transport Agreement Ratification Proclamation",
+    "am": "ከጃፓን መንግስት ጋር የተደረገ የአየር  ትራንስፖርት ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 63/1997 · አዋጅ ቁጥር 63/1989",
+  "date": "1997-02-25",
+  "date_ethiopian": "የካቲት 18፥ 1989",
+  "ethiopian_year": 1989,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-government-of-japan-air-transport-agreement-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-government-of-japan-air-transport-agreement-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-63-1989.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Transport & Aviation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4472,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-63-1989.pdf",
+    "source": "catalog",
+    "file": "law/1997/8238-the-government-of-japan-air-transport-agreement-ratification/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 120440,
+    "sha256": "5bbef32d28d320c11c9599de733ce92c9bba6dbb1926456fb03bdd826383f7b4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8238,
+    "path": "/law/the-government-of-japan-air-transport-agreement-ratification-proclamation/",
+    "featured_media": 8245,
+    "modified": "2025-05-05T12:42:25"
+  },
+  "paths": {
+    "dir": "law/1997/8238-the-government-of-japan-air-transport-agreement-ratification",
+    "pdf": "law/1997/8238-the-government-of-japan-air-transport-agreement-ratification/source.pdf",
+    "metadata": "law/1997/8238-the-government-of-japan-air-transport-agreement-ratification/metadata.json",
+    "text": "law/1997/8238-the-government-of-japan-air-transport-agreement-ratification/text.txt",
+    "content": "law/1997/8238-the-government-of-japan-air-transport-agreement-ratification/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:30.268Z",
+  "content": {
+    "file": "law/1997/8238-the-government-of-japan-air-transport-agreement-ratification/content.txt",
+    "chars": 700
+  }
+}

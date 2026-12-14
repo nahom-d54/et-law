@@ -1,0 +1,63 @@
+{
+  "id": 7510,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "1994 Fiscal Year Budget Proclamation",
+    "am": "የ1994 በጀት ዓመት የፌዴራል መንግሥት የበጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 248/2001 · አዋጅ ቁጥር 248/1993",
+  "date": "2001-07-05",
+  "date_ethiopian": "ሰኔ 28፥ 1993",
+  "ethiopian_year": 1993,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/1994-fiscal-year-budget-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/1994-fiscal-year-budget-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-248-1993.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting",
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      4582,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-248-1993.pdf",
+    "source": "catalog",
+    "file": "law/2001/7510-1994-fiscal-year-budget-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4440576,
+    "sha256": "8d62041a0ae6ee77e0c0c49d5f896fd1388c54882073423fd61934fe3bf8c019"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7510,
+    "path": "/law/1994-fiscal-year-budget-proclamation/",
+    "featured_media": 7512,
+    "modified": "2025-04-27T06:42:15"
+  },
+  "paths": {
+    "dir": "law/2001/7510-1994-fiscal-year-budget-proclamation",
+    "pdf": "law/2001/7510-1994-fiscal-year-budget-proclamation/source.pdf",
+    "metadata": "law/2001/7510-1994-fiscal-year-budget-proclamation/metadata.json",
+    "text": "law/2001/7510-1994-fiscal-year-budget-proclamation/text.txt",
+    "content": "law/2001/7510-1994-fiscal-year-budget-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:32.595Z",
+  "content": {
+    "file": "law/2001/7510-1994-fiscal-year-budget-proclamation/content.txt",
+    "chars": 496
+  }
+}

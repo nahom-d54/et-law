@@ -1,0 +1,62 @@
+{
+  "id": 42993,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive to Determine the Requirements and Criteria Expected of Public Universities to Become Autonomous Universities, Directive",
+    "am": "የመንግሥት ዩኒቨርሲቲዎች ራስ-ገዝ ዩኒቨርሲቲ ለመሆን ማሟላት የሚጠበቅባቸውን መስፈርቶች እና መመዘኛዎች ለመወሰን የወጣ መመሪያ"
+  },
+  "document_number": "Directive No. 1143/2026",
+  "date": "2026-06-26",
+  "date_ethiopian": "ሰኔ 18÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-to-determine-the-requirements-and-criteria-expected-of-public-universities-to-become-autonomous-universities-directive/",
+    "canonical": "https://justice.gov.et/am/directives/directive-to-determine-the-requirements-and-criteria-expected-of-public-universities-to-become-autonomous-universities-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/06/1143_Directive_to_Determine_the_Requirements_and_Criteria_Expected.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education",
+      "Finance & Budgeting"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4205,
+      4510,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/06/1143_Directive_to_Determine_the_Requirements_and_Criteria_Expected.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42993-directive-to-determine-the-requirements-and-criteria-expecte/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 417169,
+    "sha256": "aca1450146fb950ebb887c543a721afe49c22b0c4362b6f99b41162a8dab28c6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42993,
+    "path": "/directives/directive-to-determine-the-requirements-and-criteria-expected-of-public-universities-to-become-autonomous-universities-directive/",
+    "featured_media": 42995,
+    "modified": "2026-06-26T17:13:21"
+  },
+  "paths": {
+    "dir": "directives/2026/42993-directive-to-determine-the-requirements-and-criteria-expecte",
+    "pdf": "directives/2026/42993-directive-to-determine-the-requirements-and-criteria-expecte/source.pdf",
+    "metadata": "directives/2026/42993-directive-to-determine-the-requirements-and-criteria-expecte/metadata.json",
+    "text": "directives/2026/42993-directive-to-determine-the-requirements-and-criteria-expecte/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:48.837Z"
+}

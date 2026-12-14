@@ -1,0 +1,61 @@
+{
+  "id": 8314,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Mining (Amendment) Proclamation",
+    "am": "የማዕድን (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 118/1998 · አዋጅ ቁጥር 118/1990",
+  "date": "1998-06-23",
+  "date_ethiopian": "ሰኔ 16፥ 1990",
+  "ethiopian_year": 1989,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/mining-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/mining-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-118-1990.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Mining & Natural Resources"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4507,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-118-1990.pdf",
+    "source": "catalog",
+    "file": "law/1998/8314-mining-amendment-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 176922,
+    "sha256": "b17d29309bf39ca828fa15f04ae22af5d4ca0a50d2501cf4718c6d45ec1c5753"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8314,
+    "path": "/law/mining-amendment-proclamation/",
+    "featured_media": 8343,
+    "modified": "2025-04-24T23:07:12"
+  },
+  "paths": {
+    "dir": "law/1998/8314-mining-amendment-proclamation",
+    "pdf": "law/1998/8314-mining-amendment-proclamation/source.pdf",
+    "metadata": "law/1998/8314-mining-amendment-proclamation/metadata.json",
+    "text": "law/1998/8314-mining-amendment-proclamation/text.txt",
+    "content": "law/1998/8314-mining-amendment-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:53:41.444Z",
+  "content": {
+    "file": "law/1998/8314-mining-amendment-proclamation/content.txt",
+    "chars": 220
+  }
+}

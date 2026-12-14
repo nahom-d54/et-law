@@ -1,0 +1,62 @@
+{
+  "id": 41749,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1089/2025 Higher Education, Technical and Vocational Training, Research Institutions and Industry Linkage Externship",
+    "am": "የከፍተኛ ትምህርት፣ የቴክኒክና ሙያ ሥልጠና፣ የምርምር ተቋማት እና የኢንዱስትሪ ትስስር የኤክስተርንሽፕ መመሪያ ቁጥር. 1089/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No. 1089/2025",
+  "date": "2026-03-11",
+  "date_ethiopian": "ግንቦት 26፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8a%a8%e1%8d%8d%e1%89%b0%e1%8a%9b-%e1%89%b5%e1%88%9d%e1%88%85%e1%88%ad%e1%89%b5%e1%8d%a3-%e1%8b%a8%e1%89%b4%e1%8a%ad%e1%8a%92%e1%8a%ad%e1%8a%93-%e1%88%99%e1%8b%ab-%e1%88%a5%e1%88%8d-2/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8a%a8%e1%8d%8d%e1%89%b0%e1%8a%9b-%e1%89%b5%e1%88%9d%e1%88%85%e1%88%ad%e1%89%b5%e1%8d%a3-%e1%8b%a8%e1%89%b4%e1%8a%ad%e1%8a%92%e1%8a%ad%e1%8a%93-%e1%88%99%e1%8b%ab-%e1%88%a5%e1%88%8d-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1089-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%8A%A8%E1%8D%8D%E1%89%B0%E1%8A%9B-%E1%89%B5%E1%88%9D%E1%88%85%E1%88%AD%E1%89%B5%E1%8D%A3-%E1%8B%A8%E1%89%B4%E1%8A%AD%E1%8A%92%E1%8A%AD%E1%8A%93-%E1%88%99%E1%8B%AB-%E1%88%A5%E1%88%8D%E1%8C%A0%E1%8A%93%E1%8D%A3-%E1%8B%A8%E1%88%9D%E1%88%AD%E1%88%9D%E1%88%AD-%E1%89%B0%E1%89%8B%E1%88%9B%E1%89%B5-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%8A%A2%E1%8A%95%E1%8B%B1%E1%88%B5%E1%89%B5%E1%88%AA-%E1%89%B5%E1%88%B5%E1%88%B5%E1%88%AD-%E1%8B%A8%E1%8A%A4%E1%8A%AD%E1%88%B5%E1%89%B0%E1%88%AD%E1%8A%95%E1%88%BD%E1%8D%95-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education",
+      "Education & Training"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4205,
+      4590,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1089-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%8A%A8%E1%8D%8D%E1%89%B0%E1%8A%9B-%E1%89%B5%E1%88%9D%E1%88%85%E1%88%AD%E1%89%B5%E1%8D%A3-%E1%8B%A8%E1%89%B4%E1%8A%AD%E1%8A%92%E1%8A%AD%E1%8A%93-%E1%88%99%E1%8B%AB-%E1%88%A5%E1%88%8D%E1%8C%A0%E1%8A%93%E1%8D%A3-%E1%8B%A8%E1%88%9D%E1%88%AD%E1%88%9D%E1%88%AD-%E1%89%B0%E1%89%8B%E1%88%9B%E1%89%B5-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%8A%A2%E1%8A%95%E1%8B%B1%E1%88%B5%E1%89%B5%E1%88%AA-%E1%89%B5%E1%88%B5%E1%88%B5%E1%88%AD-%E1%8B%A8%E1%8A%A4%E1%8A%AD%E1%88%B5%E1%89%B0%E1%88%AD%E1%8A%95%E1%88%BD%E1%8D%95-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-1.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41749-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 84528,
+    "sha256": "b1db7938e351ce8144df71f2486f3d1935c42e03bf2043c32a287aad0fd2ca75"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41749,
+    "path": "/directives/%e1%8b%a8%e1%8a%a8%e1%8d%8d%e1%89%b0%e1%8a%9b-%e1%89%b5%e1%88%9d%e1%88%85%e1%88%ad%e1%89%b5%e1%8d%a3-%e1%8b%a8%e1%89%b4%e1%8a%ad%e1%8a%92%e1%8a%ad%e1%8a%93-%e1%88%99%e1%8b%ab-%e1%88%a5%e1%88%8d-2/",
+    "featured_media": 41753,
+    "modified": "2026-03-11T12:17:30"
+  },
+  "paths": {
+    "dir": "directives/2026/41749-2",
+    "pdf": "directives/2026/41749-2/source.pdf",
+    "metadata": "directives/2026/41749-2/metadata.json",
+    "text": "directives/2026/41749-2/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:47.584Z"
+}

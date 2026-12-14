@@ -1,0 +1,63 @@
+{
+  "id": 7950,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Revised Charter of the Ethiopian Red Cross Society Proclamation",
+    "am": "የኢትዮጵያ ቀይ መስቀል ማህበር የተሻሻለው ቻርተር አዋጅ"
+  },
+  "document_number": "Proclamation No. 153/1998 · አዋጅ ቁጥር 153/1991",
+  "date": "1999-02-09",
+  "date_ethiopian": "የካቲት 2፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/revised-charter-of-the-ethiopian-red-cross-society-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/revised-charter-of-the-ethiopian-red-cross-society-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-153-1991.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Humanitarian Aid",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4585,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-153-1991.pdf",
+    "source": "catalog",
+    "file": "law/1999/7950-revised-charter-of-the-ethiopian-red-cross-society-proclamat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1100069,
+    "sha256": "9f52b28c9f4923525c2013987c85e32992295e46eb40786dedab6ad473c9d311"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7950,
+    "path": "/law/revised-charter-of-the-ethiopian-red-cross-society-proclamation/",
+    "featured_media": 7951,
+    "modified": "2025-04-25T01:05:22"
+  },
+  "paths": {
+    "dir": "law/1999/7950-revised-charter-of-the-ethiopian-red-cross-society-proclamat",
+    "pdf": "law/1999/7950-revised-charter-of-the-ethiopian-red-cross-society-proclamat/source.pdf",
+    "metadata": "law/1999/7950-revised-charter-of-the-ethiopian-red-cross-society-proclamat/metadata.json",
+    "text": "law/1999/7950-revised-charter-of-the-ethiopian-red-cross-society-proclamat/text.txt",
+    "content": "law/1999/7950-revised-charter-of-the-ethiopian-red-cross-society-proclamat/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:54:16.659Z",
+  "content": {
+    "file": "law/1999/7950-revised-charter-of-the-ethiopian-red-cross-society-proclamat/content.txt",
+    "chars": 1834
+  }
+}

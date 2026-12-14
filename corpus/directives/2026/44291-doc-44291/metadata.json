@@ -1,0 +1,66 @@
+{
+  "id": 44291,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No. 1150/2026 Dire Dawa Administration Health Bureau Food, Medicine, Health and Health Related and Health Professionals Service Fee",
+    "am": "የድሬዳዋ አስተዳደር ጤና ቢሮ የምግብ መድሃኒትና ጤናና ጤና ነክ የአገልግሎት ክፍያ መመሪያ ቁጥር 20/2019"
+  },
+  "document_number": null,
+  "date": "2026-10-27",
+  "date_ethiopian": null,
+  "ethiopian_year": null,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8b%b5%e1%88%ac%e1%8b%b3%e1%8b%8b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8c%a4%e1%8a%93-%e1%89%a2%e1%88%ae-%e1%8b%a8%e1%88%9d%e1%8c%8d%e1%89%a5-%e1%88%98%e1%8b%b5/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8b%b5%e1%88%ac%e1%8b%b3%e1%8b%8b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8c%a4%e1%8a%93-%e1%89%a2%e1%88%ae-%e1%8b%a8%e1%88%9d%e1%8c%8d%e1%89%a5-%e1%88%98%e1%8b%b5/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health",
+      "Health & Safety",
+      "Healthcare Services",
+      "Public Health"
+    ],
+    "regions": [
+      "Dire Dawa"
+    ],
+    "other": [
+      "Amharic",
+      "Amharic/English"
+    ],
+    "ids": [
+      4219,
+      4572,
+      36327,
+      4438,
+      4549,
+      4168,
+      48605
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44291,
+    "path": "/directives/%e1%8b%a8%e1%8b%b5%e1%88%ac%e1%8b%b3%e1%8b%8b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8c%a4%e1%8a%93-%e1%89%a2%e1%88%ae-%e1%8b%a8%e1%88%9d%e1%8c%8d%e1%89%a5-%e1%88%98%e1%8b%b5/",
+    "featured_media": null,
+    "modified": "2026-10-27T14:16:10"
+  },
+  "paths": {
+    "dir": "directives/2026/44291-doc-44291",
+    "pdf": "directives/2026/44291-doc-44291/source.pdf",
+    "metadata": "directives/2026/44291-doc-44291/metadata.json",
+    "text": "directives/2026/44291-doc-44291/text.txt",
+    "content": "directives/2026/44291-doc-44291/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:03.101Z",
+  "content": {
+    "file": "directives/2026/44291-doc-44291/content.txt",
+    "chars": 833
+  },
+  "attachment_error": "no PDF available"
+}

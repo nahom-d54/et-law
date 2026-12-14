@@ -1,0 +1,66 @@
+{
+  "id": 44782,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Transport Infrastructure Management Directive No. 198/2026 Directive No. 198/2026",
+    "am": "የትራንስፖርት መሠረተ-ልማት አስተዳደር መመሪያ ቁጥር 198/2019"
+  },
+  "document_number": "198/2026",
+  "date": "2026-12-03",
+  "date_ethiopian": "ህዳር 23÷2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%89%b5%e1%88%ab%e1%8a%95%e1%88%b5%e1%8d%96%e1%88%ad%e1%89%b5-%e1%88%98%e1%88%a0%e1%88%a8%e1%89%b0-%e1%88%8d%e1%88%9b%e1%89%b5-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%89%b5%e1%88%ab%e1%8a%95%e1%88%b5%e1%8d%96%e1%88%ad%e1%89%b5-%e1%88%98%e1%88%a0%e1%88%a8%e1%89%b0-%e1%88%8d%e1%88%9b%e1%89%b5-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/12/198_%E1%8B%A8%E1%89%B5%E1%88%AB%E1%8A%95%E1%88%B5%E1%8D%96%E1%88%AD%E1%89%B5_%E1%88%98%E1%88%A0%E1%88%A8%E1%89%B0_%E1%88%8D%E1%88%9B%E1%89%B5_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_198_2019.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Infrastructure & Construction",
+      "Infrastructure, Transport & Technology"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4771,
+      48618,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/12/198_%E1%8B%A8%E1%89%B5%E1%88%AB%E1%8A%95%E1%88%B5%E1%8D%96%E1%88%AD%E1%89%B5_%E1%88%98%E1%88%A0%E1%88%A8%E1%89%B0_%E1%88%8D%E1%88%9B%E1%89%B5_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_198_2019.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44782-doc-44782/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 307291,
+    "sha256": "d0f20357b5354d3a06a22a7626f3242115e447be060240d2ef49119e21e92e9e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44782,
+    "path": "/directives/%e1%8b%a8%e1%89%b5%e1%88%ab%e1%8a%95%e1%88%b5%e1%8d%96%e1%88%ad%e1%89%b5-%e1%88%98%e1%88%a0%e1%88%a8%e1%89%b0-%e1%88%8d%e1%88%9b%e1%89%b5-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad/",
+    "featured_media": null,
+    "modified": "2026-12-03T10:50:32"
+  },
+  "paths": {
+    "dir": "directives/2026/44782-doc-44782",
+    "pdf": "directives/2026/44782-doc-44782/source.pdf",
+    "metadata": "directives/2026/44782-doc-44782/metadata.json",
+    "text": "directives/2026/44782-doc-44782/text.txt",
+    "content": "directives/2026/44782-doc-44782/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:06.245Z",
+  "content": {
+    "file": "directives/2026/44782-doc-44782/content.txt",
+    "chars": 1060
+  }
+}

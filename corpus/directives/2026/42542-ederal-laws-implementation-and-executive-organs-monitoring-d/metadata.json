@@ -1,0 +1,62 @@
+{
+  "id": 42542,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Laws Implementation and Executive Organs Monitoring Directive",
+    "am": "የፌዴራል ሕጎች ተፈፃሚነት እና የአስፈጻሚ አካላት ክትትል መመሪያ"
+  },
+  "document_number": "Directive No. 1137/2026",
+  "date": "2026-05-13",
+  "date_ethiopian": "ግንቦት 5÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ederal-laws-implementation-and-executive-organs-monitoring-directive/",
+    "canonical": "https://justice.gov.et/am/directives/ederal-laws-implementation-and-executive-organs-monitoring-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/05/1137_%E1%8B%A8%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D_%E1%88%95%E1%8C%8E%E1%89%BD_%E1%89%B0%E1%8D%88%E1%8C%BB%E1%88%9A%E1%8A%90%E1%89%B5_%E1%8A%A5%E1%8A%93_%E1%8B%A8%E1%8A%A0%E1%88%B5%E1%8D%88%E1%8C%BB%E1%88%9A_%E1%8A%A0%E1%8A%AB%E1%88%8B%E1%89%B5_%E1%8A%AD%E1%89%B5%E1%89%B5%E1%88%8D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_1137_2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4439,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/05/1137_%E1%8B%A8%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D_%E1%88%95%E1%8C%8E%E1%89%BD_%E1%89%B0%E1%8D%88%E1%8C%BB%E1%88%9A%E1%8A%90%E1%89%B5_%E1%8A%A5%E1%8A%93_%E1%8B%A8%E1%8A%A0%E1%88%B5%E1%8D%88%E1%8C%BB%E1%88%9A_%E1%8A%A0%E1%8A%AB%E1%88%8B%E1%89%B5_%E1%8A%AD%E1%89%B5%E1%89%B5%E1%88%8D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_1137_2018.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42542-ederal-laws-implementation-and-executive-organs-monitoring-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 293320,
+    "sha256": "0c72bb4dab790b17a8d0e1315bc1758c0c758dc672701bfa65a8613bcea94544"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42542,
+    "path": "/directives/ederal-laws-implementation-and-executive-organs-monitoring-directive/",
+    "featured_media": 42544,
+    "modified": "2026-05-13T15:40:31"
+  },
+  "paths": {
+    "dir": "directives/2026/42542-ederal-laws-implementation-and-executive-organs-monitoring-d",
+    "pdf": "directives/2026/42542-ederal-laws-implementation-and-executive-organs-monitoring-d/source.pdf",
+    "metadata": "directives/2026/42542-ederal-laws-implementation-and-executive-organs-monitoring-d/metadata.json",
+    "text": "directives/2026/42542-ederal-laws-implementation-and-executive-organs-monitoring-d/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:37.838Z"
+}

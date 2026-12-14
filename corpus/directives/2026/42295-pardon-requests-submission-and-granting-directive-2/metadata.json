@@ -1,0 +1,62 @@
+{
+  "id": 42295,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Pardon Requests Submission and Granting Directive",
+    "am": "የይቅርታ ጥያቄ አቀራረብ እና ይቅርታ አሰጣጥ መመሪያ"
+  },
+  "document_number": "Directive No. 1133/2026",
+  "date": "2026-04-27",
+  "date_ethiopian": "ሚያዝያ 19፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/pardon-requests-submission-and-granting-directive-2/",
+    "canonical": "https://justice.gov.et/am/directives/pardon-requests-submission-and-granting-directive-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/04/1133_Directive_for_the_Submission_and_Granting_of_Pardon_Requests-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corrections & Prisons",
+      "Criminal Procedure"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4780,
+      4485,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/04/1133_Directive_for_the_Submission_and_Granting_of_Pardon_Requests-2.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42295-pardon-requests-submission-and-granting-directive-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 194181,
+    "sha256": "fadb3135e8f532be9c0a2bf2157a1a9f1859c05253d3b3a76299dd0bde85f69c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42295,
+    "path": "/directives/pardon-requests-submission-and-granting-directive-2/",
+    "featured_media": 42300,
+    "modified": "2026-06-09T11:32:31"
+  },
+  "paths": {
+    "dir": "directives/2026/42295-pardon-requests-submission-and-granting-directive-2",
+    "pdf": "directives/2026/42295-pardon-requests-submission-and-granting-directive-2/source.pdf",
+    "metadata": "directives/2026/42295-pardon-requests-submission-and-granting-directive-2/metadata.json",
+    "text": "directives/2026/42295-pardon-requests-submission-and-granting-directive-2/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:08.653Z"
+}

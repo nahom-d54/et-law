@@ -1,0 +1,71 @@
+{
+  "id": 9035,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Pre-Shipment Inspection Service Fees Council of Ministers Regulation",
+    "am": "የቅድመ-ጭነት ምርመራ አገልግሎት ክፍያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 56/1999 · ደንብ ቁጥር 56/1991",
+  "date": "1999-09-10",
+  "date_ethiopian": "ጳጉሜ 5፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/pre-shipment-inspection-service-fees-council-of-ministers-regulations-council-of-ministers-regulation-no-56-1999/",
+    "canonical": "https://justice.gov.et/am/law/pre-shipment-inspection-service-fees-council-of-ministers-regulations-council-of-ministers-regulation-no-56-1999/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-56-1991.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Customs & Tariffs",
+      "Export & Import Regulations",
+      "Export Regulations",
+      "Import Regulations",
+      "Logistics & Supply Chain"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4605,
+      4602,
+      4604,
+      4603,
+      4782,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-56-1991.pdf",
+    "source": "catalog",
+    "file": "law/1999/9035-pre-shipment-inspection-service-fees-council-of-ministers-re/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 160308,
+    "sha256": "446d1b89187765ebd2ff71732b7971413423d4e677e64a554916823b9715bde4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9035,
+    "path": "/law/pre-shipment-inspection-service-fees-council-of-ministers-regulations-council-of-ministers-regulation-no-56-1999/",
+    "featured_media": 9036,
+    "modified": "2026-10-23T19:21:10"
+  },
+  "paths": {
+    "dir": "law/1999/9035-pre-shipment-inspection-service-fees-council-of-ministers-re",
+    "pdf": "law/1999/9035-pre-shipment-inspection-service-fees-council-of-ministers-re/source.pdf",
+    "metadata": "law/1999/9035-pre-shipment-inspection-service-fees-council-of-ministers-re/metadata.json",
+    "text": "law/1999/9035-pre-shipment-inspection-service-fees-council-of-ministers-re/text.txt",
+    "content": "law/1999/9035-pre-shipment-inspection-service-fees-council-of-ministers-re/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:54:45.377Z",
+  "content": {
+    "file": "law/1999/9035-pre-shipment-inspection-service-fees-council-of-ministers-re/content.txt",
+    "chars": 305
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": 42106,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Energy Efficiency and Conservation Fund Management Directive",
+    "am": "የኢነርጂ ብቃትና ቁጠባ ፈንድ አስተደዳደር መመሪያ"
+  },
+  "document_number": "Directive No.1129/2026",
+  "date": "2026-04-08",
+  "date_ethiopian": "መጋቢት 30÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/energy-efficiency-and-conservation-fund-management-directive-no-1129-2026-2/",
+    "canonical": "https://justice.gov.et/am/directives/energy-efficiency-and-conservation-fund-management-directive-no-1129-2026-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/04/1129_Energy_Efficiency_and_Conservation_Fund_Management_Directive.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4218,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/04/1129_Energy_Efficiency_and_Conservation_Fund_Management_Directive.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42106-energy-efficiency-and-conservation-fund-management-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 201378,
+    "sha256": "c1a6370ce34a423afe2ab4f7e2b0c1116d71340d07a1b72d0b7efdf4febcb091"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42106,
+    "path": "/directives/energy-efficiency-and-conservation-fund-management-directive-no-1129-2026-2/",
+    "featured_media": 42110,
+    "modified": "2026-04-08T17:31:44"
+  },
+  "paths": {
+    "dir": "directives/2026/42106-energy-efficiency-and-conservation-fund-management-directive",
+    "pdf": "directives/2026/42106-energy-efficiency-and-conservation-fund-management-directive/source.pdf",
+    "metadata": "directives/2026/42106-energy-efficiency-and-conservation-fund-management-directive/metadata.json",
+    "text": "directives/2026/42106-energy-efficiency-and-conservation-fund-management-directive/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:56.899Z"
+}

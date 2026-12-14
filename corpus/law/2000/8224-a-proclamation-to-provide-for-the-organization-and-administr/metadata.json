@@ -1,0 +1,63 @@
+{
+  "id": 8224,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Police Proclamation",
+    "am": "የፌደራል ፖሊስ አዋጅ"
+  },
+  "document_number": "Proclamation No. 207/2000 · አዋጅ ቁጥር 207/1992",
+  "date": "2000-06-27",
+  "date_ethiopian": "ሰኔ 20፥ 1992",
+  "ethiopian_year": 1992,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-provide-for-the-organization-and-administration-of-the-federal-police-proclamation-no-207-2000/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-provide-for-the-organization-and-administration-of-the-federal-police-proclamation-no-207-2000/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-207-1992.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "National Security",
+      "Public Safety & Security"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4569,
+      4556,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-207-1992.pdf",
+    "source": "catalog",
+    "file": "law/2000/8224-a-proclamation-to-provide-for-the-organization-and-administr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 666921,
+    "sha256": "9f89be8ead57c7ad8d3e2e4c32a4a3d770cb4eb4774fac88712befe638cd2948"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8224,
+    "path": "/law/a-proclamation-to-provide-for-the-organization-and-administration-of-the-federal-police-proclamation-no-207-2000/",
+    "featured_media": 8225,
+    "modified": "2025-04-25T14:51:30"
+  },
+  "paths": {
+    "dir": "law/2000/8224-a-proclamation-to-provide-for-the-organization-and-administr",
+    "pdf": "law/2000/8224-a-proclamation-to-provide-for-the-organization-and-administr/source.pdf",
+    "metadata": "law/2000/8224-a-proclamation-to-provide-for-the-organization-and-administr/metadata.json",
+    "text": "law/2000/8224-a-proclamation-to-provide-for-the-organization-and-administr/text.txt",
+    "content": "law/2000/8224-a-proclamation-to-provide-for-the-organization-and-administr/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:56:09.145Z",
+  "content": {
+    "file": "law/2000/8224-a-proclamation-to-provide-for-the-organization-and-administr/content.txt",
+    "chars": 575
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": 8261,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Proclamation of the Constitution of the Federal  Democratic Republic of Ethiopia",
+    "am": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ ሕገ-መንግሥት አዋጅ"
+  },
+  "document_number": "Proclamation No. 1/1995 · አዋጅ ቁጥር 1/1987",
+  "date": "1995-08-21",
+  "date_ethiopian": "ነሐሴ 15፥ 1987",
+  "ethiopian_year": 1987,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/proclamation-of-the-constitution-of-the-federal-democratic-republic-of-ethiopia/",
+    "canonical": "https://justice.gov.et/am/law/proclamation-of-the-constitution-of-the-federal-democratic-republic-of-ethiopia/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Ethiopian Constitution"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4440,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8261,
+    "path": "/law/proclamation-of-the-constitution-of-the-federal-democratic-republic-of-ethiopia/",
+    "featured_media": 8277,
+    "modified": "2025-04-23T21:18:47"
+  },
+  "paths": {
+    "dir": "law/1995/8261-proclamation-of-the-constitution-of-the-federal-democratic-r",
+    "pdf": "law/1995/8261-proclamation-of-the-constitution-of-the-federal-democratic-r/source.pdf",
+    "metadata": "law/1995/8261-proclamation-of-the-constitution-of-the-federal-democratic-r/metadata.json",
+    "text": "law/1995/8261-proclamation-of-the-constitution-of-the-federal-democratic-r/text.txt",
+    "content": "law/1995/8261-proclamation-of-the-constitution-of-the-federal-democratic-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:51:37.093Z",
+  "content": {
+    "file": "law/1995/8261-proclamation-of-the-constitution-of-the-federal-democratic-r/content.txt",
+    "chars": 249
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

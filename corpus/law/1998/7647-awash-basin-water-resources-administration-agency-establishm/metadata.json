@@ -1,0 +1,63 @@
+{
+  "id": 7647,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Awash Basin Water Resources Administration Agency Establishment Proclamation",
+    "am": "የአዋሽ ተፋሰስ ውሃ ሀብት አስተዳደር ድርጅት ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 129/1998 · አዋጅ ቁጥር 129/1991",
+  "date": "1998-11-10",
+  "date_ethiopian": "ህዳር 1፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/awash-basin-water-resources-administration-agency-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/awash-basin-water-resources-administration-agency-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-129-1991.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Water & Natural Resources Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4478,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-129-1991.pdf",
+    "source": "catalog",
+    "file": "law/1998/7647-awash-basin-water-resources-administration-agency-establishm/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 350436,
+    "sha256": "f5f1ec95e4a97f8ec96112561099dff00624a529fee7a5243c0e10378abd69bb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7647,
+    "path": "/law/awash-basin-water-resources-administration-agency-establishment-proclamation/",
+    "featured_media": 7648,
+    "modified": "2025-04-24T23:36:47"
+  },
+  "paths": {
+    "dir": "law/1998/7647-awash-basin-water-resources-administration-agency-establishm",
+    "pdf": "law/1998/7647-awash-basin-water-resources-administration-agency-establishm/source.pdf",
+    "metadata": "law/1998/7647-awash-basin-water-resources-administration-agency-establishm/metadata.json",
+    "text": "law/1998/7647-awash-basin-water-resources-administration-agency-establishm/text.txt",
+    "content": "law/1998/7647-awash-basin-water-resources-administration-agency-establishm/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:53:52.140Z",
+  "content": {
+    "file": "law/1998/7647-awash-basin-water-resources-administration-agency-establishm/content.txt",
+    "chars": 362
+  }
+}

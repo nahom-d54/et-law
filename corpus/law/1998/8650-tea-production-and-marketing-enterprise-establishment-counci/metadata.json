@@ -1,0 +1,65 @@
+{
+  "id": 8650,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Tea Production and Marketing Enterprise Establishment Council of Ministers Regulation",
+    "am": "የሻይ ምርትና ገበያ ድርጅትን ለማቋቋም የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 28/l998 · ደንብ ቁጥር 28/1990",
+  "date": "1998-02-20",
+  "date_ethiopian": "የካቲት 13፥ 1990",
+  "ethiopian_year": 1990,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/tea-production-and-marketing-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-28-l998/",
+    "canonical": "https://justice.gov.et/am/law/tea-production-and-marketing-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-28-l998/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-28-1990.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Corporate & Business Registration",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4493,
+      4491,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-28-1990.pdf",
+    "source": "catalog",
+    "file": "law/1998/8650-tea-production-and-marketing-enterprise-establishment-counci/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 422593,
+    "sha256": "e2ed77b34a8a2a4feca463c2ed1d959cc63f3534c0ec996a1bed9300ede017bf"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8650,
+    "path": "/law/tea-production-and-marketing-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-28-l998/",
+    "featured_media": 8651,
+    "modified": "2025-04-12T05:33:36"
+  },
+  "paths": {
+    "dir": "law/1998/8650-tea-production-and-marketing-enterprise-establishment-counci",
+    "pdf": "law/1998/8650-tea-production-and-marketing-enterprise-establishment-counci/source.pdf",
+    "metadata": "law/1998/8650-tea-production-and-marketing-enterprise-establishment-counci/metadata.json",
+    "text": "law/1998/8650-tea-production-and-marketing-enterprise-establishment-counci/text.txt",
+    "content": "law/1998/8650-tea-production-and-marketing-enterprise-establishment-counci/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:53:16.552Z",
+  "content": {
+    "file": "law/1998/8650-tea-production-and-marketing-enterprise-establishment-counci/content.txt",
+    "chars": 287
+  }
+}

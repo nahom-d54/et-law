@@ -1,0 +1,63 @@
+{
+  "id": 8195,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Kuwait Fund for Arab Economic Development Loan  Agreement for Financing the Addis Ababa Bole Inter- national Airport Development Project Ratification  Proclamation",
+    "am": "ለአዲስ አበባ ቦሌ ዓለም አቀፍ አዉሮፕላን ማረፊያ ፕሮጀክት ማስፈፀሚያ ከኩዌት ፈንድ ከአረብ የኢኮኖሚ ልማት ብድር ለማግኘት የተፈረመዉ የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 58/1996 · አዋጅ ቁጥር 58/1989",
+  "date": "1996-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 1989",
+  "ethiopian_year": 1989,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/kuwait-fund-for-arab-economic-development-loan-agreement-for-financing-the-addis-ababa-bole-inter-national-airport-development-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/kuwait-fund-for-arab-economic-development-loan-agreement-for-financing-the-addis-ababa-bole-inter-national-airport-development-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-58-1989.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Transport & Aviation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4472,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-58-1989.pdf",
+    "source": "catalog",
+    "file": "law/1996/8195-kuwait-fund-for-arab-economic-development-loan-agreement-for/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 137102,
+    "sha256": "dba9a7e125ba58909f677c14af59e1da4b744e3b101a5691987ae8bdeeeaf820"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8195,
+    "path": "/law/kuwait-fund-for-arab-economic-development-loan-agreement-for-financing-the-addis-ababa-bole-inter-national-airport-development-project-ratification-proclamation/",
+    "featured_media": 8200,
+    "modified": "2025-05-05T12:29:51"
+  },
+  "paths": {
+    "dir": "law/1996/8195-kuwait-fund-for-arab-economic-development-loan-agreement-for",
+    "pdf": "law/1996/8195-kuwait-fund-for-arab-economic-development-loan-agreement-for/source.pdf",
+    "metadata": "law/1996/8195-kuwait-fund-for-arab-economic-development-loan-agreement-for/metadata.json",
+    "text": "law/1996/8195-kuwait-fund-for-arab-economic-development-loan-agreement-for/text.txt",
+    "content": "law/1996/8195-kuwait-fund-for-arab-economic-development-loan-agreement-for/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:25.163Z",
+  "content": {
+    "file": "law/1996/8195-kuwait-fund-for-arab-economic-development-loan-agreement-for/content.txt",
+    "chars": 790
+  }
+}

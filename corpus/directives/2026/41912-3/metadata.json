@@ -1,0 +1,62 @@
+{
+  "id": 41912,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for the Preparation of Revenue Plans, Collection, Transfer, and Supervision of Private Organization Employees' Pension Contribution Directive No. 1087/2025",
+    "am": "የግል ድርጅት ሠራተኞች ጡረታ መዋጮ ገቢ ዕቅድ አዘገጃጀት፣ አሰባሰብ፣ትልልፍና ቁጥጥር መመሪያ ቁጥር 1087/2017"
+  },
+  "document_number": "Directive No. 1087/2025",
+  "date": "2026-03-13",
+  "date_ethiopian": "ግንቦት 09÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8c%8d%e1%88%8d-%e1%8b%b5%e1%88%ad%e1%8c%85%e1%89%b5-%e1%88%a0%e1%88%ab%e1%89%b0%e1%8a%9e%e1%89%bd-%e1%8c%a1%e1%88%a8%e1%89%b3-%e1%88%98%e1%8b%8b%e1%8c%ae-%e1%8c%88%e1%89%a2-%e1%8b%95-3/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8c%8d%e1%88%8d-%e1%8b%b5%e1%88%ad%e1%8c%85%e1%89%b5-%e1%88%a0%e1%88%ab%e1%89%b0%e1%8a%9e%e1%89%bd-%e1%8c%a1%e1%88%a8%e1%89%b3-%e1%88%98%e1%8b%8b%e1%8c%ae-%e1%8c%88%e1%89%a2-%e1%8b%95-3/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1087-A-Directive-for-Planning-Collecting-Transferring-and-Controlling-of-Private-Organization-Employees-Pension-Contribution-No.-1087-2025.docx.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment",
+      "Social Security & Pensions"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4455,
+      4483,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1087-A-Directive-for-Planning-Collecting-Transferring-and-Controlling-of-Private-Organization-Employees-Pension-Contribution-No.-1087-2025.docx.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41912-3/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 344590,
+    "sha256": "75e785a72724301165aaa62361e9b3760cf774f37daff01d2ac6a5249e4666a8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41912,
+    "path": "/directives/%e1%8b%a8%e1%8c%8d%e1%88%8d-%e1%8b%b5%e1%88%ad%e1%8c%85%e1%89%b5-%e1%88%a0%e1%88%ab%e1%89%b0%e1%8a%9e%e1%89%bd-%e1%8c%a1%e1%88%a8%e1%89%b3-%e1%88%98%e1%8b%8b%e1%8c%ae-%e1%8c%88%e1%89%a2-%e1%8b%95-3/",
+    "featured_media": 41914,
+    "modified": "2026-03-13T15:30:24"
+  },
+  "paths": {
+    "dir": "directives/2026/41912-3",
+    "pdf": "directives/2026/41912-3/source.pdf",
+    "metadata": "directives/2026/41912-3/metadata.json",
+    "text": "directives/2026/41912-3/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:50.173Z"
+}

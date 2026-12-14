@@ -1,0 +1,63 @@
+{
+  "id": 7539,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Credit  Agreement for Financing Conservation and Sustainable Use of Medicinal Plants Project Ratification  Proclamation",
+    "am": "ለመድኃኒት ዕፅዋት ጥበቃና ዘለቄታዊ አጠቃቀም ፕሮጀክት ማስፈፀሚያ ከአለም አቀፍ የልማት ማህበር ብድር ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 243/2001 · አዋጅ ቁጥር 243/1993",
+  "date": "2001-06-28",
+  "date_ethiopian": "ሰኔ 21፥ 1993",
+  "ethiopian_year": 1993,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-credit-agreement-for-financing-conservation-and-sustainable-use-of-medicinal-plants-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-credit-agreement-for-financing-conservation-and-sustainable-use-of-medicinal-plants-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-243-1993.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Biodiversity & Conservation",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4600,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-243-1993.pdf",
+    "source": "catalog",
+    "file": "law/2001/7539-international-development-association-credit-agreement-for-f/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 126740,
+    "sha256": "a78d265cd66171e69d946ecbbe08229bee1fa2ecb8e4b60ea063c8281b9d50b5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7539,
+    "path": "/law/international-development-association-credit-agreement-for-financing-conservation-and-sustainable-use-of-medicinal-plants-project-ratification-proclamation/",
+    "featured_media": 7548,
+    "modified": "2025-04-27T06:33:43"
+  },
+  "paths": {
+    "dir": "law/2001/7539-international-development-association-credit-agreement-for-f",
+    "pdf": "law/2001/7539-international-development-association-credit-agreement-for-f/source.pdf",
+    "metadata": "law/2001/7539-international-development-association-credit-agreement-for-f/metadata.json",
+    "text": "law/2001/7539-international-development-association-credit-agreement-for-f/text.txt",
+    "content": "law/2001/7539-international-development-association-credit-agreement-for-f/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:26.283Z",
+  "content": {
+    "file": "law/2001/7539-international-development-association-credit-agreement-for-f/content.txt",
+    "chars": 842
+  }
+}

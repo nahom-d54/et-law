@@ -1,0 +1,63 @@
+{
+  "id": 8332,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "National Fertilizer Industry Agency Establishment (Amendment) Proclamation",
+    "am": "ብሔራዊ የማዳበሪያ ኢንዱስትሪ ኤጀንሲ ማቋቋሚያ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 41/1996 · አዋጅ ቁጥር 41/1988",
+  "date": "1996-07-05",
+  "date_ethiopian": "ሰኔ 28፥ 1988",
+  "ethiopian_year": 1988,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/national-fertilizer-industry-agency-establishment-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/national-fertilizer-industry-agency-establishment-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-41-1988.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4557,
+      26425,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-41-1988.pdf",
+    "source": "catalog",
+    "file": "law/1996/8332-national-fertilizer-industry-agency-establishment-amendment/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 230281,
+    "sha256": "314c7bad5095c009c6194239bfdbc2c07997a374b1ae4946a8a38467ad44dc18"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8332,
+    "path": "/law/national-fertilizer-industry-agency-establishment-amendment-proclamation/",
+    "featured_media": 8337,
+    "modified": "2025-04-24T14:00:24"
+  },
+  "paths": {
+    "dir": "law/1996/8332-national-fertilizer-industry-agency-establishment-amendment",
+    "pdf": "law/1996/8332-national-fertilizer-industry-agency-establishment-amendment/source.pdf",
+    "metadata": "law/1996/8332-national-fertilizer-industry-agency-establishment-amendment/metadata.json",
+    "text": "law/1996/8332-national-fertilizer-industry-agency-establishment-amendment/text.txt",
+    "content": "law/1996/8332-national-fertilizer-industry-agency-establishment-amendment/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:08.488Z",
+  "content": {
+    "file": "law/1996/8332-national-fertilizer-industry-agency-establishment-amendment/content.txt",
+    "chars": 263
+  }
+}

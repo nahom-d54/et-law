@@ -1,0 +1,61 @@
+{
+  "id": 8348,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Charter of Ethiopian Electric Light and Power Authority Amendment Proclamation",
+    "am": "የኢትዮጵያ ኤሌክትሪክ መብራትና ኃይል ባለሥልጣን ቻርተር ማሻሻያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 43/1996 · አዋጅ ቁጥር 43/1988",
+  "date": "1996-07-06",
+  "date_ethiopian": "ሰኔ 29፥ 1988",
+  "ethiopian_year": 1988,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/charter-of-ethiopian-electric-light-and-power-authority-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/charter-of-ethiopian-electric-light-and-power-authority-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-43-1988.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy & Utilities"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4517,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-43-1988.pdf",
+    "source": "catalog",
+    "file": "law/1996/8348-charter-of-ethiopian-electric-light-and-power-authority-amen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 318030,
+    "sha256": "f13ce3ff89b8b38359432689891f418d505674094bca9a326139fbf78c3311ee"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8348,
+    "path": "/law/charter-of-ethiopian-electric-light-and-power-authority-amendment-proclamation/",
+    "featured_media": 8353,
+    "modified": "2025-04-24T13:58:52"
+  },
+  "paths": {
+    "dir": "law/1996/8348-charter-of-ethiopian-electric-light-and-power-authority-amen",
+    "pdf": "law/1996/8348-charter-of-ethiopian-electric-light-and-power-authority-amen/source.pdf",
+    "metadata": "law/1996/8348-charter-of-ethiopian-electric-light-and-power-authority-amen/metadata.json",
+    "text": "law/1996/8348-charter-of-ethiopian-electric-light-and-power-authority-amen/text.txt",
+    "content": "law/1996/8348-charter-of-ethiopian-electric-light-and-power-authority-amen/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:10.793Z",
+  "content": {
+    "file": "law/1996/8348-charter-of-ethiopian-electric-light-and-power-authority-amen/content.txt",
+    "chars": 256
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": 44548,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No 1163/2026 Directive on the Preparation, Printing, Distribution, and Utilization of Textbooks and Teaching Materials",
+    "am": "የመማሪያና ማስተማሪያ መጽሐፍት ህትመት፣ ስርጭትና አጠቃቀም መመሪያ ቁጥር 1163/2019"
+  },
+  "document_number": "1163/2026",
+  "date": "2026-11-16",
+  "date_ethiopian": "ህዳር 05÷ 2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%88%98%e1%88%9b%e1%88%aa%e1%8b%ab%e1%8a%93-%e1%88%9b%e1%88%b5%e1%89%b0%e1%88%9b%e1%88%aa%e1%8b%ab-%e1%88%98%e1%8c%bd%e1%88%90%e1%8d%8d%e1%89%b5-%e1%88%85%e1%89%b5%e1%88%98%e1%89%b5/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%88%98%e1%88%9b%e1%88%aa%e1%8b%ab%e1%8a%93-%e1%88%9b%e1%88%b5%e1%89%b0%e1%88%9b%e1%88%aa%e1%8b%ab-%e1%88%98%e1%8c%bd%e1%88%90%e1%8d%8d%e1%89%b5-%e1%88%85%e1%89%b5%e1%88%98%e1%89%b5/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/1163_%E1%8B%A8%E1%88%98%E1%88%9B%E1%88%AA%E1%8B%AB%E1%8A%93_%E1%88%9B%E1%88%B5%E1%89%B0%E1%88%9B%E1%88%AA%E1%8B%AB_%E1%88%98%E1%8C%BD%E1%88%90%E1%8D%8D%E1%89%B5_%E1%88%85%E1%89%B5%E1%88%98%E1%89%B5%E1%8D%A3_%E1%88%B5%E1%88%AD%E1%8C%AD%E1%89%B5%E1%8A%93_%E1%8A%A0%E1%8C%A0%E1%89%83%E1%89%80%E1%88%9D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_1163_2019.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education",
+      "Education & Academic Regulations",
+      "Education & Training"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4205,
+      4471,
+      4590,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/1163_%E1%8B%A8%E1%88%98%E1%88%9B%E1%88%AA%E1%8B%AB%E1%8A%93_%E1%88%9B%E1%88%B5%E1%89%B0%E1%88%9B%E1%88%AA%E1%8B%AB_%E1%88%98%E1%8C%BD%E1%88%90%E1%8D%8D%E1%89%B5_%E1%88%85%E1%89%B5%E1%88%98%E1%89%B5%E1%8D%A3_%E1%88%B5%E1%88%AD%E1%8C%AD%E1%89%B5%E1%8A%93_%E1%8A%A0%E1%8C%A0%E1%89%83%E1%89%80%E1%88%9D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_1163_2019.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44548-doc-44548/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 290284,
+    "sha256": "9d5cce5f4914b12b232d50e53a30bfa0857092af5b7e30fe6237e74ed7a58952"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44548,
+    "path": "/directives/%e1%8b%a8%e1%88%98%e1%88%9b%e1%88%aa%e1%8b%ab%e1%8a%93-%e1%88%9b%e1%88%b5%e1%89%b0%e1%88%9b%e1%88%aa%e1%8b%ab-%e1%88%98%e1%8c%bd%e1%88%90%e1%8d%8d%e1%89%b5-%e1%88%85%e1%89%b5%e1%88%98%e1%89%b5/",
+    "featured_media": null,
+    "modified": "2026-11-16T11:39:24"
+  },
+  "paths": {
+    "dir": "directives/2026/44548-doc-44548",
+    "pdf": "directives/2026/44548-doc-44548/source.pdf",
+    "metadata": "directives/2026/44548-doc-44548/metadata.json",
+    "text": "directives/2026/44548-doc-44548/text.txt",
+    "content": "directives/2026/44548-doc-44548/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:06.075Z",
+  "content": {
+    "file": "directives/2026/44548-doc-44548/content.txt",
+    "chars": 1275
+  }
+}

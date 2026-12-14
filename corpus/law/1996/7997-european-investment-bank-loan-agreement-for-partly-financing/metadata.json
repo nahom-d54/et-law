@@ -1,0 +1,63 @@
+{
+  "id": 7997,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "European Investment Bank Loan Agreement for Partly Financing the Ethiopian Civil Aviation Authority Project Ratification Proclamation",
+    "am": "ለኢትዮጵያ ሲቪል አቪዬሽን ፕሮጀክት ከፊል ማስፈጸሚያ ከአውሮፓ ኢንቬስትመንት ባንክ የተገኘው ብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 15/1996 · አዋጅ ቁጥር 15/1988",
+  "date": "1996-02-06",
+  "date_ethiopian": "ጥር 28፥ 1988",
+  "ethiopian_year": 1988,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/european-investment-bank-loan-agreement-for-partly-financing-the-ethiopian-civil-aviation-authority-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/european-investment-bank-loan-agreement-for-partly-financing-the-ethiopian-civil-aviation-authority-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-15-1988.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Finance",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4563,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-15-1988.pdf",
+    "source": "catalog",
+    "file": "law/1996/7997-european-investment-bank-loan-agreement-for-partly-financing/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 368444,
+    "sha256": "59d4ac0124d2683821ee9fd0953efc4625e45eafd9c52647a5f52e61e8b4375f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7997,
+    "path": "/law/european-investment-bank-loan-agreement-for-partly-financing-the-ethiopian-civil-aviation-authority-project-ratification-proclamation/",
+    "featured_media": 8003,
+    "modified": "2025-04-24T13:20:32"
+  },
+  "paths": {
+    "dir": "law/1996/7997-european-investment-bank-loan-agreement-for-partly-financing",
+    "pdf": "law/1996/7997-european-investment-bank-loan-agreement-for-partly-financing/source.pdf",
+    "metadata": "law/1996/7997-european-investment-bank-loan-agreement-for-partly-financing/metadata.json",
+    "text": "law/1996/7997-european-investment-bank-loan-agreement-for-partly-financing/text.txt",
+    "content": "law/1996/7997-european-investment-bank-loan-agreement-for-partly-financing/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:51:46.316Z",
+  "content": {
+    "file": "law/1996/7997-european-investment-bank-loan-agreement-for-partly-financing/content.txt",
+    "chars": 730
+  }
+}

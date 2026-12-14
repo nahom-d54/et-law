@@ -1,0 +1,61 @@
+{
+  "id": 44352,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No. 196/2026 Disaster Affected Reconstruction and Sustainable Rehabilitation Execution Directive",
+    "am": "የአዲስ አበባ ከተማ አስተዳድር የእሳትና አደጋ ስጋት ስራ አመራር ኮሚሽን የአደጋ ተጎጂዎች መልሶ ግንባታና በዘላቂነት መልሶ ማቋቋም አፈጻጸም መመሪያ ቁጥር 196/2019"
+  },
+  "document_number": "196/2026",
+  "date": "2026-11-04",
+  "date_ethiopian": "196/2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b5%e1%88%ad-%e1%8b%a8%e1%8a%a5%e1%88%b3%e1%89%b5%e1%8a%93-7/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b5%e1%88%ad-%e1%8b%a8%e1%8a%a5%e1%88%b3%e1%89%b5%e1%8a%93-7/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/196_Disaster_Affected_Reconstruction_and_Sustainable_Rehabilitation.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/196_Disaster_Affected_Reconstruction_and_Sustainable_Rehabilitation.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44352-7/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 212598,
+    "sha256": "1cfa317ddc0ab3cafa03670b98a20f18ff243442144834e09518ee2a440fac71"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44352,
+    "path": "/directives/%e1%8b%a8%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b5%e1%88%ad-%e1%8b%a8%e1%8a%a5%e1%88%b3%e1%89%b5%e1%8a%93-7/",
+    "featured_media": null,
+    "modified": "2026-11-04T11:20:26"
+  },
+  "paths": {
+    "dir": "directives/2026/44352-7",
+    "pdf": "directives/2026/44352-7/source.pdf",
+    "metadata": "directives/2026/44352-7/metadata.json",
+    "text": "directives/2026/44352-7/text.txt",
+    "content": "directives/2026/44352-7/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:04.394Z",
+  "content": {
+    "file": "directives/2026/44352-7/content.txt",
+    "chars": 776
+  }
+}

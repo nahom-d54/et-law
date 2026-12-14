@@ -1,0 +1,63 @@
+{
+  "id": 8117,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Privatization Agency Establishment (Amendment) Proclamation",
+    "am": "የኢትዮጵያ ፕራይቬታይዜሽን ኤጀንሲ ማቋቋሚያ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 52/1996 · አዋጅ ቁጥር 52/1989",
+  "date": "1996-12-05",
+  "date_ethiopian": "ኅዳር 26፥ 1989",
+  "ethiopian_year": 1989,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-privatization-agency-establishment-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-privatization-agency-establishment-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-52-1989.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4491,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-52-1989.pdf",
+    "source": "catalog",
+    "file": "law/1996/8117-ethiopian-privatization-agency-establishment-amendment-procl/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 106963,
+    "sha256": "d72d7567e200c19d476c93caedc069f1763c8166b4a8ac0b3e16831d687d3ea2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8117,
+    "path": "/law/ethiopian-privatization-agency-establishment-amendment-proclamation/",
+    "featured_media": 8119,
+    "modified": "2025-05-05T12:28:16"
+  },
+  "paths": {
+    "dir": "law/1996/8117-ethiopian-privatization-agency-establishment-amendment-procl",
+    "pdf": "law/1996/8117-ethiopian-privatization-agency-establishment-amendment-procl/source.pdf",
+    "metadata": "law/1996/8117-ethiopian-privatization-agency-establishment-amendment-procl/metadata.json",
+    "text": "law/1996/8117-ethiopian-privatization-agency-establishment-amendment-procl/text.txt",
+    "content": "law/1996/8117-ethiopian-privatization-agency-establishment-amendment-procl/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:21.582Z",
+  "content": {
+    "file": "law/1996/8117-ethiopian-privatization-agency-establishment-amendment-procl/content.txt",
+    "chars": 211
+  }
+}

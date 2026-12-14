@@ -1,0 +1,68 @@
+{
+  "id": 44396,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No 1155/2026 Implementation Directive for the Recruitment and Selection of Pre-Primary and Primary Education Teacher Candidates",
+    "am": "የቅድመ-አንደኛ እና አንደኛ ደረጃ ትምህርት እጩ መምህራን ምልመላና መረጣ አፈጻጸም መመሪያ ቁጥር 1155/2019"
+  },
+  "document_number": "1155/2026",
+  "date": "2026-11-05",
+  "date_ethiopian": "ጥቅምት 05÷ 2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%89%85%e1%8b%b5%e1%88%98-%e1%8a%a0%e1%8a%95%e1%8b%b0%e1%8a%9b-%e1%8a%a5%e1%8a%93-%e1%8a%a0%e1%8a%95%e1%8b%b0%e1%8a%9b-%e1%8b%b0%e1%88%a8%e1%8c%83-%e1%89%b5%e1%88%9d%e1%88%85%e1%88%ad-2/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%89%85%e1%8b%b5%e1%88%98-%e1%8a%a0%e1%8a%95%e1%8b%b0%e1%8a%9b-%e1%8a%a5%e1%8a%93-%e1%8a%a0%e1%8a%95%e1%8b%b0%e1%8a%9b-%e1%8b%b0%e1%88%a8%e1%8c%83-%e1%89%b5%e1%88%9d%e1%88%85%e1%88%ad-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/1155_Implementation_Directive_for_the_Recruitment_and_Selection.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education",
+      "Education & Academic Regulations",
+      "Education & Training"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4205,
+      4471,
+      4590,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/1155_Implementation_Directive_for_the_Recruitment_and_Selection.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44396-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 256693,
+    "sha256": "f6301a3bcdf66858c92196d98dd157d52264d055dba6dc18bfe70f0250a47681"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44396,
+    "path": "/directives/%e1%8b%a8%e1%89%85%e1%8b%b5%e1%88%98-%e1%8a%a0%e1%8a%95%e1%8b%b0%e1%8a%9b-%e1%8a%a5%e1%8a%93-%e1%8a%a0%e1%8a%95%e1%8b%b0%e1%8a%9b-%e1%8b%b0%e1%88%a8%e1%8c%83-%e1%89%b5%e1%88%9d%e1%88%85%e1%88%ad-2/",
+    "featured_media": null,
+    "modified": "2026-11-05T10:23:19"
+  },
+  "paths": {
+    "dir": "directives/2026/44396-2",
+    "pdf": "directives/2026/44396-2/source.pdf",
+    "metadata": "directives/2026/44396-2/metadata.json",
+    "text": "directives/2026/44396-2/text.txt",
+    "content": "directives/2026/44396-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:05.122Z",
+  "content": {
+    "file": "directives/2026/44396-2/content.txt",
+    "chars": 909
+  }
+}

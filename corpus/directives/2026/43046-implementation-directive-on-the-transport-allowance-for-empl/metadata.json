@@ -1,0 +1,66 @@
+{
+  "id": 43046,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Transport Allowance for Employees Working Outside Regular Working Hours and on Saturdays at the Mesob One-Stop Service Implementation Directive",
+    "am": "በመሶብ የአንድ ማዕከል አገልግሎት አምሽተውና ቅዳሜ ለሚሰሩ ሠራተኞች የትራንስፖርት አበል አፈጻጸም መመሪያ"
+  },
+  "document_number": "Directive No.1145/2026",
+  "date": "2026-07-09",
+  "date_ethiopian": "ሐምሌ 1÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-directive-on-the-transport-allowance-for-employees-working-outside-regular-working-hours-and-on-saturdays-at-the-mesob-one-stop-service/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-directive-on-the-transport-allowance-for-employees-working-outside-regular-working-hours-and-on-saturdays-at-the-mesob-one-stop-service/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/07/1145_%E1%89%A0%E1%88%98%E1%88%B6%E1%89%A5_%E1%8B%A8%E1%8A%A0%E1%8A%95%E1%8B%B5_%E1%88%9B%E1%8B%95%E1%8A%A8%E1%88%8D_%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B5_%E1%8A%A0%E1%88%9D%E1%88%BD%E1%89%B0%E1%8B%8D%E1%8A%93_%E1%89%85%E1%8B%B3%E1%88%9C_%E1%88%88%E1%88%9A%E1%88%B0%E1%88%A9_%E1%88%A0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD_%E1%8B%A8%E1%89%B5%E1%88%AB%E1%8A%95%E1%88%B5%E1%8D%96%E1%88%AD%E1%89%B5_%E1%8A%A0%E1%89%A0%E1%88%8D_%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4455,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/07/1145_%E1%89%A0%E1%88%98%E1%88%B6%E1%89%A5_%E1%8B%A8%E1%8A%A0%E1%8A%95%E1%8B%B5_%E1%88%9B%E1%8B%95%E1%8A%A8%E1%88%8D_%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B5_%E1%8A%A0%E1%88%9D%E1%88%BD%E1%89%B0%E1%8B%8D%E1%8A%93_%E1%89%85%E1%8B%B3%E1%88%9C_%E1%88%88%E1%88%9A%E1%88%B0%E1%88%A9_%E1%88%A0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD_%E1%8B%A8%E1%89%B5%E1%88%AB%E1%8A%95%E1%88%B5%E1%8D%96%E1%88%AD%E1%89%B5_%E1%8A%A0%E1%89%A0%E1%88%8D_%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D.pdf",
+    "source": "catalog",
+    "file": "directives/2026/43046-implementation-directive-on-the-transport-allowance-for-empl/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 191660,
+    "sha256": "c69be5fdfcac821a56b27ef1d3ac2fbf6a14ef319df5dc6dfc2df6e8b9f5427b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 43046,
+    "path": "/directives/implementation-directive-on-the-transport-allowance-for-employees-working-outside-regular-working-hours-and-on-saturdays-at-the-mesob-one-stop-service/",
+    "featured_media": 43048,
+    "modified": "2026-07-09T11:54:46"
+  },
+  "paths": {
+    "dir": "directives/2026/43046-implementation-directive-on-the-transport-allowance-for-empl",
+    "pdf": "directives/2026/43046-implementation-directive-on-the-transport-allowance-for-empl/source.pdf",
+    "metadata": "directives/2026/43046-implementation-directive-on-the-transport-allowance-for-empl/metadata.json",
+    "text": "directives/2026/43046-implementation-directive-on-the-transport-allowance-for-empl/text.txt",
+    "content": "directives/2026/43046-implementation-directive-on-the-transport-allowance-for-empl/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:40:51.471Z",
+  "content": {
+    "file": "directives/2026/43046-implementation-directive-on-the-transport-allowance-for-empl/content.txt",
+    "chars": 326
+  }
+}

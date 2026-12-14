@@ -1,0 +1,57 @@
+{
+  "id": 7974,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Property Mortgaged or Pledged with Banks Proclamation",
+    "am": "በባንክ በመያዣ ስለተያዘ ንብረት የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 97/1998 · አዋጅ ቁጥር 97/1990",
+  "date": "1998-02-19",
+  "date_ethiopian": "የካቲት 12፥ 1990",
+  "ethiopian_year": 1990,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/property-mortgaged-or-pledged-with-banks-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/property-mortgaged-or-pledged-with-banks-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Banking Regulations",
+      "Property & Ownership"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      16891,
+      4449,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7974,
+    "path": "/law/property-mortgaged-or-pledged-with-banks-proclamation/",
+    "featured_media": 7980,
+    "modified": "2025-05-05T13:14:09"
+  },
+  "paths": {
+    "dir": "law/1998/7974-property-mortgaged-or-pledged-with-banks-proclamation",
+    "pdf": "law/1998/7974-property-mortgaged-or-pledged-with-banks-proclamation/source.pdf",
+    "metadata": "law/1998/7974-property-mortgaged-or-pledged-with-banks-proclamation/metadata.json",
+    "text": "law/1998/7974-property-mortgaged-or-pledged-with-banks-proclamation/text.txt",
+    "content": "law/1998/7974-property-mortgaged-or-pledged-with-banks-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:53:15.622Z",
+  "content": {
+    "file": "law/1998/7974-property-mortgaged-or-pledged-with-banks-proclamation/content.txt",
+    "chars": 829
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

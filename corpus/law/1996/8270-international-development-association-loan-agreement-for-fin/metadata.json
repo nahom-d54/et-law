@@ -1,0 +1,63 @@
+{
+  "id": 8270,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Loan Agreement for Financing the National Seed Project Ratification Proclamation",
+    "am": "ለብሔራዊ የዘር ፕሮጀክት ማስፈጸሚያ ከዓለም አቀፍ የልማት ማኅበር ብድር ለማግኘት የተፈረመውን የብድር ስምምነት ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 35/1996 · አዋጅ ቁጥር 35/1988",
+  "date": "1996-05-14",
+  "date_ethiopian": "ግንቦት 6፥ 1988",
+  "ethiopian_year": 1988,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-loan-agreement-for-financing-the-national-seed-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-loan-agreement-for-financing-the-national-seed-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-35-1988.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Finance",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4563,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-35-1988.pdf",
+    "source": "catalog",
+    "file": "law/1996/8270-international-development-association-loan-agreement-for-fin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 387941,
+    "sha256": "eb9fa83ef5a73afe16805b151983097797e4264c648db95f079810eb1ed2ce10"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8270,
+    "path": "/law/international-development-association-loan-agreement-for-financing-the-national-seed-project-ratification-proclamation/",
+    "featured_media": 8284,
+    "modified": "2025-04-24T13:32:15"
+  },
+  "paths": {
+    "dir": "law/1996/8270-international-development-association-loan-agreement-for-fin",
+    "pdf": "law/1996/8270-international-development-association-loan-agreement-for-fin/source.pdf",
+    "metadata": "law/1996/8270-international-development-association-loan-agreement-for-fin/metadata.json",
+    "text": "law/1996/8270-international-development-association-loan-agreement-for-fin/text.txt",
+    "content": "law/1996/8270-international-development-association-loan-agreement-for-fin/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:01.134Z",
+  "content": {
+    "file": "law/1996/8270-international-development-association-loan-agreement-for-fin/content.txt",
+    "chars": 735
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": 8133,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "African Development Fund Loan Agreement for Financing Part of the 1998 Interest Payment Ratification Proclamation",
+    "am": "እ.ኤ.አ.1998 ከፊል የወለድ ክፍያ የሚውል ብድር ለማግኘት ከአፍሪካ ልማት ፈንድ ጋር የተፈረመውን የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 169/1998 · አዋጅ ቁጥር 169/1991",
+  "date": "1999-05-20",
+  "date_ethiopian": "ግንቦት 12፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/african-development-fund-loan-agreement-for-financing-part-of-the-1998-interest-payment-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/african-development-fund-loan-agreement-for-financing-part-of-the-1998-interest-payment-ratification-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8133,
+    "path": "/law/african-development-fund-loan-agreement-for-financing-part-of-the-1998-interest-payment-ratification-proclamation/",
+    "featured_media": 8137,
+    "modified": "2025-04-25T01:44:15"
+  },
+  "paths": {
+    "dir": "law/1999/8133-african-development-fund-loan-agreement-for-financing-part-o",
+    "pdf": "law/1999/8133-african-development-fund-loan-agreement-for-financing-part-o/source.pdf",
+    "metadata": "law/1999/8133-african-development-fund-loan-agreement-for-financing-part-o/metadata.json",
+    "text": "law/1999/8133-african-development-fund-loan-agreement-for-financing-part-o/text.txt",
+    "content": "law/1999/8133-african-development-fund-loan-agreement-for-financing-part-o/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:54:30.606Z",
+  "content": {
+    "file": "law/1999/8133-african-development-fund-loan-agreement-for-financing-part-o/content.txt",
+    "chars": 890
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

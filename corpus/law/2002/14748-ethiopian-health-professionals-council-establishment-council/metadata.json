@@ -1,0 +1,61 @@
+{
+  "id": 14748,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Health Professionals Council Establishment Council of Ministers Regulation",
+    "am": "የኢትዮጵያ ጤና ባለሙያዎች መማክርት ጉባኤ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 76/2003 · ደንብ ቁጥር 76/1994",
+  "date": "2002-01-18",
+  "date_ethiopian": "ጥር 10፥ 1994",
+  "ethiopian_year": 1994,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-health-professionals-council-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-76-2002/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-health-professionals-council-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-76-2002/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-76-1994.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Health & Safety",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4572,
+      4443,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-76-1994.pdf",
+    "source": "catalog",
+    "file": "law/2002/14748-ethiopian-health-professionals-council-establishment-council/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2723693,
+    "sha256": "dadbbefaa72acce25f686f4f904ec390c30939529a4e3224940335ec8f6acd6f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 14748,
+    "path": "/law/ethiopian-health-professionals-council-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-76-2002/",
+    "featured_media": 14752,
+    "modified": "2025-04-16T07:21:53"
+  },
+  "paths": {
+    "dir": "law/2002/14748-ethiopian-health-professionals-council-establishment-council",
+    "pdf": "law/2002/14748-ethiopian-health-professionals-council-establishment-council/source.pdf",
+    "metadata": "law/2002/14748-ethiopian-health-professionals-council-establishment-council/metadata.json",
+    "text": "law/2002/14748-ethiopian-health-professionals-council-establishment-council/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T15:57:42.544Z"
+}

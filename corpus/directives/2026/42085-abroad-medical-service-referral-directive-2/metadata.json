@@ -1,0 +1,60 @@
+{
+  "id": 42085,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Abroad Medical Service Referral Directive",
+    "am": "የውጭ አገር ሕክምና አገልግሎት ቅብብሎሽ መመሪያ"
+  },
+  "document_number": "Directive No. 1128 /2026",
+  "date": "2026-04-07",
+  "date_ethiopian": "መጋቢት  29÷ 2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/abroad-medical-service-referral-directive-2/",
+    "canonical": "https://justice.gov.et/am/directives/abroad-medical-service-referral-directive-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/04/1128_Abroad_Medical_Service_Referral_System_Directive_No_1128_2026.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4219,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/04/1128_Abroad_Medical_Service_Referral_System_Directive_No_1128_2026.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42085-abroad-medical-service-referral-directive-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 288462,
+    "sha256": "b70dd5aa049a57c626a58dd30a824b38399fcbba920b83d2856f36de7761797d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42085,
+    "path": "/directives/abroad-medical-service-referral-directive-2/",
+    "featured_media": 42090,
+    "modified": "2026-04-07T15:31:00"
+  },
+  "paths": {
+    "dir": "directives/2026/42085-abroad-medical-service-referral-directive-2",
+    "pdf": "directives/2026/42085-abroad-medical-service-referral-directive-2/source.pdf",
+    "metadata": "directives/2026/42085-abroad-medical-service-referral-directive-2/metadata.json",
+    "text": "directives/2026/42085-abroad-medical-service-referral-directive-2/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:55.120Z"
+}

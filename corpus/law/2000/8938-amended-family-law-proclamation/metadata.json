@@ -1,0 +1,57 @@
+{
+  "id": 8938,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Amended Family Law Proclamation",
+    "am": "የተሻሻለው የቤተሰብ ሕግ አዋጅ"
+  },
+  "document_number": "Proclamation No. 213/2000 · አዋጅ ቁጥር 213/1992",
+  "date": "2000-07-04",
+  "date_ethiopian": "ሰኔ 27፥ 1992",
+  "ethiopian_year": 1992,
+  "status": "Ammended",
+  "urls": {
+    "page": "https://justice.gov.et/law/amended-family-law-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/amended-family-law-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2000/07/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-213-1992.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Family Matters (Marriage, Divorce, Inheritance, Adoption)"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4450,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2000/07/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-213-1992.pdf",
+    "source": "catalog",
+    "file": "law/2000/8938-amended-family-law-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2591544,
+    "sha256": "71715cdc986bcd488e8e37968a080b65cc75762349b874a929a13bf7fa39e57c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8938,
+    "path": "/law/amended-family-law-proclamation/",
+    "featured_media": 13916,
+    "modified": "2025-04-25T15:03:05"
+  },
+  "paths": {
+    "dir": "law/2000/8938-amended-family-law-proclamation",
+    "pdf": "law/2000/8938-amended-family-law-proclamation/source.pdf",
+    "metadata": "law/2000/8938-amended-family-law-proclamation/metadata.json",
+    "text": "law/2000/8938-amended-family-law-proclamation/text.txt",
+    "content": "law/2000/8938-amended-family-law-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:56:23.532Z"
+}

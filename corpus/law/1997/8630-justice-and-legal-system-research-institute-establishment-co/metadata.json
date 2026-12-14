@@ -1,0 +1,67 @@
+{
+  "id": 8630,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Justice and Legal System Research Institute Establishment Council of Ministers Regulation",
+    "am": "የፍትሕና የሕግ ሥርዓት ምርምር ኢንስቲትዩትን ለማቋቋም የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 22/1997 · ደንብ ቁጥር 22/1990",
+  "date": "1997-11-25",
+  "date_ethiopian": "ኅዳር 16፥ 1990",
+  "ethiopian_year": 1990,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/justice-and-legal-system-research-institute-establishment-council-of-ministers-council-of-ministers-regulation-no-22-1997/",
+    "canonical": "https://justice.gov.et/am/law/justice-and-legal-system-research-institute-establishment-council-of-ministers-council-of-ministers-regulation-no-22-1997/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-22-1990.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Courts & Judicial System",
+      "Judicial Administration",
+      "Legal & Judicial",
+      "Legal Research & Education"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4465,
+      4785,
+      4784,
+      4787,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-22-1990.pdf",
+    "source": "catalog",
+    "file": "law/1997/8630-justice-and-legal-system-research-institute-establishment-co/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 967242,
+    "sha256": "7d835215276f6777178f5a6802f3b6a74ef85d4c50e322b7dd681b676a082c16"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8630,
+    "path": "/law/justice-and-legal-system-research-institute-establishment-council-of-ministers-council-of-ministers-regulation-no-22-1997/",
+    "featured_media": 8635,
+    "modified": "2025-08-22T12:42:52"
+  },
+  "paths": {
+    "dir": "law/1997/8630-justice-and-legal-system-research-institute-establishment-co",
+    "pdf": "law/1997/8630-justice-and-legal-system-research-institute-establishment-co/source.pdf",
+    "metadata": "law/1997/8630-justice-and-legal-system-research-institute-establishment-co/metadata.json",
+    "text": "law/1997/8630-justice-and-legal-system-research-institute-establishment-co/text.txt",
+    "content": "law/1997/8630-justice-and-legal-system-research-institute-establishment-co/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:53:01.596Z",
+  "content": {
+    "file": "law/1997/8630-justice-and-legal-system-research-institute-establishment-co/content.txt",
+    "chars": 210
+  }
+}

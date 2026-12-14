@@ -1,0 +1,60 @@
+{
+  "id": 42666,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Short Explanatory Note on the Amendment of Directive Issued on Multi-modal Transport Operators Commercial Licensing and Competency Certification",
+    "am": "የመልቲሞዳል ትራንስፖርት አከናዋኝ የንግድ ሥራ ፈቃድ ለመስጠት እና ብቃትን ለማረጋገጥ የተዘጋጀ መመሪያ ቁጥር 802/2013 ማሻሻል አጭር ማብራሪያ"
+  },
+  "document_number": "Directive No. 1140/2021",
+  "date": "2026-05-29",
+  "date_ethiopian": "ግንቦት 18፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/short-explanatory-note-on-the-amendment-of-directive-issued-on-multi-modal-transport-operators-commercial-licensing-and-competency-certification/",
+    "canonical": "https://justice.gov.et/am/directives/short-explanatory-note-on-the-amendment-of-directive-issued-on-multi-modal-transport-operators-commercial-licensing-and-competency-certification/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/05/1140_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%88%98%E1%88%8D%E1%89%B2%E1%88%9E%E1%8B%B3%E1%88%8D_%E1%89%B5%E1%88%AB%E1%8A%95%E1%88%B5%E1%8D%96%E1%88%AD%E1%89%B5_%E1%8A%A0%E1%8A%A8%E1%8A%93%E1%8B%8B%E1%8A%9D_%E1%8B%A8%E1%8A%95%E1%8C%8D%E1%8B%B5_%E1%88%A5%E1%88%AB_%E1%8D%88%E1%89%83%E1%8B%B5_%E1%88%88%E1%88%98%E1%88%B5%E1%8C%A0%E1%89%B5_%E1%8A%A5%E1%8A%93_%E1%89%A5%E1%89%83%E1%89%B5%E1%8A%95_%E1%88%88%E1%88%9B%E1%88%A8%E1%8C%8B%E1%8C%88%E1%8C%A5.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/05/1140_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%88%98%E1%88%8D%E1%89%B2%E1%88%9E%E1%8B%B3%E1%88%8D_%E1%89%B5%E1%88%AB%E1%8A%95%E1%88%B5%E1%8D%96%E1%88%AD%E1%89%B5_%E1%8A%A0%E1%8A%A8%E1%8A%93%E1%8B%8B%E1%8A%9D_%E1%8B%A8%E1%8A%95%E1%8C%8D%E1%8B%B5_%E1%88%A5%E1%88%AB_%E1%8D%88%E1%89%83%E1%8B%B5_%E1%88%88%E1%88%98%E1%88%B5%E1%8C%A0%E1%89%B5_%E1%8A%A5%E1%8A%93_%E1%89%A5%E1%89%83%E1%89%B5%E1%8A%95_%E1%88%88%E1%88%9B%E1%88%A8%E1%8C%8B%E1%8C%88%E1%8C%A5.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42666-short-explanatory-note-on-the-amendment-of-directive-issued/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 192915,
+    "sha256": "ce87679477550e809f5193c68ac940a1dd27a05d0eed598a157ab7a043a566aa"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42666,
+    "path": "/directives/short-explanatory-note-on-the-amendment-of-directive-issued-on-multi-modal-transport-operators-commercial-licensing-and-competency-certification/",
+    "featured_media": 42670,
+    "modified": "2026-05-29T10:23:38"
+  },
+  "paths": {
+    "dir": "directives/2026/42666-short-explanatory-note-on-the-amendment-of-directive-issued",
+    "pdf": "directives/2026/42666-short-explanatory-note-on-the-amendment-of-directive-issued/source.pdf",
+    "metadata": "directives/2026/42666-short-explanatory-note-on-the-amendment-of-directive-issued/metadata.json",
+    "text": "directives/2026/42666-short-explanatory-note-on-the-amendment-of-directive-issued/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:42.036Z"
+}

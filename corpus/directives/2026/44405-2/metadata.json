@@ -1,0 +1,68 @@
+{
+  "id": 44405,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No 1156/2026 Evening Education Program Implementation",
+    "am": "የማታ ትምህርት ፕሮግራም ማስፈጸሚያ መመሪያ ቁጥር 1156/2019"
+  },
+  "document_number": "1156/2026",
+  "date": "2026-11-05",
+  "date_ethiopian": "ጥቅምት 05÷ 2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%88%9b%e1%89%b3-%e1%89%b5%e1%88%9d%e1%88%85%e1%88%ad%e1%89%b5-%e1%8d%95%e1%88%ae%e1%8c%8d%e1%88%ab%e1%88%9d-%e1%88%9b%e1%88%b5%e1%8d%88%e1%8c%b8%e1%88%9a%e1%8b%ab-%e1%88%98%e1%88%98-2/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%88%9b%e1%89%b3-%e1%89%b5%e1%88%9d%e1%88%85%e1%88%ad%e1%89%b5-%e1%8d%95%e1%88%ae%e1%8c%8d%e1%88%ab%e1%88%9d-%e1%88%9b%e1%88%b5%e1%8d%88%e1%8c%b8%e1%88%9a%e1%8b%ab-%e1%88%98%e1%88%98-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/1156_Evening_Education_Program_Implementation_Directive_No_1156.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education",
+      "Education & Academic Regulations",
+      "Education & Training"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4205,
+      4471,
+      4590,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/1156_Evening_Education_Program_Implementation_Directive_No_1156.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44405-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 373553,
+    "sha256": "0b7c3c02f2230ad0d7ea75a0bc54056c307930c65ec9d02a864919d20f1f37c1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44405,
+    "path": "/directives/%e1%8b%a8%e1%88%9b%e1%89%b3-%e1%89%b5%e1%88%9d%e1%88%85%e1%88%ad%e1%89%b5-%e1%8d%95%e1%88%ae%e1%8c%8d%e1%88%ab%e1%88%9d-%e1%88%9b%e1%88%b5%e1%8d%88%e1%8c%b8%e1%88%9a%e1%8b%ab-%e1%88%98%e1%88%98-2/",
+    "featured_media": null,
+    "modified": "2026-11-05T11:07:56"
+  },
+  "paths": {
+    "dir": "directives/2026/44405-2",
+    "pdf": "directives/2026/44405-2/source.pdf",
+    "metadata": "directives/2026/44405-2/metadata.json",
+    "text": "directives/2026/44405-2/text.txt",
+    "content": "directives/2026/44405-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:05.265Z",
+  "content": {
+    "file": "directives/2026/44405-2/content.txt",
+    "chars": 674
+  }
+}

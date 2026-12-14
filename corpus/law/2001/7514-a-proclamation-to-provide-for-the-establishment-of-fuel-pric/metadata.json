@@ -1,0 +1,63 @@
+{
+  "id": 7514,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Fuel Price Stabilization Fund Establishment Proclamation",
+    "am": "የነዳጅ ዋጋ ማረጋጊያ ፈንድ ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 247/2001 · አዋጅ ቁጥር 247/1993",
+  "date": "2001-07-03",
+  "date_ethiopian": "ሰኔ 26፥ 1993",
+  "ethiopian_year": 1993,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-provide-for-the-establishment-of-fuel-price-stabilization-fund/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-provide-for-the-establishment-of-fuel-price-stabilization-fund/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-247-1993.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy & Utilities",
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4517,
+      4582,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-247-1993.pdf",
+    "source": "catalog",
+    "file": "law/2001/7514-a-proclamation-to-provide-for-the-establishment-of-fuel-pric/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 141206,
+    "sha256": "9e81bf8b91b0b8a9df70ba15d0bf2b3b926a957c4af84f6260a0e8b86fb0c370"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7514,
+    "path": "/law/a-proclamation-to-provide-for-the-establishment-of-fuel-price-stabilization-fund/",
+    "featured_media": 7516,
+    "modified": "2025-04-27T06:40:24"
+  },
+  "paths": {
+    "dir": "law/2001/7514-a-proclamation-to-provide-for-the-establishment-of-fuel-pric",
+    "pdf": "law/2001/7514-a-proclamation-to-provide-for-the-establishment-of-fuel-pric/source.pdf",
+    "metadata": "law/2001/7514-a-proclamation-to-provide-for-the-establishment-of-fuel-pric/metadata.json",
+    "text": "law/2001/7514-a-proclamation-to-provide-for-the-establishment-of-fuel-pric/text.txt",
+    "content": "law/2001/7514-a-proclamation-to-provide-for-the-establishment-of-fuel-pric/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:31.878Z",
+  "content": {
+    "file": "law/2001/7514-a-proclamation-to-provide-for-the-establishment-of-fuel-pric/content.txt",
+    "chars": 391
+  }
+}

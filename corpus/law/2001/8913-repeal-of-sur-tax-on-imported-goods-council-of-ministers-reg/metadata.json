@@ -1,0 +1,75 @@
+{
+  "id": 8913,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Repeal of Sur-Tax on Imported Goods Council of Ministers Regulations",
+    "am": "ወደ አገር በሚገቡ ዕቃዎች ላይ የተጣለዉን ታክስ ለመሠረዝ የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 69/2001 · ደንብ ቁጥር 69/1993",
+  "date": "2001-01-30",
+  "date_ethiopian": "ጥር 22፥ 1993",
+  "ethiopian_year": 1993,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/repeal-of-sur-tax-on-imported-goods-council-of-ministers-regulations-regulation-no-69-2001/",
+    "canonical": "https://justice.gov.et/am/law/repeal-of-sur-tax-on-imported-goods-council-of-ministers-regulations-regulation-no-69-2001/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-69-1993.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Customs & Import Regulations",
+      "International & Regional",
+      "International Trade Regulations",
+      "Public Finance",
+      "Taxation & Revenue",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4439,
+      4598,
+      4459,
+      4461,
+      4582,
+      4490,
+      4561,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-69-1993.pdf",
+    "source": "catalog",
+    "file": "law/2001/8913-repeal-of-sur-tax-on-imported-goods-council-of-ministers-reg/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 69466,
+    "sha256": "2b11127f2bcd808e5bb4d4292a7d74ee6ab6c5da6e8c0d0a58017223e9ec736a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8913,
+    "path": "/law/repeal-of-sur-tax-on-imported-goods-council-of-ministers-regulations-regulation-no-69-2001/",
+    "featured_media": 8914,
+    "modified": "2025-04-12T05:33:57"
+  },
+  "paths": {
+    "dir": "law/2001/8913-repeal-of-sur-tax-on-imported-goods-council-of-ministers-reg",
+    "pdf": "law/2001/8913-repeal-of-sur-tax-on-imported-goods-council-of-ministers-reg/source.pdf",
+    "metadata": "law/2001/8913-repeal-of-sur-tax-on-imported-goods-council-of-ministers-reg/metadata.json",
+    "text": "law/2001/8913-repeal-of-sur-tax-on-imported-goods-council-of-ministers-reg/text.txt",
+    "content": "law/2001/8913-repeal-of-sur-tax-on-imported-goods-council-of-ministers-reg/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:00.371Z",
+  "content": {
+    "file": "law/2001/8913-repeal-of-sur-tax-on-imported-goods-council-of-ministers-reg/content.txt",
+    "chars": 357
+  }
+}

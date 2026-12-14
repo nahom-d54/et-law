@@ -1,0 +1,61 @@
+{
+  "id": 8126,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Investment (Amendment)  Proclamation",
+    "am": "የኢንቨስትመንት (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 168/1998 · አዋጅ ቁጥር 168/1991",
+  "date": "1999-04-22",
+  "date_ethiopian": "ሚያዚያ 14፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/investment-amendment-proclamation-3/",
+    "canonical": "https://justice.gov.et/am/law/investment-amendment-proclamation-3/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-168-1991.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Investment & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4506,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-168-1991.pdf",
+    "source": "catalog",
+    "file": "law/1999/8126-investment-amendment-proclamation-3/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 119897,
+    "sha256": "faa24194c12ea1022d97cc79b949128a4704fb6148db32571147f04fb5218785"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8126,
+    "path": "/law/investment-amendment-proclamation-3/",
+    "featured_media": 8128,
+    "modified": "2025-04-25T01:42:38"
+  },
+  "paths": {
+    "dir": "law/1999/8126-investment-amendment-proclamation-3",
+    "pdf": "law/1999/8126-investment-amendment-proclamation-3/source.pdf",
+    "metadata": "law/1999/8126-investment-amendment-proclamation-3/metadata.json",
+    "text": "law/1999/8126-investment-amendment-proclamation-3/text.txt",
+    "content": "law/1999/8126-investment-amendment-proclamation-3/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:54:29.965Z",
+  "content": {
+    "file": "law/1999/8126-investment-amendment-proclamation-3/content.txt",
+    "chars": 224
+  }
+}

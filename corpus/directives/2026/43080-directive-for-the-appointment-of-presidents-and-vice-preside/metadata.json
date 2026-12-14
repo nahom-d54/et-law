@@ -1,0 +1,64 @@
+{
+  "id": 43080,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for the Appointment of Presidents and Vice Presidents of Public Higher Education Institutions: Directive",
+    "am": "የመንግስት ከፍተኛ ትምህርት ተቋማት ፕሬዝዳንት እና ምክትል ፕሬዝዳንት አሰያየም መመሪያ"
+  },
+  "document_number": "Directive No.  1146/2026",
+  "date": "2026-07-16",
+  "date_ethiopian": "ሐምሌ 6፥ 2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-the-appointment-of-presidents-and-vice-presidents-of-public-higher-education-institutions-directive/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-the-appointment-of-presidents-and-vice-presidents-of-public-higher-education-institutions-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/07/1146_Directive_for_the_Appointment_of_Presidents_and_Vice_Presidents.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4205,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/07/1146_Directive_for_the_Appointment_of_Presidents_and_Vice_Presidents.pdf",
+    "source": "catalog",
+    "file": "directives/2026/43080-directive-for-the-appointment-of-presidents-and-vice-preside/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 255602,
+    "sha256": "fa794162ccace2b2d51a7a5be6f406f814aa21d96de5e516ca557b3a838845ea"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 43080,
+    "path": "/directives/directive-for-the-appointment-of-presidents-and-vice-presidents-of-public-higher-education-institutions-directive/",
+    "featured_media": 43085,
+    "modified": "2026-07-16T16:16:29"
+  },
+  "paths": {
+    "dir": "directives/2026/43080-directive-for-the-appointment-of-presidents-and-vice-preside",
+    "pdf": "directives/2026/43080-directive-for-the-appointment-of-presidents-and-vice-preside/source.pdf",
+    "metadata": "directives/2026/43080-directive-for-the-appointment-of-presidents-and-vice-preside/metadata.json",
+    "text": "directives/2026/43080-directive-for-the-appointment-of-presidents-and-vice-preside/text.txt",
+    "content": "directives/2026/43080-directive-for-the-appointment-of-presidents-and-vice-preside/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:40:53.359Z",
+  "content": {
+    "file": "directives/2026/43080-directive-for-the-appointment-of-presidents-and-vice-preside/content.txt",
+    "chars": 553
+  }
+}

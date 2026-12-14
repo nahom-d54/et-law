@@ -1,0 +1,61 @@
+{
+  "id": 7954,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "African Development Fund Loan Agreement for  financing the Education III Project Ratification  Proclamation",
+    "am": "ለሶስተኛው የትምህርት ፕሮጀክት ማስፈፀሚያ ከአፍሪካ ልማት ፈንድ ብድር ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 155/1998 · አዋጅ ቁጥር 155/1991",
+  "date": "1999-02-09",
+  "date_ethiopian": "የካቲት 02፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/african-development-fund-loan-agreement-for-financing-the-education-iii-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/african-development-fund-loan-agreement-for-financing-the-education-iii-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-155-1991.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Investment"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4516,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-155-1991.pdf",
+    "source": "catalog",
+    "file": "law/1999/7954-african-development-fund-loan-agreement-for-financing-the-ed/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 121657,
+    "sha256": "a2ffa559d84987ad3a90f5135855972575b8e39969f64ca06a72e00d84fbb07d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7954,
+    "path": "/law/african-development-fund-loan-agreement-for-financing-the-education-iii-project-ratification-proclamation/",
+    "featured_media": 7956,
+    "modified": "2025-03-27T05:33:28"
+  },
+  "paths": {
+    "dir": "law/1999/7954-african-development-fund-loan-agreement-for-financing-the-ed",
+    "pdf": "law/1999/7954-african-development-fund-loan-agreement-for-financing-the-ed/source.pdf",
+    "metadata": "law/1999/7954-african-development-fund-loan-agreement-for-financing-the-ed/metadata.json",
+    "text": "law/1999/7954-african-development-fund-loan-agreement-for-financing-the-ed/text.txt",
+    "content": "law/1999/7954-african-development-fund-loan-agreement-for-financing-the-ed/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:54:20.544Z",
+  "content": {
+    "file": "law/1999/7954-african-development-fund-loan-agreement-for-financing-the-ed/content.txt",
+    "chars": 788
+  }
+}

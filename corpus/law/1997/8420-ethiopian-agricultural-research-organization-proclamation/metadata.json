@@ -1,0 +1,63 @@
+{
+  "id": 8420,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Agricultural Research Organization Proclamation",
+    "am": "የኢትዮጵያ የግብርና ምርምር ድርጅት ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 79/1997 · አዋጅ ቁጥር 79/1989",
+  "date": "1997-06-05",
+  "date_ethiopian": "ግንቦት 28፥ 1989",
+  "ethiopian_year": 1989,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-agricultural-research-organization-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-agricultural-research-organization-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/1997/06/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-79-1989.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4557,
+      26425,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/1997/06/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-79-1989.pdf",
+    "source": "catalog",
+    "file": "law/1997/8420-ethiopian-agricultural-research-organization-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 867104,
+    "sha256": "bac2a5956effaf9f886f37d4eccb62d1a064c78d7517f575fb2ed5fdf2fbd891"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8420,
+    "path": "/law/ethiopian-agricultural-research-organization-proclamation/",
+    "featured_media": 8422,
+    "modified": "2025-05-05T12:55:23"
+  },
+  "paths": {
+    "dir": "law/1997/8420-ethiopian-agricultural-research-organization-proclamation",
+    "pdf": "law/1997/8420-ethiopian-agricultural-research-organization-proclamation/source.pdf",
+    "metadata": "law/1997/8420-ethiopian-agricultural-research-organization-proclamation/metadata.json",
+    "text": "law/1997/8420-ethiopian-agricultural-research-organization-proclamation/text.txt",
+    "content": "law/1997/8420-ethiopian-agricultural-research-organization-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:45.006Z",
+  "content": {
+    "file": "law/1997/8420-ethiopian-agricultural-research-organization-proclamation/content.txt",
+    "chars": 1028
+  }
+}

@@ -1,0 +1,70 @@
+{
+  "id": 44452,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No 1161/2026 Adult Basic Education Program Implementation",
+    "am": "የጎልማሶች መሠረታዊ ትምህርት ፕሮግራም ማስፈጸሚያ መመሪያ ቁጥር 1161/2019"
+  },
+  "document_number": "1161/2026",
+  "date": "2026-11-05",
+  "date_ethiopian": "ጥቅምት 05÷ 2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8c%8e%e1%88%8d%e1%88%9b%e1%88%b6%e1%89%bd-%e1%88%98%e1%88%a0%e1%88%a8%e1%89%b3%e1%8b%8a-%e1%89%b5%e1%88%9d%e1%88%85%e1%88%ad%e1%89%b5-%e1%8d%95%e1%88%ae%e1%8c%8d%e1%88%ab%e1%88%9d-2/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8c%8e%e1%88%8d%e1%88%9b%e1%88%b6%e1%89%bd-%e1%88%98%e1%88%a0%e1%88%a8%e1%89%b3%e1%8b%8a-%e1%89%b5%e1%88%9d%e1%88%85%e1%88%ad%e1%89%b5-%e1%8d%95%e1%88%ae%e1%8c%8d%e1%88%ab%e1%88%9d-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/1161_Adult_Basic_Education_Program_Implementation_Directive_No_1161.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education",
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Social & Welfare"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4205,
+      4471,
+      4590,
+      4576,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/1161_Adult_Basic_Education_Program_Implementation_Directive_No_1161.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44452-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 297260,
+    "sha256": "bc4a76e4bead4984ce2272a2cc6ebdea74c38539ba49405ce79b9a8e0409e92d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44452,
+    "path": "/directives/%e1%8b%a8%e1%8c%8e%e1%88%8d%e1%88%9b%e1%88%b6%e1%89%bd-%e1%88%98%e1%88%a0%e1%88%a8%e1%89%b3%e1%8b%8a-%e1%89%b5%e1%88%9d%e1%88%85%e1%88%ad%e1%89%b5-%e1%8d%95%e1%88%ae%e1%8c%8d%e1%88%ab%e1%88%9d-2/",
+    "featured_media": null,
+    "modified": "2026-11-05T11:37:47"
+  },
+  "paths": {
+    "dir": "directives/2026/44452-2",
+    "pdf": "directives/2026/44452-2/source.pdf",
+    "metadata": "directives/2026/44452-2/metadata.json",
+    "text": "directives/2026/44452-2/text.txt",
+    "content": "directives/2026/44452-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:05.953Z",
+  "content": {
+    "file": "directives/2026/44452-2/content.txt",
+    "chars": 987
+  }
+}

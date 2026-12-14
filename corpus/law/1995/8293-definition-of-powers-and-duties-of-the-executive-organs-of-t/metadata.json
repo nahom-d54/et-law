@@ -1,0 +1,55 @@
+{
+  "id": 8293,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Definition of Powers and Duties of the Executive  Organs of the Federal Democratic Republic of  Ethiopia Proclamation",
+    "am": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ አስፈጻሚ አካላትን ስልጣንና ተግባር ለመወሰን የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 4/1995 · አዋጅ ቁጥር 4/1987",
+  "date": "1995-08-23",
+  "date_ethiopian": "ነሐሴ 17፥ 1987",
+  "ethiopian_year": 1987,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-proclamation-3/",
+    "canonical": "https://justice.gov.et/am/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-proclamation-3/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Administrative Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8293,
+    "path": "/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-proclamation-3/",
+    "featured_media": 8294,
+    "modified": "2025-04-23T20:55:08"
+  },
+  "paths": {
+    "dir": "law/1995/8293-definition-of-powers-and-duties-of-the-executive-organs-of-t",
+    "pdf": "law/1995/8293-definition-of-powers-and-duties-of-the-executive-organs-of-t/source.pdf",
+    "metadata": "law/1995/8293-definition-of-powers-and-duties-of-the-executive-organs-of-t/metadata.json",
+    "text": "law/1995/8293-definition-of-powers-and-duties-of-the-executive-organs-of-t/text.txt",
+    "content": "law/1995/8293-definition-of-powers-and-duties-of-the-executive-organs-of-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:51:37.093Z",
+  "content": {
+    "file": "law/1995/8293-definition-of-powers-and-duties-of-the-executive-organs-of-t/content.txt",
+    "chars": 288
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

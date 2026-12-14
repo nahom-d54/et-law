@@ -1,0 +1,63 @@
+{
+  "id": 8321,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Licensing and Supervision of Micro Financing Institutions Proclamation",
+    "am": "የአነስተኛ ብድር አቅራቢ የገንዘብ ድርጅቶች ፈቃድ አሰጣጥና ቁጥጥር አዋጅ"
+  },
+  "document_number": "Proclamation No. 40/1996 · አዋጅ ቁጥር 40/1988",
+  "date": "1996-07-05",
+  "date_ethiopian": "ሰኔ 28፥ 1988",
+  "ethiopian_year": 1988,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/licensing-and-supervision-of-micro-financing-institutions-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/licensing-and-supervision-of-micro-financing-institutions-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-40-1988.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Banking Regulations",
+      "Licensing & Permits"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      16891,
+      37616,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-40-1988.pdf",
+    "source": "catalog",
+    "file": "law/1996/8321-licensing-and-supervision-of-micro-financing-institutions-pr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2051524,
+    "sha256": "db10c3f4651e33500841f0a61f4c1d7eff3f278ab59c0f36779defc22182fd94"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8321,
+    "path": "/law/licensing-and-supervision-of-micro-financing-institutions-proclamation/",
+    "featured_media": 8328,
+    "modified": "2025-04-24T14:01:04"
+  },
+  "paths": {
+    "dir": "law/1996/8321-licensing-and-supervision-of-micro-financing-institutions-pr",
+    "pdf": "law/1996/8321-licensing-and-supervision-of-micro-financing-institutions-pr/source.pdf",
+    "metadata": "law/1996/8321-licensing-and-supervision-of-micro-financing-institutions-pr/metadata.json",
+    "text": "law/1996/8321-licensing-and-supervision-of-micro-financing-institutions-pr/text.txt",
+    "content": "law/1996/8321-licensing-and-supervision-of-micro-financing-institutions-pr/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:06.875Z",
+  "content": {
+    "file": "law/1996/8321-licensing-and-supervision-of-micro-financing-institutions-pr/content.txt",
+    "chars": 656
+  }
+}

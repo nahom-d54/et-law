@@ -1,0 +1,60 @@
+{
+  "id": 44342,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No. 196/2026 Disaster Affected Reconstruction and Sustainable Rehabilitation Execution Directive",
+    "am": "የአዲስ አበባ ከተማ አስተዳድር የእሳትና አደጋ ስጋት ስራ አመራር ኮሚሽን የአደጋ ተጎጂዎች መልሶ ግንባታና በዘላቂነት መልሶ ማቋቋም አፈጻጸም መመሪያ ቁጥር 196/2019"
+  },
+  "document_number": null,
+  "date": "2026-11-04",
+  "date_ethiopian": null,
+  "ethiopian_year": null,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b5%e1%88%ad-%e1%8b%a8%e1%8a%a5%e1%88%b3%e1%89%b5%e1%8a%93-5/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b5%e1%88%ad-%e1%8b%a8%e1%8a%a5%e1%88%b3%e1%89%b5%e1%8a%93-5/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Disaster Management & Humanitarian Aid",
+      "Social & Welfare"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4788,
+      4576,
+      4537,
+      4168
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44342,
+    "path": "/directives/%e1%8b%a8%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b5%e1%88%ad-%e1%8b%a8%e1%8a%a5%e1%88%b3%e1%89%b5%e1%8a%93-5/",
+    "featured_media": null,
+    "modified": "2026-11-04T11:06:45"
+  },
+  "paths": {
+    "dir": "directives/2026/44342-5",
+    "pdf": "directives/2026/44342-5/source.pdf",
+    "metadata": "directives/2026/44342-5/metadata.json",
+    "text": "directives/2026/44342-5/text.txt",
+    "content": "directives/2026/44342-5/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:04.230Z",
+  "content": {
+    "file": "directives/2026/44342-5/content.txt",
+    "chars": 776
+  },
+  "attachment_error": "no PDF available"
+}

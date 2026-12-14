@@ -1,0 +1,62 @@
+{
+  "id": 42212,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Value Added Tax Refund Determination Directive",
+    "am": "የተጨማሪ እሴት ታክስ ተመላሽ የሚደረግበትን ሁኔታ ለመወሰን የወጣ መመሪያ"
+  },
+  "document_number": "Directive No.1132/2026",
+  "date": "2026-04-18",
+  "date_ethiopian": "ሚያዝያ 9፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/value-added-tax-refund-determination-directive/",
+    "canonical": "https://justice.gov.et/am/directives/value-added-tax-refund-determination-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/04/1132_%E1%8B%A8%E1%89%B0%E1%8C%A8%E1%88%9B%E1%88%AA_%E1%8A%A5%E1%88%B4%E1%89%B5_%E1%89%B3%E1%8A%AD%E1%88%B5_%E1%89%B0%E1%88%98%E1%88%8B%E1%88%BD_%E1%8B%A8%E1%88%9A%E1%8B%B0%E1%88%A8%E1%8C%8D%E1%89%A0%E1%89%B5_%E1%88%81%E1%8A%94%E1%89%B3%E1%8A%95_%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95_%E1%8B%A8%E1%8B%88%E1%8C%A3_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_1132_2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Revenue",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4239,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/04/1132_%E1%8B%A8%E1%89%B0%E1%8C%A8%E1%88%9B%E1%88%AA_%E1%8A%A5%E1%88%B4%E1%89%B5_%E1%89%B3%E1%8A%AD%E1%88%B5_%E1%89%B0%E1%88%98%E1%88%8B%E1%88%BD_%E1%8B%A8%E1%88%9A%E1%8B%B0%E1%88%A8%E1%8C%8D%E1%89%A0%E1%89%B5_%E1%88%81%E1%8A%94%E1%89%B3%E1%8A%95_%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95_%E1%8B%A8%E1%8B%88%E1%8C%A3_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_1132_2018.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42212-value-added-tax-refund-determination-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 272778,
+    "sha256": "5af04afe26b205947196b6efdda6cae524212dd292cbc8385b22a618196fcc0a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42212,
+    "path": "/directives/value-added-tax-refund-determination-directive/",
+    "featured_media": 42214,
+    "modified": "2026-04-18T12:14:54"
+  },
+  "paths": {
+    "dir": "directives/2026/42212-value-added-tax-refund-determination-directive",
+    "pdf": "directives/2026/42212-value-added-tax-refund-determination-directive/source.pdf",
+    "metadata": "directives/2026/42212-value-added-tax-refund-determination-directive/metadata.json",
+    "text": "directives/2026/42212-value-added-tax-refund-determination-directive/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:00.732Z"
+}

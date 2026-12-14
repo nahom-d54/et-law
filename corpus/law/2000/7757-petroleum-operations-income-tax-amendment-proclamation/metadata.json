@@ -1,0 +1,63 @@
+{
+  "id": 7757,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Petroleum Operations Income Tax (Amendment) Proclamation",
+    "am": "የነዳጅ ሥራዎች ገቢ ግብር (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 226/2000 · አዋጅ ቁጥር 226/1993",
+  "date": "2000-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 1993",
+  "ethiopian_year": 1993,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/petroleum-operations-income-tax-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/petroleum-operations-income-tax-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-226-1993.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy & Utilities",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4517,
+      4490,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-226-1993.pdf",
+    "source": "catalog",
+    "file": "law/2000/7757-petroleum-operations-income-tax-amendment-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 83329,
+    "sha256": "bf8aa14847d3087e09a76b3a5eec1fbd8014ecef10838a87712d11f5e0f4f60a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7757,
+    "path": "/law/petroleum-operations-income-tax-amendment-proclamation/",
+    "featured_media": 7759,
+    "modified": "2025-04-25T16:12:52"
+  },
+  "paths": {
+    "dir": "law/2000/7757-petroleum-operations-income-tax-amendment-proclamation",
+    "pdf": "law/2000/7757-petroleum-operations-income-tax-amendment-proclamation/source.pdf",
+    "metadata": "law/2000/7757-petroleum-operations-income-tax-amendment-proclamation/metadata.json",
+    "text": "law/2000/7757-petroleum-operations-income-tax-amendment-proclamation/text.txt",
+    "content": "law/2000/7757-petroleum-operations-income-tax-amendment-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:56:53.063Z",
+  "content": {
+    "file": "law/2000/7757-petroleum-operations-income-tax-amendment-proclamation/content.txt",
+    "chars": 257
+  }
+}

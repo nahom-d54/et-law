@@ -1,0 +1,67 @@
+{
+  "id": 8661,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Dissolution of the Tea Development and Marketing Enterprise Council of Ministers Regulation",
+    "am": "የሻይ ልማትና ገበያ ድርጅትን ለማፍረስ የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 31/1998 · ደንብ ቁጥር 31/1990",
+  "date": "1998-02-20",
+  "date_ethiopian": "የካቲት 13፥ 1990",
+  "ethiopian_year": 1990,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/dissolution-of-the-tea-development-and-marketing-enterprise-council-of-ministers-regulation-council-of-ministers-of-regulation-no-31-1998/",
+    "canonical": "https://justice.gov.et/am/law/dissolution-of-the-tea-development-and-marketing-enterprise-council-of-ministers-regulation-council-of-ministers-of-regulation-no-31-1998/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-31-1990.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Commercial & Business",
+      "Corporate & Business Registration",
+      "Industry & Manufacturing"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4557,
+      4453,
+      4493,
+      4773,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-31-1990.pdf",
+    "source": "catalog",
+    "file": "law/1998/8661-dissolution-of-the-tea-development-and-marketing-enterprise/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 344547,
+    "sha256": "ecfddc200fe1e8cafb97eebeb0fe2536054629ad12abe9c35c07e7d385eb5440"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8661,
+    "path": "/law/dissolution-of-the-tea-development-and-marketing-enterprise-council-of-ministers-regulation-council-of-ministers-of-regulation-no-31-1998/",
+    "featured_media": 8678,
+    "modified": "2025-04-16T07:03:20"
+  },
+  "paths": {
+    "dir": "law/1998/8661-dissolution-of-the-tea-development-and-marketing-enterprise",
+    "pdf": "law/1998/8661-dissolution-of-the-tea-development-and-marketing-enterprise/source.pdf",
+    "metadata": "law/1998/8661-dissolution-of-the-tea-development-and-marketing-enterprise/metadata.json",
+    "text": "law/1998/8661-dissolution-of-the-tea-development-and-marketing-enterprise/text.txt",
+    "content": "law/1998/8661-dissolution-of-the-tea-development-and-marketing-enterprise/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:53:22.159Z",
+  "content": {
+    "file": "law/1998/8661-dissolution-of-the-tea-development-and-marketing-enterprise/content.txt",
+    "chars": 287
+  }
+}

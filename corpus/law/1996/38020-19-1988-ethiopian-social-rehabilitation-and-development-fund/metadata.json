@@ -1,0 +1,67 @@
+{
+  "id": 38020,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Social Rehabilitation and Development Fund Establishment Proclamation No. 19/1996",
+    "am": "የኢትዮጵያ መኅበራዊ ተሃድሶ እና ልማት ፈንድ ማቋቋሚያ አዋጅ ቁጥር 19/1988"
+  },
+  "document_number": "Proclamation no 19/1996 · አዋጅ ቁጥር 19/1988",
+  "date": "1996-02-13",
+  "date_ethiopian": "የካቲት 5፥1988",
+  "ethiopian_year": 1988,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/19-1988-ethiopian-social-rehabilitation-and-development-fund-establishment-proclamation-no-19-1996/",
+    "canonical": "https://justice.gov.et/am/law/19-1988-ethiopian-social-rehabilitation-and-development-fund-establishment-proclamation-no-19-1996/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/1996/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-19-1988.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Social & Welfare",
+      "Social Development Programs",
+      "Social Inclusion & Equity",
+      "Social Services"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4576,
+      4584,
+      27386,
+      5400,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/1996/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-19-1988.pdf",
+    "source": "catalog",
+    "file": "law/1996/38020-19-1988-ethiopian-social-rehabilitation-and-development-fund/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1805499,
+    "sha256": "c048b952150156493d504d1ebec1a2cbf209a49983c600a961ed4883144c4717"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 38020,
+    "path": "/law/19-1988-ethiopian-social-rehabilitation-and-development-fund-establishment-proclamation-no-19-1996/",
+    "featured_media": 38022,
+    "modified": "2025-08-28T19:16:59"
+  },
+  "paths": {
+    "dir": "law/1996/38020-19-1988-ethiopian-social-rehabilitation-and-development-fund",
+    "pdf": "law/1996/38020-19-1988-ethiopian-social-rehabilitation-and-development-fund/source.pdf",
+    "metadata": "law/1996/38020-19-1988-ethiopian-social-rehabilitation-and-development-fund/metadata.json",
+    "text": "law/1996/38020-19-1988-ethiopian-social-rehabilitation-and-development-fund/text.txt",
+    "content": "law/1996/38020-19-1988-ethiopian-social-rehabilitation-and-development-fund/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:51:51.229Z",
+  "content": {
+    "file": "law/1996/38020-19-1988-ethiopian-social-rehabilitation-and-development-fund/content.txt",
+    "chars": 715
+  }
+}

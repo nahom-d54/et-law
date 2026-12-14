@@ -1,0 +1,67 @@
+{
+  "id": 8671,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Jimma University Establishment Council of Ministers Regulation",
+    "am": "የጅማ ዩኒቨርሲቲ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 63/1999 · ደንብ ቁጥር 63/1992",
+  "date": "1999-12-22",
+  "date_ethiopian": "ታኅሣሥ 12፥ 1992",
+  "ethiopian_year": 1992,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/jimma-university-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-67-2000/",
+    "canonical": "https://justice.gov.et/am/law/jimma-university-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-67-2000/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-63-1992.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Social & Welfare",
+      "University Registration & Administration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4590,
+      4576,
+      4775,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-63-1992.pdf",
+    "source": "catalog",
+    "file": "law/1999/8671-jimma-university-establishment-council-of-ministers-regulati/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 465089,
+    "sha256": "84dfd8a1c79ec10c9a9b583111a3a809a451c3327e25e0e88439d4a3f2a1d534"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8671,
+    "path": "/law/jimma-university-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-67-2000/",
+    "featured_media": 8673,
+    "modified": "2025-04-17T09:46:50"
+  },
+  "paths": {
+    "dir": "law/1999/8671-jimma-university-establishment-council-of-ministers-regulati",
+    "pdf": "law/1999/8671-jimma-university-establishment-council-of-ministers-regulati/source.pdf",
+    "metadata": "law/1999/8671-jimma-university-establishment-council-of-ministers-regulati/metadata.json",
+    "text": "law/1999/8671-jimma-university-establishment-council-of-ministers-regulati/text.txt",
+    "content": "law/1999/8671-jimma-university-establishment-council-of-ministers-regulati/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:55:00.503Z",
+  "content": {
+    "file": "law/1999/8671-jimma-university-establishment-council-of-ministers-regulati/content.txt",
+    "chars": 214
+  }
+}

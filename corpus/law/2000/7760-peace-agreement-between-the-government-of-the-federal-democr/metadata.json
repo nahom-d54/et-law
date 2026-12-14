@@ -1,0 +1,61 @@
+{
+  "id": 7760,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Peace Agreement between the Government of the Federal Democratic Republic of Ethiopia and the Government of the State of Eritrea Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክና በኤርትራ መንግስታት መካከል የተደረገው የሰላም ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 225/2000 · አዋጅ ቁጥር 225/1993",
+  "date": "2000-12-08",
+  "date_ethiopian": "ኅዳር 29፥ 1993",
+  "ethiopian_year": 1993,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/peace-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-state-of-eritrea-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/peace-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-state-of-eritrea-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-225-1993.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-225-1993.pdf",
+    "source": "catalog",
+    "file": "law/2000/7760-peace-agreement-between-the-government-of-the-federal-democr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 108437,
+    "sha256": "7f62f7f98ec618d053395d90fc20651b0c3d908be179e01bab3ec61da5e9bc59"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7760,
+    "path": "/law/peace-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-state-of-eritrea-ratification-proclamation/",
+    "featured_media": 7765,
+    "modified": "2025-04-25T16:11:06"
+  },
+  "paths": {
+    "dir": "law/2000/7760-peace-agreement-between-the-government-of-the-federal-democr",
+    "pdf": "law/2000/7760-peace-agreement-between-the-government-of-the-federal-democr/source.pdf",
+    "metadata": "law/2000/7760-peace-agreement-between-the-government-of-the-federal-democr/metadata.json",
+    "text": "law/2000/7760-peace-agreement-between-the-government-of-the-federal-democr/text.txt",
+    "content": "law/2000/7760-peace-agreement-between-the-government-of-the-federal-democr/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:56:50.726Z",
+  "content": {
+    "file": "law/2000/7760-peace-agreement-between-the-government-of-the-federal-democr/content.txt",
+    "chars": 759
+  }
+}

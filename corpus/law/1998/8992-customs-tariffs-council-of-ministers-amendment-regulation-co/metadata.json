@@ -1,0 +1,69 @@
+{
+  "id": 8992,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Customs Tariffs Council of Ministers (Amendment)  Regulation",
+    "am": "የጉምሩክ ቀረጥ ማስከፈያ የሚኒስትሮች ምክር ቤት (ማሻሻያ) ደንብ"
+  },
+  "document_number": "Regulation No. 48/1998 · ደንብ ቁጥር 48/1991",
+  "date": "1998-12-17",
+  "date_ethiopian": "ታህሳስ 16፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/customs-tariffs-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-regulation-no-48-1998/",
+    "canonical": "https://justice.gov.et/am/law/customs-tariffs-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-regulation-no-48-1998/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-48-1991.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Customs & Tariffs",
+      "Export & Import Regulations",
+      "Import Regulations",
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4605,
+      4602,
+      4603,
+      4582,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-48-1991.pdf",
+    "source": "catalog",
+    "file": "law/1998/8992-customs-tariffs-council-of-ministers-amendment-regulation-co/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 136364,
+    "sha256": "f3bdef9d950102f170c8aca1ba9aad5a272a96fcf695473df8685df636250c39"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8992,
+    "path": "/law/customs-tariffs-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-regulation-no-48-1998/",
+    "featured_media": 8993,
+    "modified": "2025-04-16T03:57:35"
+  },
+  "paths": {
+    "dir": "law/1998/8992-customs-tariffs-council-of-ministers-amendment-regulation-co",
+    "pdf": "law/1998/8992-customs-tariffs-council-of-ministers-amendment-regulation-co/source.pdf",
+    "metadata": "law/1998/8992-customs-tariffs-council-of-ministers-amendment-regulation-co/metadata.json",
+    "text": "law/1998/8992-customs-tariffs-council-of-ministers-amendment-regulation-co/text.txt",
+    "content": "law/1998/8992-customs-tariffs-council-of-ministers-amendment-regulation-co/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:54:09.796Z",
+  "content": {
+    "file": "law/1998/8992-customs-tariffs-council-of-ministers-amendment-regulation-co/content.txt",
+    "chars": 354
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 41797,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1101/2026 Refugees and Returnees Service Directive on Refugee Status Determination",
+    "am": "የስደተኞችና ተመላሾች አገልግሎት የስደተኝነት እውቅና አወሳሰን መመሪያ ቁጥር 1101/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No 1101/2025",
+  "date": "2026-03-11",
+  "date_ethiopian": "ነሐሴ 08÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%88%b5%e1%8b%b0%e1%89%b0%e1%8a%9e%e1%89%bd%e1%8a%93-%e1%89%b0%e1%88%98%e1%88%8b%e1%88%be%e1%89%bd-%e1%8a%a0%e1%8c%88%e1%88%8d%e1%8c%8d%e1%88%8e%e1%89%b5-%e1%8b%a8%e1%88%b5%e1%8b%b0/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%88%b5%e1%8b%b0%e1%89%b0%e1%8a%9e%e1%89%bd%e1%8a%93-%e1%89%b0%e1%88%98%e1%88%8b%e1%88%be%e1%89%bd-%e1%8a%a0%e1%8c%88%e1%88%8d%e1%8c%8d%e1%88%8e%e1%89%b5-%e1%8b%a8%e1%88%b5%e1%8b%b0/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1101-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%88%B5%E1%8B%B0%E1%89%B0%E1%8A%9D%E1%8A%90%E1%89%B5-%E1%8A%A5%E1%8B%8D%E1%89%85%E1%8A%93-%E1%8A%A0%E1%8B%88%E1%88%B3%E1%88%B0%E1%8A%95-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Refugee & Immigration Policies",
+      "Refugees"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4462,
+      4290,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1101-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%88%B5%E1%8B%B0%E1%89%B0%E1%8A%9D%E1%8A%90%E1%89%B5-%E1%8A%A5%E1%8B%8D%E1%89%85%E1%8A%93-%E1%8A%A0%E1%8B%88%E1%88%B3%E1%88%B0%E1%8A%95-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41797-doc-41797/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 167746,
+    "sha256": "57b3c1653ef6128e3530993a62e3ae92b0e4750778d92a318c1d4490566d9937"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41797,
+    "path": "/directives/%e1%8b%a8%e1%88%b5%e1%8b%b0%e1%89%b0%e1%8a%9e%e1%89%bd%e1%8a%93-%e1%89%b0%e1%88%98%e1%88%8b%e1%88%be%e1%89%bd-%e1%8a%a0%e1%8c%88%e1%88%8d%e1%8c%8d%e1%88%8e%e1%89%b5-%e1%8b%a8%e1%88%b5%e1%8b%b0/",
+    "featured_media": 41799,
+    "modified": "2026-03-11T15:42:58"
+  },
+  "paths": {
+    "dir": "directives/2026/41797-doc-41797",
+    "pdf": "directives/2026/41797-doc-41797/source.pdf",
+    "metadata": "directives/2026/41797-doc-41797/metadata.json",
+    "text": "directives/2026/41797-doc-41797/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:00.980Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": 42481,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Production and Dissemination of Health Service Advertisements",
+    "am": "የጤና አገልግሎት ማስታወቂያ መመሪያ"
+  },
+  "document_number": "Directive No.1134/2026",
+  "date": "2026-05-07",
+  "date_ethiopian": "ሚያዝያ 29÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-production-and-dissemination-of-health-service-advertisements/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-production-and-dissemination-of-health-service-advertisements/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/05/1134_Directive_on_the_Production_and_Dissemination_of_Health_Service.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4219,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/05/1134_Directive_on_the_Production_and_Dissemination_of_Health_Service.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42481-directive-on-the-production-and-dissemination-of-health-serv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 183654,
+    "sha256": "0876cd2cae44d8b0ace09e18f9d8d2855b71ebc93123256c9c504b865423ec94"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42481,
+    "path": "/directives/directive-on-the-production-and-dissemination-of-health-service-advertisements/",
+    "featured_media": 42487,
+    "modified": "2026-05-07T16:27:25"
+  },
+  "paths": {
+    "dir": "directives/2026/42481-directive-on-the-production-and-dissemination-of-health-serv",
+    "pdf": "directives/2026/42481-directive-on-the-production-and-dissemination-of-health-serv/source.pdf",
+    "metadata": "directives/2026/42481-directive-on-the-production-and-dissemination-of-health-serv/metadata.json",
+    "text": "directives/2026/42481-directive-on-the-production-and-dissemination-of-health-serv/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:24.796Z"
+}

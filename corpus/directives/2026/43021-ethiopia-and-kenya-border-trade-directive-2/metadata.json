@@ -1,0 +1,62 @@
+{
+  "id": 43021,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopia and Kenya Border Trade Directive",
+    "am": "የኢትዮጵያ እና የኬንያ የጠረፍ ንግድ መመሪያ"
+  },
+  "document_number": "Directive No. 1144/2026",
+  "date": "2026-07-06",
+  "date_ethiopian": "ሰኔ 18÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopia-and-kenya-border-trade-directive-2/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopia-and-kenya-border-trade-directive-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/07/1144_Ethiopia_and_Kenya_Border_Trade_Directive_No_1144_2026.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Relations & Trade",
+      "Trade Agreements"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4520,
+      4606,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/07/1144_Ethiopia_and_Kenya_Border_Trade_Directive_No_1144_2026.pdf",
+    "source": "catalog",
+    "file": "directives/2026/43021-ethiopia-and-kenya-border-trade-directive-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 223493,
+    "sha256": "8c0f31914b1279156b776655a7191abcc99da3b431fa04f8bf2edd048cc6990e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 43021,
+    "path": "/directives/ethiopia-and-kenya-border-trade-directive-2/",
+    "featured_media": 43023,
+    "modified": "2026-07-06T09:31:27"
+  },
+  "paths": {
+    "dir": "directives/2026/43021-ethiopia-and-kenya-border-trade-directive-2",
+    "pdf": "directives/2026/43021-ethiopia-and-kenya-border-trade-directive-2/source.pdf",
+    "metadata": "directives/2026/43021-ethiopia-and-kenya-border-trade-directive-2/metadata.json",
+    "text": "directives/2026/43021-ethiopia-and-kenya-border-trade-directive-2/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:50.819Z"
+}

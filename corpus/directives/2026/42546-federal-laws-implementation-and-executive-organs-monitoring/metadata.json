@@ -1,0 +1,62 @@
+{
+  "id": 42546,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Laws Implementation and Executive Organs Monitoring Directive",
+    "am": "የፌዴራል ሕጎች ተፈፃሚነት እና የአስፈጻሚ አካላት ክትትል መመሪያ"
+  },
+  "document_number": "Directive No. 1137/2026",
+  "date": "2026-05-13",
+  "date_ethiopian": "ግንቦት 5÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-laws-implementation-and-executive-organs-monitoring-directive/",
+    "canonical": "https://justice.gov.et/am/directives/federal-laws-implementation-and-executive-organs-monitoring-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/05/1137_Federal_Laws_Implementation_and_Executive_Organs_Monitoring.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4442,
+      4439,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/05/1137_Federal_Laws_Implementation_and_Executive_Organs_Monitoring.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42546-federal-laws-implementation-and-executive-organs-monitoring/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 346722,
+    "sha256": "23aaab654d1c0bf34d1960a9ac0e7f0b105c018b4567ad2c5973875071d6e761"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42546,
+    "path": "/directives/federal-laws-implementation-and-executive-organs-monitoring-directive/",
+    "featured_media": 42548,
+    "modified": "2026-05-13T15:39:51"
+  },
+  "paths": {
+    "dir": "directives/2026/42546-federal-laws-implementation-and-executive-organs-monitoring",
+    "pdf": "directives/2026/42546-federal-laws-implementation-and-executive-organs-monitoring/source.pdf",
+    "metadata": "directives/2026/42546-federal-laws-implementation-and-executive-organs-monitoring/metadata.json",
+    "text": "directives/2026/42546-federal-laws-implementation-and-executive-organs-monitoring/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:38.073Z"
+}

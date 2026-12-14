@@ -1,0 +1,64 @@
+{
+  "id": 41932,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Dire Dawa Administration Rent control and Administration Directive",
+    "am": "የድሬዳዋ አስተዳደር የመኖሪያ ቤት ኪራይ ቁጥጥር እና አስተዳደር መመሪያ"
+  },
+  "document_number": "Directive No. 19/2026",
+  "date": "2026-03-23",
+  "date_ethiopian": "መጋቢት10÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/dire-dawa-administration-rent-control-and-administration-directive/",
+    "canonical": "https://justice.gov.et/am/directives/dire-dawa-administration-rent-control-and-administration-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/19_%E1%8B%A8%E1%8B%B5%E1%88%AC%E1%8B%B3%E1%8B%8B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%8B%A8%E1%88%98%E1%8A%96%E1%88%AA%E1%8B%AB_%E1%89%A4%E1%89%B5_%E1%8A%AA%E1%88%AB%E1%8B%AD_%E1%89%81%E1%8C%A5%E1%8C%A5%E1%88%AD_%E1%8A%A5%E1%8A%93_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_19_2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Property & Ownership",
+      "Public Housing and Tenancy",
+      "Social & Welfare"
+    ],
+    "regions": [
+      "Dire Dawa"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4449,
+      38253,
+      4576,
+      4549,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/19_%E1%8B%A8%E1%8B%B5%E1%88%AC%E1%8B%B3%E1%8B%8B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%8B%A8%E1%88%98%E1%8A%96%E1%88%AA%E1%8B%AB_%E1%89%A4%E1%89%B5_%E1%8A%AA%E1%88%AB%E1%8B%AD_%E1%89%81%E1%8C%A5%E1%8C%A5%E1%88%AD_%E1%8A%A5%E1%8A%93_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_19_2018.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41932-dire-dawa-administration-rent-control-and-administration-dir/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1364603,
+    "sha256": "010de41d0c65e12b03938611aecf3c686b572850b96bac66bdfdd3e0ebd4578f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41932,
+    "path": "/directives/dire-dawa-administration-rent-control-and-administration-directive/",
+    "featured_media": 41935,
+    "modified": "2026-03-30T11:46:36"
+  },
+  "paths": {
+    "dir": "directives/2026/41932-dire-dawa-administration-rent-control-and-administration-dir",
+    "pdf": "directives/2026/41932-dire-dawa-administration-rent-control-and-administration-dir/source.pdf",
+    "metadata": "directives/2026/41932-dire-dawa-administration-rent-control-and-administration-dir/metadata.json",
+    "text": "directives/2026/41932-dire-dawa-administration-rent-control-and-administration-dir/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:50.904Z"
+}

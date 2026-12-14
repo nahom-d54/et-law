@@ -1,0 +1,60 @@
+{
+  "id": 42697,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Public Property Audit Directive",
+    "am": "የመንግስት ንብረት ኦዲት መመሪያ ማብራሪያ"
+  },
+  "document_number": "Directive No.190/2026",
+  "date": "2026-06-03",
+  "date_ethiopian": "ግንቦት 26፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/explanatory-note-on-public-property-audit-directive/",
+    "canonical": "https://justice.gov.et/am/directives/explanatory-note-on-public-property-audit-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/06/190_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5_%E1%8A%95%E1%89%A5%E1%88%A8%E1%89%B5_%E1%8A%A6%E1%8B%B2%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/06/190_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5_%E1%8A%95%E1%89%A5%E1%88%A8%E1%89%B5_%E1%8A%A6%E1%8B%B2%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42697-explanatory-note-on-public-property-audit-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 181774,
+    "sha256": "fb34d433b0176055b4c93be8a55c3eb8efe50f9df231efc4556f507ed2bd141e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42697,
+    "path": "/directives/explanatory-note-on-public-property-audit-directive/",
+    "featured_media": 42729,
+    "modified": "2026-10-22T13:49:51"
+  },
+  "paths": {
+    "dir": "directives/2026/42697-explanatory-note-on-public-property-audit-directive",
+    "pdf": "directives/2026/42697-explanatory-note-on-public-property-audit-directive/source.pdf",
+    "metadata": "directives/2026/42697-explanatory-note-on-public-property-audit-directive/metadata.json",
+    "text": "directives/2026/42697-explanatory-note-on-public-property-audit-directive/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:46.076Z"
+}

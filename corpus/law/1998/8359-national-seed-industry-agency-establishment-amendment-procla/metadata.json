@@ -1,0 +1,63 @@
+{
+  "id": 8359,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "National Seed Industry Agency Establishment (Amendment) Proclamation",
+    "am": "የብሔራዊ ዕፅዋት ዘር ኢንዱስትሪ ኤጀንሲ ማቋቋሚያ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 122/1998 · አዋጅ ቁጥር 122/1990",
+  "date": "1998-06-30",
+  "date_ethiopian": "ሰኔ 23፥ 1990",
+  "ethiopian_year": 1990,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/national-seed-industry-agency-establishment-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/national-seed-industry-agency-establishment-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-122-1990.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4557,
+      26425,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-122-1990.pdf",
+    "source": "catalog",
+    "file": "law/1998/8359-national-seed-industry-agency-establishment-amendment-procla/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 320753,
+    "sha256": "8b1bf82bb2129a104e2ddcbbd698339778f915b17086f95e26b138543525eb52"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8359,
+    "path": "/law/national-seed-industry-agency-establishment-amendment-proclamation/",
+    "featured_media": 8364,
+    "modified": "2025-04-24T23:48:02"
+  },
+  "paths": {
+    "dir": "law/1998/8359-national-seed-industry-agency-establishment-amendment-procla",
+    "pdf": "law/1998/8359-national-seed-industry-agency-establishment-amendment-procla/source.pdf",
+    "metadata": "law/1998/8359-national-seed-industry-agency-establishment-amendment-procla/metadata.json",
+    "text": "law/1998/8359-national-seed-industry-agency-establishment-amendment-procla/text.txt",
+    "content": "law/1998/8359-national-seed-industry-agency-establishment-amendment-procla/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:53:45.070Z",
+  "content": {
+    "file": "law/1998/8359-national-seed-industry-agency-establishment-amendment-procla/content.txt",
+    "chars": 257
+  }
+}

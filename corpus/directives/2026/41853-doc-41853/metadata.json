@@ -1,0 +1,57 @@
+{
+  "id": 41853,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1120/2025 Ethiopian Pharmaceutical and Supply Service Pharmaceutical Committed Demand and Supply System",
+    "am": "በኢትዮጵያ መድኃኒት አቅራቢ አገልግሎት የቅድሚያ ውል የሚገባበት የመድኃኒት አቅርቦት ሥርዓት አፈጻጸም መመሪያ ቁጥር 1120/2018 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No 1120/2025",
+  "date": "2026-03-12",
+  "date_ethiopian": "ታህሳስ 10÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%89%a0%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%88%98%e1%8b%b5%e1%8a%83%e1%8a%92%e1%89%b5-%e1%8a%a0%e1%89%85%e1%88%ab%e1%89%a2-%e1%8a%a0%e1%8c%88%e1%88%8d%e1%8c%8d%e1%88%8e%e1%89%b5/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%89%a0%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%88%98%e1%8b%b5%e1%8a%83%e1%8a%92%e1%89%b5-%e1%8a%a0%e1%89%85%e1%88%ab%e1%89%a2-%e1%8a%a0%e1%8c%88%e1%88%8d%e1%8c%8d%e1%88%8e%e1%89%b5/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1120_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%89%85%E1%8B%B5%E1%88%9A%E1%8B%AB_%E1%8B%8D%E1%88%8D_%E1%8B%A8%E1%88%9A%E1%8C%88%E1%89%A3%E1%89%A0%E1%89%B5_%E1%8B%A8%E1%88%98%E1%8B%B5%E1%8A%83%E1%8A%92%E1%89%B5_%E1%8A%A0%E1%89%85%E1%88%AD%E1%89%A6%E1%89%B5_%E1%88%A5%E1%88%AD%E1%8B%93%E1%89%B5_%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%88%8B%E1%8B%AD_%E1%8B%A8%E1%89%80%E1%88%A8%E1%89%A0.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [],
+    "ids": [
+      4470,
+      4413
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1120_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%89%85%E1%8B%B5%E1%88%9A%E1%8B%AB_%E1%8B%8D%E1%88%8D_%E1%8B%A8%E1%88%9A%E1%8C%88%E1%89%A3%E1%89%A0%E1%89%B5_%E1%8B%A8%E1%88%98%E1%8B%B5%E1%8A%83%E1%8A%92%E1%89%B5_%E1%8A%A0%E1%89%85%E1%88%AD%E1%89%A6%E1%89%B5_%E1%88%A5%E1%88%AD%E1%8B%93%E1%89%B5_%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%88%8B%E1%8B%AD_%E1%8B%A8%E1%89%80%E1%88%A8%E1%89%A0.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41853-doc-41853/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 220400,
+    "sha256": "01a3499954590d7cae81f50497fe945961d0f1faece3b90151aebe4f49fab21a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41853,
+    "path": "/directives/%e1%89%a0%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%88%98%e1%8b%b5%e1%8a%83%e1%8a%92%e1%89%b5-%e1%8a%a0%e1%89%85%e1%88%ab%e1%89%a2-%e1%8a%a0%e1%8c%88%e1%88%8d%e1%8c%8d%e1%88%8e%e1%89%b5/",
+    "featured_media": 41856,
+    "modified": "2026-03-12T13:51:15"
+  },
+  "paths": {
+    "dir": "directives/2026/41853-doc-41853",
+    "pdf": "directives/2026/41853-doc-41853/source.pdf",
+    "metadata": "directives/2026/41853-doc-41853/metadata.json",
+    "text": "directives/2026/41853-doc-41853/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:44.889Z"
+}

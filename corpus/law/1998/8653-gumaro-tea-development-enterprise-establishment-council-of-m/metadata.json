@@ -1,0 +1,69 @@
+{
+  "id": 8653,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Gumaro Tea Development Enterprise Establishment Council of Ministers Regulation",
+    "am": "የጉማሮ ሻይ ልማት ድርጅትን ለማቋቋም የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 29/1998 · ደንብ ቁጥር 29/1990",
+  "date": "1998-02-20",
+  "date_ethiopian": "የካቲት 13፥ 1990",
+  "ethiopian_year": 1990,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/gumaro-tea-development-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-29-1998/",
+    "canonical": "https://justice.gov.et/am/law/gumaro-tea-development-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-29-1998/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-29-1990.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Commercial & Business",
+      "Corporate & Business Registration",
+      "Industry & Manufacturing",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4557,
+      4453,
+      4493,
+      4773,
+      4491,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-29-1990.pdf",
+    "source": "catalog",
+    "file": "law/1998/8653-gumaro-tea-development-enterprise-establishment-council-of-m/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 417029,
+    "sha256": "f6151893be3e877c809007be16f7d8d8f15fcf84bff06960bdc41ffb306da3d6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8653,
+    "path": "/law/gumaro-tea-development-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-29-1998/",
+    "featured_media": 8655,
+    "modified": "2025-04-12T05:33:42"
+  },
+  "paths": {
+    "dir": "law/1998/8653-gumaro-tea-development-enterprise-establishment-council-of-m",
+    "pdf": "law/1998/8653-gumaro-tea-development-enterprise-establishment-council-of-m/source.pdf",
+    "metadata": "law/1998/8653-gumaro-tea-development-enterprise-establishment-council-of-m/metadata.json",
+    "text": "law/1998/8653-gumaro-tea-development-enterprise-establishment-council-of-m/text.txt",
+    "content": "law/1998/8653-gumaro-tea-development-enterprise-establishment-council-of-m/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:53:17.563Z",
+  "content": {
+    "file": "law/1998/8653-gumaro-tea-development-enterprise-establishment-council-of-m/content.txt",
+    "chars": 287
+  }
+}

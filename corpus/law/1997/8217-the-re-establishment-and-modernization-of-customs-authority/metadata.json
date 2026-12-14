@@ -1,0 +1,57 @@
+{
+  "id": 8217,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Re-Establishment and Modernization of Customs Authority Proclamation",
+    "am": "የጉምሩክ ባለሥልጣንን እንደገና ለማቋቋምና አሠራሩን ለመወሰን የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 60/1997 · አዋጅ ቁጥር 60/1989",
+  "date": "1997-02-13",
+  "date_ethiopian": "የካቲት 6፥ 1989",
+  "ethiopian_year": 1989,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-re-establishment-and-modernization-of-customs-authority-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-re-establishment-and-modernization-of-customs-authority-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Customs & Tariffs",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4605,
+      26425,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8217,
+    "path": "/law/the-re-establishment-and-modernization-of-customs-authority-proclamation/",
+    "featured_media": 8220,
+    "modified": "2025-05-05T12:32:18"
+  },
+  "paths": {
+    "dir": "law/1997/8217-the-re-establishment-and-modernization-of-customs-authority",
+    "pdf": "law/1997/8217-the-re-establishment-and-modernization-of-customs-authority/source.pdf",
+    "metadata": "law/1997/8217-the-re-establishment-and-modernization-of-customs-authority/metadata.json",
+    "text": "law/1997/8217-the-re-establishment-and-modernization-of-customs-authority/text.txt",
+    "content": "law/1997/8217-the-re-establishment-and-modernization-of-customs-authority/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:27.946Z",
+  "content": {
+    "file": "law/1997/8217-the-re-establishment-and-modernization-of-customs-authority/content.txt",
+    "chars": 972
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

@@ -1,0 +1,62 @@
+{
+  "id": 42521,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Information Technology Products Security Clearance and Control Implementation Directive",
+    "am": "የኢንፎርሜሽን ቴክኖሎጂ ምርቶች የደህንነት ማረጋገጥና ቁጥጥር አፈፃፀም መመሪያ"
+  },
+  "document_number": "Directive No. 1135/2026",
+  "date": "2026-05-11",
+  "date_ethiopian": "ሚያዝያ 30፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/information-technology-products-security-clearance-and-control-implementation-directive-2/",
+    "canonical": "https://justice.gov.et/am/directives/information-technology-products-security-clearance-and-control-implementation-directive-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/05/1135_Information_Technology_Products_Security_Clearance_and_Control-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communication Technology (ICT)",
+      "Science & Technology"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4762,
+      4518,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/05/1135_Information_Technology_Products_Security_Clearance_and_Control-1.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42521-information-technology-products-security-clearance-and-contr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 381535,
+    "sha256": "3ddf145bc9d43926828e9e015d8d9813f9d57faad098be4f9592feadb648eba2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42521,
+    "path": "/directives/information-technology-products-security-clearance-and-control-implementation-directive-2/",
+    "featured_media": 42525,
+    "modified": "2026-05-26T13:06:55"
+  },
+  "paths": {
+    "dir": "directives/2026/42521-information-technology-products-security-clearance-and-contr",
+    "pdf": "directives/2026/42521-information-technology-products-security-clearance-and-contr/source.pdf",
+    "metadata": "directives/2026/42521-information-technology-products-security-clearance-and-contr/metadata.json",
+    "text": "directives/2026/42521-information-technology-products-security-clearance-and-contr/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:34.726Z"
+}

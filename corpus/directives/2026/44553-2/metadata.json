@@ -1,0 +1,68 @@
+{
+  "id": 44553,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No 1163/2026 Directive on the Preparation, Printing, Distribution, and Utilization of Textbooks and Teaching Materials",
+    "am": "የመማሪያና ማስተማሪያ መጽሐፍት ህትመት፣ ስርጭትና አጠቃቀም መመሪያ ቁጥር 1163/2019"
+  },
+  "document_number": "1163/2026",
+  "date": "2026-11-16",
+  "date_ethiopian": "ህዳር 05÷ 2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%88%98%e1%88%9b%e1%88%aa%e1%8b%ab%e1%8a%93-%e1%88%9b%e1%88%b5%e1%89%b0%e1%88%9b%e1%88%aa%e1%8b%ab-%e1%88%98%e1%8c%bd%e1%88%90%e1%8d%8d%e1%89%b5-%e1%88%85%e1%89%b5%e1%88%98%e1%89%b5-2/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%88%98%e1%88%9b%e1%88%aa%e1%8b%ab%e1%8a%93-%e1%88%9b%e1%88%b5%e1%89%b0%e1%88%9b%e1%88%aa%e1%8b%ab-%e1%88%98%e1%8c%bd%e1%88%90%e1%8d%8d%e1%89%b5-%e1%88%85%e1%89%b5%e1%88%98%e1%89%b5-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/1163_Textbooks_and_Teaching_Materials_Preparation_Printing_Distribution.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education",
+      "Education & Academic Regulations",
+      "Education & Training"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4205,
+      4471,
+      4590,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/1163_Textbooks_and_Teaching_Materials_Preparation_Printing_Distribution.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44553-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 223626,
+    "sha256": "945ac619898dc7582046b7bcfce85bd40abdf55e9eea0ebcd5c1bc6ac0a065da"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44553,
+    "path": "/directives/%e1%8b%a8%e1%88%98%e1%88%9b%e1%88%aa%e1%8b%ab%e1%8a%93-%e1%88%9b%e1%88%b5%e1%89%b0%e1%88%9b%e1%88%aa%e1%8b%ab-%e1%88%98%e1%8c%bd%e1%88%90%e1%8d%8d%e1%89%b5-%e1%88%85%e1%89%b5%e1%88%98%e1%89%b5-2/",
+    "featured_media": null,
+    "modified": "2026-11-16T11:44:14"
+  },
+  "paths": {
+    "dir": "directives/2026/44553-2",
+    "pdf": "directives/2026/44553-2/source.pdf",
+    "metadata": "directives/2026/44553-2/metadata.json",
+    "text": "directives/2026/44553-2/text.txt",
+    "content": "directives/2026/44553-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:06.164Z",
+  "content": {
+    "file": "directives/2026/44553-2/content.txt",
+    "chars": 1181
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 8389,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Nordbanken Loan, for Partly Financing the 7th Telecommunications Development Programme,  Guaranteeing Agreement Ratification proclamation",
+    "am": "ለ7ኛዉ የቴሌኮሙኒኬሽን የልማት መርሐ ግብር ከፊል ማስፈጸሚያ ከኖርድ ባንኩን ለተገኘዉ ብድር ዋስትና የተሰጠበት ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 71/1997 · አዋጅ ቁጥር 71/1989",
+  "date": "1997-04-22",
+  "date_ethiopian": "ሚያዝያ 14፥ 1989",
+  "ethiopian_year": 1989,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/nordbanken-loan-for-partly-financing-the-7th-telecommunications-development-programme-guaranteeing-agreement-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/nordbanken-loan-for-partly-financing-the-7th-telecommunications-development-programme-guaranteeing-agreement-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-71-1989.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Information and Communication Technology (ICT)",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4762,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-71-1989.pdf",
+    "source": "catalog",
+    "file": "law/1997/8389-nordbanken-loan-for-partly-financing-the-7th-telecommunicati/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 118511,
+    "sha256": "030bd26072dad0bfca801098f06ffa27cdf1c0d6936362a8be04581b6dedd15c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8389,
+    "path": "/law/nordbanken-loan-for-partly-financing-the-7th-telecommunications-development-programme-guaranteeing-agreement-ratification-proclamation/",
+    "featured_media": 8392,
+    "modified": "2025-05-05T12:47:09"
+  },
+  "paths": {
+    "dir": "law/1997/8389-nordbanken-loan-for-partly-financing-the-7th-telecommunicati",
+    "pdf": "law/1997/8389-nordbanken-loan-for-partly-financing-the-7th-telecommunicati/source.pdf",
+    "metadata": "law/1997/8389-nordbanken-loan-for-partly-financing-the-7th-telecommunicati/metadata.json",
+    "text": "law/1997/8389-nordbanken-loan-for-partly-financing-the-7th-telecommunicati/text.txt",
+    "content": "law/1997/8389-nordbanken-loan-for-partly-financing-the-7th-telecommunicati/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:40.451Z",
+  "content": {
+    "file": "law/1997/8389-nordbanken-loan-for-partly-financing-the-7th-telecommunicati/content.txt",
+    "chars": 795
+  }
+}

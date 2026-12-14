@@ -1,0 +1,63 @@
+{
+  "id": 8229,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Small-Scale Industries and Handicrafts Development Agency Establishment Proclamation Repealing Proclamation",
+    "am": "የአነስተኛ ኢንዱስትሪዎችና ዕደጥበባት ልማት ድርጅት ማቋቋሚያ አዋጅን መሻሪያ አዋጅ ማስፋፊያ"
+  },
+  "document_number": "Proclamation No. 34/1996 · አዋጅ ቁጥር 34/1988",
+  "date": "1996-05-07",
+  "date_ethiopian": "ሚያዚያ 29፥ 1988",
+  "ethiopian_year": 1988,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/small-scale-industries-and-handi-crafts-development-agency-establishment-proclamation-repealing-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/small-scale-industries-and-handi-crafts-development-agency-establishment-proclamation-repealing-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/1996/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-34-1988.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Entrepreneurship & Small Business Development",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4586,
+      26425,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/1996/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-34-1988.pdf",
+    "source": "catalog",
+    "file": "law/1996/8229-small-scale-industries-and-handi-crafts-development-agency-e/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 221055,
+    "sha256": "512f52b48e4a4249e1fe7d000b8d515746bd0654c5582c12018406e1ea5fe976"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8229,
+    "path": "/law/small-scale-industries-and-handi-crafts-development-agency-establishment-proclamation-repealing-proclamation/",
+    "featured_media": 8269,
+    "modified": "2025-04-24T13:34:29"
+  },
+  "paths": {
+    "dir": "law/1996/8229-small-scale-industries-and-handi-crafts-development-agency-e",
+    "pdf": "law/1996/8229-small-scale-industries-and-handi-crafts-development-agency-e/source.pdf",
+    "metadata": "law/1996/8229-small-scale-industries-and-handi-crafts-development-agency-e/metadata.json",
+    "text": "law/1996/8229-small-scale-industries-and-handi-crafts-development-agency-e/text.txt",
+    "content": "law/1996/8229-small-scale-industries-and-handi-crafts-development-agency-e/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:00.201Z",
+  "content": {
+    "file": "law/1996/8229-small-scale-industries-and-handi-crafts-development-agency-e/content.txt",
+    "chars": 295
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 8405,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Press Agency Establishment (Amendment) Proclamation",
+    "am": "የኢትዮጵያ ፕሬስ ድርጅት ማቋቋሚያ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 75/1997 · አዋጅ ቁጥር 75/1989",
+  "date": "1997-05-13",
+  "date_ethiopian": "ግንቦት 5፥ 1989",
+  "ethiopian_year": 1989,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-press-agency-establishment-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-press-agency-establishment-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-75-1989.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Telecommunications & Media"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4469,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-75-1989.pdf",
+    "source": "catalog",
+    "file": "law/1997/8405-ethiopian-press-agency-establishment-amendment-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 113086,
+    "sha256": "4e0eee81a09b736b040b5f2c0ed5382dbd1a0c2d04be3a8a49a9cef81b658af3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8405,
+    "path": "/law/ethiopian-press-agency-establishment-amendment-proclamation/",
+    "featured_media": 8408,
+    "modified": "2025-05-05T12:54:17"
+  },
+  "paths": {
+    "dir": "law/1997/8405-ethiopian-press-agency-establishment-amendment-proclamation",
+    "pdf": "law/1997/8405-ethiopian-press-agency-establishment-amendment-proclamation/source.pdf",
+    "metadata": "law/1997/8405-ethiopian-press-agency-establishment-amendment-proclamation/metadata.json",
+    "text": "law/1997/8405-ethiopian-press-agency-establishment-amendment-proclamation/text.txt",
+    "content": "law/1997/8405-ethiopian-press-agency-establishment-amendment-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:41.999Z",
+  "content": {
+    "file": "law/1997/8405-ethiopian-press-agency-establishment-amendment-proclamation/content.txt",
+    "chars": 203
+  }
+}

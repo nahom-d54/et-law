@@ -1,0 +1,57 @@
+{
+  "id": 8300,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Government Revenues Board Establishment  Proclamation",
+    "am": "የፌዴራል መንግሥት የገቢዎች ቦርድ ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 5/1995 · አዋጅ ቁጥር 5/1987",
+  "date": "1995-08-24",
+  "date_ethiopian": "ነሐሴ 18፥ 1987",
+  "ethiopian_year": 1987,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-government-revenues-board-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/federal-government-revenues-board-establishment-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4490,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8300,
+    "path": "/law/federal-government-revenues-board-establishment-proclamation/",
+    "featured_media": 8303,
+    "modified": "2025-04-23T21:25:40"
+  },
+  "paths": {
+    "dir": "law/1995/8300-federal-government-revenues-board-establishment-proclamation",
+    "pdf": "law/1995/8300-federal-government-revenues-board-establishment-proclamation/source.pdf",
+    "metadata": "law/1995/8300-federal-government-revenues-board-establishment-proclamation/metadata.json",
+    "text": "law/1995/8300-federal-government-revenues-board-establishment-proclamation/text.txt",
+    "content": "law/1995/8300-federal-government-revenues-board-establishment-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:51:38.670Z",
+  "content": {
+    "file": "law/1995/8300-federal-government-revenues-board-establishment-proclamation/content.txt",
+    "chars": 228
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

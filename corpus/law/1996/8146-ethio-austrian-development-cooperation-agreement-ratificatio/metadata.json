@@ -1,0 +1,61 @@
+{
+  "id": 8146,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethio-Austrian Development Cooperation Agreement Ratification Proclamation",
+    "am": "የኢትዮ-ኦስትሪያ የልማት ትብብር  ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 56/1996 · አዋጅ ቁጥር 56/1989",
+  "date": "1996-12-17",
+  "date_ethiopian": "ታኅሣሥ 8፥ 1989",
+  "ethiopian_year": 1989,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethio-austrian-development-cooperation-agreement-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethio-austrian-development-cooperation-agreement-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-56-1989.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-56-1989.pdf",
+    "source": "catalog",
+    "file": "law/1996/8146-ethio-austrian-development-cooperation-agreement-ratificatio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 121382,
+    "sha256": "db541b79744c1c9d77649f5e030f7a5b3a92805bec1dfd7559fe4494887c598f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8146,
+    "path": "/law/ethio-austrian-development-cooperation-agreement-ratification-proclamation/",
+    "featured_media": 8151,
+    "modified": "2025-05-05T12:31:54"
+  },
+  "paths": {
+    "dir": "law/1996/8146-ethio-austrian-development-cooperation-agreement-ratificatio",
+    "pdf": "law/1996/8146-ethio-austrian-development-cooperation-agreement-ratificatio/source.pdf",
+    "metadata": "law/1996/8146-ethio-austrian-development-cooperation-agreement-ratificatio/metadata.json",
+    "text": "law/1996/8146-ethio-austrian-development-cooperation-agreement-ratificatio/text.txt",
+    "content": "law/1996/8146-ethio-austrian-development-cooperation-agreement-ratificatio/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:24.682Z",
+  "content": {
+    "file": "law/1996/8146-ethio-austrian-development-cooperation-agreement-ratificatio/content.txt",
+    "chars": 496
+  }
+}

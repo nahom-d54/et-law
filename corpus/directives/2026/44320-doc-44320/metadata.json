@@ -1,0 +1,66 @@
+{
+  "id": 44320,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No. 193/2026 the Placement of Employees Serving in Reorganized Institutions of the Addis Ababa City Administration",
+    "am": "በአዲስ አበባ ከተማ አስተዳደር የተግባርና ኃላፊነት ማሻሻያ በተካሄደባቸው ተቋማት የሚያገለግሉ የሠራተኞች የምደባ አፈጻጸም መመሪያ ቁጥር 193/2019"
+  },
+  "document_number": "193/2026",
+  "date": "2026-10-29",
+  "date_ethiopian": "ጥቅምት 02÷2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%89%a0%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8b%a8%e1%89%b0%e1%8c%8d%e1%89%a3%e1%88%ad/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%89%a0%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8b%a8%e1%89%b0%e1%8c%8d%e1%89%a3%e1%88%ad/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/10/193_%E1%8B%A8%E1%89%B0%E1%8C%8D%E1%89%A3%E1%88%AD%E1%8A%93_%E1%8A%83%E1%88%8B%E1%8D%8A%E1%8A%90%E1%89%B5_%E1%88%9B%E1%88%BB%E1%88%BB%E1%8B%AB_%E1%89%A0%E1%89%B0%E1%8A%AB%E1%88%84%E1%8B%B0%E1%89%A3%E1%89%B8%E1%8B%8D_%E1%89%B0%E1%89%8B%E1%88%9B%E1%89%B5_%E1%8B%A8%E1%88%A0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD_%E1%8B%A8%E1%88%9D%E1%8B%B0%E1%89%A3_%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_193.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4566,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/10/193_%E1%8B%A8%E1%89%B0%E1%8C%8D%E1%89%A3%E1%88%AD%E1%8A%93_%E1%8A%83%E1%88%8B%E1%8D%8A%E1%8A%90%E1%89%B5_%E1%88%9B%E1%88%BB%E1%88%BB%E1%8B%AB_%E1%89%A0%E1%89%B0%E1%8A%AB%E1%88%84%E1%8B%B0%E1%89%A3%E1%89%B8%E1%8B%8D_%E1%89%B0%E1%89%8B%E1%88%9B%E1%89%B5_%E1%8B%A8%E1%88%A0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD_%E1%8B%A8%E1%88%9D%E1%8B%B0%E1%89%A3_%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_193.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44320-doc-44320/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 331813,
+    "sha256": "5a58c1451f546ea2e49bf296af4b7d383bae76bb6063106ee2d2165493fb69e3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44320,
+    "path": "/directives/%e1%89%a0%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8b%a8%e1%89%b0%e1%8c%8d%e1%89%a3%e1%88%ad/",
+    "featured_media": null,
+    "modified": "2026-10-29T16:07:21"
+  },
+  "paths": {
+    "dir": "directives/2026/44320-doc-44320",
+    "pdf": "directives/2026/44320-doc-44320/source.pdf",
+    "metadata": "directives/2026/44320-doc-44320/metadata.json",
+    "text": "directives/2026/44320-doc-44320/text.txt",
+    "content": "directives/2026/44320-doc-44320/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:03.708Z",
+  "content": {
+    "file": "directives/2026/44320-doc-44320/content.txt",
+    "chars": 911
+  }
+}

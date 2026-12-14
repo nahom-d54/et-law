@@ -1,0 +1,63 @@
+{
+  "id": 7366,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "OPEC Fund for International Development Loan Agreement for financing the Addis Ababa International Airport Project (Phase II) Ratification Proclamation",
+    "am": "ለአዲስ አበባ አውሮፕላን ማረፊያ ፕሮጀክት ማስፈፀሚያ የሚውል ተጨማሪ ብድር ለመግኘት ከኦፔክ ፈንድ ለዓለም አቀፍ ልማት ጋር የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 260/2001 · አዋጅ ቁጥር 260/1994",
+  "date": "2001-12-06",
+  "date_ethiopian": "ህዳር 27፥ 1994",
+  "ethiopian_year": 1994,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/opec-fund-for-international-development-loan-agreement-for-financing-the-addis-ababa-international-airport-project-phase-ii-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/opec-fund-for-international-development-loan-agreement-for-financing-the-addis-ababa-international-airport-project-phase-ii-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-260-1994.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Transport & Aviation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4472,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-260-1994.pdf",
+    "source": "catalog",
+    "file": "law/2001/7366-opec-fund-for-international-development-loan-agreement-for-f/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 476355,
+    "sha256": "fd5deb40f9a44dcfaa284676321cc16b33a6a33e3ba7b10ffc55678b9fe9a106"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7366,
+    "path": "/law/opec-fund-for-international-development-loan-agreement-for-financing-the-addis-ababa-international-airport-project-phase-ii-ratification-proclamation/",
+    "featured_media": 7367,
+    "modified": "2025-04-27T07:08:09"
+  },
+  "paths": {
+    "dir": "law/2001/7366-opec-fund-for-international-development-loan-agreement-for-f",
+    "pdf": "law/2001/7366-opec-fund-for-international-development-loan-agreement-for-f/source.pdf",
+    "metadata": "law/2001/7366-opec-fund-for-international-development-loan-agreement-for-f/metadata.json",
+    "text": "law/2001/7366-opec-fund-for-international-development-loan-agreement-for-f/text.txt",
+    "content": "law/2001/7366-opec-fund-for-international-development-loan-agreement-for-f/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:39.040Z",
+  "content": {
+    "file": "law/2001/7366-opec-fund-for-international-development-loan-agreement-for-f/content.txt",
+    "chars": 848
+  }
+}

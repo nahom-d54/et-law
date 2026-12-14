@@ -1,0 +1,62 @@
+{
+  "id": 42303,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note Prepared on the Revised Directive Number for the Presentation and Granting of Pardon Requests for Prisoners reviewed by the Federal Pardon Board",
+    "am": "በተሻሻለዉ በፌደራል ይቅርታ ቦርድ የሚታዩ የህግ ታራሚዎች የይቅርታ ጥያቄ አቀራረብ እና አሰጣጥ መመሪያ ቁጥር ላይ የተዘጋጀ የማብራሪያ ጽሁፍ"
+  },
+  "document_number": "Directive No. 1133/2026",
+  "date": "2026-04-27",
+  "date_ethiopian": "ሚያዝያ 19፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/explanatory-note-prepared-on-the-revised-directive-number-for-the-presentation-and-granting-of-pardon-requests-for-prisoners-reviewed-by-the-federal-pardon-board/",
+    "canonical": "https://justice.gov.et/am/directives/explanatory-note-prepared-on-the-revised-directive-number-for-the-presentation-and-granting-of-pardon-requests-for-prisoners-reviewed-by-the-federal-pardon-board/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/04/1133_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%88%88%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D_%E1%8B%AD%E1%89%85%E1%88%AD%E1%89%B3_%E1%89%A6%E1%88%AD%E1%8B%B5_%E1%8B%A8%E1%88%9A%E1%89%80%E1%88%AD%E1%89%A1_%E1%8B%A8%E1%8B%AD%E1%89%85%E1%88%AD%E1%89%B3_%E1%8C%A5%E1%8B%AB%E1%89%84%E1%8B%8E%E1%89%BD_%E1%8A%A0%E1%89%80%E1%88%AB%E1%88%A8%E1%89%A5_%E1%8A%A5%E1%8A%93_%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%88%9B%E1%89%A5%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corrections & Prisons",
+      "Criminal Procedure"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4780,
+      4485,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/04/1133_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%88%88%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D_%E1%8B%AD%E1%89%85%E1%88%AD%E1%89%B3_%E1%89%A6%E1%88%AD%E1%8B%B5_%E1%8B%A8%E1%88%9A%E1%89%80%E1%88%AD%E1%89%A1_%E1%8B%A8%E1%8B%AD%E1%89%85%E1%88%AD%E1%89%B3_%E1%8C%A5%E1%8B%AB%E1%89%84%E1%8B%8E%E1%89%BD_%E1%8A%A0%E1%89%80%E1%88%AB%E1%88%A8%E1%89%A5_%E1%8A%A5%E1%8A%93_%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%88%9B%E1%89%A5%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42303-explanatory-note-prepared-on-the-revised-directive-number-fo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 124071,
+    "sha256": "d1689fe4c7f6a0e28f59b21c6edc7372453b89bff1189c0e3ab086c0d037641a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42303,
+    "path": "/directives/explanatory-note-prepared-on-the-revised-directive-number-for-the-presentation-and-granting-of-pardon-requests-for-prisoners-reviewed-by-the-federal-pardon-board/",
+    "featured_media": 42305,
+    "modified": "2026-04-27T21:53:54"
+  },
+  "paths": {
+    "dir": "directives/2026/42303-explanatory-note-prepared-on-the-revised-directive-number-fo",
+    "pdf": "directives/2026/42303-explanatory-note-prepared-on-the-revised-directive-number-fo/source.pdf",
+    "metadata": "directives/2026/42303-explanatory-note-prepared-on-the-revised-directive-number-fo/metadata.json",
+    "text": "directives/2026/42303-explanatory-note-prepared-on-the-revised-directive-number-fo/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:11.814Z"
+}

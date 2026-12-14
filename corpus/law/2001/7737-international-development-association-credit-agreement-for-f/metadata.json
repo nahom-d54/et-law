@@ -1,0 +1,63 @@
+{
+  "id": 7737,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Credit Agreement for Financing Emergency Demobilization and Reintegration Project Ratification Proclamation",
+    "am": "የመከላከያ ሰራዊት አባላትን ቁጥር ለመቀነስና የተቀነሱትን ከህብረተሰቡ ጋር መልሶ ለማዋሐድ ለሚያስችለው ፕሮጀክት ማስፈፀሚያ ከዓለም አቀፍ የልማት ማህበር ብድር ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 230/2001 · አዋጅ ቁጥር 230/1993",
+  "date": "2001-01-16",
+  "date_ethiopian": "ጥር 8፥ 1993",
+  "ethiopian_year": 1993,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-credit-agreement-for-financing-emergency-demobilization-and-reintegration-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-credit-agreement-for-financing-emergency-demobilization-and-reintegration-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-230-1993.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "National Security"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4569,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-230-1993.pdf",
+    "source": "catalog",
+    "file": "law/2001/7737-international-development-association-credit-agreement-for-f/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 128167,
+    "sha256": "592fb31fc5913bb8b9dc095defa07e03bb7fb446336a9f78ae2410a0fd4b1792"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7737,
+    "path": "/law/international-development-association-credit-agreement-for-financing-emergency-demobilization-and-reintegration-project-ratification-proclamation/",
+    "featured_media": 7738,
+    "modified": "2025-04-25T16:33:57"
+  },
+  "paths": {
+    "dir": "law/2001/7737-international-development-association-credit-agreement-for-f",
+    "pdf": "law/2001/7737-international-development-association-credit-agreement-for-f/source.pdf",
+    "metadata": "law/2001/7737-international-development-association-credit-agreement-for-f/metadata.json",
+    "text": "law/2001/7737-international-development-association-credit-agreement-for-f/text.txt",
+    "content": "law/2001/7737-international-development-association-credit-agreement-for-f/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:56:55.579Z",
+  "content": {
+    "file": "law/2001/7737-international-development-association-credit-agreement-for-f/content.txt",
+    "chars": 900
+  }
+}

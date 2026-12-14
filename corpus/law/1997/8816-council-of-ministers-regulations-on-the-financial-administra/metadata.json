@@ -1,0 +1,65 @@
+{
+  "id": 8816,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Council of Ministers Regulations on the Financial Administration of the Federal Government",
+    "am": "ስለ ፌደራል መንግሥት የፋይናንስ አስተዳደር የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 17/1997 · ደንብ ቁጥር 17/1989",
+  "date": "1997-07-01",
+  "date_ethiopian": "ሰኔ 24፥ 1989",
+  "ethiopian_year": 1989,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/council-of-ministers-regulations-on-the-financial-administration-of-the-federal-government-council-of-ministers-regulations-no-17-1997/",
+    "canonical": "https://justice.gov.et/am/law/council-of-ministers-regulations-on-the-financial-administration-of-the-federal-government-council-of-ministers-regulations-no-17-1997/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Finance",
+      "Finance & Budgeting",
+      "Public Finance",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4439,
+      4259,
+      4510,
+      4582,
+      4490,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8816,
+    "path": "/law/council-of-ministers-regulations-on-the-financial-administration-of-the-federal-government-council-of-ministers-regulations-no-17-1997/",
+    "featured_media": 8817,
+    "modified": "2025-04-12T05:32:31"
+  },
+  "paths": {
+    "dir": "law/1997/8816-council-of-ministers-regulations-on-the-financial-administra",
+    "pdf": "law/1997/8816-council-of-ministers-regulations-on-the-financial-administra/source.pdf",
+    "metadata": "law/1997/8816-council-of-ministers-regulations-on-the-financial-administra/metadata.json",
+    "text": "law/1997/8816-council-of-ministers-regulations-on-the-financial-administra/text.txt",
+    "content": "law/1997/8816-council-of-ministers-regulations-on-the-financial-administra/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:47.964Z",
+  "content": {
+    "file": "law/1997/8816-council-of-ministers-regulations-on-the-financial-administra/content.txt",
+    "chars": 317
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

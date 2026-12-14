@@ -1,0 +1,63 @@
+{
+  "id": 8208,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Registration and Control of Construction Machinery  Proclamation",
+    "am": "የኮንስትራክሽን መሣሪያዎች ምዝገባና ቁጥጥር አዋጅ"
+  },
+  "document_number": "Proclamation No. 177/1998 · አዋጅ ቁጥር 177/1991",
+  "date": "1999-06-29",
+  "date_ethiopian": "ሰኔ 22፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/registration-and-control-of-construction-machinery-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/registration-and-control-of-construction-machinery-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-177-1991.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Infrastructure & Construction",
+      "Licensing & Permits"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4771,
+      37616,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-177-1991.pdf",
+    "source": "catalog",
+    "file": "law/1999/8208-registration-and-control-of-construction-machinery-proclamat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 157928,
+    "sha256": "fd33a81432180bfb83ab1f842343c25b39f85ae6d93d96b3a907dc5a82e3dafe"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8208,
+    "path": "/law/registration-and-control-of-construction-machinery-proclamation/",
+    "featured_media": 8213,
+    "modified": "2025-04-25T12:57:15"
+  },
+  "paths": {
+    "dir": "law/1999/8208-registration-and-control-of-construction-machinery-proclamat",
+    "pdf": "law/1999/8208-registration-and-control-of-construction-machinery-proclamat/source.pdf",
+    "metadata": "law/1999/8208-registration-and-control-of-construction-machinery-proclamat/metadata.json",
+    "text": "law/1999/8208-registration-and-control-of-construction-machinery-proclamat/text.txt",
+    "content": "law/1999/8208-registration-and-control-of-construction-machinery-proclamat/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:54:36.882Z",
+  "content": {
+    "file": "law/1999/8208-registration-and-control-of-construction-machinery-proclamat/content.txt",
+    "chars": 266
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": 8642,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Customs Warehouse License Issuance Council of Ministers Regulations",
+    "am": "የጉምሩክ መጋዘን ስራ ፈቃድ የሚሰጥበትን ሁኔታ ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 24/1997 · ደንብ ቁጥር 24/1990",
+  "date": "1997-12-20",
+  "date_ethiopian": "ታህሣሥ 11፥ 1990",
+  "ethiopian_year": 1990,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/customs-warehouse-license-issuance-council-of-ministers-regulations-council-of-ministers-regulation-no-24-1997/",
+    "canonical": "https://justice.gov.et/am/law/customs-warehouse-license-issuance-council-of-ministers-regulations-council-of-ministers-regulation-no-24-1997/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-24-1990.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Customs & Import Regulations",
+      "Customs & Tariffs",
+      "Export & Import Regulations",
+      "Import Regulations",
+      "Logistics & Supply Chain",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4598,
+      4605,
+      4602,
+      4603,
+      4782,
+      4490,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-24-1990.pdf",
+    "source": "catalog",
+    "file": "law/1997/8642-customs-warehouse-license-issuance-council-of-ministers-regu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1138640,
+    "sha256": "b726eab258f9c29ae286f02a5017e38c7d3bc2cef5f987936113fe0df9864d20"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8642,
+    "path": "/law/customs-warehouse-license-issuance-council-of-ministers-regulations-council-of-ministers-regulation-no-24-1997/",
+    "featured_media": 8643,
+    "modified": "2025-04-12T05:33:18"
+  },
+  "paths": {
+    "dir": "law/1997/8642-customs-warehouse-license-issuance-council-of-ministers-regu",
+    "pdf": "law/1997/8642-customs-warehouse-license-issuance-council-of-ministers-regu/source.pdf",
+    "metadata": "law/1997/8642-customs-warehouse-license-issuance-council-of-ministers-regu/metadata.json",
+    "text": "law/1997/8642-customs-warehouse-license-issuance-council-of-ministers-regu/text.txt",
+    "content": "law/1997/8642-customs-warehouse-license-issuance-council-of-ministers-regu/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:53:05.873Z",
+  "content": {
+    "file": "law/1997/8642-customs-warehouse-license-issuance-council-of-ministers-regu/content.txt",
+    "chars": 328
+  }
+}

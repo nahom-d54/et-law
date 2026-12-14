@@ -1,0 +1,63 @@
+{
+  "id": 7591,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Credit Agreement for Financing Economic Rehabilitation Support Ratification Proclamation",
+    "am": "ለኢኮኖሚ ማሻሻያ ፕሮግራም ድጋፍ ከዓለም  አቀፍ የልማት ማህበር ብድር ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 241/2001 · አዋጅ ቁጥር 241/1993",
+  "date": "2001-06-26",
+  "date_ethiopian": "ሰኔ 19፥ 1993",
+  "ethiopian_year": 1993,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-credit-agreement-for-financing-economic-rehabilitation-support-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-credit-agreement-for-financing-economic-rehabilitation-support-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-241-1993.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Social Development Programs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4584,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-241-1993.pdf",
+    "source": "catalog",
+    "file": "law/2001/7591-international-development-association-credit-agreement-for-f/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 123740,
+    "sha256": "47ed3a23a59ace5f2cba1749bac2464b5a4fd8558675f50f0a8824639f9b186a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7591,
+    "path": "/law/international-development-association-credit-agreement-for-financing-economic-rehabilitation-support-ratification-proclamation/",
+    "featured_media": 7593,
+    "modified": "2025-04-27T06:30:05"
+  },
+  "paths": {
+    "dir": "law/2001/7591-international-development-association-credit-agreement-for-f",
+    "pdf": "law/2001/7591-international-development-association-credit-agreement-for-f/source.pdf",
+    "metadata": "law/2001/7591-international-development-association-credit-agreement-for-f/metadata.json",
+    "text": "law/2001/7591-international-development-association-credit-agreement-for-f/text.txt",
+    "content": "law/2001/7591-international-development-association-credit-agreement-for-f/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:18.989Z",
+  "content": {
+    "file": "law/2001/7591-international-development-association-credit-agreement-for-f/content.txt",
+    "chars": 853
+  }
+}

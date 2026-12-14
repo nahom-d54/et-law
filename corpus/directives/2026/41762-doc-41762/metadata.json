@@ -1,0 +1,64 @@
+{
+  "id": 41762,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1091/2025 Medicine Packaging and Labeling",
+    "am": "መድኃኒት ማሸግ እና ገላጭ ጽሁፍ ማድረግ መመሪያ ቁጥር. 1091/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No. 1091/2025",
+  "date": "2026-03-11",
+  "date_ethiopian": "ሰኔ 02÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%88%98%e1%8b%b5%e1%8a%83%e1%8a%92%e1%89%b5-%e1%88%9b%e1%88%b8%e1%8c%8d-%e1%8a%a5%e1%8a%93-%e1%8c%88%e1%88%8b%e1%8c%ad-%e1%8c%bd%e1%88%81%e1%8d%8d-%e1%88%9b%e1%8b%b5%e1%88%a8%e1%8c%8d-%e1%88%98/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%88%98%e1%8b%b5%e1%8a%83%e1%8a%92%e1%89%b5-%e1%88%9b%e1%88%b8%e1%8c%8d-%e1%8a%a5%e1%8a%93-%e1%8c%88%e1%88%8b%e1%8c%ad-%e1%8c%bd%e1%88%81%e1%8d%8d-%e1%88%9b%e1%8b%b5%e1%88%a8%e1%8c%8d-%e1%88%98/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1091-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%88%98%E1%8B%B5%E1%8A%83%E1%8A%92%E1%89%B5-%E1%88%9B%E1%88%B8%E1%8C%8D-%E1%8A%A5%E1%8A%93-%E1%8C%88%E1%88%8B%E1%8C%AD-%E1%8C%BD%E1%88%81%E1%8D%8D-%E1%88%9B%E1%8B%B5%E1%88%A8%E1%8C%8D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Health & Safety",
+      "Healthcare Services"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4572,
+      36327,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1091-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%88%98%E1%8B%B5%E1%8A%83%E1%8A%92%E1%89%B5-%E1%88%9B%E1%88%B8%E1%8C%8D-%E1%8A%A5%E1%8A%93-%E1%8C%88%E1%88%8B%E1%8C%AD-%E1%8C%BD%E1%88%81%E1%8D%8D-%E1%88%9B%E1%8B%B5%E1%88%A8%E1%8C%8D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41762-doc-41762/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 112907,
+    "sha256": "c8d34feb025520c3f2bce7dc9db45e9ce336b61e5fff2b26bef83bc580c174c3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41762,
+    "path": "/directives/%e1%88%98%e1%8b%b5%e1%8a%83%e1%8a%92%e1%89%b5-%e1%88%9b%e1%88%b8%e1%8c%8d-%e1%8a%a5%e1%8a%93-%e1%8c%88%e1%88%8b%e1%8c%ad-%e1%8c%bd%e1%88%81%e1%8d%8d-%e1%88%9b%e1%8b%b5%e1%88%a8%e1%8c%8d-%e1%88%98/",
+    "featured_media": 41764,
+    "modified": "2026-03-11T12:52:23"
+  },
+  "paths": {
+    "dir": "directives/2026/41762-doc-41762",
+    "pdf": "directives/2026/41762-doc-41762/source.pdf",
+    "metadata": "directives/2026/41762-doc-41762/metadata.json",
+    "text": "directives/2026/41762-doc-41762/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:49.301Z"
+}

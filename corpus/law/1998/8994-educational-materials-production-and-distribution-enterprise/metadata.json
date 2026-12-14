@@ -1,0 +1,67 @@
+{
+  "id": 8994,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Educational Materials Production and Distribution Enterprise Establishment Council of Ministers Regulation",
+    "am": "የትምህርት መሣሪያዎች ማምረቻና ማከፋፈያ ድርጅት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 50/1999 · ደንብ ቁጥር 50/1991",
+  "date": "1998-06-22",
+  "date_ethiopian": "ሰኔ 15፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/educational-materials-production-and-distribution-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-50-1999/",
+    "canonical": "https://justice.gov.et/am/law/educational-materials-production-and-distribution-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-50-1999/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-50-1991.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Corporate & Business Registration",
+      "Education",
+      "Industry & Manufacturing"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4493,
+      4205,
+      4773,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-50-1991.pdf",
+    "source": "catalog",
+    "file": "law/1998/8994-educational-materials-production-and-distribution-enterprise/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 147568,
+    "sha256": "dea1d9d8001e6c4fed01c3f85fb1e1d65e840a017280c2880ded78410f04e3ab"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8994,
+    "path": "/law/educational-materials-production-and-distribution-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-50-1999/",
+    "featured_media": 8996,
+    "modified": "2025-04-16T03:57:25"
+  },
+  "paths": {
+    "dir": "law/1998/8994-educational-materials-production-and-distribution-enterprise",
+    "pdf": "law/1998/8994-educational-materials-production-and-distribution-enterprise/source.pdf",
+    "metadata": "law/1998/8994-educational-materials-production-and-distribution-enterprise/metadata.json",
+    "text": "law/1998/8994-educational-materials-production-and-distribution-enterprise/text.txt",
+    "content": "law/1998/8994-educational-materials-production-and-distribution-enterprise/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:53:41.013Z",
+  "content": {
+    "file": "law/1998/8994-educational-materials-production-and-distribution-enterprise/content.txt",
+    "chars": 286
+  }
+}

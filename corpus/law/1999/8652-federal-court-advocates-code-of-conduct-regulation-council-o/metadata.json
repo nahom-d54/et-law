@@ -1,0 +1,67 @@
+{
+  "id": 8652,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Court Advocates' Code of Conduct Regulation",
+    "am": "የፌዴራል ፍርድ ቤቶች ጠበቆች የሥነ-ምግባር ደንብ"
+  },
+  "document_number": "Regulation No. 57/1999 · ደንብ ቁጥር 57/1992",
+  "date": "1999-09-24",
+  "date_ethiopian": "መስከረም 13፥ 1992",
+  "ethiopian_year": 1992,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-court-advocates-code-of-conduct-regulation-council-of-ministers-regulation-no-57-2000/",
+    "canonical": "https://justice.gov.et/am/law/federal-court-advocates-code-of-conduct-regulation-council-of-ministers-regulation-no-57-2000/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-57-1992.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Courts & Judicial System",
+      "Dispute Resolution & Judiciary",
+      "Legal & Judicial",
+      "Legal Profession & Ethics"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4465,
+      4458,
+      4784,
+      4889,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-57-1992.pdf",
+    "source": "catalog",
+    "file": "law/1999/8652-federal-court-advocates-code-of-conduct-regulation-council-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1495445,
+    "sha256": "35bfb03f70af7a44dbc7e92c619d39692123d514f46c6d2ab7dd2a21c74e5717"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8652,
+    "path": "/law/federal-court-advocates-code-of-conduct-regulation-council-of-ministers-regulation-no-57-2000/",
+    "featured_media": 8654,
+    "modified": "2025-04-16T03:57:22"
+  },
+  "paths": {
+    "dir": "law/1999/8652-federal-court-advocates-code-of-conduct-regulation-council-o",
+    "pdf": "law/1999/8652-federal-court-advocates-code-of-conduct-regulation-council-o/source.pdf",
+    "metadata": "law/1999/8652-federal-court-advocates-code-of-conduct-regulation-council-o/metadata.json",
+    "text": "law/1999/8652-federal-court-advocates-code-of-conduct-regulation-council-o/text.txt",
+    "content": "law/1999/8652-federal-court-advocates-code-of-conduct-regulation-council-o/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:54:46.126Z",
+  "content": {
+    "file": "law/1999/8652-federal-court-advocates-code-of-conduct-regulation-council-o/content.txt",
+    "chars": 214
+  }
+}

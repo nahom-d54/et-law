@@ -1,0 +1,65 @@
+{
+  "id": 8973,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Water Works Design and Supervision Enterprise Establishment Council of Minister  Regulations",
+    "am": "የውሃ ሥራዎች ዲዛይን እና ቁጥጥር ድርጅት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 42/1998 · ደንብ ቁጥር 42/1991",
+  "date": "1998-10-08",
+  "date_ethiopian": "መስከረም 29፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/water-works-design-and-supervision-enterprise-establishment-council-of-minister-regulation-council-of-ministers-regulation-no-42-1999/",
+    "canonical": "https://justice.gov.et/am/law/water-works-design-and-supervision-enterprise-establishment-council-of-minister-regulation-council-of-ministers-regulation-no-42-1999/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-42-1991.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Infrastructure & Construction",
+      "Land & Environment",
+      "Water & Natural Resources Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4771,
+      4456,
+      4478,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-42-1991.pdf",
+    "source": "catalog",
+    "file": "law/1998/8973-water-works-design-and-supervision-enterprise-establishment/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 146720,
+    "sha256": "7ef72b660bc59a38c774474ca6709b51b1c225474e4763bca65919e944105029"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8973,
+    "path": "/law/water-works-design-and-supervision-enterprise-establishment-council-of-minister-regulation-council-of-ministers-regulation-no-42-1999/",
+    "featured_media": 8974,
+    "modified": "2025-04-16T07:10:33"
+  },
+  "paths": {
+    "dir": "law/1998/8973-water-works-design-and-supervision-enterprise-establishment",
+    "pdf": "law/1998/8973-water-works-design-and-supervision-enterprise-establishment/source.pdf",
+    "metadata": "law/1998/8973-water-works-design-and-supervision-enterprise-establishment/metadata.json",
+    "text": "law/1998/8973-water-works-design-and-supervision-enterprise-establishment/text.txt",
+    "content": "law/1998/8973-water-works-design-and-supervision-enterprise-establishment/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:53:50.554Z",
+  "content": {
+    "file": "law/1998/8973-water-works-design-and-supervision-enterprise-establishment/content.txt",
+    "chars": 287
+  }
+}

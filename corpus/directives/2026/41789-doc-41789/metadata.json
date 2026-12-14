@@ -1,0 +1,62 @@
+{
+  "id": 41789,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1098/2026 Quality Declared Seed",
+    "am": "ጥራቱ የተገለጸ ዘር ማስፈጸሚያ መመሪያ ቁጥር 1098/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No. 1098/2026",
+  "date": "2026-03-11",
+  "date_ethiopian": "ሐምሌ 16÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8c%a5%e1%88%ab%e1%89%b1-%e1%8b%a8%e1%89%b0%e1%8c%88%e1%88%88%e1%8c%b8-%e1%8b%98%e1%88%ad-%e1%88%9b%e1%88%b5%e1%8d%88%e1%8c%b8%e1%88%9a%e1%8b%ab-%e1%88%98%e1%88%98%e1%88%aa%e1%8b%ab-%e1%89%81/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8c%a5%e1%88%ab%e1%89%b1-%e1%8b%a8%e1%89%b0%e1%8c%88%e1%88%88%e1%8c%b8-%e1%8b%98%e1%88%ad-%e1%88%9b%e1%88%b5%e1%8d%88%e1%8c%b8%e1%88%9a%e1%8b%ab-%e1%88%98%e1%88%98%e1%88%aa%e1%8b%ab-%e1%89%81/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1098-2017-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8C%A5%E1%88%AB%E1%89%B1-%E1%8B%A8%E1%89%B0%E1%8C%88%E1%88%88%E1%8C%B8-%E1%8B%98%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1098-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture",
+      "Agriculture & Rural Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4217,
+      4508,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1098-2017-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8C%A5%E1%88%AB%E1%89%B1-%E1%8B%A8%E1%89%B0%E1%8C%88%E1%88%88%E1%8C%B8-%E1%8B%98%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1098-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41789-doc-41789/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 508074,
+    "sha256": "6e5dfa649667085b576ce00119f62cd5f9ad66d18d0c77e6cd9bf8eb5781aa67"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41789,
+    "path": "/directives/%e1%8c%a5%e1%88%ab%e1%89%b1-%e1%8b%a8%e1%89%b0%e1%8c%88%e1%88%88%e1%8c%b8-%e1%8b%98%e1%88%ad-%e1%88%9b%e1%88%b5%e1%8d%88%e1%8c%b8%e1%88%9a%e1%8b%ab-%e1%88%98%e1%88%98%e1%88%aa%e1%8b%ab-%e1%89%81/",
+    "featured_media": 41791,
+    "modified": "2026-03-11T15:21:19"
+  },
+  "paths": {
+    "dir": "directives/2026/41789-doc-41789",
+    "pdf": "directives/2026/41789-doc-41789/source.pdf",
+    "metadata": "directives/2026/41789-doc-41789/metadata.json",
+    "text": "directives/2026/41789-doc-41789/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:58.061Z"
+}

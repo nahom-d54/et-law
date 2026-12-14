@@ -1,0 +1,57 @@
+{
+  "id": 8287,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Negarit Gazeta Establishment Proclamation",
+    "am": "የፌዴራል ነጋሪት ጋዜጣ ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 3/1995 · አዋጅ ቁጥር 3/1987",
+  "date": "1995-08-22",
+  "date_ethiopian": "ነሐሴ 16፥ 1987",
+  "ethiopian_year": 1987,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-negarit-gazeta-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/federal-negarit-gazeta-establishment-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      26425,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8287,
+    "path": "/law/federal-negarit-gazeta-establishment-proclamation/",
+    "featured_media": 8288,
+    "modified": "2025-04-23T21:22:56"
+  },
+  "paths": {
+    "dir": "law/1995/8287-federal-negarit-gazeta-establishment-proclamation",
+    "pdf": "law/1995/8287-federal-negarit-gazeta-establishment-proclamation/source.pdf",
+    "metadata": "law/1995/8287-federal-negarit-gazeta-establishment-proclamation/metadata.json",
+    "text": "law/1995/8287-federal-negarit-gazeta-establishment-proclamation/text.txt",
+    "content": "law/1995/8287-federal-negarit-gazeta-establishment-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:51:37.093Z",
+  "content": {
+    "file": "law/1995/8287-federal-negarit-gazeta-establishment-proclamation/content.txt",
+    "chars": 227
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

@@ -1,0 +1,61 @@
+{
+  "id": 8308,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "1989 Fiscal Year Budget Proclamation",
+    "am": "1989 በጀት ዓመት የበጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 39/1996 · አዋጅ ቁጥር 39/1988",
+  "date": "1996-07-04",
+  "date_ethiopian": "ሰኔ 27፥ 1988",
+  "ethiopian_year": 1988,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/1989-fiscal-year-budget-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/1989-fiscal-year-budget-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-39-1988.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-39-1988.pdf",
+    "source": "catalog",
+    "file": "law/1996/8308-1989-fiscal-year-budget-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6682995,
+    "sha256": "e3f26213b8b6efb1b8f8485125ec8240a17c5e89a533379d32c229d9b3a9185e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8308,
+    "path": "/law/1989-fiscal-year-budget-proclamation/",
+    "featured_media": 8320,
+    "modified": "2025-04-24T14:01:31"
+  },
+  "paths": {
+    "dir": "law/1996/8308-1989-fiscal-year-budget-proclamation",
+    "pdf": "law/1996/8308-1989-fiscal-year-budget-proclamation/source.pdf",
+    "metadata": "law/1996/8308-1989-fiscal-year-budget-proclamation/metadata.json",
+    "text": "law/1996/8308-1989-fiscal-year-budget-proclamation/text.txt",
+    "content": "law/1996/8308-1989-fiscal-year-budget-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:05.032Z",
+  "content": {
+    "file": "law/1996/8308-1989-fiscal-year-budget-proclamation/content.txt",
+    "chars": 801
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": 42696,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Public Property Audit Directive",
+    "am": "የመንግስት ንብረት ኦዲት መመሪያ"
+  },
+  "document_number": "Directive No.190/2026",
+  "date": "2026-06-03",
+  "date_ethiopian": "ግንቦት 26፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/public-property-audit-directive/",
+    "canonical": "https://justice.gov.et/am/directives/public-property-audit-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/06/190-PUBLIC-PROPERTY-AUDIT-DIRECTIVE-No.-190-2026-5.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4443,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/06/190-PUBLIC-PROPERTY-AUDIT-DIRECTIVE-No.-190-2026-5.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42696-public-property-audit-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 471424,
+    "sha256": "de267b265092fe744a12e64bac452e8e84945405f9339e128913371a903a962c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42696,
+    "path": "/directives/public-property-audit-directive/",
+    "featured_media": 42704,
+    "modified": "2026-06-05T13:48:55"
+  },
+  "paths": {
+    "dir": "directives/2026/42696-public-property-audit-directive",
+    "pdf": "directives/2026/42696-public-property-audit-directive/source.pdf",
+    "metadata": "directives/2026/42696-public-property-audit-directive/metadata.json",
+    "text": "directives/2026/42696-public-property-audit-directive/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:45.418Z"
+}

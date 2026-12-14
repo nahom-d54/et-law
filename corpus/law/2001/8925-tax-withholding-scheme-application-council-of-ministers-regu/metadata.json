@@ -1,0 +1,67 @@
+{
+  "id": 8925,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Tax Withholding Scheme Application Council of Ministers Regulations",
+    "am": "ከተከፋይ ሂሳብ ላይ ግብር ቀንሶ ገቢ የማድረግን ሥርዓት ተፈጻሚነት ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 75/2001 · ደንብ ቁጥር 75/1993",
+  "date": "2001-06-29",
+  "date_ethiopian": "ሰኔ 22፥ 1993",
+  "ethiopian_year": 1993,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/tax-withholding-scheme-application-council-of-ministers-regulations-regulation-no-75-2001/",
+    "canonical": "https://justice.gov.et/am/law/tax-withholding-scheme-application-council-of-ministers-regulations-regulation-no-75-2001/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-75-1993.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Finance",
+      "Finance & Budgeting",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4259,
+      4510,
+      4490,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-75-1993.pdf",
+    "source": "catalog",
+    "file": "law/2001/8925-tax-withholding-scheme-application-council-of-ministers-regu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 166848,
+    "sha256": "31f0d83af24d9d354c6dd99bfdfe7092634922d0706b79ef2153db5482bf01df"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8925,
+    "path": "/law/tax-withholding-scheme-application-council-of-ministers-regulations-regulation-no-75-2001/",
+    "featured_media": 8926,
+    "modified": "2025-04-12T05:15:17"
+  },
+  "paths": {
+    "dir": "law/2001/8925-tax-withholding-scheme-application-council-of-ministers-regu",
+    "pdf": "law/2001/8925-tax-withholding-scheme-application-council-of-ministers-regu/source.pdf",
+    "metadata": "law/2001/8925-tax-withholding-scheme-application-council-of-ministers-regu/metadata.json",
+    "text": "law/2001/8925-tax-withholding-scheme-application-council-of-ministers-regu/text.txt",
+    "content": "law/2001/8925-tax-withholding-scheme-application-council-of-ministers-regu/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:29.300Z",
+  "content": {
+    "file": "law/2001/8925-tax-withholding-scheme-application-council-of-ministers-regu/content.txt",
+    "chars": 287
+  }
+}

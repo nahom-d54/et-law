@@ -1,0 +1,63 @@
+{
+  "id": 7960,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Convention Establishing the World Intellectual Property Organization Accession  Proclamation",
+    "am": "የአለም አዕምሮአዊ ንብረት ድርጅት ማቋቋሚያ ኮንቬንሽንን ለመቀበል የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 90/1997 · አዋጅ ቁጥር 90/1990",
+  "date": "1997-10-23",
+  "date_ethiopian": "ጥቅምት 13፥ 1990",
+  "ethiopian_year": 1990,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-convention-establishing-the-world-intellectual-property-organization-accession-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-convention-establishing-the-world-intellectual-property-organization-accession-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-90-1990.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Intellectual Property (Patents, Trademarks, Copyrights)",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4489,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-90-1990.pdf",
+    "source": "catalog",
+    "file": "law/1997/7960-the-convention-establishing-the-world-intellectual-property/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 308397,
+    "sha256": "cc804a6d0db2e0d67623f30789c79572cc21dd11099d67017f915acd67cae5ad"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7960,
+    "path": "/law/the-convention-establishing-the-world-intellectual-property-organization-accession-proclamation/",
+    "featured_media": 7966,
+    "modified": "2025-05-05T13:04:59"
+  },
+  "paths": {
+    "dir": "law/1997/7960-the-convention-establishing-the-world-intellectual-property",
+    "pdf": "law/1997/7960-the-convention-establishing-the-world-intellectual-property/source.pdf",
+    "metadata": "law/1997/7960-the-convention-establishing-the-world-intellectual-property/metadata.json",
+    "text": "law/1997/7960-the-convention-establishing-the-world-intellectual-property/text.txt",
+    "content": "law/1997/7960-the-convention-establishing-the-world-intellectual-property/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:56.082Z",
+  "content": {
+    "file": "law/1997/7960-the-convention-establishing-the-world-intellectual-property/content.txt",
+    "chars": 580
+  }
+}

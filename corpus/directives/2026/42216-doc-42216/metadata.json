@@ -1,0 +1,62 @@
+{
+  "id": 42216,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Value Added Tax Refund Determination Directive",
+    "am": "የተጨማሪ እሴት ታክስ ተመላሽ የሚደረግበትን ሁኔታ ለመወሰን የወጣ መመሪያ"
+  },
+  "document_number": "Directive No.1132/2026",
+  "date": "2026-04-18",
+  "date_ethiopian": "ሚያዝያ 9፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%89%b0%e1%8c%a8%e1%88%9b%e1%88%aa-%e1%8a%a5%e1%88%b4%e1%89%b5-%e1%89%b3%e1%8a%ad%e1%88%b5-%e1%89%b0%e1%88%98%e1%88%8b%e1%88%bd-%e1%8b%a8%e1%88%9a%e1%8b%b0%e1%88%a8%e1%8c%8d%e1%89%a0/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%89%b0%e1%8c%a8%e1%88%9b%e1%88%aa-%e1%8a%a5%e1%88%b4%e1%89%b5-%e1%89%b3%e1%8a%ad%e1%88%b5-%e1%89%b0%e1%88%98%e1%88%8b%e1%88%bd-%e1%8b%a8%e1%88%9a%e1%8b%b0%e1%88%a8%e1%8c%8d%e1%89%a0/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/04/1132_Value_Added_Tax_Refund_Determination_Directive_No_1132_2026.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Revenue",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4239,
+      4490,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/04/1132_Value_Added_Tax_Refund_Determination_Directive_No_1132_2026.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42216-doc-42216/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 246826,
+    "sha256": "e075a14d859980d939ef37b20d3c20a93453709d95093e604cbef1f52bf94e9d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42216,
+    "path": "/directives/%e1%8b%a8%e1%89%b0%e1%8c%a8%e1%88%9b%e1%88%aa-%e1%8a%a5%e1%88%b4%e1%89%b5-%e1%89%b3%e1%8a%ad%e1%88%b5-%e1%89%b0%e1%88%98%e1%88%8b%e1%88%bd-%e1%8b%a8%e1%88%9a%e1%8b%b0%e1%88%a8%e1%8c%8d%e1%89%a0/",
+    "featured_media": 42218,
+    "modified": "2026-04-18T12:18:13"
+  },
+  "paths": {
+    "dir": "directives/2026/42216-doc-42216",
+    "pdf": "directives/2026/42216-doc-42216/source.pdf",
+    "metadata": "directives/2026/42216-doc-42216/metadata.json",
+    "text": "directives/2026/42216-doc-42216/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:00.772Z"
+}

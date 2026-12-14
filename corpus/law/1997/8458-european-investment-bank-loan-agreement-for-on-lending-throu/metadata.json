@@ -1,0 +1,63 @@
+{
+  "id": 8458,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "European Investment Bank Loan Agreement for on-Lending Through the Development Bank of Ethiopia, to Small and Medium-sized Private Sector Enterprises Ratification Proclamation",
+    "am": "በግል ክፍለ ኢኮኖሚ ለተሠማሩት አነስተኛና መካከለኛ ድርጅቶች በኢትዮጵያ ልማት ባንክ አማካይነት በመልሶ ማበደር የሚተላለፉ ከአዉሮፓ ኢንቨስትመንት ባንክ ብድር ለማግኘት የተፈረመው የብድር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 85/1997 · አዋጅ ቁጥር 85/1989",
+  "date": "1997-07-03",
+  "date_ethiopian": "ሰኔ 26፥ 1989",
+  "ethiopian_year": 1989,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/european-investment-bank-loan-agreement-for-on-lending-through-the-development-bank-of-ethiopia-to-small-and-medium-sized-private-sector-enterprises-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/european-investment-bank-loan-agreement-for-on-lending-through-the-development-bank-of-ethiopia-to-small-and-medium-sized-private-sector-enterprises-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-85-1989.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Entrepreneurship & Small Business Development",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4586,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-85-1989.pdf",
+    "source": "catalog",
+    "file": "law/1997/8458-european-investment-bank-loan-agreement-for-on-lending-throu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 115322,
+    "sha256": "a651b6dd102bd4cd10e80fec327cb1102b7859bc6592bb533db5f21e59df1f49"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8458,
+    "path": "/law/european-investment-bank-loan-agreement-for-on-lending-through-the-development-bank-of-ethiopia-to-small-and-medium-sized-private-sector-enterprises-ratification-proclamation/",
+    "featured_media": 8460,
+    "modified": "2025-05-05T13:03:03"
+  },
+  "paths": {
+    "dir": "law/1997/8458-european-investment-bank-loan-agreement-for-on-lending-throu",
+    "pdf": "law/1997/8458-european-investment-bank-loan-agreement-for-on-lending-throu/source.pdf",
+    "metadata": "law/1997/8458-european-investment-bank-loan-agreement-for-on-lending-throu/metadata.json",
+    "text": "law/1997/8458-european-investment-bank-loan-agreement-for-on-lending-throu/text.txt",
+    "content": "law/1997/8458-european-investment-bank-loan-agreement-for-on-lending-throu/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:50.098Z",
+  "content": {
+    "file": "law/1997/8458-european-investment-bank-loan-agreement-for-on-lending-throu/content.txt",
+    "chars": 814
+  }
+}

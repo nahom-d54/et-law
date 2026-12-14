@@ -1,0 +1,62 @@
+{
+  "id": 43701,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Food, Medicine, Health and Health Related Health Professionals Service Fee Control Directive",
+    "am": "የምግብ፣ መድሃኒት፣ ጤናና ጤና ነክ እና የጤና ባለሞያዎች የአገልግሎት ክፍያ ተመን ቁጥጥር መመሪያ"
+  },
+  "document_number": "Directive No. 20/2026",
+  "date": "2026-10-07",
+  "date_ethiopian": "መስከረም 19፥2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/food-medicine-health-and-health-related-health-professionals-service-fee-control-directive/",
+    "canonical": "https://justice.gov.et/am/directives/food-medicine-health-and-health-related-health-professionals-service-fee-control-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/10/20_%E1%8B%A8%E1%88%9D%E1%8C%8D%E1%89%A5%E1%8D%A3_%E1%88%98%E1%8B%B5%E1%88%83%E1%8A%92%E1%89%B5%E1%8D%A3_%E1%8C%A4%E1%8A%93%E1%8A%93_%E1%8C%A4%E1%8A%93_%E1%8A%90%E1%8A%AD_%E1%8A%A5%E1%8A%93_%E1%8B%A8%E1%8C%A4%E1%8A%93_%E1%89%A3%E1%88%88%E1%88%9E%E1%8B%AB%E1%8B%8E%E1%89%BD_%E1%8B%A8%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B5_%E1%8A%AD%E1%8D%8D%E1%8B%AB_%E1%89%B0%E1%88%98%E1%8A%95_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_20.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Food & Nutrition",
+      "Health"
+    ],
+    "regions": [
+      "Dire Dawa"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4774,
+      4219,
+      4549,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/10/20_%E1%8B%A8%E1%88%9D%E1%8C%8D%E1%89%A5%E1%8D%A3_%E1%88%98%E1%8B%B5%E1%88%83%E1%8A%92%E1%89%B5%E1%8D%A3_%E1%8C%A4%E1%8A%93%E1%8A%93_%E1%8C%A4%E1%8A%93_%E1%8A%90%E1%8A%AD_%E1%8A%A5%E1%8A%93_%E1%8B%A8%E1%8C%A4%E1%8A%93_%E1%89%A3%E1%88%88%E1%88%9E%E1%8B%AB%E1%8B%8E%E1%89%BD_%E1%8B%A8%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B5_%E1%8A%AD%E1%8D%8D%E1%8B%AB_%E1%89%B0%E1%88%98%E1%8A%95_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_20.pdf",
+    "source": "catalog",
+    "file": "directives/2026/43701-food-medicine-health-and-health-related-health-professionals/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 902039,
+    "sha256": "3ed3eadf19f27228087a0067eba888c5ca2f49a90f5de02c49c53a8af59b0f59"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 43701,
+    "path": "/directives/food-medicine-health-and-health-related-health-professionals-service-fee-control-directive/",
+    "featured_media": 43706,
+    "modified": "2026-10-07T10:30:52"
+  },
+  "paths": {
+    "dir": "directives/2026/43701-food-medicine-health-and-health-related-health-professionals",
+    "pdf": "directives/2026/43701-food-medicine-health-and-health-related-health-professionals/source.pdf",
+    "metadata": "directives/2026/43701-food-medicine-health-and-health-related-health-professionals/metadata.json",
+    "text": "directives/2026/43701-food-medicine-health-and-health-related-health-professionals/text.txt",
+    "content": "directives/2026/43701-food-medicine-health-and-health-related-health-professionals/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:02.909Z"
+}

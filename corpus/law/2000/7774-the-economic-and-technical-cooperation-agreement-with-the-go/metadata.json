@@ -1,0 +1,61 @@
+{
+  "id": 7774,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Economic and Technical Cooperation Agreement with the Government of the Hellenic Republic Ratification Proclamation",
+    "am": "ከግሪክ መንግሥት ጋር የተደረገው የኢኮኖሚና የቴክኒክና ትብብር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 222/2000 · አዋጅ ቁጥር 222/1993",
+  "date": "2000-11-30",
+  "date_ethiopian": "ኅዳር 21፥ 1993",
+  "ethiopian_year": 1993,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-economic-and-technical-cooperation-agreement-with-the-government-of-the-hellenic-republic-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-economic-and-technical-cooperation-agreement-with-the-government-of-the-hellenic-republic-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-222-1993.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-222-1993.pdf",
+    "source": "catalog",
+    "file": "law/2000/7774-the-economic-and-technical-cooperation-agreement-with-the-go/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 104646,
+    "sha256": "ff4b22a9494a372ec7e1a14aeec87cf3f5b79fe76912bd6b131cb37a9cf311ea"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7774,
+    "path": "/law/the-economic-and-technical-cooperation-agreement-with-the-government-of-the-hellenic-republic-ratification-proclamation/",
+    "featured_media": 7784,
+    "modified": "2025-04-25T15:42:45"
+  },
+  "paths": {
+    "dir": "law/2000/7774-the-economic-and-technical-cooperation-agreement-with-the-go",
+    "pdf": "law/2000/7774-the-economic-and-technical-cooperation-agreement-with-the-go/source.pdf",
+    "metadata": "law/2000/7774-the-economic-and-technical-cooperation-agreement-with-the-go/metadata.json",
+    "text": "law/2000/7774-the-economic-and-technical-cooperation-agreement-with-the-go/text.txt",
+    "content": "law/2000/7774-the-economic-and-technical-cooperation-agreement-with-the-go/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:56:46.854Z",
+  "content": {
+    "file": "law/2000/7774-the-economic-and-technical-cooperation-agreement-with-the-go/content.txt",
+    "chars": 790
+  }
+}

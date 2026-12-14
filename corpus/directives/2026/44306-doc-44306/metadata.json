@@ -1,0 +1,72 @@
+{
+  "id": 44306,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No. 1150/2026 ETHIOPIAN CAPITAL MARKET AUTHORITY DIRECTIVE ON OPERATION OF COLLECTIVE INVESTMENT SCHEMES",
+    "am": "የኢትዮጵያ የካፒታል ገበያ ባለስልጣን የጋራ ኢንቨስትመንት ፈንድ አሠራር መመሪያ ቁጥር 1150/2019"
+  },
+  "document_number": "1150/2026",
+  "date": "2026-10-27",
+  "date_ethiopian": "1150/2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%8b%a8%e1%8a%ab%e1%8d%92%e1%89%b3%e1%88%8d-%e1%8c%88%e1%89%a0%e1%8b%ab-%e1%89%a3%e1%88%88%e1%88%b5%e1%88%8d%e1%8c%a3%e1%8a%95-%e1%8b%a8/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%8b%a8%e1%8a%ab%e1%8d%92%e1%89%b3%e1%88%8d-%e1%8c%88%e1%89%a0%e1%8b%ab-%e1%89%a3%e1%88%88%e1%88%b5%e1%88%8d%e1%8c%a3%e1%8a%95-%e1%8b%a8/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/10/1150_Collective_Investment_Schemes_Operation_Directive_No_1150_2026.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Commercial & Business",
+      "Finance & Investment",
+      "Financial Markets",
+      "Investment & Finance",
+      "Investment Law & Policy"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4453,
+      4516,
+      4581,
+      4884,
+      4596,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/10/1150_Collective_Investment_Schemes_Operation_Directive_No_1150_2026.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44306-doc-44306/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 915162,
+    "sha256": "043a795d1fa66da6e6ffc2633d6ed5066e09e5e1596a5fd0b7067dcb3cd45bb1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44306,
+    "path": "/directives/%e1%8b%a8%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%8b%a8%e1%8a%ab%e1%8d%92%e1%89%b3%e1%88%8d-%e1%8c%88%e1%89%a0%e1%8b%ab-%e1%89%a3%e1%88%88%e1%88%b5%e1%88%8d%e1%8c%a3%e1%8a%95-%e1%8b%a8/",
+    "featured_media": null,
+    "modified": "2026-10-27T14:51:18"
+  },
+  "paths": {
+    "dir": "directives/2026/44306-doc-44306",
+    "pdf": "directives/2026/44306-doc-44306/source.pdf",
+    "metadata": "directives/2026/44306-doc-44306/metadata.json",
+    "text": "directives/2026/44306-doc-44306/text.txt",
+    "content": "directives/2026/44306-doc-44306/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:03.351Z",
+  "content": {
+    "file": "directives/2026/44306-doc-44306/content.txt",
+    "chars": 956
+  }
+}

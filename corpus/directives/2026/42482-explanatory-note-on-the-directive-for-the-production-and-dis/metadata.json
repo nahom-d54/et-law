@@ -1,0 +1,57 @@
+{
+  "id": 42482,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on the Directive for the Production and Dissemination of Health Service Advertisements",
+    "am": "የጤና አገልግሎት ማስታወቂያ ዝግጅት እና ስርጭት ረቂቅ መመሪያ ላይ የተዘጋጀ ማብራርያ"
+  },
+  "document_number": "Directive No.1134/2026",
+  "date": "2026-05-07",
+  "date_ethiopian": "ሚያዝያ 29÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/explanatory-note-on-the-directive-for-the-production-and-dissemination-of-health-service-advertisements/",
+    "canonical": "https://justice.gov.et/am/directives/explanatory-note-on-the-directive-for-the-production-and-dissemination-of-health-service-advertisements/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/05/1134_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%8C%A4%E1%8A%93_%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B5_%E1%88%9B%E1%88%B5%E1%89%B3%E1%8B%88%E1%89%82%E1%8B%AB_%E1%8B%9D%E1%8C%8D%E1%8C%85%E1%89%B5_%E1%8A%A5%E1%8A%93_%E1%88%B5%E1%88%AD%E1%8C%AD%E1%89%B5_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health"
+    ],
+    "regions": [],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4219,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/05/1134_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%8C%A4%E1%8A%93_%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B5_%E1%88%9B%E1%88%B5%E1%89%B3%E1%8B%88%E1%89%82%E1%8B%AB_%E1%8B%9D%E1%8C%8D%E1%8C%85%E1%89%B5_%E1%8A%A5%E1%8A%93_%E1%88%B5%E1%88%AD%E1%8C%AD%E1%89%B5_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42482-explanatory-note-on-the-directive-for-the-production-and-dis/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 98945,
+    "sha256": "51ff9daa93be10b323f8bc95c7e7c0f1d5f791781e2dde9a7eee7bc24ac6b623"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42482,
+    "path": "/directives/explanatory-note-on-the-directive-for-the-production-and-dissemination-of-health-service-advertisements/",
+    "featured_media": 42489,
+    "modified": "2026-05-07T16:26:58"
+  },
+  "paths": {
+    "dir": "directives/2026/42482-explanatory-note-on-the-directive-for-the-production-and-dis",
+    "pdf": "directives/2026/42482-explanatory-note-on-the-directive-for-the-production-and-dis/source.pdf",
+    "metadata": "directives/2026/42482-explanatory-note-on-the-directive-for-the-production-and-dis/metadata.json",
+    "text": "directives/2026/42482-explanatory-note-on-the-directive-for-the-production-and-dis/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:26.703Z"
+}

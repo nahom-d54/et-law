@@ -1,0 +1,72 @@
+{
+  "id": 44315,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No. 1151/2019 Federal Government Owned Enterprises Write-off Implementation Directive",
+    "am": "በፌዴራል መንግሥት ባለቤትነት የተያዙ የልማት ድርጅቶች የሂሳብ ስረዛ አፈፃፀም መመሪያ Directive ቁጥር 1151/2026"
+  },
+  "document_number": "1151/2026",
+  "date": "2026-10-27",
+  "date_ethiopian": "1151/2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%89%a0%e1%8d%8c%e1%8b%b4%e1%88%ab%e1%88%8d-%e1%88%98%e1%8a%95%e1%8c%8d%e1%88%a5%e1%89%b5-%e1%89%a3%e1%88%88%e1%89%a4%e1%89%b5%e1%8a%90%e1%89%b5-%e1%8b%a8%e1%89%b0%e1%8b%ab%e1%8b%99-%e1%8b%a8/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%89%a0%e1%8d%8c%e1%8b%b4%e1%88%ab%e1%88%8d-%e1%88%98%e1%8a%95%e1%8c%8d%e1%88%a5%e1%89%b5-%e1%89%a3%e1%88%88%e1%89%a4%e1%89%b5%e1%8a%90%e1%89%b5-%e1%8b%a8%e1%89%b0%e1%8b%ab%e1%8b%99-%e1%8b%a8/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/10/1151_%E1%89%A0%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D_%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%A5%E1%89%B5_%E1%89%A3%E1%88%88%E1%89%A4%E1%89%B5%E1%8A%90%E1%89%B5_%E1%8B%A8%E1%89%B0%E1%8B%AB%E1%8B%99_%E1%8B%A8%E1%88%8D%E1%88%9B%E1%89%B5_%E1%8B%B5%E1%88%AD%E1%8C%85%E1%89%B6%E1%89%BD_%E1%8B%A8%E1%88%82%E1%88%B3%E1%89%A5_%E1%88%B5%E1%88%A8%E1%8B%9B_%E1%8A%A0%E1%8D%88%E1%8D%83%E1%8D%80%E1%88%9D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Accounting & Taxation",
+      "Commercial & Business",
+      "Corporate Governance",
+      "Public Procurement & Asset Disposal",
+      "Transparency & Accountability"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4890,
+      4453,
+      4770,
+      4555,
+      5479,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/10/1151_%E1%89%A0%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D_%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%A5%E1%89%B5_%E1%89%A3%E1%88%88%E1%89%A4%E1%89%B5%E1%8A%90%E1%89%B5_%E1%8B%A8%E1%89%B0%E1%8B%AB%E1%8B%99_%E1%8B%A8%E1%88%8D%E1%88%9B%E1%89%B5_%E1%8B%B5%E1%88%AD%E1%8C%85%E1%89%B6%E1%89%BD_%E1%8B%A8%E1%88%82%E1%88%B3%E1%89%A5_%E1%88%B5%E1%88%A8%E1%8B%9B_%E1%8A%A0%E1%8D%88%E1%8D%83%E1%8D%80%E1%88%9D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44315-doc-44315/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 674293,
+    "sha256": "d0b656cabfa930e924f22572bb57de5e892eed2171305e24b344a90e93952149"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44315,
+    "path": "/directives/%e1%89%a0%e1%8d%8c%e1%8b%b4%e1%88%ab%e1%88%8d-%e1%88%98%e1%8a%95%e1%8c%8d%e1%88%a5%e1%89%b5-%e1%89%a3%e1%88%88%e1%89%a4%e1%89%b5%e1%8a%90%e1%89%b5-%e1%8b%a8%e1%89%b0%e1%8b%ab%e1%8b%99-%e1%8b%a8/",
+    "featured_media": null,
+    "modified": "2026-10-27T15:13:08"
+  },
+  "paths": {
+    "dir": "directives/2026/44315-doc-44315",
+    "pdf": "directives/2026/44315-doc-44315/source.pdf",
+    "metadata": "directives/2026/44315-doc-44315/metadata.json",
+    "text": "directives/2026/44315-doc-44315/text.txt",
+    "content": "directives/2026/44315-doc-44315/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:03.608Z",
+  "content": {
+    "file": "directives/2026/44315-doc-44315/content.txt",
+    "chars": 921
+  }
+}

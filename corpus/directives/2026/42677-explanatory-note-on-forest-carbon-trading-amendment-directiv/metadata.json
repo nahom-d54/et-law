@@ -1,0 +1,62 @@
+{
+  "id": 42677,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Forest Carbon Trading (Amendment) Directive",
+    "am": "የደን ካርበን ግብይት መመሪያ ማብራሪያ"
+  },
+  "document_number": "Directive No. 1141/2026",
+  "date": "2026-05-29",
+  "date_ethiopian": "ግንቦት 20፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/explanatory-note-on-forest-carbon-trading-amendment-directive/",
+    "canonical": "https://justice.gov.et/am/directives/explanatory-note-on-forest-carbon-trading-amendment-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/05/1141_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%B0%E1%8A%95_%E1%8A%AB%E1%88%AD%E1%89%A0%E1%8A%95_%E1%8C%8D%E1%89%A5%E1%8B%AD%E1%89%B5_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_1141_2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture",
+      "Environment & Natural Resources"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4217,
+      4500,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/05/1141_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%B0%E1%8A%95_%E1%8A%AB%E1%88%AD%E1%89%A0%E1%8A%95_%E1%8C%8D%E1%89%A5%E1%8B%AD%E1%89%B5_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_1141_2018.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42677-explanatory-note-on-forest-carbon-trading-amendment-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 265408,
+    "sha256": "f5b258264548dd62f42a86acf5db02d962a71fc3295684f01a16cb9c52adaa1c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42677,
+    "path": "/directives/explanatory-note-on-forest-carbon-trading-amendment-directive/",
+    "featured_media": 42681,
+    "modified": "2026-05-29T10:45:53"
+  },
+  "paths": {
+    "dir": "directives/2026/42677-explanatory-note-on-forest-carbon-trading-amendment-directiv",
+    "pdf": "directives/2026/42677-explanatory-note-on-forest-carbon-trading-amendment-directiv/source.pdf",
+    "metadata": "directives/2026/42677-explanatory-note-on-forest-carbon-trading-amendment-directiv/metadata.json",
+    "text": "directives/2026/42677-explanatory-note-on-forest-carbon-trading-amendment-directiv/text.txt",
+    "content": "directives/2026/42677-explanatory-note-on-forest-carbon-trading-amendment-directiv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:40:44.836Z"
+}

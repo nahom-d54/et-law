@@ -1,0 +1,68 @@
+{
+  "id": 44443,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No 1160/2026 Non-formal Accelerated Education Program Implementation Directive",
+    "am": "መደበኛ ያልሆነ የተፋጠነ ትምህርት መርሃ-ግብር (ALP) ማስፈጸሚያ መመሪያ ቁጥር 1160/2019"
+  },
+  "document_number": "1160/2026",
+  "date": "2026-11-05",
+  "date_ethiopian": "ጥቅምት 05÷ 2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%88%98%e1%8b%b0%e1%89%a0%e1%8a%9b-%e1%8b%ab%e1%88%8d%e1%88%86%e1%8a%90-%e1%8b%a8%e1%89%b0%e1%8d%8b%e1%8c%a0%e1%8a%90-%e1%89%b5%e1%88%9d%e1%88%85%e1%88%ad%e1%89%b5-%e1%88%98%e1%88%ad%e1%88%83-2/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%88%98%e1%8b%b0%e1%89%a0%e1%8a%9b-%e1%8b%ab%e1%88%8d%e1%88%86%e1%8a%90-%e1%8b%a8%e1%89%b0%e1%8d%8b%e1%8c%a0%e1%8a%90-%e1%89%b5%e1%88%9d%e1%88%85%e1%88%ad%e1%89%b5-%e1%88%98%e1%88%ad%e1%88%83-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/1160_Non_Formal_Accelerated_Education_Implementation_Directive_No.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education",
+      "Education & Academic Regulations",
+      "Education & Training"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4205,
+      4471,
+      4590,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/1160_Non_Formal_Accelerated_Education_Implementation_Directive_No.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44443-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 297700,
+    "sha256": "c47c89bccc637b3d5504bcce7b1e35b026f841f1d020129fdaf6da70ce5b7158"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44443,
+    "path": "/directives/%e1%88%98%e1%8b%b0%e1%89%a0%e1%8a%9b-%e1%8b%ab%e1%88%8d%e1%88%86%e1%8a%90-%e1%8b%a8%e1%89%b0%e1%8d%8b%e1%8c%a0%e1%8a%90-%e1%89%b5%e1%88%9d%e1%88%85%e1%88%ad%e1%89%b5-%e1%88%98%e1%88%ad%e1%88%83-2/",
+    "featured_media": null,
+    "modified": "2026-11-05T11:28:06"
+  },
+  "paths": {
+    "dir": "directives/2026/44443-2",
+    "pdf": "directives/2026/44443-2/source.pdf",
+    "metadata": "directives/2026/44443-2/metadata.json",
+    "text": "directives/2026/44443-2/text.txt",
+    "content": "directives/2026/44443-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:05.824Z",
+  "content": {
+    "file": "directives/2026/44443-2/content.txt",
+    "chars": 939
+  }
+}

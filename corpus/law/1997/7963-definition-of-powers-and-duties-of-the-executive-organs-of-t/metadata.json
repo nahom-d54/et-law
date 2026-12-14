@@ -1,0 +1,61 @@
+{
+  "id": 7963,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Definition of Powers and Duties of the Executive Organs of the Federal Democratic Republic of Ethiopia (Amendment) Proclamation",
+    "am": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ አስፈፃሚ አካላትን ስልጣንና ተግባር ለመወሰን የወጣ ማሻሻያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 93/1997 · አዋጅ ቁጥር 93/1990",
+  "date": "1997-10-23",
+  "date_ethiopian": "ጥቅምት 13፥ 1990",
+  "ethiopian_year": 1990,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation-7/",
+    "canonical": "https://justice.gov.et/am/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation-7/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-93-1990.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Legislative Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4595,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-93-1990.pdf",
+    "source": "catalog",
+    "file": "law/1997/7963-definition-of-powers-and-duties-of-the-executive-organs-of-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 382679,
+    "sha256": "4fc513ef527aab9d7540c97e3e4e5d5c3997a3990169e3238f63f96e964b8631"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7963,
+    "path": "/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation-7/",
+    "featured_media": 7970,
+    "modified": "2025-05-05T13:09:17"
+  },
+  "paths": {
+    "dir": "law/1997/7963-definition-of-powers-and-duties-of-the-executive-organs-of-t",
+    "pdf": "law/1997/7963-definition-of-powers-and-duties-of-the-executive-organs-of-t/source.pdf",
+    "metadata": "law/1997/7963-definition-of-powers-and-duties-of-the-executive-organs-of-t/metadata.json",
+    "text": "law/1997/7963-definition-of-powers-and-duties-of-the-executive-organs-of-t/text.txt",
+    "content": "law/1997/7963-definition-of-powers-and-duties-of-the-executive-organs-of-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:58.009Z",
+  "content": {
+    "file": "law/1997/7963-definition-of-powers-and-duties-of-the-executive-organs-of-t/content.txt",
+    "chars": 315
+  }
+}

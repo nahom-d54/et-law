@@ -1,0 +1,66 @@
+{
+  "id": 41827,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note Directive No. 1107/2025 That Prepared on the Draft Directive Issued to Determine the Internal Procedures of the National Council and its Operational Relationship with the National Partnership Coalition",
+    "am": "የብሔራዊ ምክር ቤቱ የውስጥ አሠራር እና ከብሔራዊ የትብብር ጥምረቱ ጋር ስለሚኖረው የአሰራር ግንኙነት ለመወሰን በወጣ ረቂቅ መመሪያ ቁጥር 1106/2017 ላይ የተዘጋጀ ማብራሪያ"
+  },
+  "document_number": "Directive No. 1107/2025",
+  "date": "2026-03-12",
+  "date_ethiopian": "ጳጉሜ 04÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%89%a5%e1%88%94%e1%88%ab%e1%8b%8a-%e1%88%9d%e1%8a%ad%e1%88%ad-%e1%89%a4%e1%89%b1-%e1%8b%a8%e1%8b%8d%e1%88%b5%e1%8c%a5-%e1%8a%a0%e1%88%a0%e1%88%ab%e1%88%ad-%e1%8a%a5%e1%8a%93-%e1%8a%a8/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%89%a5%e1%88%94%e1%88%ab%e1%8b%8a-%e1%88%9d%e1%8a%ad%e1%88%ad-%e1%89%a4%e1%89%b1-%e1%8b%a8%e1%8b%8d%e1%88%b5%e1%8c%a5-%e1%8a%a0%e1%88%a0%e1%88%ab%e1%88%ad-%e1%8a%a5%e1%8a%93-%e1%8a%a8/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1107_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%89%A0%E1%88%B0%E1%8B%8D_%E1%8B%A8%E1%88%98%E1%8A%90%E1%8C%88%E1%8B%B5%E1%8D%A3_%E1%88%B0%E1%8B%8D%E1%8A%95_%E1%89%A0%E1%88%95%E1%8C%88_%E1%8B%88%E1%8C%A5_%E1%88%98%E1%8A%95%E1%8C%88%E1%8B%B5_%E1%8B%B5%E1%8A%95%E1%89%A0%E1%88%AD_%E1%8B%A8%E1%88%9B%E1%88%BB%E1%8C%88%E1%88%AD_%E1%8A%A5%E1%8A%93_%E1%89%A0%E1%88%95%E1%8C%88_%E1%8B%88%E1%8C%A5_%E1%88%98%E1%8A%95%E1%8C%88%E1%8B%B5-pdf.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Constitutional & Administrative",
+      "International & Regional",
+      "Refugee & Immigration Policies",
+      "Refugees"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4439,
+      4459,
+      4462,
+      4290,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1107_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%89%A0%E1%88%B0%E1%8B%8D_%E1%8B%A8%E1%88%98%E1%8A%90%E1%8C%88%E1%8B%B5%E1%8D%A3_%E1%88%B0%E1%8B%8D%E1%8A%95_%E1%89%A0%E1%88%95%E1%8C%88_%E1%8B%88%E1%8C%A5_%E1%88%98%E1%8A%95%E1%8C%88%E1%8B%B5_%E1%8B%B5%E1%8A%95%E1%89%A0%E1%88%AD_%E1%8B%A8%E1%88%9B%E1%88%BB%E1%8C%88%E1%88%AD_%E1%8A%A5%E1%8A%93_%E1%89%A0%E1%88%95%E1%8C%88_%E1%8B%88%E1%8C%A5_%E1%88%98%E1%8A%95%E1%8C%88%E1%8B%B5-pdf.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41827-doc-41827/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 271046,
+    "sha256": "b464f7249a913694ecdb13c520186929e24e9490590f69279b67cd23c9f51660"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41827,
+    "path": "/directives/%e1%8b%a8%e1%89%a5%e1%88%94%e1%88%ab%e1%8b%8a-%e1%88%9d%e1%8a%ad%e1%88%ad-%e1%89%a4%e1%89%b1-%e1%8b%a8%e1%8b%8d%e1%88%b5%e1%8c%a5-%e1%8a%a0%e1%88%a0%e1%88%ab%e1%88%ad-%e1%8a%a5%e1%8a%93-%e1%8a%a8/",
+    "featured_media": 41872,
+    "modified": "2026-03-12T15:40:08"
+  },
+  "paths": {
+    "dir": "directives/2026/41827-doc-41827",
+    "pdf": "directives/2026/41827-doc-41827/source.pdf",
+    "metadata": "directives/2026/41827-doc-41827/metadata.json",
+    "text": "directives/2026/41827-doc-41827/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:29.531Z"
+}

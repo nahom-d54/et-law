@@ -1,0 +1,68 @@
+{
+  "id": 44296,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No. 21/2026 Dire Dawa Administration Health Bureau Food & Medicine Authority’s Administrative Actions and Grievance Handling and Complaint Submission",
+    "am": "የድሬዳዋ አስተዳደር ጤና ቢሮ የምግብና መድሃኒት አስተዳደር፣ የአስተዳደራዊ የእርምጃ አወሳሰድ እና ቅሬታ አቀራረብ መመሪያ ቁጥር 21/2019"
+  },
+  "document_number": "21/2026",
+  "date": "2026-10-27",
+  "date_ethiopian": "2019",
+  "ethiopian_year": 2019,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8b%b5%e1%88%ac%e1%8b%b3%e1%8b%8b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8c%a4%e1%8a%93-%e1%89%a2%e1%88%ae-%e1%8b%a8%e1%88%9d%e1%8c%8d%e1%89%a5%e1%8a%93-%e1%88%98/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8b%b5%e1%88%ac%e1%8b%b3%e1%8b%8b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8c%a4%e1%8a%93-%e1%89%a2%e1%88%ae-%e1%8b%a8%e1%88%9d%e1%8c%8d%e1%89%a5%e1%8a%93-%e1%88%98/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/10/21_%E1%8B%A8%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AB%E1%8B%8A_%E1%8B%A8%E1%8A%A5%E1%88%AD%E1%88%9D%E1%8C%83_%E1%8A%A0%E1%8B%88%E1%88%B3%E1%88%B0%E1%8B%B5_%E1%8A%A5%E1%8A%93_%E1%89%85%E1%88%AC%E1%89%B3_%E1%8A%A0%E1%89%80%E1%88%AB%E1%88%A8%E1%89%A5_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_21_2019.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Health & Safety",
+      "Healthcare Services",
+      "Public Health",
+      "Public Health & Crisis Management"
+    ],
+    "regions": [
+      "Dire Dawa"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4470,
+      4572,
+      36327,
+      4438,
+      4512,
+      4549,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/10/21_%E1%8B%A8%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AB%E1%8B%8A_%E1%8B%A8%E1%8A%A5%E1%88%AD%E1%88%9D%E1%8C%83_%E1%8A%A0%E1%8B%88%E1%88%B3%E1%88%B0%E1%8B%B5_%E1%8A%A5%E1%8A%93_%E1%89%85%E1%88%AC%E1%89%B3_%E1%8A%A0%E1%89%80%E1%88%AB%E1%88%A8%E1%89%A5_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_21_2019.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44296-doc-44296/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 756504,
+    "sha256": "b763a2bcb666d5f87f92aa0585f78a7fb2b9bc0c2296684d1d8e289a9e815701"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44296,
+    "path": "/directives/%e1%8b%a8%e1%8b%b5%e1%88%ac%e1%8b%b3%e1%8b%8b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8c%a4%e1%8a%93-%e1%89%a2%e1%88%ae-%e1%8b%a8%e1%88%9d%e1%8c%8d%e1%89%a5%e1%8a%93-%e1%88%98/",
+    "featured_media": null,
+    "modified": "2026-10-27T14:29:17"
+  },
+  "paths": {
+    "dir": "directives/2026/44296-doc-44296",
+    "pdf": "directives/2026/44296-doc-44296/source.pdf",
+    "metadata": "directives/2026/44296-doc-44296/metadata.json",
+    "text": "directives/2026/44296-doc-44296/text.txt",
+    "content": "directives/2026/44296-doc-44296/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:41:03.152Z"
+}

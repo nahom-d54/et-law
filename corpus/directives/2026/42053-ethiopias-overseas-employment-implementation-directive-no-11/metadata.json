@@ -1,0 +1,62 @@
+{
+  "id": 42053,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopia’s Overseas Employment Implementation Directive",
+    "am": "የኢትዮጵያ የውጭ አገር ሥራ ስምሪት አፈጻጸም መመሪያ"
+  },
+  "document_number": "Directive No. 1126 /2026",
+  "date": "2026-03-30",
+  "date_ethiopian": "መጋቢት 15÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopias-overseas-employment-implementation-directive-no-1126-2026-3/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopias-overseas-employment-implementation-directive-no-1126-2026-3/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1126_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB_%E1%8B%A8%E1%8B%8D%E1%8C%AD_%E1%88%80%E1%8C%88%E1%88%AD_%E1%88%A5%E1%88%AB_%E1%88%B5%E1%88%9D%E1%88%AA%E1%89%B5_%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights",
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4455,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1126_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB_%E1%8B%A8%E1%8B%8D%E1%8C%AD_%E1%88%80%E1%8C%88%E1%88%AD_%E1%88%A5%E1%88%AB_%E1%88%B5%E1%88%9D%E1%88%AA%E1%89%B5_%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42053-ethiopias-overseas-employment-implementation-directive-no-11/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 154803,
+    "sha256": "7f6c6aa12a3d7b33bd7c4e2176583ceea3459eee318e3ff86fe7da07e21ae559"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42053,
+    "path": "/directives/ethiopias-overseas-employment-implementation-directive-no-1126-2026-3/",
+    "featured_media": 42055,
+    "modified": "2026-03-30T11:36:49"
+  },
+  "paths": {
+    "dir": "directives/2026/42053-ethiopias-overseas-employment-implementation-directive-no-11",
+    "pdf": "directives/2026/42053-ethiopias-overseas-employment-implementation-directive-no-11/source.pdf",
+    "metadata": "directives/2026/42053-ethiopias-overseas-employment-implementation-directive-no-11/metadata.json",
+    "text": "directives/2026/42053-ethiopias-overseas-employment-implementation-directive-no-11/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:53.940Z"
+}

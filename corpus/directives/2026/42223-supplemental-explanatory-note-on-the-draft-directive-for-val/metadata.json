@@ -1,0 +1,60 @@
+{
+  "id": 42223,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Supplemental Explanatory Note on the Draft Directive for Value Added Tax (VAT) Refunds",
+    "am": "የተጨማሪ እሴት ታክስ ተመላሽ የሚደረግብትን ሁኔታ ለመወሰን የተዘጋጀ ረቂቅ መመሪያን ተጨማሪ ማብራሪያ"
+  },
+  "document_number": "Directive No.1132/2026",
+  "date": "2026-04-20",
+  "date_ethiopian": "ሚያዝያ 9፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/supplemental-explanatory-note-on-the-draft-directive-for-value-added-tax-vat-refunds/",
+    "canonical": "https://justice.gov.et/am/directives/supplemental-explanatory-note-on-the-draft-directive-for-value-added-tax-vat-refunds/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/04/1132_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%89%B0%E1%8C%A8%E1%88%9B%E1%88%AA_%E1%8B%A8%E1%89%B0%E1%8C%A8%E1%88%9B%E1%88%AA_%E1%8A%A5%E1%88%B4%E1%89%B5_%E1%89%B3%E1%8A%AD%E1%88%B5_%E1%89%B0%E1%88%98%E1%88%8B%E1%88%BD_%E1%88%B5%E1%88%88%E1%88%9A%E1%8B%B0%E1%88%A8%E1%8C%8D%E1%89%A0%E1%89%B5_%E1%88%81%E1%8A%94%E1%89%B3_%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95_%E1%8B%A8%E1%8B%88%E1%8C%A3_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/04/1132_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%89%B0%E1%8C%A8%E1%88%9B%E1%88%AA_%E1%8B%A8%E1%89%B0%E1%8C%A8%E1%88%9B%E1%88%AA_%E1%8A%A5%E1%88%B4%E1%89%B5_%E1%89%B3%E1%8A%AD%E1%88%B5_%E1%89%B0%E1%88%98%E1%88%8B%E1%88%BD_%E1%88%B5%E1%88%88%E1%88%9A%E1%8B%B0%E1%88%A8%E1%8C%8D%E1%89%A0%E1%89%B5_%E1%88%81%E1%8A%94%E1%89%B3_%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95_%E1%8B%A8%E1%8B%88%E1%8C%A3_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-1.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42223-supplemental-explanatory-note-on-the-draft-directive-for-val/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 59984,
+    "sha256": "cb1f75260fba6692151a25c0927f243dbe86a43994b6cfbae22b2c14cce26821"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42223,
+    "path": "/directives/supplemental-explanatory-note-on-the-draft-directive-for-value-added-tax-vat-refunds/",
+    "featured_media": 42280,
+    "modified": "2026-04-20T11:56:40"
+  },
+  "paths": {
+    "dir": "directives/2026/42223-supplemental-explanatory-note-on-the-draft-directive-for-val",
+    "pdf": "directives/2026/42223-supplemental-explanatory-note-on-the-draft-directive-for-val/source.pdf",
+    "metadata": "directives/2026/42223-supplemental-explanatory-note-on-the-draft-directive-for-val/metadata.json",
+    "text": "directives/2026/42223-supplemental-explanatory-note-on-the-draft-directive-for-val/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:02.356Z"
+}

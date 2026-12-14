@@ -1,0 +1,56 @@
+{
+  "id": 41896,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 181/2025 A Directive Issued for Implementing a Dressing Code for Professionals of Institutions Rendering Hotel and Related Services in the Addis Ababa City Government",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር የሆቴልና መሰል አገልግሎት ሰጪ ተቋማት ባለሙያዎችን የደንብ ልብስ አለባበስ ደንብ ለማስፈጸም የወጣ መመሪያ ቁጥር 181/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No. 181/2025",
+  "date": "2026-03-13",
+  "date_ethiopian": "ሰኔ 5፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8b%a8%e1%88%86%e1%89%b4%e1%88%8d%e1%8a%93/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8b%a8%e1%88%86%e1%89%b4%e1%88%8d%e1%8a%93/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Commercial & Business",
+      "Tourism and Hospitality"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4453,
+      4554,
+      4537,
+      4168
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41896,
+    "path": "/directives/%e1%8b%a8%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8b%a8%e1%88%86%e1%89%b4%e1%88%8d%e1%8a%93/",
+    "featured_media": null,
+    "modified": "2026-03-13T14:00:56"
+  },
+  "paths": {
+    "dir": "directives/2026/41896-doc-41896",
+    "pdf": "directives/2026/41896-doc-41896/source.pdf",
+    "metadata": "directives/2026/41896-doc-41896/metadata.json",
+    "text": "directives/2026/41896-doc-41896/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:50.053Z",
+  "attachment_error": "catalog: not a PDF (content-type: application/vnd.openxmlformats-officedocument.wordprocessingml.document)"
+}

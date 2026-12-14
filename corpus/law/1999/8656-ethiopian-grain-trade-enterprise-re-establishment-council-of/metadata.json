@@ -1,0 +1,65 @@
+{
+  "id": 8656,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Grain Trade Enterprise Re-establishment Council of Ministers Regulations",
+    "am": "የኢትዮጵያ የእህል ንግድ ድርጅትን እንደገና ለማቋቋም የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 58/1999 · ደንብ ቁጥር 58/1992",
+  "date": "1999-10-22",
+  "date_ethiopian": "ጥቅምት 11፥ 1992",
+  "ethiopian_year": 1992,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-grain-trade-enterprise-re-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-58-2000/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-grain-trade-enterprise-re-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-58-2000/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Agriculture & Land Use",
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Corporate & Business Registration",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4557,
+      4453,
+      4439,
+      4493,
+      4561,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8656,
+    "path": "/law/ethiopian-grain-trade-enterprise-re-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-58-2000/",
+    "featured_media": 8658,
+    "modified": "2025-04-16T07:17:26"
+  },
+  "paths": {
+    "dir": "law/1999/8656-ethiopian-grain-trade-enterprise-re-establishment-council-of",
+    "pdf": "law/1999/8656-ethiopian-grain-trade-enterprise-re-establishment-council-of/source.pdf",
+    "metadata": "law/1999/8656-ethiopian-grain-trade-enterprise-re-establishment-council-of/metadata.json",
+    "text": "law/1999/8656-ethiopian-grain-trade-enterprise-re-establishment-council-of/text.txt",
+    "content": "law/1999/8656-ethiopian-grain-trade-enterprise-re-establishment-council-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:54:48.169Z",
+  "content": {
+    "file": "law/1999/8656-ethiopian-grain-trade-enterprise-re-establishment-council-of/content.txt",
+    "chars": 286
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

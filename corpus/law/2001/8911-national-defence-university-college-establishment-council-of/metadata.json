@@ -1,0 +1,71 @@
+{
+  "id": 8911,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "National Defence University College Establishment Council of Ministers Regulations",
+    "am": "የሀገር መከላከያ ዩኒቨርሲቲ ኮሌጅ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 68/2001 · ደንብ ቁጥር 68/1993",
+  "date": "2001-01-17",
+  "date_ethiopian": "ጥር 9፥ 1993",
+  "ethiopian_year": 1993,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/national-defence-university-college-establishment-council-of-ministers-regulations-regulation-no-68-2001/",
+    "canonical": "https://justice.gov.et/am/law/national-defence-university-college-establishment-council-of-ministers-regulations-regulation-no-68-2001/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-68-1993.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Education",
+      "Education & Training",
+      "National Security",
+      "Public Service & Governance",
+      "Social & Welfare"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4205,
+      4590,
+      4569,
+      4443,
+      4576,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-68-1993.pdf",
+    "source": "catalog",
+    "file": "law/2001/8911-national-defence-university-college-establishment-council-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1104164,
+    "sha256": "09191ac60bc665f261d551e4e948938f731b62e389dde920c6435b2fc6fd5a7b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8911,
+    "path": "/law/national-defence-university-college-establishment-council-of-ministers-regulations-regulation-no-68-2001/",
+    "featured_media": 8912,
+    "modified": "2025-04-16T07:21:22"
+  },
+  "paths": {
+    "dir": "law/2001/8911-national-defence-university-college-establishment-council-of",
+    "pdf": "law/2001/8911-national-defence-university-college-establishment-council-of/source.pdf",
+    "metadata": "law/2001/8911-national-defence-university-college-establishment-council-of/metadata.json",
+    "text": "law/2001/8911-national-defence-university-college-establishment-council-of/text.txt",
+    "content": "law/2001/8911-national-defence-university-college-establishment-council-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:56:58.959Z",
+  "content": {
+    "file": "law/2001/8911-national-defence-university-college-establishment-council-of/content.txt",
+    "chars": 215
+  }
+}

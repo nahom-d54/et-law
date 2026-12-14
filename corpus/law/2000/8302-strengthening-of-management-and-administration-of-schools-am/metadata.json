@@ -1,0 +1,63 @@
+{
+  "id": 8302,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Strengthening of Management and Administration of Schools (Amendment) Proclamation",
+    "am": "የትምህርት ቤቶችን አመራርና አስተዳደር ለማጠናከር የወጣ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 217/2000 · አዋጅ ቁጥር 217/1992",
+  "date": "2000-07-06",
+  "date_ethiopian": "ሰኔ 29፥ 1992",
+  "ethiopian_year": 1992,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/strengthening-of-management-and-administration-of-schools-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/strengthening-of-management-and-administration-of-schools-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-217-1992.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Human Resources Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4552,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-217-1992.pdf",
+    "source": "catalog",
+    "file": "law/2000/8302-strengthening-of-management-and-administration-of-schools-am/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 190495,
+    "sha256": "f1dea0956174c6a4142ed850f26d3835b12982b97ac4e2ca6d3a022c7ceafec7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8302,
+    "path": "/law/strengthening-of-management-and-administration-of-schools-amendment-proclamation/",
+    "featured_media": 8304,
+    "modified": "2025-04-25T15:32:37"
+  },
+  "paths": {
+    "dir": "law/2000/8302-strengthening-of-management-and-administration-of-schools-am",
+    "pdf": "law/2000/8302-strengthening-of-management-and-administration-of-schools-am/source.pdf",
+    "metadata": "law/2000/8302-strengthening-of-management-and-administration-of-schools-am/metadata.json",
+    "text": "law/2000/8302-strengthening-of-management-and-administration-of-schools-am/text.txt",
+    "content": "law/2000/8302-strengthening-of-management-and-administration-of-schools-am/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:56:35.256Z",
+  "content": {
+    "file": "law/2000/8302-strengthening-of-management-and-administration-of-schools-am/content.txt",
+    "chars": 1075
+  }
+}

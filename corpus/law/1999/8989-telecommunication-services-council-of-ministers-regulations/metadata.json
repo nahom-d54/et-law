@@ -1,0 +1,67 @@
+{
+  "id": 8989,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Telecommunication Services Council of Ministers Regulation",
+    "am": "የቴሌኮሙኒኬሽን አገልግሎት የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 47/1999 · ደንብ ቁጥር 47/1991",
+  "date": "1999-04-27",
+  "date_ethiopian": "ሚያዚያ 19፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/telecommunication-services-council-of-ministers-regulations-council-of-ministers-regulation-no-47-1999/",
+    "canonical": "https://justice.gov.et/am/law/telecommunication-services-council-of-ministers-regulations-council-of-ministers-regulation-no-47-1999/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Information and Communication Technology (ICT)",
+      "Information and Communications Technology (ICT) Regulations",
+      "Infrastructure & Construction",
+      "Public Service & Governance",
+      "Science & Technology",
+      "Telecommunications & Media"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4762,
+      4599,
+      4771,
+      4443,
+      4518,
+      4469,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8989,
+    "path": "/law/telecommunication-services-council-of-ministers-regulations-council-of-ministers-regulation-no-47-1999/",
+    "featured_media": 8991,
+    "modified": "2026-10-23T19:19:41"
+  },
+  "paths": {
+    "dir": "law/1999/8989-telecommunication-services-council-of-ministers-regulations",
+    "pdf": "law/1999/8989-telecommunication-services-council-of-ministers-regulations/source.pdf",
+    "metadata": "law/1999/8989-telecommunication-services-council-of-ministers-regulations/metadata.json",
+    "text": "law/1999/8989-telecommunication-services-council-of-ministers-regulations/text.txt",
+    "content": "law/1999/8989-telecommunication-services-council-of-ministers-regulations/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:54:29.966Z",
+  "content": {
+    "file": "law/1999/8989-telecommunication-services-council-of-ministers-regulations/content.txt",
+    "chars": 212
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

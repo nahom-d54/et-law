@@ -1,0 +1,62 @@
+{
+  "id": 41846,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1119/2025 A directive issued to determine the conditions under which overtime is permitted for employees of government health institutions and the corresponding payment",
+    "am": "የመንግሥት ጤና ተቋማት ሠራተኞች የትርፍ ሰዓት የሚፈቀድበት ሁኔታ እና ክፍያ ለመወሰን የወጣ መመሪያ ቁጥር 1119/2018 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No 1119/2025",
+  "date": "2026-03-12",
+  "date_ethiopian": "ታህሳስ 06÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%88%98%e1%8a%95%e1%8c%8d%e1%88%a5%e1%89%b5-%e1%8c%a4%e1%8a%93-%e1%89%b0%e1%89%8b%e1%88%9b%e1%89%b5-%e1%88%a0%e1%88%ab%e1%89%b0%e1%8a%9e%e1%89%bd-%e1%8b%a8%e1%89%b5%e1%88%ad%e1%8d%8d/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%88%98%e1%8a%95%e1%8c%8d%e1%88%a5%e1%89%b5-%e1%8c%a4%e1%8a%93-%e1%89%b0%e1%89%8b%e1%88%9b%e1%89%b5-%e1%88%a0%e1%88%ab%e1%89%b0%e1%8a%9e%e1%89%bd-%e1%8b%a8%e1%89%b5%e1%88%ad%e1%8d%8d/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1119_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%8C%A4%E1%8A%93_%E1%8B%98%E1%88%AD%E1%8D%8D_%E1%88%A0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD_%E1%8B%A8%E1%89%B5%E1%88%AD%E1%8D%8D_%E1%88%B0%E1%8B%93%E1%89%B5_%E1%8A%AD%E1%8D%8D%E1%8B%AB_%E1%88%98%E1%88%98%E1%88%AD%E1%8B%AB_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Healthcare Services",
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      36327,
+      4455,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1119_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%8C%A4%E1%8A%93_%E1%8B%98%E1%88%AD%E1%8D%8D_%E1%88%A0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD_%E1%8B%A8%E1%89%B5%E1%88%AD%E1%8D%8D_%E1%88%B0%E1%8B%93%E1%89%B5_%E1%8A%AD%E1%8D%8D%E1%8B%AB_%E1%88%98%E1%88%98%E1%88%AD%E1%8B%AB_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41846-doc-41846/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 54396,
+    "sha256": "1bbf07a63f6ba3d961fb72b93f9581ce99eb4d4cf030e1f72ea247afefd83894"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41846,
+    "path": "/directives/%e1%8b%a8%e1%88%98%e1%8a%95%e1%8c%8d%e1%88%a5%e1%89%b5-%e1%8c%a4%e1%8a%93-%e1%89%b0%e1%89%8b%e1%88%9b%e1%89%b5-%e1%88%a0%e1%88%ab%e1%89%b0%e1%8a%9e%e1%89%bd-%e1%8b%a8%e1%89%b5%e1%88%ad%e1%8d%8d/",
+    "featured_media": 41848,
+    "modified": "2026-03-12T13:28:13"
+  },
+  "paths": {
+    "dir": "directives/2026/41846-doc-41846",
+    "pdf": "directives/2026/41846-doc-41846/source.pdf",
+    "metadata": "directives/2026/41846-doc-41846/metadata.json",
+    "text": "directives/2026/41846-doc-41846/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:44.173Z"
+}

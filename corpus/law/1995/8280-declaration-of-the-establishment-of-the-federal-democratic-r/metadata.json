@@ -1,0 +1,55 @@
+{
+  "id": 8280,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Declaration of the establishment of the Federal  Democratic Republic of Ethiopia Proclamation",
+    "am": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግሥት መመሥረቱን ለማስታወቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 2/1995 · አዋጅ ቁጥር 2/1987",
+  "date": "1995-08-22",
+  "date_ethiopian": "ነሐሴ 16፥ 1987",
+  "ethiopian_year": 1987,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/declaration-of-the-establishment-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/declaration-of-the-establishment-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Ethiopian Constitution"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4440,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8280,
+    "path": "/law/declaration-of-the-establishment-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
+    "featured_media": 8283,
+    "modified": "2025-04-23T21:21:37"
+  },
+  "paths": {
+    "dir": "law/1995/8280-declaration-of-the-establishment-of-the-federal-democratic-r",
+    "pdf": "law/1995/8280-declaration-of-the-establishment-of-the-federal-democratic-r/source.pdf",
+    "metadata": "law/1995/8280-declaration-of-the-establishment-of-the-federal-democratic-r/metadata.json",
+    "text": "law/1995/8280-declaration-of-the-establishment-of-the-federal-democratic-r/text.txt",
+    "content": "law/1995/8280-declaration-of-the-establishment-of-the-federal-democratic-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:51:37.093Z",
+  "content": {
+    "file": "law/1995/8280-declaration-of-the-establishment-of-the-federal-democratic-r/content.txt",
+    "chars": 559
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

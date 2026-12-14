@@ -1,0 +1,63 @@
+{
+  "id": 41802,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1102/2026 • Low-Risk Traditional Medicinal Products Regulation",
+    "am": "የስጋት ደረጃው ዝቅተኛ የሆነ የባህል መድኃኒት አስተዳደር መመሪያ ቁጥር 1102/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No. 1102/2025",
+  "date": "2026-03-11",
+  "date_ethiopian": "ነሐሴ 08÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%88%b5%e1%8c%8b%e1%89%b5-%e1%8b%b0%e1%88%a8%e1%8c%83%e1%8b%8d-%e1%8b%9d%e1%89%85%e1%89%b0%e1%8a%9b-%e1%8b%a8%e1%88%86%e1%8a%90-%e1%8b%a8%e1%89%a3%e1%88%85%e1%88%8d-%e1%88%98%e1%8b%b5/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%88%b5%e1%8c%8b%e1%89%b5-%e1%8b%b0%e1%88%a8%e1%8c%83%e1%8b%8d-%e1%8b%9d%e1%89%85%e1%89%b0%e1%8a%9b-%e1%8b%a8%e1%88%86%e1%8a%90-%e1%8b%a8%e1%89%a3%e1%88%85%e1%88%8d-%e1%88%98%e1%8b%b5/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1102-2017-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%88%B5%E1%8C%8B%E1%89%B5-%E1%8B%B0%E1%88%A8%E1%8C%83%E1%8B%8D-%E1%8B%9D%E1%89%85%E1%89%B0%E1%8A%9B-%E1%8B%A8%E1%88%86%E1%8A%90-%E1%8B%A8%E1%89%A3%E1%88%85%E1%88%8D-%E1%88%98%E1%8B%B5%E1%8A%83%E1%8A%92%E1%89%B5-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Health & Safety",
+      "Public Health",
+      "Public Health & Crisis Management"
+    ],
+    "regions": [],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4572,
+      4438,
+      4512,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1102-2017-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%88%B5%E1%8C%8B%E1%89%B5-%E1%8B%B0%E1%88%A8%E1%8C%83%E1%8B%8D-%E1%8B%9D%E1%89%85%E1%89%B0%E1%8A%9B-%E1%8B%A8%E1%88%86%E1%8A%90-%E1%8B%A8%E1%89%A3%E1%88%85%E1%88%8D-%E1%88%98%E1%8B%B5%E1%8A%83%E1%8A%92%E1%89%B5-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41802-doc-41802/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 77519,
+    "sha256": "f0e960fe6d7d766b88595ce4be96e315ea0a76c8096300871c792669e8f7f063"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41802,
+    "path": "/directives/%e1%8b%a8%e1%88%b5%e1%8c%8b%e1%89%b5-%e1%8b%b0%e1%88%a8%e1%8c%83%e1%8b%8d-%e1%8b%9d%e1%89%85%e1%89%b0%e1%8a%9b-%e1%8b%a8%e1%88%86%e1%8a%90-%e1%8b%a8%e1%89%a3%e1%88%85%e1%88%8d-%e1%88%98%e1%8b%b5/",
+    "featured_media": 41804,
+    "modified": "2026-03-11T16:06:14"
+  },
+  "paths": {
+    "dir": "directives/2026/41802-doc-41802",
+    "pdf": "directives/2026/41802-doc-41802/source.pdf",
+    "metadata": "directives/2026/41802-doc-41802/metadata.json",
+    "text": "directives/2026/41802-doc-41802/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:12.375Z"
+}

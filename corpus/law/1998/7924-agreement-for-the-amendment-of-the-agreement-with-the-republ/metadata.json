@@ -1,0 +1,63 @@
+{
+  "id": 7924,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Agreement for the Amendment of the Agreement with the Republic of Djibouti Regarding the Railway Line Laid between Djibouti and Addis Ababa Ratification Proclamation",
+    "am": "ከጅቡቲ አዲስ አበባ ስለተዘረጋው የምድር ባቡር ከጅቡቲ ሪፐብሊክ መንግስት ጋር የተደረገውን ስምምነት ለማሻሻል የተደረገው ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 139/1998 · አዋጅ ቁጥር 139/1991",
+  "date": "1998-12-08",
+  "date_ethiopian": "ህዳር 29፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agreement-for-the-amendment-of-the-agreement-with-the-republic-of-djibouti-regarding-the-railway-line-laid-between-djibouti-and-adddis-ababa-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/agreement-for-the-amendment-of-the-agreement-with-the-republic-of-djibouti-regarding-the-railway-line-laid-between-djibouti-and-adddis-ababa-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-139-1991.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Transport and Logistics",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4553,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-139-1991.pdf",
+    "source": "catalog",
+    "file": "law/1998/7924-agreement-for-the-amendment-of-the-agreement-with-the-republ/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 209325,
+    "sha256": "9235cfe6e4f236a95ca9359c6ff0da0a6342dea7dff54955d272d508798f7418"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7924,
+    "path": "/law/agreement-for-the-amendment-of-the-agreement-with-the-republic-of-djibouti-regarding-the-railway-line-laid-between-djibouti-and-adddis-ababa-ratification-proclamation/",
+    "featured_media": 7925,
+    "modified": "2026-10-23T19:18:40"
+  },
+  "paths": {
+    "dir": "law/1998/7924-agreement-for-the-amendment-of-the-agreement-with-the-republ",
+    "pdf": "law/1998/7924-agreement-for-the-amendment-of-the-agreement-with-the-republ/source.pdf",
+    "metadata": "law/1998/7924-agreement-for-the-amendment-of-the-agreement-with-the-republ/metadata.json",
+    "text": "law/1998/7924-agreement-for-the-amendment-of-the-agreement-with-the-republ/text.txt",
+    "content": "law/1998/7924-agreement-for-the-amendment-of-the-agreement-with-the-republ/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:54:00.371Z",
+  "content": {
+    "file": "law/1998/7924-agreement-for-the-amendment-of-the-agreement-with-the-republ/content.txt",
+    "chars": 621
+  }
+}

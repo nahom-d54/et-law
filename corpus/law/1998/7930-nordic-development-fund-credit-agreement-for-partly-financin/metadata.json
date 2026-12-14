@@ -1,0 +1,63 @@
+{
+  "id": 7930,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Nordic Development Fund Credit Agreement for  Partly Financing the Second Energy Project  Ratification Proclamation",
+    "am": "ለሁለተኛው የኢነርጂ ፕሮጀክት ከፊል ማስፈፀሚያ ከኖርዲክ ዴቨሎፕመንት ፈንድ ብድር ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 142/1998 · አዋጅ ቁጥር 142/1991",
+  "date": "1998-12-15",
+  "date_ethiopian": "ታህሳስ 6፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/nordic-development-fund-credit-agreement-for-partly-financing-the-second-energy-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/nordic-development-fund-credit-agreement-for-partly-financing-the-second-energy-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-142-1991.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy & Utilities",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4517,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-142-1991.pdf",
+    "source": "catalog",
+    "file": "law/1998/7930-nordic-development-fund-credit-agreement-for-partly-financin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 122195,
+    "sha256": "145bdee22f8bdf7350dd9f0faf45a03160b774ebd6fa8706a792cff85ef46b78"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7930,
+    "path": "/law/nordic-development-fund-credit-agreement-for-partly-financing-the-second-energy-project-ratification-proclamation/",
+    "featured_media": 7931,
+    "modified": "2025-04-25T00:12:08"
+  },
+  "paths": {
+    "dir": "law/1998/7930-nordic-development-fund-credit-agreement-for-partly-financin",
+    "pdf": "law/1998/7930-nordic-development-fund-credit-agreement-for-partly-financin/source.pdf",
+    "metadata": "law/1998/7930-nordic-development-fund-credit-agreement-for-partly-financin/metadata.json",
+    "text": "law/1998/7930-nordic-development-fund-credit-agreement-for-partly-financin/text.txt",
+    "content": "law/1998/7930-nordic-development-fund-credit-agreement-for-partly-financin/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:54:05.734Z",
+  "content": {
+    "file": "law/1998/7930-nordic-development-fund-credit-agreement-for-partly-financin/content.txt",
+    "chars": 795
+  }
+}

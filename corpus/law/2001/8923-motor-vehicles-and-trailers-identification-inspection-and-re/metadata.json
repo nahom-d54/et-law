@@ -1,0 +1,65 @@
+{
+  "id": 8923,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Motor Vehicles and Trailers Identification, Inspection and Registration (Amendment) Regulations",
+    "am": "የባለሞተር ተሸከርካሪና የተሳቢ መለያ፣ መመርመሪያና መመዝገቢያ (ማሻሻያ) ደንብ"
+  },
+  "document_number": "Regulation No. 74/2001 · ደንብ ቁጥር 74/1993",
+  "date": "2001-06-29",
+  "date_ethiopian": "ሰኔ 22፥ 1993",
+  "ethiopian_year": 1993,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/motor-vehicles-and-trailers-identification-inspection-and-registration-amendment-regulations-regulation-no-74-2001/",
+    "canonical": "https://justice.gov.et/am/law/motor-vehicles-and-trailers-identification-inspection-and-registration-amendment-regulations-regulation-no-74-2001/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-74-1993.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Public Safety & Security",
+      "Transport and Logistics",
+      "Transportation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4556,
+      4553,
+      4315,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-74-1993.pdf",
+    "source": "catalog",
+    "file": "law/2001/8923-motor-vehicles-and-trailers-identification-inspection-and-re/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2112227,
+    "sha256": "3a4ac3b1ca4f82ede735822219434abd32a8d1e36af4442ac9fd8279aca47e66"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8923,
+    "path": "/law/motor-vehicles-and-trailers-identification-inspection-and-registration-amendment-regulations-regulation-no-74-2001/",
+    "featured_media": 8924,
+    "modified": "2025-04-12T05:34:30"
+  },
+  "paths": {
+    "dir": "law/2001/8923-motor-vehicles-and-trailers-identification-inspection-and-re",
+    "pdf": "law/2001/8923-motor-vehicles-and-trailers-identification-inspection-and-re/source.pdf",
+    "metadata": "law/2001/8923-motor-vehicles-and-trailers-identification-inspection-and-re/metadata.json",
+    "text": "law/2001/8923-motor-vehicles-and-trailers-identification-inspection-and-re/text.txt",
+    "content": "law/2001/8923-motor-vehicles-and-trailers-identification-inspection-and-re/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:28.971Z",
+  "content": {
+    "file": "law/2001/8923-motor-vehicles-and-trailers-identification-inspection-and-re/content.txt",
+    "chars": 213
+  }
+}

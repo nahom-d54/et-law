@@ -1,0 +1,61 @@
+{
+  "id": 8177,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Offences Against the Safety of Aviation Proclamation",
+    "am": "በበረራ ደህንነት ላይ ስለሚፈጸሙ ወንጀሎች የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 31/1996 · አዋጅ ቁጥር 31/1988",
+  "date": "1996-02-22",
+  "date_ethiopian": "የካቲት 14፥ 1988",
+  "ethiopian_year": 1988,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/offences-against-the-safety-of-aviation-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/offences-against-the-safety-of-aviation-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-31-1988.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Law Enforcement Cooperation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4575,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-31-1988.pdf",
+    "source": "catalog",
+    "file": "law/1996/8177-offences-against-the-safety-of-aviation-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 780131,
+    "sha256": "762716cd4c40197d33000f688536fe3645333667366e8870edeef45b6307e158"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8177,
+    "path": "/law/offences-against-the-safety-of-aviation-proclamation/",
+    "featured_media": 8199,
+    "modified": "2025-04-24T13:37:25"
+  },
+  "paths": {
+    "dir": "law/1996/8177-offences-against-the-safety-of-aviation-proclamation",
+    "pdf": "law/1996/8177-offences-against-the-safety-of-aviation-proclamation/source.pdf",
+    "metadata": "law/1996/8177-offences-against-the-safety-of-aviation-proclamation/metadata.json",
+    "text": "law/1996/8177-offences-against-the-safety-of-aviation-proclamation/text.txt",
+    "content": "law/1996/8177-offences-against-the-safety-of-aviation-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:51:58.083Z",
+  "content": {
+    "file": "law/1996/8177-offences-against-the-safety-of-aviation-proclamation/content.txt",
+    "chars": 522
+  }
+}

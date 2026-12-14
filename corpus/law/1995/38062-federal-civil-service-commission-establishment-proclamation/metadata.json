@@ -1,0 +1,55 @@
+{
+  "id": 38062,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Civil Service Commission Establishment Proclamation No. 8/ 1995",
+    "am": "የፌዴራል  ሲቪል  ሰርቪስ  ኮሚሽን ማቋቋሚያ አዋጅ ቁጥር 8/1987"
+  },
+  "document_number": "Proclamation No. 8/1995 · አዋጅ ቁጥር 8/1987",
+  "date": "1995-08-24",
+  "date_ethiopian": "ነሐሴ 18፥1987",
+  "ethiopian_year": 1987,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-civil-service-commission-establishment-proclamation-no-8-1995/",
+    "canonical": "https://justice.gov.et/am/law/federal-civil-service-commission-establishment-proclamation-no-8-1995/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4443,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 38062,
+    "path": "/law/federal-civil-service-commission-establishment-proclamation-no-8-1995/",
+    "featured_media": 38063,
+    "modified": "2026-11-17T14:36:54"
+  },
+  "paths": {
+    "dir": "law/1995/38062-federal-civil-service-commission-establishment-proclamation",
+    "pdf": "law/1995/38062-federal-civil-service-commission-establishment-proclamation/source.pdf",
+    "metadata": "law/1995/38062-federal-civil-service-commission-establishment-proclamation/metadata.json",
+    "text": "law/1995/38062-federal-civil-service-commission-establishment-proclamation/text.txt",
+    "content": "law/1995/38062-federal-civil-service-commission-establishment-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:51:44.476Z",
+  "content": {
+    "file": "law/1995/38062-federal-civil-service-commission-establishment-proclamation/content.txt",
+    "chars": 237
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

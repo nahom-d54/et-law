@@ -1,0 +1,57 @@
+{
+  "id": 8062,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "1991 Fiscal Year Supplementary Budget  Proclamation",
+    "am": "የ1991 በጀት አመት የተጨማሪ ፕሮጀክት  ተጨማሪ በጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 165/1998 · አዋጅ ቁጥር 165/1991",
+  "date": "1999-04-20",
+  "date_ethiopian": "ሚያዚያ 12፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/1991-fiscal-year-supplementary-budget-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/1991-fiscal-year-supplementary-budget-proclamation-2/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      4443,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8062,
+    "path": "/law/1991-fiscal-year-supplementary-budget-proclamation-2/",
+    "featured_media": 8068,
+    "modified": "2025-04-25T01:28:19"
+  },
+  "paths": {
+    "dir": "law/1999/8062-1991-fiscal-year-supplementary-budget-proclamation-2",
+    "pdf": "law/1999/8062-1991-fiscal-year-supplementary-budget-proclamation-2/source.pdf",
+    "metadata": "law/1999/8062-1991-fiscal-year-supplementary-budget-proclamation-2/metadata.json",
+    "text": "law/1999/8062-1991-fiscal-year-supplementary-budget-proclamation-2/text.txt",
+    "content": "law/1999/8062-1991-fiscal-year-supplementary-budget-proclamation-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:54:27.308Z",
+  "content": {
+    "file": "law/1999/8062-1991-fiscal-year-supplementary-budget-proclamation-2/content.txt",
+    "chars": 240
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

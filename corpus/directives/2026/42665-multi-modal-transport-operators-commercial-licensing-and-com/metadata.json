@@ -1,0 +1,60 @@
+{
+  "id": 42665,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Multi-modal Transport Operators Commercial Licensing and Competency Certification Directive",
+    "am": "የመልቲሞዳል ትራንስፖርት አከናዋኝ የንግድ ሥራ ፈቃድ ለመስጠት እና ብቃትን ለማረጋገጥ የወጣ (ማሻሻያ) መመሪያ"
+  },
+  "document_number": "Directive No. 1140/2026",
+  "date": "2026-05-29",
+  "date_ethiopian": "ግንቦት 18፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/multi-modal-transport-operators-commercial-licensing-and-competency-certification-directive/",
+    "canonical": "https://justice.gov.et/am/directives/multi-modal-transport-operators-commercial-licensing-and-competency-certification-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/05/1140_2018_%E1%8B%A8%E1%88%98%E1%88%8D%E1%89%B2%E1%88%9E%E1%8B%B3%E1%88%8D_%E1%89%B5%E1%88%AB%E1%8A%95%E1%88%B5%E1%8D%96%E1%88%AD%E1%89%B5_%E1%8A%A0%E1%8A%A8%E1%8A%93%E1%8B%8B%E1%8A%9D_%E1%8B%A8%E1%8A%95%E1%8C%8D%E1%8B%B5_%E1%88%A5%E1%88%AB_%E1%8D%88%E1%89%83%E1%8B%B5_%E1%88%88%E1%88%98%E1%88%B5%E1%8C%A0%E1%89%B5_%E1%8A%A5%E1%8A%93_%E1%89%A5%E1%89%83%E1%89%B5%E1%8A%95_%E1%88%88%E1%88%9B%E1%88%A8%E1%8C%8B%E1%8C%88%E1%8C%A5.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4553,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/05/1140_2018_%E1%8B%A8%E1%88%98%E1%88%8D%E1%89%B2%E1%88%9E%E1%8B%B3%E1%88%8D_%E1%89%B5%E1%88%AB%E1%8A%95%E1%88%B5%E1%8D%96%E1%88%AD%E1%89%B5_%E1%8A%A0%E1%8A%A8%E1%8A%93%E1%8B%8B%E1%8A%9D_%E1%8B%A8%E1%8A%95%E1%8C%8D%E1%8B%B5_%E1%88%A5%E1%88%AB_%E1%8D%88%E1%89%83%E1%8B%B5_%E1%88%88%E1%88%98%E1%88%B5%E1%8C%A0%E1%89%B5_%E1%8A%A5%E1%8A%93_%E1%89%A5%E1%89%83%E1%89%B5%E1%8A%95_%E1%88%88%E1%88%9B%E1%88%A8%E1%8C%8B%E1%8C%88%E1%8C%A5.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42665-multi-modal-transport-operators-commercial-licensing-and-com/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 350987,
+    "sha256": "79c7090258991b96440ccec51eca5dc6bec06def27565f72edd2a1f8b013e14a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42665,
+    "path": "/directives/multi-modal-transport-operators-commercial-licensing-and-competency-certification-directive/",
+    "featured_media": 42668,
+    "modified": "2026-05-29T10:18:21"
+  },
+  "paths": {
+    "dir": "directives/2026/42665-multi-modal-transport-operators-commercial-licensing-and-com",
+    "pdf": "directives/2026/42665-multi-modal-transport-operators-commercial-licensing-and-com/source.pdf",
+    "metadata": "directives/2026/42665-multi-modal-transport-operators-commercial-licensing-and-com/metadata.json",
+    "text": "directives/2026/42665-multi-modal-transport-operators-commercial-licensing-and-com/text.txt",
+    "content": "directives/2026/42665-multi-modal-transport-operators-commercial-licensing-and-com/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:40:41.357Z"
+}

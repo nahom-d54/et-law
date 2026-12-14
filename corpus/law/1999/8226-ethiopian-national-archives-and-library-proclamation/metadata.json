@@ -1,0 +1,61 @@
+{
+  "id": 8226,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian National Archives and Library Proclamation",
+    "am": "የኢትዮጵያ ብሔራዊ ቤተ-መዛግብትና ቤተ-መጻሕፍት አዋጅ"
+  },
+  "document_number": "Proclamation No. 179/1998 · አዋጅ ቁጥር 179/1991",
+  "date": "1999-06-29",
+  "date_ethiopian": "ሰኔ 22፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-national-archives-and-library-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-national-archives-and-library-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-179-1991.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-179-1991.pdf",
+    "source": "catalog",
+    "file": "law/1999/8226-ethiopian-national-archives-and-library-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 871428,
+    "sha256": "3e76395b613624ac350682d54e07f3493de3842151b2989f87aeb1601c6ab477"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8226,
+    "path": "/law/ethiopian-national-archives-and-library-proclamation/",
+    "featured_media": 8228,
+    "modified": "2025-04-25T13:10:57"
+  },
+  "paths": {
+    "dir": "law/1999/8226-ethiopian-national-archives-and-library-proclamation",
+    "pdf": "law/1999/8226-ethiopian-national-archives-and-library-proclamation/source.pdf",
+    "metadata": "law/1999/8226-ethiopian-national-archives-and-library-proclamation/metadata.json",
+    "text": "law/1999/8226-ethiopian-national-archives-and-library-proclamation/text.txt",
+    "content": "law/1999/8226-ethiopian-national-archives-and-library-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:54:38.161Z",
+  "content": {
+    "file": "law/1999/8226-ethiopian-national-archives-and-library-proclamation/content.txt",
+    "chars": 454
+  }
+}

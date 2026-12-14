@@ -1,0 +1,63 @@
+{
+  "id": 7730,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "African Union Establishment Agreement Ratification Proclamation",
+    "am": "የአፍሪካ ሕብረት ማቋቋሚያ ስምምነት  ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 232/2001 · አዋጅ ቁጥር 232/1993",
+  "date": "2001-03-08",
+  "date_ethiopian": "የካቲት 29፥ 1993",
+  "ethiopian_year": 1993,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/african-union-establishment-agreement-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/african-union-establishment-agreement-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-232-1993.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-232-1993.pdf",
+    "source": "catalog",
+    "file": "law/2001/7730-african-union-establishment-agreement-ratification-proclamat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 68837,
+    "sha256": "64ee9356366cf88556f4c20d6c933f1f18bdd0021c89d757f429d33d3e2badf5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7730,
+    "path": "/law/african-union-establishment-agreement-ratification-proclamation/",
+    "featured_media": 7732,
+    "modified": "2025-04-25T16:37:39"
+  },
+  "paths": {
+    "dir": "law/2001/7730-african-union-establishment-agreement-ratification-proclamat",
+    "pdf": "law/2001/7730-african-union-establishment-agreement-ratification-proclamat/source.pdf",
+    "metadata": "law/2001/7730-african-union-establishment-agreement-ratification-proclamat/metadata.json",
+    "text": "law/2001/7730-african-union-establishment-agreement-ratification-proclamat/text.txt",
+    "content": "law/2001/7730-african-union-establishment-agreement-ratification-proclamat/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:03.590Z",
+  "content": {
+    "file": "law/2001/7730-african-union-establishment-agreement-ratification-proclamat/content.txt",
+    "chars": 693
+  }
+}

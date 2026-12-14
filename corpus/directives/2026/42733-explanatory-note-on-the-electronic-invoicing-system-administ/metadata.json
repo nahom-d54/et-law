@@ -1,0 +1,60 @@
+{
+  "id": 42733,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on the Electronic Invoicing System Administration Directive",
+    "am": "የኤሌክትሮኒክ ደረሰኝሥርዓት አስተዳደር መመሪያ ማብራሪያ"
+  },
+  "document_number": "Directive No.1142/2026",
+  "date": "2026-06-09",
+  "date_ethiopian": "ሰኔ 1÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/explanatory-note-on-the-electronic-invoicing-system-administration-directive/",
+    "canonical": "https://justice.gov.et/am/directives/explanatory-note-on-the-electronic-invoicing-system-administration-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/06/1142_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%8A%A4%E1%88%8C%E1%8A%AD%E1%89%B5%E1%88%AE%E1%8A%92%E1%8A%AD_%E1%8B%B0%E1%88%A8%E1%88%B0%E1%8A%9D_%E1%88%A5%E1%88%AD%E1%8B%93%E1%89%B5_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/06/1142_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB_%E1%8B%A8%E1%8A%A4%E1%88%8C%E1%8A%AD%E1%89%B5%E1%88%AE%E1%8A%92%E1%8A%AD_%E1%8B%B0%E1%88%A8%E1%88%B0%E1%8A%9D_%E1%88%A5%E1%88%AD%E1%8B%93%E1%89%B5_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42733-explanatory-note-on-the-electronic-invoicing-system-administ/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 138108,
+    "sha256": "92f4020c265a0c215b3589b0b80c43062c0e6bcf4b625252378ec08e75f59ac8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42733,
+    "path": "/directives/explanatory-note-on-the-electronic-invoicing-system-administration-directive/",
+    "featured_media": 42738,
+    "modified": "2026-06-09T11:52:02"
+  },
+  "paths": {
+    "dir": "directives/2026/42733-explanatory-note-on-the-electronic-invoicing-system-administ",
+    "pdf": "directives/2026/42733-explanatory-note-on-the-electronic-invoicing-system-administ/source.pdf",
+    "metadata": "directives/2026/42733-explanatory-note-on-the-electronic-invoicing-system-administ/metadata.json",
+    "text": "directives/2026/42733-explanatory-note-on-the-electronic-invoicing-system-administ/text.txt",
+    "content": "directives/2026/42733-explanatory-note-on-the-electronic-invoicing-system-administ/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:40:48.046Z"
+}

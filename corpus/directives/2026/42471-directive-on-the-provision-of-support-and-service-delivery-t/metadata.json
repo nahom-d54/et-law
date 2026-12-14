@@ -1,0 +1,60 @@
+{
+  "id": 42471,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Provision of Support and Service Delivery to Vulnerable and Affected Segments of Society",
+    "am": "ለችግር ተጋላጭና ተጎጅ ለሆኑ የህብረተሰብ ክፍሎች የድጋፍና አገልግሎት አሰጣጥ መመሪያ"
+  },
+  "document_number": "Directive No. 189/2026",
+  "date": "2026-05-07",
+  "date_ethiopian": "ሚያዝያ 29÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-provision-of-support-and-service-delivery-to-vulnerable-and-affected-segments-of-society/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-provision-of-support-and-service-delivery-to-vulnerable-and-affected-segments-of-society/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/05/189_DIRECTIVE_ON_THE_PROVISION_OF_SUPPORT_AND_SERVICE_DELIVERY_TO.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Uncategorized Sector"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      48598,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/05/189_DIRECTIVE_ON_THE_PROVISION_OF_SUPPORT_AND_SERVICE_DELIVERY_TO.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42471-directive-on-the-provision-of-support-and-service-delivery-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 310476,
+    "sha256": "fbf6bfffdacbede0a586cc2915893bd303603c832d19e08f49079603b82f1566"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42471,
+    "path": "/directives/directive-on-the-provision-of-support-and-service-delivery-to-vulnerable-and-affected-segments-of-society/",
+    "featured_media": 42473,
+    "modified": "2026-05-07T15:45:23"
+  },
+  "paths": {
+    "dir": "directives/2026/42471-directive-on-the-provision-of-support-and-service-delivery-t",
+    "pdf": "directives/2026/42471-directive-on-the-provision-of-support-and-service-delivery-t/source.pdf",
+    "metadata": "directives/2026/42471-directive-on-the-provision-of-support-and-service-delivery-t/metadata.json",
+    "text": "directives/2026/42471-directive-on-the-provision-of-support-and-service-delivery-t/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:40:17.853Z"
+}

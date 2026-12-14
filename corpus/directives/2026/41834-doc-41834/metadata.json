@@ -1,0 +1,62 @@
+{
+  "id": 41834,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1115/2025 on Oil Seeds and Pulses Direct Trading (Amendment) Directive",
+    "am": "የቅባት እህሎችን እና የጥራጥሬ ምርቶችን የቀጥታ ግብይት ለመወሰን የወጣውን መመሪያ እንደገና ለማሻሻል የወጣ መመሪያ ቁጥር 1115/2018 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No. 1115/2025",
+  "date": "2026-03-12",
+  "date_ethiopian": "ጥቅምት 20÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%89%85%e1%89%a3%e1%89%b5-%e1%8a%a5%e1%88%85%e1%88%8e%e1%89%bd%e1%8a%95-%e1%8a%a5%e1%8a%93-%e1%8b%a8%e1%8c%a5%e1%88%ab%e1%8c%a5%e1%88%ac-%e1%88%9d%e1%88%ad%e1%89%b6%e1%89%bd%e1%8a%95/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%89%85%e1%89%a3%e1%89%b5-%e1%8a%a5%e1%88%85%e1%88%8e%e1%89%bd%e1%8a%95-%e1%8a%a5%e1%8a%93-%e1%8b%a8%e1%8c%a5%e1%88%ab%e1%8c%a5%e1%88%ac-%e1%88%9d%e1%88%ad%e1%89%b6%e1%89%bd%e1%8a%95/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1115-ማብራሪያ-የቅባት-እህሎችን-እና-የጥራጥሬ-ምርቶችን-የቀጥታ-ግብይት-ለመወሰን-የወጣውን-መመሪያ-እንደገና-ለማሻሻል-የወጣ-መመሪያ-ማብራሪያ.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Relations & Trade",
+      "International Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4520,
+      4461,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1115-ማብራሪያ-የቅባት-እህሎችን-እና-የጥራጥሬ-ምርቶችን-የቀጥታ-ግብይት-ለመወሰን-የወጣውን-መመሪያ-እንደገና-ለማሻሻል-የወጣ-መመሪያ-ማብራሪያ.pdf",
+    "source": "featured_media",
+    "file": "directives/2026/41834-doc-41834/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 117444,
+    "sha256": "015479402993dc24203aadea621e102607dc710f06d0212e60c968a2fa7941a1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41834,
+    "path": "/directives/%e1%8b%a8%e1%89%85%e1%89%a3%e1%89%b5-%e1%8a%a5%e1%88%85%e1%88%8e%e1%89%bd%e1%8a%95-%e1%8a%a5%e1%8a%93-%e1%8b%a8%e1%8c%a5%e1%88%ab%e1%8c%a5%e1%88%ac-%e1%88%9d%e1%88%ad%e1%89%b6%e1%89%bd%e1%8a%95/",
+    "featured_media": 41835,
+    "modified": "2026-03-12T11:51:06"
+  },
+  "paths": {
+    "dir": "directives/2026/41834-doc-41834",
+    "pdf": "directives/2026/41834-doc-41834/source.pdf",
+    "metadata": "directives/2026/41834-doc-41834/metadata.json",
+    "text": "directives/2026/41834-doc-41834/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:35.321Z"
+}

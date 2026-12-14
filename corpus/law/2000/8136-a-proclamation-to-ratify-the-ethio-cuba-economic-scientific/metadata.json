@@ -1,0 +1,61 @@
+{
+  "id": 8136,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethio-Cuba Economic, Scientific and Technical Co-Operation Agreement Ratification  Proclamation",
+    "am": "የኢትዮ-ኩባ የኢኮኖሚ፣ የሣይንስና የቴክኒክ ትብብር ስምምነትን ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 195/2000 · አዋጅ ቁጥር 195/1992",
+  "date": "2000-02-10",
+  "date_ethiopian": "የካቲት 28፥ 1992",
+  "ethiopian_year": 1992,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-ethio-cuba-economic-scientific-and-technical-cooperation-agreement-proclamation-no-195-2000/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-ethio-cuba-economic-scientific-and-technical-cooperation-agreement-proclamation-no-195-2000/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-195-1992.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-195-1992.pdf",
+    "source": "catalog",
+    "file": "law/2000/8136-a-proclamation-to-ratify-the-ethio-cuba-economic-scientific/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 115194,
+    "sha256": "774cbdf156a683da8936f651e2b232e73aed12937168ba5886222779eeef72a6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8136,
+    "path": "/law/a-proclamation-to-ratify-the-ethio-cuba-economic-scientific-and-technical-cooperation-agreement-proclamation-no-195-2000/",
+    "featured_media": 8138,
+    "modified": "2025-04-25T14:10:25"
+  },
+  "paths": {
+    "dir": "law/2000/8136-a-proclamation-to-ratify-the-ethio-cuba-economic-scientific",
+    "pdf": "law/2000/8136-a-proclamation-to-ratify-the-ethio-cuba-economic-scientific/source.pdf",
+    "metadata": "law/2000/8136-a-proclamation-to-ratify-the-ethio-cuba-economic-scientific/metadata.json",
+    "text": "law/2000/8136-a-proclamation-to-ratify-the-ethio-cuba-economic-scientific/text.txt",
+    "content": "law/2000/8136-a-proclamation-to-ratify-the-ethio-cuba-economic-scientific/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:55:26.683Z",
+  "content": {
+    "file": "law/2000/8136-a-proclamation-to-ratify-the-ethio-cuba-economic-scientific/content.txt",
+    "chars": 801
+  }
+}

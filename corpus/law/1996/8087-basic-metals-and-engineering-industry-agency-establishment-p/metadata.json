@@ -1,0 +1,63 @@
+{
+  "id": 8087,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Basic Metals and Engineering Industry Agency Establishment Proclamation",
+    "am": "የመሠረታዊ ብረታ ብረትና ኢንጂነሪንግ ኢንዱስትሪ ኤጀንሲን ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 47/1996 · አዋጅ ቁጥር 47/1989",
+  "date": "1996-10-31",
+  "date_ethiopian": "ጥቅምት 21፥ 1989",
+  "ethiopian_year": 1989,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/basic-metals-and-engineering-industry-agency-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/basic-metals-and-engineering-industry-agency-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-47-1989.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Industry & Manufacturing"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4773,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-47-1989.pdf",
+    "source": "catalog",
+    "file": "law/1996/8087-basic-metals-and-engineering-industry-agency-establishment-p/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 504027,
+    "sha256": "fbb4afefa22cd0693a5d127c63f7b50eb0ae62e2ba8c8a001475e7d3f1e207da"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8087,
+    "path": "/law/basic-metals-and-engineering-industry-agency-establishment-proclamation/",
+    "featured_media": 8091,
+    "modified": "2025-04-24T13:55:10"
+  },
+  "paths": {
+    "dir": "law/1996/8087-basic-metals-and-engineering-industry-agency-establishment-p",
+    "pdf": "law/1996/8087-basic-metals-and-engineering-industry-agency-establishment-p/source.pdf",
+    "metadata": "law/1996/8087-basic-metals-and-engineering-industry-agency-establishment-p/metadata.json",
+    "text": "law/1996/8087-basic-metals-and-engineering-industry-agency-establishment-p/text.txt",
+    "content": "law/1996/8087-basic-metals-and-engineering-industry-agency-establishment-p/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:16.460Z",
+  "content": {
+    "file": "law/1996/8087-basic-metals-and-engineering-industry-agency-establishment-p/content.txt",
+    "chars": 300
+  }
+}

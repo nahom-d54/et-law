@@ -1,0 +1,63 @@
+{
+  "id": 8445,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "1990 Fiscal Year Budget Proclamation",
+    "am": "የ1990 በጀት ዓመት የበጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 83/1997 · አዋጅ ቁጥር 83/1989",
+  "date": "1997-07-03",
+  "date_ethiopian": "ሰኔ 26፥ 1989",
+  "ethiopian_year": 1989,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/1990-fiscal-year-budget-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/1990-fiscal-year-budget-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-83-1989.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting",
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      4582,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-83-1989.pdf",
+    "source": "catalog",
+    "file": "law/1997/8445-1990-fiscal-year-budget-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2750067,
+    "sha256": "5d16af0e1603df1ab5c3373f0d31f3cb76b2ba75758d6086b15049a2dbf7fa4e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8445,
+    "path": "/law/1990-fiscal-year-budget-proclamation/",
+    "featured_media": 8447,
+    "modified": "2025-05-05T13:02:13"
+  },
+  "paths": {
+    "dir": "law/1997/8445-1990-fiscal-year-budget-proclamation",
+    "pdf": "law/1997/8445-1990-fiscal-year-budget-proclamation/source.pdf",
+    "metadata": "law/1997/8445-1990-fiscal-year-budget-proclamation/metadata.json",
+    "text": "law/1997/8445-1990-fiscal-year-budget-proclamation/text.txt",
+    "content": "law/1997/8445-1990-fiscal-year-budget-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:52:48.535Z",
+  "content": {
+    "file": "law/1997/8445-1990-fiscal-year-budget-proclamation/content.txt",
+    "chars": 801
+  }
+}

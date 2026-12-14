@@ -1,0 +1,69 @@
+{
+  "id": 8680,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Film Shooting Permit Council of Ministers Regulations",
+    "am": "የውጭ ሀገር ዜጎች ኢትዮጵያ ውስጥ ፊልም ስለሚያነሱበት ሁኔታ የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 66/2000 · ደንብ ቁጥር 66/1992",
+  "date": "2000-03-28",
+  "date_ethiopian": "መጋቢት 19፥ 1992",
+  "ethiopian_year": 1992,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/film-shooting-permit-council-of-ministers-regulation-council-of-ministers-regulation-no-66-2000/",
+    "canonical": "https://justice.gov.et/am/law/film-shooting-permit-council-of-ministers-regulation-council-of-ministers-regulation-no-66-2000/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-66-1992.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Culture & Arts",
+      "Culture, Sports & Recreation",
+      "Media & Entertainment",
+      "Telecommunications & Media",
+      "Tourism and Hospitality"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4887,
+      4574,
+      4888,
+      4469,
+      4554,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-66-1992.pdf",
+    "source": "catalog",
+    "file": "law/2000/8680-film-shooting-permit-council-of-ministers-regulation-council/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 329174,
+    "sha256": "fbcbb605053255e7f464ab47e3a5d208544a8c32d710fd6e81221f16468f85a4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8680,
+    "path": "/law/film-shooting-permit-council-of-ministers-regulation-council-of-ministers-regulation-no-66-2000/",
+    "featured_media": 8683,
+    "modified": "2025-04-16T03:57:18"
+  },
+  "paths": {
+    "dir": "law/2000/8680-film-shooting-permit-council-of-ministers-regulation-council",
+    "pdf": "law/2000/8680-film-shooting-permit-council-of-ministers-regulation-council/source.pdf",
+    "metadata": "law/2000/8680-film-shooting-permit-council-of-ministers-regulation-council/metadata.json",
+    "text": "law/2000/8680-film-shooting-permit-council-of-ministers-regulation-council/text.txt",
+    "content": "law/2000/8680-film-shooting-permit-council-of-ministers-regulation-council/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:55:53.230Z",
+  "content": {
+    "file": "law/2000/8680-film-shooting-permit-council-of-ministers-regulation-council/content.txt",
+    "chars": 213
+  }
+}

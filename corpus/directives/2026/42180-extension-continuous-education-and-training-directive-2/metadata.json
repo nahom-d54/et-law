@@ -1,0 +1,64 @@
+{
+  "id": 42180,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Extension Continuous Education and Training Directive",
+    "am": "የማታ ተከታታይ ትምህርትና ስልጠና መመሪያ ቁጥር"
+  },
+  "document_number": "Directive No.188/2026",
+  "date": "2026-04-16",
+  "date_ethiopian": "ሚያዝያ 8÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/extension-continuous-education-and-training-directive-2/",
+    "canonical": "https://justice.gov.et/am/directives/extension-continuous-education-and-training-directive-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/04/188_Extension_Continuous_Education_and_Training_Directive_No_188.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education",
+      "Education & Academic Regulations",
+      "Education & Training"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4205,
+      4471,
+      4590,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/04/188_Extension_Continuous_Education_and_Training_Directive_No_188.pdf",
+    "source": "catalog",
+    "file": "directives/2026/42180-extension-continuous-education-and-training-directive-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 177860,
+    "sha256": "cf895132d7afd7cd05486aedc75c79e7aed4d6ee7b5c8263af1230b66bba8ba4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42180,
+    "path": "/directives/extension-continuous-education-and-training-directive-2/",
+    "featured_media": 42182,
+    "modified": "2026-04-16T11:29:38"
+  },
+  "paths": {
+    "dir": "directives/2026/42180-extension-continuous-education-and-training-directive-2",
+    "pdf": "directives/2026/42180-extension-continuous-education-and-training-directive-2/source.pdf",
+    "metadata": "directives/2026/42180-extension-continuous-education-and-training-directive-2/metadata.json",
+    "text": "directives/2026/42180-extension-continuous-education-and-training-directive-2/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:39:58.865Z"
+}

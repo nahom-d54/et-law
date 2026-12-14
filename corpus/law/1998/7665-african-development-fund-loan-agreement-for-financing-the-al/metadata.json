@@ -1,0 +1,63 @@
+{
+  "id": 7665,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "African Development Fund Loan Agreement for Financing the Alemgena-Butajira Road Upgrading Project Ratification Proclamation",
+    "am": "ለዓለምገና-ቡታጅራ መንገድ ማሻሻያ ፕሮጀክት ማስፈፀሚያ ከአፍሪካ ልማት ፈንድ ብድር ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 135/1998 · አዋጅ ቁጥር 135/1991",
+  "date": "1998-11-24",
+  "date_ethiopian": "ህዳር 15፥ 1991",
+  "ethiopian_year": 1991,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/african-development-fund-loan-agreement-for-financing-the-alemgena-butajira-road-upgrading-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/african-development-fund-loan-agreement-for-financing-the-alemgena-butajira-road-upgrading-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-135-1991.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Transport and Logistics"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4553,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-135-1991.pdf",
+    "source": "catalog",
+    "file": "law/1998/7665-african-development-fund-loan-agreement-for-financing-the-al/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 122892,
+    "sha256": "b0b8390707531882c9d5bdb9a65b98f140b02ffe372f201432a4551ddef226c5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7665,
+    "path": "/law/african-development-fund-loan-agreement-for-financing-the-alemgena-butajira-road-upgrading-project-ratification-proclamation/",
+    "featured_media": 7666,
+    "modified": "2025-04-25T00:21:42"
+  },
+  "paths": {
+    "dir": "law/1998/7665-african-development-fund-loan-agreement-for-financing-the-al",
+    "pdf": "law/1998/7665-african-development-fund-loan-agreement-for-financing-the-al/source.pdf",
+    "metadata": "law/1998/7665-african-development-fund-loan-agreement-for-financing-the-al/metadata.json",
+    "text": "law/1998/7665-african-development-fund-loan-agreement-for-financing-the-al/text.txt",
+    "content": "law/1998/7665-african-development-fund-loan-agreement-for-financing-the-al/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:53:57.351Z",
+  "content": {
+    "file": "law/1998/7665-african-development-fund-loan-agreement-for-financing-the-al/content.txt",
+    "chars": 823
+  }
+}

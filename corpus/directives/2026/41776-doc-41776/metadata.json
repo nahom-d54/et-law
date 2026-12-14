@@ -1,0 +1,60 @@
+{
+  "id": 41776,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1094/2025 A DIRECTIVE ISSUED TO REGULATE THE SUPPLY, DISTRIBUTION, MARKETING AND UTILIZATION OF PETROLEUM PRODUCTS",
+    "am": "የነዳጅ አቅርቦት፣ ሥርጭት፣ ግብይት እና አጠቃቀምን ለመቆጣጠር የወጣ መመሪያ ቁጥር 1094/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "DIRECTIVE NO.1094/2017",
+  "date": "2026-03-11",
+  "date_ethiopian": "ሰኔ 25÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8a%90%e1%8b%b3%e1%8c%85-%e1%8a%a0%e1%89%85%e1%88%ad%e1%89%a6%e1%89%b5%e1%8d%a3-%e1%88%a5%e1%88%ad%e1%8c%ad%e1%89%b5%e1%8d%a3-%e1%8c%8d%e1%89%a5%e1%8b%ad%e1%89%b5-%e1%8a%a5%e1%8a%93/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8a%90%e1%8b%b3%e1%8c%85-%e1%8a%a0%e1%89%85%e1%88%ad%e1%89%a6%e1%89%b5%e1%8d%a3-%e1%88%a5%e1%88%ad%e1%8c%ad%e1%89%b5%e1%8d%a3-%e1%8c%8d%e1%89%a5%e1%8b%ad%e1%89%b5-%e1%8a%a5%e1%8a%93/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1094-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%89%A0%E1%8A%90%E1%8B%B3%E1%8C%85-%E1%8A%A0%E1%89%85%E1%88%AD%E1%89%A6%E1%89%B5%E1%8D%A3-%E1%88%A5%E1%88%AD%E1%8C%AD%E1%89%B5%E1%8D%A3-%E1%8C%8D%E1%89%A5%E1%8B%AD%E1%89%B5-%E1%8A%A5%E1%8A%93-%E1%8A%A0%E1%8C%A0%E1%89%83%E1%89%80%E1%88%9D-%E1%88%A8%E1%89%82%E1%89%85-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%8B%E1%8B%AD-%E1%8B%A8%E1%89%80%E1%88%A8%E1%89%A0-%E1%8A%A0%E1%8C%AD%E1%88%AD-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1094-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%89%A0%E1%8A%90%E1%8B%B3%E1%8C%85-%E1%8A%A0%E1%89%85%E1%88%AD%E1%89%A6%E1%89%B5%E1%8D%A3-%E1%88%A5%E1%88%AD%E1%8C%AD%E1%89%B5%E1%8D%A3-%E1%8C%8D%E1%89%A5%E1%8B%AD%E1%89%B5-%E1%8A%A5%E1%8A%93-%E1%8A%A0%E1%8C%A0%E1%89%83%E1%89%80%E1%88%9D-%E1%88%A8%E1%89%82%E1%89%85-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%8B%E1%8B%AD-%E1%8B%A8%E1%89%80%E1%88%A8%E1%89%A0-%E1%8A%A0%E1%8C%AD%E1%88%AD-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41776-doc-41776/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 114054,
+    "sha256": "ce4e7f1e0b198f41ab6ccd8bcc19e93b7e42f79d3b27a8f034d04cf9577ac34a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41776,
+    "path": "/directives/%e1%8b%a8%e1%8a%90%e1%8b%b3%e1%8c%85-%e1%8a%a0%e1%89%85%e1%88%ad%e1%89%a6%e1%89%b5%e1%8d%a3-%e1%88%a5%e1%88%ad%e1%8c%ad%e1%89%b5%e1%8d%a3-%e1%8c%8d%e1%89%a5%e1%8b%ad%e1%89%b5-%e1%8a%a5%e1%8a%93/",
+    "featured_media": 41778,
+    "modified": "2026-03-11T14:44:06"
+  },
+  "paths": {
+    "dir": "directives/2026/41776-doc-41776",
+    "pdf": "directives/2026/41776-doc-41776/source.pdf",
+    "metadata": "directives/2026/41776-doc-41776/metadata.json",
+    "text": "directives/2026/41776-doc-41776/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:54.506Z"
+}
