@@ -1,0 +1,71 @@
+{
+  "id": 5426,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "IGAD Convention on Mutual Legal Assistance in Criminal Matters Ratification Proclamation",
+    "am": "የኢጋድ የወንጀል ጉዳዮች የጋራ የፍትህ ትብብር ኮንቬንሽን ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 732/2012 · አዋጅ ቁጥር 732/2004",
+  "date": "2012-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/igad-convention-on-mutual-legal-assistance-in-criminal-matters-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/igad-convention-on-mutual-legal-assistance-in-criminal-matters-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-732-2004.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Criminal & Procedure",
+      "Criminal Procedure",
+      "International & Regional",
+      "International Law Enforcement Cooperation",
+      "International Organizations",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4454,
+      4485,
+      4459,
+      4575,
+      4564,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-732-2004.pdf",
+    "source": "catalog",
+    "file": "law/2012/5426-igad-convention-on-mutual-legal-assistance-in-criminal-matte/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 232915,
+    "sha256": "9b23a2989ef6db71263cbbff7a9ca6ee641380b3f53aa0b55af91b37f752e2f6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5426,
+    "path": "/law/igad-convention-on-mutual-legal-assistance-in-criminal-matters-ratification-proclamation/",
+    "featured_media": 5427,
+    "modified": "2025-04-30T00:45:52"
+  },
+  "paths": {
+    "dir": "law/2012/5426-igad-convention-on-mutual-legal-assistance-in-criminal-matte",
+    "pdf": "law/2012/5426-igad-convention-on-mutual-legal-assistance-in-criminal-matte/source.pdf",
+    "metadata": "law/2012/5426-igad-convention-on-mutual-legal-assistance-in-criminal-matte/metadata.json",
+    "text": "law/2012/5426-igad-convention-on-mutual-legal-assistance-in-criminal-matte/text.txt",
+    "content": "law/2012/5426-igad-convention-on-mutual-legal-assistance-in-criminal-matte/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:15.692Z",
+  "content": {
+    "file": "law/2012/5426-igad-convention-on-mutual-legal-assistance-in-criminal-matte/content.txt",
+    "chars": 565
+  }
+}

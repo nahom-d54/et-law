@@ -1,0 +1,71 @@
+{
+  "id": 5452,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "2004 E.C. Fiscal Year Federal Government Supplementary Budget Proclamation",
+    "am": "የ2004 በጀት ዓመት የፌዴራል መንግሥት ተጨማሪ በጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 738/2012 · አዋጅ ቁጥር 738/2004",
+  "date": "2012-05-31",
+  "date_ethiopian": "ግንቦት 23፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/fiscal-year-federal-government-supplementary-budget-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/fiscal-year-federal-government-supplementary-budget-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-738-2004.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Finance",
+      "Finance & Budgeting",
+      "Public Service & Governance",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4439,
+      4259,
+      4510,
+      4443,
+      4490,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-738-2004.pdf",
+    "source": "catalog",
+    "file": "law/2012/5452-fiscal-year-federal-government-supplementary-budget-proclama/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 183072,
+    "sha256": "d4cda32a325db3b2ec69ad5b17da093f01197f603de72471ce54d739ff52eff5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5452,
+    "path": "/law/fiscal-year-federal-government-supplementary-budget-proclamation/",
+    "featured_media": 5453,
+    "modified": "2025-04-30T01:00:44"
+  },
+  "paths": {
+    "dir": "law/2012/5452-fiscal-year-federal-government-supplementary-budget-proclama",
+    "pdf": "law/2012/5452-fiscal-year-federal-government-supplementary-budget-proclama/source.pdf",
+    "metadata": "law/2012/5452-fiscal-year-federal-government-supplementary-budget-proclama/metadata.json",
+    "text": "law/2012/5452-fiscal-year-federal-government-supplementary-budget-proclama/text.txt",
+    "content": "law/2012/5452-fiscal-year-federal-government-supplementary-budget-proclama/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:20.963Z",
+  "content": {
+    "file": "law/2012/5452-fiscal-year-federal-government-supplementary-budget-proclama/content.txt",
+    "chars": 275
+  }
+}

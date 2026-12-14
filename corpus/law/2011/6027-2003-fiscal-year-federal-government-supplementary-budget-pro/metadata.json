@@ -1,0 +1,71 @@
+{
+  "id": 6027,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "2003 Fiscal Year Federal Government Supplementary Budget Proclamation",
+    "am": "የ2003 በጀት ዓመት የፌዴራል መንግሥት ተጨማሪ በጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 704/2011 · አዋጅ ቁጥር 704/2003",
+  "date": "2011-03-08",
+  "date_ethiopian": "የካቲት 29፥ 2003",
+  "ethiopian_year": 2003,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/2003-fiscal-year-federal-government-supplementary-budget-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/2003-fiscal-year-federal-government-supplementary-budget-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-704-2003.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Finance",
+      "Finance & Budgeting",
+      "Public Service & Governance",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4439,
+      4259,
+      4510,
+      4443,
+      4490,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-704-2003.pdf",
+    "source": "catalog",
+    "file": "law/2011/6027-2003-fiscal-year-federal-government-supplementary-budget-pro/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 34781126,
+    "sha256": "578b4c2c54ef7bd64ab1cd8df92d8bf0f37240748e24baa0ff2a14bb8edeb3d0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6027,
+    "path": "/law/2003-fiscal-year-federal-government-supplementary-budget-proclamation/",
+    "featured_media": 13281,
+    "modified": "2025-04-27T22:49:40"
+  },
+  "paths": {
+    "dir": "law/2011/6027-2003-fiscal-year-federal-government-supplementary-budget-pro",
+    "pdf": "law/2011/6027-2003-fiscal-year-federal-government-supplementary-budget-pro/source.pdf",
+    "metadata": "law/2011/6027-2003-fiscal-year-federal-government-supplementary-budget-pro/metadata.json",
+    "text": "law/2011/6027-2003-fiscal-year-federal-government-supplementary-budget-pro/text.txt",
+    "content": "law/2011/6027-2003-fiscal-year-federal-government-supplementary-budget-pro/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:25.813Z",
+  "content": {
+    "file": "law/2011/6027-2003-fiscal-year-federal-government-supplementary-budget-pro/content.txt",
+    "chars": 300
+  }
+}

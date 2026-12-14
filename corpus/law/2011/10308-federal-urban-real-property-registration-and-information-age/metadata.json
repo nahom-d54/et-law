@@ -1,0 +1,71 @@
+{
+  "id": 10308,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Urban Real Property Registration and Information Agency Establishment Council of Ministers Regulation",
+    "am": "የፌደራል የከተማ መሬትና መሬት ነክ ንብረት ምዝገባና መረጃ ኤጀንሲ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 251/2011 · ደንብ ቁጥር 251/2003",
+  "date": "2011-07-20",
+  "date_ethiopian": "ሐምሌ 13፥ 2003",
+  "ethiopian_year": 2003,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-urban-real-property-registration-and-information-agency-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-251-2011/",
+    "canonical": "https://justice.gov.et/am/law/federal-urban-real-property-registration-and-information-agency-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-251-2011/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-251-2003.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Civil & Obligations",
+      "Land & Environment",
+      "Land Tenure & Ownership",
+      "Land Use & Planning",
+      "Property & Ownership",
+      "Rural & Urban Land Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4446,
+      4456,
+      4474,
+      4570,
+      4449,
+      4475,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-251-2003.pdf",
+    "source": "catalog",
+    "file": "law/2011/10308-federal-urban-real-property-registration-and-information-age/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5955540,
+    "sha256": "cd5b6c74e93e7be2be523cbb8b653d5ea82ba72552f97d98a4a511fff57e8dfa"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10308,
+    "path": "/law/federal-urban-real-property-registration-and-information-agency-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-251-2011/",
+    "featured_media": 10311,
+    "modified": "2025-04-12T05:24:44"
+  },
+  "paths": {
+    "dir": "law/2011/10308-federal-urban-real-property-registration-and-information-age",
+    "pdf": "law/2011/10308-federal-urban-real-property-registration-and-information-age/source.pdf",
+    "metadata": "law/2011/10308-federal-urban-real-property-registration-and-information-age/metadata.json",
+    "text": "law/2011/10308-federal-urban-real-property-registration-and-information-age/text.txt",
+    "content": "law/2011/10308-federal-urban-real-property-registration-and-information-age/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:57.740Z",
+  "content": {
+    "file": "law/2011/10308-federal-urban-real-property-registration-and-information-age/content.txt",
+    "chars": 234
+  }
+}

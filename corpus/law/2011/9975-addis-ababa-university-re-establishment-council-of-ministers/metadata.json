@@ -1,0 +1,67 @@
+{
+  "id": 9975,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Addis Ababa University Re-Establishment Council of Ministers Regulation",
+    "am": "አዲስ አበባ ዩኒቨርሲቲን እንደገና ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 214/2011 · ደንብ ቁጥር 214/2003",
+  "date": "2011-05-11",
+  "date_ethiopian": "ግንቦት 3፥ 2003",
+  "ethiopian_year": 2003,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/addis-ababa-university-re-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-214-2011/",
+    "canonical": "https://justice.gov.et/am/law/addis-ababa-university-re-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-214-2011/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-214-2003.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Social & Welfare",
+      "University Registration & Administration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4590,
+      4576,
+      4775,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-214-2003.pdf",
+    "source": "catalog",
+    "file": "law/2011/9975-addis-ababa-university-re-establishment-council-of-ministers/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1619859,
+    "sha256": "72c4eb0cc5657729af20f5bcd2a036232a597dd52abbff6f2000ab8ddea9b188"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9975,
+    "path": "/law/addis-ababa-university-re-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-214-2011/",
+    "featured_media": 9977,
+    "modified": "2025-04-12T05:23:26"
+  },
+  "paths": {
+    "dir": "law/2011/9975-addis-ababa-university-re-establishment-council-of-ministers",
+    "pdf": "law/2011/9975-addis-ababa-university-re-establishment-council-of-ministers/source.pdf",
+    "metadata": "law/2011/9975-addis-ababa-university-re-establishment-council-of-ministers/metadata.json",
+    "text": "law/2011/9975-addis-ababa-university-re-establishment-council-of-ministers/text.txt",
+    "content": "law/2011/9975-addis-ababa-university-re-establishment-council-of-ministers/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:33.488Z",
+  "content": {
+    "file": "law/2011/9975-addis-ababa-university-re-establishment-council-of-ministers/content.txt",
+    "chars": 279
+  }
+}

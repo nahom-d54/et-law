@@ -1,0 +1,65 @@
+{
+  "id": 5389,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Urban Lands Lease Holding Proclamation",
+    "am": "የከተማ ቦታን በሊዝ ስለመያዝ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 721/2011 · አዋጅ ቁጥር 721/2004",
+  "date": "2011-11-28",
+  "date_ethiopian": "ህዳር 8፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/urban-lands-lease-holding-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/urban-lands-lease-holding-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Construction & Urban Development",
+      "Land & Environment",
+      "Land Tenure & Ownership",
+      "Land Use & Planning",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4560,
+      4456,
+      4474,
+      4570,
+      4561,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5389,
+    "path": "/law/urban-lands-lease-holding-proclamation/",
+    "featured_media": 5390,
+    "modified": "2025-04-30T00:04:40"
+  },
+  "paths": {
+    "dir": "law/2011/5389-urban-lands-lease-holding-proclamation",
+    "pdf": "law/2011/5389-urban-lands-lease-holding-proclamation/source.pdf",
+    "metadata": "law/2011/5389-urban-lands-lease-holding-proclamation/metadata.json",
+    "text": "law/2011/5389-urban-lands-lease-holding-proclamation/text.txt",
+    "content": "law/2011/5389-urban-lands-lease-holding-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:03.758Z",
+  "content": {
+    "file": "law/2011/5389-urban-lands-lease-holding-proclamation/content.txt",
+    "chars": 1095
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

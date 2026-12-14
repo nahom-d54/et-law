@@ -1,0 +1,65 @@
+{
+  "id": 9893,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Code of Practice of the Floriculture Sector Council of Ministers Regulation",
+    "am": "የአበባ ልማት ዘርፍ የአሠራር ሥነ-ምግባር ሥርዓት የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 207/2011 · ደንብ ቁጥር 207/2003",
+  "date": "2011-06-07",
+  "date_ethiopian": "ግንቦት 30፥ 2003",
+  "ethiopian_year": 2003,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/code-of-practice-of-the-floriculture-sector-council-of-ministers-regulation-council-of-ministers-regulations-no-207-2011/",
+    "canonical": "https://justice.gov.et/am/law/code-of-practice-of-the-floriculture-sector-council-of-ministers-regulation-council-of-ministers-regulations-no-207-2011/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-207-2003.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Commercial & Business",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4557,
+      4453,
+      4561,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-207-2003.pdf",
+    "source": "catalog",
+    "file": "law/2011/9893-code-of-practice-of-the-floriculture-sector-council-of-minis/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 931998,
+    "sha256": "4b7b056d68bf6b96580a721b94d60f30dc9a9fef441ed07b1280f8507258a0d4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9893,
+    "path": "/law/code-of-practice-of-the-floriculture-sector-council-of-ministers-regulation-council-of-ministers-regulations-no-207-2011/",
+    "featured_media": 9932,
+    "modified": "2025-04-12T04:21:03"
+  },
+  "paths": {
+    "dir": "law/2011/9893-code-of-practice-of-the-floriculture-sector-council-of-minis",
+    "pdf": "law/2011/9893-code-of-practice-of-the-floriculture-sector-council-of-minis/source.pdf",
+    "metadata": "law/2011/9893-code-of-practice-of-the-floriculture-sector-council-of-minis/metadata.json",
+    "text": "law/2011/9893-code-of-practice-of-the-floriculture-sector-council-of-minis/text.txt",
+    "content": "law/2011/9893-code-of-practice-of-the-floriculture-sector-council-of-minis/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:49.677Z",
+  "content": {
+    "file": "law/2011/9893-code-of-practice-of-the-floriculture-sector-council-of-minis/content.txt",
+    "chars": 907
+  }
+}

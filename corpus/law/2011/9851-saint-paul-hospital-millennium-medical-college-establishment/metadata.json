@@ -1,0 +1,71 @@
+{
+  "id": 9851,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Saint Paul Hospital Millennium Medical College Establishment Council of Ministers Regulation",
+    "am": "የቅዱስ ጳውሎስ ሆስፒታል ሚሊኒየም ሜዲካል ኮሌጅ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 200/2011 · ደንብ ቁጥር 200/2003",
+  "date": "2011-03-30",
+  "date_ethiopian": "መጋቢት 21፥ 2003",
+  "ethiopian_year": 2003,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/saint-paul-hospital-millennium-medical-college-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-200-2011/",
+    "canonical": "https://justice.gov.et/am/law/saint-paul-hospital-millennium-medical-college-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-200-2011/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-200-2003.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Health",
+      "Health & Humanitarian Affairs",
+      "Health & Safety",
+      "Social & Welfare"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4590,
+      4219,
+      4515,
+      4572,
+      4576,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-200-2003.pdf",
+    "source": "catalog",
+    "file": "law/2011/9851-saint-paul-hospital-millennium-medical-college-establishment/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6435780,
+    "sha256": "86ce0cc652423c78402945d2cd9fc5fbccb9f90d6e446df9a1a396f2f8ed5d54"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9851,
+    "path": "/law/saint-paul-hospital-millennium-medical-college-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-200-2011/",
+    "featured_media": 9856,
+    "modified": "2025-04-12T04:21:35"
+  },
+  "paths": {
+    "dir": "law/2011/9851-saint-paul-hospital-millennium-medical-college-establishment",
+    "pdf": "law/2011/9851-saint-paul-hospital-millennium-medical-college-establishment/source.pdf",
+    "metadata": "law/2011/9851-saint-paul-hospital-millennium-medical-college-establishment/metadata.json",
+    "text": "law/2011/9851-saint-paul-hospital-millennium-medical-college-establishment/text.txt",
+    "content": "law/2011/9851-saint-paul-hospital-millennium-medical-college-establishment/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:30.513Z",
+  "content": {
+    "file": "law/2011/9851-saint-paul-hospital-millennium-medical-college-establishment/content.txt",
+    "chars": 279
+  }
+}

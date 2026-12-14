@@ -1,0 +1,61 @@
+{
+  "id": 35990,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Proclamation to Ratify the Loan Agreement Between the Federal Democratic Republic of Ethiopia and the International Development Association",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በዓለም ዐቀፍ የልማት ማኅበር መካከል የተደረገውን የብድር ስምምነት ለማፅደቅ የወጣ አዋጅ (አዋጅ ቁጥር 726/2004)"
+  },
+  "document_number": "Proclamation No. 726/2011 · አዋጅ ቁጥር 726/2004",
+  "date": "2011-12-22",
+  "date_ethiopian": "ታኅሣሥ 12÷ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association/",
+    "canonical": "https://justice.gov.et/am/law/proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/726.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/726.pdf",
+    "source": "catalog",
+    "file": "law/2011/35990-proclamation-to-ratify-the-loan-agreement-between-the-federa/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 167766,
+    "sha256": "3d6824a1cd132a4b2d562b65f27f09b752c3166173438bca4031372fee3b9ff0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35990,
+    "path": "/law/proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association/",
+    "featured_media": 35992,
+    "modified": "2026-11-17T14:18:33"
+  },
+  "paths": {
+    "dir": "law/2011/35990-proclamation-to-ratify-the-loan-agreement-between-the-federa",
+    "pdf": "law/2011/35990-proclamation-to-ratify-the-loan-agreement-between-the-federa/source.pdf",
+    "metadata": "law/2011/35990-proclamation-to-ratify-the-loan-agreement-between-the-federa/metadata.json",
+    "text": "law/2011/35990-proclamation-to-ratify-the-loan-agreement-between-the-federa/text.txt",
+    "content": "law/2011/35990-proclamation-to-ratify-the-loan-agreement-between-the-federa/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:09.952Z",
+  "content": {
+    "file": "law/2011/35990-proclamation-to-ratify-the-loan-agreement-between-the-federa/content.txt",
+    "chars": 841
+  }
+}

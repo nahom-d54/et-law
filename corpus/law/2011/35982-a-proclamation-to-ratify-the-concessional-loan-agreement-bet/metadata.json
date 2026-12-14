@@ -1,0 +1,63 @@
+{
+  "id": 35982,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Concessional Loan Agreement Between the Government of the Federal Democratic Republic of Ethiopia and the Export-Import Bank of China",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በቻይና የኤክስፖርት-ኢምፖርት ባንክ መካከል የተደረገውን የብድር ስምምነት ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No.  724/2011 · አዋጅ ቁጥር 724/2004",
+  "date": "2011-12-22",
+  "date_ethiopian": "ታኅሣሥ 12÷ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-concessional-loan-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-export-import-bank-of-china-2/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-concessional-loan-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-export-import-bank-of-china-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/7241.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Trade Regulations",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4461,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/7241.pdf",
+    "source": "catalog",
+    "file": "law/2011/35982-a-proclamation-to-ratify-the-concessional-loan-agreement-bet/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 152470,
+    "sha256": "ca967e024ee1d8d1d56d7d2a15f1c56047669899db678ea8d45a9a79e89626e6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35982,
+    "path": "/law/a-proclamation-to-ratify-the-concessional-loan-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-export-import-bank-of-china-2/",
+    "featured_media": 35984,
+    "modified": "2026-11-17T14:22:01"
+  },
+  "paths": {
+    "dir": "law/2011/35982-a-proclamation-to-ratify-the-concessional-loan-agreement-bet",
+    "pdf": "law/2011/35982-a-proclamation-to-ratify-the-concessional-loan-agreement-bet/source.pdf",
+    "metadata": "law/2011/35982-a-proclamation-to-ratify-the-concessional-loan-agreement-bet/metadata.json",
+    "text": "law/2011/35982-a-proclamation-to-ratify-the-concessional-loan-agreement-bet/text.txt",
+    "content": "law/2011/35982-a-proclamation-to-ratify-the-concessional-loan-agreement-bet/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:08.920Z",
+  "content": {
+    "file": "law/2011/35982-a-proclamation-to-ratify-the-concessional-loan-agreement-bet/content.txt",
+    "chars": 801
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 5458,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "African Development Fund Loan Agreement for Financing Bedele-Metu Road Upgrading Project Ratification Proclamation",
+    "am": "ለበደሌ-መቱ የመንገድ ማሻሻያ ፕሮጀክት ማስፈፀሚያ ከአፍሪካ ልማት ፈንድ ጋር የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 740/2012 · አዋጅ ቁጥር 740/2004",
+  "date": "2012-05-28",
+  "date_ethiopian": "ግንቦት 20፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/african-development-fund-loan-agreement-for-financing-bedele-metu-road-upgrading-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/african-development-fund-loan-agreement-for-financing-bedele-metu-road-upgrading-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-740-2004.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Development",
+      "Transportation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4242,
+      4315,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-740-2004.pdf",
+    "source": "catalog",
+    "file": "law/2012/5458-african-development-fund-loan-agreement-for-financing-bedele/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 232996,
+    "sha256": "073fc333ad41454ca330140c214a17d9f95f0ed160e61554d9863350bb2392fc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5458,
+    "path": "/law/african-development-fund-loan-agreement-for-financing-bedele-metu-road-upgrading-project-ratification-proclamation/",
+    "featured_media": 5459,
+    "modified": "2025-04-30T01:04:03"
+  },
+  "paths": {
+    "dir": "law/2012/5458-african-development-fund-loan-agreement-for-financing-bedele",
+    "pdf": "law/2012/5458-african-development-fund-loan-agreement-for-financing-bedele/source.pdf",
+    "metadata": "law/2012/5458-african-development-fund-loan-agreement-for-financing-bedele/metadata.json",
+    "text": "law/2012/5458-african-development-fund-loan-agreement-for-financing-bedele/text.txt",
+    "content": "law/2012/5458-african-development-fund-loan-agreement-for-financing-bedele/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:18.597Z",
+  "content": {
+    "file": "law/2012/5458-african-development-fund-loan-agreement-for-financing-bedele/content.txt",
+    "chars": 755
+  }
+}

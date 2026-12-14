@@ -1,0 +1,61 @@
+{
+  "id": 9991,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Wellega University Establishment Council of Ministers Regulation",
+    "am": "ወለጋ ዩኒቨርሲቲን ለማቋቋም የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 217/2011 · ደንብ ቁጥር 217/2003",
+  "date": "2011-05-16",
+  "date_ethiopian": "ግንቦት 8፥ 2003",
+  "ethiopian_year": 2003,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/wellega-university-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-217-2011/",
+    "canonical": "https://justice.gov.et/am/law/wellega-university-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-217-2011/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Social & Welfare",
+      "University Registration & Administration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4590,
+      4576,
+      4775,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9991,
+    "path": "/law/wellega-university-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-217-2011/",
+    "featured_media": 9994,
+    "modified": "2025-04-12T04:20:09"
+  },
+  "paths": {
+    "dir": "law/2011/9991-wellega-university-establishment-council-of-ministers-regula",
+    "pdf": "law/2011/9991-wellega-university-establishment-council-of-ministers-regula/source.pdf",
+    "metadata": "law/2011/9991-wellega-university-establishment-council-of-ministers-regula/metadata.json",
+    "text": "law/2011/9991-wellega-university-establishment-council-of-ministers-regula/text.txt",
+    "content": "law/2011/9991-wellega-university-establishment-council-of-ministers-regula/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:36.189Z",
+  "content": {
+    "file": "law/2011/9991-wellega-university-establishment-council-of-ministers-regula/content.txt",
+    "chars": 279
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

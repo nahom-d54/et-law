@@ -1,0 +1,71 @@
+{
+  "id": 5435,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Protocol Against the Illicit Manufacturing of and Trafficking in Firearms, their Parts and Components and Ammunition Ratification Proclamation",
+    "am": "የጦር መሳርያዎችን፣ መለዋወጫዎቻቸውንና አካሎቻቸውን እንዲሁም ፈንጂዎችን በሕገ ወጥ መንገድ ማምረትንና ማዘዋወርን ለመከላከል የወጣው ፕሮቶኮል ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 735/2012 · አዋጅ ቁጥር 735/2004",
+  "date": "2012-04-20",
+  "date_ethiopian": "ሚያዝያ 12፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/protocol-against-the-illicit-manufacturing-of-and-trafficking-in-firearms-their-parts-and-components-and-ammunition-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/protocol-against-the-illicit-manufacturing-of-and-trafficking-in-firearms-their-parts-and-components-and-ammunition-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-735-2004.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Criminal & Procedure",
+      "Criminal Procedure",
+      "International & Regional",
+      "International Law Enforcement Cooperation",
+      "Security",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4454,
+      4485,
+      4459,
+      4575,
+      4215,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-735-2004.pdf",
+    "source": "catalog",
+    "file": "law/2012/5435-protocol-against-the-illicit-manufacturing-of-and-traffickin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 259905,
+    "sha256": "9f4338b01c1e30245c72f232b10f6944b6f3245cc235c43f473f4c039a986d80"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5435,
+    "path": "/law/protocol-against-the-illicit-manufacturing-of-and-trafficking-in-firearms-their-parts-and-components-and-ammunition-ratification-proclamation/",
+    "featured_media": 5436,
+    "modified": "2025-04-30T00:57:01"
+  },
+  "paths": {
+    "dir": "law/2012/5435-protocol-against-the-illicit-manufacturing-of-and-traffickin",
+    "pdf": "law/2012/5435-protocol-against-the-illicit-manufacturing-of-and-traffickin/source.pdf",
+    "metadata": "law/2012/5435-protocol-against-the-illicit-manufacturing-of-and-traffickin/metadata.json",
+    "text": "law/2012/5435-protocol-against-the-illicit-manufacturing-of-and-traffickin/text.txt",
+    "content": "law/2012/5435-protocol-against-the-illicit-manufacturing-of-and-traffickin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:18.011Z",
+  "content": {
+    "file": "law/2012/5435-protocol-against-the-illicit-manufacturing-of-and-traffickin/content.txt",
+    "chars": 576
+  }
+}

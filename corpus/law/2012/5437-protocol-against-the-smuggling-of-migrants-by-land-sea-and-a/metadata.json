@@ -1,0 +1,69 @@
+{
+  "id": 5437,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Protocol Against the Smuggling of Migrants by Land, Sea and Air Ratification Proclamation",
+    "am": "ስደተኞችን በሕገወጥ መንገድ በየብስ፣ በባሕርና በአየር ማስወጣትና ማስገባትን ለመከላከል የወጣው ፕሮቶኮል ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 736/2012 · አዋጅ ቁጥር 736/2004",
+  "date": "2012-04-20",
+  "date_ethiopian": "ሚያዝያ 12፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/protocol-against-the-smuggling-of-migrants-by-land-sea-and-air-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/protocol-against-the-smuggling-of-migrants-by-land-sea-and-air-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-736-2004.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Criminal & Procedure",
+      "Human Trafficking & Organized Crime",
+      "International & Regional",
+      "International Law Enforcement Cooperation",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4454,
+      4488,
+      4459,
+      4575,
+      4462,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-736-2004.pdf",
+    "source": "catalog",
+    "file": "law/2012/5437-protocol-against-the-smuggling-of-migrants-by-land-sea-and-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 248056,
+    "sha256": "4b5a7fbfa5bcece7e71e583fd61d3386066f164703e894ae44284053b176fff7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5437,
+    "path": "/law/protocol-against-the-smuggling-of-migrants-by-land-sea-and-air-ratification-proclamation/",
+    "featured_media": 5447,
+    "modified": "2025-04-30T00:58:30"
+  },
+  "paths": {
+    "dir": "law/2012/5437-protocol-against-the-smuggling-of-migrants-by-land-sea-and-a",
+    "pdf": "law/2012/5437-protocol-against-the-smuggling-of-migrants-by-land-sea-and-a/source.pdf",
+    "metadata": "law/2012/5437-protocol-against-the-smuggling-of-migrants-by-land-sea-and-a/metadata.json",
+    "text": "law/2012/5437-protocol-against-the-smuggling-of-migrants-by-land-sea-and-a/text.txt",
+    "content": "law/2012/5437-protocol-against-the-smuggling-of-migrants-by-land-sea-and-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:18.021Z",
+  "content": {
+    "file": "law/2012/5437-protocol-against-the-smuggling-of-migrants-by-land-sea-and-a/content.txt",
+    "chars": 525
+  }
+}

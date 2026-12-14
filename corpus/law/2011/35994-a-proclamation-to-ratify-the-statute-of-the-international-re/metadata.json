@@ -1,0 +1,63 @@
+{
+  "id": 35994,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Statute of the International Renewable Energy Agency",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በዓለም ዐቀፍ የልማት ማኅበር መካከል የተደረገውን የብድር ስምምነት ለማፅደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 727/2011 · አዋጅ ቁጥር 727/2004",
+  "date": "2011-12-22",
+  "date_ethiopian": "ታኅሣሥ 12÷ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-statute-of-the-international-renewable-energy-agency/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-statute-of-the-international-renewable-energy-agency/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/727.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Law",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4587,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/727.pdf",
+    "source": "catalog",
+    "file": "law/2011/35994-a-proclamation-to-ratify-the-statute-of-the-international-re/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 150354,
+    "sha256": "24e2c44f5bc2992dae56f8c43f14f006cca206f4fbe5bb5927412f1f30bf70f3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35994,
+    "path": "/law/a-proclamation-to-ratify-the-statute-of-the-international-renewable-energy-agency/",
+    "featured_media": 35997,
+    "modified": "2026-11-17T14:18:30"
+  },
+  "paths": {
+    "dir": "law/2011/35994-a-proclamation-to-ratify-the-statute-of-the-international-re",
+    "pdf": "law/2011/35994-a-proclamation-to-ratify-the-statute-of-the-international-re/source.pdf",
+    "metadata": "law/2011/35994-a-proclamation-to-ratify-the-statute-of-the-international-re/metadata.json",
+    "text": "law/2011/35994-a-proclamation-to-ratify-the-statute-of-the-international-re/text.txt",
+    "content": "law/2011/35994-a-proclamation-to-ratify-the-statute-of-the-international-re/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:10.558Z",
+  "content": {
+    "file": "law/2011/35994-a-proclamation-to-ratify-the-statute-of-the-international-re/content.txt",
+    "chars": 569
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": 10302,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Youth Sports Academy Establishment Council of Ministers Regulation",
+    "am": "የኢትዮጵያ ወጣቶች የስፖርት አካዳሚ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 249/2011 · ደንብ ቁጥር 249/2003",
+  "date": "2011-07-25",
+  "date_ethiopian": "ሐምሌ 18፥ 2003",
+  "ethiopian_year": 2003,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-youth-sports-academy-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-249-2011/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-youth-sports-academy-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-249-2011/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-249-2003.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Culture, Sports & Recreation",
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Social & Welfare"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4574,
+      4471,
+      4590,
+      4576,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-249-2003.pdf",
+    "source": "catalog",
+    "file": "law/2011/10302-ethiopian-youth-sports-academy-establishment-council-of-mini/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5795708,
+    "sha256": "c0b9e8074adb85c2d3a76bef069f73cb22d0ab26856ac1d4d26d766fff8df533"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10302,
+    "path": "/law/ethiopian-youth-sports-academy-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-249-2011/",
+    "featured_media": 10304,
+    "modified": "2025-04-12T04:42:26"
+  },
+  "paths": {
+    "dir": "law/2011/10302-ethiopian-youth-sports-academy-establishment-council-of-mini",
+    "pdf": "law/2011/10302-ethiopian-youth-sports-academy-establishment-council-of-mini/source.pdf",
+    "metadata": "law/2011/10302-ethiopian-youth-sports-academy-establishment-council-of-mini/metadata.json",
+    "text": "law/2011/10302-ethiopian-youth-sports-academy-establishment-council-of-mini/text.txt",
+    "content": "law/2011/10302-ethiopian-youth-sports-academy-establishment-council-of-mini/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:58.124Z",
+  "content": {
+    "file": "law/2011/10302-ethiopian-youth-sports-academy-establishment-council-of-mini/content.txt",
+    "chars": 227
+  }
+}

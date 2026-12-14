@@ -1,0 +1,71 @@
+{
+  "id": 5410,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Statute of the International Renewable Energy Agency Ratification Proclamation",
+    "am": "የዓለም አቀፍ ታዳሽ ኢነርጂ ኤጀንሲ መተዳደሪያ ደንብ ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 727/2011 · አዋጅ ቁጥር 727/2004",
+  "date": "2011-12-22",
+  "date_ethiopian": "ታህሣሥ 12፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/statute-of-the-international-renewable-energy-agency-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/statute-of-the-international-renewable-energy-agency-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-727-2004.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy",
+      "Energy & Mining",
+      "Energy & Renewable Resources",
+      "International & Regional",
+      "International Organizations",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4218,
+      4473,
+      4502,
+      4459,
+      4564,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-727-2004.pdf",
+    "source": "catalog",
+    "file": "law/2011/5410-statute-of-the-international-renewable-energy-agency-ratific/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 150354,
+    "sha256": "24e2c44f5bc2992dae56f8c43f14f006cca206f4fbe5bb5927412f1f30bf70f3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5410,
+    "path": "/law/statute-of-the-international-renewable-energy-agency-ratification-proclamation/",
+    "featured_media": 14003,
+    "modified": "2025-04-30T00:30:25"
+  },
+  "paths": {
+    "dir": "law/2011/5410-statute-of-the-international-renewable-energy-agency-ratific",
+    "pdf": "law/2011/5410-statute-of-the-international-renewable-energy-agency-ratific/source.pdf",
+    "metadata": "law/2011/5410-statute-of-the-international-renewable-energy-agency-ratific/metadata.json",
+    "text": "law/2011/5410-statute-of-the-international-renewable-energy-agency-ratific/text.txt",
+    "content": "law/2011/5410-statute-of-the-international-renewable-energy-agency-ratific/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:08.661Z",
+  "content": {
+    "file": "law/2011/5410-statute-of-the-international-renewable-energy-agency-ratific/content.txt",
+    "chars": 569
+  }
+}

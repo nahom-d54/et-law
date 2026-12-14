@@ -1,0 +1,63 @@
+{
+  "id": 10312,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Council of Ministers Regulation to Amend the Regulation Providing Foreign Nationals of Ethiopian Origin with Certain Rights and Privileges to Be Exercised in the Country of Their Origin",
+    "am": "የኢትዮጵያ ተወላጅ የሆኑ የውጭ ዜጎችን በትውልድ ሀገራቸው የተለያዩ መብቶች ተጠቃሚ ለማድረግ የወጣውን ደንብ ለማሻሻል የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 252/2011 · ደንብ ቁጥር 252/2003",
+  "date": "2011-08-22",
+  "date_ethiopian": "ነሐሴ 16፥ 2003",
+  "ethiopian_year": 2003,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/council-of-ministers-regulation-to-amend-the-regulation-providing-foreign-nationals-of-ethiopian-origin-with-certain-rights-and-privileges-to-be-exercised-in-the-country-of-their-origin-council-of-min/",
+    "canonical": "https://justice.gov.et/am/law/council-of-ministers-regulation-to-amend-the-regulation-providing-foreign-nationals-of-ethiopian-origin-with-certain-rights-and-privileges-to-be-exercised-in-the-country-of-their-origin-council-of-min/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-252-2003.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4462,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-252-2003.pdf",
+    "source": "catalog",
+    "file": "law/2011/10312-council-of-ministers-regulation-to-amend-the-regulation-prov/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1689149,
+    "sha256": "18d65ef11cf6f6985b959bf624142a5503d9ddcf2cb6c111e896307381948d3b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10312,
+    "path": "/law/council-of-ministers-regulation-to-amend-the-regulation-providing-foreign-nationals-of-ethiopian-origin-with-certain-rights-and-privileges-to-be-exercised-in-the-country-of-their-origin-council-of-min/",
+    "featured_media": 10313,
+    "modified": "2025-04-12T04:42:15"
+  },
+  "paths": {
+    "dir": "law/2011/10312-council-of-ministers-regulation-to-amend-the-regulation-prov",
+    "pdf": "law/2011/10312-council-of-ministers-regulation-to-amend-the-regulation-prov/source.pdf",
+    "metadata": "law/2011/10312-council-of-ministers-regulation-to-amend-the-regulation-prov/metadata.json",
+    "text": "law/2011/10312-council-of-ministers-regulation-to-amend-the-regulation-prov/text.txt",
+    "content": "law/2011/10312-council-of-ministers-regulation-to-amend-the-regulation-prov/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:58.889Z",
+  "content": {
+    "file": "law/2011/10312-council-of-ministers-regulation-to-amend-the-regulation-prov/content.txt",
+    "chars": 369
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": 9286,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Shipping and Logistics Services Enterprise Establishment Council of Ministers Regulation",
+    "am": "የኢትዮጵያ የባሕር ትራንስፖርትና ሎጅስቲክስ አገልግሎት ድርጅት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 255/2011 · ደንብ ቁጥር 255/2004",
+  "date": "2011-11-21",
+  "date_ethiopian": "ህዳር 11፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-shipping-and-logistics-services-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-255-2011/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-shipping-and-logistics-services-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-255-2011/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-255-2004.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Corporate & Business Registration",
+      "Logistics & Supply Chain",
+      "Transport and Logistics"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4493,
+      4782,
+      4553,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-255-2004.pdf",
+    "source": "catalog",
+    "file": "law/2011/9286-ethiopian-shipping-and-logistics-services-enterprise-establi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 166785,
+    "sha256": "6cfa380aca3c6b437a0181dd6a435d9afd46a11cb2aa6a95a01b25992783faba"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9286,
+    "path": "/law/ethiopian-shipping-and-logistics-services-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-255-2011/",
+    "featured_media": 9295,
+    "modified": "2025-04-16T04:25:15"
+  },
+  "paths": {
+    "dir": "law/2011/9286-ethiopian-shipping-and-logistics-services-enterprise-establi",
+    "pdf": "law/2011/9286-ethiopian-shipping-and-logistics-services-enterprise-establi/source.pdf",
+    "metadata": "law/2011/9286-ethiopian-shipping-and-logistics-services-enterprise-establi/metadata.json",
+    "text": "law/2011/9286-ethiopian-shipping-and-logistics-services-enterprise-establi/text.txt",
+    "content": "law/2011/9286-ethiopian-shipping-and-logistics-services-enterprise-establi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:02.034Z",
+  "content": {
+    "file": "law/2011/9286-ethiopian-shipping-and-logistics-services-enterprise-establi/content.txt",
+    "chars": 284
+  }
+}

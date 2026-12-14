@@ -1,0 +1,73 @@
+{
+  "id": 5431,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Convention for the Suppression of the Financing of Terrorism Ratification Proclamation",
+    "am": "ሽብርተኝነትን በገንዘብ መደገፍን ለመቆጣጠር የወጣው ዓለም ዓቀፍ ኮንቬንሽን ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 734/2012 · አዋጅ ቁጥር 734/2004",
+  "date": "2012-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-convention-for-the-suppression-of-the-financing-of-terrorism-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-convention-for-the-suppression-of-the-financing-of-terrorism-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-734-2004.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Criminal & Procedure",
+      "Criminal Procedure",
+      "International & Regional",
+      "International Finance",
+      "International Law Enforcement Cooperation",
+      "Security",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4454,
+      4485,
+      4459,
+      4563,
+      4575,
+      4215,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/አዋጅ-ቁጥር-734-2004.pdf",
+    "source": "featured_media",
+    "file": "law/2012/5431-international-convention-for-the-suppression-of-the-financin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 233076,
+    "sha256": "18912a5abcc732c8000ee772ad86c8de2e55eefdc15f03403308c4f3415ec399"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5431,
+    "path": "/law/international-convention-for-the-suppression-of-the-financing-of-terrorism-ratification-proclamation/",
+    "featured_media": 5433,
+    "modified": "2025-08-21T17:06:14"
+  },
+  "paths": {
+    "dir": "law/2012/5431-international-convention-for-the-suppression-of-the-financin",
+    "pdf": "law/2012/5431-international-convention-for-the-suppression-of-the-financin/source.pdf",
+    "metadata": "law/2012/5431-international-convention-for-the-suppression-of-the-financin/metadata.json",
+    "text": "law/2012/5431-international-convention-for-the-suppression-of-the-financin/text.txt",
+    "content": "law/2012/5431-international-convention-for-the-suppression-of-the-financin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:16.534Z",
+  "content": {
+    "file": "law/2012/5431-international-convention-for-the-suppression-of-the-financin/content.txt",
+    "chars": 565
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "id": 6026,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Export Import Bank of China Loan Agreements to Provide Loan for Financing the Gibe 3 Addis Ababa Power Transmission and Substation Project Ratification Proclamation",
+    "am": "ከጊቤ 3ኛ አዲስ አበባ የኃይል ማስተላለፊያ እና ማከፋፈያ ፕሮጀክት ማስፈፀሚያ የሚውል ብድር ከቻይና የኤክስፖርት ኢምፖርት ባንክ ለማግኘት የተፈረሙት የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 717/2011 · አዋጅ ቁጥር 717/2003",
+  "date": "2011-07-18",
+  "date_ethiopian": "ሐምሌ 11፥ 2003",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/export-import-bank-of-china-loan-agreements-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/export-import-bank-of-china-loan-agreements-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/07/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-717-2003.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Banking & Finance",
+      "Commercial & Business",
+      "Construction & Urban Development",
+      "Energy & Mining",
+      "International & Regional",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4492,
+      4453,
+      4560,
+      4473,
+      4459,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/07/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-717-2003.pdf",
+    "source": "catalog",
+    "file": "law/2011/6026-export-import-bank-of-china-loan-agreements-ratification-pro/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 331314,
+    "sha256": "bc9fcb09bbc42f9b9ddda92618b356e8078f3e84ad79457ce4cb582c71e2b554"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6026,
+    "path": "/law/export-import-bank-of-china-loan-agreements-ratification-proclamation/",
+    "featured_media": 13303,
+    "modified": "2025-04-27T23:12:10"
+  },
+  "paths": {
+    "dir": "law/2011/6026-export-import-bank-of-china-loan-agreements-ratification-pro",
+    "pdf": "law/2011/6026-export-import-bank-of-china-loan-agreements-ratification-pro/source.pdf",
+    "metadata": "law/2011/6026-export-import-bank-of-china-loan-agreements-ratification-pro/metadata.json",
+    "text": "law/2011/6026-export-import-bank-of-china-loan-agreements-ratification-pro/text.txt",
+    "content": "law/2011/6026-export-import-bank-of-china-loan-agreements-ratification-pro/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:56.363Z",
+  "content": {
+    "file": "law/2011/6026-export-import-bank-of-china-loan-agreements-ratification-pro/content.txt",
+    "chars": 936
+  }
+}

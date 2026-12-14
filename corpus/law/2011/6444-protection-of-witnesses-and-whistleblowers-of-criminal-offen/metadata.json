@@ -1,0 +1,67 @@
+{
+  "id": 6444,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Protection of Witnesses and Whistleblowers of Criminal Offences Proclamation",
+    "am": "የወንጀል ምስክሮችና ጠቋሚዎች ጥበቃ አዋጅ"
+  },
+  "document_number": "Proclamation No. 699/2011 · አዋጅ ቁጥር 699/2003",
+  "date": "2011-02-11",
+  "date_ethiopian": "የካቲት 4፥ 2003",
+  "ethiopian_year": 2003,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/protection-of-witnesses-and-whistleblowers-of-criminal-offences-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/protection-of-witnesses-and-whistleblowers-of-criminal-offences-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-699-2003.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Anti-Corruption & Bribery",
+      "Criminal & Procedure",
+      "Criminal Procedure",
+      "Human Trafficking & Organized Crime"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4486,
+      4454,
+      4485,
+      4488,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-699-2003.pdf",
+    "source": "catalog",
+    "file": "law/2011/6444-protection-of-witnesses-and-whistleblowers-of-criminal-offen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 17935816,
+    "sha256": "63e2da360363b385f751ee472bf9e4b43240bd79496a99c3b9bc629eae3ddc01"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6444,
+    "path": "/law/protection-of-witnesses-and-whistleblowers-of-criminal-offences-proclamation/",
+    "featured_media": 13276,
+    "modified": "2025-04-27T22:43:08"
+  },
+  "paths": {
+    "dir": "law/2011/6444-protection-of-witnesses-and-whistleblowers-of-criminal-offen",
+    "pdf": "law/2011/6444-protection-of-witnesses-and-whistleblowers-of-criminal-offen/source.pdf",
+    "metadata": "law/2011/6444-protection-of-witnesses-and-whistleblowers-of-criminal-offen/metadata.json",
+    "text": "law/2011/6444-protection-of-witnesses-and-whistleblowers-of-criminal-offen/text.txt",
+    "content": "law/2011/6444-protection-of-witnesses-and-whistleblowers-of-criminal-offen/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:23.037Z",
+  "content": {
+    "file": "law/2011/6444-protection-of-witnesses-and-whistleblowers-of-criminal-offen/content.txt",
+    "chars": 831
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 5556,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Additional Financing Agreement for Productive Safety Net APL III Project Ratification Proclamation.",
+    "am": "ለሦስተኛው የሴፍቲኔት ኘሮጀክት ማስፈፅሚያ የሚውል  ተጨማሪ ብድር ከዓለም አቀፍ የልማት ማኃበር ለማግኘት  የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 756/2012 · አዋጅ ቁጥር 756/2004",
+  "date": "2012-07-27",
+  "date_ethiopian": "ሐምሌ 20፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-additional-financing-agreement-for-productive-safety-net-apl-iii-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-additional-financing-agreement-for-productive-safety-net-apl-iii-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-756-2004.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Development"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4242,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-756-2004.pdf",
+    "source": "catalog",
+    "file": "law/2012/5556-international-development-association-additional-financing-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 183749,
+    "sha256": "f45b7b60be7fcb603d296d9be28a440f3faa335e2eb8da1348ade1edd4823e14"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5556,
+    "path": "/law/international-development-association-additional-financing-agreement-for-productive-safety-net-apl-iii-project-ratification-proclamation/",
+    "featured_media": 5560,
+    "modified": "2025-04-30T13:55:11"
+  },
+  "paths": {
+    "dir": "law/2012/5556-international-development-association-additional-financing-a",
+    "pdf": "law/2012/5556-international-development-association-additional-financing-a/source.pdf",
+    "metadata": "law/2012/5556-international-development-association-additional-financing-a/metadata.json",
+    "text": "law/2012/5556-international-development-association-additional-financing-a/text.txt",
+    "content": "law/2012/5556-international-development-association-additional-financing-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:33.354Z",
+  "content": {
+    "file": "law/2012/5556-international-development-association-additional-financing-a/content.txt",
+    "chars": 789
+  }
+}

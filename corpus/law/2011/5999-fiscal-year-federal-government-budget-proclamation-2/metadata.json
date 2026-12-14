@@ -1,0 +1,69 @@
+{
+  "id": 5999,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "2004 Fiscal Year Federal Government Budget Proclamation",
+    "am": "የ2004 በጀት ዓመት የፌዴራል መንግሥት የበጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 719/2011 · አዋጅ ቁጥር 719/2003",
+  "date": "2011-07-26",
+  "date_ethiopian": "ሐምሌ 19፥ 2003",
+  "ethiopian_year": 2003,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/fiscal-year-federal-government-budget-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/fiscal-year-federal-government-budget-proclamation-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/07/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-719-2003.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Finance & Budgeting",
+      "Public Service & Governance",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4439,
+      4510,
+      4443,
+      4490,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/07/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-719-2003.pdf",
+    "source": "catalog",
+    "file": "law/2011/5999-fiscal-year-federal-government-budget-proclamation-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 50128266,
+    "sha256": "7da5134aaff512dd0839e38f7005549a9f93a10662cbffa543a8176970b5add0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5999,
+    "path": "/law/fiscal-year-federal-government-budget-proclamation-2/",
+    "featured_media": 13304,
+    "modified": "2025-04-30T00:01:08"
+  },
+  "paths": {
+    "dir": "law/2011/5999-fiscal-year-federal-government-budget-proclamation-2",
+    "pdf": "law/2011/5999-fiscal-year-federal-government-budget-proclamation-2/source.pdf",
+    "metadata": "law/2011/5999-fiscal-year-federal-government-budget-proclamation-2/metadata.json",
+    "text": "law/2011/5999-fiscal-year-federal-government-budget-proclamation-2/text.txt",
+    "content": "law/2011/5999-fiscal-year-federal-government-budget-proclamation-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:58.450Z",
+  "content": {
+    "file": "law/2011/5999-fiscal-year-federal-government-budget-proclamation-2/content.txt",
+    "chars": 496
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": 5449,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Protocol to Prevent, Suppress and Punish Trafficking in Persons Especially Women and Children Ratification Proclamation",
+    "am": "ሕገወጥ የሰዎች በተለይም የሴቶችና ህፃናት ዝውውርን ለመከላከል፣ ለመቆጣጠርና የወንጀሉን ፈጻሚዎች ለመቅጣት የወጣው ፕሮቶኮል ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 737/2012 · አዋጅ ቁጥር 737/2004",
+  "date": "2012-04-20",
+  "date_ethiopian": "ሚያዝያ 12፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/protocol-to-prevent-suppress-and-punish-trafficking-in-persons-especially-women-and-children-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/protocol-to-prevent-suppress-and-punish-trafficking-in-persons-especially-women-and-children-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-737-2004.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Child Protection",
+      "Constitutional & Administrative",
+      "Criminal & Procedure",
+      "Gender Equality",
+      "Human Rights & Fundamental Freedoms",
+      "Human Trafficking & Organized Crime",
+      "Social & Welfare"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4578,
+      4439,
+      4454,
+      4577,
+      4444,
+      4488,
+      4576,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-737-2004.pdf",
+    "source": "catalog",
+    "file": "law/2012/5449-protocol-to-prevent-suppress-and-punish-trafficking-in-perso/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 252176,
+    "sha256": "2928d66543b6f7320be954a9260b5051cc5a25e1eab665c9b15848fcea665d67"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5449,
+    "path": "/law/protocol-to-prevent-suppress-and-punish-trafficking-in-persons-especially-women-and-children-ratification-proclamation/",
+    "featured_media": 5451,
+    "modified": "2025-04-30T00:59:47"
+  },
+  "paths": {
+    "dir": "law/2012/5449-protocol-to-prevent-suppress-and-punish-trafficking-in-perso",
+    "pdf": "law/2012/5449-protocol-to-prevent-suppress-and-punish-trafficking-in-perso/source.pdf",
+    "metadata": "law/2012/5449-protocol-to-prevent-suppress-and-punish-trafficking-in-perso/metadata.json",
+    "text": "law/2012/5449-protocol-to-prevent-suppress-and-punish-trafficking-in-perso/text.txt",
+    "content": "law/2012/5449-protocol-to-prevent-suppress-and-punish-trafficking-in-perso/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:18.238Z",
+  "content": {
+    "file": "law/2012/5449-protocol-to-prevent-suppress-and-punish-trafficking-in-perso/content.txt",
+    "chars": 558
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 5559,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Advertisement Proclamation",
+    "am": "የማስታወቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 759/2012 · አዋጅ ቁጥር 759/2004",
+  "date": "2012-08-27",
+  "date_ethiopian": "ነሐሴ 21፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/advertisement-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/advertisement-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-759-2004.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Telecommunications & Media"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4469,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-759-2004.pdf",
+    "source": "catalog",
+    "file": "law/2012/5559-advertisement-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 605134,
+    "sha256": "bb1651a8664f7826022b74e731f341b6b9be7311e34fc7e1a6e9fb53734e6b99"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5559,
+    "path": "/law/advertisement-proclamation/",
+    "featured_media": 5583,
+    "modified": "2025-04-30T14:17:54"
+  },
+  "paths": {
+    "dir": "law/2012/5559-advertisement-proclamation",
+    "pdf": "law/2012/5559-advertisement-proclamation/source.pdf",
+    "metadata": "law/2012/5559-advertisement-proclamation/metadata.json",
+    "text": "law/2012/5559-advertisement-proclamation/text.txt",
+    "content": "law/2012/5559-advertisement-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:36.355Z",
+  "content": {
+    "file": "law/2012/5559-advertisement-proclamation/content.txt",
+    "chars": 764
+  }
+}

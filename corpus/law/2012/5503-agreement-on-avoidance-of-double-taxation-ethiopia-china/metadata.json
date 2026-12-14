@@ -1,0 +1,63 @@
+{
+  "id": 5503,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Agreement between the Federal Democratic Republic of Ethiopia and the People’s Republic of China for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with Respect to Taxes on Income Ratification Proclamation",
+    "am": "በገቢ ላይ የሚከፈለውን ግብር በሚመለከት ተደራራቢ ግብርን ለማስቀረት እና በታክስ ላይ የሚፈፀምን ማጭበርበር ለመከላከል በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በቻይና ህዝባዊ ሪፐብሊክ መንግሥታት መካከል የተደረገው ስምምነት ማፅደቂ አዋጅ"
+  },
+  "document_number": "Proclamation No. 749/2012 · አዋጅ ቁጥር 749/2004",
+  "date": "2012-07-06",
+  "date_ethiopian": "ሰኔ 29፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agreement-on-avoidance-of-double-taxation-ethiopia-china/",
+    "canonical": "https://justice.gov.et/am/law/agreement-on-avoidance-of-double-taxation-ethiopia-china/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-749-2004.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4490,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-749-2004.pdf",
+    "source": "catalog",
+    "file": "law/2012/5503-agreement-on-avoidance-of-double-taxation-ethiopia-china/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 202515,
+    "sha256": "f0772af93f9c98cc1bdb76638a2c9906af3efd5cab7154e86bbba246dd7140ac"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5503,
+    "path": "/law/agreement-on-avoidance-of-double-taxation-ethiopia-china/",
+    "featured_media": 5504,
+    "modified": "2025-04-30T13:46:44"
+  },
+  "paths": {
+    "dir": "law/2012/5503-agreement-on-avoidance-of-double-taxation-ethiopia-china",
+    "pdf": "law/2012/5503-agreement-on-avoidance-of-double-taxation-ethiopia-china/source.pdf",
+    "metadata": "law/2012/5503-agreement-on-avoidance-of-double-taxation-ethiopia-china/metadata.json",
+    "text": "law/2012/5503-agreement-on-avoidance-of-double-taxation-ethiopia-china/text.txt",
+    "content": "law/2012/5503-agreement-on-avoidance-of-double-taxation-ethiopia-china/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:27.446Z",
+  "content": {
+    "file": "law/2012/5503-agreement-on-avoidance-of-double-taxation-ethiopia-china/content.txt",
+    "chars": 616
+  }
+}

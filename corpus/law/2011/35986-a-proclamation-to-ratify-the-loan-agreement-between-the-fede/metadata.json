@@ -1,0 +1,55 @@
+{
+  "id": 35986,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Loan Agreement Between the Federal Democratic Republic of Ethiopia and the International Development Association",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በዓለም ዐቀፍ የልማት ማኅበር መካከል የተደረገውን የብድር ስምምነት ለማፅደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No.  725/2011 · አዋጅ ቁጥር 725/2004",
+  "date": "2011-12-22",
+  "date_ethiopian": "ታኅሣሥ 12÷ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-3/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-3/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35986,
+    "path": "/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-3/",
+    "featured_media": 35988,
+    "modified": "2026-11-17T14:18:36"
+  },
+  "paths": {
+    "dir": "law/2011/35986-a-proclamation-to-ratify-the-loan-agreement-between-the-fede",
+    "pdf": "law/2011/35986-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/source.pdf",
+    "metadata": "law/2011/35986-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/metadata.json",
+    "text": "law/2011/35986-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/text.txt",
+    "content": "law/2011/35986-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:08.932Z",
+  "content": {
+    "file": "law/2011/35986-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/content.txt",
+    "chars": 849
+  },
+  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+}
