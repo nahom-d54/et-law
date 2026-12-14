@@ -1,0 +1,66 @@
+{
+  "id": 1626,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued Regarding the Issuance of Mining Operation Licenses (Directive No. 273/2013)",
+    "am": "የማዕድን ሥራ ፈቃድ አሰጣጥን በተመለከተ የወጣ መመሪያ ቁጥር 273/2013"
+  },
+  "document_number": "273/2013",
+  "date": "2019-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-regarding-the-issuance-of-mining-operation-licenses-directive-no-273-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-regarding-the-issuance-of-mining-operation-licenses-directive-no-273-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Directive-Issued-Regarding-the-Issuance-of-Mining-Operation-Licenses-Directive-No.-273-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Mining & Natural Resources"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4507,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Directive-Issued-Regarding-the-Issuance-of-Mining-Operation-Licenses-Directive-No.-273-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1626-directive-issued-regarding-the-issuance-of-mining-operation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3491254,
+    "sha256": "c7a8739c5ccedb1d2bc06eda86e5a1516055c4940dc89b906dbf524492b9b87f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1626,
+    "path": "/directives/directive-issued-regarding-the-issuance-of-mining-operation-licenses-directive-no-273-2013/",
+    "featured_media": 24872,
+    "modified": "2025-04-11T23:45:38"
+  },
+  "paths": {
+    "dir": "directives/2019/1626-directive-issued-regarding-the-issuance-of-mining-operation",
+    "pdf": "directives/2019/1626-directive-issued-regarding-the-issuance-of-mining-operation/source.pdf",
+    "metadata": "directives/2019/1626-directive-issued-regarding-the-issuance-of-mining-operation/metadata.json",
+    "text": "directives/2019/1626-directive-issued-regarding-the-issuance-of-mining-operation/text.txt",
+    "content": "directives/2019/1626-directive-issued-regarding-the-issuance-of-mining-operation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:37.244Z",
+  "content": {
+    "file": "directives/2019/1626-directive-issued-regarding-the-issuance-of-mining-operation/content.txt",
+    "chars": 943
+  }
+}

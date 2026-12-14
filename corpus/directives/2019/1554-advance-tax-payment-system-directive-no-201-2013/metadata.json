@@ -1,0 +1,64 @@
+{
+  "id": 1554,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation of the Advance Tax Payment System (Directive No. 201/2013)",
+    "am": "የቅድመ ግብር ክፍያ ሥርዓት  አፈጻጸም መመሪያ ቁጥር 201/2013"
+  },
+  "document_number": "201/2013",
+  "date": "2019-03-29",
+  "date_ethiopian": "መጋቢት 20፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/advance-tax-payment-system-directive-no-201-2013/",
+    "canonical": "https://justice.gov.et/am/directives/advance-tax-payment-system-directive-no-201-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Implementation-of-the-Advance-Tax-Payment-System-Directive-No.-201-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Accounting & Taxation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4890,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Implementation-of-the-Advance-Tax-Payment-System-Directive-No.-201-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1554-advance-tax-payment-system-directive-no-201-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 684945,
+    "sha256": "96087b4d364daae49c0a7991f74608091c5089828dfd29df6522806df5a01a6a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1554,
+    "path": "/directives/advance-tax-payment-system-directive-no-201-2013/",
+    "featured_media": 23935,
+    "modified": "2025-04-10T12:52:26"
+  },
+  "paths": {
+    "dir": "directives/2019/1554-advance-tax-payment-system-directive-no-201-2013",
+    "pdf": "directives/2019/1554-advance-tax-payment-system-directive-no-201-2013/source.pdf",
+    "metadata": "directives/2019/1554-advance-tax-payment-system-directive-no-201-2013/metadata.json",
+    "text": "directives/2019/1554-advance-tax-payment-system-directive-no-201-2013/text.txt",
+    "content": "directives/2019/1554-advance-tax-payment-system-directive-no-201-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:42.398Z",
+  "content": {
+    "file": "directives/2019/1554-advance-tax-payment-system-directive-no-201-2013/content.txt",
+    "chars": 263
+  }
+}

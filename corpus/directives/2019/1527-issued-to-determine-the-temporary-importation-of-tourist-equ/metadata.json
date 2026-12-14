@@ -1,0 +1,66 @@
+{
+  "id": 1527,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Determine the Temporary Importation of Tourist Equipment (Directive No. 174/2013)",
+    "am": "የቱሪስት መገልገያ ዕቃዎች በጊዜያዊነት ወደ ሀገር ውስጥ ስለሚገቡበት ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 174/2013"
+  },
+  "document_number": "174/2013",
+  "date": "2019-10-09",
+  "date_ethiopian": "መስከረም 28፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issued-to-determine-the-temporary-importation-of-tourist-equipment-directive-no-174-2013/",
+    "canonical": "https://justice.gov.et/am/directives/issued-to-determine-the-temporary-importation-of-tourist-equipment-directive-no-174-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/10/Directive-Issued-to-Determine-the-Temporary-Importation-of-Tourist-Equipment-Directive-No.-174-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Import Regulations",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4603,
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/10/Directive-Issued-to-Determine-the-Temporary-Importation-of-Tourist-Equipment-Directive-No.-174-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1527-issued-to-determine-the-temporary-importation-of-tourist-equ/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 19970343,
+    "sha256": "fc39bdce70ab6f6e4d8467df7fa2d71be790d49b4070e3a3154dda3bccaf266e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1527,
+    "path": "/directives/issued-to-determine-the-temporary-importation-of-tourist-equipment-directive-no-174-2013/",
+    "featured_media": 23851,
+    "modified": "2025-04-10T10:15:23"
+  },
+  "paths": {
+    "dir": "directives/2019/1527-issued-to-determine-the-temporary-importation-of-tourist-equ",
+    "pdf": "directives/2019/1527-issued-to-determine-the-temporary-importation-of-tourist-equ/source.pdf",
+    "metadata": "directives/2019/1527-issued-to-determine-the-temporary-importation-of-tourist-equ/metadata.json",
+    "text": "directives/2019/1527-issued-to-determine-the-temporary-importation-of-tourist-equ/text.txt",
+    "content": "directives/2019/1527-issued-to-determine-the-temporary-importation-of-tourist-equ/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:42.827Z",
+  "content": {
+    "file": "directives/2019/1527-issued-to-determine-the-temporary-importation-of-tourist-equ/content.txt",
+    "chars": 350
+  }
+}

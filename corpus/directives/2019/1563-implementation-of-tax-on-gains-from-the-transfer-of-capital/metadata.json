@@ -1,0 +1,64 @@
+{
+  "id": 1563,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Tax on Gains Implementation from the Transfer of Capital Assets (Directive No. 210/2013)",
+    "am": "የካፒታል ሃብቶችን በማስተላለፍ በሚገኝ ጥቅም ላይ ስለሚከፈል ግብር አፈጻጸም የወጣ መመሪያ ቁጥር 210/2013"
+  },
+  "document_number": "210/2013",
+  "date": "2019-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-of-tax-on-gains-from-the-transfer-of-capital-assets-directive-no-210-2013/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-of-tax-on-gains-from-the-transfer-of-capital-assets-directive-no-210-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/08/Tax-on-Gains-Implementation-from-the-Transfer-of-Capital-Assets-Directive-No.-210-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/08/Tax-on-Gains-Implementation-from-the-Transfer-of-Capital-Assets-Directive-No.-210-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1563-implementation-of-tax-on-gains-from-the-transfer-of-capital/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 575521,
+    "sha256": "74108e4524eb1b7d00072610b550b025756da00bad2561cf232fc215f9592284"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1563,
+    "path": "/directives/implementation-of-tax-on-gains-from-the-transfer-of-capital-assets-directive-no-210-2013/",
+    "featured_media": 23954,
+    "modified": "2025-04-10T13:20:56"
+  },
+  "paths": {
+    "dir": "directives/2019/1563-implementation-of-tax-on-gains-from-the-transfer-of-capital",
+    "pdf": "directives/2019/1563-implementation-of-tax-on-gains-from-the-transfer-of-capital/source.pdf",
+    "metadata": "directives/2019/1563-implementation-of-tax-on-gains-from-the-transfer-of-capital/metadata.json",
+    "text": "directives/2019/1563-implementation-of-tax-on-gains-from-the-transfer-of-capital/text.txt",
+    "content": "directives/2019/1563-implementation-of-tax-on-gains-from-the-transfer-of-capital/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:29.962Z",
+  "content": {
+    "file": "directives/2019/1563-implementation-of-tax-on-gains-from-the-transfer-of-capital/content.txt",
+    "chars": 126
+  }
+}

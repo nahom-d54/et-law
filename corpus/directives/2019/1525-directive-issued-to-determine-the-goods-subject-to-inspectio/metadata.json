@@ -1,0 +1,64 @@
+{
+  "id": 1525,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Determine the Goods Subject to Inspection and Priority Customs Procedures (Directive No. 172/2013)",
+    "am": "የዕቃ ፍተሻ እና ቅድሚያ የጉምሩክ ሥነ-ሥርዓት የሚፈጸምበትን ዕቃ ለመወሰን የወጣ መመሪያ ቁጥር 172/2013"
+  },
+  "document_number": "172/2013",
+  "date": "2019-09-05",
+  "date_ethiopian": "ነሐሴ 30፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-determine-the-goods-subject-to-inspection-and-priority-customs-procedures-directive-no-172-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-determine-the-goods-subject-to-inspection-and-priority-customs-procedures-directive-no-172-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/09/Directive-Issued-to-Determine-the-Goods-Subject-to-Inspection-and-Priority-Customs-Procedures-Directive-No.-172-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/09/Directive-Issued-to-Determine-the-Goods-Subject-to-Inspection-and-Priority-Customs-Procedures-Directive-No.-172-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1525-directive-issued-to-determine-the-goods-subject-to-inspectio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 28747705,
+    "sha256": "5599fab7c6389854a8441b77736020dd55dd2018a15a2ac17b11f3b94cc960a2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1525,
+    "path": "/directives/directive-issued-to-determine-the-goods-subject-to-inspection-and-priority-customs-procedures-directive-no-172-2013/",
+    "featured_media": 23848,
+    "modified": "2025-04-10T10:11:15"
+  },
+  "paths": {
+    "dir": "directives/2019/1525-directive-issued-to-determine-the-goods-subject-to-inspectio",
+    "pdf": "directives/2019/1525-directive-issued-to-determine-the-goods-subject-to-inspectio/source.pdf",
+    "metadata": "directives/2019/1525-directive-issued-to-determine-the-goods-subject-to-inspectio/metadata.json",
+    "text": "directives/2019/1525-directive-issued-to-determine-the-goods-subject-to-inspectio/text.txt",
+    "content": "directives/2019/1525-directive-issued-to-determine-the-goods-subject-to-inspectio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:38.748Z",
+  "content": {
+    "file": "directives/2019/1525-directive-issued-to-determine-the-goods-subject-to-inspectio/content.txt",
+    "chars": 521
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1618,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Amend Directive No. 203/2013 on the Payment of Federal Government Funds (Directive No. 265/2013)",
+    "am": "የፌዴራል መንግሥት ገንዘብ ክፍያ መመሪያ ቁጥር 203/2013ን ማሻሻያ መመሪያ ቁጥር 265/2013"
+  },
+  "document_number": "265/2013",
+  "date": "2019-06-18",
+  "date_ethiopian": "ሰኔ 21፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/payment-of-federal-government-funds-for-instruction-no-203-2013-amendment-guideline-no-265-2013/",
+    "canonical": "https://justice.gov.et/am/directives/payment-of-federal-government-funds-for-instruction-no-203-2013-amendment-guideline-no-265-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/06/Directive-Issued-to-Amend-Directive-No.-203-2013-on-the-Payment-of-Federal-Government-Funds-Directive-No.-265-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4582,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/06/Directive-Issued-to-Amend-Directive-No.-203-2013-on-the-Payment-of-Federal-Government-Funds-Directive-No.-265-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1618-payment-of-federal-government-funds-for-instruction-no-203-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 545806,
+    "sha256": "2831572ec3f48206c67b1dc769d98e65ac6be61d0a4d5b4c7d050a7dacdee996"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1618,
+    "path": "/directives/payment-of-federal-government-funds-for-instruction-no-203-2013-amendment-guideline-no-265-2013/",
+    "featured_media": 24666,
+    "modified": "2025-04-11T22:42:16"
+  },
+  "paths": {
+    "dir": "directives/2019/1618-payment-of-federal-government-funds-for-instruction-no-203-2",
+    "pdf": "directives/2019/1618-payment-of-federal-government-funds-for-instruction-no-203-2/source.pdf",
+    "metadata": "directives/2019/1618-payment-of-federal-government-funds-for-instruction-no-203-2/metadata.json",
+    "text": "directives/2019/1618-payment-of-federal-government-funds-for-instruction-no-203-2/text.txt",
+    "content": "directives/2019/1618-payment-of-federal-government-funds-for-instruction-no-203-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:18.857Z",
+  "content": {
+    "file": "directives/2019/1618-payment-of-federal-government-funds-for-instruction-no-203-2/content.txt",
+    "chars": 168
+  }
+}

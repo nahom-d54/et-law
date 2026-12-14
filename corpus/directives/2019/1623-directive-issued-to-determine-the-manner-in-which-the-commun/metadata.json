@@ -1,0 +1,66 @@
+{
+  "id": 1623,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Determine the Manner in Which the Community Development Fund for Mining and Exploration Activities Will Be Used (Directive No. 270/2013)",
+    "am": "የማዕድን ማምረት እና ምርመራ ሥራዎች የሚገኘው የማኅበረሰብ ልማት ፈንድ ሥራ ላይ የሚውልበትን አግባብ ለመወሰን የወጣ መመሪያ ቁጥር 270/2013"
+  },
+  "document_number": "270/2013",
+  "date": "2019-04-05",
+  "date_ethiopian": "መጋቢት 27፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-determine-the-manner-in-which-the-community-development-fund-for-mining-and-exploration-activities-will-be-used-directive-no-270-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-determine-the-manner-in-which-the-community-development-fund-for-mining-and-exploration-activities-will-be-used-directive-no-270-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/04/Directive-Issued-to-Determine-the-Manner-in-Which-the-Community-Development-Fund-for-Mining-and-Exploration-Activities-Will-Be-Used-Directive-No.-270-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Community Development",
+      "Mining & Natural Resources"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4769,
+      4507,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/04/Directive-Issued-to-Determine-the-Manner-in-Which-the-Community-Development-Fund-for-Mining-and-Exploration-Activities-Will-Be-Used-Directive-No.-270-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1623-directive-issued-to-determine-the-manner-in-which-the-commun/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4610173,
+    "sha256": "737111c6c027067d03873aee78ce42889ac477bd17d06e21a722948b29643f58"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1623,
+    "path": "/directives/directive-issued-to-determine-the-manner-in-which-the-community-development-fund-for-mining-and-exploration-activities-will-be-used-directive-no-270-2013/",
+    "featured_media": 24778,
+    "modified": "2025-04-11T23:05:07"
+  },
+  "paths": {
+    "dir": "directives/2019/1623-directive-issued-to-determine-the-manner-in-which-the-commun",
+    "pdf": "directives/2019/1623-directive-issued-to-determine-the-manner-in-which-the-commun/source.pdf",
+    "metadata": "directives/2019/1623-directive-issued-to-determine-the-manner-in-which-the-commun/metadata.json",
+    "text": "directives/2019/1623-directive-issued-to-determine-the-manner-in-which-the-commun/text.txt",
+    "content": "directives/2019/1623-directive-issued-to-determine-the-manner-in-which-the-commun/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:45.358Z",
+  "content": {
+    "file": "directives/2019/1623-directive-issued-to-determine-the-manner-in-which-the-commun/content.txt",
+    "chars": 425
+  }
+}

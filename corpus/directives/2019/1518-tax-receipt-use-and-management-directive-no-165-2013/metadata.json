@@ -1,0 +1,64 @@
+{
+  "id": 1518,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Tax Receipt Use and Management (Directive No. 165/2013)",
+    "am": "የታክስ ደረሰኝ አጠቃቀም እና አስተዳደር መመሪያ (መመሪያ ቁጥር 165/2013)"
+  },
+  "document_number": "165/2013",
+  "date": "2019-03-12",
+  "date_ethiopian": "መጋቢት 3፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/tax-receipt-use-and-management-directive-no-165-2013/",
+    "canonical": "https://justice.gov.et/am/directives/tax-receipt-use-and-management-directive-no-165-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Tax-Receipt-Use-and-Management-Directive-No.-165-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Accounting & Taxation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4890,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Tax-Receipt-Use-and-Management-Directive-No.-165-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1518-tax-receipt-use-and-management-directive-no-165-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 76259854,
+    "sha256": "c9e691180776a290d59f834bb48fd8ae929abc2f0968cad331336b61ed142667"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1518,
+    "path": "/directives/tax-receipt-use-and-management-directive-no-165-2013/",
+    "featured_media": 23394,
+    "modified": "2025-04-09T23:17:45"
+  },
+  "paths": {
+    "dir": "directives/2019/1518-tax-receipt-use-and-management-directive-no-165-2013",
+    "pdf": "directives/2019/1518-tax-receipt-use-and-management-directive-no-165-2013/source.pdf",
+    "metadata": "directives/2019/1518-tax-receipt-use-and-management-directive-no-165-2013/metadata.json",
+    "text": "directives/2019/1518-tax-receipt-use-and-management-directive-no-165-2013/text.txt",
+    "content": "directives/2019/1518-tax-receipt-use-and-management-directive-no-165-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:41.504Z",
+  "content": {
+    "file": "directives/2019/1518-tax-receipt-use-and-management-directive-no-165-2013/content.txt",
+    "chars": 230
+  }
+}

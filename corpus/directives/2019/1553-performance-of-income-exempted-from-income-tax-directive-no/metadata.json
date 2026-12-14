@@ -1,0 +1,64 @@
+{
+  "id": 1553,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Performance of Income Exempted from Income Tax (Directive No. 200/2013)",
+    "am": "ከገቢ ግብር ነፃ የተደረጉ ገቢዎች አፈጻጸም መመሪያ ቁጥር 200/2013"
+  },
+  "document_number": "200/2013",
+  "date": "2019-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/performance-of-income-exempted-from-income-tax-directive-no-200-2013/",
+    "canonical": "https://justice.gov.et/am/directives/performance-of-income-exempted-from-income-tax-directive-no-200-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Performance-of-Income-Exempted-from-Income-Tax-Directive-No.-200-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Performance-of-Income-Exempted-from-Income-Tax-Directive-No.-200-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1553-performance-of-income-exempted-from-income-tax-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 493258,
+    "sha256": "990a33e1cac4670d135e1ced59b07bd1ec5a40a8327fb5fdd2af4430ec533223"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1553,
+    "path": "/directives/performance-of-income-exempted-from-income-tax-directive-no-200-2013/",
+    "featured_media": 23931,
+    "modified": "2025-04-10T12:48:26"
+  },
+  "paths": {
+    "dir": "directives/2019/1553-performance-of-income-exempted-from-income-tax-directive-no",
+    "pdf": "directives/2019/1553-performance-of-income-exempted-from-income-tax-directive-no/source.pdf",
+    "metadata": "directives/2019/1553-performance-of-income-exempted-from-income-tax-directive-no/metadata.json",
+    "text": "directives/2019/1553-performance-of-income-exempted-from-income-tax-directive-no/text.txt",
+    "content": "directives/2019/1553-performance-of-income-exempted-from-income-tax-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:35.100Z",
+  "content": {
+    "file": "directives/2019/1553-performance-of-income-exempted-from-income-tax-directive-no/content.txt",
+    "chars": 96
+  }
+}

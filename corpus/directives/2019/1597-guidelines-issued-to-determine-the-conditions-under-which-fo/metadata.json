@@ -1,0 +1,66 @@
+{
+  "id": 1597,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Conditions Under Which Foreign Relations Service Personnel Who Return from Missions in Ethiopia Can Import Their Personal Vehicles and Personal Appliances Tax-Free (Directive No. 244/2013)",
+    "am": "በኢትዮጵያ ሚሲዮኖች አገልግለው የሚመለሱ የውጭ ግንኙነት አገልግሎት ሰራተኞች ለግል መጠቀሚያ የሚውል ተሽከርካሪ እና የግል መገልገያ ዕቃዎቻቸውን ከቀረጥና ታክስ ነፃ የሚያስገቡበትን ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 244/2013"
+  },
+  "document_number": "244/2013",
+  "date": "2019-11-11",
+  "date_ethiopian": "ኅዳር 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-conditions-under-which-foreign-relations-service-personnel-who-return-from-missions-in-ethiopia-can-import-their-personal-vehicles-and-personal-appliances-tax-free-2/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-conditions-under-which-foreign-relations-service-personnel-who-return-from-missions-in-ethiopia-can-import-their-personal-vehicles-and-personal-appliances-tax-free-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/11/Guidelines-Issued-to-Determine-the-Conditions-Under-Which-Foreign-Relations-Service-Personnel-Who-Return-From-Missions-in-Ethiopia-Can-Import-Their-Personal-Vehicles-and-Personal-Appliances-Tax-Free.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4768,
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/11/Guidelines-Issued-to-Determine-the-Conditions-Under-Which-Foreign-Relations-Service-Personnel-Who-Return-From-Missions-in-Ethiopia-Can-Import-Their-Personal-Vehicles-and-Personal-Appliances-Tax-Free.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1597-guidelines-issued-to-determine-the-conditions-under-which-fo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 700606,
+    "sha256": "0f25cc6b412aa285038cb0f473b49b395f6d2d02d4e3719cce5cb6c4be144b3e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1597,
+    "path": "/directives/guidelines-issued-to-determine-the-conditions-under-which-foreign-relations-service-personnel-who-return-from-missions-in-ethiopia-can-import-their-personal-vehicles-and-personal-appliances-tax-free-2/",
+    "featured_media": 13694,
+    "modified": "2025-04-03T04:53:30"
+  },
+  "paths": {
+    "dir": "directives/2019/1597-guidelines-issued-to-determine-the-conditions-under-which-fo",
+    "pdf": "directives/2019/1597-guidelines-issued-to-determine-the-conditions-under-which-fo/source.pdf",
+    "metadata": "directives/2019/1597-guidelines-issued-to-determine-the-conditions-under-which-fo/metadata.json",
+    "text": "directives/2019/1597-guidelines-issued-to-determine-the-conditions-under-which-fo/text.txt",
+    "content": "directives/2019/1597-guidelines-issued-to-determine-the-conditions-under-which-fo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:45.875Z",
+  "content": {
+    "file": "directives/2019/1597-guidelines-issued-to-determine-the-conditions-under-which-fo/content.txt",
+    "chars": 89
+  }
+}

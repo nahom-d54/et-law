@@ -1,0 +1,66 @@
+{
+  "id": 1596,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revision of the Tax Levied on Semi-Prepared Hides and Skins Offered to the Foreign Market (Directive No. 243/2013)",
+    "am": "ለውጭ ገበያ በሚቀርብ በከፊል የተዘጋጀ ቆዳና ሌጦ ላይ የተጣለውን ታክስ እንደገና ለማሻሻል የወጣ መመሪያ ቁጥር 243/2013"
+  },
+  "document_number": "243/2013",
+  "date": "2019-05-24",
+  "date_ethiopian": "ግንቦት 16፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revision-of-the-tax-levied-on-semi-prepared-hides-and-skins-offered-to-the-foreign-market-directive-no-243-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revision-of-the-tax-levied-on-semi-prepared-hides-and-skins-offered-to-the-foreign-market-directive-no-243-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/05/Revision-of-the-Tax-Levied-on-Semi-Prepared-Hides-and-Skins-Offered-to-the-Foreign-Market-Directive-No.-243-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export Regulations",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4604,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/05/Revision-of-the-Tax-Levied-on-Semi-Prepared-Hides-and-Skins-Offered-to-the-Foreign-Market-Directive-No.-243-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1596-revision-of-the-tax-levied-on-semi-prepared-hides-and-skins/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 577804,
+    "sha256": "d0c5d437b37255a4f145b5236edc205c0e8c04d403969756576175724f3b60ac"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1596,
+    "path": "/directives/revision-of-the-tax-levied-on-semi-prepared-hides-and-skins-offered-to-the-foreign-market-directive-no-243-2013/",
+    "featured_media": 34516,
+    "modified": "2025-05-13T09:26:15"
+  },
+  "paths": {
+    "dir": "directives/2019/1596-revision-of-the-tax-levied-on-semi-prepared-hides-and-skins",
+    "pdf": "directives/2019/1596-revision-of-the-tax-levied-on-semi-prepared-hides-and-skins/source.pdf",
+    "metadata": "directives/2019/1596-revision-of-the-tax-levied-on-semi-prepared-hides-and-skins/metadata.json",
+    "text": "directives/2019/1596-revision-of-the-tax-levied-on-semi-prepared-hides-and-skins/text.txt",
+    "content": "directives/2019/1596-revision-of-the-tax-levied-on-semi-prepared-hides-and-skins/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:57.191Z",
+  "content": {
+    "file": "directives/2019/1596-revision-of-the-tax-levied-on-semi-prepared-hides-and-skins/content.txt",
+    "chars": 356
+  }
+}

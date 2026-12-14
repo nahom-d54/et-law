@@ -1,0 +1,66 @@
+{
+  "id": 1559,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Government Offices Accounting (Amendment) Directive No. 206/2013",
+    "am": "የፌዴራል መንግሥት መሥሪያ ቤቶች የሂሣብ አያያዝ (ማሻሻያ) መመሪያ ቁጥር 206/2013"
+  },
+  "document_number": "206/2013",
+  "date": "2019-11-25",
+  "date_ethiopian": "ኅዳር 15፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-government-offices-accounting-amendment-directive-no-206-2013/",
+    "canonical": "https://justice.gov.et/am/directives/federal-government-offices-accounting-amendment-directive-no-206-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/11/Federal-Government-Offices-Accounting-Amendment-Directive-No.-206-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4883,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/11/Federal-Government-Offices-Accounting-Amendment-Directive-No.-206-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1559-federal-government-offices-accounting-amendment-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 541019,
+    "sha256": "83dbd2948c035ca2fbecd0c288ecdab9271f1fc053e65b409b45de6dd40647c4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1559,
+    "path": "/directives/federal-government-offices-accounting-amendment-directive-no-206-2013/",
+    "featured_media": 23943,
+    "modified": "2025-04-10T13:09:48"
+  },
+  "paths": {
+    "dir": "directives/2019/1559-federal-government-offices-accounting-amendment-directive-no",
+    "pdf": "directives/2019/1559-federal-government-offices-accounting-amendment-directive-no/source.pdf",
+    "metadata": "directives/2019/1559-federal-government-offices-accounting-amendment-directive-no/metadata.json",
+    "text": "directives/2019/1559-federal-government-offices-accounting-amendment-directive-no/text.txt",
+    "content": "directives/2019/1559-federal-government-offices-accounting-amendment-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:50.336Z",
+  "content": {
+    "file": "directives/2019/1559-federal-government-offices-accounting-amendment-directive-no/content.txt",
+    "chars": 173
+  }
+}

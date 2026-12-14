@@ -1,0 +1,64 @@
+{
+  "id": 1556,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Government Payment (Amendment) Directive No. 203/2013",
+    "am": "የፌደራል መንግስት ገንዘብ ክፍያ (ማሻሻያ) መመሪያ ቁጥር 203/2013"
+  },
+  "document_number": "203/2013",
+  "date": "2019-11-29",
+  "date_ethiopian": "ኅዳር 19፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-government-payment-amendment-directive-no-203-2013/",
+    "canonical": "https://justice.gov.et/am/directives/federal-government-payment-amendment-directive-no-203-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/11/Federal-Government-Payment-Amendment-Directive-No.-203-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Finance & Budgeting"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4510,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/11/Federal-Government-Payment-Amendment-Directive-No.-203-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1556-federal-government-payment-amendment-directive-no-203-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 542801,
+    "sha256": "ff979d63659148346048016819e759f3b6c5a542b8bb43a858f2ca2d53220902"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1556,
+    "path": "/directives/federal-government-payment-amendment-directive-no-203-2013/",
+    "featured_media": 23940,
+    "modified": "2025-04-10T12:58:03"
+  },
+  "paths": {
+    "dir": "directives/2019/1556-federal-government-payment-amendment-directive-no-203-2013",
+    "pdf": "directives/2019/1556-federal-government-payment-amendment-directive-no-203-2013/source.pdf",
+    "metadata": "directives/2019/1556-federal-government-payment-amendment-directive-no-203-2013/metadata.json",
+    "text": "directives/2019/1556-federal-government-payment-amendment-directive-no-203-2013/text.txt",
+    "content": "directives/2019/1556-federal-government-payment-amendment-directive-no-203-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:52.905Z",
+  "content": {
+    "file": "directives/2019/1556-federal-government-payment-amendment-directive-no-203-2013/content.txt",
+    "chars": 167
+  }
+}

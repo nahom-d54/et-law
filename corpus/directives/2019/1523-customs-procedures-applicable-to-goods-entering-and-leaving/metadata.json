@@ -1,0 +1,64 @@
+{
+  "id": 1523,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Customs Procedures Applicable to Goods Entering and Leaving Through Postal Service Organizations (Directive No. 170/2013)",
+    "am": "በፖስታ አገልግሎት ድርጅቶች በኩል ለሚገቡና ለሚወጡ ዕቃዎች ተፈፃሚ የሚሆን የጉምሩክ ሥነ-ሥርዓት (መመሪያ ቁጥር 170/2013)"
+  },
+  "document_number": "170/2013",
+  "date": "2019-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/customs-procedures-applicable-to-goods-entering-and-leaving-through-postal-service-organizations-directive-no-170-2013/",
+    "canonical": "https://justice.gov.et/am/directives/customs-procedures-applicable-to-goods-entering-and-leaving-through-postal-service-organizations-directive-no-170-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/05/Customs-Procedures-Applicable-to-Goods-Entering-and-Leaving-Through-Postal-Service-Organizations-Directive-No.-170-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/05/Customs-Procedures-Applicable-to-Goods-Entering-and-Leaving-Through-Postal-Service-Organizations-Directive-No.-170-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1523-customs-procedures-applicable-to-goods-entering-and-leaving/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 12142887,
+    "sha256": "45a6b97b06be12494654f87152ac3ca2db4b158f153fa9ca1e8f53346cbcb2f6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1523,
+    "path": "/directives/customs-procedures-applicable-to-goods-entering-and-leaving-through-postal-service-organizations-directive-no-170-2013/",
+    "featured_media": 23405,
+    "modified": "2025-04-09T23:41:27"
+  },
+  "paths": {
+    "dir": "directives/2019/1523-customs-procedures-applicable-to-goods-entering-and-leaving",
+    "pdf": "directives/2019/1523-customs-procedures-applicable-to-goods-entering-and-leaving/source.pdf",
+    "metadata": "directives/2019/1523-customs-procedures-applicable-to-goods-entering-and-leaving/metadata.json",
+    "text": "directives/2019/1523-customs-procedures-applicable-to-goods-entering-and-leaving/text.txt",
+    "content": "directives/2019/1523-customs-procedures-applicable-to-goods-entering-and-leaving/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:51.346Z",
+  "content": {
+    "file": "directives/2019/1523-customs-procedures-applicable-to-goods-entering-and-leaving/content.txt",
+    "chars": 292
+  }
+}

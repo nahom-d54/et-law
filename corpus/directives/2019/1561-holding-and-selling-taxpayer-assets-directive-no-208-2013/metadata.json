@@ -1,0 +1,64 @@
+{
+  "id": 1561,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Seizure and Sale of Taxpayer Assets (Directive No. 208/2013)",
+    "am": "የታክስ ከፋዮችን ሀብት ስለመያዝና ስለመሸጥ የወጣ መመሪያ ቁጥር 208/2013"
+  },
+  "document_number": "208/2013",
+  "date": "2019-03-29",
+  "date_ethiopian": "መጋቢት 20፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/holding-and-selling-taxpayer-assets-directive-no-208-2013/",
+    "canonical": "https://justice.gov.et/am/directives/holding-and-selling-taxpayer-assets-directive-no-208-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Seizure-and-Sale-of-Taxpayer-Assets-Directive-No.-208-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Seizure-and-Sale-of-Taxpayer-Assets-Directive-No.-208-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1561-holding-and-selling-taxpayer-assets-directive-no-208-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 939934,
+    "sha256": "161b4c0384ceb6c99c5fab73d42b360869e3f48ea4c752c2ca35a611763f9c4c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1561,
+    "path": "/directives/holding-and-selling-taxpayer-assets-directive-no-208-2013/",
+    "featured_media": 23950,
+    "modified": "2025-04-10T13:15:22"
+  },
+  "paths": {
+    "dir": "directives/2019/1561-holding-and-selling-taxpayer-assets-directive-no-208-2013",
+    "pdf": "directives/2019/1561-holding-and-selling-taxpayer-assets-directive-no-208-2013/source.pdf",
+    "metadata": "directives/2019/1561-holding-and-selling-taxpayer-assets-directive-no-208-2013/metadata.json",
+    "text": "directives/2019/1561-holding-and-selling-taxpayer-assets-directive-no-208-2013/text.txt",
+    "content": "directives/2019/1561-holding-and-selling-taxpayer-assets-directive-no-208-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:45.292Z",
+  "content": {
+    "file": "directives/2019/1561-holding-and-selling-taxpayer-assets-directive-no-208-2013/content.txt",
+    "chars": 74
+  }
+}

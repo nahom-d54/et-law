@@ -1,0 +1,60 @@
+{
+  "id": 1617,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Revise the Federal Government Procurement Implementation (Directive No. 264/2013)",
+    "am": "የፌዴራል መንግሥት የግዥ አፈፃፀም መመሪያን እንደገና ለማሻሻል የወጣ መመሪያ ቁጥር 264/2013"
+  },
+  "document_number": "264/2013",
+  "date": "2019-06-18",
+  "date_ethiopian": "ሰኔ 21፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-revise-the-federal-government-procurement-implementation-directive-no-264-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-revise-the-federal-government-procurement-implementation-directive-no-264-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/06/Directive-Issued-to-Revise-the-Federal-Government-Procurement-Implementation-Directive-No.-264-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/06/Directive-Issued-to-Revise-the-Federal-Government-Procurement-Implementation-Directive-No.-264-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1617-directive-issued-to-revise-the-federal-government-procuremen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 531922,
+    "sha256": "00a6ad327df20649e2f72929214e4fc5bf95d1367eb670b13207c5a7e5d5370a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1617,
+    "path": "/directives/directive-issued-to-revise-the-federal-government-procurement-implementation-directive-no-264-2013/",
+    "featured_media": 24663,
+    "modified": "2025-04-11T22:09:08"
+  },
+  "paths": {
+    "dir": "directives/2019/1617-directive-issued-to-revise-the-federal-government-procuremen",
+    "pdf": "directives/2019/1617-directive-issued-to-revise-the-federal-government-procuremen/source.pdf",
+    "metadata": "directives/2019/1617-directive-issued-to-revise-the-federal-government-procuremen/metadata.json",
+    "text": "directives/2019/1617-directive-issued-to-revise-the-federal-government-procuremen/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:27:15.140Z"
+}

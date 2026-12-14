@@ -1,0 +1,66 @@
+{
+  "id": 1564,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Determination of Administrative Penalties (Directive No. 211/2013)",
+    "am": "የአስተዳደራዊ ቅጣቶች አወሳሰን መመሪያ ቁጥር 211/2013"
+  },
+  "document_number": "211/2013",
+  "date": "2019-09-06",
+  "date_ethiopian": "ጳጉሜ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/administrative-penalties-directive-no-211-2013/",
+    "canonical": "https://justice.gov.et/am/directives/administrative-penalties-directive-no-211-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/09/Determination-of-Administrative-Penalties-Directive-No.-211-2013-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/09/Determination-of-Administrative-Penalties-Directive-No.-211-2013-2.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1564-administrative-penalties-directive-no-211-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 728981,
+    "sha256": "82866bcaf2bf6a8d84d976cc526993cf2071ab53751418fcd3a56ded532ad8ab"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1564,
+    "path": "/directives/administrative-penalties-directive-no-211-2013/",
+    "featured_media": 23958,
+    "modified": "2025-04-10T13:25:57"
+  },
+  "paths": {
+    "dir": "directives/2019/1564-administrative-penalties-directive-no-211-2013",
+    "pdf": "directives/2019/1564-administrative-penalties-directive-no-211-2013/source.pdf",
+    "metadata": "directives/2019/1564-administrative-penalties-directive-no-211-2013/metadata.json",
+    "text": "directives/2019/1564-administrative-penalties-directive-no-211-2013/text.txt",
+    "content": "directives/2019/1564-administrative-penalties-directive-no-211-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:39.777Z",
+  "content": {
+    "file": "directives/2019/1564-administrative-penalties-directive-no-211-2013/content.txt",
+    "chars": 86
+  }
+}

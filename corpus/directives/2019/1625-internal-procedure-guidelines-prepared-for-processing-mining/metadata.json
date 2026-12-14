@@ -1,0 +1,66 @@
+{
+  "id": 1625,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Internal Procedure Guidelines Prepared for Processing Mining Operation License Applications (Directive No. 272/2013)",
+    "am": "የማዕድን ሥራዎች ፈቃድ ማመልከቻዎችን ለማስተናገድ የተዘጋጀ የውስጥ አሠራር መመሪያ ቁጥር 272/2013"
+  },
+  "document_number": "272/2013",
+  "date": "2019-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/internal-procedure-guidelines-prepared-for-processing-mining-operation-license-applications-directive-no-272-2013/",
+    "canonical": "https://justice.gov.et/am/directives/internal-procedure-guidelines-prepared-for-processing-mining-operation-license-applications-directive-no-272-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Internal-Procedure-Guidelines-Prepared-for-Processing-Mining-Operation-License-Applications-Directive-No.-272-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Mining & Natural Resources"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4507,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Internal-Procedure-Guidelines-Prepared-for-Processing-Mining-Operation-License-Applications-Directive-No.-272-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1625-internal-procedure-guidelines-prepared-for-processing-mining/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6326055,
+    "sha256": "e181ae0d470b31279a898e77e409c6b0bf1e4b20086f2346e348548c1a4ccb78"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1625,
+    "path": "/directives/internal-procedure-guidelines-prepared-for-processing-mining-operation-license-applications-directive-no-272-2013/",
+    "featured_media": 24846,
+    "modified": "2025-04-11T23:31:20"
+  },
+  "paths": {
+    "dir": "directives/2019/1625-internal-procedure-guidelines-prepared-for-processing-mining",
+    "pdf": "directives/2019/1625-internal-procedure-guidelines-prepared-for-processing-mining/source.pdf",
+    "metadata": "directives/2019/1625-internal-procedure-guidelines-prepared-for-processing-mining/metadata.json",
+    "text": "directives/2019/1625-internal-procedure-guidelines-prepared-for-processing-mining/text.txt",
+    "content": "directives/2019/1625-internal-procedure-guidelines-prepared-for-processing-mining/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:36.770Z",
+  "content": {
+    "file": "directives/2019/1625-internal-procedure-guidelines-prepared-for-processing-mining/content.txt",
+    "chars": 595
+  }
+}

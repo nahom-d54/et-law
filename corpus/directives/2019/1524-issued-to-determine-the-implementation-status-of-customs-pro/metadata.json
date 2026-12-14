@@ -1,0 +1,64 @@
+{
+  "id": 1524,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Determine the Implementation Status of Customs Procedures for Temporary Export and Return of Goods (Directive No. 171/2013)",
+    "am": "ዕቃዎች በጊዜያዊነት ወደ ውጪ አገር ወጥተው የሚመለሱበትን የጉምሩክ ስነ-ስርዓት አፈፃፀም ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 171/2013"
+  },
+  "document_number": "171/2013",
+  "date": "2019-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issued-to-determine-the-implementation-status-of-customs-procedures-for-temporary-export-and-return-of-goods-directive-no-171-2013/",
+    "canonical": "https://justice.gov.et/am/directives/issued-to-determine-the-implementation-status-of-customs-procedures-for-temporary-export-and-return-of-goods-directive-no-171-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/05/Directive-Issued-to-Determine-the-Implementation-Status-of-Customs-Procedures-for-Temporary-Export-and-Return-of-Goods-Directive-No.-171-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4602,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/05/Directive-Issued-to-Determine-the-Implementation-Status-of-Customs-Procedures-for-Temporary-Export-and-Return-of-Goods-Directive-No.-171-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1524-issued-to-determine-the-implementation-status-of-customs-pro/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5543838,
+    "sha256": "85424e244ee24a5e431c4511f77cdfea2eb033207c500ba14836a288a20dd815"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1524,
+    "path": "/directives/issued-to-determine-the-implementation-status-of-customs-procedures-for-temporary-export-and-return-of-goods-directive-no-171-2013/",
+    "featured_media": 23842,
+    "modified": "2025-04-10T10:06:43"
+  },
+  "paths": {
+    "dir": "directives/2019/1524-issued-to-determine-the-implementation-status-of-customs-pro",
+    "pdf": "directives/2019/1524-issued-to-determine-the-implementation-status-of-customs-pro/source.pdf",
+    "metadata": "directives/2019/1524-issued-to-determine-the-implementation-status-of-customs-pro/metadata.json",
+    "text": "directives/2019/1524-issued-to-determine-the-implementation-status-of-customs-pro/text.txt",
+    "content": "directives/2019/1524-issued-to-determine-the-implementation-status-of-customs-pro/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:52.282Z",
+  "content": {
+    "file": "directives/2019/1524-issued-to-determine-the-implementation-status-of-customs-pro/content.txt",
+    "chars": 231
+  }
+}

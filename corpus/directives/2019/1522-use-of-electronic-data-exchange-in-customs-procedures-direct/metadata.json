@@ -1,0 +1,64 @@
+{
+  "id": 1522,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Use of Electronic Data Exchange in Customs Procedures (Directive No. 169/2013)",
+    "am": "የጉምሩክ ሥነ-ሥርዓት የኤሌክትሮኒክስ መረጃ ልውውጥ አጠቃቀም (መመሪያ ቁጥር 169/2013)"
+  },
+  "document_number": "169/2013",
+  "date": "2019-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/use-of-electronic-data-exchange-in-customs-procedures-directive-no-169-2013/",
+    "canonical": "https://justice.gov.et/am/directives/use-of-electronic-data-exchange-in-customs-procedures-directive-no-169-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Use-of-Electronic-Data-Exchange-in-Customs-Procedures-Directive-No.-169-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Technology (FinTech)"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4567,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Use-of-Electronic-Data-Exchange-in-Customs-Procedures-Directive-No.-169-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1522-use-of-electronic-data-exchange-in-customs-procedures-direct/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 8759064,
+    "sha256": "0776697938e26205da4dd177330f5b0b00cadc6a4ffb6ac0e1580883c4bdf0c8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1522,
+    "path": "/directives/use-of-electronic-data-exchange-in-customs-procedures-directive-no-169-2013/",
+    "featured_media": 23402,
+    "modified": "2025-04-09T23:37:26"
+  },
+  "paths": {
+    "dir": "directives/2019/1522-use-of-electronic-data-exchange-in-customs-procedures-direct",
+    "pdf": "directives/2019/1522-use-of-electronic-data-exchange-in-customs-procedures-direct/source.pdf",
+    "metadata": "directives/2019/1522-use-of-electronic-data-exchange-in-customs-procedures-direct/metadata.json",
+    "text": "directives/2019/1522-use-of-electronic-data-exchange-in-customs-procedures-direct/text.txt",
+    "content": "directives/2019/1522-use-of-electronic-data-exchange-in-customs-procedures-direct/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:34.382Z",
+  "content": {
+    "file": "directives/2019/1522-use-of-electronic-data-exchange-in-customs-procedures-direct/content.txt",
+    "chars": 362
+  }
+}

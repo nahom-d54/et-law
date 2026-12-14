@@ -1,0 +1,64 @@
+{
+  "id": 1624,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Determine the Ceiling of the License Area for Mining Operations (Directive No. 271/2013)",
+    "am": "የማዕድን ስራዎች የፈቃድ ክልል ስፋት ጣሪያ ለመወሰን የወጣ መመሪያ ቁጥር 271/2013"
+  },
+  "document_number": "271/2013",
+  "date": "2019-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-determine-the-ceiling-of-the-license-area-for-mining-operations-directive-no-271-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-determine-the-ceiling-of-the-license-area-for-mining-operations-directive-no-271-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/07/Directive-Issued-to-Determine-the-Ceiling-of-the-License-Area-for-Mining-Operations-Directive-No.-271-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Land & Environment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4456,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/07/Directive-Issued-to-Determine-the-Ceiling-of-the-License-Area-for-Mining-Operations-Directive-No.-271-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1624-directive-issued-to-determine-the-ceiling-of-the-license-are/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3327079,
+    "sha256": "d505a54e625e2a34e59ccd8894d3502fd7b0bfaa0ee40bcbcf8c263fed3056cb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1624,
+    "path": "/directives/directive-issued-to-determine-the-ceiling-of-the-license-area-for-mining-operations-directive-no-271-2013/",
+    "featured_media": 24828,
+    "modified": "2025-04-11T23:26:35"
+  },
+  "paths": {
+    "dir": "directives/2019/1624-directive-issued-to-determine-the-ceiling-of-the-license-are",
+    "pdf": "directives/2019/1624-directive-issued-to-determine-the-ceiling-of-the-license-are/source.pdf",
+    "metadata": "directives/2019/1624-directive-issued-to-determine-the-ceiling-of-the-license-are/metadata.json",
+    "text": "directives/2019/1624-directive-issued-to-determine-the-ceiling-of-the-license-are/text.txt",
+    "content": "directives/2019/1624-directive-issued-to-determine-the-ceiling-of-the-license-are/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:26.436Z",
+  "content": {
+    "file": "directives/2019/1624-directive-issued-to-determine-the-ceiling-of-the-license-are/content.txt",
+    "chars": 527
+  }
+}

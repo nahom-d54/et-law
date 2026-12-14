@@ -1,0 +1,60 @@
+{
+  "id": 1598,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive Issued on the Implementation of Value Added Tax Withheld and Paid by the Buyer (Directive No. 245/2013)",
+    "am": "በገዢው ተይዞ ስለሚከፈል የተጨማሪ እሴት ታክስ አፈፃፀም የወጣ መመሪያ ቁጥር 245/2013"
+  },
+  "document_number": "245/2013",
+  "date": "2019-11-25",
+  "date_ethiopian": "ኅዳር 15፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-issued-on-the-implementation-of-value-added-tax-withheld-and-paid-by-the-buyer-guideline-no-245-2013/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-issued-on-the-implementation-of-value-added-tax-withheld-and-paid-by-the-buyer-guideline-no-245-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/11/A-Directive-Issued-on-the-Implementation-of-Value-Added-Tax-Withheld-and-Paid-by-the-Buyer-Directive-No.-245-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/11/A-Directive-Issued-on-the-Implementation-of-Value-Added-Tax-Withheld-and-Paid-by-the-Buyer-Directive-No.-245-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1598-a-directive-issued-on-the-implementation-of-value-added-tax/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1431357,
+    "sha256": "9b610897dfd7155b2a80fc314138df1a0591fe5942f55ec926ae833a985788ce"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1598,
+    "path": "/directives/a-directive-issued-on-the-implementation-of-value-added-tax-withheld-and-paid-by-the-buyer-guideline-no-245-2013/",
+    "featured_media": 34517,
+    "modified": "2025-05-13T09:27:42"
+  },
+  "paths": {
+    "dir": "directives/2019/1598-a-directive-issued-on-the-implementation-of-value-added-tax",
+    "pdf": "directives/2019/1598-a-directive-issued-on-the-implementation-of-value-added-tax/source.pdf",
+    "metadata": "directives/2019/1598-a-directive-issued-on-the-implementation-of-value-added-tax/metadata.json",
+    "text": "directives/2019/1598-a-directive-issued-on-the-implementation-of-value-added-tax/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:27:51.432Z"
+}

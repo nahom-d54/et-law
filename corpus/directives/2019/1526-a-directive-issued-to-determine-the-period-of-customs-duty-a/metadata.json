@@ -1,0 +1,66 @@
+{
+  "id": 1526,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Determine the Period of Customs Duty and Tax Payment (Directive No. 173/2013)",
+    "am": "የጉምሩክ ቀሪ ቀረጥና ታክስ መክፈያ ጊዜ ለመወሰን የወጣ መመሪያ ቁጥር 173/2013"
+  },
+  "document_number": "173/2013",
+  "date": "2019-09-16",
+  "date_ethiopian": "መስከረም 5፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-issued-to-determine-the-period-of-customs-duty-and-tax-payment-directive-no-173-2013/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-issued-to-determine-the-period-of-customs-duty-and-tax-payment-directive-no-173-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/09/Directive-Issued-to-Determine-the-Period-of-Customs-Duty-and-Tax-Payment-Directive-No.-173-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Tariffs",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4605,
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/09/Directive-Issued-to-Determine-the-Period-of-Customs-Duty-and-Tax-Payment-Directive-No.-173-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1526-a-directive-issued-to-determine-the-period-of-customs-duty-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 24360709,
+    "sha256": "b90c20d1b78e1485f476f533df0ca99f01d987f9a91985f87aec81d16cc3541c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1526,
+    "path": "/directives/a-directive-issued-to-determine-the-period-of-customs-duty-and-tax-payment-directive-no-173-2013/",
+    "featured_media": 23854,
+    "modified": "2025-04-10T10:18:12"
+  },
+  "paths": {
+    "dir": "directives/2019/1526-a-directive-issued-to-determine-the-period-of-customs-duty-a",
+    "pdf": "directives/2019/1526-a-directive-issued-to-determine-the-period-of-customs-duty-a/source.pdf",
+    "metadata": "directives/2019/1526-a-directive-issued-to-determine-the-period-of-customs-duty-a/metadata.json",
+    "text": "directives/2019/1526-a-directive-issued-to-determine-the-period-of-customs-duty-a/text.txt",
+    "content": "directives/2019/1526-a-directive-issued-to-determine-the-period-of-customs-duty-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:42.288Z",
+  "content": {
+    "file": "directives/2019/1526-a-directive-issued-to-determine-the-period-of-customs-duty-a/content.txt",
+    "chars": 153
+  }
+}

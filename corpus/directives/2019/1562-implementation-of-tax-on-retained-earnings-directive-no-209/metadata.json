@@ -1,0 +1,64 @@
+{
+  "id": 1562,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation of Tax on Undistributed Profits (Directive No. 209/2013)",
+    "am": "ባልተከፋፈለ ትርፍ ላይ ስለተጣለው ግብር አፈፃፀም የወጣ መመሪያ ቁጥር 209/2013"
+  },
+  "document_number": "209/2013",
+  "date": "2019-05-24",
+  "date_ethiopian": "ግንቦት 16፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-of-tax-on-retained-earnings-directive-no-209-2013/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-of-tax-on-retained-earnings-directive-no-209-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/05/Implementation-of-Tax-on-Undistributed-Profits-Directive-No.-209-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Accounting & Taxation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4890,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/05/Implementation-of-Tax-on-Undistributed-Profits-Directive-No.-209-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1562-implementation-of-tax-on-retained-earnings-directive-no-209/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 562763,
+    "sha256": "74da282c8652d68645d8295d6a7b525c64e6619da0a7d48abb8765ab4d3e2443"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1562,
+    "path": "/directives/implementation-of-tax-on-retained-earnings-directive-no-209-2013/",
+    "featured_media": 23952,
+    "modified": "2025-04-10T13:18:20"
+  },
+  "paths": {
+    "dir": "directives/2019/1562-implementation-of-tax-on-retained-earnings-directive-no-209",
+    "pdf": "directives/2019/1562-implementation-of-tax-on-retained-earnings-directive-no-209/source.pdf",
+    "metadata": "directives/2019/1562-implementation-of-tax-on-retained-earnings-directive-no-209/metadata.json",
+    "text": "directives/2019/1562-implementation-of-tax-on-retained-earnings-directive-no-209/text.txt",
+    "content": "directives/2019/1562-implementation-of-tax-on-retained-earnings-directive-no-209/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:56.743Z",
+  "content": {
+    "file": "directives/2019/1562-implementation-of-tax-on-retained-earnings-directive-no-209/content.txt",
+    "chars": 78
+  }
+}

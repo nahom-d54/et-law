@@ -1,0 +1,64 @@
+{
+  "id": 1557,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Determining the Issuance of Tax Agent Licenses Directive No. 204/2013",
+    "am": "የታክስ ወኪልነት ፈቃድ አሰጣጥን ለመወሰን የወጣ መመሪያ ቁጥር 204/2013"
+  },
+  "document_number": "204/2013",
+  "date": "2019-03-10",
+  "date_ethiopian": "መጋቢት 20፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issuance-of-tax-agent-licenses-directive-no-204-2013/",
+    "canonical": "https://justice.gov.et/am/directives/issuance-of-tax-agent-licenses-directive-no-204-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Guidelines-for-Determining-the-Issuance-of-Tax-Agent-Licenses-Directive-No.-204-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Guidelines-for-Determining-the-Issuance-of-Tax-Agent-Licenses-Directive-No.-204-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1557-issuance-of-tax-agent-licenses-directive-no-204-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 478630,
+    "sha256": "00a0200587e6dfe8707fc9bbe9aee7feaa0c38a149457fbfc09f090e1b11e246"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1557,
+    "path": "/directives/issuance-of-tax-agent-licenses-directive-no-204-2013/",
+    "featured_media": 23941,
+    "modified": "2025-04-10T13:00:29"
+  },
+  "paths": {
+    "dir": "directives/2019/1557-issuance-of-tax-agent-licenses-directive-no-204-2013",
+    "pdf": "directives/2019/1557-issuance-of-tax-agent-licenses-directive-no-204-2013/source.pdf",
+    "metadata": "directives/2019/1557-issuance-of-tax-agent-licenses-directive-no-204-2013/metadata.json",
+    "text": "directives/2019/1557-issuance-of-tax-agent-licenses-directive-no-204-2013/text.txt",
+    "content": "directives/2019/1557-issuance-of-tax-agent-licenses-directive-no-204-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:35.601Z",
+  "content": {
+    "file": "directives/2019/1557-issuance-of-tax-agent-licenses-directive-no-204-2013/content.txt",
+    "chars": 114
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1555,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Taxpayer Registration and De-Registration Process (Directive No. 202/2013)",
+    "am": "የታክስ ከፋይ ምዝገባ እና ሥረዛ አፈጻጸም መመሪያ ቁጥር 202/2013"
+  },
+  "document_number": "202/2013",
+  "date": "2019-03-29",
+  "date_ethiopian": "መጋቢት 20፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/taxpayer-registration-deregistration-directive-no-202-2013/",
+    "canonical": "https://justice.gov.et/am/directives/taxpayer-registration-deregistration-directive-no-202-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Taxpayer-Registration-and-De-Registration-Process-Directive-No.-202-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Taxpayer-Registration-and-De-Registration-Process-Directive-No.-202-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1555-taxpayer-registration-deregistration-directive-no-202-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 691569,
+    "sha256": "484095b4276ebe3ee424498793dbea873fce6e4cf75dfe2f58bf02cc6e76f6f8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1555,
+    "path": "/directives/taxpayer-registration-deregistration-directive-no-202-2013/",
+    "featured_media": 23938,
+    "modified": "2025-04-10T12:55:51"
+  },
+  "paths": {
+    "dir": "directives/2019/1555-taxpayer-registration-deregistration-directive-no-202-2013",
+    "pdf": "directives/2019/1555-taxpayer-registration-deregistration-directive-no-202-2013/source.pdf",
+    "metadata": "directives/2019/1555-taxpayer-registration-deregistration-directive-no-202-2013/metadata.json",
+    "text": "directives/2019/1555-taxpayer-registration-deregistration-directive-no-202-2013/text.txt",
+    "content": "directives/2019/1555-taxpayer-registration-deregistration-directive-no-202-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:43.704Z",
+  "content": {
+    "file": "directives/2019/1555-taxpayer-registration-deregistration-directive-no-202-2013/content.txt",
+    "chars": 210
+  }
+}
