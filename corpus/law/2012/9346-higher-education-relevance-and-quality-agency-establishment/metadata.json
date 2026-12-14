@@ -1,0 +1,59 @@
+{
+  "id": 9346,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Higher Education Relevance and Quality Agency Establishment Council of Ministers Regulation",
+    "am": "የከፍተኛ ትምህርት አግባብነትና ጥራት ኤጀንሲ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 261/2012 · ደንብ ቁጥር 261/2004",
+  "date": "2012-01-28",
+  "date_ethiopian": "ጥር 19፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/higher-education-relevance-and-quality-agency-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-261-2012/",
+    "canonical": "https://justice.gov.et/am/law/higher-education-relevance-and-quality-agency-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-261-2012/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Social & Welfare"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4590,
+      4576,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9346,
+    "path": "/law/higher-education-relevance-and-quality-agency-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-261-2012/",
+    "featured_media": 9350,
+    "modified": "2025-04-16T14:42:03"
+  },
+  "paths": {
+    "dir": "law/2012/9346-higher-education-relevance-and-quality-agency-establishment",
+    "pdf": "law/2012/9346-higher-education-relevance-and-quality-agency-establishment/source.pdf",
+    "metadata": "law/2012/9346-higher-education-relevance-and-quality-agency-establishment/metadata.json",
+    "text": "law/2012/9346-higher-education-relevance-and-quality-agency-establishment/text.txt",
+    "content": "law/2012/9346-higher-education-relevance-and-quality-agency-establishment/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:14.697Z",
+  "content": {
+    "file": "law/2012/9346-higher-education-relevance-and-quality-agency-establishment/content.txt",
+    "chars": 227
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

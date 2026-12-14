@@ -1,0 +1,63 @@
+{
+  "id": 9101,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Trademark Registration and Protection  Council of Ministers Regulations",
+    "am": "የንግድ ምልክት ምዝገባና ጥበቃ  የሚኒስትሮች ምክርቤት ደንብ"
+  },
+  "document_number": "Regulation No. 273/2012 · ደንብ ቁጥር 273/2005",
+  "date": "2012-12-24",
+  "date_ethiopian": "ታህሳስ 15፥ 2005",
+  "ethiopian_year": 2005,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/trademark-registration-and-protection-council-of-ministers-regulation-council-of-ministers-regulation-no-273-2012/",
+    "canonical": "https://justice.gov.et/am/law/trademark-registration-and-protection-council-of-ministers-regulation-council-of-ministers-regulation-no-273-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-273-2005.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Intellectual Property (Patents, Trademarks, Copyrights)"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4489,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-273-2005.pdf",
+    "source": "catalog",
+    "file": "law/2012/9101-trademark-registration-and-protection-council-of-ministers-r/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 26497784,
+    "sha256": "d222d007bc5d8ba6779cfd0e1f1442ce2a77506f59c1ca28a232de89f1868df2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9101,
+    "path": "/law/trademark-registration-and-protection-council-of-ministers-regulation-council-of-ministers-regulation-no-273-2012/",
+    "featured_media": 9102,
+    "modified": "2026-10-23T19:21:17"
+  },
+  "paths": {
+    "dir": "law/2012/9101-trademark-registration-and-protection-council-of-ministers-r",
+    "pdf": "law/2012/9101-trademark-registration-and-protection-council-of-ministers-r/source.pdf",
+    "metadata": "law/2012/9101-trademark-registration-and-protection-council-of-ministers-r/metadata.json",
+    "text": "law/2012/9101-trademark-registration-and-protection-council-of-ministers-r/text.txt",
+    "content": "law/2012/9101-trademark-registration-and-protection-council-of-ministers-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:42.382Z",
+  "content": {
+    "file": "law/2012/9101-trademark-registration-and-protection-council-of-ministers-r/content.txt",
+    "chars": 298
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 9224,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Vital Events Registration Agency Establishment Regulation",
+    "am": "የወሳኝ ኩነት ኤጀንሲ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 278/2012 · ደንብ ቁጥር 278/2005",
+  "date": "2012-12-31",
+  "date_ethiopian": "ታህሳስ 22፥ 2005",
+  "ethiopian_year": 2005,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/vital-events-registration-agency-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-278-2012/",
+    "canonical": "https://justice.gov.et/am/law/vital-events-registration-agency-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-278-2012/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4439,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9224,
+    "path": "/law/vital-events-registration-agency-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-278-2012/",
+    "featured_media": 9225,
+    "modified": "2025-04-16T14:48:04"
+  },
+  "paths": {
+    "dir": "law/2012/9224-vital-events-registration-agency-establishment-council-of-mi",
+    "pdf": "law/2012/9224-vital-events-registration-agency-establishment-council-of-mi/source.pdf",
+    "metadata": "law/2012/9224-vital-events-registration-agency-establishment-council-of-mi/metadata.json",
+    "text": "law/2012/9224-vital-events-registration-agency-establishment-council-of-mi/text.txt",
+    "content": "law/2012/9224-vital-events-registration-agency-establishment-council-of-mi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:45.308Z",
+  "content": {
+    "file": "law/2012/9224-vital-events-registration-agency-establishment-council-of-mi/content.txt",
+    "chars": 329
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

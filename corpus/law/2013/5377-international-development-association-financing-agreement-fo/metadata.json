@@ -1,0 +1,63 @@
+{
+  "id": 5377,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Financing Agreement for the Transport Sector Project in Support of the 4th Road Sector Development Program Ratification Proclamation",
+    "am": "4ኛውን የመንገድ ዘርፍ ልማት ለሚደግፈው የትራንስፖርት ፕሮጀክት ማስፈጸሚያ የሚውል ብድር ከዓለም ዓቀፍ የልማት ማህበር ለማግኘት የተፈረመው የብድር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 778/2012 · አዋጅ ቁጥር 778/2005",
+  "date": "2013-01-04",
+  "date_ethiopian": "ታህሳሰ 26፥ 2005",
+  "ethiopian_year": 2005,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-financing-agreement-for-the-transport-sector-project-in-support-of-the-4th-road-sector-development-program-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-financing-agreement-for-the-transport-sector-project-in-support-of-the-4th-road-sector-development-program-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-778-2005.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "International Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4461,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-778-2005.pdf",
+    "source": "catalog",
+    "file": "law/2013/5377-international-development-association-financing-agreement-fo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2015494,
+    "sha256": "3b4658932f72a1710642792af8cadf220bbb3e30b8ffe13007b1502c950a9261"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5377,
+    "path": "/law/international-development-association-financing-agreement-for-the-transport-sector-project-in-support-of-the-4th-road-sector-development-program-ratification-proclamation/",
+    "featured_media": 5378,
+    "modified": "2025-04-30T22:13:43"
+  },
+  "paths": {
+    "dir": "law/2013/5377-international-development-association-financing-agreement-fo",
+    "pdf": "law/2013/5377-international-development-association-financing-agreement-fo/source.pdf",
+    "metadata": "law/2013/5377-international-development-association-financing-agreement-fo/metadata.json",
+    "text": "law/2013/5377-international-development-association-financing-agreement-fo/text.txt",
+    "content": "law/2013/5377-international-development-association-financing-agreement-fo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:45.891Z",
+  "content": {
+    "file": "law/2013/5377-international-development-association-financing-agreement-fo/content.txt",
+    "chars": 885
+  }
+}

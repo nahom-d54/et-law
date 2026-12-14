@@ -1,0 +1,67 @@
+{
+  "id": 9085,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Investment Incentives and Investment Areas Reserved for Domestic Investors  Council of Ministers Regulation",
+    "am": "የኢንቨስትመንት ማበረታቻዎችና ለአገር ውስጥ ባለሃብቶች የተከለሉ የሥራ መስኮች የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 270/2012 · ደንብ ቁጥር 270/2005",
+  "date": "2012-11-29",
+  "date_ethiopian": "ህዳር 20፥ 2005",
+  "ethiopian_year": 2005,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/investment-incentives-and-investment-areas-reserved-for-domestic-investors-council-of-ministers-regulation-council-of-ministers-regulation-no-270-2012/",
+    "canonical": "https://justice.gov.et/am/law/investment-incentives-and-investment-areas-reserved-for-domestic-investors-council-of-ministers-regulation-council-of-ministers-regulation-no-270-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-270-2005.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Finance",
+      "Finance & Investment",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4259,
+      4516,
+      4491,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-270-2005.pdf",
+    "source": "catalog",
+    "file": "law/2012/9085-investment-incentives-and-investment-areas-reserved-for-dome/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 25904722,
+    "sha256": "22bf996092138c354723a391791126321fa645bee8d4e857337644793d6e0f5e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9085,
+    "path": "/law/investment-incentives-and-investment-areas-reserved-for-domestic-investors-council-of-ministers-regulation-council-of-ministers-regulation-no-270-2012/",
+    "featured_media": 9090,
+    "modified": "2025-04-16T04:29:47"
+  },
+  "paths": {
+    "dir": "law/2012/9085-investment-incentives-and-investment-areas-reserved-for-dome",
+    "pdf": "law/2012/9085-investment-incentives-and-investment-areas-reserved-for-dome/source.pdf",
+    "metadata": "law/2012/9085-investment-incentives-and-investment-areas-reserved-for-dome/metadata.json",
+    "text": "law/2012/9085-investment-incentives-and-investment-areas-reserved-for-dome/text.txt",
+    "content": "law/2012/9085-investment-incentives-and-investment-areas-reserved-for-dome/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:40.067Z",
+  "content": {
+    "file": "law/2012/9085-investment-incentives-and-investment-areas-reserved-for-dome/content.txt",
+    "chars": 271
+  }
+}

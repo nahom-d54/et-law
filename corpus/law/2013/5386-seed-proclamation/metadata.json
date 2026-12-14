@@ -1,0 +1,61 @@
+{
+  "id": 5386,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Seed Proclamation",
+    "am": "የዕጽዋት ዘር አዋጅ"
+  },
+  "document_number": "Proclamation No. 782/2013 · አዋጅ ቁጥር 782/2005",
+  "date": "2013-02-15",
+  "date_ethiopian": "የካቲት 8፥ 2005",
+  "ethiopian_year": 2005,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/seed-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/seed-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-782-2005.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Agriculture & Rural Development"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4508,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-782-2005.pdf",
+    "source": "catalog",
+    "file": "law/2013/5386-seed-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 16204110,
+    "sha256": "e7bec4b19b51fa6b0bb30b7411a2e75e7ee670156c5b2982a23055a184dece88"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5386,
+    "path": "/law/seed-proclamation/",
+    "featured_media": 5387,
+    "modified": "2025-04-30T23:41:17"
+  },
+  "paths": {
+    "dir": "law/2013/5386-seed-proclamation",
+    "pdf": "law/2013/5386-seed-proclamation/source.pdf",
+    "metadata": "law/2013/5386-seed-proclamation/metadata.json",
+    "text": "law/2013/5386-seed-proclamation/text.txt",
+    "content": "law/2013/5386-seed-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:47.688Z",
+  "content": {
+    "file": "law/2013/5386-seed-proclamation/content.txt",
+    "chars": 517
+  }
+}

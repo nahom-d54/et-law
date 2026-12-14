@@ -1,0 +1,63 @@
+{
+  "id": 9380,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Petroleum Supply Enterprise Establishment Council of Ministers Regulation",
+    "am": "የኢትዮጵያ የነዳጅ አቅራቢ ድርጅት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 265/2012 · ደንብ ቁጥር 265/2004",
+  "date": "2012-06-26",
+  "date_ethiopian": "ሰኔ 19፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/council-of-ministers-regulation-to-provide-for-the-establishment-of-the-ethiopian-petroleum-supply-enterprise-council-of-ministers-regulations-no-265-2012/",
+    "canonical": "https://justice.gov.et/am/law/council-of-ministers-regulation-to-provide-for-the-establishment-of-the-ethiopian-petroleum-supply-enterprise-council-of-ministers-regulations-no-265-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-265-2004.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Energy & Mining",
+      "Transport and Logistics"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4473,
+      4553,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-265-2004.pdf",
+    "source": "catalog",
+    "file": "law/2012/9380-council-of-ministers-regulation-to-provide-for-the-establish/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2276893,
+    "sha256": "75fa0dea1d4ab495fca957c1c3f1726d06dcb3405940d23088e2da0a9fbce721"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9380,
+    "path": "/law/council-of-ministers-regulation-to-provide-for-the-establishment-of-the-ethiopian-petroleum-supply-enterprise-council-of-ministers-regulations-no-265-2012/",
+    "featured_media": 9382,
+    "modified": "2025-04-16T04:28:15"
+  },
+  "paths": {
+    "dir": "law/2012/9380-council-of-ministers-regulation-to-provide-for-the-establish",
+    "pdf": "law/2012/9380-council-of-ministers-regulation-to-provide-for-the-establish/source.pdf",
+    "metadata": "law/2012/9380-council-of-ministers-regulation-to-provide-for-the-establish/metadata.json",
+    "text": "law/2012/9380-council-of-ministers-regulation-to-provide-for-the-establish/text.txt",
+    "content": "law/2012/9380-council-of-ministers-regulation-to-provide-for-the-establish/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:24.984Z",
+  "content": {
+    "file": "law/2012/9380-council-of-ministers-regulation-to-provide-for-the-establish/content.txt",
+    "chars": 284
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": 9058,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Police Officers Administration Council of Ministers Regulation",
+    "am": "የፌደራል ፖሊስ አባላት መተዳደሪያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 268/2012 · ደንብ ቁጥር 268/2005",
+  "date": "2012-11-19",
+  "date_ethiopian": "ህዳር 10፥ 2005",
+  "ethiopian_year": 2005,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-police-officers-administration-council-of-ministers-regulation-council-of-ministers-regulation-no-268-2012/",
+    "canonical": "https://justice.gov.et/am/law/federal-police-officers-administration-council-of-ministers-regulation-council-of-ministers-regulation-no-268-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-268-2005.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Public Safety & Security",
+      "Public Service & Governance",
+      "Security"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4556,
+      4443,
+      4215,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-268-2005.pdf",
+    "source": "catalog",
+    "file": "law/2012/9058-federal-police-officers-administration-council-of-ministers/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 43277001,
+    "sha256": "8994e7a097e5d337f7e66b8eeb5dff35735243298d22a9631fc221b0693db4f1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9058,
+    "path": "/law/federal-police-officers-administration-council-of-ministers-regulation-council-of-ministers-regulation-no-268-2012/",
+    "featured_media": 9072,
+    "modified": "2025-04-16T04:29:12"
+  },
+  "paths": {
+    "dir": "law/2012/9058-federal-police-officers-administration-council-of-ministers",
+    "pdf": "law/2012/9058-federal-police-officers-administration-council-of-ministers/source.pdf",
+    "metadata": "law/2012/9058-federal-police-officers-administration-council-of-ministers/metadata.json",
+    "text": "law/2012/9058-federal-police-officers-administration-council-of-ministers/text.txt",
+    "content": "law/2012/9058-federal-police-officers-administration-council-of-ministers/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:37.915Z",
+  "content": {
+    "file": "law/2012/9058-federal-police-officers-administration-council-of-ministers/content.txt",
+    "chars": 312
+  }
+}

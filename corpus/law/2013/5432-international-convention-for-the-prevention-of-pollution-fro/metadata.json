@@ -1,0 +1,63 @@
+{
+  "id": 5432,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Convention for the Prevention of Pollution from Ships (MARPOL 73/78) Ratification Proclamation",
+    "am": "የባህር አካባቢ ብክለትን ለመቆጣጠር የወጣው ዓለም አቀፍ ኮንቬንሽን (ማርፖል 73/78) ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 791/2013 · አዋጅ ቁጥር 791/2005",
+  "date": "2013-06-17",
+  "date_ethiopian": "ሰኔ 10፥ 2005",
+  "ethiopian_year": 2005,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-convention-for-the-prevention-of-pollution-from-ships-marpol-73-78-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-convention-for-the-prevention-of-pollution-from-ships-marpol-73-78-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-791-2005.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-791-2005.pdf",
+    "source": "catalog",
+    "file": "law/2013/5432-international-convention-for-the-prevention-of-pollution-fro/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1547422,
+    "sha256": "460141de496164a70becbea007d96b1e6201745543d56d182e5c3d2b4ed9167f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5432,
+    "path": "/law/international-convention-for-the-prevention-of-pollution-from-ships-marpol-73-78-ratification-proclamation/",
+    "featured_media": 5434,
+    "modified": "2025-04-30T23:57:23"
+  },
+  "paths": {
+    "dir": "law/2013/5432-international-convention-for-the-prevention-of-pollution-fro",
+    "pdf": "law/2013/5432-international-convention-for-the-prevention-of-pollution-fro/source.pdf",
+    "metadata": "law/2013/5432-international-convention-for-the-prevention-of-pollution-fro/metadata.json",
+    "text": "law/2013/5432-international-convention-for-the-prevention-of-pollution-fro/text.txt",
+    "content": "law/2013/5432-international-convention-for-the-prevention-of-pollution-fro/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:53.272Z",
+  "content": {
+    "file": "law/2013/5432-international-convention-for-the-prevention-of-pollution-fro/content.txt",
+    "chars": 598
+  }
+}

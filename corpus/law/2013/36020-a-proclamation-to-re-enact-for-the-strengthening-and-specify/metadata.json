@@ -1,0 +1,63 @@
+{
+  "id": 36020,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Re-Enact for the Strengthening and Specifying the Powers and Duties of the Council of Constitutional Inquiry of the Federal Democratic Republic of Ethiopia",
+    "am": "የኢትዮጵያ ፌደራላዊ ዲሞክራሲያዊ ሪፐብሊክ የሕገመንግስት ጉዳዮች አጣሪ ጉባዔን ለማጠናከርና ሥልጣንና ተግባሩን ለመዘርዘር በድጋሚ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 798/2013 · አዋጅ ቁጥር  798/2005",
+  "date": "2013-08-30",
+  "date_ethiopian": "ነሐሴ 24÷ 2005",
+  "ethiopian_year": 2005,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-re-enact-for-the-strengthening-and-specifying-the-powers-and-duties-of-the-council-of-constitutional-inquiry-of-the-federal-democratic-republic-of-ethiopia/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-re-enact-for-the-strengthening-and-specifying-the-powers-and-duties-of-the-council-of-constitutional-inquiry-of-the-federal-democratic-republic-of-ethiopia/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/798.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4443,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/798.pdf",
+    "source": "catalog",
+    "file": "law/2013/36020-a-proclamation-to-re-enact-for-the-strengthening-and-specify/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4219764,
+    "sha256": "5086393decc83e324e64cccca205d6da8b3bd5715f2723e028bb9cfcf342a688"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36020,
+    "path": "/law/a-proclamation-to-re-enact-for-the-strengthening-and-specifying-the-powers-and-duties-of-the-council-of-constitutional-inquiry-of-the-federal-democratic-republic-of-ethiopia/",
+    "featured_media": 36022,
+    "modified": "2026-11-17T14:18:24"
+  },
+  "paths": {
+    "dir": "law/2013/36020-a-proclamation-to-re-enact-for-the-strengthening-and-specify",
+    "pdf": "law/2013/36020-a-proclamation-to-re-enact-for-the-strengthening-and-specify/source.pdf",
+    "metadata": "law/2013/36020-a-proclamation-to-re-enact-for-the-strengthening-and-specify/metadata.json",
+    "text": "law/2013/36020-a-proclamation-to-re-enact-for-the-strengthening-and-specify/text.txt",
+    "content": "law/2013/36020-a-proclamation-to-re-enact-for-the-strengthening-and-specify/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:08:06.920Z",
+  "content": {
+    "file": "law/2013/36020-a-proclamation-to-re-enact-for-the-strengthening-and-specify/content.txt",
+    "chars": 1106
+  }
+}
