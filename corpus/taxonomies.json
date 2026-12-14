@@ -1,0 +1,1385 @@
+{
+  "law-type": {
+    "17": {
+      "id": 17,
+      "name": "Proclamations",
+      "slug": "proclamation",
+      "parent": 0
+    },
+    "4522": {
+      "id": 4522,
+      "name": "Regulations",
+      "slug": "regulation",
+      "parent": 0
+    }
+  },
+  "sector": {
+    "4188": {
+      "id": 4188,
+      "name": "Cooperatives",
+      "slug": "cooperatives",
+      "parent": 48615
+    },
+    "4202": {
+      "id": 4202,
+      "name": "Environment",
+      "slug": "environment",
+      "parent": 48617
+    },
+    "4205": {
+      "id": 4205,
+      "name": "Education",
+      "slug": "education",
+      "parent": 48620
+    },
+    "4215": {
+      "id": 4215,
+      "name": "Security",
+      "slug": "security",
+      "parent": 48621
+    },
+    "4217": {
+      "id": 4217,
+      "name": "Agriculture",
+      "slug": "agriculture",
+      "parent": 48617
+    },
+    "4218": {
+      "id": 4218,
+      "name": "Energy",
+      "slug": "energy",
+      "parent": 48617
+    },
+    "4219": {
+      "id": 4219,
+      "name": "Health",
+      "slug": "health",
+      "parent": 48619
+    },
+    "4239": {
+      "id": 4239,
+      "name": "Revenue",
+      "slug": "revenue",
+      "parent": 48616
+    },
+    "4242": {
+      "id": 4242,
+      "name": "Development",
+      "slug": "development",
+      "parent": 48618
+    },
+    "4259": {
+      "id": 4259,
+      "name": "Finance",
+      "slug": "finance",
+      "parent": 48616
+    },
+    "4290": {
+      "id": 4290,
+      "name": "Refugees",
+      "slug": "refugees",
+      "parent": 48621
+    },
+    "4292": {
+      "id": 4292,
+      "name": "Insurance",
+      "slug": "insurance",
+      "parent": 48616
+    },
+    "4303": {
+      "id": 4303,
+      "name": "Customs",
+      "slug": "customs",
+      "parent": 48615
+    },
+    "4315": {
+      "id": 4315,
+      "name": "Transportation",
+      "slug": "transportation",
+      "parent": 48618
+    },
+    "4318": {
+      "id": 4318,
+      "name": "Export",
+      "slug": "export",
+      "parent": 48615
+    },
+    "4341": {
+      "id": 4341,
+      "name": "Corporation",
+      "slug": "corporation",
+      "parent": 48615
+    },
+    "4357": {
+      "id": 4357,
+      "name": "Labor and Social Affairs",
+      "slug": "labor-and-social-affairs",
+      "parent": 4455
+    },
+    "4379": {
+      "id": 4379,
+      "name": "Religion",
+      "slug": "religion",
+      "parent": 48619
+    },
+    "4422": {
+      "id": 4422,
+      "name": "Tourism",
+      "slug": "tourism",
+      "parent": 48615
+    },
+    "4430": {
+      "id": 4430,
+      "name": "Construction",
+      "slug": "construction",
+      "parent": 48618
+    },
+    "4438": {
+      "id": 4438,
+      "name": "Public Health",
+      "slug": "public-health",
+      "parent": 48619
+    },
+    "4439": {
+      "id": 4439,
+      "name": "Constitutional & Administrative",
+      "slug": "constitutional-administrative",
+      "parent": 48613
+    },
+    "4440": {
+      "id": 4440,
+      "name": "Ethiopian Constitution",
+      "slug": "ethiopian-constitution",
+      "parent": 4439
+    },
+    "4441": {
+      "id": 4441,
+      "name": "Federalism & Regional States",
+      "slug": "federalism-regional-states",
+      "parent": 4439
+    },
+    "4442": {
+      "id": 4442,
+      "name": "Administrative Governance",
+      "slug": "administrative-governance",
+      "parent": 4439
+    },
+    "4443": {
+      "id": 4443,
+      "name": "Public Service & Governance",
+      "slug": "public-service-governance",
+      "parent": 4439
+    },
+    "4444": {
+      "id": 4444,
+      "name": "Human Rights & Fundamental Freedoms",
+      "slug": "human-rights-fundamental-freedoms",
+      "parent": 4439
+    },
+    "4445": {
+      "id": 4445,
+      "name": "Electoral System",
+      "slug": "electoral-system",
+      "parent": 4439
+    },
+    "4446": {
+      "id": 4446,
+      "name": "Civil & Obligations",
+      "slug": "civil-obligations",
+      "parent": 48614
+    },
+    "4447": {
+      "id": 4447,
+      "name": "Civil Code",
+      "slug": "civil-code",
+      "parent": 4446
+    },
+    "4448": {
+      "id": 4448,
+      "name": "Contracts & Obligations",
+      "slug": "contracts-obligations",
+      "parent": 4446
+    },
+    "4449": {
+      "id": 4449,
+      "name": "Property & Ownership",
+      "slug": "property-ownership",
+      "parent": 4446
+    },
+    "4450": {
+      "id": 4450,
+      "name": "Family Matters (Marriage, Divorce, Inheritance, Adoption)",
+      "slug": "family-matters-marriage-divorce-inheritance",
+      "parent": 4446
+    },
+    "4451": {
+      "id": 4451,
+      "name": "Consumer Protection",
+      "slug": "consumer-protection",
+      "parent": 4446
+    },
+    "4452": {
+      "id": 4452,
+      "name": "Insurance Regulations",
+      "slug": "insurance-regulations",
+      "parent": 4446
+    },
+    "4453": {
+      "id": 4453,
+      "name": "Commercial & Business",
+      "slug": "commercial-business",
+      "parent": 48615
+    },
+    "4454": {
+      "id": 4454,
+      "name": "Criminal & Procedure",
+      "slug": "criminal-procedure",
+      "parent": 48614
+    },
+    "4455": {
+      "id": 4455,
+      "name": "Labor & Employment",
+      "slug": "labor-employment",
+      "parent": 0
+    },
+    "4456": {
+      "id": 4456,
+      "name": "Land & Environment",
+      "slug": "land-environment",
+      "parent": 48617
+    },
+    "4458": {
+      "id": 4458,
+      "name": "Dispute Resolution & Judiciary",
+      "slug": "dispute-resolution-judiciary",
+      "parent": 48614
+    },
+    "4459": {
+      "id": 4459,
+      "name": "International & Regional",
+      "slug": "international-regional",
+      "parent": 48621
+    },
+    "4460": {
+      "id": 4460,
+      "name": "Treaties & Conventions",
+      "slug": "treaties-conventions",
+      "parent": 4459
+    },
+    "4461": {
+      "id": 4461,
+      "name": "International Trade Regulations",
+      "slug": "international-trade-regulations",
+      "parent": 4459
+    },
+    "4462": {
+      "id": 4462,
+      "name": "Refugee & Immigration Policies",
+      "slug": "refugee-immigration-policies",
+      "parent": 4459
+    },
+    "4463": {
+      "id": 4463,
+      "name": "Humanitarian & War Crimes",
+      "slug": "humanitarian-war-crimes",
+      "parent": 4459
+    },
+    "4465": {
+      "id": 4465,
+      "name": "Courts & Judicial System",
+      "slug": "courts-judicial-system",
+      "parent": 4458
+    },
+    "4466": {
+      "id": 4466,
+      "name": "Arbitration & Mediation",
+      "slug": "arbitration-mediation",
+      "parent": 4458
+    },
+    "4467": {
+      "id": 4467,
+      "name": "Traditional & Customary Practices",
+      "slug": "traditional-customary-practices",
+      "parent": 4458
+    },
+    "4468": {
+      "id": 4468,
+      "name": "Enforcement of Judgments",
+      "slug": "enforcement-of-judgments",
+      "parent": 4458
+    },
+    "4469": {
+      "id": 4469,
+      "name": "Telecommunications & Media",
+      "slug": "telecommunications-media",
+      "parent": 48618
+    },
+    "4470": {
+      "id": 4470,
+      "name": "Health & Pharmaceuticals",
+      "slug": "health-pharmaceuticals",
+      "parent": 48619
+    },
+    "4471": {
+      "id": 4471,
+      "name": "Education & Academic Regulations",
+      "slug": "education-academic-regulations",
+      "parent": 48620
+    },
+    "4472": {
+      "id": 4472,
+      "name": "Transport & Aviation",
+      "slug": "transport-aviation",
+      "parent": 48618
+    },
+    "4473": {
+      "id": 4473,
+      "name": "Energy & Mining",
+      "slug": "energy-mining",
+      "parent": 48617
+    },
+    "4474": {
+      "id": 4474,
+      "name": "Land Tenure & Ownership",
+      "slug": "land-tenure-ownership",
+      "parent": 4456
+    },
+    "4475": {
+      "id": 4475,
+      "name": "Rural & Urban Land Regulations",
+      "slug": "rural-urban-land-regulations",
+      "parent": 4456
+    },
+    "4476": {
+      "id": 4476,
+      "name": "Environmental Protection & Sustainability",
+      "slug": "environmental-protection-sustainability",
+      "parent": 4456
+    },
+    "4477": {
+      "id": 4477,
+      "name": "Forestry & Wildlife Conservation",
+      "slug": "forestry-wildlife-conservation",
+      "parent": 4456
+    },
+    "4478": {
+      "id": 4478,
+      "name": "Water & Natural Resources Management",
+      "slug": "water-natural-resources-management",
+      "parent": 4456
+    },
+    "4479": {
+      "id": 4479,
+      "name": "Labor Proclamation",
+      "slug": "labor-proclamation",
+      "parent": 4455
+    },
+    "4480": {
+      "id": 4480,
+      "name": "Employment Contracts & Rights",
+      "slug": "employment-contracts-rights",
+      "parent": 4455
+    },
+    "4481": {
+      "id": 4481,
+      "name": "Workplace Safety & Occupational Health",
+      "slug": "workplace-safety-occupational-health",
+      "parent": 4455
+    },
+    "4482": {
+      "id": 4482,
+      "name": "Trade Unions & Collective Bargaining",
+      "slug": "trade-unions-collective-bargaining",
+      "parent": 4455
+    },
+    "4483": {
+      "id": 4483,
+      "name": "Social Security & Pensions",
+      "slug": "social-security-pensions",
+      "parent": 4455
+    },
+    "4484": {
+      "id": 4484,
+      "name": "Criminal Code",
+      "slug": "criminal-code",
+      "parent": 4454
+    },
+    "4485": {
+      "id": 4485,
+      "name": "Criminal Procedure",
+      "slug": "criminal-procedure-criminal-procedure",
+      "parent": 4454
+    },
+    "4486": {
+      "id": 4486,
+      "name": "Anti-Corruption & Bribery",
+      "slug": "anti-corruption-bribery",
+      "parent": 4454
+    },
+    "4487": {
+      "id": 4487,
+      "name": "Cybercrime & Digital Regulations",
+      "slug": "cybercrime-digital-regulations",
+      "parent": 4454
+    },
+    "4488": {
+      "id": 4488,
+      "name": "Human Trafficking & Organized Crime",
+      "slug": "human-trafficking-organized-crime",
+      "parent": 4454
+    },
+    "4489": {
+      "id": 4489,
+      "name": "Intellectual Property (Patents, Trademarks, Copyrights)",
+      "slug": "intellectual-property-patents-trademarks-copyrights",
+      "parent": 4453
+    },
+    "4490": {
+      "id": 4490,
+      "name": "Taxation & Revenue",
+      "slug": "taxation-revenue",
+      "parent": 4453
+    },
+    "4491": {
+      "id": 4491,
+      "name": "Investment & Trade Regulations",
+      "slug": "investment-trade-regulations",
+      "parent": 4453
+    },
+    "4492": {
+      "id": 4492,
+      "name": "Banking & Finance",
+      "slug": "banking-finance",
+      "parent": 4453
+    },
+    "4493": {
+      "id": 4493,
+      "name": "Corporate & Business Registration",
+      "slug": "corporate-business-registration",
+      "parent": 4453
+    },
+    "4494": {
+      "id": 4494,
+      "name": "Commercial Code",
+      "slug": "commercial-code",
+      "parent": 4453
+    },
+    "4500": {
+      "id": 4500,
+      "name": "Environment & Natural Resources",
+      "slug": "environment-natural-resources",
+      "parent": 4202
+    },
+    "4502": {
+      "id": 4502,
+      "name": "Energy & Renewable Resources",
+      "slug": "energy-renewable-resources",
+      "parent": 4218
+    },
+    "4504": {
+      "id": 4504,
+      "name": "Religious & Civil Society Affairs",
+      "slug": "religious-civil-society-affairs",
+      "parent": 4379
+    },
+    "4505": {
+      "id": 4505,
+      "name": "National Identity & International Affairs",
+      "slug": "national-identity-international-affairs",
+      "parent": 4459
+    },
+    "4506": {
+      "id": 4506,
+      "name": "Investment & Trade",
+      "slug": "investment-trade",
+      "parent": 4453
+    },
+    "4507": {
+      "id": 4507,
+      "name": "Mining & Natural Resources",
+      "slug": "mining-natural-resources",
+      "parent": 4218
+    },
+    "4508": {
+      "id": 4508,
+      "name": "Agriculture & Rural Development",
+      "slug": "agriculture-rural-development",
+      "parent": 4217
+    },
+    "4510": {
+      "id": 4510,
+      "name": "Finance & Budgeting",
+      "slug": "finance-budgeting",
+      "parent": 4259
+    },
+    "4511": {
+      "id": 4511,
+      "name": "Environment & Rural Development",
+      "slug": "environment-rural-development",
+      "parent": 4202
+    },
+    "4512": {
+      "id": 4512,
+      "name": "Public Health & Crisis Management",
+      "slug": "public-health-crisis-management",
+      "parent": 4438
+    },
+    "4515": {
+      "id": 4515,
+      "name": "Health & Humanitarian Affairs",
+      "slug": "health-humanitarian-affairs",
+      "parent": 4219
+    },
+    "4516": {
+      "id": 4516,
+      "name": "Finance & Investment",
+      "slug": "finance-investment",
+      "parent": 4259
+    },
+    "4517": {
+      "id": 4517,
+      "name": "Energy & Utilities",
+      "slug": "energy-utilities",
+      "parent": 4218
+    },
+    "4518": {
+      "id": 4518,
+      "name": "Science & Technology",
+      "slug": "science-technology",
+      "parent": 48618
+    },
+    "4520": {
+      "id": 4520,
+      "name": "International Relations & Trade",
+      "slug": "international-relations-trade",
+      "parent": 48621
+    },
+    "4551": {
+      "id": 4551,
+      "name": "Construction & Urban Planning",
+      "slug": "construction-urban-planning",
+      "parent": 48618
+    },
+    "4552": {
+      "id": 4552,
+      "name": "Human Resources Management",
+      "slug": "human-resources-management",
+      "parent": 4455
+    },
+    "4553": {
+      "id": 4553,
+      "name": "Transport and Logistics",
+      "slug": "transport-and-logistics",
+      "parent": 48618
+    },
+    "4554": {
+      "id": 4554,
+      "name": "Tourism and Hospitality",
+      "slug": "tourism-and-hospitality",
+      "parent": 48615
+    },
+    "4555": {
+      "id": 4555,
+      "name": "Public Procurement & Asset Disposal",
+      "slug": "public-procurement-asset-disposal",
+      "parent": 4439
+    },
+    "4556": {
+      "id": 4556,
+      "name": "Public Safety & Security",
+      "slug": "public-safety-security",
+      "parent": 48621
+    },
+    "4557": {
+      "id": 4557,
+      "name": "Agriculture & Land Use",
+      "slug": "agriculture-land-use",
+      "parent": 48617
+    },
+    "4560": {
+      "id": 4560,
+      "name": "Construction & Urban Development",
+      "slug": "construction-urban-development",
+      "parent": 48618
+    },
+    "4561": {
+      "id": 4561,
+      "name": "Trade & Commercial Regulations",
+      "slug": "trade-commercial-regulations",
+      "parent": 4453
+    },
+    "4562": {
+      "id": 4562,
+      "name": "Sports & Recreation",
+      "slug": "sports-recreation",
+      "parent": 48620
+    },
+    "4563": {
+      "id": 4563,
+      "name": "International Finance",
+      "slug": "international-finance",
+      "parent": 4459
+    },
+    "4564": {
+      "id": 4564,
+      "name": "International Organizations",
+      "slug": "international-organizations",
+      "parent": 4459
+    },
+    "4565": {
+      "id": 4565,
+      "name": "Cultural Affairs",
+      "slug": "cultural-affairs",
+      "parent": 4439
+    },
+    "4566": {
+      "id": 4566,
+      "name": "Public Service Employment",
+      "slug": "public-service-employment",
+      "parent": 4455
+    },
+    "4567": {
+      "id": 4567,
+      "name": "Financial Technology (FinTech)",
+      "slug": "financial-technology-fintech",
+      "parent": 4453
+    },
+    "4569": {
+      "id": 4569,
+      "name": "National Security",
+      "slug": "national-security",
+      "parent": 4439
+    },
+    "4570": {
+      "id": 4570,
+      "name": "Land Use & Planning",
+      "slug": "land-use-planning",
+      "parent": 48617
+    },
+    "4571": {
+      "id": 4571,
+      "name": "Loans & Financing Agreements",
+      "slug": "loans-financing-agreements",
+      "parent": 4459
+    },
+    "4572": {
+      "id": 4572,
+      "name": "Health & Safety",
+      "slug": "health-safety",
+      "parent": 48619
+    },
+    "4573": {
+      "id": 4573,
+      "name": "Animal Welfare",
+      "slug": "animal-welfare",
+      "parent": 48617
+    },
+    "4574": {
+      "id": 4574,
+      "name": "Culture, Sports & Recreation",
+      "slug": "culture-sports-recreation",
+      "parent": 48620
+    },
+    "4575": {
+      "id": 4575,
+      "name": "International Law Enforcement Cooperation",
+      "slug": "international-law-enforcement-cooperation",
+      "parent": 4454
+    },
+    "4576": {
+      "id": 4576,
+      "name": "Social & Welfare",
+      "slug": "social-welfare",
+      "parent": 48619
+    },
+    "4577": {
+      "id": 4577,
+      "name": "Gender Equality",
+      "slug": "gender-equality",
+      "parent": 4576
+    },
+    "4578": {
+      "id": 4578,
+      "name": "Child Protection",
+      "slug": "child-protection",
+      "parent": 4576
+    },
+    "4579": {
+      "id": 4579,
+      "name": "Financial Services",
+      "slug": "financial-services",
+      "parent": 4453
+    },
+    "4580": {
+      "id": 4580,
+      "name": "Environmental Law & Regulations",
+      "slug": "environmental-law-regulations",
+      "parent": 4459
+    },
+    "4581": {
+      "id": 4581,
+      "name": "Financial Markets",
+      "slug": "financial-markets",
+      "parent": 4453
+    },
+    "4582": {
+      "id": 4582,
+      "name": "Public Finance",
+      "slug": "public-finance",
+      "parent": 4439
+    },
+    "4583": {
+      "id": 4583,
+      "name": "Urban Development",
+      "slug": "urban-development",
+      "parent": 4576
+    },
+    "4584": {
+      "id": 4584,
+      "name": "Social Development Programs",
+      "slug": "social-development-programs",
+      "parent": 4576
+    },
+    "4585": {
+      "id": 4585,
+      "name": "Humanitarian Aid",
+      "slug": "humanitarian-aid",
+      "parent": 4576
+    },
+    "4586": {
+      "id": 4586,
+      "name": "Entrepreneurship & Small Business Development",
+      "slug": "entrepreneurship-small-business-development",
+      "parent": 4453
+    },
+    "4587": {
+      "id": 4587,
+      "name": "International Law",
+      "slug": "international-law",
+      "parent": 4459
+    },
+    "4588": {
+      "id": 4588,
+      "name": "Commercial Law",
+      "slug": "commercial-law",
+      "parent": 4454
+    },
+    "4589": {
+      "id": 4589,
+      "name": "Civil Procedure",
+      "slug": "civil-procedure",
+      "parent": 4454
+    },
+    "4590": {
+      "id": 4590,
+      "name": "Education & Training",
+      "slug": "education-training",
+      "parent": 48620
+    },
+    "4591": {
+      "id": 4591,
+      "name": "Freedom of Speech & Expression",
+      "slug": "freedom-of-speech-expression",
+      "parent": 4446
+    },
+    "4593": {
+      "id": 4593,
+      "name": "Elections & Voting",
+      "slug": "elections-voting-constitutional-administrative",
+      "parent": 4439
+    },
+    "4594": {
+      "id": 4594,
+      "name": "Political Parties & Organizations",
+      "slug": "political-parties-organizations",
+      "parent": 4439
+    },
+    "4595": {
+      "id": 4595,
+      "name": "Legislative Affairs",
+      "slug": "legislative-affairs",
+      "parent": 4439
+    },
+    "4596": {
+      "id": 4596,
+      "name": "Investment Law & Policy",
+      "slug": "investment-law-policy",
+      "parent": 4453
+    },
+    "4597": {
+      "id": 4597,
+      "name": "Economic Policy",
+      "slug": "economic-policy",
+      "parent": 4439
+    },
+    "4598": {
+      "id": 4598,
+      "name": "Customs & Import Regulations",
+      "slug": "customs-import-regulations",
+      "parent": 4453
+    },
+    "4599": {
+      "id": 4599,
+      "name": "Information and Communications Technology (ICT) Regulations",
+      "slug": "information-and-communications-technology-ict-regulations",
+      "parent": 48618
+    },
+    "4600": {
+      "id": 4600,
+      "name": "Biodiversity & Conservation",
+      "slug": "biodiversity-conservation",
+      "parent": 48617
+    },
+    "4601": {
+      "id": 4601,
+      "name": "Arms Control & Disarmament",
+      "slug": "arms-control-disarmament",
+      "parent": 48621
+    },
+    "4602": {
+      "id": 4602,
+      "name": "Export & Import Regulations",
+      "slug": "export-import-regulations",
+      "parent": 48615
+    },
+    "4603": {
+      "id": 4603,
+      "name": "Import Regulations",
+      "slug": "import-regulations",
+      "parent": 4602
+    },
+    "4604": {
+      "id": 4604,
+      "name": "Export Regulations",
+      "slug": "export-regulations",
+      "parent": 4602
+    },
+    "4605": {
+      "id": 4605,
+      "name": "Customs & Tariffs",
+      "slug": "customs-tariffs",
+      "parent": 4602
+    },
+    "4606": {
+      "id": 4606,
+      "name": "Trade Agreements",
+      "slug": "trade-agreements",
+      "parent": 4602
+    },
+    "4607": {
+      "id": 4607,
+      "name": "Foreign Exchange Regulations",
+      "slug": "foreign-exchange-regulations",
+      "parent": 4602
+    },
+    "4608": {
+      "id": 4608,
+      "name": "Law Enforcement & Policing",
+      "slug": "law-enforcement-policing",
+      "parent": 4454
+    },
+    "4760": {
+      "id": 4760,
+      "name": "Research and Development",
+      "slug": "research-and-development",
+      "parent": 4518
+    },
+    "4761": {
+      "id": 4761,
+      "name": "Innovation and Technology Transfer",
+      "slug": "innovation-and-technology-transfer",
+      "parent": 4518
+    },
+    "4762": {
+      "id": 4762,
+      "name": "Information and Communication Technology (ICT)",
+      "slug": "information-and-communication-technology-ict",
+      "parent": 4518
+    },
+    "4763": {
+      "id": 4763,
+      "name": "Biotechnology and Nanotechnology",
+      "slug": "biotechnology-and-nanotechnology",
+      "parent": 4518
+    },
+    "4764": {
+      "id": 4764,
+      "name": "Space Science and Aerospace",
+      "slug": "space-science-and-aerospace",
+      "parent": 4518
+    },
+    "4765": {
+      "id": 4765,
+      "name": "Artificial Intelligence and Robotics",
+      "slug": "artificial-intelligence-and-robotics",
+      "parent": 4518
+    },
+    "4766": {
+      "id": 4766,
+      "name": "Renewable and Environmental Technologies",
+      "slug": "renewable-and-environmental-technologies",
+      "parent": 4518
+    },
+    "4767": {
+      "id": 4767,
+      "name": "Scientific and Technical Standards",
+      "slug": "scientific-and-technical-standards",
+      "parent": 4518
+    },
+    "4768": {
+      "id": 4768,
+      "name": "Citizenship & Immigration",
+      "slug": "citizenship-immigration",
+      "parent": 4439
+    },
+    "4769": {
+      "id": 4769,
+      "name": "Community Development",
+      "slug": "community-development",
+      "parent": 4576
+    },
+    "4770": {
+      "id": 4770,
+      "name": "Corporate Governance",
+      "slug": "corporate-governance",
+      "parent": 4453
+    },
+    "4771": {
+      "id": 4771,
+      "name": "Infrastructure & Construction",
+      "slug": "infrastructure-construction",
+      "parent": 48618
+    },
+    "4772": {
+      "id": 4772,
+      "name": "Water Resources & Sanitation",
+      "slug": "water-resources-sanitation",
+      "parent": 48617
+    },
+    "4773": {
+      "id": 4773,
+      "name": "Industry & Manufacturing",
+      "slug": "industry-manufacturing",
+      "parent": 48615
+    },
+    "4774": {
+      "id": 4774,
+      "name": "Food & Nutrition",
+      "slug": "food-nutrition",
+      "parent": 4576
+    },
+    "4775": {
+      "id": 4775,
+      "name": "University Registration & Administration",
+      "slug": "university-registration-administration",
+      "parent": 4590
+    },
+    "4780": {
+      "id": 4780,
+      "name": "Corrections & Prisons",
+      "slug": "corrections-prisons",
+      "parent": 4454
+    },
+    "4781": {
+      "id": 4781,
+      "name": "Correctional Facility Administration & Regulations",
+      "slug": "correctional-facility-administration-regulations",
+      "parent": 4780
+    },
+    "4782": {
+      "id": 4782,
+      "name": "Logistics & Supply Chain",
+      "slug": "logistics-supply-chain",
+      "parent": 4453
+    },
+    "4783": {
+      "id": 4783,
+      "name": "Cybersecurity",
+      "slug": "cybersecurity",
+      "parent": 48618
+    },
+    "4784": {
+      "id": 4784,
+      "name": "Legal & Judicial",
+      "slug": "legal-judicial",
+      "parent": 48614
+    },
+    "4785": {
+      "id": 4785,
+      "name": "Judicial Administration",
+      "slug": "judicial-administration",
+      "parent": 4784
+    },
+    "4787": {
+      "id": 4787,
+      "name": "Legal Research & Education",
+      "slug": "legal-research-education-legal-judicial",
+      "parent": 4784
+    },
+    "4788": {
+      "id": 4788,
+      "name": "Disaster Management & Humanitarian Aid",
+      "slug": "disaster-management-humanitarian-aid",
+      "parent": 4576
+    },
+    "4883": {
+      "id": 4883,
+      "name": "Financial Management",
+      "slug": "financial-management",
+      "parent": 4439
+    },
+    "4884": {
+      "id": 4884,
+      "name": "Investment & Finance",
+      "slug": "investment-finance",
+      "parent": 4453
+    },
+    "4885": {
+      "id": 4885,
+      "name": "Health & Veterinary Services",
+      "slug": "health-veterinary-services",
+      "parent": 48619
+    },
+    "4886": {
+      "id": 4886,
+      "name": "Technology & Innovation",
+      "slug": "technology-innovation",
+      "parent": 4453
+    },
+    "4887": {
+      "id": 4887,
+      "name": "Culture & Arts",
+      "slug": "culture-arts",
+      "parent": 48620
+    },
+    "4888": {
+      "id": 4888,
+      "name": "Media & Entertainment",
+      "slug": "media-entertainment",
+      "parent": 4453
+    },
+    "4889": {
+      "id": 4889,
+      "name": "Legal Profession & Ethics",
+      "slug": "legal-profession-ethics",
+      "parent": 4784
+    },
+    "4890": {
+      "id": 4890,
+      "name": "Accounting & Taxation",
+      "slug": "accounting-taxation",
+      "parent": 4453
+    },
+    "4957": {
+      "id": 4957,
+      "name": "Environmental Management",
+      "slug": "environmental-management",
+      "parent": 48617
+    },
+    "5048": {
+      "id": 5048,
+      "name": "Non-Governmental Organizations (NGOs)",
+      "slug": "non-governmental-organizations-ngos",
+      "parent": 4576
+    },
+    "5049": {
+      "id": 5049,
+      "name": "Civil Society",
+      "slug": "civil-society",
+      "parent": 4576
+    },
+    "5398": {
+      "id": 5398,
+      "name": "Quality Control & Standards",
+      "slug": "quality-control-standards",
+      "parent": 4453
+    },
+    "5399": {
+      "id": 5399,
+      "name": "Maritime Transport",
+      "slug": "maritime-transport",
+      "parent": 48618
+    },
+    "5400": {
+      "id": 5400,
+      "name": "Social Services",
+      "slug": "social-services",
+      "parent": 4576
+    },
+    "5401": {
+      "id": 5401,
+      "name": "National Park Management",
+      "slug": "national-park-management",
+      "parent": 4477
+    },
+    "5403": {
+      "id": 5403,
+      "name": "National & World Heritage Management",
+      "slug": "national-world-heritage-management",
+      "parent": 4887
+    },
+    "5479": {
+      "id": 5479,
+      "name": "Transparency & Accountability",
+      "slug": "transparency-accountability",
+      "parent": 4439
+    },
+    "5481": {
+      "id": 5481,
+      "name": "Document Authenticity",
+      "slug": "document-authenticity",
+      "parent": 5398
+    },
+    "16891": {
+      "id": 16891,
+      "name": "Banking Regulations",
+      "slug": "banking-regulations",
+      "parent": 4446
+    },
+    "26026": {
+      "id": 26026,
+      "name": "Loan and Development Programs",
+      "slug": "loan-and-development-programs",
+      "parent": 4883
+    },
+    "26425": {
+      "id": 26425,
+      "name": "Establishment of Organizations and Institutions",
+      "slug": "establishment-of-organizations-and-institutions",
+      "parent": 4453
+    },
+    "27386": {
+      "id": 27386,
+      "name": "Social Inclusion & Equity",
+      "slug": "social-inclusion-equity",
+      "parent": 4576
+    },
+    "32745": {
+      "id": 32745,
+      "name": "Gaming and Lottery Regulations",
+      "slug": "gaming-and-lotteries",
+      "parent": 4576
+    },
+    "33442": {
+      "id": 33442,
+      "name": "Credit and Borrowing",
+      "slug": "credit-and-borrowing",
+      "parent": 4492
+    },
+    "36327": {
+      "id": 36327,
+      "name": "Healthcare Services",
+      "slug": "healthcare-services",
+      "parent": 4576
+    },
+    "37520": {
+      "id": 37520,
+      "name": "Public and Private Transportation",
+      "slug": "public-and-private-transportation",
+      "parent": 4553
+    },
+    "37616": {
+      "id": 37616,
+      "name": "Licensing & Permits",
+      "slug": "licensing-permits",
+      "parent": 4453
+    },
+    "38253": {
+      "id": 38253,
+      "name": "Public Housing and Tenancy",
+      "slug": "public-housing-and-tenancy",
+      "parent": 4576
+    },
+    "48598": {
+      "id": 48598,
+      "name": "Uncategorized Sector",
+      "slug": "uncategorized-sector",
+      "parent": 0
+    },
+    "48606": {
+      "id": 48606,
+      "name": "Taxation & Customs",
+      "slug": "taxation-customs",
+      "parent": 48616
+    },
+    "48609": {
+      "id": 48609,
+      "name": "defense-forces",
+      "slug": "defense-forces",
+      "parent": 4215
+    },
+    "48610": {
+      "id": 48610,
+      "name": "Transitional Justice",
+      "slug": "transitional-justice",
+      "parent": 48613
+    },
+    "48613": {
+      "id": 48613,
+      "name": "Constitution & Governance",
+      "slug": "constitution-governance",
+      "parent": 0
+    },
+    "48614": {
+      "id": 48614,
+      "name": "Justice & Courts",
+      "slug": "justice-courts",
+      "parent": 0
+    },
+    "48615": {
+      "id": 48615,
+      "name": "Business, Trade & Investment",
+      "slug": "business-trade-investment",
+      "parent": 0
+    },
+    "48616": {
+      "id": 48616,
+      "name": "Finance & Tax",
+      "slug": "finance-tax",
+      "parent": 0
+    },
+    "48617": {
+      "id": 48617,
+      "name": "Agriculture, Land & Natural Resources",
+      "slug": "agriculture-land-natural-resources",
+      "parent": 0
+    },
+    "48618": {
+      "id": 48618,
+      "name": "Infrastructure, Transport & Technology",
+      "slug": "infrastructure-transport-technology",
+      "parent": 0
+    },
+    "48619": {
+      "id": 48619,
+      "name": "Health & Social Welfare",
+      "slug": "health-social-welfare",
+      "parent": 0
+    },
+    "48620": {
+      "id": 48620,
+      "name": "Education, Culture & Sport",
+      "slug": "education-culture-sport",
+      "parent": 0
+    },
+    "48621": {
+      "id": 48621,
+      "name": "International Relations & Security",
+      "slug": "international-relations-security",
+      "parent": 0
+    }
+  },
+  "region": {
+    "10": {
+      "id": 10,
+      "name": "Sidama Region",
+      "slug": "sidama-region",
+      "parent": 0
+    },
+    "4413": {
+      "id": 4413,
+      "name": "Federal",
+      "slug": "federal",
+      "parent": 0
+    },
+    "4537": {
+      "id": 4537,
+      "name": "Addis Ababa",
+      "slug": "addis-ababa",
+      "parent": 0
+    },
+    "4549": {
+      "id": 4549,
+      "name": "Dire Dawa",
+      "slug": "dire-dawa",
+      "parent": 0
+    }
+  },
+  "law-consolidation": {
+    "4528": {
+      "id": 4528,
+      "name": "Health and pharmaceutical",
+      "slug": "health-and-pharmaceutical",
+      "parent": 0
+    },
+    "4531": {
+      "id": 4531,
+      "name": "law enforcemet",
+      "slug": "law-enforcemet",
+      "parent": 0
+    },
+    "4532": {
+      "id": 4532,
+      "name": "Law Enforcement & Police Administration",
+      "slug": "law-enforcement-police-administration",
+      "parent": 0
+    },
+    "5672": {
+      "id": 5672,
+      "name": "Ratification",
+      "slug": "ratification",
+      "parent": 0
+    },
+    "5673": {
+      "id": 5673,
+      "name": "Trade Agreement",
+      "slug": "trade-agreement",
+      "parent": 0
+    },
+    "5674": {
+      "id": 5674,
+      "name": "Republic of Tunisia",
+      "slug": "republic-of-tunisia",
+      "parent": 0
+    },
+    "5675": {
+      "id": 5675,
+      "name": "Economic relations",
+      "slug": "economic-relations",
+      "parent": 0
+    },
+    "5676": {
+      "id": 5676,
+      "name": "Mutual benefit",
+      "slug": "mutual-benefit",
+      "parent": 0
+    },
+    "5677": {
+      "id": 5677,
+      "name": "Proclamation",
+      "slug": "proclamation",
+      "parent": 0
+    },
+    "5678": {
+      "id": 5678,
+      "name": "Equality",
+      "slug": "equality",
+      "parent": 0
+    },
+    "5679": {
+      "id": 5679,
+      "name": "House of Peoples’ Representatives",
+      "slug": "house-of-peoples-representatives",
+      "parent": 0
+    },
+    "5680": {
+      "id": 5680,
+      "name": "Article 55(1)",
+      "slug": "article-551",
+      "parent": 0
+    },
+    "5681": {
+      "id": 5681,
+      "name": "Article 55(12)",
+      "slug": "article-5512",
+      "parent": 0
+    },
+    "5682": {
+      "id": 5682,
+      "name": "Constitution",
+      "slug": "constitution",
+      "parent": 0
+    }
+  },
+  "unresolved_ids": []
+}
