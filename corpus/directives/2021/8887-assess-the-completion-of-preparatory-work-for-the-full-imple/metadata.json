@@ -1,0 +1,64 @@
+{
+  "id": 8887,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Assessing the Completion of Preparatory Work for the Full Implementation of the Second Round of Urban Development and Construction Sector Plans, as Well as Growth and Transformation Plans, by Institutions at the Federal, Regional, Addis Ababa, and Dire-Dawa Administration Levels (Directive No. 704/2013)",
+    "am": "በፌዴራል፣ በክልሎች እና አዲስ አበባና ድሬዳዋ ከተማ አስተዳደሮች የሚገኙ የከተማ ልማትና ኮንስትራክሽን ዘርፍ ተቋማት የሁለተና ዙር የዕቅድ ክንውን እንዲሁም የዕድገትና ትራንስፎርሜሽን ዕቅድን በተሟላ መልኩ ለመተግበር የቅድመ ዝግጅት ስራ መጠናቀቁን ለመገምገም የወጣ መመሪያ ቁጥር 704/2013"
+  },
+  "document_number": "704/2013",
+  "date": "2021-02-17",
+  "date_ethiopian": "የካቲት 10፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/assess-the-completion-of-preparatory-work-for-the-full-implementation-of-the-second-round-of-urban-development-and-construction-sector-plans-as-well-as-growth-and-transformation-704-2013/",
+    "canonical": "https://justice.gov.et/am/directives/assess-the-completion-of-preparatory-work-for-the-full-implementation-of-the-second-round-of-urban-development-and-construction-sector-plans-as-well-as-growth-and-transformation-704-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/704-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4560,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/704-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/8887-assess-the-completion-of-preparatory-work-for-the-full-imple/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 94049291,
+    "sha256": "393c336e52543c2462acb2976a6ac9d57372ef2002adda8137cd301180ba0c3f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8887,
+    "path": "/directives/assess-the-completion-of-preparatory-work-for-the-full-implementation-of-the-second-round-of-urban-development-and-construction-sector-plans-as-well-as-growth-and-transformation-704-2013/",
+    "featured_media": 33987,
+    "modified": "2025-05-11T18:27:12"
+  },
+  "paths": {
+    "dir": "directives/2021/8887-assess-the-completion-of-preparatory-work-for-the-full-imple",
+    "pdf": "directives/2021/8887-assess-the-completion-of-preparatory-work-for-the-full-imple/source.pdf",
+    "metadata": "directives/2021/8887-assess-the-completion-of-preparatory-work-for-the-full-imple/metadata.json",
+    "text": "directives/2021/8887-assess-the-completion-of-preparatory-work-for-the-full-imple/text.txt",
+    "content": "directives/2021/8887-assess-the-completion-of-preparatory-work-for-the-full-imple/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:38.491Z",
+  "content": {
+    "file": "directives/2021/8887-assess-the-completion-of-preparatory-work-for-the-full-imple/content.txt",
+    "chars": 1918
+  }
+}

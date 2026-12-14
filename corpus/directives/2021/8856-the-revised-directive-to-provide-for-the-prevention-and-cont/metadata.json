@@ -1,0 +1,66 @@
+{
+  "id": 8856,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Revised Directive to Provide for the Prevention and Control of the COVID-19 Pandemic (Directive No. 803/2013)",
+    "am": "የኮቪድ-19 ወረርሽኝ ለመከላከልና ለመቆጣጣር ተሻሽሎ የወጣ መመሪያ ቁጥር 803/2013"
+  },
+  "document_number": "803/2013",
+  "date": "2021-08-19",
+  "date_ethiopian": "ነሐሴ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-revised-directive-to-provide-for-the-prevention-and-control-of-the-covid-19-pandemic-directive-no-803-2013/",
+    "canonical": "https://justice.gov.et/am/directives/the-revised-directive-to-provide-for-the-prevention-and-control-of-the-covid-19-pandemic-directive-no-803-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/The-Revised-Directive-to-Provide-for-the-Prevention-and-Control-of-the-COVID-19-Pandemic-Directive-No.-803-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Health & Crisis Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4512,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/The-Revised-Directive-to-Provide-for-the-Prevention-and-Control-of-the-COVID-19-Pandemic-Directive-No.-803-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/8856-the-revised-directive-to-provide-for-the-prevention-and-cont/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 920717,
+    "sha256": "e444b2c08cce3aaa326441ae9dbe7fa9e06e2f4219b5793a56ecb5007aa26788"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8856,
+    "path": "/directives/the-revised-directive-to-provide-for-the-prevention-and-control-of-the-covid-19-pandemic-directive-no-803-2013/",
+    "featured_media": 33942,
+    "modified": "2025-05-11T14:52:31"
+  },
+  "paths": {
+    "dir": "directives/2021/8856-the-revised-directive-to-provide-for-the-prevention-and-cont",
+    "pdf": "directives/2021/8856-the-revised-directive-to-provide-for-the-prevention-and-cont/source.pdf",
+    "metadata": "directives/2021/8856-the-revised-directive-to-provide-for-the-prevention-and-cont/metadata.json",
+    "text": "directives/2021/8856-the-revised-directive-to-provide-for-the-prevention-and-cont/text.txt",
+    "content": "directives/2021/8856-the-revised-directive-to-provide-for-the-prevention-and-cont/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:30.678Z",
+  "content": {
+    "file": "directives/2021/8856-the-revised-directive-to-provide-for-the-prevention-and-cont/content.txt",
+    "chars": 964
+  }
+}

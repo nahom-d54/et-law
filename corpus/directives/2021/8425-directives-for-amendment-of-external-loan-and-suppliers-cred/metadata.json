@@ -1,0 +1,64 @@
+{
+  "id": 8425,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directives for Amendment of External Loan and Supplier’s Credit (Directive No. 801/2021)",
+    "am": "የክሬዲት አቅራቢ እና የውጭ ብድር መመሪያዎች ቁጥር FXD/47/2017 ለማሻሻል የወጣ መመሪያ ቁጥር 801/2021"
+  },
+  "document_number": "801/2021",
+  "date": "2021-06-15",
+  "date_ethiopian": "ሰኔ 8፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directives-for-amendment-of-external-loan-and-suppliers-credit-directive-fxd-47-2017-directive-no-801-2021/",
+    "canonical": "https://justice.gov.et/am/directives/directives-for-amendment-of-external-loan-and-suppliers-credit-directive-fxd-47-2017-directive-no-801-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/06/Directives-for-Amendment-of-External-Loan-and-Suppliers-Credit-Directive-No.-801-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/06/Directives-for-Amendment-of-External-Loan-and-Suppliers-Credit-Directive-No.-801-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/8425-directives-for-amendment-of-external-loan-and-suppliers-cred/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 479019,
+    "sha256": "9ae6ba68b04879243a913d593d5cfb297ea5f6c7e803a2fb6bde75af83282db7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8425,
+    "path": "/directives/directives-for-amendment-of-external-loan-and-suppliers-credit-directive-fxd-47-2017-directive-no-801-2021/",
+    "featured_media": 13802,
+    "modified": "2025-04-04T04:50:59"
+  },
+  "paths": {
+    "dir": "directives/2021/8425-directives-for-amendment-of-external-loan-and-suppliers-cred",
+    "pdf": "directives/2021/8425-directives-for-amendment-of-external-loan-and-suppliers-cred/source.pdf",
+    "metadata": "directives/2021/8425-directives-for-amendment-of-external-loan-and-suppliers-cred/metadata.json",
+    "text": "directives/2021/8425-directives-for-amendment-of-external-loan-and-suppliers-cred/text.txt",
+    "content": "directives/2021/8425-directives-for-amendment-of-external-loan-and-suppliers-cred/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:19.568Z",
+  "content": {
+    "file": "directives/2021/8425-directives-for-amendment-of-external-loan-and-suppliers-cred/content.txt",
+    "chars": 765
+  }
+}

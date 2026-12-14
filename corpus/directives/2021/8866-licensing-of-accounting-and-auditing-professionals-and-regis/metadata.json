@@ -1,0 +1,66 @@
+{
+  "id": 8866,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing of Accounting and Auditing Professionals and Registration of Accounting Professional Associations (Directive No. 805/2013)",
+    "am": "የሒሳብ እና የኦዲት ባለሙያዎች ፍቃድ አሰጣጥ እና የሒሳብ ሙያ ማኅበራት ምዝገባ (መመሪያ ቁጥር 805/2013)"
+  },
+  "document_number": "805/2013",
+  "date": "2021-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-of-accounting-and-auditing-professionals-and-registration-of-accounting-professional-associations-directive-no-805-2013/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-of-accounting-and-auditing-professionals-and-registration-of-accounting-professional-associations-directive-no-805-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/07/Licensing-of-Accounting-and-Auditing-Professionals-and-Registration-of-Accounting-Professional-Associations-Directive-No.-805-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Accounting & Taxation",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4890,
+      37616,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/07/Licensing-of-Accounting-and-Auditing-Professionals-and-Registration-of-Accounting-Professional-Associations-Directive-No.-805-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/8866-licensing-of-accounting-and-auditing-professionals-and-regis/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 8264348,
+    "sha256": "544d00e33494000bbd526e3048c12701fd14733961c624d1430bb5e07e386707"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8866,
+    "path": "/directives/licensing-of-accounting-and-auditing-professionals-and-registration-of-accounting-professional-associations-directive-no-805-2013/",
+    "featured_media": 33940,
+    "modified": "2025-05-11T14:48:37"
+  },
+  "paths": {
+    "dir": "directives/2021/8866-licensing-of-accounting-and-auditing-professionals-and-regis",
+    "pdf": "directives/2021/8866-licensing-of-accounting-and-auditing-professionals-and-regis/source.pdf",
+    "metadata": "directives/2021/8866-licensing-of-accounting-and-auditing-professionals-and-regis/metadata.json",
+    "text": "directives/2021/8866-licensing-of-accounting-and-auditing-professionals-and-regis/text.txt",
+    "content": "directives/2021/8866-licensing-of-accounting-and-auditing-professionals-and-regis/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:25.327Z",
+  "content": {
+    "file": "directives/2021/8866-licensing-of-accounting-and-auditing-professionals-and-regis/content.txt",
+    "chars": 572
+  }
+}

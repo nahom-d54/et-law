@@ -1,0 +1,66 @@
+{
+  "id": 8404,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Telecommunications National Roaming Wholesale Sales Guide Explanatory Document (Directive No. 800/2013)",
+    "am": "የቴሌኮምኒኬሽን የብሔራዊ ሮሚንግ የጅምላ ሽያጭ ማብራሪያ ሰነድ (መመሪያ ቁጥር 800/2013)"
+  },
+  "document_number": "800/2013",
+  "date": "2021-06-15",
+  "date_ethiopian": "ሰኔ 8፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/telecommunications-national-roaming-wholesale-sales-guide-explanatory-document-directive-no-800-2013/",
+    "canonical": "https://justice.gov.et/am/directives/telecommunications-national-roaming-wholesale-sales-guide-explanatory-document-directive-no-800-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/06/Telecommunications-National-Roaming-Wholesale-Sales-Guide-Explanatory-Document-Directive-No.-800-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations",
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4599,
+      4469,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/06/Telecommunications-National-Roaming-Wholesale-Sales-Guide-Explanatory-Document-Directive-No.-800-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/8404-telecommunications-national-roaming-wholesale-sales-guide-ex/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 599382,
+    "sha256": "ff504c6e25185f09e415ec6ed845ad2fa383e17d90ca39b1728ded401a2d5d24"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8404,
+    "path": "/directives/telecommunications-national-roaming-wholesale-sales-guide-explanatory-document-directive-no-800-2013/",
+    "featured_media": 34511,
+    "modified": "2025-05-13T08:08:39"
+  },
+  "paths": {
+    "dir": "directives/2021/8404-telecommunications-national-roaming-wholesale-sales-guide-ex",
+    "pdf": "directives/2021/8404-telecommunications-national-roaming-wholesale-sales-guide-ex/source.pdf",
+    "metadata": "directives/2021/8404-telecommunications-national-roaming-wholesale-sales-guide-ex/metadata.json",
+    "text": "directives/2021/8404-telecommunications-national-roaming-wholesale-sales-guide-ex/text.txt",
+    "content": "directives/2021/8404-telecommunications-national-roaming-wholesale-sales-guide-ex/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:17.480Z",
+  "content": {
+    "file": "directives/2021/8404-telecommunications-national-roaming-wholesale-sales-guide-ex/content.txt",
+    "chars": 533
+  }
+}

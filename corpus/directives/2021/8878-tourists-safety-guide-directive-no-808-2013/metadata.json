@@ -1,0 +1,66 @@
+{
+  "id": 8878,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Tourists Safety Guide (Directive No. 808/2013)",
+    "am": "የጎብኚዎች ደህንነት መመሪያ ቁጥር 808/2013"
+  },
+  "document_number": "808/2013",
+  "date": "2021-08-20",
+  "date_ethiopian": "ነሐሴ 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/tourists-safety-guide-directive-no-808-2013/",
+    "canonical": "https://justice.gov.et/am/directives/tourists-safety-guide-directive-no-808-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/Tourists-Safety-Guide-Directive-No.-808-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Safety & Security",
+      "Tourism and Hospitality"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4556,
+      4554,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/Tourists-Safety-Guide-Directive-No.-808-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/8878-tourists-safety-guide-directive-no-808-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 642392,
+    "sha256": "e9c1a9bd51dcadde869abc8b84cd25ae0ee619f1239d0318155f5083de0052e0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8878,
+    "path": "/directives/tourists-safety-guide-directive-no-808-2013/",
+    "featured_media": 13818,
+    "modified": "2025-04-04T04:51:34"
+  },
+  "paths": {
+    "dir": "directives/2021/8878-tourists-safety-guide-directive-no-808-2013",
+    "pdf": "directives/2021/8878-tourists-safety-guide-directive-no-808-2013/source.pdf",
+    "metadata": "directives/2021/8878-tourists-safety-guide-directive-no-808-2013/metadata.json",
+    "text": "directives/2021/8878-tourists-safety-guide-directive-no-808-2013/text.txt",
+    "content": "directives/2021/8878-tourists-safety-guide-directive-no-808-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:31.374Z",
+  "content": {
+    "file": "directives/2021/8878-tourists-safety-guide-directive-no-808-2013/content.txt",
+    "chars": 747
+  }
+}

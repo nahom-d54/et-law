@@ -1,0 +1,66 @@
+{
+  "id": 9050,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The 5th Ethiopian Cities Week Financial and Logistic Provision Implementation (Directive No. 722/2013)",
+    "am": "5ኛው የኢትዮጵያ ከተሞች ሳምንት የፋይናንስና ሎጂስቲክ አቅርቦት አፈፃፀም መመሪያ ቁጥር 722/2013"
+  },
+  "document_number": "722/2013",
+  "date": "2021-02-18",
+  "date_ethiopian": "የካቲት 11፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-5th-ethiopian-cities-week-financial-and-logistic-provision-implementation-directive-no-722-2013/",
+    "canonical": "https://justice.gov.et/am/directives/the-5th-ethiopian-cities-week-financial-and-logistic-provision-implementation-directive-no-722-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/The-5th-Ethiopian-Cities-Week-Financial-and-Logistic-Provision-Implementation-Guide-No.-7222013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management",
+      "Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4883,
+      4583,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/The-5th-Ethiopian-Cities-Week-Financial-and-Logistic-Provision-Implementation-Guide-No.-7222013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9050-the-5th-ethiopian-cities-week-financial-and-logistic-provisi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 26061247,
+    "sha256": "3eb5876e853976a7764b6f10b16be34a58d52e64a0a05a3c55b62e40a8051107"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9050,
+    "path": "/directives/the-5th-ethiopian-cities-week-financial-and-logistic-provision-implementation-directive-no-722-2013/",
+    "featured_media": 34006,
+    "modified": "2025-05-11T19:31:46"
+  },
+  "paths": {
+    "dir": "directives/2021/9050-the-5th-ethiopian-cities-week-financial-and-logistic-provisi",
+    "pdf": "directives/2021/9050-the-5th-ethiopian-cities-week-financial-and-logistic-provisi/source.pdf",
+    "metadata": "directives/2021/9050-the-5th-ethiopian-cities-week-financial-and-logistic-provisi/metadata.json",
+    "text": "directives/2021/9050-the-5th-ethiopian-cities-week-financial-and-logistic-provisi/text.txt",
+    "content": "directives/2021/9050-the-5th-ethiopian-cities-week-financial-and-logistic-provisi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:43.876Z",
+  "content": {
+    "file": "directives/2021/9050-the-5th-ethiopian-cities-week-financial-and-logistic-provisi/content.txt",
+    "chars": 1060
+  }
+}

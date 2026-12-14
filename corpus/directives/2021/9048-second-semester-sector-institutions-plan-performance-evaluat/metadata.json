@@ -1,0 +1,66 @@
+{
+  "id": 9048,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Second Semester Sector Institutions Plan Performance Evaluation and Feedback (Directive No. 721/2013)",
+    "am": "የሁለተኛው መንፈቅ ዓመት የሴክተር ተቋማት የዕቅድ አፈጻጸም ምዘናና ግብረ-መልስ መመሪያ ቁጥር 721/2013"
+  },
+  "document_number": "721/2013",
+  "date": "2021-02-18",
+  "date_ethiopian": "የካቲት 11፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/second-semester-sector-institutions-plan-performance-evaluation-and-feedback-directive-no-721-2013/",
+    "canonical": "https://justice.gov.et/am/directives/second-semester-sector-institutions-plan-performance-evaluation-and-feedback-directive-no-721-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Second-Semester-Sector-Institutions-Plan-Performance-Evaluation-and-Feedback-Directive-No.-7212013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Planning",
+      "Finance & Budgeting"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4551,
+      4510,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Second-Semester-Sector-Institutions-Plan-Performance-Evaluation-and-Feedback-Directive-No.-7212013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9048-second-semester-sector-institutions-plan-performance-evaluat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 85022638,
+    "sha256": "b6d082930d858ed427d632cab80577781caa8a742a32181c1cdd927b0b29cdec"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9048,
+    "path": "/directives/second-semester-sector-institutions-plan-performance-evaluation-and-feedback-directive-no-721-2013/",
+    "featured_media": 34005,
+    "modified": "2025-05-11T19:27:39"
+  },
+  "paths": {
+    "dir": "directives/2021/9048-second-semester-sector-institutions-plan-performance-evaluat",
+    "pdf": "directives/2021/9048-second-semester-sector-institutions-plan-performance-evaluat/source.pdf",
+    "metadata": "directives/2021/9048-second-semester-sector-institutions-plan-performance-evaluat/metadata.json",
+    "text": "directives/2021/9048-second-semester-sector-institutions-plan-performance-evaluat/text.txt",
+    "content": "directives/2021/9048-second-semester-sector-institutions-plan-performance-evaluat/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:43.175Z",
+  "content": {
+    "file": "directives/2021/9048-second-semester-sector-institutions-plan-performance-evaluat/content.txt",
+    "chars": 984
+  }
+}

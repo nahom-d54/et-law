@@ -1,0 +1,64 @@
+{
+  "id": 9046,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Web Portal Management and Usage Directive No. 720/2013",
+    "am": "የዌብ ፖርታል አስተዳደርና አጠቃቀም መመሪያ ቁጥር 720/2013"
+  },
+  "document_number": "720/2013",
+  "date": "2021-02-18",
+  "date_ethiopian": "የካቲት 11፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/web-portal-management-and-usage-directive-no-720-2013/",
+    "canonical": "https://justice.gov.et/am/directives/web-portal-management-and-usage-directive-no-720-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Web-Portal-Management-and-Usage-Directive-No.-7202013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4599,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Web-Portal-Management-and-Usage-Directive-No.-7202013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9046-web-portal-management-and-usage-directive-no-720-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5531991,
+    "sha256": "b8cfba4cc992db06aa0af59391af4f6a13aa5acc3928182b16a0a0b25dc8c3d9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9046,
+    "path": "/directives/web-portal-management-and-usage-directive-no-720-2013/",
+    "featured_media": 34004,
+    "modified": "2025-05-11T19:22:16"
+  },
+  "paths": {
+    "dir": "directives/2021/9046-web-portal-management-and-usage-directive-no-720-2013",
+    "pdf": "directives/2021/9046-web-portal-management-and-usage-directive-no-720-2013/source.pdf",
+    "metadata": "directives/2021/9046-web-portal-management-and-usage-directive-no-720-2013/metadata.json",
+    "text": "directives/2021/9046-web-portal-management-and-usage-directive-no-720-2013/text.txt",
+    "content": "directives/2021/9046-web-portal-management-and-usage-directive-no-720-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:42.797Z",
+  "content": {
+    "file": "directives/2021/9046-web-portal-management-and-usage-directive-no-720-2013/content.txt",
+    "chars": 1148
+  }
+}

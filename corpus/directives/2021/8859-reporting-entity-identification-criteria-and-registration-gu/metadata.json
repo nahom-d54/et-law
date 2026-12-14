@@ -1,0 +1,66 @@
+{
+  "id": 8859,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Reporting Entity Identification Criteria and Registration Guideline (Directive No. 804/2013)",
+    "am": "የሪፖርት አቅራቢ አካላት መለያ መስፈርት እና ምዝገባ መመሪያ ቁጥር 804/2013"
+  },
+  "document_number": "804/2013",
+  "date": "2021-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/reporting-entity-identification-criteria-and-registration-guideline-directive-no-804-2013/",
+    "canonical": "https://justice.gov.et/am/directives/reporting-entity-identification-criteria-and-registration-guideline-directive-no-804-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/07/Reporting-Entity-Identification-Criteria-and-Registration-Guideline-Directive-No.-804-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Accounting & Taxation",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4890,
+      37616,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/07/Reporting-Entity-Identification-Criteria-and-Registration-Guideline-Directive-No.-804-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/8859-reporting-entity-identification-criteria-and-registration-gu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3101381,
+    "sha256": "a3399771e3127d94f6b7b379dde68c8e7c75d033c1657da0d6e193b3d2fd7ec1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8859,
+    "path": "/directives/reporting-entity-identification-criteria-and-registration-guideline-directive-no-804-2013/",
+    "featured_media": 33941,
+    "modified": "2025-05-11T14:50:09"
+  },
+  "paths": {
+    "dir": "directives/2021/8859-reporting-entity-identification-criteria-and-registration-gu",
+    "pdf": "directives/2021/8859-reporting-entity-identification-criteria-and-registration-gu/source.pdf",
+    "metadata": "directives/2021/8859-reporting-entity-identification-criteria-and-registration-gu/metadata.json",
+    "text": "directives/2021/8859-reporting-entity-identification-criteria-and-registration-gu/text.txt",
+    "content": "directives/2021/8859-reporting-entity-identification-criteria-and-registration-gu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:24.158Z",
+  "content": {
+    "file": "directives/2021/8859-reporting-entity-identification-criteria-and-registration-gu/content.txt",
+    "chars": 564
+  }
+}
