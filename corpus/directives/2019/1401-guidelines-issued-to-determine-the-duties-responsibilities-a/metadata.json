@@ -1,0 +1,64 @@
+{
+  "id": 1401,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Duties, Responsibilities and Procedures of the Labor Attaché (Directive No. 49/2013)",
+    "am": "የሌበር አታሼ ተግባር፣ ኃላፊነት እና አሠራርን ለመወሰን የወጣ መመሪያ ቁጥር 49/2013"
+  },
+  "document_number": "49/2013",
+  "date": "2019-05-07",
+  "date_ethiopian": "ሚያዚያ 29፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-duties-responsibilities-and-procedures-of-the-labor-attache-directive-no-49-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-duties-responsibilities-and-procedures-of-the-labor-attache-directive-no-49-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/05/Guidelines-Issued-to-Determine-the-Duties-Responsibilities-and-Procedures-of-the-Labor-Attache-Directive-No.-49-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor and Social Affairs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4357,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/05/Guidelines-Issued-to-Determine-the-Duties-Responsibilities-and-Procedures-of-the-Labor-Attache-Directive-No.-49-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1401-guidelines-issued-to-determine-the-duties-responsibilities-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6619342,
+    "sha256": "9c2a674be7b48a267d1109b13ebe603ab2737787510d06e6fd363abe1519e9ed"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1401,
+    "path": "/directives/guidelines-issued-to-determine-the-duties-responsibilities-and-procedures-of-the-labor-attache-directive-no-49-2013/",
+    "featured_media": 20120,
+    "modified": "2025-04-03T16:30:35"
+  },
+  "paths": {
+    "dir": "directives/2019/1401-guidelines-issued-to-determine-the-duties-responsibilities-a",
+    "pdf": "directives/2019/1401-guidelines-issued-to-determine-the-duties-responsibilities-a/source.pdf",
+    "metadata": "directives/2019/1401-guidelines-issued-to-determine-the-duties-responsibilities-a/metadata.json",
+    "text": "directives/2019/1401-guidelines-issued-to-determine-the-duties-responsibilities-a/text.txt",
+    "content": "directives/2019/1401-guidelines-issued-to-determine-the-duties-responsibilities-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:50.811Z",
+  "content": {
+    "file": "directives/2019/1401-guidelines-issued-to-determine-the-duties-responsibilities-a/content.txt",
+    "chars": 744
+  }
+}

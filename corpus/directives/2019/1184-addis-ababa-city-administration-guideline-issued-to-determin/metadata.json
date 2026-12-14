@@ -1,0 +1,64 @@
+{
+  "id": 1184,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Guideline Issued to Determine the Movement of Trucks, Machinery, and Similar Vehicles (Directive No. 38/2013)",
+    "am": "በአዲስ አበባ ከተማ አስተዳደር የጭነት፣ ማሽነሪዎችንና መሰል ተሽከርካሪዎችን እንቅስቃሴ ለመወሰን የወጣ መመሪያ ቁጥር 38/2013"
+  },
+  "document_number": "38/2013",
+  "date": "2019-07-07",
+  "date_ethiopian": "ሰኔ 30፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-guideline-issued-to-determine-the-movement-of-trucks-machinery-and-similar-vehicles-directive-no-38-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-guideline-issued-to-determine-the-movement-of-trucks-machinery-and-similar-vehicles-directive-no-38-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/07/Addis-Ababa-City-Administration-Guideline-Issued-to-Determine-the-Movement-of-Trucks-Machinery-and-Similar-Vehicles-Directive-No.-38-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4553,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/07/Addis-Ababa-City-Administration-Guideline-Issued-to-Determine-the-Movement-of-Trucks-Machinery-and-Similar-Vehicles-Directive-No.-38-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1184-addis-ababa-city-administration-guideline-issued-to-determin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3260575,
+    "sha256": "2eb4c673b85da2146845ff9a26aab8ee34363af0f58d2f14ebd51bb5a8a44998"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1184,
+    "path": "/directives/addis-ababa-city-administration-guideline-issued-to-determine-the-movement-of-trucks-machinery-and-similar-vehicles-directive-no-38-2013/",
+    "featured_media": 32911,
+    "modified": "2025-05-06T22:29:23"
+  },
+  "paths": {
+    "dir": "directives/2019/1184-addis-ababa-city-administration-guideline-issued-to-determin",
+    "pdf": "directives/2019/1184-addis-ababa-city-administration-guideline-issued-to-determin/source.pdf",
+    "metadata": "directives/2019/1184-addis-ababa-city-administration-guideline-issued-to-determin/metadata.json",
+    "text": "directives/2019/1184-addis-ababa-city-administration-guideline-issued-to-determin/text.txt",
+    "content": "directives/2019/1184-addis-ababa-city-administration-guideline-issued-to-determin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:24.054Z",
+  "content": {
+    "file": "directives/2019/1184-addis-ababa-city-administration-guideline-issued-to-determin/content.txt",
+    "chars": 905
+  }
+}

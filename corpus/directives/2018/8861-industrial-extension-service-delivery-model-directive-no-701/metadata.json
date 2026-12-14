@@ -1,0 +1,66 @@
+{
+  "id": 8861,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Industrial Extension Service Delivery Model Directive No. 701/2013 (Revised Version)",
+    "am": "የኢንዱስትሪ ኤክስቴንሽን አገልግሎት አሰጣጥ ሞዴል መመሪያ ቁጥር 701/2013 (ተሻሽሎ የቀረበ)"
+  },
+  "document_number": "701/2013",
+  "date": "2018-05-22",
+  "date_ethiopian": "ግንቦት 14፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/industrial-extension-service-delivery-model-directive-no-701-2013-revised-version/",
+    "canonical": "https://justice.gov.et/am/directives/industrial-extension-service-delivery-model-directive-no-701-2013-revised-version/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/05/Industrial-Extension-Service-Delivery-Model-Directive-No.-701-2013-Revised-Version.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Industry & Manufacturing"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4773,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/05/Industrial-Extension-Service-Delivery-Model-Directive-No.-701-2013-Revised-Version.pdf",
+    "source": "catalog",
+    "file": "directives/2018/8861-industrial-extension-service-delivery-model-directive-no-701/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6659750,
+    "sha256": "b065874b5d66866fc467af2b357d982750a5b46d5d11d9663be8e47e107d5589"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8861,
+    "path": "/directives/industrial-extension-service-delivery-model-directive-no-701-2013-revised-version/",
+    "featured_media": 33983,
+    "modified": "2025-05-11T18:14:31"
+  },
+  "paths": {
+    "dir": "directives/2018/8861-industrial-extension-service-delivery-model-directive-no-701",
+    "pdf": "directives/2018/8861-industrial-extension-service-delivery-model-directive-no-701/source.pdf",
+    "metadata": "directives/2018/8861-industrial-extension-service-delivery-model-directive-no-701/metadata.json",
+    "text": "directives/2018/8861-industrial-extension-service-delivery-model-directive-no-701/text.txt",
+    "content": "directives/2018/8861-industrial-extension-service-delivery-model-directive-no-701/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:57.376Z",
+  "content": {
+    "file": "directives/2018/8861-industrial-extension-service-delivery-model-directive-no-701/content.txt",
+    "chars": 1227
+  }
+}

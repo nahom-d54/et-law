@@ -1,0 +1,64 @@
+{
+  "id": 8613,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Market Development and Trading System Model Directive No. 699/2013",
+    "am": "የገበያ ልማትና የግብይት ሥርዓት ሞዴል መመሪያ ቁጥር 699/2013 (ተሻሽሎ የቀረበ)"
+  },
+  "document_number": "699/2013",
+  "date": "2018-05-22",
+  "date_ethiopian": "ግንቦት 14፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-market-development-and-trading-system-model-directive-no-699-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-market-development-and-trading-system-model-directive-no-699-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/05/Revised-Market-Development-and-Trading-System-Model-Directive-No.-699-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/05/Revised-Market-Development-and-Trading-System-Model-Directive-No.-699-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/8613-revised-market-development-and-trading-system-model-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 8511821,
+    "sha256": "5498e9bea23a41f98baa93b9b340620fa3c918889449b0284a49a8d4e0c5d31f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8613,
+    "path": "/directives/revised-market-development-and-trading-system-model-directive-no-699-2013/",
+    "featured_media": 34670,
+    "modified": "2025-05-14T11:44:05"
+  },
+  "paths": {
+    "dir": "directives/2018/8613-revised-market-development-and-trading-system-model-directiv",
+    "pdf": "directives/2018/8613-revised-market-development-and-trading-system-model-directiv/source.pdf",
+    "metadata": "directives/2018/8613-revised-market-development-and-trading-system-model-directiv/metadata.json",
+    "text": "directives/2018/8613-revised-market-development-and-trading-system-model-directiv/text.txt",
+    "content": "directives/2018/8613-revised-market-development-and-trading-system-model-directiv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:56.180Z",
+  "content": {
+    "file": "directives/2018/8613-revised-market-development-and-trading-system-model-directiv/content.txt",
+    "chars": 758
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1115,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Procedure and Allocation of Private Cleaning Organizations Directive No. 23/2013",
+    "am": "የግል የጽዳት ድርጅቶች የአሰራር እና ድልድል መመሪያ ቁጥር 23/2013"
+  },
+  "document_number": "23/2013",
+  "date": "2019-03-12",
+  "date_ethiopian": "መጋቢት 3፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/procedure-and-allocation-of-private-cleaning-organizations-directives-23-2013/",
+    "canonical": "https://justice.gov.et/am/directives/procedure-and-allocation-of-private-cleaning-organizations-directives-23-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Procedure-and-Allocation-of-Private-Cleaning-Organizations-Directives-23-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Environmental Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4957,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Procedure-and-Allocation-of-Private-Cleaning-Organizations-Directives-23-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1115-procedure-and-allocation-of-private-cleaning-organizations-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1020187,
+    "sha256": "7ed7e7239ef4ef15468f33aaa8d653f11229f4ce05f811779de3234a007f19ad"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1115,
+    "path": "/directives/procedure-and-allocation-of-private-cleaning-organizations-directives-23-2013/",
+    "featured_media": 32876,
+    "modified": "2025-05-06T21:18:58"
+  },
+  "paths": {
+    "dir": "directives/2019/1115-procedure-and-allocation-of-private-cleaning-organizations-d",
+    "pdf": "directives/2019/1115-procedure-and-allocation-of-private-cleaning-organizations-d/source.pdf",
+    "metadata": "directives/2019/1115-procedure-and-allocation-of-private-cleaning-organizations-d/metadata.json",
+    "text": "directives/2019/1115-procedure-and-allocation-of-private-cleaning-organizations-d/text.txt",
+    "content": "directives/2019/1115-procedure-and-allocation-of-private-cleaning-organizations-d/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:40.958Z",
+  "content": {
+    "file": "directives/2019/1115-procedure-and-allocation-of-private-cleaning-organizations-d/content.txt",
+    "chars": 772
+  }
+}

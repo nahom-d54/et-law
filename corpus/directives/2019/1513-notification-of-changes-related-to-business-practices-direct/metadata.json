@@ -1,0 +1,64 @@
+{
+  "id": 1513,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Notification of Changes Related to Business Practices Directive No. 160/2013",
+    "am": "ከንግድ አሰራር ጋር በተያያዘ የሚደረጉ ለውጦችን ስለማሳወቅ የወጣ መመሪያ ቁጥር 160/2013"
+  },
+  "document_number": "160/2013",
+  "date": "2019-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/notification-of-changes-related-to-business-practices-directive-no-160-2013/",
+    "canonical": "https://justice.gov.et/am/directives/notification-of-changes-related-to-business-practices-directive-no-160-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Notification-of-Changes-Related-to-Business-Practices-Directive-No.-160-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Notification-of-Changes-Related-to-Business-Practices-Directive-No.-160-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1513-notification-of-changes-related-to-business-practices-direct/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7771149,
+    "sha256": "7e212f5cc1d8eefa3fdfacb7dbc0ff24e24bf8ee80c62bf60c6ece94d0950db1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1513,
+    "path": "/directives/notification-of-changes-related-to-business-practices-directive-no-160-2013/",
+    "featured_media": 23531,
+    "modified": "2025-04-10T00:58:40"
+  },
+  "paths": {
+    "dir": "directives/2019/1513-notification-of-changes-related-to-business-practices-direct",
+    "pdf": "directives/2019/1513-notification-of-changes-related-to-business-practices-direct/source.pdf",
+    "metadata": "directives/2019/1513-notification-of-changes-related-to-business-practices-direct/metadata.json",
+    "text": "directives/2019/1513-notification-of-changes-related-to-business-practices-direct/text.txt",
+    "content": "directives/2019/1513-notification-of-changes-related-to-business-practices-direct/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:30.919Z",
+  "content": {
+    "file": "directives/2019/1513-notification-of-changes-related-to-business-practices-direct/content.txt",
+    "chars": 193
+  }
+}

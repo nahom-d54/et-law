@@ -1,0 +1,58 @@
+{
+  "id": 1212,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Transfer of Condominiums and Commercial Properties to Consumers (Directive No. 66/2013)",
+    "am": "የጋራ መኖሪያ ቤቶችን እና የንግድ ንብረቶችን ለተጠቃሚዎች ለማስተላለፍ የወጣ መመሪያ ቁጥር 66/2013"
+  },
+  "document_number": "66/2021",
+  "date": "2019-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/transfer-of-condominiums-and-commercial-properties-to-consumers-directive-no-66-2013/",
+    "canonical": "https://justice.gov.et/am/directives/transfer-of-condominiums-and-commercial-properties-to-consumers-directive-no-66-2013/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Housing and Tenancy"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      38253,
+      4537,
+      4206
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1212,
+    "path": "/directives/transfer-of-condominiums-and-commercial-properties-to-consumers-directive-no-66-2013/",
+    "featured_media": 33295,
+    "modified": "2025-05-07T21:20:09"
+  },
+  "paths": {
+    "dir": "directives/2019/1212-transfer-of-condominiums-and-commercial-properties-to-consum",
+    "pdf": "directives/2019/1212-transfer-of-condominiums-and-commercial-properties-to-consum/source.pdf",
+    "metadata": "directives/2019/1212-transfer-of-condominiums-and-commercial-properties-to-consum/metadata.json",
+    "text": "directives/2019/1212-transfer-of-condominiums-and-commercial-properties-to-consum/text.txt",
+    "content": "directives/2019/1212-transfer-of-condominiums-and-commercial-properties-to-consum/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:00.631Z",
+  "content": {
+    "file": "directives/2019/1212-transfer-of-condominiums-and-commercial-properties-to-consum/content.txt",
+    "chars": 916
+  },
+  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+}

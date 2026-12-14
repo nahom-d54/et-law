@@ -1,0 +1,64 @@
+{
+  "id": 1426,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Accounting Manual (Directive No. 74/2013)",
+    "am": "የሒሳብ መዝገብ አያያዝ (መመሪያ ቁጥር 74/2013)"
+  },
+  "document_number": "74/2013",
+  "date": "2019-04-09",
+  "date_ethiopian": "ሚያዚያ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/accounting-manual-directive-no-74-2013/",
+    "canonical": "https://justice.gov.et/am/directives/accounting-manual-directive-no-74-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/04/Accounting-Manual-Directive-No.-74-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Accounting & Taxation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4890,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/04/Accounting-Manual-Directive-No.-74-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1426-accounting-manual-directive-no-74-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1064440,
+    "sha256": "dfe77b65f524986fb40cab86dbeb80cb8474e979d48159a77e0e56ec4972c149"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1426,
+    "path": "/directives/accounting-manual-directive-no-74-2013/",
+    "featured_media": 20138,
+    "modified": "2025-04-03T17:44:14"
+  },
+  "paths": {
+    "dir": "directives/2019/1426-accounting-manual-directive-no-74-2013",
+    "pdf": "directives/2019/1426-accounting-manual-directive-no-74-2013/source.pdf",
+    "metadata": "directives/2019/1426-accounting-manual-directive-no-74-2013/metadata.json",
+    "text": "directives/2019/1426-accounting-manual-directive-no-74-2013/text.txt",
+    "content": "directives/2019/1426-accounting-manual-directive-no-74-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:47.390Z",
+  "content": {
+    "file": "directives/2019/1426-accounting-manual-directive-no-74-2013/content.txt",
+    "chars": 290
+  }
+}

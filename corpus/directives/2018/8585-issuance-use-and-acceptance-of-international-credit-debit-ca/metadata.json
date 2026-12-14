@@ -1,0 +1,66 @@
+{
+  "id": 8585,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Issuance, Use, and Acceptance of International Credit/Debit Cards, Foreign Currency Cash Notes, and Traveller's Cheques as International Payment Instruments (As Amended) (Directive No. 630/2021)",
+    "am": "የአለም አቀፍ ክሬዲት/ዴቢት ካርዶች፣ የውጭ ምንዛሪ ጥሬ ገንዘብ እቅድ፣ እና የተጓዦች ቸኮች እንደ አለም አቀፍ ክፍያ መሳሪያዎች መጠቀም እና መቀበል (እንደተሻሻለ) (መመሪያ ቁጥር 630/2021)"
+  },
+  "document_number": "630/2021",
+  "date": "2018-08-29",
+  "date_ethiopian": "ነሃሴ 23፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issuance-use-and-acceptance-of-international-credit-debit-cards-foreign-currency-cash-notes-and-travellers-cheques-as-international-payment-instruments-as-amended-directive-no-630-2021/",
+    "canonical": "https://justice.gov.et/am/directives/issuance-use-and-acceptance-of-international-credit-debit-cards-foreign-currency-cash-notes-and-travellers-cheques-as-international-payment-instruments-as-amended-directive-no-630-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/08/Issuance-Use-and-Acceptance-of-International-CreditDebit-Cards-Foreign-Currency-Cash-Notes-and-Travellers-Cheques-as-International-Payment-Instruments-As-Amended-Directive-No.-630-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Technology (FinTech)",
+      "International Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4567,
+      4563,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/08/Issuance-Use-and-Acceptance-of-International-CreditDebit-Cards-Foreign-Currency-Cash-Notes-and-Travellers-Cheques-as-International-Payment-Instruments-As-Amended-Directive-No.-630-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2018/8585-issuance-use-and-acceptance-of-international-credit-debit-ca/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 725400,
+    "sha256": "db58db3f470b812c8e267cce7088aad2a3050ade9540ac15912b647dbba2f4d1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8585,
+    "path": "/directives/issuance-use-and-acceptance-of-international-credit-debit-cards-foreign-currency-cash-notes-and-travellers-cheques-as-international-payment-instruments-as-amended-directive-no-630-2021/",
+    "featured_media": 33863,
+    "modified": "2025-05-11T00:19:42"
+  },
+  "paths": {
+    "dir": "directives/2018/8585-issuance-use-and-acceptance-of-international-credit-debit-ca",
+    "pdf": "directives/2018/8585-issuance-use-and-acceptance-of-international-credit-debit-ca/source.pdf",
+    "metadata": "directives/2018/8585-issuance-use-and-acceptance-of-international-credit-debit-ca/metadata.json",
+    "text": "directives/2018/8585-issuance-use-and-acceptance-of-international-credit-debit-ca/text.txt",
+    "content": "directives/2018/8585-issuance-use-and-acceptance-of-international-credit-debit-ca/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:05.263Z",
+  "content": {
+    "file": "directives/2018/8585-issuance-use-and-acceptance-of-international-credit-debit-ca/content.txt",
+    "chars": 567
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1406,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Modified Fixation of the Daily Foreign Exchange Cash Notes and Transaction Rate (Directive No. 54/2020)",
+    "am": "የየቀኑ የውጭ ምንዛሪ ጥሬ ገንዘብ ኖቶች እና የግብይት መጠን (የተሻሻለው) መመሪያ ቁጥር 54/2020"
+  },
+  "document_number": "54/2020",
+  "date": "2019-02-15",
+  "date_ethiopian": "የካቲት 8፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/modified-fixation-of-the-daily-foreign-exchange-cash-notes-and-transaction-rate-directive-no-54-2020/",
+    "canonical": "https://justice.gov.et/am/directives/modified-fixation-of-the-daily-foreign-exchange-cash-notes-and-transaction-rate-directive-no-54-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/02/Modified-Fixation-of-the-Daily-Foreign-Exchange-Cash-Notes-and-Transaction-Rate-Directive-No.-54-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/02/Modified-Fixation-of-the-Daily-Foreign-Exchange-Cash-Notes-and-Transaction-Rate-Directive-No.-54-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1406-modified-fixation-of-the-daily-foreign-exchange-cash-notes-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 274979,
+    "sha256": "e3f9524a200e76218c79531950cc34fa71988bd6bbb83c576a52b866688611b3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1406,
+    "path": "/directives/modified-fixation-of-the-daily-foreign-exchange-cash-notes-and-transaction-rate-directive-no-54-2020/",
+    "featured_media": 20131,
+    "modified": "2025-04-03T17:02:48"
+  },
+  "paths": {
+    "dir": "directives/2019/1406-modified-fixation-of-the-daily-foreign-exchange-cash-notes-a",
+    "pdf": "directives/2019/1406-modified-fixation-of-the-daily-foreign-exchange-cash-notes-a/source.pdf",
+    "metadata": "directives/2019/1406-modified-fixation-of-the-daily-foreign-exchange-cash-notes-a/metadata.json",
+    "text": "directives/2019/1406-modified-fixation-of-the-daily-foreign-exchange-cash-notes-a/text.txt",
+    "content": "directives/2019/1406-modified-fixation-of-the-daily-foreign-exchange-cash-notes-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:26.782Z",
+  "content": {
+    "file": "directives/2019/1406-modified-fixation-of-the-daily-foreign-exchange-cash-notes-a/content.txt",
+    "chars": 362
+  }
+}

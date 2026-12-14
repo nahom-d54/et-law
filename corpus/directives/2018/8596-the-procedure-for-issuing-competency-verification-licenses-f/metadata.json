@@ -1,0 +1,64 @@
+{
+  "id": 8596,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Procedure for Issuing Competency Verification Licenses for Construction and Agricultural Equipment Operators Directive No. 684/2013",
+    "am": "የግንባታ እና የእርሻ መሣሪያዎች ኦፕሬተር ብቃት ማረጋገጫ ፈቃድ አሰራር መመሪያ ቁጥር 684/2013"
+  },
+  "document_number": "684/2013",
+  "date": "2018-04-18",
+  "date_ethiopian": "ሚያዚያ 10፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-procedure-for-issuing-competency-verification-licenses-for-construction-and-agricultural-equipment-operators-directive-no-684-2013/",
+    "canonical": "https://justice.gov.et/am/directives/the-procedure-for-issuing-competency-verification-licenses-for-construction-and-agricultural-equipment-operators-directive-no-684-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/04/Procedure-for-Issuing-Competency-Verification-Licenses-for-Construction-and-Agricultural-Equipment-Operators-Directive-No.-684-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37616,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/04/Procedure-for-Issuing-Competency-Verification-Licenses-for-Construction-and-Agricultural-Equipment-Operators-Directive-No.-684-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/8596-the-procedure-for-issuing-competency-verification-licenses-f/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 40106800,
+    "sha256": "0a32b8579577b2e6c56ce076461cce17b52a524e169699336ea153fac0676add"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8596,
+    "path": "/directives/the-procedure-for-issuing-competency-verification-licenses-for-construction-and-agricultural-equipment-operators-directive-no-684-2013/",
+    "featured_media": 34651,
+    "modified": "2025-05-14T11:08:32"
+  },
+  "paths": {
+    "dir": "directives/2018/8596-the-procedure-for-issuing-competency-verification-licenses-f",
+    "pdf": "directives/2018/8596-the-procedure-for-issuing-competency-verification-licenses-f/source.pdf",
+    "metadata": "directives/2018/8596-the-procedure-for-issuing-competency-verification-licenses-f/metadata.json",
+    "text": "directives/2018/8596-the-procedure-for-issuing-competency-verification-licenses-f/text.txt",
+    "content": "directives/2018/8596-the-procedure-for-issuing-competency-verification-licenses-f/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:54.165Z",
+  "content": {
+    "file": "directives/2018/8596-the-procedure-for-issuing-competency-verification-licenses-f/content.txt",
+    "chars": 508
+  }
+}

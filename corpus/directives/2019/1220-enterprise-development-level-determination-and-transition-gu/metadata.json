@@ -1,0 +1,64 @@
+{
+  "id": 1220,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Enterprise Development Level Determination and Transition Guideline (Directive No. 73/2014)",
+    "am": "የኢንተርፕራይዞች የዕድገት ደረጃ አወሳሰን እና ሽግግር መመሪያ ቁጥር 73/2014"
+  },
+  "document_number": "73/2014",
+  "date": "2019-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/enterprise-development-level-determination-and-transition-guideline-directive-no-73-2014/",
+    "canonical": "https://justice.gov.et/am/directives/enterprise-development-level-determination-and-transition-guideline-directive-no-73-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/06/Enterprise-Development-Level-Determination-and-Transition-Guideline-Directive-No.-73-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4491,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/06/Enterprise-Development-Level-Determination-and-Transition-Guideline-Directive-No.-73-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1220-enterprise-development-level-determination-and-transition-gu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1314479,
+    "sha256": "236219273b4735a29286c4ad40126f9b82958fb576c636a07ce2dfe6b14596bb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1220,
+    "path": "/directives/enterprise-development-level-determination-and-transition-guideline-directive-no-73-2014/",
+    "featured_media": 33303,
+    "modified": "2025-05-07T21:36:49"
+  },
+  "paths": {
+    "dir": "directives/2019/1220-enterprise-development-level-determination-and-transition-gu",
+    "pdf": "directives/2019/1220-enterprise-development-level-determination-and-transition-gu/source.pdf",
+    "metadata": "directives/2019/1220-enterprise-development-level-determination-and-transition-gu/metadata.json",
+    "text": "directives/2019/1220-enterprise-development-level-determination-and-transition-gu/text.txt",
+    "content": "directives/2019/1220-enterprise-development-level-determination-and-transition-gu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:03.820Z",
+  "content": {
+    "file": "directives/2019/1220-enterprise-development-level-determination-and-transition-gu/content.txt",
+    "chars": 882
+  }
+}

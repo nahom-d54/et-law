@@ -1,0 +1,66 @@
+{
+  "id": 1219,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Employment Creation and Enterprise Organization Guideline (Directive No. 72/2014)",
+    "am": "የሥራ ዕድል ፈጠራና ኢንተርፕራይዝ አደረጃጀት መመሪያ ቁጥር 72/2014"
+  },
+  "document_number": "72/2014",
+  "date": "2019-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/employment-creation-and-enterprise-organization-guideline-directive-no-72-2014/",
+    "canonical": "https://justice.gov.et/am/directives/employment-creation-and-enterprise-organization-guideline-directive-no-72-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/06/Employment-Creation-and-Enterprise-Organization-Guideline-Directive-No.-72-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Entrepreneurship & Small Business Development",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4586,
+      26425,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/06/Employment-Creation-and-Enterprise-Organization-Guideline-Directive-No.-72-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1219-employment-creation-and-enterprise-organization-guideline-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1069676,
+    "sha256": "591d9b69c88bf3faa03fcdb50e555a18c64559d06cf91ec25bacaef27c9ea608"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1219,
+    "path": "/directives/employment-creation-and-enterprise-organization-guideline-directive-no-72-2014/",
+    "featured_media": 33298,
+    "modified": "2025-05-07T21:35:54"
+  },
+  "paths": {
+    "dir": "directives/2019/1219-employment-creation-and-enterprise-organization-guideline-di",
+    "pdf": "directives/2019/1219-employment-creation-and-enterprise-organization-guideline-di/source.pdf",
+    "metadata": "directives/2019/1219-employment-creation-and-enterprise-organization-guideline-di/metadata.json",
+    "text": "directives/2019/1219-employment-creation-and-enterprise-organization-guideline-di/text.txt",
+    "content": "directives/2019/1219-employment-creation-and-enterprise-organization-guideline-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:03.496Z",
+  "content": {
+    "file": "directives/2019/1219-employment-creation-and-enterprise-organization-guideline-di/content.txt",
+    "chars": 713
+  }
+}

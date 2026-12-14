@@ -1,0 +1,64 @@
+{
+  "id": 1214,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Government Housing Development and Management Bureau Government Housing Management (Directive No. 67/2013)",
+    "am": "አዲስ አበባ ከተማ አስተዳደር ቤቶች ልማትና አስተዳደር ቢሮ የመንግስት ቤቶች አስተዳደር (መመሪያ ቁጥር 67/2013)"
+  },
+  "document_number": "67/2013",
+  "date": "2019-08-16",
+  "date_ethiopian": "ነሐሴ 10፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-government-housing-development-and-management-bureau-government-housing-management-directive-no-67-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-government-housing-development-and-management-bureau-government-housing-management-directive-no-67-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/08/Addis-Ababa-City-Government-Housing-Development-and-Management-Bureau-Government-Housing-Management-Directive-No.-67-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Housing and Tenancy"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      38253,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/08/Addis-Ababa-City-Government-Housing-Development-and-Management-Bureau-Government-Housing-Management-Directive-No.-67-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1214-addis-ababa-city-government-housing-development-and-manageme/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 485772,
+    "sha256": "32413fb90271d299fb64579cb8b25bae8ee36c3c5e3a64d020c4317fdab95e04"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1214,
+    "path": "/directives/addis-ababa-city-government-housing-development-and-management-bureau-government-housing-management-directive-no-67-2013/",
+    "featured_media": 33296,
+    "modified": "2025-05-07T21:20:22"
+  },
+  "paths": {
+    "dir": "directives/2019/1214-addis-ababa-city-government-housing-development-and-manageme",
+    "pdf": "directives/2019/1214-addis-ababa-city-government-housing-development-and-manageme/source.pdf",
+    "metadata": "directives/2019/1214-addis-ababa-city-government-housing-development-and-manageme/metadata.json",
+    "text": "directives/2019/1214-addis-ababa-city-government-housing-development-and-manageme/text.txt",
+    "content": "directives/2019/1214-addis-ababa-city-government-housing-development-and-manageme/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:33.586Z",
+  "content": {
+    "file": "directives/2019/1214-addis-ababa-city-government-housing-development-and-manageme/content.txt",
+    "chars": 733
+  }
+}

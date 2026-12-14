@@ -1,0 +1,66 @@
+{
+  "id": 1188,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Motorcycle Licensing and Inspection Directive No. 42/2013",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር የሞተር ብስክሌት ፈቃድና ቁጥጥር አሰራር መመሪያ ቁጥር 42/2013"
+  },
+  "document_number": "42/2013",
+  "date": "2019-07-07",
+  "date_ethiopian": "ሰኔ 30፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-motorcycle-licensing-and-inspection-directive-no-42-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-motorcycle-licensing-and-inspection-directive-no-42-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/07/Addis-Ababa-City-Administration-Motorcycle-Licensing-and-Inspection-Directive-No.-42-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Licensing & Permits",
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37616,
+      37520,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/07/Addis-Ababa-City-Administration-Motorcycle-Licensing-and-Inspection-Directive-No.-42-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1188-addis-ababa-city-administration-motorcycle-licensing-and-ins/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3584520,
+    "sha256": "d0c8105af20485f5b8e79adc9a084a05d38f9f6d2856e0686ed1a8d68a7f82de"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1188,
+    "path": "/directives/addis-ababa-city-administration-motorcycle-licensing-and-inspection-directive-no-42-2013/",
+    "featured_media": 32929,
+    "modified": "2025-05-06T22:54:59"
+  },
+  "paths": {
+    "dir": "directives/2019/1188-addis-ababa-city-administration-motorcycle-licensing-and-ins",
+    "pdf": "directives/2019/1188-addis-ababa-city-administration-motorcycle-licensing-and-ins/source.pdf",
+    "metadata": "directives/2019/1188-addis-ababa-city-administration-motorcycle-licensing-and-ins/metadata.json",
+    "text": "directives/2019/1188-addis-ababa-city-administration-motorcycle-licensing-and-ins/text.txt",
+    "content": "directives/2019/1188-addis-ababa-city-administration-motorcycle-licensing-and-ins/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:24.910Z",
+  "content": {
+    "file": "directives/2019/1188-addis-ababa-city-administration-motorcycle-licensing-and-ins/content.txt",
+    "chars": 2426
+  }
+}

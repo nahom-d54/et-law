@@ -1,0 +1,66 @@
+{
+  "id": 10727,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Meeting and Communication Procedure of the Bodies at Every Level (Directive No. 757/2013)",
+    "am": "በየደረጃው የሚገኙ አካላት ስብሰባና የግንኙነት አሰራር መመሪያ ቁጥር 757/2013"
+  },
+  "document_number": "757/2013",
+  "date": "2019-05-24",
+  "date_ethiopian": "ግንቦት 16፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-meeting-and-communication-procedure-of-the-bodies-at-every-level-directive-no-757-2013/",
+    "canonical": "https://justice.gov.et/am/directives/the-meeting-and-communication-procedure-of-the-bodies-at-every-level-directive-no-757-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/05/The-Meeting-and-Communication-Procedure-of-the-Bodies-at-Every-Level-Directive-No.-757-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4443,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/05/The-Meeting-and-Communication-Procedure-of-the-Bodies-at-Every-Level-Directive-No.-757-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/10727-the-meeting-and-communication-procedure-of-the-bodies-at-eve/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1489919,
+    "sha256": "73abfa82871cc4ecc04f3830635e55f156cda94aa114b9c92d017110a9742393"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10727,
+    "path": "/directives/the-meeting-and-communication-procedure-of-the-bodies-at-every-level-directive-no-757-2013/",
+    "featured_media": 34046,
+    "modified": "2025-05-11T21:30:38"
+  },
+  "paths": {
+    "dir": "directives/2019/10727-the-meeting-and-communication-procedure-of-the-bodies-at-eve",
+    "pdf": "directives/2019/10727-the-meeting-and-communication-procedure-of-the-bodies-at-eve/source.pdf",
+    "metadata": "directives/2019/10727-the-meeting-and-communication-procedure-of-the-bodies-at-eve/metadata.json",
+    "text": "directives/2019/10727-the-meeting-and-communication-procedure-of-the-bodies-at-eve/text.txt",
+    "content": "directives/2019/10727-the-meeting-and-communication-procedure-of-the-bodies-at-eve/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:58.136Z",
+  "content": {
+    "file": "directives/2019/10727-the-meeting-and-communication-procedure-of-the-bodies-at-eve/content.txt",
+    "chars": 255
+  }
+}

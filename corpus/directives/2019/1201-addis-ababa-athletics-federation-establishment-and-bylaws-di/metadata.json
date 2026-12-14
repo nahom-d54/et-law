@@ -1,0 +1,66 @@
+{
+  "id": 1201,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa Athletics Federation Establishment and By-laws (Directive No. 52/2013)",
+    "am": "የአዲስ አበባ አትሌቲክስ ፌዴሬሽን መቋቋሚያና መተዳደሪያ (መመሪያ ቁጥር 52/2013)"
+  },
+  "document_number": "52/2013",
+  "date": "2019-12-11",
+  "date_ethiopian": "ታህሳስ 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-athletics-federation-establishment-and-bylaws-directive-no-52-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-athletics-federation-establishment-and-bylaws-directive-no-52-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/12/Addis-Ababa-Athletics-Federation-Establishment-and-By-laws-Directive-No.-52-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Sports & Recreation"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      26425,
+      4562,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/12/Addis-Ababa-Athletics-Federation-Establishment-and-By-laws-Directive-No.-52-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1201-addis-ababa-athletics-federation-establishment-and-bylaws-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2587573,
+    "sha256": "8b914125077d6b71761424d3e5a470afd6c39f9cf14d1b7021a5ef5d201f82c5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1201,
+    "path": "/directives/addis-ababa-athletics-federation-establishment-and-bylaws-directive-no-52-2013/",
+    "featured_media": 32967,
+    "modified": "2025-05-06T23:59:42"
+  },
+  "paths": {
+    "dir": "directives/2019/1201-addis-ababa-athletics-federation-establishment-and-bylaws-di",
+    "pdf": "directives/2019/1201-addis-ababa-athletics-federation-establishment-and-bylaws-di/source.pdf",
+    "metadata": "directives/2019/1201-addis-ababa-athletics-federation-establishment-and-bylaws-di/metadata.json",
+    "text": "directives/2019/1201-addis-ababa-athletics-federation-establishment-and-bylaws-di/text.txt",
+    "content": "directives/2019/1201-addis-ababa-athletics-federation-establishment-and-bylaws-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:55.570Z",
+  "content": {
+    "file": "directives/2019/1201-addis-ababa-athletics-federation-establishment-and-bylaws-di/content.txt",
+    "chars": 1521
+  }
+}

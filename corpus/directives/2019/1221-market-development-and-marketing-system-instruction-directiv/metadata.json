@@ -1,0 +1,64 @@
+{
+  "id": 1221,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Market Development and Marketing System Instruction (Directive No. 74/2014)",
+    "am": "የገበያ ልማትና ግብይት ሥርዓት (መመሪያ ቁጥር 74/2014)"
+  },
+  "document_number": "74/2014",
+  "date": "2019-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/market-development-and-marketing-system-instruction-directive-no-74-2014/",
+    "canonical": "https://justice.gov.et/am/directives/market-development-and-marketing-system-instruction-directive-no-74-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/05/Market-Development-and-Marketing-System-Instruction-Directive-No.-74-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/05/Market-Development-and-Marketing-System-Instruction-Directive-No.-74-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1221-market-development-and-marketing-system-instruction-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 133639,
+    "sha256": "fef0cb656e507e9f4488658f6f1896570856c3e648093631ea3a5cbc471e515e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1221,
+    "path": "/directives/market-development-and-marketing-system-instruction-directive-no-74-2014/",
+    "featured_media": 33300,
+    "modified": "2025-05-07T21:36:36"
+  },
+  "paths": {
+    "dir": "directives/2019/1221-market-development-and-marketing-system-instruction-directiv",
+    "pdf": "directives/2019/1221-market-development-and-marketing-system-instruction-directiv/source.pdf",
+    "metadata": "directives/2019/1221-market-development-and-marketing-system-instruction-directiv/metadata.json",
+    "text": "directives/2019/1221-market-development-and-marketing-system-instruction-directiv/text.txt",
+    "content": "directives/2019/1221-market-development-and-marketing-system-instruction-directiv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:50.885Z",
+  "content": {
+    "file": "directives/2019/1221-market-development-and-marketing-system-instruction-directiv/content.txt",
+    "chars": 1016
+  }
+}

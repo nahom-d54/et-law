@@ -1,0 +1,64 @@
+{
+  "id": 1128,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Auditing the Accounts of Cooperatives by Proxy (Directive No. 100/2014)",
+    "am": "የኅብረት ሥራ ማህበራትን ሂሳብ በውክልና ለማስመርመር የወጣ መመሪያ ቁጥር 100/2014"
+  },
+  "document_number": "100/2014",
+  "date": "2019-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/instructions-issued-to-audit-the-accounts-of-cooperative-societies-directive-no-100-2014/",
+    "canonical": "https://justice.gov.et/am/directives/instructions-issued-to-audit-the-accounts-of-cooperative-societies-directive-no-100-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-Auditing-the-Accounts-of-Cooperatives-by-Proxy-Directive-No.-100-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4883,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-Auditing-the-Accounts-of-Cooperatives-by-Proxy-Directive-No.-100-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1128-instructions-issued-to-audit-the-accounts-of-cooperative-soc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 238996,
+    "sha256": "20715f9450a5f124b3e4aa839cf20c00211395935a2d9fd903843555d4f3f06b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1128,
+    "path": "/directives/instructions-issued-to-audit-the-accounts-of-cooperative-societies-directive-no-100-2014/",
+    "featured_media": 10914,
+    "modified": "2025-04-29T00:04:08"
+  },
+  "paths": {
+    "dir": "directives/2019/1128-instructions-issued-to-audit-the-accounts-of-cooperative-soc",
+    "pdf": "directives/2019/1128-instructions-issued-to-audit-the-accounts-of-cooperative-soc/source.pdf",
+    "metadata": "directives/2019/1128-instructions-issued-to-audit-the-accounts-of-cooperative-soc/metadata.json",
+    "text": "directives/2019/1128-instructions-issued-to-audit-the-accounts-of-cooperative-soc/text.txt",
+    "content": "directives/2019/1128-instructions-issued-to-audit-the-accounts-of-cooperative-soc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:29.751Z",
+  "content": {
+    "file": "directives/2019/1128-instructions-issued-to-audit-the-accounts-of-cooperative-soc/content.txt",
+    "chars": 1059
+  }
+}

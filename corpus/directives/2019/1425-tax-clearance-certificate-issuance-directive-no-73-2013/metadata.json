@@ -1,0 +1,64 @@
+{
+  "id": 1425,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Tax Clearance Certificate Issuance Directive No. 73/2013",
+    "am": "የታክስ ክሊራንስ ምስክር ወረቀት አሰጣጥ መመሪያ ቁጥር 73/2013"
+  },
+  "document_number": "73/2013",
+  "date": "2019-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/tax-clearance-certificate-issuance-directive-no-73-2013/",
+    "canonical": "https://justice.gov.et/am/directives/tax-clearance-certificate-issuance-directive-no-73-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Tax-Clearance-Certificate-Issuance-Directive-No.-73-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Tax-Clearance-Certificate-Issuance-Directive-No.-73-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1425-tax-clearance-certificate-issuance-directive-no-73-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 493087,
+    "sha256": "15d07bf615c91bdc523a6278c26c9cdccbef06a54926a6e73ea97f9df7247b95"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1425,
+    "path": "/directives/tax-clearance-certificate-issuance-directive-no-73-2013/",
+    "featured_media": 20136,
+    "modified": "2025-04-03T17:38:51"
+  },
+  "paths": {
+    "dir": "directives/2019/1425-tax-clearance-certificate-issuance-directive-no-73-2013",
+    "pdf": "directives/2019/1425-tax-clearance-certificate-issuance-directive-no-73-2013/source.pdf",
+    "metadata": "directives/2019/1425-tax-clearance-certificate-issuance-directive-no-73-2013/metadata.json",
+    "text": "directives/2019/1425-tax-clearance-certificate-issuance-directive-no-73-2013/text.txt",
+    "content": "directives/2019/1425-tax-clearance-certificate-issuance-directive-no-73-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:29.836Z",
+  "content": {
+    "file": "directives/2019/1425-tax-clearance-certificate-issuance-directive-no-73-2013/content.txt",
+    "chars": 172
+  }
+}

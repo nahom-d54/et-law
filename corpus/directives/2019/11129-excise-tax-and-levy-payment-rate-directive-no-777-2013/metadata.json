@@ -1,0 +1,64 @@
+{
+  "id": 11129,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Excise Tax and Levy Payment Rate (Directive No. 777/2013)",
+    "am": "የጉምሩክ ቀረጥና ታክስ ማስከፈያ ዋጋ አተማመን መመሪያ ቁጥር 777/2013"
+  },
+  "document_number": "777/2013",
+  "date": "2019-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/excise-tax-and-levy-payment-rate-directive-no-777-2013/",
+    "canonical": "https://justice.gov.et/am/directives/excise-tax-and-levy-payment-rate-directive-no-777-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/05/Excise-Tax-and-Levy-Payment-Rate-Directive-No.-777-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/05/Excise-Tax-and-Levy-Payment-Rate-Directive-No.-777-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/11129-excise-tax-and-levy-payment-rate-directive-no-777-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6979919,
+    "sha256": "60d3714eb0155a5933cc534de6eb820aa362d97ab2b339476056877b930f5890"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11129,
+    "path": "/directives/excise-tax-and-levy-payment-rate-directive-no-777-2013/",
+    "featured_media": 34090,
+    "modified": "2025-05-11T23:30:06"
+  },
+  "paths": {
+    "dir": "directives/2019/11129-excise-tax-and-levy-payment-rate-directive-no-777-2013",
+    "pdf": "directives/2019/11129-excise-tax-and-levy-payment-rate-directive-no-777-2013/source.pdf",
+    "metadata": "directives/2019/11129-excise-tax-and-levy-payment-rate-directive-no-777-2013/metadata.json",
+    "text": "directives/2019/11129-excise-tax-and-levy-payment-rate-directive-no-777-2013/text.txt",
+    "content": "directives/2019/11129-excise-tax-and-levy-payment-rate-directive-no-777-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:53.846Z",
+  "content": {
+    "file": "directives/2019/11129-excise-tax-and-levy-payment-rate-directive-no-777-2013/content.txt",
+    "chars": 417
+  }
+}

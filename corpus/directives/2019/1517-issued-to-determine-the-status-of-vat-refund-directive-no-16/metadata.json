@@ -1,0 +1,64 @@
+{
+  "id": 1517,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Determine the Status of VAT Refund (Directive No. 164/2013)",
+    "am": "የተጨማሪ እሴት ታክስ ተመላሽ ስለሚደረግበት ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 164/2013"
+  },
+  "document_number": "164/2013",
+  "date": "2019-03-11",
+  "date_ethiopian": "መጋቢት 2፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issued-to-determine-the-status-of-vat-refund-directive-no-164-2013/",
+    "canonical": "https://justice.gov.et/am/directives/issued-to-determine-the-status-of-vat-refund-directive-no-164-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Directive-Issued-to-Determine-the-Status-of-VAT-Refund-Directive-No.-164-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Directive-Issued-to-Determine-the-Status-of-VAT-Refund-Directive-No.-164-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1517-issued-to-determine-the-status-of-vat-refund-directive-no-16/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 24269287,
+    "sha256": "8940f859270d5e1f037090038cd6a297c37b0e69f7703ac3788c5f228c0bc7b4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1517,
+    "path": "/directives/issued-to-determine-the-status-of-vat-refund-directive-no-164-2013/",
+    "featured_media": 23392,
+    "modified": "2025-04-09T23:17:43"
+  },
+  "paths": {
+    "dir": "directives/2019/1517-issued-to-determine-the-status-of-vat-refund-directive-no-16",
+    "pdf": "directives/2019/1517-issued-to-determine-the-status-of-vat-refund-directive-no-16/source.pdf",
+    "metadata": "directives/2019/1517-issued-to-determine-the-status-of-vat-refund-directive-no-16/metadata.json",
+    "text": "directives/2019/1517-issued-to-determine-the-status-of-vat-refund-directive-no-16/text.txt",
+    "content": "directives/2019/1517-issued-to-determine-the-status-of-vat-refund-directive-no-16/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:40.428Z",
+  "content": {
+    "file": "directives/2019/1517-issued-to-determine-the-status-of-vat-refund-directive-no-16/content.txt",
+    "chars": 276
+  }
+}

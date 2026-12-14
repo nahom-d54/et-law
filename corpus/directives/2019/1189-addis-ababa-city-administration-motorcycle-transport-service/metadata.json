@@ -1,0 +1,64 @@
+{
+  "id": 1189,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Motorcycle Transport Service Implementation Directive No. 43/2013",
+    "am": "በአዲስ አበባ ከተማ አስተዳደር የሞተር ብስክሌት ትራንስፖርት አገልግሎት አሰጣጥ ማስፈፀሚያ መመሪያ ቁጥር 43/2013"
+  },
+  "document_number": "43/2013",
+  "date": "2019-08-22",
+  "date_ethiopian": "ነሐሴ 16፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-motorcycle-transport-service-implementation-directive-no-43-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-motorcycle-transport-service-implementation-directive-no-43-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/08/Addis-Ababa-City-Administration-Motorcycle-Transport-Service-Implementation-Directive-No.-43-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4553,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/08/Addis-Ababa-City-Administration-Motorcycle-Transport-Service-Implementation-Directive-No.-43-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1189-addis-ababa-city-administration-motorcycle-transport-service/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6355117,
+    "sha256": "5bf8b798ab785c57fa84d4a5eae563299dab0ad76bdbe613d70881c542cde3f3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1189,
+    "path": "/directives/addis-ababa-city-administration-motorcycle-transport-service-implementation-directive-no-43-2013/",
+    "featured_media": 32931,
+    "modified": "2025-05-06T22:54:52"
+  },
+  "paths": {
+    "dir": "directives/2019/1189-addis-ababa-city-administration-motorcycle-transport-service",
+    "pdf": "directives/2019/1189-addis-ababa-city-administration-motorcycle-transport-service/source.pdf",
+    "metadata": "directives/2019/1189-addis-ababa-city-administration-motorcycle-transport-service/metadata.json",
+    "text": "directives/2019/1189-addis-ababa-city-administration-motorcycle-transport-service/text.txt",
+    "content": "directives/2019/1189-addis-ababa-city-administration-motorcycle-transport-service/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:35.382Z",
+  "content": {
+    "file": "directives/2019/1189-addis-ababa-city-administration-motorcycle-transport-service/content.txt",
+    "chars": 1110
+  }
+}

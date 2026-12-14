@@ -1,0 +1,62 @@
+{
+  "id": 9470,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Improvement in the Remuneration of Experts Participating in the Implementation of Research and Capacity Building Projects Supported by the Expenditure Fund/Investment (Directive No. 822/2013)",
+    "am": "በወጪ ፈንድ (መዋዕለ-ንዋይ) የሚደገፉ የምርምር እና አቅም ግንባታ ፕሮጀክቶች ትግበራ ለሚሳተፉ ባለሙያዎች የማትጊያ ክፍያ ማሻሻያ (መመሪያ ቁጥር 822/2013)"
+  },
+  "document_number": "822/2013",
+  "date": "2018-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/improvement-in-the-remuneration-of-experts-participating-in-the-implementation-of-research-and-capacity-building-projects-supported-by-the-expenditure-fund-investment-directive-no-822-2013/",
+    "canonical": "https://justice.gov.et/am/directives/improvement-in-the-remuneration-of-experts-participating-in-the-implementation-of-research-and-capacity-building-projects-supported-by-the-expenditure-fund-investment-directive-no-822-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/05/Improvement-in-the-Remuneration-of-Experts-Participating-in-the-Implementation-of-Research-and-Capacity-Building-Projects-Supported-by-the-Expenditure-Fund-Investment-Directive-No.-822-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Research and Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4760,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/05/Improvement-in-the-Remuneration-of-Experts-Participating-in-the-Implementation-of-Research-and-Capacity-Building-Projects-Supported-by-the-Expenditure-Fund-Investment-Directive-No.-822-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/9470-improvement-in-the-remuneration-of-experts-participating-in/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 220515,
+    "sha256": "6c167ef85aa9e50e13175fadc35ac8e73dee70547ceeb54f7314c264dac5e1fb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9470,
+    "path": "/directives/improvement-in-the-remuneration-of-experts-participating-in-the-implementation-of-research-and-capacity-building-projects-supported-by-the-expenditure-fund-investment-directive-no-822-2013/",
+    "featured_media": 33930,
+    "modified": "2025-05-11T14:30:26"
+  },
+  "paths": {
+    "dir": "directives/2018/9470-improvement-in-the-remuneration-of-experts-participating-in",
+    "pdf": "directives/2018/9470-improvement-in-the-remuneration-of-experts-participating-in/source.pdf",
+    "metadata": "directives/2018/9470-improvement-in-the-remuneration-of-experts-participating-in/metadata.json",
+    "text": "directives/2018/9470-improvement-in-the-remuneration-of-experts-participating-in/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:25:55.213Z"
+}

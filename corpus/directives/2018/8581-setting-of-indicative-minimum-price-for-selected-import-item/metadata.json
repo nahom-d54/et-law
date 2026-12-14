@@ -1,0 +1,64 @@
+{
+  "id": 8581,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Setting of Indicative Minimum Price for Selected Import Items Directives No. 629/2021",
+    "am": "ለተወሰኑ የእቅፍ ምርቶች ዝርዝር ዝቅተኛ ዋጋ መወሰኛ መመሪያ ቁጥር 629/2021"
+  },
+  "document_number": "629/2021",
+  "date": "2018-03-15",
+  "date_ethiopian": "መጋቢት 6፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/setting-of-indicative-minimum-price-for-selected-import-items-directives-no-629-2021/",
+    "canonical": "https://justice.gov.et/am/directives/setting-of-indicative-minimum-price-for-selected-import-items-directives-no-629-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Setting-of-Indicative-Minimum-Price-for-Selected-Import-Items-Directives-No.-629-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Setting-of-Indicative-Minimum-Price-for-Selected-Import-Items-Directives-No.-629-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2018/8581-setting-of-indicative-minimum-price-for-selected-import-item/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 548790,
+    "sha256": "55e53d7c62302d81126fc1ecf67b27728a91276e4ca5817f41131f3e6d48e1b7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8581,
+    "path": "/directives/setting-of-indicative-minimum-price-for-selected-import-items-directives-no-629-2021/",
+    "featured_media": 8582,
+    "modified": "2025-04-18T09:52:18"
+  },
+  "paths": {
+    "dir": "directives/2018/8581-setting-of-indicative-minimum-price-for-selected-import-item",
+    "pdf": "directives/2018/8581-setting-of-indicative-minimum-price-for-selected-import-item/source.pdf",
+    "metadata": "directives/2018/8581-setting-of-indicative-minimum-price-for-selected-import-item/metadata.json",
+    "text": "directives/2018/8581-setting-of-indicative-minimum-price-for-selected-import-item/text.txt",
+    "content": "directives/2018/8581-setting-of-indicative-minimum-price-for-selected-import-item/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:50.599Z",
+  "content": {
+    "file": "directives/2018/8581-setting-of-indicative-minimum-price-for-selected-import-item/content.txt",
+    "chars": 547
+  }
+}

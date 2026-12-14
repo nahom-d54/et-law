@@ -1,0 +1,66 @@
+{
+  "id": 1116,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Solid Waste Collection, Zonal Cleaning Maintenance and Standards Implementation Guidelines for Cooperative Cleaning Associations (Directive No. 24/2013)",
+    "am": "የህብረት ሽርክና የጽዳት ማህበራት የደረቅ ቆሻሻ አሰባሰብ፣ የዞን ጽዳት አጠባበቅ እና የስታንዳርድ አፈፃፀም የአሰራር መመሪያ ቁጥር 24/2013"
+  },
+  "document_number": "24/2013",
+  "date": "2019-04-09",
+  "date_ethiopian": "ሚያዚያ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/solid-waste-collection-zonal-cleaning-maintenance-and-standards-implementation-guidelines-for-cooperative-cleaning-associations-directive-24-2013/",
+    "canonical": "https://justice.gov.et/am/directives/solid-waste-collection-zonal-cleaning-maintenance-and-standards-implementation-guidelines-for-cooperative-cleaning-associations-directive-24-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/04/Solid-Waste-Collection-Zonal-Cleaning-Maintenance-and-Standards-Implementation-Guidelines-for-Cooperative-Cleaning-Associations-Directive-No.-24-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Environmental Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4957,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/04/Solid-Waste-Collection-Zonal-Cleaning-Maintenance-and-Standards-Implementation-Guidelines-for-Cooperative-Cleaning-Associations-Directive-No.-24-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1116-solid-waste-collection-zonal-cleaning-maintenance-and-standa/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 943510,
+    "sha256": "51983357e6a05246f209b093453428af16a133fcca3099621910c0c46f693c0e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1116,
+    "path": "/directives/solid-waste-collection-zonal-cleaning-maintenance-and-standards-implementation-guidelines-for-cooperative-cleaning-associations-directive-24-2013/",
+    "featured_media": 32879,
+    "modified": "2025-05-06T21:23:25"
+  },
+  "paths": {
+    "dir": "directives/2019/1116-solid-waste-collection-zonal-cleaning-maintenance-and-standa",
+    "pdf": "directives/2019/1116-solid-waste-collection-zonal-cleaning-maintenance-and-standa/source.pdf",
+    "metadata": "directives/2019/1116-solid-waste-collection-zonal-cleaning-maintenance-and-standa/metadata.json",
+    "text": "directives/2019/1116-solid-waste-collection-zonal-cleaning-maintenance-and-standa/text.txt",
+    "content": "directives/2019/1116-solid-waste-collection-zonal-cleaning-maintenance-and-standa/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:47.173Z",
+  "content": {
+    "file": "directives/2019/1116-solid-waste-collection-zonal-cleaning-maintenance-and-standa/content.txt",
+    "chars": 948
+  }
+}

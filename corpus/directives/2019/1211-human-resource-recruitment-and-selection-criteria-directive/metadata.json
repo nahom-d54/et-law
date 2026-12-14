@@ -1,0 +1,64 @@
+{
+  "id": 1211,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Human Resource Recruitment and Selection Criteria (Directive No. 65/2013)",
+    "am": "የሰው ኃይል ምልመላና መረጣ የውስጥ ማወዳደሪያ መስፈርት (መመሪያ ቁጥር 65/2013)"
+  },
+  "document_number": "65/2013",
+  "date": "2019-01-10",
+  "date_ethiopian": "ጥር 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/human-resource-recruitment-and-selection-criteria-directive-no-65-2013/",
+    "canonical": "https://justice.gov.et/am/directives/human-resource-recruitment-and-selection-criteria-directive-no-65-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/01/Human-Resource-Recruitment-and-Selection-Criteria-Directive-No.-65-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/01/Human-Resource-Recruitment-and-Selection-Criteria-Directive-No.-65-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1211-human-resource-recruitment-and-selection-criteria-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 601402,
+    "sha256": "7dbda2ee3dd5387928181efe0fe35baa6b3c2f526efb0dbbe07ea2794740a0d0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1211,
+    "path": "/directives/human-resource-recruitment-and-selection-criteria-directive-no-65-2013/",
+    "featured_media": 13863,
+    "modified": "2025-04-28T23:13:52"
+  },
+  "paths": {
+    "dir": "directives/2019/1211-human-resource-recruitment-and-selection-criteria-directive",
+    "pdf": "directives/2019/1211-human-resource-recruitment-and-selection-criteria-directive/source.pdf",
+    "metadata": "directives/2019/1211-human-resource-recruitment-and-selection-criteria-directive/metadata.json",
+    "text": "directives/2019/1211-human-resource-recruitment-and-selection-criteria-directive/text.txt",
+    "content": "directives/2019/1211-human-resource-recruitment-and-selection-criteria-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:22.393Z",
+  "content": {
+    "file": "directives/2019/1211-human-resource-recruitment-and-selection-criteria-directive/content.txt",
+    "chars": 480
+  }
+}

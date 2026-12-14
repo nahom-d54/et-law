@@ -1,0 +1,58 @@
+{
+  "id": 1083,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "issued to determine the conditions under which migrants are employed",
+    "am": "ስደተኞች በስራ የሚሰማሩበትን ሁኔታ ደመወሰን የወጣ የአሠራር መመሪያ ቁጥር 08/2012"
+  },
+  "document_number": "08/2012",
+  "date": "2019-12-30",
+  "date_ethiopian": "ታህሣሥ 20/2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/procedure-no-08-2012-issued-to-determine-the-conditions-under-which-migrants-are-employed/",
+    "canonical": "https://justice.gov.et/am/directives/procedure-no-08-2012-issued-to-determine-the-conditions-under-which-migrants-are-employed/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1083,
+    "path": "/directives/procedure-no-08-2012-issued-to-determine-the-conditions-under-which-migrants-are-employed/",
+    "featured_media": 1078,
+    "modified": "2025-02-26T21:46:04"
+  },
+  "paths": {
+    "dir": "directives/2019/1083-procedure-no-08-2012-issued-to-determine-the-conditions-unde",
+    "pdf": "directives/2019/1083-procedure-no-08-2012-issued-to-determine-the-conditions-unde/source.pdf",
+    "metadata": "directives/2019/1083-procedure-no-08-2012-issued-to-determine-the-conditions-unde/metadata.json",
+    "text": "directives/2019/1083-procedure-no-08-2012-issued-to-determine-the-conditions-unde/text.txt",
+    "content": "directives/2019/1083-procedure-no-08-2012-issued-to-determine-the-conditions-unde/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:59.730Z",
+  "content": {
+    "file": "directives/2019/1083-procedure-no-08-2012-issued-to-determine-the-conditions-unde/content.txt",
+    "chars": 925
+  },
+  "attachment_error": "no PDF available"
+}

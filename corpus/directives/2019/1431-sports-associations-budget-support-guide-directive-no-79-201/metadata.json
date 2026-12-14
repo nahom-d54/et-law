@@ -1,0 +1,66 @@
+{
+  "id": 1431,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Sports Associations Budget Support Guide (Directive No. 79/2013)",
+    "am": "የስፖርት ማህበራት የበጀት ድጋፍ አሰጣጥ (መመሪያ ቁጥር 79/2013)"
+  },
+  "document_number": "79/2013",
+  "date": "2019-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/sports-associations-budget-support-guide-directive-no-79-2013/",
+    "canonical": "https://justice.gov.et/am/directives/sports-associations-budget-support-guide-directive-no-79-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/09/Sports-Associations-Budget-Support-Guide-Directive-No.-79-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Finance & Budgeting",
+      "Sports & Recreation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4510,
+      4562,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/09/Sports-Associations-Budget-Support-Guide-Directive-No.-79-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1431-sports-associations-budget-support-guide-directive-no-79-201/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 401161,
+    "sha256": "921f30d70e79768a9b8b5c01dcedc805aa796a2c0ff900608de7d2fb8e4585c8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1431,
+    "path": "/directives/sports-associations-budget-support-guide-directive-no-79-2013/",
+    "featured_media": 20215,
+    "modified": "2025-04-03T18:10:21"
+  },
+  "paths": {
+    "dir": "directives/2019/1431-sports-associations-budget-support-guide-directive-no-79-201",
+    "pdf": "directives/2019/1431-sports-associations-budget-support-guide-directive-no-79-201/source.pdf",
+    "metadata": "directives/2019/1431-sports-associations-budget-support-guide-directive-no-79-201/metadata.json",
+    "text": "directives/2019/1431-sports-associations-budget-support-guide-directive-no-79-201/text.txt",
+    "content": "directives/2019/1431-sports-associations-budget-support-guide-directive-no-79-201/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:40.243Z",
+  "content": {
+    "file": "directives/2019/1431-sports-associations-budget-support-guide-directive-no-79-201/content.txt",
+    "chars": 472
+  }
+}

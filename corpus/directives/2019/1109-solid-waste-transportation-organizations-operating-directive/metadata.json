@@ -1,0 +1,66 @@
+{
+  "id": 1109,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Solid Waste Transportation Organizations Operating Directive No. 21/2013",
+    "am": "የደረቅ ቆሻሻ አጓጓዥ ድርጅቶች የአሰራር መመሪያ ቁጥር 21/2013"
+  },
+  "document_number": "21/2013",
+  "date": "2019-05-13",
+  "date_ethiopian": "ግንቦት 5፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/solid-waste-transportation-organizations-operating-directive-no-21-2013/",
+    "canonical": "https://justice.gov.et/am/directives/solid-waste-transportation-organizations-operating-directive-no-21-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/05/Solid-Waste-Transportation-Organizations-Operating-Directive-No.-21-2013-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Environmental Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4957,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/05/Solid-Waste-Transportation-Organizations-Operating-Directive-No.-21-2013-2.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1109-solid-waste-transportation-organizations-operating-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 867113,
+    "sha256": "d4444c6f3757df487994e2ea2b26d8a9116cc752bbaa5b7db3a0ae412c723f76"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1109,
+    "path": "/directives/solid-waste-transportation-organizations-operating-directive-no-21-2013/",
+    "featured_media": 32871,
+    "modified": "2025-05-06T21:12:19"
+  },
+  "paths": {
+    "dir": "directives/2019/1109-solid-waste-transportation-organizations-operating-directive",
+    "pdf": "directives/2019/1109-solid-waste-transportation-organizations-operating-directive/source.pdf",
+    "metadata": "directives/2019/1109-solid-waste-transportation-organizations-operating-directive/metadata.json",
+    "text": "directives/2019/1109-solid-waste-transportation-organizations-operating-directive/text.txt",
+    "content": "directives/2019/1109-solid-waste-transportation-organizations-operating-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:55.230Z",
+  "content": {
+    "file": "directives/2019/1109-solid-waste-transportation-organizations-operating-directive/content.txt",
+    "chars": 734
+  }
+}

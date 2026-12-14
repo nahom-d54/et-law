@@ -1,0 +1,64 @@
+{
+  "id": 1224,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directives for Sheds Built for Small and Marginal Uses,  Built by the Government and Various Charitable Organizations (Directive No. 77/2014)",
+    "am": "ለጥቃቅንና አነስተኛ አገልግሎት እንዲውሉ የተገነቡ ሼዶች፣ ተለጣፊ ሱቆችን፣ በመንግስትና በተለያዩ በበጎ አድራጎት ድርጅቶች ለተገነቡ መደብሮችን የወጣ መመሪያ ቁጥር 77/2014"
+  },
+  "document_number": "77/2014",
+  "date": "2019-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directives-for-sheds-built-for-small-and-marginal-uses-built-by-the-government-and-various-charitable-organizations-directive-no-77-2014/",
+    "canonical": "https://justice.gov.et/am/directives/directives-for-sheds-built-for-small-and-marginal-uses-built-by-the-government-and-various-charitable-organizations-directive-no-77-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/06/Directives-for-Sheds-Built-for-Small-and-Marginal-Uses-Built-by-the-Government-and-Various-Charitable-Organizations-Directive-No.-77-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Entrepreneurship & Small Business Development"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4586,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/06/Directives-for-Sheds-Built-for-Small-and-Marginal-Uses-Built-by-the-Government-and-Various-Charitable-Organizations-Directive-No.-77-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1224-directives-for-sheds-built-for-small-and-marginal-uses-built/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 697307,
+    "sha256": "5055b5da9161d4d60ccd635db1a8724bf247c3d5f678d35746124e8076201650"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1224,
+    "path": "/directives/directives-for-sheds-built-for-small-and-marginal-uses-built-by-the-government-and-various-charitable-organizations-directive-no-77-2014/",
+    "featured_media": 33305,
+    "modified": "2025-05-07T21:49:44"
+  },
+  "paths": {
+    "dir": "directives/2019/1224-directives-for-sheds-built-for-small-and-marginal-uses-built",
+    "pdf": "directives/2019/1224-directives-for-sheds-built-for-small-and-marginal-uses-built/source.pdf",
+    "metadata": "directives/2019/1224-directives-for-sheds-built-for-small-and-marginal-uses-built/metadata.json",
+    "text": "directives/2019/1224-directives-for-sheds-built-for-small-and-marginal-uses-built/text.txt",
+    "content": "directives/2019/1224-directives-for-sheds-built-for-small-and-marginal-uses-built/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:05.725Z",
+  "content": {
+    "file": "directives/2019/1224-directives-for-sheds-built-for-small-and-marginal-uses-built/content.txt",
+    "chars": 557
+  }
+}

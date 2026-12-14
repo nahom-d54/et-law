@@ -1,0 +1,66 @@
+{
+  "id": 1421,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Transfer NBE’s Foreign Exchange Functions to Commercial Banks (Amendment) (Directive No. 69/2020)",
+    "am": "የተሻሻለው የኢትዮጵያ ብሔራዊ ባንክን የውጭ ምንዛሬ ተግባራትን ወደ ንግድ ባንኮች ማስተላለፍ መመሪያ ቁጥር 69/2020"
+  },
+  "document_number": "69/2020",
+  "date": "2019-09-01",
+  "date_ethiopian": "ነሐሴ 26፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/transfer-nbes-foreign-exchange-functions-to-commercial-banks-amendment-directive-no-69-2020/",
+    "canonical": "https://justice.gov.et/am/directives/transfer-nbes-foreign-exchange-functions-to-commercial-banks-amendment-directive-no-69-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/09/Transfer-NBEs-Foreign-Exchange-Functions-to-Commercial-Banks-Amendment-Directive-No.-69-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/09/Transfer-NBEs-Foreign-Exchange-Functions-to-Commercial-Banks-Amendment-Directive-No.-69-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1421-transfer-nbes-foreign-exchange-functions-to-commercial-banks/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 164530,
+    "sha256": "026db445dea653c4e01724876e2f8c0327725afe2f3f4a4bbccfdc1ae3d0ed2a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1421,
+    "path": "/directives/transfer-nbes-foreign-exchange-functions-to-commercial-banks-amendment-directive-no-69-2020/",
+    "featured_media": 13614,
+    "modified": "2025-04-03T04:06:17"
+  },
+  "paths": {
+    "dir": "directives/2019/1421-transfer-nbes-foreign-exchange-functions-to-commercial-banks",
+    "pdf": "directives/2019/1421-transfer-nbes-foreign-exchange-functions-to-commercial-banks/source.pdf",
+    "metadata": "directives/2019/1421-transfer-nbes-foreign-exchange-functions-to-commercial-banks/metadata.json",
+    "text": "directives/2019/1421-transfer-nbes-foreign-exchange-functions-to-commercial-banks/text.txt",
+    "content": "directives/2019/1421-transfer-nbes-foreign-exchange-functions-to-commercial-banks/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:36.160Z",
+  "content": {
+    "file": "directives/2019/1421-transfer-nbes-foreign-exchange-functions-to-commercial-banks/content.txt",
+    "chars": 393
+  }
+}

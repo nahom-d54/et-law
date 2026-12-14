@@ -1,0 +1,66 @@
+{
+  "id": 1200,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa Athletics Federation Establishment and Regulations (Directive No. 54/2013)",
+    "am": "የአዲስ አበባ አትሌቲክስ ፌዴሬሽን መቋቋሚያና መተዳደሪያ መመሪያ ቁጥር 54/2013"
+  },
+  "document_number": "54/2013",
+  "date": "2019-12-11",
+  "date_ethiopian": "ታህሳስ 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-athletics-federation-establishment-and-regulations-directive-no-54-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-athletics-federation-establishment-and-regulations-directive-no-54-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/054-052-053-054-055-%E1%8B%A8%E1%8A%A0%E1%8B%B2%E1%88%B5-%E1%8A%A0%E1%89%A0%E1%89%A3-%E1%8A%A0%E1%89%B5%E1%88%8C%E1%89%B2%E1%8A%AD%E1%88%B5-%E1%8D%8C%E1%8B%B4%E1%88%AC%E1%88%BD%E1%8A%95-%E1%88%98%E1%89%8B%E1%89%8B%E1%88%9A%E1%8B%AB%E1%8A%93-%E1%88%98%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AA%E1%8B%AB-%E1%8B%B0%E1%8A%95%E1%89%A5_41.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Sports & Recreation"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      26425,
+      4562,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/054-052-053-054-055-%E1%8B%A8%E1%8A%A0%E1%8B%B2%E1%88%B5-%E1%8A%A0%E1%89%A0%E1%89%A3-%E1%8A%A0%E1%89%B5%E1%88%8C%E1%89%B2%E1%8A%AD%E1%88%B5-%E1%8D%8C%E1%8B%B4%E1%88%AC%E1%88%BD%E1%8A%95-%E1%88%98%E1%89%8B%E1%89%8B%E1%88%9A%E1%8B%AB%E1%8A%93-%E1%88%98%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AA%E1%8B%AB-%E1%8B%B0%E1%8A%95%E1%89%A5_41.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1200-addis-ababa-athletics-federation-establishment-and-regulatio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2480797,
+    "sha256": "1ab5015ae177035af3bac2f38f9c3031be7c322fc2357333d2434313a4c5c78f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1200,
+    "path": "/directives/addis-ababa-athletics-federation-establishment-and-regulations-directive-no-54-2013/",
+    "featured_media": 11045,
+    "modified": "2025-04-28T23:02:18"
+  },
+  "paths": {
+    "dir": "directives/2019/1200-addis-ababa-athletics-federation-establishment-and-regulatio",
+    "pdf": "directives/2019/1200-addis-ababa-athletics-federation-establishment-and-regulatio/source.pdf",
+    "metadata": "directives/2019/1200-addis-ababa-athletics-federation-establishment-and-regulatio/metadata.json",
+    "text": "directives/2019/1200-addis-ababa-athletics-federation-establishment-and-regulatio/text.txt",
+    "content": "directives/2019/1200-addis-ababa-athletics-federation-establishment-and-regulatio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:55.449Z",
+  "content": {
+    "file": "directives/2019/1200-addis-ababa-athletics-federation-establishment-and-regulatio/content.txt",
+    "chars": 1519
+  }
+}

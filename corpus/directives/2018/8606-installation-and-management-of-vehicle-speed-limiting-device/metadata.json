@@ -1,0 +1,66 @@
+{
+  "id": 8606,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Installation And Management Of Vehicle Speed Limiting Devices Directive No. 692/2013",
+    "am": "የተሽከርካሪዎች የፍጥነት መገደቢያ መሳሪያ ስለመግጠም እና ስለማስተዳደር የወጣ መመሪያ ቁጥር 692/2013"
+  },
+  "document_number": "692/2013",
+  "date": "2018-12-25",
+  "date_ethiopian": "ታህሳስ 16፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/installation-and-management-of-vehicle-speed-limiting-devices-directive-no-692-2013/",
+    "canonical": "https://justice.gov.et/am/directives/installation-and-management-of-vehicle-speed-limiting-devices-directive-no-692-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/12/Installation-And-Management-Of-Vehicle-Speed-Limiting-Devices-Directive-No.-692-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Safety & Security",
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37520,
+      4556,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/12/Installation-And-Management-Of-Vehicle-Speed-Limiting-Devices-Directive-No.-692-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/8606-installation-and-management-of-vehicle-speed-limiting-device/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6493308,
+    "sha256": "31ae8769efedaec18b4d9b0924922f2d63784d5164e002463a4e55f1a5226a21"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8606,
+    "path": "/directives/installation-and-management-of-vehicle-speed-limiting-devices-directive-no-692-2013/",
+    "featured_media": 34663,
+    "modified": "2025-05-14T11:34:19"
+  },
+  "paths": {
+    "dir": "directives/2018/8606-installation-and-management-of-vehicle-speed-limiting-device",
+    "pdf": "directives/2018/8606-installation-and-management-of-vehicle-speed-limiting-device/source.pdf",
+    "metadata": "directives/2018/8606-installation-and-management-of-vehicle-speed-limiting-device/metadata.json",
+    "text": "directives/2018/8606-installation-and-management-of-vehicle-speed-limiting-device/text.txt",
+    "content": "directives/2018/8606-installation-and-management-of-vehicle-speed-limiting-device/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:17.055Z",
+  "content": {
+    "file": "directives/2018/8606-installation-and-management-of-vehicle-speed-limiting-device/content.txt",
+    "chars": 483
+  }
+}

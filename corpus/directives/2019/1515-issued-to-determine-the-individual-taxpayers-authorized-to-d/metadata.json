@@ -1,0 +1,64 @@
+{
+  "id": 1515,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Individual Taxpayers Authorized to Deduct Business Profit Tax from the Accounts Payable (Directive No. 162/2013)",
+    "am": "ከተከፋይ ሂሳብ ላይ የንግድ ትርፍ ግብር ቀንሰው እንዲያስቀሩ ሃላፊት የተሰጣቸው ግለሰብ ታክስ ከፋዮችን ለመወሰን የወጣ የወጣ መመሪያ ቁጥር 162/2013"
+  },
+  "document_number": "162/2013",
+  "date": "2019-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issued-to-determine-the-individual-taxpayers-authorized-to-deduct-business-profit-tax-from-the-accounts-payable-directive-no-162-2013/",
+    "canonical": "https://justice.gov.et/am/directives/issued-to-determine-the-individual-taxpayers-authorized-to-deduct-business-profit-tax-from-the-accounts-payable-directive-no-162-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Guidelines-Issued-to-Determine-the-Individual-Taxpayers-Authorized-to-Deduct-Business-Profit-Tax-from-the-Accounts-Payable-Directive-No.-162-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Guidelines-Issued-to-Determine-the-Individual-Taxpayers-Authorized-to-Deduct-Business-Profit-Tax-from-the-Accounts-Payable-Directive-No.-162-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1515-issued-to-determine-the-individual-taxpayers-authorized-to-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7964539,
+    "sha256": "29ecb2abcc1441a4145a5423ca0fd95062b417eb26bbc325151ad2601d3910a8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1515,
+    "path": "/directives/issued-to-determine-the-individual-taxpayers-authorized-to-deduct-business-profit-tax-from-the-accounts-payable-directive-no-162-2013/",
+    "featured_media": 23386,
+    "modified": "2025-04-09T22:41:52"
+  },
+  "paths": {
+    "dir": "directives/2019/1515-issued-to-determine-the-individual-taxpayers-authorized-to-d",
+    "pdf": "directives/2019/1515-issued-to-determine-the-individual-taxpayers-authorized-to-d/source.pdf",
+    "metadata": "directives/2019/1515-issued-to-determine-the-individual-taxpayers-authorized-to-d/metadata.json",
+    "text": "directives/2019/1515-issued-to-determine-the-individual-taxpayers-authorized-to-d/text.txt",
+    "content": "directives/2019/1515-issued-to-determine-the-individual-taxpayers-authorized-to-d/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:31.934Z",
+  "content": {
+    "file": "directives/2019/1515-issued-to-determine-the-individual-taxpayers-authorized-to-d/content.txt",
+    "chars": 479
+  }
+}

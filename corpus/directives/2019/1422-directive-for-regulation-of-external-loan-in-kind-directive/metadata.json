@@ -1,0 +1,66 @@
+{
+  "id": 1422,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for Regulation of External Loan in Kind (Directive No. 70/2020)",
+    "am": "በዓይነት የውጭ ብድርን የሚቆጣጠር መመሪያ ቁጥር 70/2020"
+  },
+  "document_number": "70/2020",
+  "date": "2019-05-31",
+  "date_ethiopian": "ግንቦት 23፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-regulation-of-external-loan-in-kind-directive-no-70-2020/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-regulation-of-external-loan-in-kind-directive-no-70-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/05/Directive-for-Regulation-of-External-Loan-In-Kind-Directive-No.-70-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "International Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4563,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/05/Directive-for-Regulation-of-External-Loan-In-Kind-Directive-No.-70-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1422-directive-for-regulation-of-external-loan-in-kind-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 464573,
+    "sha256": "233ded1e1fad4ef31031a80f125ba29db64628be18b1797e36dc2878da63af9b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1422,
+    "path": "/directives/directive-for-regulation-of-external-loan-in-kind-directive-no-70-2020/",
+    "featured_media": 13619,
+    "modified": "2025-04-03T04:06:21"
+  },
+  "paths": {
+    "dir": "directives/2019/1422-directive-for-regulation-of-external-loan-in-kind-directive",
+    "pdf": "directives/2019/1422-directive-for-regulation-of-external-loan-in-kind-directive/source.pdf",
+    "metadata": "directives/2019/1422-directive-for-regulation-of-external-loan-in-kind-directive/metadata.json",
+    "text": "directives/2019/1422-directive-for-regulation-of-external-loan-in-kind-directive/text.txt",
+    "content": "directives/2019/1422-directive-for-regulation-of-external-loan-in-kind-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:59.040Z",
+  "content": {
+    "file": "directives/2019/1422-directive-for-regulation-of-external-loan-in-kind-directive/content.txt",
+    "chars": 945
+  }
+}

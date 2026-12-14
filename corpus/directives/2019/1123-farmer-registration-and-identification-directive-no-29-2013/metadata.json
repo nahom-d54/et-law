@@ -1,0 +1,64 @@
+{
+  "id": 1123,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Farmer Registration and Identification Directive No. 29/2013",
+    "am": "የአርሶ አደር የምዝገባና ልየታ መመሪያ ቁጥር 29/2013"
+  },
+  "document_number": "29/2013",
+  "date": "2019-09-12",
+  "date_ethiopian": "መስከረም 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/farmer-registration-and-identification-directive-no-29-2013/",
+    "canonical": "https://justice.gov.et/am/directives/farmer-registration-and-identification-directive-no-29-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/09/Farmer-Registration-and-Identification-Directive-No.-29-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/09/Farmer-Registration-and-Identification-Directive-No.-29-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1123-farmer-registration-and-identification-directive-no-29-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 484980,
+    "sha256": "b917cab69f6208dac4d3364a4e173159e3d4893fa7465e878c8936169076aaf7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1123,
+    "path": "/directives/farmer-registration-and-identification-directive-no-29-2013/",
+    "featured_media": 32886,
+    "modified": "2025-05-06T21:45:44"
+  },
+  "paths": {
+    "dir": "directives/2019/1123-farmer-registration-and-identification-directive-no-29-2013",
+    "pdf": "directives/2019/1123-farmer-registration-and-identification-directive-no-29-2013/source.pdf",
+    "metadata": "directives/2019/1123-farmer-registration-and-identification-directive-no-29-2013/metadata.json",
+    "text": "directives/2019/1123-farmer-registration-and-identification-directive-no-29-2013/text.txt",
+    "content": "directives/2019/1123-farmer-registration-and-identification-directive-no-29-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:41.095Z",
+  "content": {
+    "file": "directives/2019/1123-farmer-registration-and-identification-directive-no-29-2013/content.txt",
+    "chars": 1147
+  }
+}

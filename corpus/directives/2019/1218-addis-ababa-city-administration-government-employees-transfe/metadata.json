@@ -1,0 +1,66 @@
+{
+  "id": 1218,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Government Employees Transfer Implementation Guide (Directive No. 71/2014)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር የተሻሻለው የመንግስት ሠራተኞች የዝውውር አፈፃፀም መመሪያ ቁጥር 71/2014"
+  },
+  "document_number": "71/2014",
+  "date": "2019-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-government-employees-transfer-implementation-guide-directive-no-71-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-government-employees-transfer-implementation-guide-directive-no-71-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/06/Addis-Ababa-City-Administration-Government-Employees-Transfer-Implementation-Guide-Directive-No.-71-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/06/Addis-Ababa-City-Administration-Government-Employees-Transfer-Implementation-Guide-Directive-No.-71-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1218-addis-ababa-city-administration-government-employees-transfe/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 423803,
+    "sha256": "c4ae7d439466d20133efab9e4b6b3413d2c89076600bf2c24a7de5e3298dead2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1218,
+    "path": "/directives/addis-ababa-city-administration-government-employees-transfer-implementation-guide-directive-no-71-2014/",
+    "featured_media": 33297,
+    "modified": "2025-05-07T21:27:44"
+  },
+  "paths": {
+    "dir": "directives/2019/1218-addis-ababa-city-administration-government-employees-transfe",
+    "pdf": "directives/2019/1218-addis-ababa-city-administration-government-employees-transfe/source.pdf",
+    "metadata": "directives/2019/1218-addis-ababa-city-administration-government-employees-transfe/metadata.json",
+    "text": "directives/2019/1218-addis-ababa-city-administration-government-employees-transfe/text.txt",
+    "content": "directives/2019/1218-addis-ababa-city-administration-government-employees-transfe/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:02.835Z",
+  "content": {
+    "file": "directives/2019/1218-addis-ababa-city-administration-government-employees-transfe/content.txt",
+    "chars": 713
+  }
+}

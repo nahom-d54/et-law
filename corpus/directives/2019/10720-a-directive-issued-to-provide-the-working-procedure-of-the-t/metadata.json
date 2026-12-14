@@ -1,0 +1,68 @@
+{
+  "id": 10720,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive Issued to Provide the Working Procedure of the Technical Committee of the Ethiopian Construction Industry Council (Directive 756/2021)",
+    "am": "የኢትዮጵያ ኮንስትራክሽን ኢንዳስትሪ ምክር ቤት የቴክኒክ ኮሚቴ አሰራርና ተግባር ለመወሰን የወጣ መመሪያ ቁጥር 756/2013"
+  },
+  "document_number": "756/2013",
+  "date": "2019-01-01",
+  "date_ethiopian": "ታህሳስ 23፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-issued-to-provide-the-working-procedure-of-the-technique-committee-of-the-ethiopian-construction-industry-council-directive-756-2021/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-issued-to-provide-the-working-procedure-of-the-technique-committee-of-the-ethiopian-construction-industry-council-directive-756-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/01/A-Directive-Issued-to-Provide-the-Working-Procedure-of-the-Technical-Committee-of-the-Ethiopian-Construction-Industry-Council-Directive-756-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4770,
+      4443,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/01/A-Directive-Issued-to-Provide-the-Working-Procedure-of-the-Technical-Committee-of-the-Ethiopian-Construction-Industry-Council-Directive-756-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2019/10720-a-directive-issued-to-provide-the-working-procedure-of-the-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1963107,
+    "sha256": "e65051874d0777ff0deaa9b0212dd8b2ca778b9a970b8164e771f8cff8099b08"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10720,
+    "path": "/directives/a-directive-issued-to-provide-the-working-procedure-of-the-technique-committee-of-the-ethiopian-construction-industry-council-directive-756-2021/",
+    "featured_media": 34044,
+    "modified": "2025-05-11T21:26:06"
+  },
+  "paths": {
+    "dir": "directives/2019/10720-a-directive-issued-to-provide-the-working-procedure-of-the-t",
+    "pdf": "directives/2019/10720-a-directive-issued-to-provide-the-working-procedure-of-the-t/source.pdf",
+    "metadata": "directives/2019/10720-a-directive-issued-to-provide-the-working-procedure-of-the-t/metadata.json",
+    "text": "directives/2019/10720-a-directive-issued-to-provide-the-working-procedure-of-the-t/text.txt",
+    "content": "directives/2019/10720-a-directive-issued-to-provide-the-working-procedure-of-the-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:18.565Z",
+  "content": {
+    "file": "directives/2019/10720-a-directive-issued-to-provide-the-working-procedure-of-the-t/content.txt",
+    "chars": 624
+  }
+}

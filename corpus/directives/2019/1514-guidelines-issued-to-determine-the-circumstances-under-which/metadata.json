@@ -1,0 +1,64 @@
+{
+  "id": 1514,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued To Determine The Circumstances Under Which The Self-Tax Calculation Submitted By The Taxpayer Is Allowed To Be Amended (Directive No. 161/2013)",
+    "am": "ታክስ ከፋዩ የሚያቀርበውን የራስ ታክስ ስሌት እንዲሻሻል ስለሚፈቀድበት ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 161/2013"
+  },
+  "document_number": "161/2013",
+  "date": "2019-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-circumstances-under-which-the-self-tax-calculation-submitted-by-the-taxpayer-is-allowed-to-be-amended-directive-no-161-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-circumstances-under-which-the-self-tax-calculation-submitted-by-the-taxpayer-is-allowed-to-be-amended-directive-no-161-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Guidelines-Issued-to-Determine-the-Circumstances-Under-Which-the-Self-Tax-Calculation-Submitted-by-the-Taxpayer-is-Allowed-to-be-Amended-Directive-No.-161-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Guidelines-Issued-to-Determine-the-Circumstances-Under-Which-the-Self-Tax-Calculation-Submitted-by-the-Taxpayer-is-Allowed-to-be-Amended-Directive-No.-161-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1514-guidelines-issued-to-determine-the-circumstances-under-which/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 9291186,
+    "sha256": "643ec9c8100c3592084e8bab4562caec98a811f8f75e5033f2c07d4bdbb7c278"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1514,
+    "path": "/directives/guidelines-issued-to-determine-the-circumstances-under-which-the-self-tax-calculation-submitted-by-the-taxpayer-is-allowed-to-be-amended-directive-no-161-2013/",
+    "featured_media": 23383,
+    "modified": "2025-04-09T22:38:58"
+  },
+  "paths": {
+    "dir": "directives/2019/1514-guidelines-issued-to-determine-the-circumstances-under-which",
+    "pdf": "directives/2019/1514-guidelines-issued-to-determine-the-circumstances-under-which/source.pdf",
+    "metadata": "directives/2019/1514-guidelines-issued-to-determine-the-circumstances-under-which/metadata.json",
+    "text": "directives/2019/1514-guidelines-issued-to-determine-the-circumstances-under-which/text.txt",
+    "content": "directives/2019/1514-guidelines-issued-to-determine-the-circumstances-under-which/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:31.410Z",
+  "content": {
+    "file": "directives/2019/1514-guidelines-issued-to-determine-the-circumstances-under-which/content.txt",
+    "chars": 271
+  }
+}

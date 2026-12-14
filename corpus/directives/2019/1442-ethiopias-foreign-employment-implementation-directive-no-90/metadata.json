@@ -1,0 +1,66 @@
+{
+  "id": 1442,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopia's Foreign Employment Implementation Directive No. 90/2013",
+    "am": "የኢትዮጵያ የውጭ አገር ሥራ ሥምሪት አፈፃፀም መመሪያ ቁጥር 90/2013"
+  },
+  "document_number": "90/2013",
+  "date": "2019-12-28",
+  "date_ethiopian": "ታህሳስ 18፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopias-foreign-employment-implementation-directive-no-90-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopias-foreign-employment-implementation-directive-no-90-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/12/Ethiopias-Foreign-Employment-Implementation-Directive-No.-90-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment",
+      "National Identity & International Affairs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4455,
+      4505,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/12/Ethiopias-Foreign-Employment-Implementation-Directive-No.-90-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1442-ethiopias-foreign-employment-implementation-directive-no-90/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5888308,
+    "sha256": "f0d123395ba27dec1ace6e4c501a5824ecb96e365244dfd91ac4c01c7ed2db74"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1442,
+    "path": "/directives/ethiopias-foreign-employment-implementation-directive-no-90-2013/",
+    "featured_media": 13633,
+    "modified": "2025-04-03T04:16:54"
+  },
+  "paths": {
+    "dir": "directives/2019/1442-ethiopias-foreign-employment-implementation-directive-no-90",
+    "pdf": "directives/2019/1442-ethiopias-foreign-employment-implementation-directive-no-90/source.pdf",
+    "metadata": "directives/2019/1442-ethiopias-foreign-employment-implementation-directive-no-90/metadata.json",
+    "text": "directives/2019/1442-ethiopias-foreign-employment-implementation-directive-no-90/text.txt",
+    "content": "directives/2019/1442-ethiopias-foreign-employment-implementation-directive-no-90/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:59.431Z",
+  "content": {
+    "file": "directives/2019/1442-ethiopias-foreign-employment-implementation-directive-no-90/content.txt",
+    "chars": 148
+  }
+}

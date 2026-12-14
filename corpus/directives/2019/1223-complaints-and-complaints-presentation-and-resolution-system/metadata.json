@@ -1,0 +1,64 @@
+{
+  "id": 1223,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Complaints and Complaints Presentation and Resolution System Instruction (Directive No. 76/2014)",
+    "am": "የቅሬታና አቤቱታ አቀራረብና አፈታት ሥርዓት (መመሪያ ቁጥር 76/2014)"
+  },
+  "document_number": "76/2014",
+  "date": "2019-06-27",
+  "date_ethiopian": "ሰኔ 21፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/complaints-and-complaints-presentation-and-resolution-system-instruction-directive-no-76-2014/",
+    "canonical": "https://justice.gov.et/am/directives/complaints-and-complaints-presentation-and-resolution-system-instruction-directive-no-76-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/06/Complaints-and-Complaints-Presentation-and-Resolution-System-Instruction-Directive-No.-76-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/06/Complaints-and-Complaints-Presentation-and-Resolution-System-Instruction-Directive-No.-76-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1223-complaints-and-complaints-presentation-and-resolution-system/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 423419,
+    "sha256": "a036c38d6e8fc5eb210e7fa5261eed4928806b2e800b388afa72ea0775da9d85"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1223,
+    "path": "/directives/complaints-and-complaints-presentation-and-resolution-system-instruction-directive-no-76-2014/",
+    "featured_media": 33304,
+    "modified": "2025-05-07T21:49:14"
+  },
+  "paths": {
+    "dir": "directives/2019/1223-complaints-and-complaints-presentation-and-resolution-system",
+    "pdf": "directives/2019/1223-complaints-and-complaints-presentation-and-resolution-system/source.pdf",
+    "metadata": "directives/2019/1223-complaints-and-complaints-presentation-and-resolution-system/metadata.json",
+    "text": "directives/2019/1223-complaints-and-complaints-presentation-and-resolution-system/text.txt",
+    "content": "directives/2019/1223-complaints-and-complaints-presentation-and-resolution-system/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:20.682Z",
+  "content": {
+    "file": "directives/2019/1223-complaints-and-complaints-presentation-and-resolution-system/content.txt",
+    "chars": 713
+  }
+}
