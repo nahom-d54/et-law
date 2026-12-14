@@ -1,0 +1,64 @@
+{
+  "id": 8551,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Public Transport Return Journey Directive No. 675/2013",
+    "am": "የህዝብ ትራንስፖርት ማመላለሻ የጉዞ መመሪያ ቁጥር 675/2013"
+  },
+  "document_number": "675/2013",
+  "date": "2011-09-12",
+  "date_ethiopian": "መስከረም 1፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/public-transport-return-journey-directive-no-675-2013/",
+    "canonical": "https://justice.gov.et/am/directives/public-transport-return-journey-directive-no-675-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/09/Public-Transport-Return-Journey-Directive-No.-675-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37520,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/09/Public-Transport-Return-Journey-Directive-No.-675-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2011/8551-public-transport-return-journey-directive-no-675-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1440748,
+    "sha256": "bcd4d4c32ecd90cbd1c86a04b287351649db6b4b74605556a4b060329e388bc0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8551,
+    "path": "/directives/public-transport-return-journey-directive-no-675-2013/",
+    "featured_media": 34166,
+    "modified": "2025-05-12T14:54:34"
+  },
+  "paths": {
+    "dir": "directives/2011/8551-public-transport-return-journey-directive-no-675-2013",
+    "pdf": "directives/2011/8551-public-transport-return-journey-directive-no-675-2013/source.pdf",
+    "metadata": "directives/2011/8551-public-transport-return-journey-directive-no-675-2013/metadata.json",
+    "text": "directives/2011/8551-public-transport-return-journey-directive-no-675-2013/text.txt",
+    "content": "directives/2011/8551-public-transport-return-journey-directive-no-675-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:16.972Z",
+  "content": {
+    "file": "directives/2011/8551-public-transport-return-journey-directive-no-675-2013/content.txt",
+    "chars": 238
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1414,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to Directive No. 50/2020 (Directive No. 62/2020)",
+    "am": "መመሪያ ቁጥር 50/2020 ለማሻሻል የወጣ መመሪያ ቁጥር 62/2020"
+  },
+  "document_number": "62/2020",
+  "date": "2001-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 1993",
+  "ethiopian_year": 1993,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-directive-no-50-2020-directive-no-62-2020/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-directive-no-50-2020-directive-no-62-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2001/05/Amendment-to-Directive-No.-50-2020-Directive-No.-62-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2001/05/Amendment-to-Directive-No.-50-2020-Directive-No.-62-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2001/1414-amendment-to-directive-no-50-2020-directive-no-62-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 235006,
+    "sha256": "aa5c3c96f23e4a3bf7af2527b875e083f5085989da7f8a6e5aef86c86b86c456"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1414,
+    "path": "/directives/amendment-to-directive-no-50-2020-directive-no-62-2020/",
+    "featured_media": 13603,
+    "modified": "2025-04-03T04:05:58"
+  },
+  "paths": {
+    "dir": "directives/2001/1414-amendment-to-directive-no-50-2020-directive-no-62-2020",
+    "pdf": "directives/2001/1414-amendment-to-directive-no-50-2020-directive-no-62-2020/source.pdf",
+    "metadata": "directives/2001/1414-amendment-to-directive-no-50-2020-directive-no-62-2020/metadata.json",
+    "text": "directives/2001/1414-amendment-to-directive-no-50-2020-directive-no-62-2020/text.txt",
+    "content": "directives/2001/1414-amendment-to-directive-no-50-2020-directive-no-62-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:28.423Z",
+  "content": {
+    "file": "directives/2001/1414-amendment-to-directive-no-50-2020-directive-no-62-2020/content.txt",
+    "chars": 198
+  }
+}

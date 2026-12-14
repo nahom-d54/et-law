@@ -1,0 +1,66 @@
+{
+  "id": 1630,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on Professional Competency Certification Requirements for Applicants Seeking Consulting Service Licenses in the Mining Sector (Directive No. 277/2013)",
+    "am": "በማዕድን ሥራዎች ዘርፍ  የማማከር አገልግሎት ፍቃድ ለሚጠይቁ አመልካቾች የወጣ  የሙያ ብቃት ማረጋገጫ መስፈርት መመሪያ ቁጥር 277/2013"
+  },
+  "document_number": "277/2013",
+  "date": "1998-08-14",
+  "date_ethiopian": "ነሐሴ 8፥ 1990",
+  "ethiopian_year": 1990,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-professional-competency-certification-requirements-for-applicants-seeking-consulting-service-licenses-in-the-mining-sector-directive-no-277-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-professional-competency-certification-requirements-for-applicants-seeking-consulting-service-licenses-in-the-mining-sector-directive-no-277-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/1998/08/Directive-on-Professional-Competency-Certification-Requirements-for-Applicants-Seeking-Consulting-Service-Licenses-in-the-Mining-Sector-Directive-No.-277-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Mining & Natural Resources"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4507,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/1998/08/Directive-on-Professional-Competency-Certification-Requirements-for-Applicants-Seeking-Consulting-Service-Licenses-in-the-Mining-Sector-Directive-No.-277-2013.pdf",
+    "source": "catalog",
+    "file": "directives/1998/1630-directive-on-professional-competency-certification-requireme/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3783349,
+    "sha256": "10b46cb2f9573f44d3f2252921bf06e3857ec926a767410189bd696bb2d25bc4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1630,
+    "path": "/directives/directive-on-professional-competency-certification-requirements-for-applicants-seeking-consulting-service-licenses-in-the-mining-sector-directive-no-277-2013/",
+    "featured_media": 24886,
+    "modified": "2025-04-12T00:13:34"
+  },
+  "paths": {
+    "dir": "directives/1998/1630-directive-on-professional-competency-certification-requireme",
+    "pdf": "directives/1998/1630-directive-on-professional-competency-certification-requireme/source.pdf",
+    "metadata": "directives/1998/1630-directive-on-professional-competency-certification-requireme/metadata.json",
+    "text": "directives/1998/1630-directive-on-professional-competency-certification-requireme/text.txt",
+    "content": "directives/1998/1630-directive-on-professional-competency-certification-requireme/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:12.325Z",
+  "content": {
+    "file": "directives/1998/1630-directive-on-professional-competency-certification-requireme/content.txt",
+    "chars": 131
+  }
+}

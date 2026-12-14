@@ -1,0 +1,66 @@
+{
+  "id": 6593,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to Directive on Gold Trading (Directive No. 636/2021)",
+    "am": "ስለ ወርቅ ንግድ መመሪያ ማሻሻያ (መመሪያ ቁጥር 636/2021)"
+  },
+  "document_number": "636/2021",
+  "date": "2008-10-22",
+  "date_ethiopian": "ጥቅምት 12፥ 2001",
+  "ethiopian_year": 2001,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-directive-on-gold-trading-directive-no-636-2021/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-directive-on-gold-trading-directive-no-636-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2008/10/Amendment-to-Directive-on-Gold-Trading-Directive-No.-636-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Mining & Natural Resources",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4507,
+      4561,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2008/10/Amendment-to-Directive-on-Gold-Trading-Directive-No.-636-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2008/6593-amendment-to-directive-on-gold-trading-directive-no-636-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 411031,
+    "sha256": "ecf925c7da2b6815a3d24f5061ca1cbe839312ee93b61c550e157d9b004877c3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6593,
+    "path": "/directives/amendment-to-directive-on-gold-trading-directive-no-636-2021/",
+    "featured_media": 13771,
+    "modified": "2025-04-04T05:32:25"
+  },
+  "paths": {
+    "dir": "directives/2008/6593-amendment-to-directive-on-gold-trading-directive-no-636-2021",
+    "pdf": "directives/2008/6593-amendment-to-directive-on-gold-trading-directive-no-636-2021/source.pdf",
+    "metadata": "directives/2008/6593-amendment-to-directive-on-gold-trading-directive-no-636-2021/metadata.json",
+    "text": "directives/2008/6593-amendment-to-directive-on-gold-trading-directive-no-636-2021/text.txt",
+    "content": "directives/2008/6593-amendment-to-directive-on-gold-trading-directive-no-636-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:45.972Z",
+  "content": {
+    "file": "directives/2008/6593-amendment-to-directive-on-gold-trading-directive-no-636-2021/content.txt",
+    "chars": 711
+  }
+}

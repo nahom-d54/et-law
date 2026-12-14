@@ -1,0 +1,66 @@
+{
+  "id": 1181,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Instruction on the Issuance of Ownership Certification Maps for Religious Institutions in Addis Ababa City Administration (Directive No. 35/2013)",
+    "am": "በአዲስ አበባ ከተማ አስተዳደር ለሚገኙ የኃይማኖት ተቋማት የይዞታ ማረጋገጫ ካርታ ለመስጠት የወጣ የአሰራር መመሪያ ቁጥር 35/2013"
+  },
+  "document_number": "35/2013",
+  "date": "2011-10-12",
+  "date_ethiopian": "ጥቅምት 1፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/instruction-on-the-issuance-of-ownership-certification-maps-for-religious-institutions-in-addis-ababa-city-administration-directive-no-35-2013/",
+    "canonical": "https://justice.gov.et/am/directives/instruction-on-the-issuance-of-ownership-certification-maps-for-religious-institutions-in-addis-ababa-city-administration-directive-no-35-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/10/Instruction-on-the-Issuance-of-Ownership-Certification-Maps-for-Religious-Institutions-in-Addis-Ababa-City-Administration-Directive-No.-35-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Land Tenure & Ownership",
+      "Religious & Civil Society Affairs"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4474,
+      4504,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/10/Instruction-on-the-Issuance-of-Ownership-Certification-Maps-for-Religious-Institutions-in-Addis-Ababa-City-Administration-Directive-No.-35-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2011/1181-instruction-on-the-issuance-of-ownership-certification-maps/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5508849,
+    "sha256": "6c83cc614f323865496a99e81daede754a9cc2d600d784b8ebe9752f3fb5574a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1181,
+    "path": "/directives/instruction-on-the-issuance-of-ownership-certification-maps-for-religious-institutions-in-addis-ababa-city-administration-directive-no-35-2013/",
+    "featured_media": 32892,
+    "modified": "2025-05-06T22:09:19"
+  },
+  "paths": {
+    "dir": "directives/2011/1181-instruction-on-the-issuance-of-ownership-certification-maps",
+    "pdf": "directives/2011/1181-instruction-on-the-issuance-of-ownership-certification-maps/source.pdf",
+    "metadata": "directives/2011/1181-instruction-on-the-issuance-of-ownership-certification-maps/metadata.json",
+    "text": "directives/2011/1181-instruction-on-the-issuance-of-ownership-certification-maps/text.txt",
+    "content": "directives/2011/1181-instruction-on-the-issuance-of-ownership-certification-maps/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:19.042Z",
+  "content": {
+    "file": "directives/2011/1181-instruction-on-the-issuance-of-ownership-certification-maps/content.txt",
+    "chars": 1067
+  }
+}

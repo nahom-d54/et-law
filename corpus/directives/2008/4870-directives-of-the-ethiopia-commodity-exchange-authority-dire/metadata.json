@@ -1,0 +1,64 @@
+{
+  "id": 4870,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directives of the Ethiopia Commodity Exchange Authority Directive No. 551/2021 (As Amended)",
+    "am": "የኢትዮጵያ ምርት ገበያ ባለስልጣን መመሪያ ቁጥር 551/2021 (እንደተሻሻለው)"
+  },
+  "document_number": "551/2021",
+  "date": "2008-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2000",
+  "ethiopian_year": 2000,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directives-of-the-ethiopia-commodity-exchange-authority-directive-no-551-2021-as-amended/",
+    "canonical": "https://justice.gov.et/am/directives/directives-of-the-ethiopia-commodity-exchange-authority-directive-no-551-2021-as-amended/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2008/03/Directives-of-the-Ethiopia-Commodity-Exchange-Authority-Directives-No.-551-2021-As-Amended-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4491,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2008/03/Directives-of-the-Ethiopia-Commodity-Exchange-Authority-Directives-No.-551-2021-As-Amended-1.pdf",
+    "source": "catalog",
+    "file": "directives/2008/4870-directives-of-the-ethiopia-commodity-exchange-authority-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 948815,
+    "sha256": "ff1ad3133e5cbdbd739ec788f1fc26a328ff2543d6d2ef435782a92f431d1786"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4870,
+    "path": "/directives/directives-of-the-ethiopia-commodity-exchange-authority-directive-no-551-2021-as-amended/",
+    "featured_media": 7570,
+    "modified": "2025-02-13T12:50:05"
+  },
+  "paths": {
+    "dir": "directives/2008/4870-directives-of-the-ethiopia-commodity-exchange-authority-dire",
+    "pdf": "directives/2008/4870-directives-of-the-ethiopia-commodity-exchange-authority-dire/source.pdf",
+    "metadata": "directives/2008/4870-directives-of-the-ethiopia-commodity-exchange-authority-dire/metadata.json",
+    "text": "directives/2008/4870-directives-of-the-ethiopia-commodity-exchange-authority-dire/text.txt",
+    "content": "directives/2008/4870-directives-of-the-ethiopia-commodity-exchange-authority-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:40.924Z",
+  "content": {
+    "file": "directives/2008/4870-directives-of-the-ethiopia-commodity-exchange-authority-dire/content.txt",
+    "chars": 690
+  }
+}

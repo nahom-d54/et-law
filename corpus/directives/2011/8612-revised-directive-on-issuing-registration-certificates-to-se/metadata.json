@@ -1,0 +1,66 @@
+{
+  "id": 8612,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Directive on Issuing Registration Certificates to Selected Consulting Firms for the Coordinated Housing Development Program and Other Government Projects (Directive No. 698/2013)",
+    "am": "በተቀናጀ የቤቶች ልማት ፕሮግራም እና ሌሎች የመንግስት ፕሮጀክቶች ለተመረጡ አማካሪ አሀዶች የተሻሻለ የምዝገባ ምስክር ወረቀት ለመስጠት የወጣ መመሪያ ቁጥር 698/2013"
+  },
+  "document_number": "698/2013",
+  "date": "2011-01-15",
+  "date_ethiopian": "ታህሳስ 27፥ 2003",
+  "ethiopian_year": 2003,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-directive-on-issuing-registration-certificates-to-selected-consulting-firms-for-the-coordinated-housing-development-program-and-other-government-projects-directive-no-698-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-directive-on-issuing-registration-certificates-to-selected-consulting-firms-for-the-coordinated-housing-development-program-and-other-government-projects-directive-no-698-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/01/Revised-Directive-on-Issuing-Registration-Certificates-to-Selected-Consulting-Firms-for-the-Coordinated-Housing-Development-Program-and-Other-Government-Projects-Directive-No.-698-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Licensing & Permits",
+      "Social Development Programs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37616,
+      4584,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/01/Revised-Directive-on-Issuing-Registration-Certificates-to-Selected-Consulting-Firms-for-the-Coordinated-Housing-Development-Program-and-Other-Government-Projects-Directive-No.-698-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2011/8612-revised-directive-on-issuing-registration-certificates-to-se/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1471128,
+    "sha256": "1954b6e1772cf4173ec6ea4b68b44fade40d972fed61ad526297829819ce7183"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8612,
+    "path": "/directives/revised-directive-on-issuing-registration-certificates-to-selected-consulting-firms-for-the-coordinated-housing-development-program-and-other-government-projects-directive-no-698-2013/",
+    "featured_media": 34669,
+    "modified": "2025-05-14T11:42:20"
+  },
+  "paths": {
+    "dir": "directives/2011/8612-revised-directive-on-issuing-registration-certificates-to-se",
+    "pdf": "directives/2011/8612-revised-directive-on-issuing-registration-certificates-to-se/source.pdf",
+    "metadata": "directives/2011/8612-revised-directive-on-issuing-registration-certificates-to-se/metadata.json",
+    "text": "directives/2011/8612-revised-directive-on-issuing-registration-certificates-to-se/text.txt",
+    "content": "directives/2011/8612-revised-directive-on-issuing-registration-certificates-to-se/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:11.408Z",
+  "content": {
+    "file": "directives/2011/8612-revised-directive-on-issuing-registration-certificates-to-se/content.txt",
+    "chars": 1013
+  }
+}

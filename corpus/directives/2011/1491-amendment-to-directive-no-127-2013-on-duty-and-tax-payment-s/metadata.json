@@ -1,0 +1,66 @@
+{
+  "id": 1491,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to Directive No. 127/2013 on Duty and Tax Payment Status of Severely Damaged Vehicles Imported Into the Country Duty and Tax Free (Directive No. 138/2013)",
+    "am": "የመመሪያ ቁጥር 127/2013 ከቀረጥና ታክስ ነፃ ወደ አገር ውስጥ ገብተው ከፍተኛ ጉዳት የደረሰባቸው ተሽከርካሪዎች የቀረጥና ታክስ አከፋፈል ሁኔታ ለመወሰን የወጣ መመሪያ ማሻሻያ መመሪያ ቁጥር 138/2013"
+  },
+  "document_number": "138/2013",
+  "date": "2011-11-10",
+  "date_ethiopian": "ጥቅምት 30፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-directive-no-127-2013-on-duty-and-tax-payment-status-of-severely-damaged-vehicles-imported-into-the-country-duty-and-tax-free-directive-no-138-2013/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-directive-no-127-2013-on-duty-and-tax-payment-status-of-severely-damaged-vehicles-imported-into-the-country-duty-and-tax-free-directive-no-138-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/11/Amendment-to-Directive-No.-127-2013-on-Duty-and-Tax-Payment-Status-of-Severely-Damaged-Vehicles-Imported-Into-the-Country-Duty-and-Tax-Free-Directive-No.-138-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/11/Amendment-to-Directive-No.-127-2013-on-Duty-and-Tax-Payment-Status-of-Severely-Damaged-Vehicles-Imported-Into-the-Country-Duty-and-Tax-Free-Directive-No.-138-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2011/1491-amendment-to-directive-no-127-2013-on-duty-and-tax-payment-s/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4141444,
+    "sha256": "d0d98edf0bb3fd858fdca0eb664cb87a7f3725ba09393426fef30b831f97b6ea"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1491,
+    "path": "/directives/amendment-to-directive-no-127-2013-on-duty-and-tax-payment-status-of-severely-damaged-vehicles-imported-into-the-country-duty-and-tax-free-directive-no-138-2013/",
+    "featured_media": 22898,
+    "modified": "2025-04-08T01:37:52"
+  },
+  "paths": {
+    "dir": "directives/2011/1491-amendment-to-directive-no-127-2013-on-duty-and-tax-payment-s",
+    "pdf": "directives/2011/1491-amendment-to-directive-no-127-2013-on-duty-and-tax-payment-s/source.pdf",
+    "metadata": "directives/2011/1491-amendment-to-directive-no-127-2013-on-duty-and-tax-payment-s/metadata.json",
+    "text": "directives/2011/1491-amendment-to-directive-no-127-2013-on-duty-and-tax-payment-s/text.txt",
+    "content": "directives/2011/1491-amendment-to-directive-no-127-2013-on-duty-and-tax-payment-s/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:22.042Z",
+  "content": {
+    "file": "directives/2011/1491-amendment-to-directive-no-127-2013-on-duty-and-tax-payment-s/content.txt",
+    "chars": 342
+  }
+}

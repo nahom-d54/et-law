@@ -1,0 +1,66 @@
+{
+  "id": 1474,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Transfer of Value Added Tax, Pretax Payment and Other Collective Income Collected from Taxpayers of the State Government and City Administration (Directive No. 122/2013)",
+    "am": "የክልል መንግስታትና ከተማ አስተዳደር ግብር ከፋዮች የሚሰበሰብ የተጨማሪ እሴት ታክስ፣ ቅድመ ታክስ ክፍያ እና ሌሎች የጋራ ገቢዎች ስለሚተላለፉበት አሰራር የወጣ መመሪያ ቁጥር 122/2013"
+  },
+  "document_number": "122/2013",
+  "date": "2008-11-26",
+  "date_ethiopian": "ኅዳር 17፥ 2001",
+  "ethiopian_year": 2001,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/transfer-of-value-added-tax-pretax-payment-and-other-collective-income-collected-from-taxpayers-of-the-state-government-and-city-administration-directive-no-122-2013/",
+    "canonical": "https://justice.gov.et/am/directives/transfer-of-value-added-tax-pretax-payment-and-other-collective-income-collected-from-taxpayers-of-the-state-government-and-city-administration-directive-no-122-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Transfer-of-Value-Added-Tax-Pretax-Payment-and-Other-Collective-Income-Collected-from-Taxpayers-of-the-State-Government-and-City-Administration-Directive-No.-122-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Federalism & Regional States",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4441,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Transfer-of-Value-Added-Tax-Pretax-Payment-and-Other-Collective-Income-Collected-from-Taxpayers-of-the-State-Government-and-City-Administration-Directive-No.-122-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2008/1474-transfer-of-value-added-tax-pretax-payment-and-other-collect/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2065003,
+    "sha256": "f6640f935975a8517543566f5cc938a3d5cf1c737a20d03aa84c4651e277e405"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1474,
+    "path": "/directives/transfer-of-value-added-tax-pretax-payment-and-other-collective-income-collected-from-taxpayers-of-the-state-government-and-city-administration-directive-no-122-2013/",
+    "featured_media": 22881,
+    "modified": "2025-04-08T00:27:36"
+  },
+  "paths": {
+    "dir": "directives/2008/1474-transfer-of-value-added-tax-pretax-payment-and-other-collect",
+    "pdf": "directives/2008/1474-transfer-of-value-added-tax-pretax-payment-and-other-collect/source.pdf",
+    "metadata": "directives/2008/1474-transfer-of-value-added-tax-pretax-payment-and-other-collect/metadata.json",
+    "text": "directives/2008/1474-transfer-of-value-added-tax-pretax-payment-and-other-collect/text.txt",
+    "content": "directives/2008/1474-transfer-of-value-added-tax-pretax-payment-and-other-collect/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:47.669Z",
+  "content": {
+    "file": "directives/2008/1474-transfer-of-value-added-tax-pretax-payment-and-other-collect/content.txt",
+    "chars": 679
+  }
+}

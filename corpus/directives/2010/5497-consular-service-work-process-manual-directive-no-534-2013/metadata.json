@@ -1,0 +1,66 @@
+{
+  "id": 5497,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Consular Service Work Process Manual (Directive No. 534/2013)",
+    "am": "የቆንጽላ አገልግሎት የሥራ ሂደት ማንዋል (መመሪያ ቁጥር 534/2013)"
+  },
+  "document_number": "534/2013",
+  "date": "2010-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2002",
+  "ethiopian_year": 2002,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/consular-service-work-process-manual-directive-no-534-2013/",
+    "canonical": "https://justice.gov.et/am/directives/consular-service-work-process-manual-directive-no-534-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2010/06/Consular-Service-Work-Process-Manual-Directive-No.-534-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2010/06/Consular-Service-Work-Process-Manual-Directive-No.-534-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2010/5497-consular-service-work-process-manual-directive-no-534-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 798566,
+    "sha256": "14f11fec9f6f7b8891f9ee918eeed7ec7a6486f74783812890c30e59d25b18dd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5497,
+    "path": "/directives/consular-service-work-process-manual-directive-no-534-2013/",
+    "featured_media": 33946,
+    "modified": "2025-05-11T15:10:02"
+  },
+  "paths": {
+    "dir": "directives/2010/5497-consular-service-work-process-manual-directive-no-534-2013",
+    "pdf": "directives/2010/5497-consular-service-work-process-manual-directive-no-534-2013/source.pdf",
+    "metadata": "directives/2010/5497-consular-service-work-process-manual-directive-no-534-2013/metadata.json",
+    "text": "directives/2010/5497-consular-service-work-process-manual-directive-no-534-2013/text.txt",
+    "content": "directives/2010/5497-consular-service-work-process-manual-directive-no-534-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:04.307Z",
+  "content": {
+    "file": "directives/2010/5497-consular-service-work-process-manual-directive-no-534-2013/content.txt",
+    "chars": 539
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1202,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Health Extension Package Implementation Guide (Directive No. 56/2013)",
+    "am": "የአዲስ አበባ ከተማ ጤና ኤክስቴንሽን ፖኬጅ የአፈፃፀም መመሪያ ቁጥር 56/2013"
+  },
+  "document_number": "56/2013",
+  "date": "2009-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2001",
+  "ethiopian_year": 2001,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-health-extension-package-implementation-guide-directive-no-56-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-health-extension-package-implementation-guide-directive-no-56-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2009/05/Addis-Ababa-City-Health-Extension-Package-Implementation-Guide-Directive-No.-56-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Healthcare Services"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      36327,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2009/05/Addis-Ababa-City-Health-Extension-Package-Implementation-Guide-Directive-No.-56-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2009/1202-addis-ababa-city-health-extension-package-implementation-gui/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1117164,
+    "sha256": "9b8ecd2b97b2570fbf4b54e90b5c2740aeb85fab65034127a30d423527130499"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1202,
+    "path": "/directives/addis-ababa-city-health-extension-package-implementation-guide-directive-no-56-2013/",
+    "featured_media": 33283,
+    "modified": "2025-05-07T20:51:16"
+  },
+  "paths": {
+    "dir": "directives/2009/1202-addis-ababa-city-health-extension-package-implementation-gui",
+    "pdf": "directives/2009/1202-addis-ababa-city-health-extension-package-implementation-gui/source.pdf",
+    "metadata": "directives/2009/1202-addis-ababa-city-health-extension-package-implementation-gui/metadata.json",
+    "text": "directives/2009/1202-addis-ababa-city-health-extension-package-implementation-gui/text.txt",
+    "content": "directives/2009/1202-addis-ababa-city-health-extension-package-implementation-gui/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:53.634Z",
+  "content": {
+    "file": "directives/2009/1202-addis-ababa-city-health-extension-package-implementation-gui/content.txt",
+    "chars": 1095
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 5518,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Product Market Payment and Settlement Guarantee Fund (Directive No. 540/2013)",
+    "am": "የምርት ገበያ የክፍያና ርክክብ ዋስትና ፈንድ (መመሪያ ቁጥር 540/2013)"
+  },
+  "document_number": "540/2013",
+  "date": "2011-01-24",
+  "date_ethiopian": "ጥር 16፥ 2003",
+  "ethiopian_year": 2003,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/product-market-payment-and-settlement-guarantee-fund-directive-no-540-2013/",
+    "canonical": "https://justice.gov.et/am/directives/product-market-payment-and-settlement-guarantee-fund-directive-no-540-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/01/Product-Market-Payment-and-Settlement-Guarantee-Fund-Directive-No.-540-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/01/Product-Market-Payment-and-Settlement-Guarantee-Fund-Directive-No.-540-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2011/5518-product-market-payment-and-settlement-guarantee-fund-directi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 691525,
+    "sha256": "9e427268957d1e23d53401d2ee89496d2c37dfdb5bf65e3161d7fb6ba40f0b78"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5518,
+    "path": "/directives/product-market-payment-and-settlement-guarantee-fund-directive-no-540-2013/",
+    "featured_media": 33761,
+    "modified": "2025-05-10T19:32:19"
+  },
+  "paths": {
+    "dir": "directives/2011/5518-product-market-payment-and-settlement-guarantee-fund-directi",
+    "pdf": "directives/2011/5518-product-market-payment-and-settlement-guarantee-fund-directi/source.pdf",
+    "metadata": "directives/2011/5518-product-market-payment-and-settlement-guarantee-fund-directi/metadata.json",
+    "text": "directives/2011/5518-product-market-payment-and-settlement-guarantee-fund-directi/text.txt",
+    "content": "directives/2011/5518-product-market-payment-and-settlement-guarantee-fund-directi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:11.688Z",
+  "content": {
+    "file": "directives/2011/5518-product-market-payment-and-settlement-guarantee-fund-directi/content.txt",
+    "chars": 348
+  }
+}

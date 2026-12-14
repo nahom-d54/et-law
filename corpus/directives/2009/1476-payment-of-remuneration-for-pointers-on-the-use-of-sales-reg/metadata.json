@@ -1,0 +1,66 @@
+{
+  "id": 1476,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines on the Payment of Rewards for Suggestions on the Use of Sales Registration Tools (Directive No. 124/2013)",
+    "am": "በሽያጭ መመዝገብያ መሣሪያ አጠቃቀም ላይ ለሚቀርቡ ጥቆማዎች ወሮታ ስለሚከፈልበት ሁኔታ የወጣ መመሪያ ቁጥር 124/2013"
+  },
+  "document_number": "124/2013",
+  "date": "2009-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2001",
+  "ethiopian_year": 2001,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/payment-of-remuneration-for-pointers-on-the-use-of-sales-registration-tools-directive-no-124-2013/",
+    "canonical": "https://justice.gov.et/am/directives/payment-of-remuneration-for-pointers-on-the-use-of-sales-registration-tools-directive-no-124-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2009/08/Guidelines-on-the-Payment-of-Rewards-for-Suggestions-on-the-Use-of-Sales-Registration-Tools-Directive-No.-124-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Technology (FinTech)",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4567,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2009/08/Guidelines-on-the-Payment-of-Rewards-for-Suggestions-on-the-Use-of-Sales-Registration-Tools-Directive-No.-124-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2009/1476-payment-of-remuneration-for-pointers-on-the-use-of-sales-reg/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2044018,
+    "sha256": "301792440ed61a84a1088ff8e3ba6a5521c209dde5f334a91f94340fd4da8c87"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1476,
+    "path": "/directives/payment-of-remuneration-for-pointers-on-the-use-of-sales-registration-tools-directive-no-124-2013/",
+    "featured_media": 21971,
+    "modified": "2025-04-05T04:36:34"
+  },
+  "paths": {
+    "dir": "directives/2009/1476-payment-of-remuneration-for-pointers-on-the-use-of-sales-reg",
+    "pdf": "directives/2009/1476-payment-of-remuneration-for-pointers-on-the-use-of-sales-reg/source.pdf",
+    "metadata": "directives/2009/1476-payment-of-remuneration-for-pointers-on-the-use-of-sales-reg/metadata.json",
+    "text": "directives/2009/1476-payment-of-remuneration-for-pointers-on-the-use-of-sales-reg/text.txt",
+    "content": "directives/2009/1476-payment-of-remuneration-for-pointers-on-the-use-of-sales-reg/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:56.839Z",
+  "content": {
+    "file": "directives/2009/1476-payment-of-remuneration-for-pointers-on-the-use-of-sales-reg/content.txt",
+    "chars": 253
+  }
+}

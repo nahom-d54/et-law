@@ -1,0 +1,64 @@
+{
+  "id": 1877,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Asset and Document Handling in the Privatization Process (Directive 519/2013)",
+    "am": "በፕራይቬታይዜሽን ሂደት የንብረትና ሰነድ ርክክብ መመሪያ ቁጥር 519/2013"
+  },
+  "document_number": "519/2013",
+  "date": "2009-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2001",
+  "ethiopian_year": 2001,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/asset-and-document-handling-in-the-privatization-process-directive-519-2013/",
+    "canonical": "https://justice.gov.et/am/directives/asset-and-document-handling-in-the-privatization-process-directive-519-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2009/08/519-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2009/08/519-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2009/1877-asset-and-document-handling-in-the-privatization-process-dir/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 407664,
+    "sha256": "98b2be3e268797b1468fae7de834b1b763956c04b2a26b66bdb0bfa259e56256"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1877,
+    "path": "/directives/asset-and-document-handling-in-the-privatization-process-directive-519-2013/",
+    "featured_media": 33375,
+    "modified": "2025-05-08T09:20:25"
+  },
+  "paths": {
+    "dir": "directives/2009/1877-asset-and-document-handling-in-the-privatization-process-dir",
+    "pdf": "directives/2009/1877-asset-and-document-handling-in-the-privatization-process-dir/source.pdf",
+    "metadata": "directives/2009/1877-asset-and-document-handling-in-the-privatization-process-dir/metadata.json",
+    "text": "directives/2009/1877-asset-and-document-handling-in-the-privatization-process-dir/text.txt",
+    "content": "directives/2009/1877-asset-and-document-handling-in-the-privatization-process-dir/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:58.283Z",
+  "content": {
+    "file": "directives/2009/1877-asset-and-document-handling-in-the-privatization-process-dir/content.txt",
+    "chars": 510
+  }
+}

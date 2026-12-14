@@ -1,0 +1,66 @@
+{
+  "id": 1629,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for the Utilization of Ethanol-Benzene Blend Fuel (Directive No. 276/2013)",
+    "am": "የኢታኖል ቤንዚን ድብልቅ ነዳጅ ጥቅም ላይ ለማዋል የወጣ መመሪያ ቁጥር 276/2013"
+  },
+  "document_number": "276/2013",
+  "date": "2000-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 1992",
+  "ethiopian_year": 1992,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-the-utilization-of-ethanol-benzene-blend-fuel-directive-no-276-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-the-utilization-of-ethanol-benzene-blend-fuel-directive-no-276-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2000/03/Directive-for-the-Utilization-of-Ethanol-Benzene-Blend-Fuel-Directive-No.-276-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Renewable Resources",
+      "Environmental Protection & Sustainability"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4502,
+      4476,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2000/03/Directive-for-the-Utilization-of-Ethanol-Benzene-Blend-Fuel-Directive-No.-276-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2000/1629-directive-for-the-utilization-of-ethanol-benzene-blend-fuel/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2711498,
+    "sha256": "1dd3a33ac03ffc4e853634aa98b025121599b19fe55cc990e2610575d0fecfde"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1629,
+    "path": "/directives/directive-for-the-utilization-of-ethanol-benzene-blend-fuel-directive-no-276-2013/",
+    "featured_media": 24882,
+    "modified": "2025-04-12T00:05:37"
+  },
+  "paths": {
+    "dir": "directives/2000/1629-directive-for-the-utilization-of-ethanol-benzene-blend-fuel",
+    "pdf": "directives/2000/1629-directive-for-the-utilization-of-ethanol-benzene-blend-fuel/source.pdf",
+    "metadata": "directives/2000/1629-directive-for-the-utilization-of-ethanol-benzene-blend-fuel/metadata.json",
+    "text": "directives/2000/1629-directive-for-the-utilization-of-ethanol-benzene-blend-fuel/text.txt",
+    "content": "directives/2000/1629-directive-for-the-utilization-of-ethanol-benzene-blend-fuel/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:20.681Z",
+  "content": {
+    "file": "directives/2000/1629-directive-for-the-utilization-of-ethanol-benzene-blend-fuel/content.txt",
+    "chars": 856
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 8611,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Directive on Issuing Registration Certificates to Selected Contractors for the Coordinated Housing Development Program and Other Government Projects (Directive No. 697/2013)",
+    "am": "በተቀናጀ የቤቶች ልማት ፕሮግራም እና ሌሎች የመንግስት ፕሮጀክቶች ለተመረጡ ሥራ ተቋራጮች የተሻሻለ የምዝገባ ምስክር ወረቀት ለመስጠት የወጣ መመሪያ (መመሪያ ቁጥር 697/2013)"
+  },
+  "document_number": "697/2013",
+  "date": "2011-02-09",
+  "date_ethiopian": "የካቲት 1፥ 2003",
+  "ethiopian_year": 2003,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-directive-on-issuing-registration-certificates-to-selected-contractors-for-the-coordinated-housing-development-program-and-other-government-projects-directive-no-697-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-directive-on-issuing-registration-certificates-to-selected-contractors-for-the-coordinated-housing-development-program-and-other-government-projects-directive-no-697-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/02/Revised-Directive-on-Issuing-Registration-Certificates-to-Selected-Contractors-for-the-Coordinated-Housing-Development-Program-and-Other-Government-Projects-Directive-No.-697-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4560,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/02/Revised-Directive-on-Issuing-Registration-Certificates-to-Selected-Contractors-for-the-Coordinated-Housing-Development-Program-and-Other-Government-Projects-Directive-No.-697-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2011/8611-revised-directive-on-issuing-registration-certificates-to-se/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1461780,
+    "sha256": "9827eafdb879e6b04fdae21dfdeda4b30b4cd9d12ecee58c45ceb8f41d59c0de"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8611,
+    "path": "/directives/revised-directive-on-issuing-registration-certificates-to-selected-contractors-for-the-coordinated-housing-development-program-and-other-government-projects-directive-no-697-2013/",
+    "featured_media": 34668,
+    "modified": "2025-05-14T11:40:39"
+  },
+  "paths": {
+    "dir": "directives/2011/8611-revised-directive-on-issuing-registration-certificates-to-se",
+    "pdf": "directives/2011/8611-revised-directive-on-issuing-registration-certificates-to-se/source.pdf",
+    "metadata": "directives/2011/8611-revised-directive-on-issuing-registration-certificates-to-se/metadata.json",
+    "text": "directives/2011/8611-revised-directive-on-issuing-registration-certificates-to-se/text.txt",
+    "content": "directives/2011/8611-revised-directive-on-issuing-registration-certificates-to-se/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:12.254Z",
+  "content": {
+    "file": "directives/2011/8611-revised-directive-on-issuing-registration-certificates-to-se/content.txt",
+    "chars": 1120
+  }
+}

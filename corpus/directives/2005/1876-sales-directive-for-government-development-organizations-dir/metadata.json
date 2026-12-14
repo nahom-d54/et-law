@@ -1,0 +1,64 @@
+{
+  "id": 1876,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Sales Directive for Government Development Organizations Directive No. 518/2013",
+    "am": "የመንግስት የልማት ድርጅቶች የሽያጭ መመሪያ ቁጥር 518/2013"
+  },
+  "document_number": "518/2013",
+  "date": "2005-09-01",
+  "date_ethiopian": "ጥር 15፥ 2013",
+  "ethiopian_year": 1997,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/sales-directive-for-government-development-organizations-directive-no-518-2013/",
+    "canonical": "https://justice.gov.et/am/directives/sales-directive-for-government-development-organizations-directive-no-518-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2005/09/518-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4883,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2005/09/518-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2005/1876-sales-directive-for-government-development-organizations-dir/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 226006,
+    "sha256": "d130ab091d9361efc135dbfff44a36875b80340895b9eaaa87c98354e14e45e6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1876,
+    "path": "/directives/sales-directive-for-government-development-organizations-directive-no-518-2013/",
+    "featured_media": 33374,
+    "modified": "2025-05-08T09:17:24"
+  },
+  "paths": {
+    "dir": "directives/2005/1876-sales-directive-for-government-development-organizations-dir",
+    "pdf": "directives/2005/1876-sales-directive-for-government-development-organizations-dir/source.pdf",
+    "metadata": "directives/2005/1876-sales-directive-for-government-development-organizations-dir/metadata.json",
+    "text": "directives/2005/1876-sales-directive-for-government-development-organizations-dir/text.txt",
+    "content": "directives/2005/1876-sales-directive-for-government-development-organizations-dir/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:38.027Z",
+  "content": {
+    "file": "directives/2005/1876-sales-directive-for-government-development-organizations-dir/content.txt",
+    "chars": 314
+  }
+}

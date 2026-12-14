@@ -1,0 +1,64 @@
+{
+  "id": 1413,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to Directive No. 50/2020 (Directive No. 61/2020)",
+    "am": "መመሪያ ቁጥር 50/2020 ለማሻሻል የወጣ መመሪያ ቁጥር 61/2020"
+  },
+  "document_number": "61/2020",
+  "date": "2001-12-01",
+  "date_ethiopian": "ኅዳር 22፥ 1994",
+  "ethiopian_year": 1994,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-directive-no-50-2020-directive-no-61-2020/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-directive-no-50-2020-directive-no-61-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2001/12/Amendment-to-Directive-No.-50-2020-Directive-No.-61-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2001/12/Amendment-to-Directive-No.-50-2020-Directive-No.-61-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2001/1413-amendment-to-directive-no-50-2020-directive-no-61-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 247443,
+    "sha256": "89b59893546334e18d3f6a40f8ee240de8c8428972bc0aeb0478187cd7f825f4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1413,
+    "path": "/directives/amendment-to-directive-no-50-2020-directive-no-61-2020/",
+    "featured_media": 13601,
+    "modified": "2025-04-03T04:05:55"
+  },
+  "paths": {
+    "dir": "directives/2001/1413-amendment-to-directive-no-50-2020-directive-no-61-2020",
+    "pdf": "directives/2001/1413-amendment-to-directive-no-50-2020-directive-no-61-2020/source.pdf",
+    "metadata": "directives/2001/1413-amendment-to-directive-no-50-2020-directive-no-61-2020/metadata.json",
+    "text": "directives/2001/1413-amendment-to-directive-no-50-2020-directive-no-61-2020/text.txt",
+    "content": "directives/2001/1413-amendment-to-directive-no-50-2020-directive-no-61-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:32.669Z",
+  "content": {
+    "file": "directives/2001/1413-amendment-to-directive-no-50-2020-directive-no-61-2020/content.txt",
+    "chars": 216
+  }
+}

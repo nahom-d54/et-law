@@ -1,0 +1,66 @@
+{
+  "id": 1607,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Conditions Under Which Ethiopian Foreign Relations Service Personnel Who Return From Missions Can Import Their Personal Vehicles and Personal Appliances Duty-Free (Directive No. 254/2013)",
+    "am": "በውጭ አገር የኢትዮጵያ ሚሲዮኖች አገልግለው የሚመለሱ ዲፕሎማቶች ለግል መጠቀሚያ የሚውል ተሸከርካሪ እና የግል መገልገያ ዕቃዎቻቸውን ከቀረጥ ነፃ የሚያስገቡበት ሁኔታ ለመወሰን የወጣ መመሪያ 254/2013"
+  },
+  "document_number": "254/2013",
+  "date": "2008-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2001",
+  "ethiopian_year": 2001,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/conditions-under-which-ethiopian-foreign-relations-service-personnel-who-return-from-missions-can-import-their-personal-vehicles-and-personal-appliances-duty-free-directive-no-254-2013/",
+    "canonical": "https://justice.gov.et/am/directives/conditions-under-which-ethiopian-foreign-relations-service-personnel-who-return-from-missions-can-import-their-personal-vehicles-and-personal-appliances-duty-free-directive-no-254-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2008/09/Conditions-Under-Which-Ethiopian-Foreign-Relations-Service-Personnel-Who-Return-From-Missions-Can-Import-Their-Personal-Vehicles-and-Personal-Appliances-Duty-Free-Directive-No.-254-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4768,
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2008/09/Conditions-Under-Which-Ethiopian-Foreign-Relations-Service-Personnel-Who-Return-From-Missions-Can-Import-Their-Personal-Vehicles-and-Personal-Appliances-Duty-Free-Directive-No.-254-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2008/1607-conditions-under-which-ethiopian-foreign-relations-service-p/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 420618,
+    "sha256": "23dd5c83ae5c77915328a786424489d8e782c783cdf4c283dbdf2b6535a7e9fa"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1607,
+    "path": "/directives/conditions-under-which-ethiopian-foreign-relations-service-personnel-who-return-from-missions-can-import-their-personal-vehicles-and-personal-appliances-duty-free-directive-no-254-2013/",
+    "featured_media": 13706,
+    "modified": "2025-04-03T04:53:52"
+  },
+  "paths": {
+    "dir": "directives/2008/1607-conditions-under-which-ethiopian-foreign-relations-service-p",
+    "pdf": "directives/2008/1607-conditions-under-which-ethiopian-foreign-relations-service-p/source.pdf",
+    "metadata": "directives/2008/1607-conditions-under-which-ethiopian-foreign-relations-service-p/metadata.json",
+    "text": "directives/2008/1607-conditions-under-which-ethiopian-foreign-relations-service-p/text.txt",
+    "content": "directives/2008/1607-conditions-under-which-ethiopian-foreign-relations-service-p/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:45.459Z",
+  "content": {
+    "file": "directives/2008/1607-conditions-under-which-ethiopian-foreign-relations-service-p/content.txt",
+    "chars": 300
+  }
+}

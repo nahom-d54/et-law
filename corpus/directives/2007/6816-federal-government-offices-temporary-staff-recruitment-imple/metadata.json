@@ -1,0 +1,66 @@
+{
+  "id": 6816,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Government Offices Temporary Staff Recruitment Implementation Guidelines (Directive No. 413/2013)",
+    "am": "የፌዴራል መንግስት መሥሪያ ቤቶች የጊዜያዊ ሠራተኞች ቅጥር አፈጻጸም መመሪያ  ቁጥር 413/2013"
+  },
+  "document_number": "413/2013",
+  "date": "2007-11-11",
+  "date_ethiopian": "ኅዳር 1፥ 2000",
+  "ethiopian_year": 2000,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-government-offices-temporary-staff-recruitment-implementation-guidelines-directive-no-413-2013/",
+    "canonical": "https://justice.gov.et/am/directives/federal-government-offices-temporary-staff-recruitment-implementation-guidelines-directive-no-413-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2007/11/Federal-Government-Offices-Temporary-Staff-Recruitment-Implementation-Guidelines-Directive-No.-413-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2007/11/Federal-Government-Offices-Temporary-Staff-Recruitment-Implementation-Guidelines-Directive-No.-413-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2007/6816-federal-government-offices-temporary-staff-recruitment-imple/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 280946,
+    "sha256": "70106bf8be9b4408e09d81399ecbb04cecd2bb2451837bd1b5e9e7b3fe6c0da5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6816,
+    "path": "/directives/federal-government-offices-temporary-staff-recruitment-implementation-guidelines-directive-no-413-2013/",
+    "featured_media": 30655,
+    "modified": "2025-04-30T11:23:54"
+  },
+  "paths": {
+    "dir": "directives/2007/6816-federal-government-offices-temporary-staff-recruitment-imple",
+    "pdf": "directives/2007/6816-federal-government-offices-temporary-staff-recruitment-imple/source.pdf",
+    "metadata": "directives/2007/6816-federal-government-offices-temporary-staff-recruitment-imple/metadata.json",
+    "text": "directives/2007/6816-federal-government-offices-temporary-staff-recruitment-imple/text.txt",
+    "content": "directives/2007/6816-federal-government-offices-temporary-staff-recruitment-imple/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:39.715Z",
+  "content": {
+    "file": "directives/2007/6816-federal-government-offices-temporary-staff-recruitment-imple/content.txt",
+    "chars": 357
+  }
+}

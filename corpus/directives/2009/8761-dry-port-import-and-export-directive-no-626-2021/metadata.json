@@ -1,0 +1,60 @@
+{
+  "id": 8761,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Dry Port Import and Export Directive No. 626/2021",
+    "am": "የደረቅ ወደብ አስመጪ እና ላኪ መመሪያ ቁጥር 626/2021"
+  },
+  "document_number": "626/2021",
+  "date": "2009-04-03",
+  "date_ethiopian": "መጋቢት 25፥ 2001",
+  "ethiopian_year": 2001,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/dry-port-import-and-export-directive-no-626-2021/",
+    "canonical": "https://justice.gov.et/am/directives/dry-port-import-and-export-directive-no-626-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Dry-Port-Import-and-Export-Directive-No.-626-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4602,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Dry-Port-Import-and-Export-Directive-No.-626-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2009/8761-dry-port-import-and-export-directive-no-626-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 560111,
+    "sha256": "21d86fd9f4ef7b54973f8630a3b39b1f03cb3e82ebdab81034a96853843d84c7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8761,
+    "path": "/directives/dry-port-import-and-export-directive-no-626-2021/",
+    "featured_media": 8764,
+    "modified": "2025-04-18T09:48:55"
+  },
+  "paths": {
+    "dir": "directives/2009/8761-dry-port-import-and-export-directive-no-626-2021",
+    "pdf": "directives/2009/8761-dry-port-import-and-export-directive-no-626-2021/source.pdf",
+    "metadata": "directives/2009/8761-dry-port-import-and-export-directive-no-626-2021/metadata.json",
+    "text": "directives/2009/8761-dry-port-import-and-export-directive-no-626-2021/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:21:50.927Z"
+}

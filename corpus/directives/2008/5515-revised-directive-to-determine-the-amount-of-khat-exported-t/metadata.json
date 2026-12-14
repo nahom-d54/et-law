@@ -1,0 +1,66 @@
+{
+  "id": 5515,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Directive to Determine the Amount of Khat Exported to Djibouti Through Khat Export Associations and Private Khat Exporters (Directive No. 538/2013)",
+    "am": "በጫት ላኪ ማህበራት እና በግል ጫት ላኪዎች አማካኝነት ወደ ጅቡቲ የሚላከውን የጫት መጠን ለመወሰን ተሻሽሎ የወጣ መመሪያ ቁጥር 538/2013"
+  },
+  "document_number": "538/2013",
+  "date": "2008-05-22",
+  "date_ethiopian": "ግንቦት 14፥ 2000",
+  "ethiopian_year": 2000,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-directive-to-determine-the-amount-of-khat-exported-to-djibouti-through-khat-export-associations-and-private-khat-exporters-directive-no-538-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-directive-to-determine-the-amount-of-khat-exported-to-djibouti-through-khat-export-associations-and-private-khat-exporters-directive-no-538-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2008/05/Revised-Directive-to-Determine-the-Amount-of-Khat-Exported-to-Djibouti-Through-Khat-Export-Associations-and-Private-Khat-Exporters-Directive-No.-538-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export Regulations",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4604,
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2008/05/Revised-Directive-to-Determine-the-Amount-of-Khat-Exported-to-Djibouti-Through-Khat-Export-Associations-and-Private-Khat-Exporters-Directive-No.-538-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2008/5515-revised-directive-to-determine-the-amount-of-khat-exported-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1904091,
+    "sha256": "c0e436cf339b059528bc4ba38996610349880a3e778eec4900f828e467a7acfb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5515,
+    "path": "/directives/revised-directive-to-determine-the-amount-of-khat-exported-to-djibouti-through-khat-export-associations-and-private-khat-exporters-directive-no-538-2013/",
+    "featured_media": 33790,
+    "modified": "2025-05-10T20:36:16"
+  },
+  "paths": {
+    "dir": "directives/2008/5515-revised-directive-to-determine-the-amount-of-khat-exported-t",
+    "pdf": "directives/2008/5515-revised-directive-to-determine-the-amount-of-khat-exported-t/source.pdf",
+    "metadata": "directives/2008/5515-revised-directive-to-determine-the-amount-of-khat-exported-t/metadata.json",
+    "text": "directives/2008/5515-revised-directive-to-determine-the-amount-of-khat-exported-t/text.txt",
+    "content": "directives/2008/5515-revised-directive-to-determine-the-amount-of-khat-exported-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:43.692Z",
+  "content": {
+    "file": "directives/2008/5515-revised-directive-to-determine-the-amount-of-khat-exported-t/content.txt",
+    "chars": 96
+  }
+}

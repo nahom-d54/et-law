@@ -1,0 +1,60 @@
+{
+  "id": 6300,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment of Limitation on Open Foreign Currency Position of Banks (Directive No. 593/2021)",
+    "am": "በባንኮች ክፍት የውጭ ምንዛሪ አቀማመጥ ላይ ገደብ ማሻሻያ መመሪያ ቁጥር 593/2021"
+  },
+  "document_number": "593/2021",
+  "date": "2001-10-24",
+  "date_ethiopian": "ጥቅምት 14፥ 1994",
+  "ethiopian_year": 1994,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-of-limitation-on-open-foreign-currency-position-of-banks-directive-no-593-2021/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-of-limitation-on-open-foreign-currency-position-of-banks-directive-no-593-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2001/10/Amendment-of-Limitation-on-Open-Foreign-Currency-Position-of-Banks-Directive-No.-593-2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2001/10/Amendment-of-Limitation-on-Open-Foreign-Currency-Position-of-Banks-Directive-No.-593-2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2001/6300-amendment-of-limitation-on-open-foreign-currency-position-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 289200,
+    "sha256": "445c9924181eb5ee92db220b6298dc95a16ec724a357777ac9f1c7e0d894ed6b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6300,
+    "path": "/directives/amendment-of-limitation-on-open-foreign-currency-position-of-banks-directive-no-593-2021/",
+    "featured_media": 33827,
+    "modified": "2025-05-10T23:35:16"
+  },
+  "paths": {
+    "dir": "directives/2001/6300-amendment-of-limitation-on-open-foreign-currency-position-of",
+    "pdf": "directives/2001/6300-amendment-of-limitation-on-open-foreign-currency-position-of/source.pdf",
+    "metadata": "directives/2001/6300-amendment-of-limitation-on-open-foreign-currency-position-of/metadata.json",
+    "text": "directives/2001/6300-amendment-of-limitation-on-open-foreign-currency-position-of/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:21:31.191Z"
+}

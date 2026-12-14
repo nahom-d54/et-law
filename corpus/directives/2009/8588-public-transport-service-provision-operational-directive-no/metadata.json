@@ -1,0 +1,64 @@
+{
+  "id": 8588,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Public Transport Service Provision Operational Directive No. 677/2013",
+    "am": "የሕዝብ ትራንስፖርት አገልግሎት አሰጣጥ የአሠራር መመሪያ ቁጥር 677/2013"
+  },
+  "document_number": "677/2013",
+  "date": "2009-04-08",
+  "date_ethiopian": "መጋቢት 30፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/public-transport-service-provision-operational-directive-no-677-2013/",
+    "canonical": "https://justice.gov.et/am/directives/public-transport-service-provision-operational-directive-no-677-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2009/04/Public-Transport-Service-Provision-Operational-Directive-No.-677-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37520,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2009/04/Public-Transport-Service-Provision-Operational-Directive-No.-677-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2009/8588-public-transport-service-provision-operational-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 23980065,
+    "sha256": "0a71eb716e3daa149c75fb5afdc5d8cdd3770bba5f16d5e054f698e4e756c933"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8588,
+    "path": "/directives/public-transport-service-provision-operational-directive-no-677-2013/",
+    "featured_media": 34642,
+    "modified": "2025-05-14T10:33:15"
+  },
+  "paths": {
+    "dir": "directives/2009/8588-public-transport-service-provision-operational-directive-no",
+    "pdf": "directives/2009/8588-public-transport-service-provision-operational-directive-no/source.pdf",
+    "metadata": "directives/2009/8588-public-transport-service-provision-operational-directive-no/metadata.json",
+    "text": "directives/2009/8588-public-transport-service-provision-operational-directive-no/text.txt",
+    "content": "directives/2009/8588-public-transport-service-provision-operational-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:51.124Z",
+  "content": {
+    "file": "directives/2009/8588-public-transport-service-provision-operational-directive-no/content.txt",
+    "chars": 1009
+  }
+}

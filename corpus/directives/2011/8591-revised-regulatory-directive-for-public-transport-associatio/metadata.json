@@ -1,0 +1,66 @@
+{
+  "id": 8591,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Regulatory Directive For Public Transport Associations And Organizations Engaged In Return Transport Services, as Amended in 2003 (Directive No. 679/2013)",
+    "am": "በሕዝብ ማመላለሻ ትራንስፖርት ለተሰማሩና ለተደራጁ ትራንስፖርት ማህበራትና ድርጅቶች በ2003 ዓ.ም ተሻሽሎ የተዘጋጀ መተዳደሪያ ደንብ (መመሪያ ቁጥር 679/2013)"
+  },
+  "document_number": "679/2013",
+  "date": "2011-09-26",
+  "date_ethiopian": "መስከረም 15፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-regulatory-directive-for-public-transport-associations-and-organizations-engaged-in-return-transport-services-as-amended-in-2003-directive-no-679-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-regulatory-directive-for-public-transport-associations-and-organizations-engaged-in-return-transport-services-as-amended-in-2003-directive-no-679-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/09/Revised-Regulatory-Directive-For-Public-Transport-Associations-And-Organizations-Engaged-In-Return-Transport-Services-as-Amended-in-2003-Directive-No.-679-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      37520,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/09/Revised-Regulatory-Directive-For-Public-Transport-Associations-And-Organizations-Engaged-In-Return-Transport-Services-as-Amended-in-2003-Directive-No.-679-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2011/8591-revised-regulatory-directive-for-public-transport-associatio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1783166,
+    "sha256": "98212b3ff43908406954a538a02fa4330a51f188eadbb652839e75b4cc3fb832"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8591,
+    "path": "/directives/revised-regulatory-directive-for-public-transport-associations-and-organizations-engaged-in-return-transport-services-as-amended-in-2003-directive-no-679-2013/",
+    "featured_media": 34644,
+    "modified": "2025-05-14T10:38:32"
+  },
+  "paths": {
+    "dir": "directives/2011/8591-revised-regulatory-directive-for-public-transport-associatio",
+    "pdf": "directives/2011/8591-revised-regulatory-directive-for-public-transport-associatio/source.pdf",
+    "metadata": "directives/2011/8591-revised-regulatory-directive-for-public-transport-associatio/metadata.json",
+    "text": "directives/2011/8591-revised-regulatory-directive-for-public-transport-associatio/text.txt",
+    "content": "directives/2011/8591-revised-regulatory-directive-for-public-transport-associatio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:18.763Z",
+  "content": {
+    "file": "directives/2011/8591-revised-regulatory-directive-for-public-transport-associatio/content.txt",
+    "chars": 1164
+  }
+}

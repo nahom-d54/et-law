@@ -1,0 +1,64 @@
+{
+  "id": 7352,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Railway Corporation Managers' Administration Regulation (Directive No. 653/2013)",
+    "am": "የኢትዮጵያ ምድር ባቡር ኮርፖሬሽን የሥራ መሪዎች መተዳደሪያ ደንብ (መመሪያ ቁጥር 653/2013)"
+  },
+  "document_number": "653/2013",
+  "date": "2009-02-26",
+  "date_ethiopian": "የካቲት 9፥ 2001",
+  "ethiopian_year": 2001,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-railway-corporation-managers-administration-regulation-directive-no-653-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-railway-corporation-managers-administration-regulation-directive-no-653-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2009/02/Ethiopian-Railway-Corporation-Managers-Administration-Regulation-Directive-No.-653-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2009/02/Ethiopian-Railway-Corporation-Managers-Administration-Regulation-Directive-No.-653-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2009/7352-ethiopian-railway-corporation-managers-administration-regula/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 596598,
+    "sha256": "db655c4b0cf99da37d1ed83301f337b43b859e47acd32806fb38de789b5f0a68"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7352,
+    "path": "/directives/ethiopian-railway-corporation-managers-administration-regulation-directive-no-653-2013/",
+    "featured_media": 34160,
+    "modified": "2025-05-12T14:38:50"
+  },
+  "paths": {
+    "dir": "directives/2009/7352-ethiopian-railway-corporation-managers-administration-regula",
+    "pdf": "directives/2009/7352-ethiopian-railway-corporation-managers-administration-regula/source.pdf",
+    "metadata": "directives/2009/7352-ethiopian-railway-corporation-managers-administration-regula/metadata.json",
+    "text": "directives/2009/7352-ethiopian-railway-corporation-managers-administration-regula/text.txt",
+    "content": "directives/2009/7352-ethiopian-railway-corporation-managers-administration-regula/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:50.250Z",
+  "content": {
+    "file": "directives/2009/7352-ethiopian-railway-corporation-managers-administration-regula/content.txt",
+    "chars": 660
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1752,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Education Policy & Guidelines (Directive No. 394/2013)",
+    "am": "የትምህርት ፖሊሲ እና መመሪያዎች (መመሪያ ቁጥር 394/2013)"
+  },
+  "document_number": "394/2013",
+  "date": "2009-05-01",
+  "date_ethiopian": "ሚያዝያ 23፥ 2001",
+  "ethiopian_year": 2001,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/education-policy-guidelines-directive-no-394-2013/",
+    "canonical": "https://justice.gov.et/am/directives/education-policy-guidelines-directive-no-394-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2009/05/Education-Policy-Guidelines-Directive-No.-394-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2009/05/Education-Policy-Guidelines-Directive-No.-394-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2009/1752-education-policy-guidelines-directive-no-394-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 239745,
+    "sha256": "622f57ec0c94ce4910987514a056002aa31ecd4f8e5787a80b5257c7274db0a9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1752,
+    "path": "/directives/education-policy-guidelines-directive-no-394-2013/",
+    "featured_media": 13736,
+    "modified": "2025-04-03T05:37:51"
+  },
+  "paths": {
+    "dir": "directives/2009/1752-education-policy-guidelines-directive-no-394-2013",
+    "pdf": "directives/2009/1752-education-policy-guidelines-directive-no-394-2013/source.pdf",
+    "metadata": "directives/2009/1752-education-policy-guidelines-directive-no-394-2013/metadata.json",
+    "text": "directives/2009/1752-education-policy-guidelines-directive-no-394-2013/text.txt",
+    "content": "directives/2009/1752-education-policy-guidelines-directive-no-394-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:53.177Z",
+  "content": {
+    "file": "directives/2009/1752-education-policy-guidelines-directive-no-394-2013/content.txt",
+    "chars": 2304
+  }
+}

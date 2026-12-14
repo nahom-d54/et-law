@@ -1,0 +1,64 @@
+{
+  "id": 1568,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Conditions Under Which Goods Are Temporarily Imported Into the Country and Remain in the Country, and the Implementation of Duties and Taxes (Directive No. 215/2013)",
+    "am": "ዕቃዎች በጊዜያዊነት አገር ውሰጥ የሚገቡበትና በአገር ውስጥ የሚቀሩበት ሁኔታ እና የቀረጥና ታክስ አፈፃፀም (መመሪያ ቁጥር 215/2013)"
+  },
+  "document_number": "215/2013",
+  "date": "2009-12-11",
+  "date_ethiopian": "ታኅሣሥ 2፥ 2002",
+  "ethiopian_year": 2002,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/conditions-under-which-goods-are-temporarily-imported-into-the-country-and-remain-in-the-country-and-the-implementation-of-duties-and-taxes-directive-no-215-2013/",
+    "canonical": "https://justice.gov.et/am/directives/conditions-under-which-goods-are-temporarily-imported-into-the-country-and-remain-in-the-country-and-the-implementation-of-duties-and-taxes-directive-no-215-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2009/12/Conditions-Under-Which-Goods-Are-Temporarily-Imported-Into-the-Country-and-Remain-in-the-Country-and-the-Implementation-of-Duties-and-Taxes-Directive-No.-215-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2009/12/Conditions-Under-Which-Goods-Are-Temporarily-Imported-Into-the-Country-and-Remain-in-the-Country-and-the-Implementation-of-Duties-and-Taxes-Directive-No.-215-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2009/1568-conditions-under-which-goods-are-temporarily-imported-into-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 289616,
+    "sha256": "e13c4370366b6c1f7af02e0f62dbca7389ce1d7d0e1804ad8d667ebb15e7fe2c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1568,
+    "path": "/directives/conditions-under-which-goods-are-temporarily-imported-into-the-country-and-remain-in-the-country-and-the-implementation-of-duties-and-taxes-directive-no-215-2013/",
+    "featured_media": 23964,
+    "modified": "2025-04-10T14:13:12"
+  },
+  "paths": {
+    "dir": "directives/2009/1568-conditions-under-which-goods-are-temporarily-imported-into-t",
+    "pdf": "directives/2009/1568-conditions-under-which-goods-are-temporarily-imported-into-t/source.pdf",
+    "metadata": "directives/2009/1568-conditions-under-which-goods-are-temporarily-imported-into-t/metadata.json",
+    "text": "directives/2009/1568-conditions-under-which-goods-are-temporarily-imported-into-t/text.txt",
+    "content": "directives/2009/1568-conditions-under-which-goods-are-temporarily-imported-into-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:59.887Z",
+  "content": {
+    "file": "directives/2009/1568-conditions-under-which-goods-are-temporarily-imported-into-t/content.txt",
+    "chars": 499
+  }
+}

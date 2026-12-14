@@ -1,0 +1,66 @@
+{
+  "id": 1879,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Technical and Vocational Education and Training Institutions Program Registration and Accreditation Licensing (Directive No. 521/2013)",
+    "am": "የቴክኒክና ሙያ ትምህርትና ስልጠና ተቋማት የኘሮግራም ምዝገባና የዕውቅና ፈቃድ አሰጣጥ መመሪያ ቁጥር 521/2013"
+  },
+  "document_number": "521/2013",
+  "date": "2011-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2003",
+  "ethiopian_year": 2003,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/technical-and-vocational-education-and-training-institutions-program-registration-and-accreditation-licensing-directive-no-521-2013/",
+    "canonical": "https://justice.gov.et/am/directives/technical-and-vocational-education-and-training-institutions-program-registration-and-accreditation-licensing-directive-no-521-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/06/521-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Training",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4590,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/06/521-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2011/1879-technical-and-vocational-education-and-training-institutions/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 19393719,
+    "sha256": "7e73302e53831d2889e478dfb5457ef76d5d422d903b076088d894b95a6820db"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1879,
+    "path": "/directives/technical-and-vocational-education-and-training-institutions-program-registration-and-accreditation-licensing-directive-no-521-2013/",
+    "featured_media": 33379,
+    "modified": "2025-05-08T09:27:36"
+  },
+  "paths": {
+    "dir": "directives/2011/1879-technical-and-vocational-education-and-training-institutions",
+    "pdf": "directives/2011/1879-technical-and-vocational-education-and-training-institutions/source.pdf",
+    "metadata": "directives/2011/1879-technical-and-vocational-education-and-training-institutions/metadata.json",
+    "text": "directives/2011/1879-technical-and-vocational-education-and-training-institutions/text.txt",
+    "content": "directives/2011/1879-technical-and-vocational-education-and-training-institutions/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:16.220Z",
+  "content": {
+    "file": "directives/2011/1879-technical-and-vocational-education-and-training-institutions/content.txt",
+    "chars": 1687
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1569,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Tax Treatment of Windfall Profits Earned by Banks (Directive No. 216/2013)",
+    "am": "ባንኮች ባገኙት ንፋስ አመጣሽ ገቢ ላይ ግብር የሚከፈልበትን ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 216/2013"
+  },
+  "document_number": "216/2013",
+  "date": "2010-12-02",
+  "date_ethiopian": "ኅዳር 23፥ 2003",
+  "ethiopian_year": 2003,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/bank-windfall-profits-directive-no-216-2013/",
+    "canonical": "https://justice.gov.et/am/directives/bank-windfall-profits-directive-no-216-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2010/12/Tax-Treatment-of-Windfall-Profits-Earned-by-Banks-Directive-No.-216-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Accounting & Taxation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4890,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2010/12/Tax-Treatment-of-Windfall-Profits-Earned-by-Banks-Directive-No.-216-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2010/1569-bank-windfall-profits-directive-no-216-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 318160,
+    "sha256": "a2ddfae9d35a6a3348efb4ea9d5006b1608d4dd308f381c78a36fc971a9c28d8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1569,
+    "path": "/directives/bank-windfall-profits-directive-no-216-2013/",
+    "featured_media": 23968,
+    "modified": "2025-04-10T14:16:29"
+  },
+  "paths": {
+    "dir": "directives/2010/1569-bank-windfall-profits-directive-no-216-2013",
+    "pdf": "directives/2010/1569-bank-windfall-profits-directive-no-216-2013/source.pdf",
+    "metadata": "directives/2010/1569-bank-windfall-profits-directive-no-216-2013/metadata.json",
+    "text": "directives/2010/1569-bank-windfall-profits-directive-no-216-2013/text.txt",
+    "content": "directives/2010/1569-bank-windfall-profits-directive-no-216-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:08.417Z",
+  "content": {
+    "file": "directives/2010/1569-bank-windfall-profits-directive-no-216-2013/content.txt",
+    "chars": 379
+  }
+}

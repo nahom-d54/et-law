@@ -1,0 +1,66 @@
+{
+  "id": 5421,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Program Registration and Accreditation License Issuance for Technical and Vocational Education and Training Institutions (Directive No. 524/2013)",
+    "am": "የቴክኒክና ሙያ ትምህርትና ስልጠና ተቋማት የፕሮግራም ምዝገባና የዕውቅና ፈቃድ አሰጣጥ (መመሪያ ቁጥር 524/2013)"
+  },
+  "document_number": "524/2013",
+  "date": "2011-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2003",
+  "ethiopian_year": 2003,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/program-registration-and-accreditation-license-issuance-for-technical-and-vocational-education-and-training-institutions-directive-no-524-2013/",
+    "canonical": "https://justice.gov.et/am/directives/program-registration-and-accreditation-license-issuance-for-technical-and-vocational-education-and-training-institutions-directive-no-524-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/06/524-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Education & Training"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4590,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/06/524-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2011/5421-program-registration-and-accreditation-license-issuance-for/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 19394384,
+    "sha256": "326107e535f0c3a776a2da80907875d28d77f025c4171760ac5b8fc038058893"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5421,
+    "path": "/directives/program-registration-and-accreditation-license-issuance-for-technical-and-vocational-education-and-training-institutions-directive-no-524-2013/",
+    "featured_media": 33386,
+    "modified": "2025-05-08T09:46:40"
+  },
+  "paths": {
+    "dir": "directives/2011/5421-program-registration-and-accreditation-license-issuance-for",
+    "pdf": "directives/2011/5421-program-registration-and-accreditation-license-issuance-for/source.pdf",
+    "metadata": "directives/2011/5421-program-registration-and-accreditation-license-issuance-for/metadata.json",
+    "text": "directives/2011/5421-program-registration-and-accreditation-license-issuance-for/text.txt",
+    "content": "directives/2011/5421-program-registration-and-accreditation-license-issuance-for/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:16.677Z",
+  "content": {
+    "file": "directives/2011/5421-program-registration-and-accreditation-license-issuance-for/content.txt",
+    "chars": 1686
+  }
+}

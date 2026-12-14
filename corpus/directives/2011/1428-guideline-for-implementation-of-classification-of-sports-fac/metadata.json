@@ -1,0 +1,66 @@
+{
+  "id": 1428,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guideline for Implementation of Classification of Sports Facilities (Directive No. 76/2013)",
+    "am": "የስፖርት ማዘውተሪያ ስፍራዎች የደረጃ ምደባ አፈፃፀም መመሪያ ቁጥር 76/2013"
+  },
+  "document_number": "76/2013",
+  "date": "2011-10-12",
+  "date_ethiopian": "ጥቅምት 1÷ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guideline-for-implementation-of-classification-of-sports-facilities-directive-no-76-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guideline-for-implementation-of-classification-of-sports-facilities-directive-no-76-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/10/Guideline-for-Implementation-of-Classification-of-Sports-Facilities-Directive-No.-76-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Sports & Recreation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4562,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/10/Guideline-for-Implementation-of-Classification-of-Sports-Facilities-Directive-No.-76-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2011/1428-guideline-for-implementation-of-classification-of-sports-fac/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2342360,
+    "sha256": "b5eb5a9e2cb90ba4cb8e85f1d9701d59028165e9cac8271e0f4a70d5bc699242"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1428,
+    "path": "/directives/guideline-for-implementation-of-classification-of-sports-facilities-directive-no-76-2013/",
+    "featured_media": 20177,
+    "modified": "2025-04-03T18:02:31"
+  },
+  "paths": {
+    "dir": "directives/2011/1428-guideline-for-implementation-of-classification-of-sports-fac",
+    "pdf": "directives/2011/1428-guideline-for-implementation-of-classification-of-sports-fac/source.pdf",
+    "metadata": "directives/2011/1428-guideline-for-implementation-of-classification-of-sports-fac/metadata.json",
+    "text": "directives/2011/1428-guideline-for-implementation-of-classification-of-sports-fac/text.txt",
+    "content": "directives/2011/1428-guideline-for-implementation-of-classification-of-sports-fac/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:19.211Z",
+  "content": {
+    "file": "directives/2011/1428-guideline-for-implementation-of-classification-of-sports-fac/content.txt",
+    "chars": 384
+  }
+}

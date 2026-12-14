@@ -1,0 +1,64 @@
+{
+  "id": 5514,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Commodity Exchange Authority Directive (Revised) (Directive No. 537/2013)",
+    "am": "የኢትዮጵያ ምርት ገበያ ባለስልጣን መመሪያ (እንደተሻሻለው)  (መመሪያ ቁጥር 537/2013)"
+  },
+  "document_number": "537/2013",
+  "date": "2008-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2000",
+  "ethiopian_year": 2000,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-commodity-exchange-authority-directive-revised-directive-no-537-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-commodity-exchange-authority-directive-revised-directive-no-537-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2008/03/Ethiopian-Commodity-Exchange-Authority-Directive-Revised-Directive-No.-537-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2008/03/Ethiopian-Commodity-Exchange-Authority-Directive-Revised-Directive-No.-537-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2008/5514-ethiopian-commodity-exchange-authority-directive-revised-dir/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 758446,
+    "sha256": "732e533f4306c3ff04948bd4e2a5f28f0547a8e5678b5cd19ae7bfe29c441b54"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5514,
+    "path": "/directives/ethiopian-commodity-exchange-authority-directive-revised-directive-no-537-2013/",
+    "featured_media": 33789,
+    "modified": "2025-05-10T20:34:16"
+  },
+  "paths": {
+    "dir": "directives/2008/5514-ethiopian-commodity-exchange-authority-directive-revised-dir",
+    "pdf": "directives/2008/5514-ethiopian-commodity-exchange-authority-directive-revised-dir/source.pdf",
+    "metadata": "directives/2008/5514-ethiopian-commodity-exchange-authority-directive-revised-dir/metadata.json",
+    "text": "directives/2008/5514-ethiopian-commodity-exchange-authority-directive-revised-dir/text.txt",
+    "content": "directives/2008/5514-ethiopian-commodity-exchange-authority-directive-revised-dir/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:41.522Z",
+  "content": {
+    "file": "directives/2008/5514-ethiopian-commodity-exchange-authority-directive-revised-dir/content.txt",
+    "chars": 357
+  }
+}

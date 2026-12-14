@@ -1,0 +1,64 @@
+{
+  "id": 7343,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Railway Corporation Administration Directive No. 652/2013",
+    "am": "የኢትዮጵያ ምድር ባቡር ኮርፖሬሽን የአስተዳደር መመሪያ ቁጥር 652/2013"
+  },
+  "document_number": "652/2013",
+  "date": "2010-01-09",
+  "date_ethiopian": "ጥር 1፥ 2002",
+  "ethiopian_year": 2002,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-railway-corporation-administration-directive-no-652-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-railway-corporation-administration-directive-no-652-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2010/01/Ethiopian-Railway-Corporation-Administration-Directive-No.-652-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2010/01/Ethiopian-Railway-Corporation-Administration-Directive-No.-652-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2010/7343-ethiopian-railway-corporation-administration-directive-no-65/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1372605,
+    "sha256": "4ca795f73462ed6124787e7f22752efa80067bc8d7e1c5d2a41d1858cf1f66a0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7343,
+    "path": "/directives/ethiopian-railway-corporation-administration-directive-no-652-2013/",
+    "featured_media": 34158,
+    "modified": "2025-05-12T14:34:03"
+  },
+  "paths": {
+    "dir": "directives/2010/7343-ethiopian-railway-corporation-administration-directive-no-65",
+    "pdf": "directives/2010/7343-ethiopian-railway-corporation-administration-directive-no-65/source.pdf",
+    "metadata": "directives/2010/7343-ethiopian-railway-corporation-administration-directive-no-65/metadata.json",
+    "text": "directives/2010/7343-ethiopian-railway-corporation-administration-directive-no-65/text.txt",
+    "content": "directives/2010/7343-ethiopian-railway-corporation-administration-directive-no-65/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:01.126Z",
+  "content": {
+    "file": "directives/2010/7343-ethiopian-railway-corporation-administration-directive-no-65/content.txt",
+    "chars": 622
+  }
+}

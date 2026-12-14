@@ -1,0 +1,64 @@
+{
+  "id": 1480,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Duty and Tax Payment Status of Severely Damaged Vehicles Imported Into the Country Duty and Tax Free (Directive No. 127/2013)",
+    "am": "ከቀረጥና ታክስ ነፃ ወደ አገር ውስጥ ገብተው ከፍተኛ ጉዳት የደረሰባቸው ተሽከርካሪዎች የቀረጥና ታክስ አከፋፈል ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 127/2013"
+  },
+  "document_number": "127/2013",
+  "date": "2011-03-12",
+  "date_ethiopian": "መጋቢት 3÷ 2003",
+  "ethiopian_year": 2003,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/duty-and-tax-payment-status-of-severely-damaged-vehicles-imported-into-the-country-duty-and-tax-free-directive-no-127-2013/",
+    "canonical": "https://justice.gov.et/am/directives/duty-and-tax-payment-status-of-severely-damaged-vehicles-imported-into-the-country-duty-and-tax-free-directive-no-127-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/03/Duty-and-Tax-Payment-Status-of-Severely-Damaged-Vehicles-Imported-Into-the-Country-Duty-and-Tax-Free-Directive-No.-127-2013-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/03/Duty-and-Tax-Payment-Status-of-Severely-Damaged-Vehicles-Imported-Into-the-Country-Duty-and-Tax-Free-Directive-No.-127-2013-2.pdf",
+    "source": "catalog",
+    "file": "directives/2011/1480-duty-and-tax-payment-status-of-severely-damaged-vehicles-imp/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2575660,
+    "sha256": "5833f0f7a10d826fb682af63c19e4dc8bbaea491eec548d20698ff72573a5418"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1480,
+    "path": "/directives/duty-and-tax-payment-status-of-severely-damaged-vehicles-imported-into-the-country-duty-and-tax-free-directive-no-127-2013/",
+    "featured_media": 21980,
+    "modified": "2025-04-05T04:50:15"
+  },
+  "paths": {
+    "dir": "directives/2011/1480-duty-and-tax-payment-status-of-severely-damaged-vehicles-imp",
+    "pdf": "directives/2011/1480-duty-and-tax-payment-status-of-severely-damaged-vehicles-imp/source.pdf",
+    "metadata": "directives/2011/1480-duty-and-tax-payment-status-of-severely-damaged-vehicles-imp/metadata.json",
+    "text": "directives/2011/1480-duty-and-tax-payment-status-of-severely-damaged-vehicles-imp/text.txt",
+    "content": "directives/2011/1480-duty-and-tax-payment-status-of-severely-damaged-vehicles-imp/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:14.673Z",
+  "content": {
+    "file": "directives/2011/1480-duty-and-tax-payment-status-of-severely-damaged-vehicles-imp/content.txt",
+    "chars": 342
+  }
+}

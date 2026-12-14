@@ -1,0 +1,66 @@
+{
+  "id": 1570,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to the Tax Imposed on Raw and Semi-Finished Hides and Skins Exported to the Foreign Market (Directive No. 217/2013)",
+    "am": "ለውጭ ገበያ በሚቀርብ ጥሬ እና በከፊል የተዘጋጀ ቆዳና ሌጦ ላይ የተጣለውን ታክስ ለማሻሻል የወጣ መመሪያ ቁጥር 217/2013"
+  },
+  "document_number": "217/2013",
+  "date": "2010-12-02",
+  "date_ethiopian": "ኅዳር 22፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/taxes-on-exported-raw-and-semi-finished-hides-and-skins-directive-no-217-2013/",
+    "canonical": "https://justice.gov.et/am/directives/taxes-on-exported-raw-and-semi-finished-hides-and-skins-directive-no-217-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2010/12/Amendment-to-the-Tax-Imposed-on-Raw-and-Semi-Finished-Hides-and-Skins-Exported-to-the-Foreign-Market-Directive-No.-217-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export Regulations",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4604,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2010/12/Amendment-to-the-Tax-Imposed-on-Raw-and-Semi-Finished-Hides-and-Skins-Exported-to-the-Foreign-Market-Directive-No.-217-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2010/1570-taxes-on-exported-raw-and-semi-finished-hides-and-skins-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 236308,
+    "sha256": "8683e39bdd5f4d56edcb6fcbb63911632d0eabfc04c626046c56339141635d61"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1570,
+    "path": "/directives/taxes-on-exported-raw-and-semi-finished-hides-and-skins-directive-no-217-2013/",
+    "featured_media": 23970,
+    "modified": "2025-04-10T14:19:35"
+  },
+  "paths": {
+    "dir": "directives/2010/1570-taxes-on-exported-raw-and-semi-finished-hides-and-skins-dire",
+    "pdf": "directives/2010/1570-taxes-on-exported-raw-and-semi-finished-hides-and-skins-dire/source.pdf",
+    "metadata": "directives/2010/1570-taxes-on-exported-raw-and-semi-finished-hides-and-skins-dire/metadata.json",
+    "text": "directives/2010/1570-taxes-on-exported-raw-and-semi-finished-hides-and-skins-dire/text.txt",
+    "content": "directives/2010/1570-taxes-on-exported-raw-and-semi-finished-hides-and-skins-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:09.991Z",
+  "content": {
+    "file": "directives/2010/1570-taxes-on-exported-raw-and-semi-finished-hides-and-skins-dire/content.txt",
+    "chars": 673
+  }
+}

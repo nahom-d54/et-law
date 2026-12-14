@@ -1,0 +1,66 @@
+{
+  "id": 1874,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Lease Agreement (Directive No. 516/2013)",
+    "am": "የኪራይ ውል (መመሪያ ቁጥር 516/2013)"
+  },
+  "document_number": "516/2013",
+  "date": "2004-06-08",
+  "date_ethiopian": "ጥር 15፥ 2013",
+  "ethiopian_year": 1996,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/lease-agreement-directive-no-516-2013/",
+    "canonical": "https://justice.gov.et/am/directives/lease-agreement-directive-no-516-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2004/06/516-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2004/06/516-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2004/1874-lease-agreement-directive-no-516-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 527943,
+    "sha256": "2b739c2b816b12bf32ace6017ea09a60704283ae53de8c825ae264d19bf3c196"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1874,
+    "path": "/directives/lease-agreement-directive-no-516-2013/",
+    "featured_media": 33372,
+    "modified": "2025-05-08T09:16:20"
+  },
+  "paths": {
+    "dir": "directives/2004/1874-lease-agreement-directive-no-516-2013",
+    "pdf": "directives/2004/1874-lease-agreement-directive-no-516-2013/source.pdf",
+    "metadata": "directives/2004/1874-lease-agreement-directive-no-516-2013/metadata.json",
+    "text": "directives/2004/1874-lease-agreement-directive-no-516-2013/text.txt",
+    "content": "directives/2004/1874-lease-agreement-directive-no-516-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:37.917Z",
+  "content": {
+    "file": "directives/2004/1874-lease-agreement-directive-no-516-2013/content.txt",
+    "chars": 1081
+  }
+}

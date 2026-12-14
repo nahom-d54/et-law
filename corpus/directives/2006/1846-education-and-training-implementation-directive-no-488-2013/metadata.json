@@ -1,0 +1,60 @@
+{
+  "id": 1846,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Education and Training Implementation Directive No. 488/2013 (Revised for the Third Time)",
+    "am": "የትምህርትና ስልጠና አፈፃፀም መመሪያ 488/2013 (ለሶስተኛ ጊዜ የተሻሻለ)"
+  },
+  "document_number": "488/2013",
+  "date": "2006-09-11",
+  "date_ethiopian": "ሰኔ 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/education-and-training-implementation-directive-no-488-2013-revised-for-the-third-time/",
+    "canonical": "https://justice.gov.et/am/directives/education-and-training-implementation-directive-no-488-2013-revised-for-the-third-time/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2006/09/Education-and-Training-Implementation-Directive-No.-488-2013-Revised-for-the-Third-Time.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2006/09/Education-and-Training-Implementation-Directive-No.-488-2013-Revised-for-the-Third-Time.pdf",
+    "source": "catalog",
+    "file": "directives/2006/1846-education-and-training-implementation-directive-no-488-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 52086488,
+    "sha256": "8def40b99adee6685001cedd2d09e75ef5625329b47071ff0e57dcf77e161dc5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1846,
+    "path": "/directives/education-and-training-implementation-directive-no-488-2013-revised-for-the-third-time/",
+    "featured_media": 31705,
+    "modified": "2025-05-04T17:51:08"
+  },
+  "paths": {
+    "dir": "directives/2006/1846-education-and-training-implementation-directive-no-488-2013",
+    "pdf": "directives/2006/1846-education-and-training-implementation-directive-no-488-2013/source.pdf",
+    "metadata": "directives/2006/1846-education-and-training-implementation-directive-no-488-2013/metadata.json",
+    "text": "directives/2006/1846-education-and-training-implementation-directive-no-488-2013/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:21:38.913Z"
+}

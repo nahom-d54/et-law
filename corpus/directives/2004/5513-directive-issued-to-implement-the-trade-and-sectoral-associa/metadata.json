@@ -1,0 +1,64 @@
+{
+  "id": 5513,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Implement the Trade and Sectoral Associations Proclamation No. 341/1995 (Directive No. 536/2013)",
+    "am": "የንግድ እና የዘርፍ ማህበራት ምክር ቤቶች አዋጅ ቁጥር 341/1995 ለማስፈፀም የወጣ መመሪያ 536/2013"
+  },
+  "document_number": "536/2013",
+  "date": "2004-04-22",
+  "date_ethiopian": "ሚያዝያ 14፥ 1996",
+  "ethiopian_year": 1996,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-implement-the-trade-and-sectoral-associations-proclamation-no-341-1995-directive-no-536-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-implement-the-trade-and-sectoral-associations-proclamation-no-341-1995-directive-no-536-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2004/04/Directive-Issued-to-Implement-the-Trade-and-Sectoral-Associations-Proclamation-No.-341-1995-Directive-No.-536-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2004/04/Directive-Issued-to-Implement-the-Trade-and-Sectoral-Associations-Proclamation-No.-341-1995-Directive-No.-536-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2004/5513-directive-issued-to-implement-the-trade-and-sectoral-associa/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2670141,
+    "sha256": "925143577321df989552a105a7a04cf3ab9bbc1529f9f6969c63bc662e126a0c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5513,
+    "path": "/directives/directive-issued-to-implement-the-trade-and-sectoral-associations-proclamation-no-341-1995-directive-no-536-2013/",
+    "featured_media": 33787,
+    "modified": "2025-05-10T20:31:12"
+  },
+  "paths": {
+    "dir": "directives/2004/5513-directive-issued-to-implement-the-trade-and-sectoral-associa",
+    "pdf": "directives/2004/5513-directive-issued-to-implement-the-trade-and-sectoral-associa/source.pdf",
+    "metadata": "directives/2004/5513-directive-issued-to-implement-the-trade-and-sectoral-associa/metadata.json",
+    "text": "directives/2004/5513-directive-issued-to-implement-the-trade-and-sectoral-associa/text.txt",
+    "content": "directives/2004/5513-directive-issued-to-implement-the-trade-and-sectoral-associa/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:35.958Z",
+  "content": {
+    "file": "directives/2004/5513-directive-issued-to-implement-the-trade-and-sectoral-associa/content.txt",
+    "chars": 227
+  }
+}

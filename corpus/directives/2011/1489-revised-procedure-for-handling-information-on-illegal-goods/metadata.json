@@ -1,0 +1,64 @@
+{
+  "id": 1489,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Directive No. 136/2013 on the Procedure for Handling Information on Illegal Goods and Determining Fines",
+    "am": "የሕገ-ወጥ ዕቃዎች መረጃ አሰጣጥ አያያዝ አመዘጋገብ እና የወሮታ ክፍያዎችን ለመወሰን ተሻሽሎ የወጣ መመሪያ ቁጥር 136/2013"
+  },
+  "document_number": "136/2013",
+  "date": "2011-12-01",
+  "date_ethiopian": "ኅዳር 21፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-procedure-for-handling-information-on-illegal-goods-and-determining-fines-directive-no-136-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-procedure-for-handling-information-on-illegal-goods-and-determining-fines-directive-no-136-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/12/Revised-Directive-on-the-Procedure-for-Handling-Information-on-Illegal-Goods-and-Determining-Fines-Directive-No.-136-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Criminal Procedure"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4485,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/12/Revised-Directive-on-the-Procedure-for-Handling-Information-on-Illegal-Goods-and-Determining-Fines-Directive-No.-136-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2011/1489-revised-procedure-for-handling-information-on-illegal-goods/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4561558,
+    "sha256": "03a9d5723fb793746020d03c26592989006ce214d86a73c21b16a2239d893170"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1489,
+    "path": "/directives/revised-procedure-for-handling-information-on-illegal-goods-and-determining-fines-directive-no-136-2013/",
+    "featured_media": 22892,
+    "modified": "2025-04-08T01:28:12"
+  },
+  "paths": {
+    "dir": "directives/2011/1489-revised-procedure-for-handling-information-on-illegal-goods",
+    "pdf": "directives/2011/1489-revised-procedure-for-handling-information-on-illegal-goods/source.pdf",
+    "metadata": "directives/2011/1489-revised-procedure-for-handling-information-on-illegal-goods/metadata.json",
+    "text": "directives/2011/1489-revised-procedure-for-handling-information-on-illegal-goods/text.txt",
+    "content": "directives/2011/1489-revised-procedure-for-handling-information-on-illegal-goods/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:22.907Z",
+  "content": {
+    "file": "directives/2011/1489-revised-procedure-for-handling-information-on-illegal-goods/content.txt",
+    "chars": 724
+  }
+}

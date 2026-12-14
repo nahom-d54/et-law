@@ -1,0 +1,60 @@
+{
+  "id": 8750,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Procedure for Handling Import Documents Received from Banks Abroad (Directive No. 624/2021)",
+    "am": "ከውጭ ባንኮች የደረሰውን የአስመጪ ሰነዶች የማከበር እና የማስተዳደር መመሪያ ቁጥር 624/2021"
+  },
+  "document_number": "624/2021",
+  "date": "2001-12-01",
+  "date_ethiopian": "ህዳር 22፥ 1994",
+  "ethiopian_year": 1994,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-procedure-for-handling-import-documents-received-from-banks-abroad-directive-no-624-2021/",
+    "canonical": "https://justice.gov.et/am/directives/the-procedure-for-handling-import-documents-received-from-banks-abroad-directive-no-624-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2001/12/The-Procedure-for-Handling-Import-Documents-Received-from-Banks-Abroad-Directive-No.-624-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2001/12/The-Procedure-for-Handling-Import-Documents-Received-from-Banks-Abroad-Directive-No.-624-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2001/8750-the-procedure-for-handling-import-documents-received-from-ba/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 260781,
+    "sha256": "5e6f0b9ddd65290f0f553cf8520d1c4976aa68d897bda4f4be2cf73e1b8345bb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8750,
+    "path": "/directives/the-procedure-for-handling-import-documents-received-from-banks-abroad-directive-no-624-2021/",
+    "featured_media": 33857,
+    "modified": "2025-05-11T00:13:26"
+  },
+  "paths": {
+    "dir": "directives/2001/8750-the-procedure-for-handling-import-documents-received-from-ba",
+    "pdf": "directives/2001/8750-the-procedure-for-handling-import-documents-received-from-ba/source.pdf",
+    "metadata": "directives/2001/8750-the-procedure-for-handling-import-documents-received-from-ba/metadata.json",
+    "text": "directives/2001/8750-the-procedure-for-handling-import-documents-received-from-ba/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:21:33.499Z"
+}

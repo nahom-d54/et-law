@@ -1,0 +1,60 @@
+{
+  "id": 8521,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Transfer of Freight Expenses for Goods Transported by Trucks Owned by Djibouti Nationals to and from Djibouti (Directive No. 617/2021)",
+    "am": "በጅቡቲ ዜጎች ባለቤትነት የተያዙ የጭነት መኪናዎች ለሚጓጓዙ ዕቃዎች የእቃ ማጓጓዣ ወጪዎችን ማስተላለፍ መመሪያ ቁጥር 617/2021"
+  },
+  "document_number": "617/2021",
+  "date": "2000-06-01",
+  "date_ethiopian": "ግንቦት 24፥ 1992",
+  "ethiopian_year": 1992,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/transfer-of-freight-expenses-for-goods-transported-by-trucks-owned-by-djibouti-nationals-to-and-from-djibouti-directive-no-617-2021/",
+    "canonical": "https://justice.gov.et/am/directives/transfer-of-freight-expenses-for-goods-transported-by-trucks-owned-by-djibouti-nationals-to-and-from-djibouti-directive-no-617-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Transfer-of-Freight-Expenses-for-Goods-Transported-by-Trucks-Owned-by-Djibouti-Nationals-to-and-from-Djibouti-Directive-No.-617-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4563,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Transfer-of-Freight-Expenses-for-Goods-Transported-by-Trucks-Owned-by-Djibouti-Nationals-to-and-from-Djibouti-Directive-No.-617-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2000/8521-transfer-of-freight-expenses-for-goods-transported-by-trucks/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 346534,
+    "sha256": "2a05a9de7c6e40fd2bd3b0171e298fe9bd0f861a8ed579d1ec5d077899e59e3b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8521,
+    "path": "/directives/transfer-of-freight-expenses-for-goods-transported-by-trucks-owned-by-djibouti-nationals-to-and-from-djibouti-directive-no-617-2021/",
+    "featured_media": 8527,
+    "modified": "2025-04-18T09:32:23"
+  },
+  "paths": {
+    "dir": "directives/2000/8521-transfer-of-freight-expenses-for-goods-transported-by-trucks",
+    "pdf": "directives/2000/8521-transfer-of-freight-expenses-for-goods-transported-by-trucks/source.pdf",
+    "metadata": "directives/2000/8521-transfer-of-freight-expenses-for-goods-transported-by-trucks/metadata.json",
+    "text": "directives/2000/8521-transfer-of-freight-expenses-for-goods-transported-by-trucks/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:21:23.421Z"
+}

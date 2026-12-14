@@ -1,0 +1,64 @@
+{
+  "id": 1484,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Instructions on the Regulations on Goods Imported without Foreign Currency Payment  (Directive No. 131/2013)",
+    "am": "ያለውጪ ምንዛሪ ክፍያ ወደ ሀገር ውስጥ ስለሚገቡ እቃዎች የወጣውን ደንብ ለማስፈፀም የወጣ መመሪያ ቁጥር 131/2013"
+  },
+  "document_number": "131/2013",
+  "date": "2010-11-30",
+  "date_ethiopian": "ኅዳር 21፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/instructions-on-the-regulations-on-goods-imported-without-foreign-currency-payment-directive-no-131-2013/",
+    "canonical": "https://justice.gov.et/am/directives/instructions-on-the-regulations-on-goods-imported-without-foreign-currency-payment-directive-no-131-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2010/11/Instructions-on-the-Regulations-on-Goods-Imported-without-Foreign-Currency-Payment-Directive-No.-131-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2010/11/Instructions-on-the-Regulations-on-Goods-Imported-without-Foreign-Currency-Payment-Directive-No.-131-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2010/1484-instructions-on-the-regulations-on-goods-imported-without-fo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2863721,
+    "sha256": "59f146751f2569f0997bbd2858144b27436111edb94ddf47ea398cd29583f1ff"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1484,
+    "path": "/directives/instructions-on-the-regulations-on-goods-imported-without-foreign-currency-payment-directive-no-131-2013/",
+    "featured_media": 22003,
+    "modified": "2025-04-05T05:28:10"
+  },
+  "paths": {
+    "dir": "directives/2010/1484-instructions-on-the-regulations-on-goods-imported-without-fo",
+    "pdf": "directives/2010/1484-instructions-on-the-regulations-on-goods-imported-without-fo/source.pdf",
+    "metadata": "directives/2010/1484-instructions-on-the-regulations-on-goods-imported-without-fo/metadata.json",
+    "text": "directives/2010/1484-instructions-on-the-regulations-on-goods-imported-without-fo/text.txt",
+    "content": "directives/2010/1484-instructions-on-the-regulations-on-goods-imported-without-fo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:08.064Z",
+  "content": {
+    "file": "directives/2010/1484-instructions-on-the-regulations-on-goods-imported-without-fo/content.txt",
+    "chars": 436
+  }
+}

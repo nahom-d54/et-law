@@ -1,0 +1,64 @@
+{
+  "id": 8614,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on Establishing Urban Planning Consulting Units for the Preparation of Basic Plans for Small Towns (Directive No. 700/2013)",
+    "am": "ለአነስተኛ ከተሞች የመሠረታዊ ፕላን ዝግጅት የከተማ ፕላን አማካሪ አሀዶችን ለማቋቋም የወጣ መመሪያ ቁጥር 700/2013"
+  },
+  "document_number": "700/2013",
+  "date": "2011-02-07",
+  "date_ethiopian": "ጥር 30፥ 2003",
+  "ethiopian_year": 2003,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-establishing-urban-planning-consulting-units-for-the-preparation-of-basic-plans-for-small-towns-directive-no-700-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-establishing-urban-planning-consulting-units-for-the-preparation-of-basic-plans-for-small-towns-directive-no-700-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/02/Directive-on-Establishing-Urban-Planning-Consulting-Units-for-the-Preparation-of-Basic-Plans-for-Small-Towns-Directive-No.-700-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Planning"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4551,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/02/Directive-on-Establishing-Urban-Planning-Consulting-Units-for-the-Preparation-of-Basic-Plans-for-Small-Towns-Directive-No.-700-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2011/8614-directive-on-establishing-urban-planning-consulting-units-fo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 15323954,
+    "sha256": "f8b2cbc1d3ff756217908962b3c0bfeb0bb5713882045757e57a2f45d2c7390f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8614,
+    "path": "/directives/directive-on-establishing-urban-planning-consulting-units-for-the-preparation-of-basic-plans-for-small-towns-directive-no-700-2013/",
+    "featured_media": 13800,
+    "modified": "2025-04-18T13:39:00"
+  },
+  "paths": {
+    "dir": "directives/2011/8614-directive-on-establishing-urban-planning-consulting-units-fo",
+    "pdf": "directives/2011/8614-directive-on-establishing-urban-planning-consulting-units-fo/source.pdf",
+    "metadata": "directives/2011/8614-directive-on-establishing-urban-planning-consulting-units-fo/metadata.json",
+    "text": "directives/2011/8614-directive-on-establishing-urban-planning-consulting-units-fo/text.txt",
+    "content": "directives/2011/8614-directive-on-establishing-urban-planning-consulting-units-fo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:12.098Z",
+  "content": {
+    "file": "directives/2011/8614-directive-on-establishing-urban-planning-consulting-units-fo/content.txt",
+    "chars": 1580
+  }
+}

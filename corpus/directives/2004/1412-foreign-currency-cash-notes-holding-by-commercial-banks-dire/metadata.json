@@ -1,0 +1,66 @@
+{
+  "id": 1412,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Foreign Currency Cash Notes Holding by Commercial Banks (Directive No. 60/2020)",
+    "am": "በንግድ ባንኮች የተያዙ የውጭ ምንዛሬ ጥሬ ገንዘብ (መመሪያ ቁጥር 60/2020)"
+  },
+  "document_number": "60/2020",
+  "date": "2004-06-01",
+  "date_ethiopian": "ግንቦት 24፥ 1996",
+  "ethiopian_year": 1996,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/foreign-currency-cash-notes-holding-by-commercial-banks-directive-no-60-2020/",
+    "canonical": "https://justice.gov.et/am/directives/foreign-currency-cash-notes-holding-by-commercial-banks-directive-no-60-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2004/06/Foreign-Currency-Cash-Notes-Holding-by-Commercial-Banks-Directive-No.-60-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2004/06/Foreign-Currency-Cash-Notes-Holding-by-Commercial-Banks-Directive-No.-60-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2004/1412-foreign-currency-cash-notes-holding-by-commercial-banks-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 238783,
+    "sha256": "785484e17b1b0e653a6addae6b9daedc435f671e305aa70d92a0c6d87f3e59e0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1412,
+    "path": "/directives/foreign-currency-cash-notes-holding-by-commercial-banks-directive-no-60-2020/",
+    "featured_media": 13597,
+    "modified": "2025-04-03T04:05:53"
+  },
+  "paths": {
+    "dir": "directives/2004/1412-foreign-currency-cash-notes-holding-by-commercial-banks-dire",
+    "pdf": "directives/2004/1412-foreign-currency-cash-notes-holding-by-commercial-banks-dire/source.pdf",
+    "metadata": "directives/2004/1412-foreign-currency-cash-notes-holding-by-commercial-banks-dire/metadata.json",
+    "text": "directives/2004/1412-foreign-currency-cash-notes-holding-by-commercial-banks-dire/text.txt",
+    "content": "directives/2004/1412-foreign-currency-cash-notes-holding-by-commercial-banks-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:36.548Z",
+  "content": {
+    "file": "directives/2004/1412-foreign-currency-cash-notes-holding-by-commercial-banks-dire/content.txt",
+    "chars": 902
+  }
+}

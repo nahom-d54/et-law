@@ -1,0 +1,64 @@
+{
+  "id": 1392,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Implementation of the Employment Rights of Persons with Disabilities (Directive No. 41/2013)",
+    "am": "የአካል ጉዳተኞች ሥራ ሥምሪት መብት አፈፃፀም (መመሪያ ቁጥር 41/2013)"
+  },
+  "document_number": "43/2013",
+  "date": "2011-04-18",
+  "date_ethiopian": "ሚያዝያ 10፥ 2003",
+  "ethiopian_year": 2003,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-implementation-of-the-employment-rights-of-persons-with-disabilities/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-implementation-of-the-employment-rights-of-persons-with-disabilities/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/04/Guidelines-for-the-Implementation-of-the-Employment-Rights-of-Persons-with-Disabilities-Directive-No.-41-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/04/Guidelines-for-the-Implementation-of-the-Employment-Rights-of-Persons-with-Disabilities-Directive-No.-41-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2011/1392-guidelines-for-the-implementation-of-the-employment-rights-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1156505,
+    "sha256": "01aa46a8ee783c191d03b5c7c8a0be3f1e82393f60d9e9f49011847acc792c80"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1392,
+    "path": "/directives/guidelines-for-the-implementation-of-the-employment-rights-of-persons-with-disabilities/",
+    "featured_media": 20105,
+    "modified": "2025-04-03T15:43:34"
+  },
+  "paths": {
+    "dir": "directives/2011/1392-guidelines-for-the-implementation-of-the-employment-rights-o",
+    "pdf": "directives/2011/1392-guidelines-for-the-implementation-of-the-employment-rights-o/source.pdf",
+    "metadata": "directives/2011/1392-guidelines-for-the-implementation-of-the-employment-rights-o/metadata.json",
+    "text": "directives/2011/1392-guidelines-for-the-implementation-of-the-employment-rights-o/text.txt",
+    "content": "directives/2011/1392-guidelines-for-the-implementation-of-the-employment-rights-o/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:14.778Z",
+  "content": {
+    "file": "directives/2011/1392-guidelines-for-the-implementation-of-the-employment-rights-o/content.txt",
+    "chars": 114
+  }
+}

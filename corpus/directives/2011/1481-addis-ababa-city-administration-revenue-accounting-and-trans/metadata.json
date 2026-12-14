@@ -1,0 +1,66 @@
+{
+  "id": 1481,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revenue Accounting Transfer Guidelines for Ethiopian Revenue and Customs Authority Offices Collecting Revenue from Addis Ababa City Administration (Directive 128/2013)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደርን ገቢ የሚሰበስቡ የኢትዮጵያ ገቢዎችና ጉምሩክ ባለስልጣን ቅ/ጽ/ቤቶች የገቢ ሂሳብ አያያዝ ትልልፍ መመሪያ ቁጥር 128/2013"
+  },
+  "document_number": "128/2013",
+  "date": "2011-03-11",
+  "date_ethiopian": "መጋቢት 2÷ 2003",
+  "ethiopian_year": 2003,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-revenue-accounting-and-transfer-guideline-for-ethiopian-revenue-and-customs-authority-offices-directive-no-128-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-revenue-accounting-and-transfer-guideline-for-ethiopian-revenue-and-customs-authority-offices-directive-no-128-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/03/Revenue-Accounting-Transfer-Guidelines-for-Ethiopian-Revenue-and-Customs-Authority-Offices-Collecting-Revenue-from-Addis-Ababa-City-Administration-Directive-128-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Accounting & Taxation",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4890,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/03/Revenue-Accounting-Transfer-Guidelines-for-Ethiopian-Revenue-and-Customs-Authority-Offices-Collecting-Revenue-from-Addis-Ababa-City-Administration-Directive-128-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2011/1481-addis-ababa-city-administration-revenue-accounting-and-trans/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 25486262,
+    "sha256": "e9c0440982a647ce7d2ef59842f4549c0b68bedbad9e8a299a9ab932b2b20b42"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1481,
+    "path": "/directives/addis-ababa-city-administration-revenue-accounting-and-transfer-guideline-for-ethiopian-revenue-and-customs-authority-offices-directive-no-128-2013/",
+    "featured_media": 21985,
+    "modified": "2025-04-05T05:01:03"
+  },
+  "paths": {
+    "dir": "directives/2011/1481-addis-ababa-city-administration-revenue-accounting-and-trans",
+    "pdf": "directives/2011/1481-addis-ababa-city-administration-revenue-accounting-and-trans/source.pdf",
+    "metadata": "directives/2011/1481-addis-ababa-city-administration-revenue-accounting-and-trans/metadata.json",
+    "text": "directives/2011/1481-addis-ababa-city-administration-revenue-accounting-and-trans/text.txt",
+    "content": "directives/2011/1481-addis-ababa-city-administration-revenue-accounting-and-trans/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:13.948Z",
+  "content": {
+    "file": "directives/2011/1481-addis-ababa-city-administration-revenue-accounting-and-trans/content.txt",
+    "chars": 626
+  }
+}

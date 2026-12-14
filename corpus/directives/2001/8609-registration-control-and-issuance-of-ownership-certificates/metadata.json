@@ -1,0 +1,66 @@
+{
+  "id": 8609,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Registration, Control, and Issuance of Ownership Certificates for Construction Equipment (Directive No. 695/2013)",
+    "am": "የኮንስትራክሽን መሣሪያዎች ቁጥጥር ምዝገባና የባስቤትነት ደብተር አሰጣጥ መመሪያ ቁጥር 695/2013"
+  },
+  "document_number": "695/2013",
+  "date": "2001-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 1993",
+  "ethiopian_year": 1993,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/registration-control-and-issuance-of-ownership-certificates-for-construction-equipment-directive-no-695-2013/",
+    "canonical": "https://justice.gov.et/am/directives/registration-control-and-issuance-of-ownership-certificates-for-construction-equipment-directive-no-695-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2001/08/Registration-Control-and-Issuance-of-Ownership-Certificates-for-Construction-Equipment-Directive-No.-695-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Infrastructure & Construction",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4771,
+      37616,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2001/08/Registration-Control-and-Issuance-of-Ownership-Certificates-for-Construction-Equipment-Directive-No.-695-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2001/8609-registration-control-and-issuance-of-ownership-certificates/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 8887343,
+    "sha256": "74705d83ab81baa99a904875c87650de45db541024f23f22e6ee6c94b55f5167"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8609,
+    "path": "/directives/registration-control-and-issuance-of-ownership-certificates-for-construction-equipment-directive-no-695-2013/",
+    "featured_media": 13795,
+    "modified": "2025-04-18T13:44:43"
+  },
+  "paths": {
+    "dir": "directives/2001/8609-registration-control-and-issuance-of-ownership-certificates",
+    "pdf": "directives/2001/8609-registration-control-and-issuance-of-ownership-certificates/source.pdf",
+    "metadata": "directives/2001/8609-registration-control-and-issuance-of-ownership-certificates/metadata.json",
+    "text": "directives/2001/8609-registration-control-and-issuance-of-ownership-certificates/text.txt",
+    "content": "directives/2001/8609-registration-control-and-issuance-of-ownership-certificates/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:30.354Z",
+  "content": {
+    "file": "directives/2001/8609-registration-control-and-issuance-of-ownership-certificates/content.txt",
+    "chars": 337
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 6270,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Naming of Officers Directive No. 590/2021",
+    "am": "የመኮንኖች ስያሜ መመሪያ ቁጥር 590/2021"
+  },
+  "document_number": "590/2021",
+  "date": "1996-04-08",
+  "date_ethiopian": "መጋቢት 29፥ 1988",
+  "ethiopian_year": 1998,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/naming-of-officers-directive-no-590-2021/",
+    "canonical": "https://justice.gov.et/am/directives/naming-of-officers-directive-no-590-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/1996/04/Naming-of-Officers-Directive-No.-590-2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Employment Contracts & Rights"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4480,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/1996/04/Naming-of-Officers-Directive-No.-590-2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/1996/6270-naming-of-officers-directive-no-590-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 165388,
+    "sha256": "1b14f2b14b9357d7b28b67566a92375f38a58c989230c4e10fea031f5e08376a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6270,
+    "path": "/directives/naming-of-officers-directive-no-590-2021/",
+    "featured_media": 33824,
+    "modified": "2025-05-10T23:31:18"
+  },
+  "paths": {
+    "dir": "directives/1996/6270-naming-of-officers-directive-no-590-2021",
+    "pdf": "directives/1996/6270-naming-of-officers-directive-no-590-2021/source.pdf",
+    "metadata": "directives/1996/6270-naming-of-officers-directive-no-590-2021/metadata.json",
+    "text": "directives/1996/6270-naming-of-officers-directive-no-590-2021/text.txt",
+    "content": "directives/1996/6270-naming-of-officers-directive-no-590-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:00.127Z",
+  "content": {
+    "file": "directives/1996/6270-naming-of-officers-directive-no-590-2021/content.txt",
+    "chars": 263
+  }
+}

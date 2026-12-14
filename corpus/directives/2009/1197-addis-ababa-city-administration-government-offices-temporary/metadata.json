@@ -1,0 +1,64 @@
+{
+  "id": 1197,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Government Offices Temporary Contract Staff Employment Implementation Directive No. 51/2013",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር መንግሥት መሥሪያ ቤቶች የጊዜያዊ ኮንትራት ሠራተኞች ቅጥር አፈፃፀም መመሪያ ቁጥር 51/2013"
+  },
+  "document_number": "51/2013",
+  "date": "2009-10-22",
+  "date_ethiopian": "ጥቅምት 1፥ 2002",
+  "ethiopian_year": 2002,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-government-offices-temporary-contract-staff-employment-implementation-directive-no-51-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-government-offices-temporary-contract-staff-employment-implementation-directive-no-51-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2009/10/Addis-Ababa-City-Administration-Government-Offices-Temporary-Contract-Staff-Employment-Implementation-Directive-No.-51-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2009/10/Addis-Ababa-City-Administration-Government-Offices-Temporary-Contract-Staff-Employment-Implementation-Directive-No.-51-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2009/1197-addis-ababa-city-administration-government-offices-temporary/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 328817,
+    "sha256": "00439e3994f361b983d0fca4bfb8aef7855fbc6dc4080db696f70cf7f6fd88b7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1197,
+    "path": "/directives/addis-ababa-city-administration-government-offices-temporary-contract-staff-employment-implementation-directive-no-51-2013/",
+    "featured_media": 32963,
+    "modified": "2025-05-06T23:59:31"
+  },
+  "paths": {
+    "dir": "directives/2009/1197-addis-ababa-city-administration-government-offices-temporary",
+    "pdf": "directives/2009/1197-addis-ababa-city-administration-government-offices-temporary/source.pdf",
+    "metadata": "directives/2009/1197-addis-ababa-city-administration-government-offices-temporary/metadata.json",
+    "text": "directives/2009/1197-addis-ababa-city-administration-government-offices-temporary/text.txt",
+    "content": "directives/2009/1197-addis-ababa-city-administration-government-offices-temporary/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:59.632Z",
+  "content": {
+    "file": "directives/2009/1197-addis-ababa-city-administration-government-offices-temporary/content.txt",
+    "chars": 355
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 6277,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Approval of Appointment of an Independent Auditor (Directive No. 591/2021)",
+    "am": "የገለልተኛ ኦዲተር ሹመት መመሪያ ቁጥር 591/2021"
+  },
+  "document_number": "591/2021",
+  "date": "1996-11-20",
+  "date_ethiopian": "ሕዳር 11፥ 1989",
+  "ethiopian_year": 1999,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/approval-of-appointment-of-an-independent-auditor-directive-no-591-2021/",
+    "canonical": "https://justice.gov.et/am/directives/approval-of-appointment-of-an-independent-auditor-directive-no-591-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/1996/11/Approval-of-Appointment-of-an-Independent-Auditor-Directive-No.-591-2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4883,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/1996/11/Approval-of-Appointment-of-an-Independent-Auditor-Directive-No.-591-2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/1996/6277-approval-of-appointment-of-an-independent-auditor-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 330343,
+    "sha256": "5b974f43d44cfd7e36717cc679e6ba9b89904fa6c36f28971071071b239bf16a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6277,
+    "path": "/directives/approval-of-appointment-of-an-independent-auditor-directive-no-591-2021/",
+    "featured_media": 33825,
+    "modified": "2025-05-10T23:32:45"
+  },
+  "paths": {
+    "dir": "directives/1996/6277-approval-of-appointment-of-an-independent-auditor-directive",
+    "pdf": "directives/1996/6277-approval-of-appointment-of-an-independent-auditor-directive/source.pdf",
+    "metadata": "directives/1996/6277-approval-of-appointment-of-an-independent-auditor-directive/metadata.json",
+    "text": "directives/1996/6277-approval-of-appointment-of-an-independent-auditor-directive/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:21:08.239Z"
+}

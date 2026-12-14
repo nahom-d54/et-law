@@ -1,0 +1,64 @@
+{
+  "id": 1565,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Conditions for Refunding Value-Added Tax Paid on the Purchase of Goods and Services for the Implementation of the Work of a Special Purpose Organization (Directive No. 212/2013)",
+    "am": "ለባለልዩ መብት ድርጅት ሥራ ማስፈፀሚያ እንዲውል በሚከናወን የዕቃ እና የአገልግሎት ግዥ ላይ የተከፈለ የተጨማሪ ዕሴት ታክስ ተመላሽ የሚደረግበት ሁኔታ (መመሪያ ቁጥር 212/2013)"
+  },
+  "document_number": "212/2013",
+  "date": "2008-04-01",
+  "date_ethiopian": "መጋቢት 23፥ 2000",
+  "ethiopian_year": 2000,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/refunding-value-added-tax-directive-no-212-2013/",
+    "canonical": "https://justice.gov.et/am/directives/refunding-value-added-tax-directive-no-212-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2008/04/Conditions-for-Refunding-Value-Added-Tax-Paid-on-the-Purchase-of-Goods-and-Services-for-the-Implementation-of-the-Work-of-a-Special-Purpose-Organization-Directive-No.-212-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2008/04/Conditions-for-Refunding-Value-Added-Tax-Paid-on-the-Purchase-of-Goods-and-Services-for-the-Implementation-of-the-Work-of-a-Special-Purpose-Organization-Directive-No.-212-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2008/1565-refunding-value-added-tax-directive-no-212-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 299556,
+    "sha256": "30735fd4f122a75eb4e5576df41e62c3dd170473777c8b09c3ce20d3868d1537"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1565,
+    "path": "/directives/refunding-value-added-tax-directive-no-212-2013/",
+    "featured_media": 23959,
+    "modified": "2025-04-10T13:29:29"
+  },
+  "paths": {
+    "dir": "directives/2008/1565-refunding-value-added-tax-directive-no-212-2013",
+    "pdf": "directives/2008/1565-refunding-value-added-tax-directive-no-212-2013/source.pdf",
+    "metadata": "directives/2008/1565-refunding-value-added-tax-directive-no-212-2013/metadata.json",
+    "text": "directives/2008/1565-refunding-value-added-tax-directive-no-212-2013/text.txt",
+    "content": "directives/2008/1565-refunding-value-added-tax-directive-no-212-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:41.561Z",
+  "content": {
+    "file": "directives/2008/1565-refunding-value-added-tax-directive-no-212-2013/content.txt",
+    "chars": 526
+  }
+}

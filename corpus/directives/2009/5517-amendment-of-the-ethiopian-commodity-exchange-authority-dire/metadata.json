@@ -1,0 +1,64 @@
+{
+  "id": 5517,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment of the Ethiopian Commodity Exchange Authority Directive (Directive No. 539/2013)",
+    "am": "የኢትዮጵያ ምርት ገበያ ባለስልጣን መመሪያ ማሻሻያ (መመሪያ ቁጥር 539/2013)"
+  },
+  "document_number": "539/2013",
+  "date": "2009-07-09",
+  "date_ethiopian": "ሐምሌ 2፥ 2002",
+  "ethiopian_year": 2002,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-of-the-ethiopian-commodity-exchange-authority-directive-directive-no-539-2013/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-of-the-ethiopian-commodity-exchange-authority-directive-directive-no-539-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2009/07/Amendment-of-the-Ethiopian-Commodity-Exchange-Authority-Directive-Directive-No.-539-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2009/07/Amendment-of-the-Ethiopian-Commodity-Exchange-Authority-Directive-Directive-No.-539-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2009/5517-amendment-of-the-ethiopian-commodity-exchange-authority-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 397196,
+    "sha256": "221527585e4071be29bf3a109a9e2b42167ad14d49c10adb96423c2e4c9dc6e1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5517,
+    "path": "/directives/amendment-of-the-ethiopian-commodity-exchange-authority-directive-directive-no-539-2013/",
+    "featured_media": 33791,
+    "modified": "2025-05-10T20:37:59"
+  },
+  "paths": {
+    "dir": "directives/2009/5517-amendment-of-the-ethiopian-commodity-exchange-authority-dire",
+    "pdf": "directives/2009/5517-amendment-of-the-ethiopian-commodity-exchange-authority-dire/source.pdf",
+    "metadata": "directives/2009/5517-amendment-of-the-ethiopian-commodity-exchange-authority-dire/metadata.json",
+    "text": "directives/2009/5517-amendment-of-the-ethiopian-commodity-exchange-authority-dire/text.txt",
+    "content": "directives/2009/5517-amendment-of-the-ethiopian-commodity-exchange-authority-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:55.283Z",
+  "content": {
+    "file": "directives/2009/5517-amendment-of-the-ethiopian-commodity-exchange-authority-dire/content.txt",
+    "chars": 212
+  }
+}

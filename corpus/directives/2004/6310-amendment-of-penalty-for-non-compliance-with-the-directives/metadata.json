@@ -1,0 +1,62 @@
+{
+  "id": 6310,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment of Penalty for Non-compliance with the Directives of the National Bank of Ethiopia Directive No. 595/2021",
+    "am": "የብሔራዊ ባንክ መመሪያዎችን ባለማክበር የቅጣት ማሻሻያ መመሪያ ቁጥር 595/2021"
+  },
+  "document_number": "595/2021",
+  "date": "2004-03-01",
+  "date_ethiopian": "ጥር 25፥ 1996",
+  "ethiopian_year": 1996,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-of-penalty-for-non-compliance-with-the-directives-of-the-national-bank-of-ethiopia-directive-no-595-2021/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-of-penalty-for-non-compliance-with-the-directives-of-the-national-bank-of-ethiopia-directive-no-595-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2004/03/Amendment-of-Penalty-for-Non-compliance-with-the-Directives-of-the-National-Bank-of-Ethiopia-Directive-No.-595-2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Law Enforcement & Policing"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4608,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2004/03/Amendment-of-Penalty-for-Non-compliance-with-the-Directives-of-the-National-Bank-of-Ethiopia-Directive-No.-595-2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2004/6310-amendment-of-penalty-for-non-compliance-with-the-directives/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 225400,
+    "sha256": "ffe1a10307b8d9fe5b548eaa83d372322c2c38533b152022c0515c35965bbf7d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6310,
+    "path": "/directives/amendment-of-penalty-for-non-compliance-with-the-directives-of-the-national-bank-of-ethiopia-directive-no-595-2021/",
+    "featured_media": 33829,
+    "modified": "2025-05-10T23:38:04"
+  },
+  "paths": {
+    "dir": "directives/2004/6310-amendment-of-penalty-for-non-compliance-with-the-directives",
+    "pdf": "directives/2004/6310-amendment-of-penalty-for-non-compliance-with-the-directives/source.pdf",
+    "metadata": "directives/2004/6310-amendment-of-penalty-for-non-compliance-with-the-directives/metadata.json",
+    "text": "directives/2004/6310-amendment-of-penalty-for-non-compliance-with-the-directives/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:21:35.023Z"
+}

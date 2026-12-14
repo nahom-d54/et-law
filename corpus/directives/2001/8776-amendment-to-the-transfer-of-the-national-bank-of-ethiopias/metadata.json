@@ -1,0 +1,62 @@
+{
+  "id": 8776,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to the Transfer of the National Bank of Ethiopia's Foreign Exchange Functions to Commercial Banks (Directive No. 623/2021)",
+    "am": "የኢትዮጵያ ብሔራዊ ባንክ የውጭ ገንዘብ ሥራዎችን ወደ ንግድ ባንኮች ማስተላለፍ ላይ የተደረገ የማሻሻያ መመሪያ ቁጥር 623/2021"
+  },
+  "document_number": "623/2021",
+  "date": "2001-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 1993",
+  "ethiopian_year": 1993,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-the-transfer-of-the-national-bank-of-ethiopias-foreign-exchange-functions-to-commercial-banks-directive-no-623-2021/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-the-transfer-of-the-national-bank-of-ethiopias-foreign-exchange-functions-to-commercial-banks-directive-no-623-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Amendment-to-the-Transfer-of-the-National-Bank-of-Ethiopias-Foreign-Exchange-Functions-to-Commercial-Banks-Directive-No.-623-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4770,
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Amendment-to-the-Transfer-of-the-National-Bank-of-Ethiopias-Foreign-Exchange-Functions-to-Commercial-Banks-Directive-No.-623-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2001/8776-amendment-to-the-transfer-of-the-national-bank-of-ethiopias/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 354824,
+    "sha256": "98b35ac011c8d1ed037252d6eda6ea0fd0b74dae3486dca635eda6729d92d4ff"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8776,
+    "path": "/directives/amendment-to-the-transfer-of-the-national-bank-of-ethiopias-foreign-exchange-functions-to-commercial-banks-directive-no-623-2021/",
+    "featured_media": 8779,
+    "modified": "2025-04-18T09:46:13"
+  },
+  "paths": {
+    "dir": "directives/2001/8776-amendment-to-the-transfer-of-the-national-bank-of-ethiopias",
+    "pdf": "directives/2001/8776-amendment-to-the-transfer-of-the-national-bank-of-ethiopias/source.pdf",
+    "metadata": "directives/2001/8776-amendment-to-the-transfer-of-the-national-bank-of-ethiopias/metadata.json",
+    "text": "directives/2001/8776-amendment-to-the-transfer-of-the-national-bank-of-ethiopias/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:21:29.831Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": 5854,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Accreditation of Undergraduate Education of Private Higher Education Institutions Directive No. 575/2013",
+    "am": "የግል ከፍተኛ ትምህርት ተቋም የመጀመሪያ ዲግሪ ትምህርት የዕውቅና አሰጣጥ መመሪያ ቁጥር 575/2013"
+  },
+  "document_number": "575/2013",
+  "date": "2010-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2003",
+  "ethiopian_year": 2003,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/accreditation-of-undergraduate-education-of-private-higher-education-institutions-directive-no-575-2013/",
+    "canonical": "https://justice.gov.et/am/directives/accreditation-of-undergraduate-education-of-private-higher-education-institutions-directive-no-575-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2010/09/Accreditation-of-Undergraduate-Education-of-Private-Higher-Education-Institutions-Directive-No.-575-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2010/09/Accreditation-of-Undergraduate-Education-of-Private-Higher-Education-Institutions-Directive-No.-575-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2010/5854-accreditation-of-undergraduate-education-of-private-higher-e/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 414648,
+    "sha256": "4b1b41574512a89914ef0bc641021e652fccae533c59c3704abb5c786fc40173"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5854,
+    "path": "/directives/accreditation-of-undergraduate-education-of-private-higher-education-institutions-directive-no-575-2013/",
+    "featured_media": 33802,
+    "modified": "2025-05-10T21:01:11"
+  },
+  "paths": {
+    "dir": "directives/2010/5854-accreditation-of-undergraduate-education-of-private-higher-e",
+    "pdf": "directives/2010/5854-accreditation-of-undergraduate-education-of-private-higher-e/source.pdf",
+    "metadata": "directives/2010/5854-accreditation-of-undergraduate-education-of-private-higher-e/metadata.json",
+    "text": "directives/2010/5854-accreditation-of-undergraduate-education-of-private-higher-e/text.txt",
+    "content": "directives/2010/5854-accreditation-of-undergraduate-education-of-private-higher-e/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:06.198Z",
+  "content": {
+    "file": "directives/2010/5854-accreditation-of-undergraduate-education-of-private-higher-e/content.txt",
+    "chars": 188
+  }
+}

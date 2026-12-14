@@ -1,0 +1,64 @@
+{
+  "id": 1475,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Registering Value Added Tax (Directive No. 123/2013)",
+    "am": "ለተጨማሪ እሴት ታክስ ስለመመዝገብ የወጣ መመሪያ ቁጥር 123/2013"
+  },
+  "document_number": "123/2013",
+  "date": "2009-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2001",
+  "ethiopian_year": 2001,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/registering-value-added-tax-directive-no-123-2013/",
+    "canonical": "https://justice.gov.et/am/directives/registering-value-added-tax-directive-no-123-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2009/08/Registering-Value-Added-Tax-Directive-No.-123-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2009/08/Registering-Value-Added-Tax-Directive-No.-123-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2009/1475-registering-value-added-tax-directive-no-123-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2269611,
+    "sha256": "2e72b0d6c16bc7645c6d71397346b477cf747edb1151d695e752d8c34e898775"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1475,
+    "path": "/directives/registering-value-added-tax-directive-no-123-2013/",
+    "featured_media": 22882,
+    "modified": "2025-04-08T00:30:03"
+  },
+  "paths": {
+    "dir": "directives/2009/1475-registering-value-added-tax-directive-no-123-2013",
+    "pdf": "directives/2009/1475-registering-value-added-tax-directive-no-123-2013/source.pdf",
+    "metadata": "directives/2009/1475-registering-value-added-tax-directive-no-123-2013/metadata.json",
+    "text": "directives/2009/1475-registering-value-added-tax-directive-no-123-2013/text.txt",
+    "content": "directives/2009/1475-registering-value-added-tax-directive-no-123-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:56.664Z",
+  "content": {
+    "file": "directives/2009/1475-registering-value-added-tax-directive-no-123-2013/content.txt",
+    "chars": 504
+  }
+}

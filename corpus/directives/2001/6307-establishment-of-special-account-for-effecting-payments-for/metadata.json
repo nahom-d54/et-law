@@ -1,0 +1,64 @@
+{
+  "id": 6307,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Establishment of Special Account for Effecting Payments for Coffee Purchases from the Coffee Auction Center (Directive No. 594/2021)",
+    "am": "ከቡና ማዕከል ለሚፈጸሙ የቡና ግዢዎች ለዩ የባንክ ሂሳብ ለመፍጠር የወጣ መመሪያ ቁጥር 594/2021"
+  },
+  "document_number": "594/2021",
+  "date": "2001-03-01",
+  "date_ethiopian": "የካቲት 22፥ 1993",
+  "ethiopian_year": 1993,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/establishment-of-special-account-for-effecting-payments-for-coffee-purchases-from-the-coffee-auction-center-directive-no-594-2021/",
+    "canonical": "https://justice.gov.et/am/directives/establishment-of-special-account-for-effecting-payments-for-coffee-purchases-from-the-coffee-auction-center-directive-no-594-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2001/03/Establishment-of-Special-Account-for-Effecting-Payments-for-Coffee-Purchases-from-the-Coffee-Auction-Center-Directive-No.-594-2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Technology (FinTech)"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4567,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2001/03/Establishment-of-Special-Account-for-Effecting-Payments-for-Coffee-Purchases-from-the-Coffee-Auction-Center-Directive-No.-594-2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2001/6307-establishment-of-special-account-for-effecting-payments-for/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 295981,
+    "sha256": "8bb6dd04bca0cfbd374706b872b2ccfde48dec37b93387a888fcd47b9a0f1965"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6307,
+    "path": "/directives/establishment-of-special-account-for-effecting-payments-for-coffee-purchases-from-the-coffee-auction-center-directive-no-594-2021/",
+    "featured_media": 33828,
+    "modified": "2025-05-10T23:36:53"
+  },
+  "paths": {
+    "dir": "directives/2001/6307-establishment-of-special-account-for-effecting-payments-for",
+    "pdf": "directives/2001/6307-establishment-of-special-account-for-effecting-payments-for/source.pdf",
+    "metadata": "directives/2001/6307-establishment-of-special-account-for-effecting-payments-for/metadata.json",
+    "text": "directives/2001/6307-establishment-of-special-account-for-effecting-payments-for/text.txt",
+    "content": "directives/2001/6307-establishment-of-special-account-for-effecting-payments-for/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:24.484Z",
+  "content": {
+    "file": "directives/2001/6307-establishment-of-special-account-for-effecting-payments-for/content.txt",
+    "chars": 548
+  }
+}

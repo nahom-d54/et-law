@@ -1,0 +1,64 @@
+{
+  "id": 1566,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to the Provisions on the Refund of Value-Added Tax Paid on the Purchase of Goods and Services for the Implementation of the Work of Special-Purpose Organizations Directive No. 213/2013",
+    "am": "ለባለልዩ መብት ድርጅቶች ሥራ ማስፈፀሚያ እንዲውል በሚከናወን የዕቃና የአገልግሎት ግዢ ላይ የተከፈለ የተጨማሪ ዕሴት ታክስ ተመላሽ የሚደረግበት ሁኔታ ለመወሰን የወጣውን መመሪያ ለማሻሻል የወጣ መመሪያ ቁጥር 213/2013"
+  },
+  "document_number": "213/2013",
+  "date": "2008-07-21",
+  "date_ethiopian": "ሐምሌ 14፥ 2000",
+  "ethiopian_year": 2000,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-the-provisions-on-the-refund-of-value-added-tax-paid-on-the-purchase-of-goods-and-services-for-the-implementation-of-the-work-of-special-purpose-organizations-directive-no-213-2013/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-the-provisions-on-the-refund-of-value-added-tax-paid-on-the-purchase-of-goods-and-services-for-the-implementation-of-the-work-of-special-purpose-organizations-directive-no-213-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2008/07/Amendment-to-the-Provisions-on-the-Refund-of-Value-Added-Tax-Paid-on-the-Purchase-of-Goods-and-Services-for-the-Implementation-of-the-Work-of-Special-Purpose-Organizations-Directive-No.-213-2013-3.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2008/07/Amendment-to-the-Provisions-on-the-Refund-of-Value-Added-Tax-Paid-on-the-Purchase-of-Goods-and-Services-for-the-Implementation-of-the-Work-of-Special-Purpose-Organizations-Directive-No.-213-2013-3.pdf",
+    "source": "catalog",
+    "file": "directives/2008/1566-amendment-to-the-provisions-on-the-refund-of-value-added-tax/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 277475,
+    "sha256": "cd47f14a243018c75725e09f9b53f4d46de673a185919542d79d6d58dee85933"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1566,
+    "path": "/directives/amendment-to-the-provisions-on-the-refund-of-value-added-tax-paid-on-the-purchase-of-goods-and-services-for-the-implementation-of-the-work-of-special-purpose-organizations-directive-no-213-2013/",
+    "featured_media": 13683,
+    "modified": "2025-04-03T04:45:33"
+  },
+  "paths": {
+    "dir": "directives/2008/1566-amendment-to-the-provisions-on-the-refund-of-value-added-tax",
+    "pdf": "directives/2008/1566-amendment-to-the-provisions-on-the-refund-of-value-added-tax/source.pdf",
+    "metadata": "directives/2008/1566-amendment-to-the-provisions-on-the-refund-of-value-added-tax/metadata.json",
+    "text": "directives/2008/1566-amendment-to-the-provisions-on-the-refund-of-value-added-tax/text.txt",
+    "content": "directives/2008/1566-amendment-to-the-provisions-on-the-refund-of-value-added-tax/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:44.172Z",
+  "content": {
+    "file": "directives/2008/1566-amendment-to-the-provisions-on-the-refund-of-value-added-tax/content.txt",
+    "chars": 148
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 8574,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Operation of Foreign Exchange Bureau Directive No. 622/2021",
+    "am": "የውጭ ገንዘብ ቢሮ አስተዳደር መመሪያ ቁጥር 622/2021"
+  },
+  "document_number": "622/2021",
+  "date": "1998-08-31",
+  "date_ethiopian": "ነሃሴ 25፥ 1990",
+  "ethiopian_year": 1990,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-operation-of-foreign-exchange-bureau-directive-no-622-2021/",
+    "canonical": "https://justice.gov.et/am/directives/the-operation-of-foreign-exchange-bureau-directive-no-622-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/The-Operation-of-Foreign-Exchange-Bureau-Directive-No.-622-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4770,
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/The-Operation-of-Foreign-Exchange-Bureau-Directive-No.-622-2021.pdf",
+    "source": "catalog",
+    "file": "directives/1998/8574-the-operation-of-foreign-exchange-bureau-directive-no-622-20/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 316736,
+    "sha256": "7fd78d03fa37669e5d5b47cbd726f29eacda8a05cbeba85b8686aa5feb8e846e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8574,
+    "path": "/directives/the-operation-of-foreign-exchange-bureau-directive-no-622-2021/",
+    "featured_media": 8575,
+    "modified": "2025-04-18T09:45:50"
+  },
+  "paths": {
+    "dir": "directives/1998/8574-the-operation-of-foreign-exchange-bureau-directive-no-622-20",
+    "pdf": "directives/1998/8574-the-operation-of-foreign-exchange-bureau-directive-no-622-20/source.pdf",
+    "metadata": "directives/1998/8574-the-operation-of-foreign-exchange-bureau-directive-no-622-20/metadata.json",
+    "text": "directives/1998/8574-the-operation-of-foreign-exchange-bureau-directive-no-622-20/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:21:16.923Z"
+}

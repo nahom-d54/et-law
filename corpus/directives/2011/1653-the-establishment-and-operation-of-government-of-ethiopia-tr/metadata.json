@@ -1,0 +1,64 @@
+{
+  "id": 1653,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Establishment and Operation of Government of Ethiopia Treasury Bills Market (Directive No. 296/2020)",
+    "am": "የኢትዮጵያ መንግስት የትሬዝሪ ቢሎች ገበያ ማቋቋም እና አሠራር መመሪያ ቁጥር 296/2020"
+  },
+  "document_number": "296/2020",
+  "date": "2011-10-13",
+  "date_ethiopian": "ጥቅምት 2፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-establishment-and-operation-of-government-of-ethiopia-treasury-bills-market-directive-no-296-2020/",
+    "canonical": "https://justice.gov.et/am/directives/the-establishment-and-operation-of-government-of-ethiopia-treasury-bills-market-directive-no-296-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/10/The-Establishment-and-Operation-of-Government-of-Ethiopia-Treasury-Bills-Market-Directive-No.-296-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/10/The-Establishment-and-Operation-of-Government-of-Ethiopia-Treasury-Bills-Market-Directive-No.-296-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2011/1653-the-establishment-and-operation-of-government-of-ethiopia-tr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5559219,
+    "sha256": "0f5bf4cf1c1b217ed30f8553c54bc15846fbef0d4d097e7055334606aaaadbea"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1653,
+    "path": "/directives/the-establishment-and-operation-of-government-of-ethiopia-treasury-bills-market-directive-no-296-2020/",
+    "featured_media": 25091,
+    "modified": "2025-04-12T09:49:29"
+  },
+  "paths": {
+    "dir": "directives/2011/1653-the-establishment-and-operation-of-government-of-ethiopia-tr",
+    "pdf": "directives/2011/1653-the-establishment-and-operation-of-government-of-ethiopia-tr/source.pdf",
+    "metadata": "directives/2011/1653-the-establishment-and-operation-of-government-of-ethiopia-tr/metadata.json",
+    "text": "directives/2011/1653-the-establishment-and-operation-of-government-of-ethiopia-tr/text.txt",
+    "content": "directives/2011/1653-the-establishment-and-operation-of-government-of-ethiopia-tr/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:19.344Z",
+  "content": {
+    "file": "directives/2011/1653-the-establishment-and-operation-of-government-of-ethiopia-tr/content.txt",
+    "chars": 721
+  }
+}

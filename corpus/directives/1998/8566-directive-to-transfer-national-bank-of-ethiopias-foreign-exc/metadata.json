@@ -1,0 +1,62 @@
+{
+  "id": 8566,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive to Transfer National Bank of Ethiopia's Foreign Exchange Functions to Commercial Banks (Directive No. 620/2021)",
+    "am": "የኢትዮጵያ ብሔራዊ ባንክ የውጭ ምንዛሪ ስራዎችን ወደ ንግድ ባንኮች ማስተላለፍ መመሪያ ቁጥር 620/2021"
+  },
+  "document_number": "620/2021",
+  "date": "1998-08-31",
+  "date_ethiopian": "ነሃሴ 25፥ 1990",
+  "ethiopian_year": 1990,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-to-transfer-national-bank-of-ethiopias-foreign-exchange-functions-to-commercial-banks-directive-no-620-2021/",
+    "canonical": "https://justice.gov.et/am/directives/directive-to-transfer-national-bank-of-ethiopias-foreign-exchange-functions-to-commercial-banks-directive-no-620-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Directive-to-Transfer-National-Bank-of-Ethiopias-Foreign-Exchange-Functions-to-Commercial-Banks-Directive-No.-620-2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4770,
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Directive-to-Transfer-National-Bank-of-Ethiopias-Foreign-Exchange-Functions-to-Commercial-Banks-Directive-No.-620-2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/1998/8566-directive-to-transfer-national-bank-of-ethiopias-foreign-exc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 591931,
+    "sha256": "f782789c8546bb7854578db4d226c28b033b3e6dadc6036ec47f1999e172202f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8566,
+    "path": "/directives/directive-to-transfer-national-bank-of-ethiopias-foreign-exchange-functions-to-commercial-banks-directive-no-620-2021/",
+    "featured_media": 8567,
+    "modified": "2025-04-18T09:33:47"
+  },
+  "paths": {
+    "dir": "directives/1998/8566-directive-to-transfer-national-bank-of-ethiopias-foreign-exc",
+    "pdf": "directives/1998/8566-directive-to-transfer-national-bank-of-ethiopias-foreign-exc/source.pdf",
+    "metadata": "directives/1998/8566-directive-to-transfer-national-bank-of-ethiopias-foreign-exc/metadata.json",
+    "text": "directives/1998/8566-directive-to-transfer-national-bank-of-ethiopias-foreign-exc/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:21:16.748Z"
+}

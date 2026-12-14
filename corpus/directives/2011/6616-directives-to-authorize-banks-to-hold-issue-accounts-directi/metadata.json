@@ -1,0 +1,64 @@
+{
+  "id": 6616,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directives to Authorize Banks to Hold Issue Accounts (Directive No. 637/2021)",
+    "am": "ባንኮች የሂሳብ መዝገብ እንዲይዙ የተፈቀደላቸው መመሪያዎች (መመሪያ ቁጥር 637/2021)"
+  },
+  "document_number": "637/2021",
+  "date": "2011-11-01",
+  "date_ethiopian": "ጥቅምት 21፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directives-to-authorize-banks-to-hold-issue-accounts-directive-no-637-2021/",
+    "canonical": "https://justice.gov.et/am/directives/directives-to-authorize-banks-to-hold-issue-accounts-directive-no-637-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/11/Directives-to-Authorize-Banks-to-Hold-Issue-Accounts-Directive-No.-637-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/11/Directives-to-Authorize-Banks-to-Hold-Issue-Accounts-Directive-No.-637-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2011/6616-directives-to-authorize-banks-to-hold-issue-accounts-directi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 195982,
+    "sha256": "8c4002eff645d34ad25bcf034ef15d30a58bcf55797c6f238ab538ec8655b282"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6616,
+    "path": "/directives/directives-to-authorize-banks-to-hold-issue-accounts-directive-no-637-2021/",
+    "featured_media": 13775,
+    "modified": "2025-04-04T05:32:27"
+  },
+  "paths": {
+    "dir": "directives/2011/6616-directives-to-authorize-banks-to-hold-issue-accounts-directi",
+    "pdf": "directives/2011/6616-directives-to-authorize-banks-to-hold-issue-accounts-directi/source.pdf",
+    "metadata": "directives/2011/6616-directives-to-authorize-banks-to-hold-issue-accounts-directi/metadata.json",
+    "text": "directives/2011/6616-directives-to-authorize-banks-to-hold-issue-accounts-directi/text.txt",
+    "content": "directives/2011/6616-directives-to-authorize-banks-to-hold-issue-accounts-directi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:21.806Z",
+  "content": {
+    "file": "directives/2011/6616-directives-to-authorize-banks-to-hold-issue-accounts-directi/content.txt",
+    "chars": 609
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 5505,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Foreign Trade Transaction Permit Issuance (Directive No. 535/2013)",
+    "am": "ተሻሽሎ የወጣ የውጪ ንግድ ትርዒት ፈቃደ አሰጣጥ መመሪያ ቁጥር 535/2013"
+  },
+  "document_number": "535/2013",
+  "date": "2001-05-07",
+  "date_ethiopian": "ሚያዝያ 29፥ 1993",
+  "ethiopian_year": 1993,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/transaction-permit-issuance-directive-no-535-2013/",
+    "canonical": "https://justice.gov.et/am/directives/transaction-permit-issuance-directive-no-535-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2001/05/Revised-Foreign-Trade-Transaction-Permit-Issuance-Directive-No.-535-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2001/05/Revised-Foreign-Trade-Transaction-Permit-Issuance-Directive-No.-535-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2001/5505-transaction-permit-issuance-directive-no-535-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3257860,
+    "sha256": "5e8ed234235fac002f61b5578f902978990bde203155abaaac145e6957319be0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5505,
+    "path": "/directives/transaction-permit-issuance-directive-no-535-2013/",
+    "featured_media": 33786,
+    "modified": "2025-05-10T20:29:09"
+  },
+  "paths": {
+    "dir": "directives/2001/5505-transaction-permit-issuance-directive-no-535-2013",
+    "pdf": "directives/2001/5505-transaction-permit-issuance-directive-no-535-2013/source.pdf",
+    "metadata": "directives/2001/5505-transaction-permit-issuance-directive-no-535-2013/metadata.json",
+    "text": "directives/2001/5505-transaction-permit-issuance-directive-no-535-2013/text.txt",
+    "content": "directives/2001/5505-transaction-permit-issuance-directive-no-535-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:27.041Z",
+  "content": {
+    "file": "directives/2001/5505-transaction-permit-issuance-directive-no-535-2013/content.txt",
+    "chars": 109
+  }
+}

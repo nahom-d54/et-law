@@ -1,0 +1,64 @@
+{
+  "id": 1196,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration's Permanent Government Staff Recruitment Implementation Directive No. 50/2013",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር የቋሚ መንግሥት ሠራተኞች ቅጥር አፈፃፀም መመሪያ ቁጥር 50/2013"
+  },
+  "document_number": "50/2013",
+  "date": "2009-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2002",
+  "ethiopian_year": 2002,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administrations-permanent-government-staff-recruitment-implementation-directive-no-50-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administrations-permanent-government-staff-recruitment-implementation-directive-no-50-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2009/10/Addis-Ababa-City-Administrations-Permanent-Government-Staff-Recruitment-Implementation-Directive-No.-50-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4566,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2009/10/Addis-Ababa-City-Administrations-Permanent-Government-Staff-Recruitment-Implementation-Directive-No.-50-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2009/1196-addis-ababa-city-administrations-permanent-government-staff/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 580528,
+    "sha256": "20ed54c3a0132c48b88d3fc3edce1d576b4af4e27bab7a328b5832c6c782cd06"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1196,
+    "path": "/directives/addis-ababa-city-administrations-permanent-government-staff-recruitment-implementation-directive-no-50-2013/",
+    "featured_media": 32958,
+    "modified": "2025-05-06T23:43:56"
+  },
+  "paths": {
+    "dir": "directives/2009/1196-addis-ababa-city-administrations-permanent-government-staff",
+    "pdf": "directives/2009/1196-addis-ababa-city-administrations-permanent-government-staff/source.pdf",
+    "metadata": "directives/2009/1196-addis-ababa-city-administrations-permanent-government-staff/metadata.json",
+    "text": "directives/2009/1196-addis-ababa-city-administrations-permanent-government-staff/text.txt",
+    "content": "directives/2009/1196-addis-ababa-city-administrations-permanent-government-staff/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:58.748Z",
+  "content": {
+    "file": "directives/2009/1196-addis-ababa-city-administrations-permanent-government-staff/content.txt",
+    "chars": 691
+  }
+}

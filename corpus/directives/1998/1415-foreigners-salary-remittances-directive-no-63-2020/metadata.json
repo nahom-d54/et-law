@@ -1,0 +1,66 @@
+{
+  "id": 1415,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Foreigners' Salary Remittances (Directive No. 63/2020)",
+    "am": "የውጭ ዜጎች ደሞዝ አላላክ መመሪያ ቁጥር 63/2020"
+  },
+  "document_number": "63/2020",
+  "date": "1998-08-31",
+  "date_ethiopian": "ነሐሴ 25፥ 1990",
+  "ethiopian_year": 1990,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/foreigners-salary-remittances-directive-no-63-2020/",
+    "canonical": "https://justice.gov.et/am/directives/foreigners-salary-remittances-directive-no-63-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/1998/08/Foreigners-Salary-Remittances-Directive-No.-63-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Foreign Exchange Regulations",
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4607,
+      4455,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/1998/08/Foreigners-Salary-Remittances-Directive-No.-63-2020.pdf",
+    "source": "catalog",
+    "file": "directives/1998/1415-foreigners-salary-remittances-directive-no-63-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 305476,
+    "sha256": "da9b67b221cdafd6656899a70c8940b6808922add362e964eb97b79784f939a1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1415,
+    "path": "/directives/foreigners-salary-remittances-directive-no-63-2020/",
+    "featured_media": 18114,
+    "modified": "2025-04-03T04:06:00"
+  },
+  "paths": {
+    "dir": "directives/1998/1415-foreigners-salary-remittances-directive-no-63-2020",
+    "pdf": "directives/1998/1415-foreigners-salary-remittances-directive-no-63-2020/source.pdf",
+    "metadata": "directives/1998/1415-foreigners-salary-remittances-directive-no-63-2020/metadata.json",
+    "text": "directives/1998/1415-foreigners-salary-remittances-directive-no-63-2020/text.txt",
+    "content": "directives/1998/1415-foreigners-salary-remittances-directive-no-63-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:14.539Z",
+  "content": {
+    "file": "directives/1998/1415-foreigners-salary-remittances-directive-no-63-2020/content.txt",
+    "chars": 190
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1477,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation of Detailed List of Substitute Items (Directive No. 125/2013)",
+    "am": "በምትክነት ስለሚገቡ እቃዎች የወጣ ዝርዝር የአፈፃፀም  መመሪያ ቁጥር 125/2013"
+  },
+  "document_number": "125/2013",
+  "date": "2009-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2001",
+  "ethiopian_year": 2001,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-of-detailed-list-of-substitute-items-directive-no-125-2013/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-of-detailed-list-of-substitute-items-directive-no-125-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2009/08/Implementation-of-Detailed-List-of-Substitute-Items-Directive-No.-125-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2009/08/Implementation-of-Detailed-List-of-Substitute-Items-Directive-No.-125-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2009/1477-implementation-of-detailed-list-of-substitute-items-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1851525,
+    "sha256": "0c561b50fb2c33d2d8f7e819b41f811d0807d3ad82ce98ca0a45a1bef7b3598f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1477,
+    "path": "/directives/implementation-of-detailed-list-of-substitute-items-directive-no-125-2013/",
+    "featured_media": 21974,
+    "modified": "2025-04-05T04:39:21"
+  },
+  "paths": {
+    "dir": "directives/2009/1477-implementation-of-detailed-list-of-substitute-items-directiv",
+    "pdf": "directives/2009/1477-implementation-of-detailed-list-of-substitute-items-directiv/source.pdf",
+    "metadata": "directives/2009/1477-implementation-of-detailed-list-of-substitute-items-directiv/metadata.json",
+    "text": "directives/2009/1477-implementation-of-detailed-list-of-substitute-items-directiv/text.txt",
+    "content": "directives/2009/1477-implementation-of-detailed-list-of-substitute-items-directiv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:56.954Z",
+  "content": {
+    "file": "directives/2009/1477-implementation-of-detailed-list-of-substitute-items-directiv/content.txt",
+    "chars": 286
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1203,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Health Institutions Internal Revenue Collection and Use Manual (Directive No. 57/2013)",
+    "am": "የጤና ተቋማት የውስጥ ገቢ አሰባሰብና አጠቃቀም ማንዋል (መመሪያ ቁጥር 57/2013)"
+  },
+  "document_number": "57/2013",
+  "date": "2009-04-20",
+  "date_ethiopian": "ሚያዝያ 1፥ 2002",
+  "ethiopian_year": 2002,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/health-institutions-internal-revenue-collection-and-use-manual-directive-no-57-2013/",
+    "canonical": "https://justice.gov.et/am/directives/health-institutions-internal-revenue-collection-and-use-manual-directive-no-57-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2009/04/Health-Institutions-Internal-Revenue-Collection-and-Use-Manual-Directive-No.-57-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management",
+      "Healthcare Services"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4883,
+      36327,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2009/04/Health-Institutions-Internal-Revenue-Collection-and-Use-Manual-Directive-No.-57-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2009/1203-health-institutions-internal-revenue-collection-and-use-manu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2197068,
+    "sha256": "3cd1259e2a9fde5e71a3e38f80a8d6c231d3ab1894a694dee5e0fc27c98eae0d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1203,
+    "path": "/directives/health-institutions-internal-revenue-collection-and-use-manual-directive-no-57-2013/",
+    "featured_media": 33284,
+    "modified": "2025-05-07T20:53:56"
+  },
+  "paths": {
+    "dir": "directives/2009/1203-health-institutions-internal-revenue-collection-and-use-manu",
+    "pdf": "directives/2009/1203-health-institutions-internal-revenue-collection-and-use-manu/source.pdf",
+    "metadata": "directives/2009/1203-health-institutions-internal-revenue-collection-and-use-manu/metadata.json",
+    "text": "directives/2009/1203-health-institutions-internal-revenue-collection-and-use-manu/text.txt",
+    "content": "directives/2009/1203-health-institutions-internal-revenue-collection-and-use-manu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:51.704Z",
+  "content": {
+    "file": "directives/2009/1203-health-institutions-internal-revenue-collection-and-use-manu/content.txt",
+    "chars": 437
+  }
+}

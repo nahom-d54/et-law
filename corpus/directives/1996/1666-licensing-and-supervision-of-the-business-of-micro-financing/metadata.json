@@ -1,0 +1,66 @@
+{
+  "id": 1666,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing and Supervision of The Business of Microfinancing Institutions' Branches (Directive No. 309/2020)",
+    "am": "የማይክሮ-ፋይናንስ ተቋማት ቅርንጫፎች ንግድ ፍቃድ አሰጣጥ እና ክትትል (መመሪያ ቁጥር 309/2020)"
+  },
+  "document_number": "309/2020",
+  "date": "1996-10-21",
+  "date_ethiopian": "ጥቅምት 11፥ 1989",
+  "ethiopian_year": 1989,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-and-supervision-of-the-business-of-micro-financing-institutions-branches-directive-no-309-2020/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-and-supervision-of-the-business-of-micro-financing-institutions-branches-directive-no-309-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/1996/10/Licensing-and-Supervision-of-The-Business-of-Microfinancing-Institutions-Branches-Directive-No.-309-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4493,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/1996/10/Licensing-and-Supervision-of-The-Business-of-Microfinancing-Institutions-Branches-Directive-No.-309-2020.pdf",
+    "source": "catalog",
+    "file": "directives/1996/1666-licensing-and-supervision-of-the-business-of-micro-financing/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 614070,
+    "sha256": "cd3b09e07c51b4e85d10f8b5536481ec7828d5fcc24033623260335c5df60d98"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1666,
+    "path": "/directives/licensing-and-supervision-of-the-business-of-micro-financing-institutions-branches-directive-no-309-2020/",
+    "featured_media": 25129,
+    "modified": "2025-04-12T11:23:43"
+  },
+  "paths": {
+    "dir": "directives/1996/1666-licensing-and-supervision-of-the-business-of-micro-financing",
+    "pdf": "directives/1996/1666-licensing-and-supervision-of-the-business-of-micro-financing/source.pdf",
+    "metadata": "directives/1996/1666-licensing-and-supervision-of-the-business-of-micro-financing/metadata.json",
+    "text": "directives/1996/1666-licensing-and-supervision-of-the-business-of-micro-financing/text.txt",
+    "content": "directives/1996/1666-licensing-and-supervision-of-the-business-of-micro-financing/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:08.011Z",
+  "content": {
+    "file": "directives/1996/1666-licensing-and-supervision-of-the-business-of-micro-financing/content.txt",
+    "chars": 291
+  }
+}

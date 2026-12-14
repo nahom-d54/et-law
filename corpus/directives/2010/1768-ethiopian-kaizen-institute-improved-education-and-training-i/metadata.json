@@ -1,0 +1,64 @@
+{
+  "id": 1768,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Kaizen Institute Improved Education and Training Implementation Guide (Directive No. 410/2013)",
+    "am": "የኢትዮጵያ ካይዘን ኢንስቲትዩት የተሻሻለ የትምህርትና ስልጠና አፈጻፀም  መመሪያ ቁጥር 410/2013"
+  },
+  "document_number": "410/2013",
+  "date": "2010-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-kaizen-institute-improved-education-and-training-implementation-guide-directive-no-410-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-kaizen-institute-improved-education-and-training-implementation-guide-directive-no-410-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2010/02/Ethiopian-Kaizen-Institute-Improved-Education-and-Training-Implementation-Guide-Directive-No.-410-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2010/02/Ethiopian-Kaizen-Institute-Improved-Education-and-Training-Implementation-Guide-Directive-No.-410-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2010/1768-ethiopian-kaizen-institute-improved-education-and-training-i/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1459395,
+    "sha256": "79b1572dea23aaab320865802e5ab44ecfbb0d66408ce4032863e976336d8831"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1768,
+    "path": "/directives/ethiopian-kaizen-institute-improved-education-and-training-implementation-guide-directive-no-410-2013/",
+    "featured_media": 25360,
+    "modified": "2025-04-13T11:12:29"
+  },
+  "paths": {
+    "dir": "directives/2010/1768-ethiopian-kaizen-institute-improved-education-and-training-i",
+    "pdf": "directives/2010/1768-ethiopian-kaizen-institute-improved-education-and-training-i/source.pdf",
+    "metadata": "directives/2010/1768-ethiopian-kaizen-institute-improved-education-and-training-i/metadata.json",
+    "text": "directives/2010/1768-ethiopian-kaizen-institute-improved-education-and-training-i/text.txt",
+    "content": "directives/2010/1768-ethiopian-kaizen-institute-improved-education-and-training-i/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:04.016Z",
+  "content": {
+    "file": "directives/2010/1768-ethiopian-kaizen-institute-improved-education-and-training-i/content.txt",
+    "chars": 1504
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1478,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Conventional Bingo Game Licensing and Control Directive No. 126/2013",
+    "am": "የኮንቬንሽንናል ቢንጎ ጨዋታ ፈቃድና ቁጥጥር መመሪያ ቁጥር 126/2013"
+  },
+  "document_number": "126/2013",
+  "date": "2010-02-08",
+  "date_ethiopian": "የካቲት 1÷ 2002",
+  "ethiopian_year": 2002,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/conventional-bingo-game-licensing-and-control-directive-no-126-2013/",
+    "canonical": "https://justice.gov.et/am/directives/conventional-bingo-game-licensing-and-control-directive-no-126-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2010/02/Conventional-Bingo-Game-Licensing-and-Control-Directive-No.-126-2013-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Sports & Recreation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4562,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2010/02/Conventional-Bingo-Game-Licensing-and-Control-Directive-No.-126-2013-2.pdf",
+    "source": "catalog",
+    "file": "directives/2010/1478-conventional-bingo-game-licensing-and-control-directive-no-1/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 15640846,
+    "sha256": "e71e5fd7da205cbbd572e24d48c9e8595e28376df5e5660cb480f6a482b5000b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1478,
+    "path": "/directives/conventional-bingo-game-licensing-and-control-directive-no-126-2013/",
+    "featured_media": 21977,
+    "modified": "2025-04-05T04:46:17"
+  },
+  "paths": {
+    "dir": "directives/2010/1478-conventional-bingo-game-licensing-and-control-directive-no-1",
+    "pdf": "directives/2010/1478-conventional-bingo-game-licensing-and-control-directive-no-1/source.pdf",
+    "metadata": "directives/2010/1478-conventional-bingo-game-licensing-and-control-directive-no-1/metadata.json",
+    "text": "directives/2010/1478-conventional-bingo-game-licensing-and-control-directive-no-1/text.txt",
+    "content": "directives/2010/1478-conventional-bingo-game-licensing-and-control-directive-no-1/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:03.896Z",
+  "content": {
+    "file": "directives/2010/1478-conventional-bingo-game-licensing-and-control-directive-no-1/content.txt",
+    "chars": 391
+  }
+}

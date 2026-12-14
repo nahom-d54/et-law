@@ -1,0 +1,66 @@
+{
+  "id": 1403,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Operation of Foreign Exchange Bureau (Directive No. 51/2020)",
+    "am": "የውጭ ምንዛሬ ቢሮ  መመሪያ ቁጥር 51/2020"
+  },
+  "document_number": "51/2020",
+  "date": "2001-03-30",
+  "date_ethiopian": "መጋቢት 21፥ 1993",
+  "ethiopian_year": 1993,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-operation-of-foreign-exchange-bureau-directive-no-51-2020/",
+    "canonical": "https://justice.gov.et/am/directives/the-operation-of-foreign-exchange-bureau-directive-no-51-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2001/03/The-Operation-of-Foreign-Exchange-Bureau-Directive-No.-51-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2001/03/The-Operation-of-Foreign-Exchange-Bureau-Directive-No.-51-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2001/1403-the-operation-of-foreign-exchange-bureau-directive-no-51-202/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 243454,
+    "sha256": "382c7142d0930548f933675ce287b7f2675efa9e6e7ac8bf215702f7dc6519f0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1403,
+    "path": "/directives/the-operation-of-foreign-exchange-bureau-directive-no-51-2020/",
+    "featured_media": 20125,
+    "modified": "2025-04-03T16:53:58"
+  },
+  "paths": {
+    "dir": "directives/2001/1403-the-operation-of-foreign-exchange-bureau-directive-no-51-202",
+    "pdf": "directives/2001/1403-the-operation-of-foreign-exchange-bureau-directive-no-51-202/source.pdf",
+    "metadata": "directives/2001/1403-the-operation-of-foreign-exchange-bureau-directive-no-51-202/metadata.json",
+    "text": "directives/2001/1403-the-operation-of-foreign-exchange-bureau-directive-no-51-202/text.txt",
+    "content": "directives/2001/1403-the-operation-of-foreign-exchange-bureau-directive-no-51-202/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:24.584Z",
+  "content": {
+    "file": "directives/2001/1403-the-operation-of-foreign-exchange-bureau-directive-no-51-202/content.txt",
+    "chars": 199
+  }
+}

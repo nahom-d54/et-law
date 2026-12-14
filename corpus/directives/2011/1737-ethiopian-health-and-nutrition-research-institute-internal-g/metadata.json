@@ -1,0 +1,66 @@
+{
+  "id": 1737,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Health and Nutrition Research Institute Internal Guidelines for Selection of Employees for Education and Training Opportunities (Directive No. 379/2013)",
+    "am": "የኢትዮጵያ የጤናና ሥነ-ምግብ ምርምር ኢንስቲትዩት ለትምህርትና ሥልጠና ዕድል ሠራተኞችን መምረጫ የውስጥ መመሪያ ቁጥር 379/2013"
+  },
+  "document_number": "379/2013",
+  "date": "2011-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-health-and-nutrition-research-institute-internal-guidelines-for-selection-of-employees-for-education-and-training-opportunities-directive-no-379-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-health-and-nutrition-research-institute-internal-guidelines-for-selection-of-employees-for-education-and-training-opportunities-directive-no-379-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/09/Ethiopian-Health-and-Nutrition-Research-Institute-Internal-Guidelines-for-Selection-of-Employees-for-Education-and-Training-Opportunities-Directive-No.-379-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Training",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4590,
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/09/Ethiopian-Health-and-Nutrition-Research-Institute-Internal-Guidelines-for-Selection-of-Employees-for-Education-and-Training-Opportunities-Directive-No.-379-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2011/1737-ethiopian-health-and-nutrition-research-institute-internal-g/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 492404,
+    "sha256": "f30683a2153f2f418069853e1ba4a676bb8132d6f78af6bd31fcc7b0113159b0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1737,
+    "path": "/directives/ethiopian-health-and-nutrition-research-institute-internal-guidelines-for-selection-of-employees-for-education-and-training-opportunities-directive-no-379-2013/",
+    "featured_media": 25321,
+    "modified": "2025-04-13T00:23:00"
+  },
+  "paths": {
+    "dir": "directives/2011/1737-ethiopian-health-and-nutrition-research-institute-internal-g",
+    "pdf": "directives/2011/1737-ethiopian-health-and-nutrition-research-institute-internal-g/source.pdf",
+    "metadata": "directives/2011/1737-ethiopian-health-and-nutrition-research-institute-internal-g/metadata.json",
+    "text": "directives/2011/1737-ethiopian-health-and-nutrition-research-institute-internal-g/text.txt",
+    "content": "directives/2011/1737-ethiopian-health-and-nutrition-research-institute-internal-g/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:16.755Z",
+  "content": {
+    "file": "directives/2011/1737-ethiopian-health-and-nutrition-research-institute-internal-g/content.txt",
+    "chars": 1003
+  }
+}

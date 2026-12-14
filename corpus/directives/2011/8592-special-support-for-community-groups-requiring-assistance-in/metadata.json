@@ -1,0 +1,66 @@
+{
+  "id": 8592,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Special Support For Community Groups Requiring Assistance In Public Transport Services Directive No. 680/2013",
+    "am": "በሕዝብ ትራንስፖርት አገልገሎት የተለየ ድጋፍ ለሚያስፈስጋቸው የሕብረተሰብ ክፍሎች የወጣ መመሪያ ቁጥር 680/2013"
+  },
+  "document_number": "680/2013",
+  "date": "2011-11-11",
+  "date_ethiopian": "ህዳር 1፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/special-support-for-community-groups-requiring-assistance-in-public-transport-services-directive-no-680-2013/",
+    "canonical": "https://justice.gov.et/am/directives/special-support-for-community-groups-requiring-assistance-in-public-transport-services-directive-no-680-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/11/Special-Support-For-Community-Groups-Requiring-Assistance-In-Public-Transport-Services-Directive-No.-680-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public and Private Transportation",
+      "Social Inclusion & Equity"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37520,
+      27386,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/11/Special-Support-For-Community-Groups-Requiring-Assistance-In-Public-Transport-Services-Directive-No.-680-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2011/8592-special-support-for-community-groups-requiring-assistance-in/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 642000,
+    "sha256": "288995f70c2681e4ca05579fc9b7d508d179f5a2031b18cf14cc7ab2e25c9344"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8592,
+    "path": "/directives/special-support-for-community-groups-requiring-assistance-in-public-transport-services-directive-no-680-2013/",
+    "featured_media": 34646,
+    "modified": "2025-05-14T10:41:36"
+  },
+  "paths": {
+    "dir": "directives/2011/8592-special-support-for-community-groups-requiring-assistance-in",
+    "pdf": "directives/2011/8592-special-support-for-community-groups-requiring-assistance-in/source.pdf",
+    "metadata": "directives/2011/8592-special-support-for-community-groups-requiring-assistance-in/metadata.json",
+    "text": "directives/2011/8592-special-support-for-community-groups-requiring-assistance-in/text.txt",
+    "content": "directives/2011/8592-special-support-for-community-groups-requiring-assistance-in/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:22.184Z",
+  "content": {
+    "file": "directives/2011/8592-special-support-for-community-groups-requiring-assistance-in/content.txt",
+    "chars": 427
+  }
+}

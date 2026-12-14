@@ -1,0 +1,62 @@
+{
+  "id": 6284,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Manner of Reporting Financial Information Directive No. 592/2021",
+    "am": "የፋይናንስ መረጃን ሪፖርት የማድረግ ዘዴ መመሪያ ቁጥር 592/2021"
+  },
+  "document_number": "592/2021",
+  "date": "1996-11-20",
+  "date_ethiopian": "ሕዳር 11፥ 1989",
+  "ethiopian_year": 1989,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/manner-of-reporting-financial-information-directive-no-592-2021/",
+    "canonical": "https://justice.gov.et/am/directives/manner-of-reporting-financial-information-directive-no-592-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/1996/11/Manner-of-Reporting-Financial-Information-Directive-No.-592-2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4883,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/1996/11/Manner-of-Reporting-Financial-Information-Directive-No.-592-2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/1996/6284-manner-of-reporting-financial-information-directive-no-592-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 168613,
+    "sha256": "e8249206f770c6b4a190cc9d9de29ea6ed547d34535666357722ab99144bdd00"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6284,
+    "path": "/directives/manner-of-reporting-financial-information-directive-no-592-2021/",
+    "featured_media": 33826,
+    "modified": "2025-05-10T23:33:56"
+  },
+  "paths": {
+    "dir": "directives/1996/6284-manner-of-reporting-financial-information-directive-no-592-2",
+    "pdf": "directives/1996/6284-manner-of-reporting-financial-information-directive-no-592-2/source.pdf",
+    "metadata": "directives/1996/6284-manner-of-reporting-financial-information-directive-no-592-2/metadata.json",
+    "text": "directives/1996/6284-manner-of-reporting-financial-information-directive-no-592-2/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:21:09.904Z"
+}

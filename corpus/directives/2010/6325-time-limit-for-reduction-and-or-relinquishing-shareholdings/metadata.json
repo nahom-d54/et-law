@@ -1,0 +1,60 @@
+{
+  "id": 6325,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Time Limit for Reduction and/or Relinquishing Shareholdings (Directive No. 596/2021)",
+    "am": "የአክሲዮን ቅነሳ እና/ወይም ለመልቀቅ የጊዜ ገደብ (መመሪያ ቁጥር 596/2021)"
+  },
+  "document_number": "596/2021",
+  "date": "2010-08-16",
+  "date_ethiopian": "ነሃሴ 10፥ 2002",
+  "ethiopian_year": 2002,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/time-limit-for-reduction-and-or-relinquishing-shareholdings-directive-no-596-2021/",
+    "canonical": "https://justice.gov.et/am/directives/time-limit-for-reduction-and-or-relinquishing-shareholdings-directive-no-596-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2010/08/National-Bank-en-14.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4491,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2010/08/National-Bank-en-14.pdf",
+    "source": "catalog",
+    "file": "directives/2010/6325-time-limit-for-reduction-and-or-relinquishing-shareholdings/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 50429,
+    "sha256": "dbe741f0e182122e88ee544c36332e5036fc58add1990bffccc9c2360e94761f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6325,
+    "path": "/directives/time-limit-for-reduction-and-or-relinquishing-shareholdings-directive-no-596-2021/",
+    "featured_media": 33830,
+    "modified": "2025-05-10T23:39:39"
+  },
+  "paths": {
+    "dir": "directives/2010/6325-time-limit-for-reduction-and-or-relinquishing-shareholdings",
+    "pdf": "directives/2010/6325-time-limit-for-reduction-and-or-relinquishing-shareholdings/source.pdf",
+    "metadata": "directives/2010/6325-time-limit-for-reduction-and-or-relinquishing-shareholdings/metadata.json",
+    "text": "directives/2010/6325-time-limit-for-reduction-and-or-relinquishing-shareholdings/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:22:05.706Z"
+}

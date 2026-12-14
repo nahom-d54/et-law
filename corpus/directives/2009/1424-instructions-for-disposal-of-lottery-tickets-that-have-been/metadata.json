@@ -1,0 +1,64 @@
+{
+  "id": 1424,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Instructions for Disposal of Lottery Tickets That Have Been Paid for and Left Over (Directive No. 72/2020)",
+    "am": "ዕጣ የተከፈለባቸውና ከሽያጭ የተረፉ የሎተሪ ትኬቶች አወጋገድ (መመሪያ ቁጥር  72/2020)"
+  },
+  "document_number": "72/2020",
+  "date": "2009-11-10",
+  "date_ethiopian": "ታህሳስ 1÷ 2002",
+  "ethiopian_year": 2002,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/instructions-for-disposal-of-lottery-tickets-that-have-been-paid-for-and-left-over-directive-no-72-2020/",
+    "canonical": "https://justice.gov.et/am/directives/instructions-for-disposal-of-lottery-tickets-that-have-been-paid-for-and-left-over-directive-no-72-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2009/11/Instructions-for-Disposal-of-Lottery-Tickets-That-Have-Been-Paid-for-and-Left-Over-Directive-No.-72-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2009/11/Instructions-for-Disposal-of-Lottery-Tickets-That-Have-Been-Paid-for-and-Left-Over-Directive-No.-72-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2009/1424-instructions-for-disposal-of-lottery-tickets-that-have-been/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 459325,
+    "sha256": "296f22c00a44765675a693354a1f1e7da5cb273e4692c91cccd3a129f139e413"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1424,
+    "path": "/directives/instructions-for-disposal-of-lottery-tickets-that-have-been-paid-for-and-left-over-directive-no-72-2020/",
+    "featured_media": 13622,
+    "modified": "2025-04-03T04:07:02"
+  },
+  "paths": {
+    "dir": "directives/2009/1424-instructions-for-disposal-of-lottery-tickets-that-have-been",
+    "pdf": "directives/2009/1424-instructions-for-disposal-of-lottery-tickets-that-have-been/source.pdf",
+    "metadata": "directives/2009/1424-instructions-for-disposal-of-lottery-tickets-that-have-been/metadata.json",
+    "text": "directives/2009/1424-instructions-for-disposal-of-lottery-tickets-that-have-been/text.txt",
+    "content": "directives/2009/1424-instructions-for-disposal-of-lottery-tickets-that-have-been/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:59.870Z",
+  "content": {
+    "file": "directives/2009/1424-instructions-for-disposal-of-lottery-tickets-that-have-been/content.txt",
+    "chars": 419
+  }
+}

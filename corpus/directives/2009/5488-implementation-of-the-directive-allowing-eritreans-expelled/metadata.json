@@ -1,0 +1,66 @@
+{
+  "id": 5488,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation of the Directive Allowing Eritreans Expelled Due to the Ethiopia Eritrea War to Reclaim and Manage Their Property in Ethiopia (Directive No. 531/2013)",
+    "am": "በኢትዮ-ኤርትራ ጦርነት ምክንያት ከአገር እንዲወጡ ተደርገው የነበሩ ኤርትራዊያን በኢትዮጵያ ውስጥ ያላቸውን ንብረት ማግኘትና ማልማት እንዲችሉ የወጣውን መመሪያ ለማስፈፀም የወጣ መመሪያ ቁጥር 531/2013"
+  },
+  "document_number": "531/2013",
+  "date": "2009-05-15",
+  "date_ethiopian": "ግንቦት 7፥ 2001",
+  "ethiopian_year": 2001,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-of-the-directive-allowing-eritreans-expelled-due-to-the-ethiopia-eritrea-war-to-reclaim-and-manage-their-property-in-ethiopia-directive-no-531-2013/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-of-the-directive-allowing-eritreans-expelled-due-to-the-ethiopia-eritrea-war-to-reclaim-and-manage-their-property-in-ethiopia-directive-no-531-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2009/05/Implementation-of-the-Directive-Allowing-Eritreans-Expelled-Due-to-the-Ethiopia-Eritrea-War-to-Reclaim-and-Manage-Their-Property-in-Ethiopia-Directive-No.-5312013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Property & Ownership"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4768,
+      4449,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2009/05/Implementation-of-the-Directive-Allowing-Eritreans-Expelled-Due-to-the-Ethiopia-Eritrea-War-to-Reclaim-and-Manage-Their-Property-in-Ethiopia-Directive-No.-5312013.pdf",
+    "source": "catalog",
+    "file": "directives/2009/5488-implementation-of-the-directive-allowing-eritreans-expelled/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 570287,
+    "sha256": "a86882a37ebf8caf2af267e76b05fd9703dc8d16c15de1c6694a1cf34cc46f14"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5488,
+    "path": "/directives/implementation-of-the-directive-allowing-eritreans-expelled-due-to-the-ethiopia-eritrea-war-to-reclaim-and-manage-their-property-in-ethiopia-directive-no-531-2013/",
+    "featured_media": 33944,
+    "modified": "2025-05-11T15:06:39"
+  },
+  "paths": {
+    "dir": "directives/2009/5488-implementation-of-the-directive-allowing-eritreans-expelled",
+    "pdf": "directives/2009/5488-implementation-of-the-directive-allowing-eritreans-expelled/source.pdf",
+    "metadata": "directives/2009/5488-implementation-of-the-directive-allowing-eritreans-expelled/metadata.json",
+    "text": "directives/2009/5488-implementation-of-the-directive-allowing-eritreans-expelled/text.txt",
+    "content": "directives/2009/5488-implementation-of-the-directive-allowing-eritreans-expelled/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:55.034Z",
+  "content": {
+    "file": "directives/2009/5488-implementation-of-the-directive-allowing-eritreans-expelled/content.txt",
+    "chars": 277
+  }
+}

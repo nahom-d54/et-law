@@ -1,0 +1,64 @@
+{
+  "id": 1667,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Penalty for Failure to Comply with the Requirements of Proclamation No. 40/1996 and Directives of National Bank of Ethiopia (Directive No. 310/2020)",
+    "am": "የአዋጅ ቁጥር 40/1996 መስፈርቶች እና የኢትዮጵያ ብሔራዊ ባንክ መመሪያዎችን ባለማክበር ቅጣት (መመሪያ ቁጥር 310/2020)"
+  },
+  "document_number": "310/2020",
+  "date": "2002-05-01",
+  "date_ethiopian": "ሚያዚያ 23፥ 1994",
+  "ethiopian_year": 1994,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/penalty-for-failure-to-comply-requirements-directive-no-310-2020/",
+    "canonical": "https://justice.gov.et/am/directives/penalty-for-failure-to-comply-requirements-directive-no-310-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2002/05/Penalty-for-Failure-to-Comply-with-the-Requirements-of-Proclamation-No.-40-1996-and-Directives-of-National-Bank-of-Ethiopia-Directive-No.-310-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2002/05/Penalty-for-Failure-to-Comply-with-the-Requirements-of-Proclamation-No.-40-1996-and-Directives-of-National-Bank-of-Ethiopia-Directive-No.-310-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2002/1667-penalty-for-failure-to-comply-requirements-directive-no-310/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1011178,
+    "sha256": "c0b9a945db1d554a085bf69fb126694acdece6ebf0437e2a9b5a7344f8789979"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1667,
+    "path": "/directives/penalty-for-failure-to-comply-requirements-directive-no-310-2020/",
+    "featured_media": 25132,
+    "modified": "2025-04-12T11:32:14"
+  },
+  "paths": {
+    "dir": "directives/2002/1667-penalty-for-failure-to-comply-requirements-directive-no-310",
+    "pdf": "directives/2002/1667-penalty-for-failure-to-comply-requirements-directive-no-310/source.pdf",
+    "metadata": "directives/2002/1667-penalty-for-failure-to-comply-requirements-directive-no-310/metadata.json",
+    "text": "directives/2002/1667-penalty-for-failure-to-comply-requirements-directive-no-310/text.txt",
+    "content": "directives/2002/1667-penalty-for-failure-to-comply-requirements-directive-no-310/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:34.089Z",
+  "content": {
+    "file": "directives/2002/1667-penalty-for-failure-to-comply-requirements-directive-no-310/content.txt",
+    "chars": 291
+  }
+}

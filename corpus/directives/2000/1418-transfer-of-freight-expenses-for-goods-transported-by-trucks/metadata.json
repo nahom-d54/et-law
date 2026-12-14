@@ -1,0 +1,66 @@
+{
+  "id": 1418,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Transfer of Freight Expenses for Goods Transported by Trucks Owned by Djibouti Nationals to and from Djibouti (Directive No. 66/2020)",
+    "am": "በጅቡቲ ዜጎች በተያዙ መኪኖች ወደ ጅቡቲ እና ከጅቡቲ ለሚጓጓዙ ዕቃዎች የእቃ ማጓጓዣ ወጪዎችን የማስተላለፍ መመሪያ ቁጥር 66/2020"
+  },
+  "document_number": "66/2020",
+  "date": "2000-06-01",
+  "date_ethiopian": "ግንቦት 24፥ 1992",
+  "ethiopian_year": 1992,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/transfer-of-freight-expenses-for-goods-transported-by-trucks-owned-by-djibouti-nationals-to-and-from-djibouti-directive-no-66-2020/",
+    "canonical": "https://justice.gov.et/am/directives/transfer-of-freight-expenses-for-goods-transported-by-trucks-owned-by-djibouti-nationals-to-and-from-djibouti-directive-no-66-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2000/06/Transfer-of-Freight-Expenses-for-Goods-Transported-by-Trucks-Owned-by-Djibouti-Nationals-to-and-from-Djibouti-Directive-No.-66-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Refugee & Immigration Policies",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4462,
+      4553,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2000/06/Transfer-of-Freight-Expenses-for-Goods-Transported-by-Trucks-Owned-by-Djibouti-Nationals-to-and-from-Djibouti-Directive-No.-66-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2000/1418-transfer-of-freight-expenses-for-goods-transported-by-trucks/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 234845,
+    "sha256": "56379bc69808e7a5bf0b779a563af8f53fc8a8a7d4317fafbbcde29b15b4dfb6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1418,
+    "path": "/directives/transfer-of-freight-expenses-for-goods-transported-by-trucks-owned-by-djibouti-nationals-to-and-from-djibouti-directive-no-66-2020/",
+    "featured_media": 13610,
+    "modified": "2025-04-03T04:06:07"
+  },
+  "paths": {
+    "dir": "directives/2000/1418-transfer-of-freight-expenses-for-goods-transported-by-trucks",
+    "pdf": "directives/2000/1418-transfer-of-freight-expenses-for-goods-transported-by-trucks/source.pdf",
+    "metadata": "directives/2000/1418-transfer-of-freight-expenses-for-goods-transported-by-trucks/metadata.json",
+    "text": "directives/2000/1418-transfer-of-freight-expenses-for-goods-transported-by-trucks/text.txt",
+    "content": "directives/2000/1418-transfer-of-freight-expenses-for-goods-transported-by-trucks/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:22.447Z",
+  "content": {
+    "file": "directives/2000/1418-transfer-of-freight-expenses-for-goods-transported-by-trucks/content.txt",
+    "chars": 195
+  }
+}

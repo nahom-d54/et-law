@@ -1,0 +1,64 @@
+{
+  "id": 1766,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Disaster Prevention Equipment and Materials Research, Planning, and Implementation Guidelines (Directive No. 408/2013)",
+    "am": "የአደጋ መከላከያ መሣሪያዎችና ቁሳቁሰች ጥናት፣ አፈቃቀድ እና አፈጻጸም መመሪያ ቁጥር 408/2013"
+  },
+  "document_number": "408/2013",
+  "date": "2008-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2000",
+  "ethiopian_year": 2000,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/disaster-prevention-equipment-and-materials-research-planning-and-implementation-guidelines-directive-no-408-2013/",
+    "canonical": "https://justice.gov.et/am/directives/disaster-prevention-equipment-and-materials-research-planning-and-implementation-guidelines-directive-no-408-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2008/08/Disaster-Prevention-Equipment-and-Materials-Research-Planning-and-Implementation-Guidelines-Directive-No.-408-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Health & Crisis Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4512,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2008/08/Disaster-Prevention-Equipment-and-Materials-Research-Planning-and-Implementation-Guidelines-Directive-No.-408-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2008/1766-disaster-prevention-equipment-and-materials-research-plannin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 139154,
+    "sha256": "b8859b26f3ff5e3fbc53708030b92010fb09a551ac0b14758180303e47a45414"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1766,
+    "path": "/directives/disaster-prevention-equipment-and-materials-research-planning-and-implementation-guidelines-directive-no-408-2013/",
+    "featured_media": 25356,
+    "modified": "2025-04-13T11:03:30"
+  },
+  "paths": {
+    "dir": "directives/2008/1766-disaster-prevention-equipment-and-materials-research-plannin",
+    "pdf": "directives/2008/1766-disaster-prevention-equipment-and-materials-research-plannin/source.pdf",
+    "metadata": "directives/2008/1766-disaster-prevention-equipment-and-materials-research-plannin/metadata.json",
+    "text": "directives/2008/1766-disaster-prevention-equipment-and-materials-research-plannin/text.txt",
+    "content": "directives/2008/1766-disaster-prevention-equipment-and-materials-research-plannin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:45.159Z",
+  "content": {
+    "file": "directives/2008/1766-disaster-prevention-equipment-and-materials-research-plannin/content.txt",
+    "chars": 795
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 8570,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for Foreigners Salary Remittances (Directive No. 621/2021)",
+    "am": "ለውጭ አገር ዜጎች የደመወዝ መላኪያ መመሪያ ቁጥር 621/2021"
+  },
+  "document_number": "621/2021",
+  "date": "1990-08-31",
+  "date_ethiopian": "ነሃሴ 25፥ 1990",
+  "ethiopian_year": 1990,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-foreigners-salary-remittances-directive-no-621-2021/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-foreigners-salary-remittances-directive-no-621-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Directive-for-Foreigners-Salary-Remittances-Directive-No.-621-2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Finance",
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4563,
+      4455,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Directive-for-Foreigners-Salary-Remittances-Directive-No.-621-2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/1990/8570-directive-for-foreigners-salary-remittances-directive-no-621/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 307269,
+    "sha256": "a4b444219b2ac2f2a0254937ec89aba07bae73764b57a6f834c8733135315c79"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8570,
+    "path": "/directives/directive-for-foreigners-salary-remittances-directive-no-621-2021/",
+    "featured_media": 8571,
+    "modified": "2025-04-18T09:34:21"
+  },
+  "paths": {
+    "dir": "directives/1990/8570-directive-for-foreigners-salary-remittances-directive-no-621",
+    "pdf": "directives/1990/8570-directive-for-foreigners-salary-remittances-directive-no-621/source.pdf",
+    "metadata": "directives/1990/8570-directive-for-foreigners-salary-remittances-directive-no-621/metadata.json",
+    "text": "directives/1990/8570-directive-for-foreigners-salary-remittances-directive-no-621/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:20:59.121Z"
+}

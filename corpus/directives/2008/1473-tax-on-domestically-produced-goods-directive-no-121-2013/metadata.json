@@ -1,0 +1,66 @@
+{
+  "id": 1473,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Inform About the Time of Payment of Excise Tax on Domestically Produced Goods (Directive No. 121/2013)",
+    "am": "በሀገር ውስጥ በሚመረቱ ዕቃዎች ላይ የኤክሳይዝ ታክስ የሚከፈልበትን ጊዜ ለማሳወቅ የወጣ መመሪያ ቁጥር 121/2013"
+  },
+  "document_number": "121/2013",
+  "date": "2008-11-26",
+  "date_ethiopian": "ኅዳር 17፥ 2001",
+  "ethiopian_year": 2001,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/tax-on-domestically-produced-goods-directive-no-121-2013/",
+    "canonical": "https://justice.gov.et/am/directives/tax-on-domestically-produced-goods-directive-no-121-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Guidelines-Issued-to-Inform-About-the-Time-of-Payment-of-Excise-Tax-on-Domestically-Produced-Goods-Directive-No.-121-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Industry & Manufacturing",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4773,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Guidelines-Issued-to-Inform-About-the-Time-of-Payment-of-Excise-Tax-on-Domestically-Produced-Goods-Directive-No.-121-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2008/1473-tax-on-domestically-produced-goods-directive-no-121-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 126158,
+    "sha256": "b5cfe0e2bb166c3ccc9daf16c96b0d32a2dc60a5e7745c961a96155b858b7657"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1473,
+    "path": "/directives/tax-on-domestically-produced-goods-directive-no-121-2013/",
+    "featured_media": 22880,
+    "modified": "2025-04-08T00:25:21"
+  },
+  "paths": {
+    "dir": "directives/2008/1473-tax-on-domestically-produced-goods-directive-no-121-2013",
+    "pdf": "directives/2008/1473-tax-on-domestically-produced-goods-directive-no-121-2013/source.pdf",
+    "metadata": "directives/2008/1473-tax-on-domestically-produced-goods-directive-no-121-2013/metadata.json",
+    "text": "directives/2008/1473-tax-on-domestically-produced-goods-directive-no-121-2013/text.txt",
+    "content": "directives/2008/1473-tax-on-domestically-produced-goods-directive-no-121-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:47.168Z",
+  "content": {
+    "file": "directives/2008/1473-tax-on-domestically-produced-goods-directive-no-121-2013/content.txt",
+    "chars": 166
+  }
+}

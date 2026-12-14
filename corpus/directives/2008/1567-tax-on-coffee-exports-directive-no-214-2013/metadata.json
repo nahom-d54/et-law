@@ -1,0 +1,66 @@
+{
+  "id": 1567,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation of Tax on Coffee Exports Through the Ethiopian Commodity Exchange Directive No. 214/2013",
+    "am": "በኢትዮጵያ ምርት ገበያ አማካኝነት በሚከናወነው ለውጭ ገበያ በሚቀርብ ቡና ግብይት ላይ የሚከፈለው ታክስ አፈፃፀም መመሪያ ቁጥር 214/2013"
+  },
+  "document_number": "214/2013",
+  "date": "2008-12-15",
+  "date_ethiopian": "ታኅሣሥ 6፥ 2001",
+  "ethiopian_year": 2001,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/tax-on-coffee-exports-directive-no-214-2013/",
+    "canonical": "https://justice.gov.et/am/directives/tax-on-coffee-exports-directive-no-214-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2008/12/Implementation-of-Tax-on-Coffee-Exports-Through-the-Ethiopian-Commodity-Exchange-Directive-No.-214-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export Regulations",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4604,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2008/12/Implementation-of-Tax-on-Coffee-Exports-Through-the-Ethiopian-Commodity-Exchange-Directive-No.-214-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2008/1567-tax-on-coffee-exports-directive-no-214-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 412421,
+    "sha256": "2adb7117fee1aa3bef4989ffb30633e598f996dbde0256ce791582d0b27069bb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1567,
+    "path": "/directives/tax-on-coffee-exports-directive-no-214-2013/",
+    "featured_media": 23962,
+    "modified": "2025-04-10T14:10:03"
+  },
+  "paths": {
+    "dir": "directives/2008/1567-tax-on-coffee-exports-directive-no-214-2013",
+    "pdf": "directives/2008/1567-tax-on-coffee-exports-directive-no-214-2013/source.pdf",
+    "metadata": "directives/2008/1567-tax-on-coffee-exports-directive-no-214-2013/metadata.json",
+    "text": "directives/2008/1567-tax-on-coffee-exports-directive-no-214-2013/text.txt",
+    "content": "directives/2008/1567-tax-on-coffee-exports-directive-no-214-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:21:49.986Z",
+  "content": {
+    "file": "directives/2008/1567-tax-on-coffee-exports-directive-no-214-2013/content.txt",
+    "chars": 133
+  }
+}

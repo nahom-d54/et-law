@@ -1,0 +1,64 @@
+{
+  "id": 6168,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Accreditation of Cross-Border Higher Education in Ethiopia (Directive No. 579/2021)",
+    "am": "በኢትዮጵያ ድንበር ተሻጋሪ የከፍተኛ ትምህርት ዕውቅና አሰጣጥ መመሪያ ቁጥር 579/2021"
+  },
+  "document_number": "579/2021",
+  "date": "2011-11-01",
+  "date_ethiopian": "ጥቅምት 20፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-accreditation-of-cross-border-higher-education-in-ethiopia-directive-number-579-2021/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-accreditation-of-cross-border-higher-education-in-ethiopia-directive-number-579-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/11/Guidelines-for-the-Accreditation-of-Cross-Border-Higher-Education-in-Ethiopia-Directive-Number-579-2021-1-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/11/Guidelines-for-the-Accreditation-of-Cross-Border-Higher-Education-in-Ethiopia-Directive-Number-579-2021-1-1.pdf",
+    "source": "catalog",
+    "file": "directives/2011/6168-guidelines-for-the-accreditation-of-cross-border-higher-educ/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 483278,
+    "sha256": "dc03816bbd1bdeaa522a1773b4fa623ddbece163d7735437fd99f2b51a086c2a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6168,
+    "path": "/directives/guidelines-for-the-accreditation-of-cross-border-higher-education-in-ethiopia-directive-number-579-2021/",
+    "featured_media": 33812,
+    "modified": "2025-05-10T21:24:11"
+  },
+  "paths": {
+    "dir": "directives/2011/6168-guidelines-for-the-accreditation-of-cross-border-higher-educ",
+    "pdf": "directives/2011/6168-guidelines-for-the-accreditation-of-cross-border-higher-educ/source.pdf",
+    "metadata": "directives/2011/6168-guidelines-for-the-accreditation-of-cross-border-higher-educ/metadata.json",
+    "text": "directives/2011/6168-guidelines-for-the-accreditation-of-cross-border-higher-educ/text.txt",
+    "content": "directives/2011/6168-guidelines-for-the-accreditation-of-cross-border-higher-educ/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:21.286Z",
+  "content": {
+    "file": "directives/2011/6168-guidelines-for-the-accreditation-of-cross-border-higher-educ/content.txt",
+    "chars": 1987
+  }
+}
