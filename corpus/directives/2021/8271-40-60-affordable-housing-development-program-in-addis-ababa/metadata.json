@@ -1,0 +1,66 @@
+{
+  "id": 8271,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "40/60 Affordable Housing Development Program in Addis Ababa City Home Seekers Registration Implementation Directive No. 716/2013",
+    "am": "የ40/60 የቁጠባ መኖሪያ ቤቶች ልማት ፕሮግራም በአዲስ አበባ ከተማ የቤት ፈላጊዎች የምዝገባ አፈጻጸም መመሪያ ቁጥር 716/2013"
+  },
+  "document_number": "716/2013",
+  "date": "2021-02-18",
+  "date_ethiopian": "የካቲት 11፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/40-60-affordable-housing-development-program-in-addis-ababa-city-home-seekers-registration-implementation-directive-no-716-2013/",
+    "canonical": "https://justice.gov.et/am/directives/40-60-affordable-housing-development-program-in-addis-ababa-city-home-seekers-registration-implementation-directive-no-716-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/4060-Affordable-Housing-Development-Program-in-Addis-Ababa-City-Home-Seekers-Registration-Implementation-Directive-No.-7162013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Development",
+      "Social Inclusion & Equity"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4560,
+      27386,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/4060-Affordable-Housing-Development-Program-in-Addis-Ababa-City-Home-Seekers-Registration-Implementation-Directive-No.-7162013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/8271-40-60-affordable-housing-development-program-in-addis-ababa/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 56694268,
+    "sha256": "c99130409cf3cd7164da7462f2885a3aa2671a3adb3734d064d2b0ecd891ebb3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8271,
+    "path": "/directives/40-60-affordable-housing-development-program-in-addis-ababa-city-home-seekers-registration-implementation-directive-no-716-2013/",
+    "featured_media": 34000,
+    "modified": "2025-05-11T19:12:48"
+  },
+  "paths": {
+    "dir": "directives/2021/8271-40-60-affordable-housing-development-program-in-addis-ababa",
+    "pdf": "directives/2021/8271-40-60-affordable-housing-development-program-in-addis-ababa/source.pdf",
+    "metadata": "directives/2021/8271-40-60-affordable-housing-development-program-in-addis-ababa/metadata.json",
+    "text": "directives/2021/8271-40-60-affordable-housing-development-program-in-addis-ababa/text.txt",
+    "content": "directives/2021/8271-40-60-affordable-housing-development-program-in-addis-ababa/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:40.182Z",
+  "content": {
+    "file": "directives/2021/8271-40-60-affordable-housing-development-program-in-addis-ababa/content.txt",
+    "chars": 1324
+  }
+}

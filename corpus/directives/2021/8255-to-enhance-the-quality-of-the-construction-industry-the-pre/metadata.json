@@ -1,0 +1,68 @@
+{
+  "id": 8255,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "To Enhance the Quality of the Construction Industry, the Pre-Assessment Registration and Qualification Assessment of Small and Medium-Sized Professionals (Directive No. 715/2013)",
+    "am": "የኮንስትራክሽን ኢንዱስትሪውን ጥራት ደረጃ ለማሳደግየአነስተኛና መለስተኛ ደረጃ ባለሙያዎች የቅድመ-ምዘና ምዝገባ እና የብቃት ማረጋገጫ ምዘና (መመሪያ ቁጥር 715/2013)"
+  },
+  "document_number": "715/2013",
+  "date": "2021-02-17",
+  "date_ethiopian": "የካቲት 10፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/to-enhance-the-quality-of-the-construction-industry-the-pre-assessment-registration-and-qualification-assessment-of-small-and-medium-sized-professionals-directive-no-715-2013/",
+    "canonical": "https://justice.gov.et/am/directives/to-enhance-the-quality-of-the-construction-industry-the-pre-assessment-registration-and-qualification-assessment-of-small-and-medium-sized-professionals-directive-no-715-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/To-enhance-the-quality-of-the-construction-industry-the-Pre-assessment-Registration-and-Qualification-Assessment-of-Small-and-Medium-Sized-Professionals-Directive-No.-7152013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Development",
+      "Licensing & Permits",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4560,
+      37616,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/To-enhance-the-quality-of-the-construction-industry-the-Pre-assessment-Registration-and-Qualification-Assessment-of-Small-and-Medium-Sized-Professionals-Directive-No.-7152013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/8255-to-enhance-the-quality-of-the-construction-industry-the-pre/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5410734,
+    "sha256": "6138a6ba55a3bc597c840b2b9769e1a1f553b583b4c91340f5b1e35df4a31e20"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8255,
+    "path": "/directives/to-enhance-the-quality-of-the-construction-industry-the-pre-assessment-registration-and-qualification-assessment-of-small-and-medium-sized-professionals-directive-no-715-2013/",
+    "featured_media": 33999,
+    "modified": "2025-05-11T19:07:25"
+  },
+  "paths": {
+    "dir": "directives/2021/8255-to-enhance-the-quality-of-the-construction-industry-the-pre",
+    "pdf": "directives/2021/8255-to-enhance-the-quality-of-the-construction-industry-the-pre/source.pdf",
+    "metadata": "directives/2021/8255-to-enhance-the-quality-of-the-construction-industry-the-pre/metadata.json",
+    "text": "directives/2021/8255-to-enhance-the-quality-of-the-construction-industry-the-pre/text.txt",
+    "content": "directives/2021/8255-to-enhance-the-quality-of-the-construction-industry-the-pre/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:37.191Z",
+  "content": {
+    "file": "directives/2021/8255-to-enhance-the-quality-of-the-construction-industry-the-pre/content.txt",
+    "chars": 867
+  }
+}

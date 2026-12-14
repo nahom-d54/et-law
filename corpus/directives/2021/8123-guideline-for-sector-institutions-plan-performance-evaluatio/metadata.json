@@ -1,0 +1,64 @@
+{
+  "id": 8123,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guideline for Sector Institutions Plan Performance Evaluation and Feedback (Directive No. 712/2013)",
+    "am": "የሴክተር ተቋማት ዕቅድ አፈጻጸም ምዘናና ግብረ-መልስ መመሪያ ቁጥር 712/2013"
+  },
+  "document_number": "712/2013",
+  "date": "2021-02-17",
+  "date_ethiopian": "የካቲት 10፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guideline-for-sector-institutions-plan-performance-evaluation-and-feedback-directive-no-712-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guideline-for-sector-institutions-plan-performance-evaluation-and-feedback-directive-no-712-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Guideline-for-Sector-Institutions-Plan-Performance-Evaluation-and-Feedback-Directive-No.-712-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4560,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Guideline-for-Sector-Institutions-Plan-Performance-Evaluation-and-Feedback-Directive-No.-712-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/8123-guideline-for-sector-institutions-plan-performance-evaluatio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 29809462,
+    "sha256": "a2997d092488249ebe69e06d0c8b804e925ed8a256e3f000c0164d1d58f19aab"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8123,
+    "path": "/directives/guideline-for-sector-institutions-plan-performance-evaluation-and-feedback-directive-no-712-2013/",
+    "featured_media": 33996,
+    "modified": "2025-05-11T18:57:26"
+  },
+  "paths": {
+    "dir": "directives/2021/8123-guideline-for-sector-institutions-plan-performance-evaluatio",
+    "pdf": "directives/2021/8123-guideline-for-sector-institutions-plan-performance-evaluatio/source.pdf",
+    "metadata": "directives/2021/8123-guideline-for-sector-institutions-plan-performance-evaluatio/metadata.json",
+    "text": "directives/2021/8123-guideline-for-sector-institutions-plan-performance-evaluatio/text.txt",
+    "content": "directives/2021/8123-guideline-for-sector-institutions-plan-performance-evaluatio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:32.336Z",
+  "content": {
+    "file": "directives/2021/8123-guideline-for-sector-institutions-plan-performance-evaluatio/content.txt",
+    "chars": 758
+  }
+}

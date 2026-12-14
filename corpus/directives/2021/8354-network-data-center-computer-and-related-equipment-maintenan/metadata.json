@@ -1,0 +1,64 @@
+{
+  "id": 8354,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Network, Data Center, Computer and Related Equipment Maintenance and Pre-Maintenance Service Provision Directive No. 719/2013",
+    "am": "የኔትወርክ፤ የዳታ ሴንተር፣ የኮምፒዩተሮችና ተጓዳኝ ዕቃዎች ጥገናና ቅድመ ጥገና አገልግሎት አሰጣጥ መመሪያ ቁጥር 719/2013"
+  },
+  "document_number": "719/2013",
+  "date": "2021-02-17",
+  "date_ethiopian": "የካቲት 11፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/network-data-center-computer-and-related-equipment-maintenance-and-pre-maintenance-service-provision-directive-no-719-2013/",
+    "canonical": "https://justice.gov.et/am/directives/network-data-center-computer-and-related-equipment-maintenance-and-pre-maintenance-service-provision-directive-no-719-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Network-Data-Center-Computer-and-Related-Equipment-Maintenance-and-Pre-Maintenance-Service-Provision-Directive-No.-7192013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4599,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Network-Data-Center-Computer-and-Related-Equipment-Maintenance-and-Pre-Maintenance-Service-Provision-Directive-No.-7192013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/8354-network-data-center-computer-and-related-equipment-maintenan/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 48681335,
+    "sha256": "408da02b287e2f2761d1af23b3b1121cb427d8c03085e867f7b2d63eede79e61"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8354,
+    "path": "/directives/network-data-center-computer-and-related-equipment-maintenance-and-pre-maintenance-service-provision-directive-no-719-2013/",
+    "featured_media": 34003,
+    "modified": "2025-05-11T19:20:38"
+  },
+  "paths": {
+    "dir": "directives/2021/8354-network-data-center-computer-and-related-equipment-maintenan",
+    "pdf": "directives/2021/8354-network-data-center-computer-and-related-equipment-maintenan/source.pdf",
+    "metadata": "directives/2021/8354-network-data-center-computer-and-related-equipment-maintenan/metadata.json",
+    "text": "directives/2021/8354-network-data-center-computer-and-related-equipment-maintenan/text.txt",
+    "content": "directives/2021/8354-network-data-center-computer-and-related-equipment-maintenan/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:38.473Z",
+  "content": {
+    "file": "directives/2021/8354-network-data-center-computer-and-related-equipment-maintenan/content.txt",
+    "chars": 198
+  }
+}

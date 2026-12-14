@@ -1,0 +1,66 @@
+{
+  "id": 8339,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directives for the Registration of Construction Professionals and Contractors(Amended) (No. 718/2021)",
+    "am": "የግንባታ ባለሙያዎች እና ተቋራጮች ምዝገባ (የተሻሻለ) መመሪያ ቁጥር 718/2021"
+  },
+  "document_number": "718/2021",
+  "date": "2021-02-18",
+  "date_ethiopian": "የካቲት 11፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directives-for-the-registration-of-construction-professionals-and-contractorsamended-no-718-2021/",
+    "canonical": "https://justice.gov.et/am/directives/directives-for-the-registration-of-construction-professionals-and-contractorsamended-no-718-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Directives-for-the-Registration-of-Construction-Professionals-and-Contractors-Amended-No.-7182021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Infrastructure & Construction",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4771,
+      37616,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Directives-for-the-Registration-of-Construction-Professionals-and-Contractors-Amended-No.-7182021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/8339-directives-for-the-registration-of-construction-professional/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5172408,
+    "sha256": "d93bebbc5fa9274ed25be589de759e7568a7e4436e2e7f37d258b49fe5eb131d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8339,
+    "path": "/directives/directives-for-the-registration-of-construction-professionals-and-contractorsamended-no-718-2021/",
+    "featured_media": 34002,
+    "modified": "2025-05-11T19:16:44"
+  },
+  "paths": {
+    "dir": "directives/2021/8339-directives-for-the-registration-of-construction-professional",
+    "pdf": "directives/2021/8339-directives-for-the-registration-of-construction-professional/source.pdf",
+    "metadata": "directives/2021/8339-directives-for-the-registration-of-construction-professional/metadata.json",
+    "text": "directives/2021/8339-directives-for-the-registration-of-construction-professional/text.txt",
+    "content": "directives/2021/8339-directives-for-the-registration-of-construction-professional/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:40.501Z",
+  "content": {
+    "file": "directives/2021/8339-directives-for-the-registration-of-construction-professional/content.txt",
+    "chars": 1328
+  }
+}

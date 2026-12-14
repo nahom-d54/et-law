@@ -1,0 +1,66 @@
+{
+  "id": 8323,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directives for the Registration of Design Professionals and Consultants (Amended) (Directive No. 717/2021)",
+    "am": "የንድፍ ባለሙያዎች እና አማካሪዎች ምዝገባ መመሪያዎች (የተሻሻለው) (መመሪያ ቁጥር 717/2021)"
+  },
+  "document_number": "717/2021",
+  "date": "2021-02-18",
+  "date_ethiopian": "የካቲት 11፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directives-for-the-registration-of-design-professionals-and-consultants-amended-directive-no-717-2021/",
+    "canonical": "https://justice.gov.et/am/directives/directives-for-the-registration-of-design-professionals-and-consultants-amended-directive-no-717-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Directives-for-the-Registration-of-Design-Professionals-and-consultants-Amended-Directive-No.-7172021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Planning",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4551,
+      37616,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Directives-for-the-Registration-of-Design-Professionals-and-consultants-Amended-Directive-No.-7172021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/8323-directives-for-the-registration-of-design-professionals-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 9802173,
+    "sha256": "abe6cee8a38dc5c210476174d0990d45fc72532e7a20bc035a4013251888e312"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8323,
+    "path": "/directives/directives-for-the-registration-of-design-professionals-and-consultants-amended-directive-no-717-2021/",
+    "featured_media": 34001,
+    "modified": "2025-05-11T19:15:01"
+  },
+  "paths": {
+    "dir": "directives/2021/8323-directives-for-the-registration-of-design-professionals-and",
+    "pdf": "directives/2021/8323-directives-for-the-registration-of-design-professionals-and/source.pdf",
+    "metadata": "directives/2021/8323-directives-for-the-registration-of-design-professionals-and/metadata.json",
+    "text": "directives/2021/8323-directives-for-the-registration-of-design-professionals-and/text.txt",
+    "content": "directives/2021/8323-directives-for-the-registration-of-design-professionals-and/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:40.354Z",
+  "content": {
+    "file": "directives/2021/8323-directives-for-the-registration-of-design-professionals-and/content.txt",
+    "chars": 1356
+  }
+}

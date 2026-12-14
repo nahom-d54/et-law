@@ -1,0 +1,64 @@
+{
+  "id": 8158,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Accelerating Plan Implementation, Program-Based Budget Management, and Payment System Facilitation Directive No. 713/2013",
+    "am": "የእቅድ አፈፃጸም ለማፋጠን፣ የተደለደለ በጀት አስተዳደርና የክፍያ ሥርዓት ማቀላጠፊያ መመሪያ ቁጥር 713/2013"
+  },
+  "document_number": "713/2013",
+  "date": "2021-02-17",
+  "date_ethiopian": "የካቲት 10፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/accelerating-plan-implementation-program-based-budget-management-and-payment-system-facilitation-directive-no-713-2013/",
+    "canonical": "https://justice.gov.et/am/directives/accelerating-plan-implementation-program-based-budget-management-and-payment-system-facilitation-directive-no-713-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Accelerating-Plan-Implementation-Program-Based-Budget-Management-and-Payment-System-Facilitation-Directive-No.-7132013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4883,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Accelerating-Plan-Implementation-Program-Based-Budget-Management-and-Payment-System-Facilitation-Directive-No.-7132013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/8158-accelerating-plan-implementation-program-based-budget-manage/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 30891468,
+    "sha256": "4681ebd11cb607a81140ee12514eed37ce6b18ac9e453d68cd9860bb497d2fe1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8158,
+    "path": "/directives/accelerating-plan-implementation-program-based-budget-management-and-payment-system-facilitation-directive-no-713-2013/",
+    "featured_media": 33997,
+    "modified": "2025-05-11T19:00:13"
+  },
+  "paths": {
+    "dir": "directives/2021/8158-accelerating-plan-implementation-program-based-budget-manage",
+    "pdf": "directives/2021/8158-accelerating-plan-implementation-program-based-budget-manage/source.pdf",
+    "metadata": "directives/2021/8158-accelerating-plan-implementation-program-based-budget-manage/metadata.json",
+    "text": "directives/2021/8158-accelerating-plan-implementation-program-based-budget-manage/text.txt",
+    "content": "directives/2021/8158-accelerating-plan-implementation-program-based-budget-manage/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:32.866Z",
+  "content": {
+    "file": "directives/2021/8158-accelerating-plan-implementation-program-based-budget-manage/content.txt",
+    "chars": 919
+  }
+}
