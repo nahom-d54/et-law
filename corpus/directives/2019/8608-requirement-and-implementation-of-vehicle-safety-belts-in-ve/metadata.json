@@ -1,0 +1,66 @@
+{
+  "id": 8608,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Requirement and Implementation of Vehicle Safety Belts in Vehicle Seats (Directive No. 694/2013)",
+    "am": "የተሽከርካሪ የደህንነት ቀበቶ በተሽከርካሪው ወንበሮች ላይ እንዲኖር እና ተግባራዊ እንዲደረግ የወጣ መመሪያ ቁጥር 694/2013"
+  },
+  "document_number": "694/2013",
+  "date": "2019-10-29",
+  "date_ethiopian": "ጥቅምት 18፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/requirement-and-implementation-of-vehicle-safety-belts-in-vehicle-seats-directive-no-694-2013/",
+    "canonical": "https://justice.gov.et/am/directives/requirement-and-implementation-of-vehicle-safety-belts-in-vehicle-seats-directive-no-694-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/10/Requirement-and-Implementation-of-Vehicle-Safety-Belts-in-Vehicle-Seats-Directive-No.-694-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Safety & Security",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4556,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/10/Requirement-and-Implementation-of-Vehicle-Safety-Belts-in-Vehicle-Seats-Directive-No.-694-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/8608-requirement-and-implementation-of-vehicle-safety-belts-in-ve/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 988930,
+    "sha256": "3c363d2dcafa7daf0e9b791c4ae1752fae4fb164f0b188cd3484c530c9da1478"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8608,
+    "path": "/directives/requirement-and-implementation-of-vehicle-safety-belts-in-vehicle-seats-directive-no-694-2013/",
+    "featured_media": 13797,
+    "modified": "2025-04-04T07:11:15"
+  },
+  "paths": {
+    "dir": "directives/2019/8608-requirement-and-implementation-of-vehicle-safety-belts-in-ve",
+    "pdf": "directives/2019/8608-requirement-and-implementation-of-vehicle-safety-belts-in-ve/source.pdf",
+    "metadata": "directives/2019/8608-requirement-and-implementation-of-vehicle-safety-belts-in-ve/metadata.json",
+    "text": "directives/2019/8608-requirement-and-implementation-of-vehicle-safety-belts-in-ve/text.txt",
+    "content": "directives/2019/8608-requirement-and-implementation-of-vehicle-safety-belts-in-ve/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:45.565Z",
+  "content": {
+    "file": "directives/2019/8608-requirement-and-implementation-of-vehicle-safety-belts-in-ve/content.txt",
+    "chars": 1559
+  }
+}

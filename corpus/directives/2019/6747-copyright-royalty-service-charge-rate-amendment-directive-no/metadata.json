@@ -1,0 +1,66 @@
+{
+  "id": 6747,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Copyright Royalty (Service Charge) Rate Amendment (Directive No. 645/2013)",
+    "am": "የቅጅ መብት ሮያሊቲ (የአገልግሎት ክፍያ) ተመን አወሳሰን መመሪያ ቁጥር 645/2013"
+  },
+  "document_number": "645/2013",
+  "date": "2019-03-01",
+  "date_ethiopian": "የካቲት 22፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/copyright-royalty-service-charge-rate-amendment-directive-no-645-2013/",
+    "canonical": "https://justice.gov.et/am/directives/copyright-royalty-service-charge-rate-amendment-directive-no-645-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Copyright-Royalty-Service-Charge-Rate-Amendment-Directive-No.-645-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Intellectual Property (Patents, Trademarks, Copyrights)",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4489,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Copyright-Royalty-Service-Charge-Rate-Amendment-Directive-No.-645-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/6747-copyright-royalty-service-charge-rate-amendment-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 368312,
+    "sha256": "05262322c8a7da15074175e9076f0e83d86c75f9e8eb6c23ac40be22eb70e5ce"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6747,
+    "path": "/directives/copyright-royalty-service-charge-rate-amendment-directive-no-645-2013/",
+    "featured_media": 33957,
+    "modified": "2025-05-11T15:31:42"
+  },
+  "paths": {
+    "dir": "directives/2019/6747-copyright-royalty-service-charge-rate-amendment-directive-no",
+    "pdf": "directives/2019/6747-copyright-royalty-service-charge-rate-amendment-directive-no/source.pdf",
+    "metadata": "directives/2019/6747-copyright-royalty-service-charge-rate-amendment-directive-no/metadata.json",
+    "text": "directives/2019/6747-copyright-royalty-service-charge-rate-amendment-directive-no/text.txt",
+    "content": "directives/2019/6747-copyright-royalty-service-charge-rate-amendment-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:29.435Z",
+  "content": {
+    "file": "directives/2019/6747-copyright-royalty-service-charge-rate-amendment-directive-no/content.txt",
+    "chars": 640
+  }
+}

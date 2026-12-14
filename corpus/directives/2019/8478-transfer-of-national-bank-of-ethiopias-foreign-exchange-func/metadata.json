@@ -1,0 +1,64 @@
+{
+  "id": 8478,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Transfer of National Bank of Ethiopia's Foreign Exchange Functions to Commercial Banks Directive No. 614/2021",
+    "am": "የኢትዮጵያ ብሔራዊ ባንክ የውጭ ምንዛሪ ተግባራትን ወደ ንግድ ባንኮች ማስተላለፊያ መመሪያ ቁጥር 614/2021"
+  },
+  "document_number": "614/2021",
+  "date": "2019-09-02",
+  "date_ethiopian": "ነሃሴ 27፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/transfer-of-national-bank-of-ethiopias-foreign-exchange-functions-to-commercial-banks-directive-no-614-2021/",
+    "canonical": "https://justice.gov.et/am/directives/transfer-of-national-bank-of-ethiopias-foreign-exchange-functions-to-commercial-banks-directive-no-614-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/09/National-Bank-en-31.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/09/National-Bank-en-31.pdf",
+    "source": "catalog",
+    "file": "directives/2019/8478-transfer-of-national-bank-of-ethiopias-foreign-exchange-func/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 50422,
+    "sha256": "ed6f9c800414e01312ab012c2c58148e639140db83158205450b079615f0fe1a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8478,
+    "path": "/directives/transfer-of-national-bank-of-ethiopias-foreign-exchange-functions-to-commercial-banks-directive-no-614-2021/",
+    "featured_media": 33856,
+    "modified": "2025-05-11T00:06:59"
+  },
+  "paths": {
+    "dir": "directives/2019/8478-transfer-of-national-bank-of-ethiopias-foreign-exchange-func",
+    "pdf": "directives/2019/8478-transfer-of-national-bank-of-ethiopias-foreign-exchange-func/source.pdf",
+    "metadata": "directives/2019/8478-transfer-of-national-bank-of-ethiopias-foreign-exchange-func/metadata.json",
+    "text": "directives/2019/8478-transfer-of-national-bank-of-ethiopias-foreign-exchange-func/text.txt",
+    "content": "directives/2019/8478-transfer-of-national-bank-of-ethiopias-foreign-exchange-func/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:38.500Z",
+  "content": {
+    "file": "directives/2019/8478-transfer-of-national-bank-of-ethiopias-foreign-exchange-func/content.txt",
+    "chars": 393
+  }
+}

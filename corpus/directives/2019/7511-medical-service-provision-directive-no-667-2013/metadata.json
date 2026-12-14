@@ -1,0 +1,64 @@
+{
+  "id": 7511,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Medical Service Provision Directive No. 667/2013",
+    "am": "የህክምና አገልግሎት አሰጣጥ መመሪያ ቁጥር 667/2013"
+  },
+  "document_number": "667/2013",
+  "date": "2019-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/medical-service-provision-directive-no-667-2013/",
+    "canonical": "https://justice.gov.et/am/directives/medical-service-provision-directive-no-667-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/05/Medical-Service-Provision-Directive-No.-667-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/05/Medical-Service-Provision-Directive-No.-667-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/7511-medical-service-provision-directive-no-667-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1037636,
+    "sha256": "50bb7264463cf8dcbe2bf556697dedab3b46828ed5e2c880c7d0d4d36b276d9a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7511,
+    "path": "/directives/medical-service-provision-directive-no-667-2013/",
+    "featured_media": 34675,
+    "modified": "2025-05-14T11:51:15"
+  },
+  "paths": {
+    "dir": "directives/2019/7511-medical-service-provision-directive-no-667-2013",
+    "pdf": "directives/2019/7511-medical-service-provision-directive-no-667-2013/source.pdf",
+    "metadata": "directives/2019/7511-medical-service-provision-directive-no-667-2013/metadata.json",
+    "text": "directives/2019/7511-medical-service-provision-directive-no-667-2013/text.txt",
+    "content": "directives/2019/7511-medical-service-provision-directive-no-667-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:53.697Z",
+  "content": {
+    "file": "directives/2019/7511-medical-service-provision-directive-no-667-2013/content.txt",
+    "chars": 1272
+  }
+}

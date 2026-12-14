@@ -1,0 +1,64 @@
+{
+  "id": 6533,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Fixation of the Daily Foreign Exchange Cash Notes and Transaction Rate (As Amended) Directive No. 632/2021",
+    "am": "የዕለታዊው የውጭ ምንዛሪ ጥሬ ገንዘብ ማስታወሻዎች እና የግብይት መጠን ማስተካከል (እንደተሻሻለው) መመሪያ ቁጥር 632/2021"
+  },
+  "document_number": "632/2021",
+  "date": "2019-02-15",
+  "date_ethiopian": "የካቲት 8፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/fixation-of-the-daily-foreign-exchange-cash-notes-and-transaction-rate-as-amended-directive-no-632-2021/",
+    "canonical": "https://justice.gov.et/am/directives/fixation-of-the-daily-foreign-exchange-cash-notes-and-transaction-rate-as-amended-directive-no-632-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/02/Fixation-of-the-Daily-Foreign-Exchange-Cash-Notes-and-Transaction-Rate-As-Amended-Directive-No.-632-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/02/Fixation-of-the-Daily-Foreign-Exchange-Cash-Notes-and-Transaction-Rate-As-Amended-Directive-No.-632-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2019/6533-fixation-of-the-daily-foreign-exchange-cash-notes-and-transa/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 276620,
+    "sha256": "859472a38bbab2b3a07d5af3023d5ba5e7f3248ef2ddba55d1b539169e4b081e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6533,
+    "path": "/directives/fixation-of-the-daily-foreign-exchange-cash-notes-and-transaction-rate-as-amended-directive-no-632-2021/",
+    "featured_media": 13762,
+    "modified": "2025-04-04T05:32:05"
+  },
+  "paths": {
+    "dir": "directives/2019/6533-fixation-of-the-daily-foreign-exchange-cash-notes-and-transa",
+    "pdf": "directives/2019/6533-fixation-of-the-daily-foreign-exchange-cash-notes-and-transa/source.pdf",
+    "metadata": "directives/2019/6533-fixation-of-the-daily-foreign-exchange-cash-notes-and-transa/metadata.json",
+    "text": "directives/2019/6533-fixation-of-the-daily-foreign-exchange-cash-notes-and-transa/text.txt",
+    "content": "directives/2019/6533-fixation-of-the-daily-foreign-exchange-cash-notes-and-transa/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:27.420Z",
+  "content": {
+    "file": "directives/2019/6533-fixation-of-the-daily-foreign-exchange-cash-notes-and-transa/content.txt",
+    "chars": 362
+  }
+}

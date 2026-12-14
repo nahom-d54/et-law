@@ -1,0 +1,64 @@
+{
+  "id": 7104,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Railway Corporation and Ethiopian Railway Corporation Labor Association Union Agreement (Directive No. 650/2013)",
+    "am": "የኢትዮጵያ የምድር ባቡር ኮርፖሬሽን እና የኢትዮጵያ የምድር ባቡር ኮርፖሬሽን መሰረታዊ የሰራተኞች ማህበር የሕብረት ስምምነት መመሪያ ቁጥር 650/2013)"
+  },
+  "document_number": "650/2013",
+  "date": "2019-01-30",
+  "date_ethiopian": "ጥር 22፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-railway-corporation-and-ethiopian-railway-corporation-labor-association-union-agreement-directive-no-650-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-railway-corporation-and-ethiopian-railway-corporation-labor-association-union-agreement-directive-no-650-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/01/Ethiopian-Railway-Corporation-and-Ethiopian-Railway-Corporation-Labor-Association-Union-Agreement-Directive-No.-650-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade Unions & Collective Bargaining"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4482,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/01/Ethiopian-Railway-Corporation-and-Ethiopian-Railway-Corporation-Labor-Association-Union-Agreement-Directive-No.-650-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/7104-ethiopian-railway-corporation-and-ethiopian-railway-corporat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 40418832,
+    "sha256": "cb06beb611bd3d761f634c5688c90823480467db6cde6abf580970b7d27f5aa9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7104,
+    "path": "/directives/ethiopian-railway-corporation-and-ethiopian-railway-corporation-labor-association-union-agreement-directive-no-650-2013/",
+    "featured_media": 34155,
+    "modified": "2025-05-12T14:28:30"
+  },
+  "paths": {
+    "dir": "directives/2019/7104-ethiopian-railway-corporation-and-ethiopian-railway-corporat",
+    "pdf": "directives/2019/7104-ethiopian-railway-corporation-and-ethiopian-railway-corporat/source.pdf",
+    "metadata": "directives/2019/7104-ethiopian-railway-corporation-and-ethiopian-railway-corporat/metadata.json",
+    "text": "directives/2019/7104-ethiopian-railway-corporation-and-ethiopian-railway-corporat/text.txt",
+    "content": "directives/2019/7104-ethiopian-railway-corporation-and-ethiopian-railway-corporat/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:23.097Z",
+  "content": {
+    "file": "directives/2019/7104-ethiopian-railway-corporation-and-ethiopian-railway-corporat/content.txt",
+    "chars": 1051
+  }
+}

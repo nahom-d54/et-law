@@ -1,0 +1,64 @@
+{
+  "id": 7464,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Promotion Implementation Criteria (Directive No. 661/2013)",
+    "am": "የደረጃ ዕድገት ማወዳደሪያ መስፈርት (መመሪያ ቁጥር 661/2013)"
+  },
+  "document_number": "661/2013",
+  "date": "2019-11-11",
+  "date_ethiopian": "ኅዳር 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/level-advancement-evaluation-criteria-directive-no-661-2013/",
+    "canonical": "https://justice.gov.et/am/directives/level-advancement-evaluation-criteria-directive-no-661-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/11/Promotion-Implementation-Criteria-Directive-No.-661-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/11/Promotion-Implementation-Criteria-Directive-No.-661-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/7464-level-advancement-evaluation-criteria-directive-no-661-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 852911,
+    "sha256": "863bf659d1164f2c2a0e609d7f543f9c6688c98403e8e6796da4a1a6f376c14a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7464,
+    "path": "/directives/level-advancement-evaluation-criteria-directive-no-661-2013/",
+    "featured_media": 34584,
+    "modified": "2025-05-14T07:30:39"
+  },
+  "paths": {
+    "dir": "directives/2019/7464-level-advancement-evaluation-criteria-directive-no-661-2013",
+    "pdf": "directives/2019/7464-level-advancement-evaluation-criteria-directive-no-661-2013/source.pdf",
+    "metadata": "directives/2019/7464-level-advancement-evaluation-criteria-directive-no-661-2013/metadata.json",
+    "text": "directives/2019/7464-level-advancement-evaluation-criteria-directive-no-661-2013/text.txt",
+    "content": "directives/2019/7464-level-advancement-evaluation-criteria-directive-no-661-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:48.067Z",
+  "content": {
+    "file": "directives/2019/7464-level-advancement-evaluation-criteria-directive-no-661-2013/content.txt",
+    "chars": 1041
+  }
+}

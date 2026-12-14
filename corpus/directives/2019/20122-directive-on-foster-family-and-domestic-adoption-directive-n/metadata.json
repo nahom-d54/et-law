@@ -1,0 +1,66 @@
+{
+  "id": 20122,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on Foster Family and Domestic Adoption (Directive No. 48/2013)",
+    "am": "የአደራ ቤተሰብና የሀገር ውስጥ ጉዲፈቻ አገልግሎት አሰጣጥ መመሪያ ቁጥር 48/2013"
+  },
+  "document_number": "48/2013",
+  "date": "2019-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-foster-family-and-domestic-adoption-directive-no-48-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-foster-family-and-domestic-adoption-directive-no-48-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/Directive-on-Foster-Family-and-Domestic-Adoption-Directive-No.-48-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Family Matters (Marriage, Divorce, Inheritance, Adoption)",
+      "Social Services"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4450,
+      5400,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/Directive-on-Foster-Family-and-Domestic-Adoption-Directive-No.-48-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/20122-directive-on-foster-family-and-domestic-adoption-directive-n/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 503891,
+    "sha256": "7ecb49021c92fce8587b4755dee8147a618d5c9f204177a4e2fe97092c41e235"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 20122,
+    "path": "/directives/directive-on-foster-family-and-domestic-adoption-directive-no-48-2013/",
+    "featured_media": 20123,
+    "modified": "2025-04-03T16:47:50"
+  },
+  "paths": {
+    "dir": "directives/2019/20122-directive-on-foster-family-and-domestic-adoption-directive-n",
+    "pdf": "directives/2019/20122-directive-on-foster-family-and-domestic-adoption-directive-n/source.pdf",
+    "metadata": "directives/2019/20122-directive-on-foster-family-and-domestic-adoption-directive-n/metadata.json",
+    "text": "directives/2019/20122-directive-on-foster-family-and-domestic-adoption-directive-n/text.txt",
+    "content": "directives/2019/20122-directive-on-foster-family-and-domestic-adoption-directive-n/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:28.961Z",
+  "content": {
+    "file": "directives/2019/20122-directive-on-foster-family-and-domestic-adoption-directive-n/content.txt",
+    "chars": 775
+  }
+}

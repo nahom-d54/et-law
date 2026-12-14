@@ -1,0 +1,66 @@
+{
+  "id": 7407,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Domestic Private Operators Financial Performance Directive No. 658/2013",
+    "am": "አገር በቀል የግል ኦፕሬተሮች የፋይናንስ አፈጻጸም መመሪያ ቁጥር 658/2013"
+  },
+  "document_number": "658/2013",
+  "date": "2019-10-12",
+  "date_ethiopian": "ጥቅምት 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/domestic-private-operators-financial-performance-directive-no-658-2013/",
+    "canonical": "https://justice.gov.et/am/directives/domestic-private-operators-financial-performance-directive-no-658-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/10/Domestic-Private-Operators-Financial-Performance-Directive-No.-658-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management",
+      "Transport & Aviation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4883,
+      4472,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/10/Domestic-Private-Operators-Financial-Performance-Directive-No.-658-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/7407-domestic-private-operators-financial-performance-directive-n/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1375750,
+    "sha256": "40575c40ebd209752e914fc9edb87094c3ef297e907a75e70e1ac7be6dd79b16"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7407,
+    "path": "/directives/domestic-private-operators-financial-performance-directive-no-658-2013/",
+    "featured_media": 34580,
+    "modified": "2025-05-14T07:23:21"
+  },
+  "paths": {
+    "dir": "directives/2019/7407-domestic-private-operators-financial-performance-directive-n",
+    "pdf": "directives/2019/7407-domestic-private-operators-financial-performance-directive-n/source.pdf",
+    "metadata": "directives/2019/7407-domestic-private-operators-financial-performance-directive-n/metadata.json",
+    "text": "directives/2019/7407-domestic-private-operators-financial-performance-directive-n/text.txt",
+    "content": "directives/2019/7407-domestic-private-operators-financial-performance-directive-n/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:43.532Z",
+  "content": {
+    "file": "directives/2019/7407-domestic-private-operators-financial-performance-directive-n/content.txt",
+    "chars": 2414
+  }
+}

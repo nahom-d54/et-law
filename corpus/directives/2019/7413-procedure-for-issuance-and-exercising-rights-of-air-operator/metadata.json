@@ -1,0 +1,66 @@
+{
+  "id": 7413,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Procedure for Issuance and Exercising Rights of Air Operator Certificate(AOC) and Business License (Directive No. 659/2021)",
+    "am": "የአየር ኦፕሬተር ማረጋገጫ እና የንግድ ፈቃድ መብቶች የማውጣት እና አፈጻጸም ሂደት መመሪያ ቁጥር 659/2021"
+  },
+  "document_number": "659/2021",
+  "date": "2019-06-30",
+  "date_ethiopian": "ሰኔ 23፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/procedure-for-issuance-and-exercising-rights-of-air-operator-certificate-and-business-license-directive-no-659-2021/",
+    "canonical": "https://justice.gov.et/am/directives/procedure-for-issuance-and-exercising-rights-of-air-operator-certificate-and-business-license-directive-no-659-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/06/659-Procedure-for-Issuance-and-Exercising-Rights-of-Air-Operator-CertificateAOC-and-Business-License-Directive-No.-6592021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Transport & Aviation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4493,
+      4472,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/06/659-Procedure-for-Issuance-and-Exercising-Rights-of-Air-Operator-CertificateAOC-and-Business-License-Directive-No.-6592021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/7413-procedure-for-issuance-and-exercising-rights-of-air-operator/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 253687,
+    "sha256": "468facd344c7e0c27e94c2aa4363a4a3d5f54369687572a58ebcb91158fd663c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7413,
+    "path": "/directives/procedure-for-issuance-and-exercising-rights-of-air-operator-certificate-and-business-license-directive-no-659-2021/",
+    "featured_media": 34581,
+    "modified": "2025-05-14T07:26:56"
+  },
+  "paths": {
+    "dir": "directives/2019/7413-procedure-for-issuance-and-exercising-rights-of-air-operator",
+    "pdf": "directives/2019/7413-procedure-for-issuance-and-exercising-rights-of-air-operator/source.pdf",
+    "metadata": "directives/2019/7413-procedure-for-issuance-and-exercising-rights-of-air-operator/metadata.json",
+    "text": "directives/2019/7413-procedure-for-issuance-and-exercising-rights-of-air-operator/text.txt",
+    "content": "directives/2019/7413-procedure-for-issuance-and-exercising-rights-of-air-operator/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:21.238Z",
+  "content": {
+    "file": "directives/2019/7413-procedure-for-issuance-and-exercising-rights-of-air-operator/content.txt",
+    "chars": 530
+  }
+}

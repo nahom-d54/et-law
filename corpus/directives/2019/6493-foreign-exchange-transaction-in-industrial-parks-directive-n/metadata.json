@@ -1,0 +1,66 @@
+{
+  "id": 6493,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Foreign Exchange Transaction In Industrial Parks (Directive No. 631/2021)",
+    "am": "በኢንዱስትሪ ፓርኮች ውስጥ የሚደረግ የውጭ ምንዛሪ ግብይት መመሪያ ቁጥር 631/2021"
+  },
+  "document_number": "631/2021",
+  "date": "2019-02-04",
+  "date_ethiopian": "ጥር 27፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/foreign-exchange-transaction-in-industrial-parks-directive-no-631-2021/",
+    "canonical": "https://justice.gov.et/am/directives/foreign-exchange-transaction-in-industrial-parks-directive-no-631-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/02/Foreign-Exchange-Transaction-In-Industrial-Parks-Directive-No.-631-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Foreign Exchange Regulations",
+      "Industry & Manufacturing"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4607,
+      4773,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/02/Foreign-Exchange-Transaction-In-Industrial-Parks-Directive-No.-631-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2019/6493-foreign-exchange-transaction-in-industrial-parks-directive-n/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 453546,
+    "sha256": "7000475f91752b1ddaef2ff1afbe481f9faffeb1b9499a2e54df3b34f9069cf2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6493,
+    "path": "/directives/foreign-exchange-transaction-in-industrial-parks-directive-no-631-2021/",
+    "featured_media": 13763,
+    "modified": "2025-04-04T05:32:03"
+  },
+  "paths": {
+    "dir": "directives/2019/6493-foreign-exchange-transaction-in-industrial-parks-directive-n",
+    "pdf": "directives/2019/6493-foreign-exchange-transaction-in-industrial-parks-directive-n/source.pdf",
+    "metadata": "directives/2019/6493-foreign-exchange-transaction-in-industrial-parks-directive-n/metadata.json",
+    "text": "directives/2019/6493-foreign-exchange-transaction-in-industrial-parks-directive-n/text.txt",
+    "content": "directives/2019/6493-foreign-exchange-transaction-in-industrial-parks-directive-n/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:24.248Z",
+  "content": {
+    "file": "directives/2019/6493-foreign-exchange-transaction-in-industrial-parks-directive-n/content.txt",
+    "chars": 420
+  }
+}

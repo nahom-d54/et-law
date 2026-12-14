@@ -1,0 +1,64 @@
+{
+  "id": 8467,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for Regulation of External Loan In-Kind (Directive No. 613/2021)",
+    "am": "በዓይነት የውጭ ብድር ደንብ መመሪያ ቁጥር 613/2021"
+  },
+  "document_number": "613/2021",
+  "date": "2019-05-31",
+  "date_ethiopian": "ግንቦት 23፥ 2011",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-regulation-of-external-loan-in-kind-directive-no-613-2021/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-regulation-of-external-loan-in-kind-directive-no-613-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/05/Directive-for-Regulation-of-External-Loan-In-Kind-Directive-No.-613-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Loan and Development Programs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      26026,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/05/Directive-for-Regulation-of-External-Loan-In-Kind-Directive-No.-613-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2019/8467-directive-for-regulation-of-external-loan-in-kind-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 468544,
+    "sha256": "ab49712ca19c8741152f5326f7096e8cebb62f474a7e72a086c8d11cc02bd56e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8467,
+    "path": "/directives/directive-for-regulation-of-external-loan-in-kind-directive-no-613-2021/",
+    "featured_media": 33854,
+    "modified": "2025-05-11T00:05:14"
+  },
+  "paths": {
+    "dir": "directives/2019/8467-directive-for-regulation-of-external-loan-in-kind-directive",
+    "pdf": "directives/2019/8467-directive-for-regulation-of-external-loan-in-kind-directive/source.pdf",
+    "metadata": "directives/2019/8467-directive-for-regulation-of-external-loan-in-kind-directive/metadata.json",
+    "text": "directives/2019/8467-directive-for-regulation-of-external-loan-in-kind-directive/text.txt",
+    "content": "directives/2019/8467-directive-for-regulation-of-external-loan-in-kind-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:59.469Z",
+  "content": {
+    "file": "directives/2019/8467-directive-for-regulation-of-external-loan-in-kind-directive/content.txt",
+    "chars": 942
+  }
+}

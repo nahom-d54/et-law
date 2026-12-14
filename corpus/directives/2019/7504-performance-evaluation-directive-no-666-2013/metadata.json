@@ -1,0 +1,64 @@
+{
+  "id": 7504,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Performance Evaluation Directive No. 666/2013",
+    "am": "የአፈጻጸም ምዘና መመሪያ ቁጥር 666/2013"
+  },
+  "document_number": "666/2013",
+  "date": "2019-04-11",
+  "date_ethiopian": "ሚያዚያ 3፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/performance-evaluation-directive-no-666-2013/",
+    "canonical": "https://justice.gov.et/am/directives/performance-evaluation-directive-no-666-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/04/Performance-Evaluation-Directive-No.-666-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/04/Performance-Evaluation-Directive-No.-666-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/7504-performance-evaluation-directive-no-666-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5446519,
+    "sha256": "29019534766eeba780d9fe5f0d46ae78522f0fb3db131f6f22acd16c1f959377"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7504,
+    "path": "/directives/performance-evaluation-directive-no-666-2013/",
+    "featured_media": 34673,
+    "modified": "2025-05-14T11:49:35"
+  },
+  "paths": {
+    "dir": "directives/2019/7504-performance-evaluation-directive-no-666-2013",
+    "pdf": "directives/2019/7504-performance-evaluation-directive-no-666-2013/source.pdf",
+    "metadata": "directives/2019/7504-performance-evaluation-directive-no-666-2013/metadata.json",
+    "text": "directives/2019/7504-performance-evaluation-directive-no-666-2013/text.txt",
+    "content": "directives/2019/7504-performance-evaluation-directive-no-666-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:49.171Z",
+  "content": {
+    "file": "directives/2019/7504-performance-evaluation-directive-no-666-2013/content.txt",
+    "chars": 523
+  }
+}

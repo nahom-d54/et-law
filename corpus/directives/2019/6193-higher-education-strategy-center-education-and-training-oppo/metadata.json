@@ -1,0 +1,66 @@
+{
+  "id": 6193,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Higher Education Strategy Center Education and Training Opportunity Delivery and Implementation Directive No. 582/2013",
+    "am": "የከፍተኛ ትምህርት ስትራቴጂ ማዕከል የትምህርትና ስልጠና ዕድል አሰጣጥና አፈፃፀም መመሪያ ቁጥር 582/2013"
+  },
+  "document_number": "582/2013",
+  "date": "2019-01-09",
+  "date_ethiopian": "ጥር 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/higher-education-strategy-center-education-and-training-opportunity-delivery-and-implementation-directive-no-582-2013/",
+    "canonical": "https://justice.gov.et/am/directives/higher-education-strategy-center-education-and-training-opportunity-delivery-and-implementation-directive-no-582-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/01/Higher-Education-Strategy-Center-Education-and-Training-Opportunity-Delivery-and-Implementation-Directive-No.-582-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4590,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/01/Higher-Education-Strategy-Center-Education-and-Training-Opportunity-Delivery-and-Implementation-Directive-No.-582-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/6193-higher-education-strategy-center-education-and-training-oppo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 422214,
+    "sha256": "b84fcb32894bce20edfaf314e4a7177d3f3ea1ca8dff588e8e75c1990850aeb9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6193,
+    "path": "/directives/higher-education-strategy-center-education-and-training-opportunity-delivery-and-implementation-directive-no-582-2013/",
+    "featured_media": 33818,
+    "modified": "2025-05-10T23:15:00"
+  },
+  "paths": {
+    "dir": "directives/2019/6193-higher-education-strategy-center-education-and-training-oppo",
+    "pdf": "directives/2019/6193-higher-education-strategy-center-education-and-training-oppo/source.pdf",
+    "metadata": "directives/2019/6193-higher-education-strategy-center-education-and-training-oppo/metadata.json",
+    "text": "directives/2019/6193-higher-education-strategy-center-education-and-training-oppo/text.txt",
+    "content": "directives/2019/6193-higher-education-strategy-center-education-and-training-oppo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:22.037Z",
+  "content": {
+    "file": "directives/2019/6193-higher-education-strategy-center-education-and-training-oppo/content.txt",
+    "chars": 1128
+  }
+}

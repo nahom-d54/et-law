@@ -1,0 +1,64 @@
+{
+  "id": 5153,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Provision and Distribution of Edible Oil Directive Number 557/2013",
+    "am": "የምግብ ዘይት አቅርቦት እና ስርጭት መስፈጸሚያ መመሪያ ቁጥር 557/2013"
+  },
+  "document_number": "557/2013",
+  "date": "2019-07-08",
+  "date_ethiopian": "ነሀሴ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/provision-and-distribution-of-edible-oil-directive-number-557-2013/",
+    "canonical": "https://justice.gov.et/am/directives/provision-and-distribution-of-edible-oil-directive-number-557-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/07/Provision-and-Distribution-of-Edible-Oil-Directive-Number-557-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/07/Provision-and-Distribution-of-Edible-Oil-Directive-Number-557-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/5153-provision-and-distribution-of-edible-oil-directive-number-55/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6064987,
+    "sha256": "21c96bbd123ade39ff2d8ea66c3c440a7e10b2aede1be3e5bf7bea9587126d3a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5153,
+    "path": "/directives/provision-and-distribution-of-edible-oil-directive-number-557-2013/",
+    "featured_media": 33982,
+    "modified": "2025-05-11T18:10:41"
+  },
+  "paths": {
+    "dir": "directives/2019/5153-provision-and-distribution-of-edible-oil-directive-number-55",
+    "pdf": "directives/2019/5153-provision-and-distribution-of-edible-oil-directive-number-55/source.pdf",
+    "metadata": "directives/2019/5153-provision-and-distribution-of-edible-oil-directive-number-55/metadata.json",
+    "text": "directives/2019/5153-provision-and-distribution-of-edible-oil-directive-number-55/text.txt",
+    "content": "directives/2019/5153-provision-and-distribution-of-edible-oil-directive-number-55/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:26.780Z",
+  "content": {
+    "file": "directives/2019/5153-provision-and-distribution-of-edible-oil-directive-number-55/content.txt",
+    "chars": 588
+  }
+}

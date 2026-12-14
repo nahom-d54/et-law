@@ -1,0 +1,66 @@
+{
+  "id": 5446,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Issuance of Competency Certification for Engineers, Professionals, and Institutions Engaged in the Manufacturing Industry Sector (Directive No. 527/2013)",
+    "am": "በአምራች ኢንዱስትሪ ዘርፍ የተሰማሩ ምኅንድስና ባለሙያዎች እና ተቋማት የብቃት ማረጋገጫ የምስክር ወረቀት አሰጣጥ መመሪያ ቁጥር 527/2013"
+  },
+  "document_number": "527/2013",
+  "date": "2019-01-09",
+  "date_ethiopian": "ጥር 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issuance-of-competency-certification-for-engineers-professionals-and-institutions-engaged-in-the-manufacturing-industry-sector-directive-no-527-2013/",
+    "canonical": "https://justice.gov.et/am/directives/issuance-of-competency-certification-for-engineers-professionals-and-institutions-engaged-in-the-manufacturing-industry-sector-directive-no-527-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/01/Issuance-of-Competency-Certification-for-Engineers-Professionals-and-Institutions-Engaged-in-the-Manufacturing-Industry-Sector-Directive-No.-527-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/01/Issuance-of-Competency-Certification-for-Engineers-Professionals-and-Institutions-Engaged-in-the-Manufacturing-Industry-Sector-Directive-No.-527-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/5446-issuance-of-competency-certification-for-engineers-professio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 13883229,
+    "sha256": "e1c5385da3c4caaef7c459939407b092261af23522099a3658ca044d16450d72"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5446,
+    "path": "/directives/issuance-of-competency-certification-for-engineers-professionals-and-institutions-engaged-in-the-manufacturing-industry-sector-directive-no-527-2013/",
+    "featured_media": 33780,
+    "modified": "2025-05-10T20:18:05"
+  },
+  "paths": {
+    "dir": "directives/2019/5446-issuance-of-competency-certification-for-engineers-professio",
+    "pdf": "directives/2019/5446-issuance-of-competency-certification-for-engineers-professio/source.pdf",
+    "metadata": "directives/2019/5446-issuance-of-competency-certification-for-engineers-professio/metadata.json",
+    "text": "directives/2019/5446-issuance-of-competency-certification-for-engineers-professio/text.txt",
+    "content": "directives/2019/5446-issuance-of-competency-certification-for-engineers-professio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:21.706Z",
+  "content": {
+    "file": "directives/2019/5446-issuance-of-competency-certification-for-engineers-professio/content.txt",
+    "chars": 1018
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 5133,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guide to the Ethiopian Business Licensing Department (Directive No. 556/2013)",
+    "am": "የኢትዮጵያ የንግድ ስራ ፈቃድ መስጫ መደብ መመሪያ ቁጥር 556/2013"
+  },
+  "document_number": "556/2013",
+  "date": "2019-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guide-to-the-ethiopian-business-licensing-department-directive-number-556-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guide-to-the-ethiopian-business-licensing-department-directive-number-556-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/06/Guide-to-the-Ethiopian-Business-Licensing-Department-Directive-No.-556-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/06/Guide-to-the-Ethiopian-Business-Licensing-Department-Directive-No.-556-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/5133-guide-to-the-ethiopian-business-licensing-department-directi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 25132336,
+    "sha256": "264782f971bb9a68f3ace000040bc48925d19c58ad5163e87b0f176517e66564"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5133,
+    "path": "/directives/guide-to-the-ethiopian-business-licensing-department-directive-number-556-2013/",
+    "featured_media": 33980,
+    "modified": "2025-05-11T18:07:21"
+  },
+  "paths": {
+    "dir": "directives/2019/5133-guide-to-the-ethiopian-business-licensing-department-directi",
+    "pdf": "directives/2019/5133-guide-to-the-ethiopian-business-licensing-department-directi/source.pdf",
+    "metadata": "directives/2019/5133-guide-to-the-ethiopian-business-licensing-department-directi/metadata.json",
+    "text": "directives/2019/5133-guide-to-the-ethiopian-business-licensing-department-directi/text.txt",
+    "content": "directives/2019/5133-guide-to-the-ethiopian-business-licensing-department-directi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:13.819Z",
+  "content": {
+    "file": "directives/2019/5133-guide-to-the-ethiopian-business-licensing-department-directi/content.txt",
+    "chars": 365
+  }
+}

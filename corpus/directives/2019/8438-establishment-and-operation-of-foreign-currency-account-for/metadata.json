@@ -1,0 +1,66 @@
+{
+  "id": 8438,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Establishment and Operation of Foreign Currency Account for Non-Resident Ethiopians and Non-Resident Ethiopian Origin (As Amended) Directive No. 610/2021",
+    "am": "ከኢትዮጵያ ውጭ የሚኖሩ ኢትዮጵያውያን እና ትውልደ ኢትዮጵያውያን የውጭ ምንዛሬ የቁጠባ ሂሳብ መሠረት እና አስተዳደር (እንደተሻሻለው) መመሪያ ቁጥር 610/2021"
+  },
+  "document_number": "610/2021",
+  "date": "2019-09-02",
+  "date_ethiopian": "ነሃሴ 27፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/establishment-and-operation-of-foreign-currency-account-for-non-resident-ethiopians-and-non-resident-ethiopian-origin-as-amended-directive-no-610-2021/",
+    "canonical": "https://justice.gov.et/am/directives/establishment-and-operation-of-foreign-currency-account-for-non-resident-ethiopians-and-non-resident-ethiopian-origin-as-amended-directive-no-610-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/09/Establishment-and-Operation-of-Foreign-Currency-Account-for-Non-Resident-Ethiopians-and-Non-Resident-Ethiopian-Origin-As-Amended-Directive-No.-610-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Citizenship & Immigration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4768,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/09/Establishment-and-Operation-of-Foreign-Currency-Account-for-Non-Resident-Ethiopians-and-Non-Resident-Ethiopian-Origin-As-Amended-Directive-No.-610-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2019/8438-establishment-and-operation-of-foreign-currency-account-for/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 302293,
+    "sha256": "f57dfbe2070ee313aae2f73023584e9073ab2c52783ddf2ae8c4cd723e838be2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8438,
+    "path": "/directives/establishment-and-operation-of-foreign-currency-account-for-non-resident-ethiopians-and-non-resident-ethiopian-origin-as-amended-directive-no-610-2021/",
+    "featured_media": 33850,
+    "modified": "2025-05-11T00:01:28"
+  },
+  "paths": {
+    "dir": "directives/2019/8438-establishment-and-operation-of-foreign-currency-account-for",
+    "pdf": "directives/2019/8438-establishment-and-operation-of-foreign-currency-account-for/source.pdf",
+    "metadata": "directives/2019/8438-establishment-and-operation-of-foreign-currency-account-for/metadata.json",
+    "text": "directives/2019/8438-establishment-and-operation-of-foreign-currency-account-for/text.txt",
+    "content": "directives/2019/8438-establishment-and-operation-of-foreign-currency-account-for/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:37.760Z",
+  "content": {
+    "file": "directives/2019/8438-establishment-and-operation-of-foreign-currency-account-for/content.txt",
+    "chars": 715
+  }
+}

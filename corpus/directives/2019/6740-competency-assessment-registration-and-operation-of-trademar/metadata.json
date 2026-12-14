@@ -1,0 +1,66 @@
+{
+  "id": 6740,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Competency Assessment, Registration, and Operation of Trademark Agents (Directive No. 644/2013)",
+    "am": "የንግድ ምልክት ወኪሎች የብቃት ምዘና፣ ምዝገባ እና አሰራር መመሪያ ቁጥር 644/2013"
+  },
+  "document_number": "644/2013",
+  "date": "2019-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/competency-assessment-registration-and-operation-of-trademark-agents-directive-no-644-2013/",
+    "canonical": "https://justice.gov.et/am/directives/competency-assessment-registration-and-operation-of-trademark-agents-directive-no-644-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Competency-Assessment-Registration-and-Operation-of-Trademark-Agents-Directive-No.-644-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Intellectual Property (Patents, Trademarks, Copyrights)",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4489,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Competency-Assessment-Registration-and-Operation-of-Trademark-Agents-Directive-No.-644-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/6740-competency-assessment-registration-and-operation-of-trademar/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 630061,
+    "sha256": "35960d393e077b36c9250e9d68ad17e062d85ce7e983092d86c8e4ca6e4ab28b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6740,
+    "path": "/directives/competency-assessment-registration-and-operation-of-trademark-agents-directive-no-644-2013/",
+    "featured_media": 33956,
+    "modified": "2025-05-11T15:28:26"
+  },
+  "paths": {
+    "dir": "directives/2019/6740-competency-assessment-registration-and-operation-of-trademar",
+    "pdf": "directives/2019/6740-competency-assessment-registration-and-operation-of-trademar/source.pdf",
+    "metadata": "directives/2019/6740-competency-assessment-registration-and-operation-of-trademar/metadata.json",
+    "text": "directives/2019/6740-competency-assessment-registration-and-operation-of-trademar/text.txt",
+    "content": "directives/2019/6740-competency-assessment-registration-and-operation-of-trademar/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:39.850Z",
+  "content": {
+    "file": "directives/2019/6740-competency-assessment-registration-and-operation-of-trademar/content.txt",
+    "chars": 305
+  }
+}

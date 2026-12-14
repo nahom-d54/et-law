@@ -1,0 +1,64 @@
+{
+  "id": 8874,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Disciplinary Guidelines for Higher Education Institutions (Directive No. 807/2013)",
+    "am": "የከፍተኛ ትምህርት ተቋማት የሥነ-ሥርዓት መመሪያ ቁጥር 807/2013"
+  },
+  "document_number": "807/2013",
+  "date": "2019-04-30",
+  "date_ethiopian": "ሚያዝያ 22፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/disciplinary-guidelines-for-higher-education-institutions-directive-no-807-2013/",
+    "canonical": "https://justice.gov.et/am/directives/disciplinary-guidelines-for-higher-education-institutions-directive-no-807-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/04/Disciplinary-Guidelines-for-Higher-Education-Institutions-Directive-No.-807-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/04/Disciplinary-Guidelines-for-Higher-Education-Institutions-Directive-No.-807-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/8874-disciplinary-guidelines-for-higher-education-institutions-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 9413259,
+    "sha256": "96fb4a1a790a6e5bcb56aa6dba327b863724b82eaa2cd5d24d89652efaf5b2e6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8874,
+    "path": "/directives/disciplinary-guidelines-for-higher-education-institutions-directive-no-807-2013/",
+    "featured_media": 13816,
+    "modified": "2025-04-04T04:51:32"
+  },
+  "paths": {
+    "dir": "directives/2019/8874-disciplinary-guidelines-for-higher-education-institutions-di",
+    "pdf": "directives/2019/8874-disciplinary-guidelines-for-higher-education-institutions-di/source.pdf",
+    "metadata": "directives/2019/8874-disciplinary-guidelines-for-higher-education-institutions-di/metadata.json",
+    "text": "directives/2019/8874-disciplinary-guidelines-for-higher-education-institutions-di/text.txt",
+    "content": "directives/2019/8874-disciplinary-guidelines-for-higher-education-institutions-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:49.843Z",
+  "content": {
+    "file": "directives/2019/8874-disciplinary-guidelines-for-higher-education-institutions-di/content.txt",
+    "chars": 1051
+  }
+}

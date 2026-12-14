@@ -1,0 +1,64 @@
+{
+  "id": 7888,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Bank Corporate Governance Directive No. 607/2021 (1st Replacement)",
+    "am": "የባንክ ኮርፖሬት አስተዳደር መመሪያ ቁጥር 607/2021 (1ኛ መተኪያ)"
+  },
+  "document_number": "607/2021",
+  "date": "2019-06-18",
+  "date_ethiopian": "ሰኔ 11፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/bank-corporate-governance-directive-no-607-2021-1st-replacement/",
+    "canonical": "https://justice.gov.et/am/directives/bank-corporate-governance-directive-no-607-2021-1st-replacement/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/06/Bank-Corporate-Governance-Directive-No.-607-2021-1st-Replacement.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/06/Bank-Corporate-Governance-Directive-No.-607-2021-1st-Replacement.pdf",
+    "source": "catalog",
+    "file": "directives/2019/7888-bank-corporate-governance-directive-no-607-2021-1st-replacem/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 806370,
+    "sha256": "9ea83b11cd105c62e3f3791abb7e3033cb9a68f8e3f0332b2a5abaa5dc8c6843"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7888,
+    "path": "/directives/bank-corporate-governance-directive-no-607-2021-1st-replacement/",
+    "featured_media": 33846,
+    "modified": "2025-05-10T23:56:59"
+  },
+  "paths": {
+    "dir": "directives/2019/7888-bank-corporate-governance-directive-no-607-2021-1st-replacem",
+    "pdf": "directives/2019/7888-bank-corporate-governance-directive-no-607-2021-1st-replacem/source.pdf",
+    "metadata": "directives/2019/7888-bank-corporate-governance-directive-no-607-2021-1st-replacem/metadata.json",
+    "text": "directives/2019/7888-bank-corporate-governance-directive-no-607-2021-1st-replacem/text.txt",
+    "content": "directives/2019/7888-bank-corporate-governance-directive-no-607-2021-1st-replacem/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:19.089Z",
+  "content": {
+    "file": "directives/2019/7888-bank-corporate-governance-directive-no-607-2021-1st-replacem/content.txt",
+    "chars": 716
+  }
+}

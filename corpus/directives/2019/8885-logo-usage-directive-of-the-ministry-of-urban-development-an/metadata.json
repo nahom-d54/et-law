@@ -1,0 +1,66 @@
+{
+  "id": 8885,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Logo Usage Directive of the Ministry of Urban Development and Construction of the Federal Democratic Republic of Ethiopia (Directive No. 710/2013)",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ የከተማ ልማትና ኮንስትራክሽን ሚኒስቴር ዓርማ (Logo) አጠቃቀም መመሪያ ቁጥር 710/2013"
+  },
+  "document_number": "710/2013",
+  "date": "2019-11-11",
+  "date_ethiopian": "ህዳር 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/logo-usage-directive-of-the-ministry-of-urban-development-and-construction-of-the-federal-democratic-republic-of-ethiopia-directive-no-710-2013/",
+    "canonical": "https://justice.gov.et/am/directives/logo-usage-directive-of-the-ministry-of-urban-development-and-construction-of-the-federal-democratic-republic-of-ethiopia-directive-no-710-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/11/Logo-Usage-Directive-of-the-Ministry-of-Urban-Development-and-Construction-of-the-Federal-Democratic-Republic-of-Ethiopia-Directive-No.-710-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Intellectual Property (Patents, Trademarks, Copyrights)"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4489,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/11/Logo-Usage-Directive-of-the-Ministry-of-Urban-Development-and-Construction-of-the-Federal-Democratic-Republic-of-Ethiopia-Directive-No.-710-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/8885-logo-usage-directive-of-the-ministry-of-urban-development-an/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 22617475,
+    "sha256": "bea013558a6cc732d49748dca6754c706dca421f797c376de13c889008f28e86"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8885,
+    "path": "/directives/logo-usage-directive-of-the-ministry-of-urban-development-and-construction-of-the-federal-democratic-republic-of-ethiopia-directive-no-710-2013/",
+    "featured_media": 33994,
+    "modified": "2025-05-11T18:49:42"
+  },
+  "paths": {
+    "dir": "directives/2019/8885-logo-usage-directive-of-the-ministry-of-urban-development-an",
+    "pdf": "directives/2019/8885-logo-usage-directive-of-the-ministry-of-urban-development-an/source.pdf",
+    "metadata": "directives/2019/8885-logo-usage-directive-of-the-ministry-of-urban-development-an/metadata.json",
+    "text": "directives/2019/8885-logo-usage-directive-of-the-ministry-of-urban-development-an/text.txt",
+    "content": "directives/2019/8885-logo-usage-directive-of-the-ministry-of-urban-development-an/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:49.233Z",
+  "content": {
+    "file": "directives/2019/8885-logo-usage-directive-of-the-ministry-of-urban-development-an/content.txt",
+    "chars": 237
+  }
+}

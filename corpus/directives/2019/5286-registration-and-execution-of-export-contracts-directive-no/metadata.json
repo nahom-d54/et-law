@@ -1,0 +1,64 @@
+{
+  "id": 5286,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Registration and Execution of Export Contracts Directive No. 560/2013",
+    "am": "የወጪ ምርቶች ውል ምዝገባና አፈፃፀም መመሪያ ቁጥር 560/2013"
+  },
+  "document_number": "560/2013",
+  "date": "2019-10-12",
+  "date_ethiopian": "ጥቅምት 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/registration-and-execution-of-export-contracts-directive-no-560-2013/",
+    "canonical": "https://justice.gov.et/am/directives/registration-and-execution-of-export-contracts-directive-no-560-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/10/Registration-and-Execution-of-Export-Contracts-Directive-No.-560-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/10/Registration-and-Execution-of-Export-Contracts-Directive-No.-560-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/5286-registration-and-execution-of-export-contracts-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 9150662,
+    "sha256": "fdbc65ce88229385298656ed83af333ef70d83e113c5356a14fe9934ee2edd4d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5286,
+    "path": "/directives/registration-and-execution-of-export-contracts-directive-no-560-2013/",
+    "featured_media": 34577,
+    "modified": "2025-05-14T07:17:06"
+  },
+  "paths": {
+    "dir": "directives/2019/5286-registration-and-execution-of-export-contracts-directive-no",
+    "pdf": "directives/2019/5286-registration-and-execution-of-export-contracts-directive-no/source.pdf",
+    "metadata": "directives/2019/5286-registration-and-execution-of-export-contracts-directive-no/metadata.json",
+    "text": "directives/2019/5286-registration-and-execution-of-export-contracts-directive-no/text.txt",
+    "content": "directives/2019/5286-registration-and-execution-of-export-contracts-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:43.276Z",
+  "content": {
+    "file": "directives/2019/5286-registration-and-execution-of-export-contracts-directive-no/content.txt",
+    "chars": 598
+  }
+}

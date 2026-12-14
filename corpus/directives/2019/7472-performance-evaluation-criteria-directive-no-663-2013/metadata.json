@@ -1,0 +1,64 @@
+{
+  "id": 7472,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Recruitment Implementation Criteria (Directive No. 663/2013)",
+    "am": "የቅጥር አፈፃፀም ማወዳደሪያ መስፈርት (መመሪያ ቁጥር 663/2013)"
+  },
+  "document_number": "663/2013",
+  "date": "2019-11-11",
+  "date_ethiopian": "ኅዳር 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/performance-evaluation-criteria-directive-no-663-2013/",
+    "canonical": "https://justice.gov.et/am/directives/performance-evaluation-criteria-directive-no-663-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/11/Recruitment-Implementation-Criteria-Directive-No.-663-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/11/Recruitment-Implementation-Criteria-Directive-No.-663-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/7472-performance-evaluation-criteria-directive-no-663-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 997650,
+    "sha256": "8cf38f7fa0072846a86f9f72ad6f1e3123375a415737d222bdcb1c3d21a71ecb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7472,
+    "path": "/directives/performance-evaluation-criteria-directive-no-663-2013/",
+    "featured_media": 34590,
+    "modified": "2025-05-14T07:47:10"
+  },
+  "paths": {
+    "dir": "directives/2019/7472-performance-evaluation-criteria-directive-no-663-2013",
+    "pdf": "directives/2019/7472-performance-evaluation-criteria-directive-no-663-2013/source.pdf",
+    "metadata": "directives/2019/7472-performance-evaluation-criteria-directive-no-663-2013/metadata.json",
+    "text": "directives/2019/7472-performance-evaluation-criteria-directive-no-663-2013/text.txt",
+    "content": "directives/2019/7472-performance-evaluation-criteria-directive-no-663-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:48.553Z",
+  "content": {
+    "file": "directives/2019/7472-performance-evaluation-criteria-directive-no-663-2013/content.txt",
+    "chars": 401
+  }
+}

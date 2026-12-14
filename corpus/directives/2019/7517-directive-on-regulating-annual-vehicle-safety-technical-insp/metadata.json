@@ -1,0 +1,66 @@
+{
+  "id": 7517,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive On Regulating Annual Vehicle Safety Technical Inspection Service Provision (Directive No. 668/2013)",
+    "am": "ዓመታዊ የተሽከርካሪዎች ደኅንነት የቴክኒክ ምርመራ አገልግሎትአሰጣጥን ለመቆጣጠር የወጣ መመሪያ ቁጥር 668/2013"
+  },
+  "document_number": "668/2013",
+  "date": "2019-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-regulating-annual-vehicle-safety-technical-inspection-service-provision-directive-no-668-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-regulating-annual-vehicle-safety-technical-inspection-service-provision-directive-no-668-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/08/Directive-On-Regulating-Annual-Vehicle-Safety-Technical-Inspection-Service-Provision-Directive-No.-668-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Quality Control & Standards",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5398,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/08/Directive-On-Regulating-Annual-Vehicle-Safety-Technical-Inspection-Service-Provision-Directive-No.-668-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/7517-directive-on-regulating-annual-vehicle-safety-technical-insp/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5697690,
+    "sha256": "91cee86bc1f98b542fce25dad9b524fd00d7bca928c33630e403300ba71db57a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7517,
+    "path": "/directives/directive-on-regulating-annual-vehicle-safety-technical-inspection-service-provision-directive-no-668-2013/",
+    "featured_media": 34678,
+    "modified": "2025-05-14T11:54:34"
+  },
+  "paths": {
+    "dir": "directives/2019/7517-directive-on-regulating-annual-vehicle-safety-technical-insp",
+    "pdf": "directives/2019/7517-directive-on-regulating-annual-vehicle-safety-technical-insp/source.pdf",
+    "metadata": "directives/2019/7517-directive-on-regulating-annual-vehicle-safety-technical-insp/metadata.json",
+    "text": "directives/2019/7517-directive-on-regulating-annual-vehicle-safety-technical-insp/text.txt",
+    "content": "directives/2019/7517-directive-on-regulating-annual-vehicle-safety-technical-insp/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:32.532Z",
+  "content": {
+    "file": "directives/2019/7517-directive-on-regulating-annual-vehicle-safety-technical-insp/content.txt",
+    "chars": 1297
+  }
+}

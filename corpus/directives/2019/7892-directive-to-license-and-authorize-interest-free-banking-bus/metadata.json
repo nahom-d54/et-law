@@ -1,0 +1,64 @@
+{
+  "id": 7892,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive to License and Authorize Interest Free Banking Business (Directive No. 608/2021) (1st Replacement)",
+    "am": "ከወለድ ነፃ የባንክ ሥራ ፈቃድ የመስጠት መመሪያ ቁጥር 608/2021 (1ኛ ምትክ)"
+  },
+  "document_number": "608/2021",
+  "date": "2019-07-11",
+  "date_ethiopian": "ሐምሌ 4፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-to-license-and-authorize-interest-free-banking-business-directive-no-608-2021-1st-replacement/",
+    "canonical": "https://justice.gov.et/am/directives/directive-to-license-and-authorize-interest-free-banking-business-directive-no-608-2021-1st-replacement/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/07/Directive-to-License-and-Authorize-Interest-Free-Banking-Business-Directive-No.-608-2021-1st-Replacement.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Credit and Borrowing"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      33442,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/07/Directive-to-License-and-Authorize-Interest-Free-Banking-Business-Directive-No.-608-2021-1st-Replacement.pdf",
+    "source": "catalog",
+    "file": "directives/2019/7892-directive-to-license-and-authorize-interest-free-banking-bus/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 700003,
+    "sha256": "af60749a5fd8497d4b53d987c393f6aa9e5ea116c97e8353354b90663dcd0f10"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7892,
+    "path": "/directives/directive-to-license-and-authorize-interest-free-banking-business-directive-no-608-2021-1st-replacement/",
+    "featured_media": 33847,
+    "modified": "2025-05-10T23:58:29"
+  },
+  "paths": {
+    "dir": "directives/2019/7892-directive-to-license-and-authorize-interest-free-banking-bus",
+    "pdf": "directives/2019/7892-directive-to-license-and-authorize-interest-free-banking-bus/source.pdf",
+    "metadata": "directives/2019/7892-directive-to-license-and-authorize-interest-free-banking-bus/metadata.json",
+    "text": "directives/2019/7892-directive-to-license-and-authorize-interest-free-banking-bus/text.txt",
+    "content": "directives/2019/7892-directive-to-license-and-authorize-interest-free-banking-bus/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:28.967Z",
+  "content": {
+    "file": "directives/2019/7892-directive-to-license-and-authorize-interest-free-banking-bus/content.txt",
+    "chars": 480
+  }
+}

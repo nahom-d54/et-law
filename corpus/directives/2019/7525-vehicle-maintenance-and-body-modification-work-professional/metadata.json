@@ -1,0 +1,66 @@
+{
+  "id": 7525,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Vehicle Maintenance and Body Modification Work Professional Competency Verification License Issuance Directive No. 669/2013",
+    "am": "የተሽከርካሪ ጥገና እና የአካል ለውጥ ስራ ጋራዥ የሙያ ብቃት ማረጋገጫ ፈቃድ አሰጣጥ መመሪያ ቁጥር 669/2013"
+  },
+  "document_number": "669/2013",
+  "date": "2019-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/vehicle-maintenance-and-body-modification-work-professional-competency-verification-license-issuance-directive-no-669-2013/",
+    "canonical": "https://justice.gov.et/am/directives/vehicle-maintenance-and-body-modification-work-professional-competency-verification-license-issuance-directive-no-669-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/08/Vehicle-Maintenance-and-Body-Modification-Work-Professional-Competency-Verification-License-Issuance-Directive-No.-669-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Quality Control & Standards",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5398,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/08/Vehicle-Maintenance-and-Body-Modification-Work-Professional-Competency-Verification-License-Issuance-Directive-No.-669-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/7525-vehicle-maintenance-and-body-modification-work-professional/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3203441,
+    "sha256": "88d9ea2cf4a1ec584647d94d7fb5bae564433fea9dbd2b463387e6dfb3013a6a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7525,
+    "path": "/directives/vehicle-maintenance-and-body-modification-work-professional-competency-verification-license-issuance-directive-no-669-2013/",
+    "featured_media": 13785,
+    "modified": "2025-04-01T22:56:10"
+  },
+  "paths": {
+    "dir": "directives/2019/7525-vehicle-maintenance-and-body-modification-work-professional",
+    "pdf": "directives/2019/7525-vehicle-maintenance-and-body-modification-work-professional/source.pdf",
+    "metadata": "directives/2019/7525-vehicle-maintenance-and-body-modification-work-professional/metadata.json",
+    "text": "directives/2019/7525-vehicle-maintenance-and-body-modification-work-professional/text.txt",
+    "content": "directives/2019/7525-vehicle-maintenance-and-body-modification-work-professional/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:32.953Z",
+  "content": {
+    "file": "directives/2019/7525-vehicle-maintenance-and-body-modification-work-professional/content.txt",
+    "chars": 1107
+  }
+}
