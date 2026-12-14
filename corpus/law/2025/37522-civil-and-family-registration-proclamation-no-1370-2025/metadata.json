@@ -1,0 +1,61 @@
+{
+  "id": 37522,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Civil and Family Registration Proclamation No. 1370/2025",
+    "am": "የሲቪል እና ቤተሰብ ምዝገባ አዋጅ ቁጥር 1370/2017"
+  },
+  "document_number": "Proclamation No. 1370/2025 · አዋጅ ቁጥር 1370/2017",
+  "date": "2025-03-18",
+  "date_ethiopian": "መጋቢት 9፥ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/civil-and-family-registration-proclamation-no-1370-2025/",
+    "canonical": "https://justice.gov.et/am/law/civil-and-family-registration-proclamation-no-1370-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/08/1370.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Social Services"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      5400,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/08/1370.pdf",
+    "source": "catalog",
+    "file": "law/2025/37522-civil-and-family-registration-proclamation-no-1370-2025/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1632354,
+    "sha256": "ff00f98aace939831dcd0333a5d50811bb87d11f6244e6306178f1d76755af5d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 37522,
+    "path": "/law/civil-and-family-registration-proclamation-no-1370-2025/",
+    "featured_media": 37523,
+    "modified": "2025-08-20T12:40:13"
+  },
+  "paths": {
+    "dir": "law/2025/37522-civil-and-family-registration-proclamation-no-1370-2025",
+    "pdf": "law/2025/37522-civil-and-family-registration-proclamation-no-1370-2025/source.pdf",
+    "metadata": "law/2025/37522-civil-and-family-registration-proclamation-no-1370-2025/metadata.json",
+    "text": "law/2025/37522-civil-and-family-registration-proclamation-no-1370-2025/text.txt",
+    "content": "law/2025/37522-civil-and-family-registration-proclamation-no-1370-2025/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:58:45.281Z",
+  "content": {
+    "file": "law/2025/37522-civil-and-family-registration-proclamation-no-1370-2025/content.txt",
+    "chars": 1034
+  }
+}

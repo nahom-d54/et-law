@@ -1,0 +1,63 @@
+{
+  "id": 39737,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Pharmaceutical Supply Service and Pharmaceutical Fund Establishment Proclamation",
+    "am": "የኢትዮጵያ መድኃኒት አቅራቢ አገልግሎትን እና የመድኃኒት ፈንድን  ለማቋቋም የመወጣ አዋጅ"
+  },
+  "document_number": "1354/2024 · 1354/2017",
+  "date": "2025-12-24",
+  "date_ethiopian": "መጋቢት 04÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-pharmaceutical-supply-service-and-pharmaceutical-fund-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-pharmaceutical-supply-service-and-pharmaceutical-fund-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/12/አዋጅ-ቁጥር-1354-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Public Health"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4470,
+      4438,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/12/አዋጅ-ቁጥር-1354-2017.pdf",
+    "source": "featured_media",
+    "file": "law/2025/39737-ethiopian-pharmaceutical-supply-service-and-pharmaceutical-f/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 303834,
+    "sha256": "0bd8b08577350df3009f5774c709380573d6eb3c1c716f0d65c23d6290daa588"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 39737,
+    "path": "/law/ethiopian-pharmaceutical-supply-service-and-pharmaceutical-fund-establishment-proclamation/",
+    "featured_media": 39743,
+    "modified": "2026-11-17T14:03:10"
+  },
+  "paths": {
+    "dir": "law/2025/39737-ethiopian-pharmaceutical-supply-service-and-pharmaceutical-f",
+    "pdf": "law/2025/39737-ethiopian-pharmaceutical-supply-service-and-pharmaceutical-f/source.pdf",
+    "metadata": "law/2025/39737-ethiopian-pharmaceutical-supply-service-and-pharmaceutical-f/metadata.json",
+    "text": "law/2025/39737-ethiopian-pharmaceutical-supply-service-and-pharmaceutical-f/text.txt",
+    "content": "law/2025/39737-ethiopian-pharmaceutical-supply-service-and-pharmaceutical-f/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:00.999Z",
+  "content": {
+    "file": "law/2025/39737-ethiopian-pharmaceutical-supply-service-and-pharmaceutical-f/content.txt",
+    "chars": 704
+  }
+}

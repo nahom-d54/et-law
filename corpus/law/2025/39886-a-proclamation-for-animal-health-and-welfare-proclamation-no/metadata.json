@@ -1,0 +1,65 @@
+{
+  "id": 39886,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation for Animal Health and Welfare Proclamation No. 1376/2024",
+    "am": "የእንሰሳት ጤና እና ደህንነት አዋጅ ቁጥር 1376/2017"
+  },
+  "document_number": "1376/2024 · 1376/2017",
+  "date": "2025-12-26",
+  "date_ethiopian": "ነሐሴ 06÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-for-animal-health-and-welfare-proclamation-no-1376-2024/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-for-animal-health-and-welfare-proclamation-no-1376-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1376-2017-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations",
+      "Regulations"
+    ],
+    "sectors": [
+      "Animal Welfare",
+      "Health & Veterinary Services"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4573,
+      4885,
+      17,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1376-2017-1.pdf",
+    "source": "catalog",
+    "file": "law/2025/39886-a-proclamation-for-animal-health-and-welfare-proclamation-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 470556,
+    "sha256": "648c804fabaf039bf253eb067a8891af1b16a3307d7edfbf020c9cfc788f2d14"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 39886,
+    "path": "/law/a-proclamation-for-animal-health-and-welfare-proclamation-no-1376-2024/",
+    "featured_media": 39887,
+    "modified": "2026-11-17T14:02:24"
+  },
+  "paths": {
+    "dir": "law/2025/39886-a-proclamation-for-animal-health-and-welfare-proclamation-no",
+    "pdf": "law/2025/39886-a-proclamation-for-animal-health-and-welfare-proclamation-no/source.pdf",
+    "metadata": "law/2025/39886-a-proclamation-for-animal-health-and-welfare-proclamation-no/metadata.json",
+    "text": "law/2025/39886-a-proclamation-for-animal-health-and-welfare-proclamation-no/text.txt",
+    "content": "law/2025/39886-a-proclamation-for-animal-health-and-welfare-proclamation-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:12.372Z",
+  "content": {
+    "file": "law/2025/39886-a-proclamation-for-animal-health-and-welfare-proclamation-no/content.txt",
+    "chars": 1228
+  }
+}

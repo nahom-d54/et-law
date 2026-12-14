@@ -1,0 +1,65 @@
+{
+  "id": 39932,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Amend the Ethiopian Electoral, Political Parties Registration and Election’s Code of Conduct Proclamation No. 1394/2024",
+    "am": "የኢትዮጵያ የምርጫ፣ የፖለቲካ ፓርቲዎች ምዝገባና የምርጫ ሥነ-ምግባር አዋጅን ለማሻሻል የወጣ አዋጅ ቁጥር 1394/2017"
+  },
+  "document_number": "1394/2024 · 1394/2017",
+  "date": "2025-12-30",
+  "date_ethiopian": "ነሐሴ 30÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-amend-the-ethiopian-electoral-political-parties-registration-and-elections-code-of-conduct/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-amend-the-ethiopian-electoral-political-parties-registration-and-elections-code-of-conduct/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1394-2017-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations",
+      "Regulations"
+    ],
+    "sectors": [
+      "Elections & Voting",
+      "Electoral System"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4593,
+      4445,
+      17,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1394-2017-1.pdf",
+    "source": "catalog",
+    "file": "law/2025/39932-a-proclamation-to-amend-the-ethiopian-electoral-political-pa/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 895995,
+    "sha256": "3ae41828ecb619be77831448cdb40dcc400937cb47c34f5f845cbdc174e0d6b2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 39932,
+    "path": "/law/a-proclamation-to-amend-the-ethiopian-electoral-political-parties-registration-and-elections-code-of-conduct/",
+    "featured_media": 39933,
+    "modified": "2026-10-23T19:08:59"
+  },
+  "paths": {
+    "dir": "law/2025/39932-a-proclamation-to-amend-the-ethiopian-electoral-political-pa",
+    "pdf": "law/2025/39932-a-proclamation-to-amend-the-ethiopian-electoral-political-pa/source.pdf",
+    "metadata": "law/2025/39932-a-proclamation-to-amend-the-ethiopian-electoral-political-pa/metadata.json",
+    "text": "law/2025/39932-a-proclamation-to-amend-the-ethiopian-electoral-political-pa/text.txt",
+    "content": "law/2025/39932-a-proclamation-to-amend-the-ethiopian-electoral-political-pa/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:24.564Z",
+  "content": {
+    "file": "law/2025/39932-a-proclamation-to-amend-the-ethiopian-electoral-political-pa/content.txt",
+    "chars": 857
+  }
+}

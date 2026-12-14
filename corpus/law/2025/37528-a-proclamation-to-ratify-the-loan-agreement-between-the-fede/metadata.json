@@ -1,0 +1,61 @@
+{
+  "id": 37528,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Loan Agreement Between the Federal Democratic Republic of Ethiopian and International development Association",
+    "am": "በኢትዮጵያ ፌደራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በዓለም ዓቀፍ የልማት ማህበር መካከል የተደረገውን የብድር ስምምነት ለማፅደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1378/2025 · አዋጅ ቁጥር 1378/2017",
+  "date": "2025-06-12",
+  "date_ethiopian": "ሰኔ5 ፥2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopian-and-international-development-association/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopian-and-international-development-association/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/08/1378.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/08/1378.pdf",
+    "source": "catalog",
+    "file": "law/2025/37528-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 584773,
+    "sha256": "c4399f0d9b8f96da9a7e2266d248d6939ae82544c5b0bdea668fe4e388127d25"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 37528,
+    "path": "/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopian-and-international-development-association/",
+    "featured_media": 37529,
+    "modified": "2026-10-23T19:24:20"
+  },
+  "paths": {
+    "dir": "law/2025/37528-a-proclamation-to-ratify-the-loan-agreement-between-the-fede",
+    "pdf": "law/2025/37528-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/source.pdf",
+    "metadata": "law/2025/37528-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/metadata.json",
+    "text": "law/2025/37528-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/text.txt",
+    "content": "law/2025/37528-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:58:51.752Z",
+  "content": {
+    "file": "law/2025/37528-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/content.txt",
+    "chars": 930
+  }
+}

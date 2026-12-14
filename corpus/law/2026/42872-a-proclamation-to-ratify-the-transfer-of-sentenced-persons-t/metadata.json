@@ -1,0 +1,65 @@
+{
+  "id": 42872,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Transfer of Sentenced Persons Treaty Between the Government of the Federal Democratic Republic of Ethiopia and the Federative Republic of Brazil Proclamation No. 1404/2026",
+    "am": "በኢትዮጵያ ፌደራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በብራዚል ፌደራላዊ ሪፐብሊክ መንግስት መካከል የተደረገውን የፍርደኞችን ማስተላለፍ ስምምነት ለማጽደቅ የወጣ አዋጅ ቁጥር 1404/2018"
+  },
+  "document_number": "1404/2026 · 1404/2018",
+  "date": "2026-06-17",
+  "date_ethiopian": "የካቲት 06÷2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-transfer-of-sentenced-persons-treaty-between-the-government-of-the-federal-democratic/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-transfer-of-sentenced-persons-treaty-between-the-government-of-the-federal-democratic/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1404-2018-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Corrections & Prisons",
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4780,
+      4575,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1404-2018-2.pdf",
+    "source": "catalog",
+    "file": "law/2026/42872-a-proclamation-to-ratify-the-transfer-of-sentenced-persons-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 582836,
+    "sha256": "739947f6a82b1f725fdc1b685d4ccfcaf5719d59b0f627989c68a5862c78bd8a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42872,
+    "path": "/law/a-proclamation-to-ratify-the-transfer-of-sentenced-persons-treaty-between-the-government-of-the-federal-democratic/",
+    "featured_media": 42874,
+    "modified": "2026-10-23T19:11:47"
+  },
+  "paths": {
+    "dir": "law/2026/42872-a-proclamation-to-ratify-the-transfer-of-sentenced-persons-t",
+    "pdf": "law/2026/42872-a-proclamation-to-ratify-the-transfer-of-sentenced-persons-t/source.pdf",
+    "metadata": "law/2026/42872-a-proclamation-to-ratify-the-transfer-of-sentenced-persons-t/metadata.json",
+    "text": "law/2026/42872-a-proclamation-to-ratify-the-transfer-of-sentenced-persons-t/text.txt",
+    "content": "law/2026/42872-a-proclamation-to-ratify-the-transfer-of-sentenced-persons-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:45.850Z",
+  "content": {
+    "file": "law/2026/42872-a-proclamation-to-ratify-the-transfer-of-sentenced-persons-t/content.txt",
+    "chars": 407
+  }
+}

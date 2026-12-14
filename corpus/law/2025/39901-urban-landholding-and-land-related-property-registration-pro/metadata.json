@@ -1,0 +1,69 @@
+{
+  "id": 39901,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Urban Landholding and Landrelated Property Registration Proclamation No. 1381/2024",
+    "am": "ስለ ከተማ መሬት ይዞታ እና መሬት ነክ ንብረት ምዝገባ የወጣ አዋጅ ቁጥር 1381/2017"
+  },
+  "document_number": "1381/2024 · 1381/2017",
+  "date": "2025-12-29",
+  "date_ethiopian": "ሀምሌ 11÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/urban-landholding-and-land-related-property-registration-proclamation-no-1381-2024/",
+    "canonical": "https://justice.gov.et/am/law/urban-landholding-and-land-related-property-registration-proclamation-no-1381-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1381-2017-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations",
+      "Regulations"
+    ],
+    "sectors": [
+      "Construction & Urban Development",
+      "Construction & Urban Planning",
+      "Rural & Urban Land Regulations",
+      "Urban Development"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4560,
+      4551,
+      4475,
+      4583,
+      17,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1381-2017-1.pdf",
+    "source": "catalog",
+    "file": "law/2025/39901-urban-landholding-and-land-related-property-registration-pro/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1287320,
+    "sha256": "14a1e6e7fecfc06a0ac29fd155a7c506e7fec517049feb6f5534c7a47ec858bd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 39901,
+    "path": "/law/urban-landholding-and-land-related-property-registration-proclamation-no-1381-2024/",
+    "featured_media": 39902,
+    "modified": "2026-11-17T14:02:14"
+  },
+  "paths": {
+    "dir": "law/2025/39901-urban-landholding-and-land-related-property-registration-pro",
+    "pdf": "law/2025/39901-urban-landholding-and-land-related-property-registration-pro/source.pdf",
+    "metadata": "law/2025/39901-urban-landholding-and-land-related-property-registration-pro/metadata.json",
+    "text": "law/2025/39901-urban-landholding-and-land-related-property-registration-pro/text.txt",
+    "content": "law/2025/39901-urban-landholding-and-land-related-property-registration-pro/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:17.610Z",
+  "content": {
+    "file": "law/2025/39901-urban-landholding-and-land-related-property-registration-pro/content.txt",
+    "chars": 1370
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 39672,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify Protocol Relating to the Madrid Agreement Concerning International Registration of Marks",
+    "am": "የዓለም አቀፍ ምልክቶችን ከሚመለከተው የማድሪድ ስምምነት ጋር የተዛመደውን ፕሮቶኮል ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "1352/2024 · 1352/2017",
+  "date": "2025-12-24",
+  "date_ethiopian": "ታህሳስ 02÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-protocol-relating-to-the-madrid-agreement-concerning-international-registration-of-marks-2/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-protocol-relating-to-the-madrid-agreement-concerning-international-registration-of-marks-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1352-2017-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Intellectual Property (Patents, Trademarks, Copyrights)",
+      "International Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4489,
+      4461,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1352-2017-1.pdf",
+    "source": "catalog",
+    "file": "law/2025/39672-a-proclamation-to-ratify-protocol-relating-to-the-madrid-agr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1289051,
+    "sha256": "0cc7939600f3536f3dabfe494579d269493a7e3defb3bab71af0b6f84c2c76b0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 39672,
+    "path": "/law/a-proclamation-to-ratify-protocol-relating-to-the-madrid-agreement-concerning-international-registration-of-marks-2/",
+    "featured_media": 39680,
+    "modified": "2026-10-23T19:06:59"
+  },
+  "paths": {
+    "dir": "law/2025/39672-a-proclamation-to-ratify-protocol-relating-to-the-madrid-agr",
+    "pdf": "law/2025/39672-a-proclamation-to-ratify-protocol-relating-to-the-madrid-agr/source.pdf",
+    "metadata": "law/2025/39672-a-proclamation-to-ratify-protocol-relating-to-the-madrid-agr/metadata.json",
+    "text": "law/2025/39672-a-proclamation-to-ratify-protocol-relating-to-the-madrid-agr/text.txt",
+    "content": "law/2025/39672-a-proclamation-to-ratify-protocol-relating-to-the-madrid-agr/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:58:58.479Z",
+  "content": {
+    "file": "law/2025/39672-a-proclamation-to-ratify-protocol-relating-to-the-madrid-agr/content.txt",
+    "chars": 598
+  }
+}

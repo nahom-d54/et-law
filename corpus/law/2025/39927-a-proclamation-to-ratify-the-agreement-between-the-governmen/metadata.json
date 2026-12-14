@@ -1,0 +1,65 @@
+{
+  "id": 39927,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Agreement Between the Government of the Federal Democratic Republic of Ethiopia and the Government of the Federal Republic of Nigeria Waiver of Visa Requirements for Holders of Diplomatic or Officialservice Passports Proclamation No. 1393/2024",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በናይጀሪያ ፌዴራላዊ ሪፐብሊክ መንግስት መካከል የዲፕሎማቲክ ወይም ኦፊሻል/ የአገልግሎት ፓስፖርት የያዙ ሰዎች ቪዛን ለማስቀረት የተደረገው ስምምነት ለማፀደቅ የወጣ አዋጅ ቁጥር 1393/2017"
+  },
+  "document_number": "1393/2024 · 1393/2017",
+  "date": "2025-12-30",
+  "date_ethiopian": "ሐምሌ 30÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1393-2017-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations",
+      "Regulations"
+    ],
+    "sectors": [
+      "International Law",
+      "National Identity & International Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4587,
+      4505,
+      17,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1393-2017-1.pdf",
+    "source": "catalog",
+    "file": "law/2025/39927-a-proclamation-to-ratify-the-agreement-between-the-governmen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 654358,
+    "sha256": "50ade560b6d3cee238533c6bdb86fb3ac732ee2b64a74560c922e5b845cd21d7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 39927,
+    "path": "/law/a-proclamation-to-ratify-the-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the/",
+    "featured_media": 39928,
+    "modified": "2026-11-17T14:02:03"
+  },
+  "paths": {
+    "dir": "law/2025/39927-a-proclamation-to-ratify-the-agreement-between-the-governmen",
+    "pdf": "law/2025/39927-a-proclamation-to-ratify-the-agreement-between-the-governmen/source.pdf",
+    "metadata": "law/2025/39927-a-proclamation-to-ratify-the-agreement-between-the-governmen/metadata.json",
+    "text": "law/2025/39927-a-proclamation-to-ratify-the-agreement-between-the-governmen/text.txt",
+    "content": "law/2025/39927-a-proclamation-to-ratify-the-agreement-between-the-governmen/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:23.345Z",
+  "content": {
+    "file": "law/2025/39927-a-proclamation-to-ratify-the-agreement-between-the-governmen/content.txt",
+    "chars": 594
+  }
+}

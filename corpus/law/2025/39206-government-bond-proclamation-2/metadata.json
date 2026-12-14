@@ -1,0 +1,63 @@
+{
+  "id": 39206,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Government Bond Proclamation",
+    "am": "የመንግሥት ዕዳ ሰነድ አዋጅ"
+  },
+  "document_number": "1346/2024 · 1346/2017",
+  "date": "2025-12-07",
+  "date_ethiopian": "ጥር 5፥ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/government-bond-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/government-bond-proclamation-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1346-2017-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Banking & Finance",
+      "Financial Markets",
+      "Financial Services",
+      "Investment & Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4492,
+      4581,
+      4579,
+      4884,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1346-2017-1.pdf",
+    "source": "catalog",
+    "file": "law/2025/39206-government-bond-proclamation-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 625631,
+    "sha256": "51f6518efe4d71c60ea8c1b3cb1777107f15c50f854ce92730e39dbd9e1a4564"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 39206,
+    "path": "/law/government-bond-proclamation-2/",
+    "featured_media": 39208,
+    "modified": "2026-10-23T18:57:56"
+  },
+  "paths": {
+    "dir": "law/2025/39206-government-bond-proclamation-2",
+    "pdf": "law/2025/39206-government-bond-proclamation-2/source.pdf",
+    "metadata": "law/2025/39206-government-bond-proclamation-2/metadata.json",
+    "text": "law/2025/39206-government-bond-proclamation-2/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T18:58:53.486Z"
+}

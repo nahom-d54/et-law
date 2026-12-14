@@ -1,0 +1,61 @@
+{
+  "id": 42889,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Regulation No 587/2026 Council of Ministers Regulation to Provide for Fees Payable for Services Provided by the Immigration and Nationality Service",
+    "am": "የኢሚግሬሽንና ዜግነት አገልግሎት ለሚሰጣቸው የተለያዩ አገልግሎቶች የሚከፈል የአገልግሎት ክፍያን ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ ቁጥር 587/2018"
+  },
+  "document_number": "REGULATION No 587/2026 · 587/2018",
+  "date": "2026-06-18",
+  "date_ethiopian": "የካቲት 17÷2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/regulation-no-587-2026-council-of-ministers-regulation-to-provide-for-fees-payable-for-services-provided-by-the/",
+    "canonical": "https://justice.gov.et/am/law/regulation-no-587-2026-council-of-ministers-regulation-to-provide-for-fees-payable-for-services-provided-by-the/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-587-2018-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Citizenship & Immigration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4768,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-587-2018-2.pdf",
+    "source": "catalog",
+    "file": "law/2026/42889-regulation-no-587-2026-council-of-ministers-regulation-to-pr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 636158,
+    "sha256": "6fdd9c970cb419a00a34db55f1f3726233990ba6f0c0548e944ffc33df299363"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42889,
+    "path": "/law/regulation-no-587-2026-council-of-ministers-regulation-to-provide-for-fees-payable-for-services-provided-by-the/",
+    "featured_media": 42893,
+    "modified": "2026-10-23T19:11:53"
+  },
+  "paths": {
+    "dir": "law/2026/42889-regulation-no-587-2026-council-of-ministers-regulation-to-pr",
+    "pdf": "law/2026/42889-regulation-no-587-2026-council-of-ministers-regulation-to-pr/source.pdf",
+    "metadata": "law/2026/42889-regulation-no-587-2026-council-of-ministers-regulation-to-pr/metadata.json",
+    "text": "law/2026/42889-regulation-no-587-2026-council-of-ministers-regulation-to-pr/text.txt",
+    "content": "law/2026/42889-regulation-no-587-2026-council-of-ministers-regulation-to-pr/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:49.358Z",
+  "content": {
+    "file": "law/2026/42889-regulation-no-587-2026-council-of-ministers-regulation-to-pr/content.txt",
+    "chars": 415
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 37505,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Government Bond Proclamation No. 1346/2024",
+    "am": "የመንግሥት ዕዳ ሰነድ አዋጅ ቁጥር 1346/2017"
+  },
+  "document_number": "proclamation No. 1346/2024 · አዋጅ ቁጥር 1346/2017",
+  "date": "2025-01-13",
+  "date_ethiopian": "ጥር 5፥ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/government-bond-proclamation-no-1346-2024/",
+    "canonical": "https://justice.gov.et/am/law/government-bond-proclamation-no-1346-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/08/1346.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/08/1346.pdf",
+    "source": "catalog",
+    "file": "law/2025/37505-government-bond-proclamation-no-1346-2024/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 625631,
+    "sha256": "51f6518efe4d71c60ea8c1b3cb1777107f15c50f854ce92730e39dbd9e1a4564"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 37505,
+    "path": "/law/government-bond-proclamation-no-1346-2024/",
+    "featured_media": 37507,
+    "modified": "2026-10-23T18:51:50"
+  },
+  "paths": {
+    "dir": "law/2025/37505-government-bond-proclamation-no-1346-2024",
+    "pdf": "law/2025/37505-government-bond-proclamation-no-1346-2024/source.pdf",
+    "metadata": "law/2025/37505-government-bond-proclamation-no-1346-2024/metadata.json",
+    "text": "law/2025/37505-government-bond-proclamation-no-1346-2024/text.txt",
+    "content": "law/2025/37505-government-bond-proclamation-no-1346-2024/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:58:41.136Z",
+  "content": {
+    "file": "law/2025/37505-government-bond-proclamation-no-1346-2024/content.txt",
+    "chars": 441
+  }
+}

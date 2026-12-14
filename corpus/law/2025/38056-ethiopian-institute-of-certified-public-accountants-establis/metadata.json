@@ -1,0 +1,61 @@
+{
+  "id": 38056,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Institute of Certified Public Accountants Establishment Proclamation No 1372/2025",
+    "am": "የኢትዮጵያ የተመሠከረላቸው የሒሣብ ባለሙያዎች ኢንስቲትዩት ማቋቋሚያ አዋጅ ቁጥር 1372/2017"
+  },
+  "document_number": "Proclamation No 1372/2025 · አዋጅ ቁጥር 1372/2017",
+  "date": "2025-04-16",
+  "date_ethiopian": "ሚያዚያ 8፥ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-institute-of-certified-public-accountants-establishment-proclamation-no-1372-2025/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-institute-of-certified-public-accountants-establishment-proclamation-no-1372-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/08/1372.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Financial Services"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4579,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/08/1372.pdf",
+    "source": "catalog",
+    "file": "law/2025/38056-ethiopian-institute-of-certified-public-accountants-establis/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1004175,
+    "sha256": "aa400d47b72258a515a5145e4c5b25b02cf9f12d00160d56aa5845b1bffbfa70"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 38056,
+    "path": "/law/ethiopian-institute-of-certified-public-accountants-establishment-proclamation-no-1372-2025/",
+    "featured_media": 38057,
+    "modified": "2026-11-17T14:04:34"
+  },
+  "paths": {
+    "dir": "law/2025/38056-ethiopian-institute-of-certified-public-accountants-establis",
+    "pdf": "law/2025/38056-ethiopian-institute-of-certified-public-accountants-establis/source.pdf",
+    "metadata": "law/2025/38056-ethiopian-institute-of-certified-public-accountants-establis/metadata.json",
+    "text": "law/2025/38056-ethiopian-institute-of-certified-public-accountants-establis/text.txt",
+    "content": "law/2025/38056-ethiopian-institute-of-certified-public-accountants-establis/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:58:48.038Z",
+  "content": {
+    "file": "law/2025/38056-ethiopian-institute-of-certified-public-accountants-establis/content.txt",
+    "chars": 791
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 40949,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Regulation No. 561/2025 Council of Ministers Regulation on the Ethiopian Qualifications Framework for Education and Training",
+    "am": "የኢትዮጵያ የትምህርትና ሥልጠና የብቃት ማረጋገጫ ማዕቀፍ የሚኒስትሮች ምክር ቤት ደንብ ቁጥር 561/2017"
+  },
+  "document_number": "561/2025 · 561/2017",
+  "date": "2026-01-27",
+  "date_ethiopian": "ህዳር 23÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/regulation-no-561-2025-council-of-ministers-regulation-on-the-ethiopian-qualifications-framework-for-education-and/",
+    "canonical": "https://justice.gov.et/am/law/regulation-no-561-2025-council-of-ministers-regulation-on-the-ethiopian-qualifications-framework-for-education-and/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-561-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education",
+      "Education & Academic Regulations",
+      "Education & Training"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4205,
+      4471,
+      4590,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-561-2017.pdf",
+    "source": "catalog",
+    "file": "law/2026/40949-regulation-no-561-2025-council-of-ministers-regulation-on-th/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 824547,
+    "sha256": "4548718c59227c3cdfa28a0cacd165d1f130317f77e19d12d6b3822b114c6eeb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40949,
+    "path": "/law/regulation-no-561-2025-council-of-ministers-regulation-on-the-ethiopian-qualifications-framework-for-education-and/",
+    "featured_media": 40955,
+    "modified": "2026-10-23T19:11:43"
+  },
+  "paths": {
+    "dir": "law/2026/40949-regulation-no-561-2025-council-of-ministers-regulation-on-th",
+    "pdf": "law/2026/40949-regulation-no-561-2025-council-of-ministers-regulation-on-th/source.pdf",
+    "metadata": "law/2026/40949-regulation-no-561-2025-council-of-ministers-regulation-on-th/metadata.json",
+    "text": "law/2026/40949-regulation-no-561-2025-council-of-ministers-regulation-on-th/text.txt",
+    "content": "law/2026/40949-regulation-no-561-2025-council-of-ministers-regulation-on-th/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:40.786Z",
+  "content": {
+    "file": "law/2026/40949-regulation-no-561-2025-council-of-ministers-regulation-on-th/content.txt",
+    "chars": 741
+  }
+}

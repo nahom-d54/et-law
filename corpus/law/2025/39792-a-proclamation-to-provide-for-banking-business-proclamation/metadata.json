@@ -1,0 +1,63 @@
+{
+  "id": 39792,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Provide for Banking Business Proclamation No.1360/2024",
+    "am": "ስለባንክ ሥራ የወጣ አዋጅ ቁጥር 1360/2017"
+  },
+  "document_number": "1360/2024 · 1360/2017",
+  "date": "2025-12-24",
+  "date_ethiopian": "መጋቢት 03÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-provide-for-banking-business-proclamation-no-1360-2024/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-provide-for-banking-business-proclamation-no-1360-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1360-2017-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Banking & Finance",
+      "Banking Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4492,
+      16891,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1360-2017-1.pdf",
+    "source": "catalog",
+    "file": "law/2025/39792-a-proclamation-to-provide-for-banking-business-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2311538,
+    "sha256": "9bdbf6d3880e099de2ab0dd577d892c332878646c93011c3db547163854cab85"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 39792,
+    "path": "/law/a-proclamation-to-provide-for-banking-business-proclamation-no-1360-2024/",
+    "featured_media": 39793,
+    "modified": "2026-11-17T14:02:58"
+  },
+  "paths": {
+    "dir": "law/2025/39792-a-proclamation-to-provide-for-banking-business-proclamation",
+    "pdf": "law/2025/39792-a-proclamation-to-provide-for-banking-business-proclamation/source.pdf",
+    "metadata": "law/2025/39792-a-proclamation-to-provide-for-banking-business-proclamation/metadata.json",
+    "text": "law/2025/39792-a-proclamation-to-provide-for-banking-business-proclamation/text.txt",
+    "content": "law/2025/39792-a-proclamation-to-provide-for-banking-business-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:05.420Z",
+  "content": {
+    "file": "law/2025/39792-a-proclamation-to-provide-for-banking-business-proclamation/content.txt",
+    "chars": 1500
+  }
+}

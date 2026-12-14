@@ -1,0 +1,54 @@
+{
+  "id": 39227,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Directive Issued to Stipulate Compensation Payments for Damages Occurring to Roadside Lighting Infrastructures",
+    "am": "በመንገድ ዳር የሚተከሉ የመብራት መሰረተ-ልማቶች ላይ ለሚደርሰው ጉዳት የሚከፈል የካሳ ክፍያን ለመደንገግ የወጣ መመሪያ"
+  },
+  "document_number": "165/2017",
+  "date": "2025-12-15",
+  "date_ethiopian": "የካቲት፥ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/directive-issued-to-stipulate-compensation-payments-for-damages-occurring-to-roadside-lighting-infrastructures/",
+    "canonical": "https://justice.gov.et/am/law/directive-issued-to-stipulate-compensation-payments-for-damages-occurring-to-roadside-lighting-infrastructures/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/12/165_2017_%E1%89%A0%E1%88%98%E1%8A%95%E1%8C%88%E1%8B%B5_%E1%8B%B3%E1%88%AD_%E1%8B%A8%E1%88%9A%E1%89%B0%E1%8A%A8%E1%88%89_%E1%8B%A8%E1%88%98%E1%89%A5%E1%88%AB%E1%89%B5_%E1%88%98%E1%88%B0%E1%88%A8%E1%89%B0_%E1%88%8D%E1%88%9B%E1%89%B6%E1%89%BD_%E1%88%8B%E1%8B%AD_%E1%88%88%E1%88%9A%E1%8B%B0%E1%88%AD%E1%88%B0%E1%8B%8D_%E1%8C%89%E1%8B%B3%E1%89%B5_%E1%8B%A8%E1%88%9A%E1%8A%A8%E1%8D%88%E1%88%8D_%E1%8B%A8%E1%8A%AB%E1%88%B3-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Civil & Obligations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4446
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/12/165_2017_%E1%89%A0%E1%88%98%E1%8A%95%E1%8C%88%E1%8B%B5_%E1%8B%B3%E1%88%AD_%E1%8B%A8%E1%88%9A%E1%89%B0%E1%8A%A8%E1%88%89_%E1%8B%A8%E1%88%98%E1%89%A5%E1%88%AB%E1%89%B5_%E1%88%98%E1%88%B0%E1%88%A8%E1%89%B0_%E1%88%8D%E1%88%9B%E1%89%B6%E1%89%BD_%E1%88%8B%E1%8B%AD_%E1%88%88%E1%88%9A%E1%8B%B0%E1%88%AD%E1%88%B0%E1%8B%8D_%E1%8C%89%E1%8B%B3%E1%89%B5_%E1%8B%A8%E1%88%9A%E1%8A%A8%E1%8D%88%E1%88%8D_%E1%8B%A8%E1%8A%AB%E1%88%B3-1.pdf",
+    "source": "catalog",
+    "file": "law/2025/39227-directive-issued-to-stipulate-compensation-payments-for-dama/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 111709,
+    "sha256": "c013895eac390e7b4075837761d1ff96faeb258492e247518be00a56cb6e2e8a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 39227,
+    "path": "/law/directive-issued-to-stipulate-compensation-payments-for-damages-occurring-to-roadside-lighting-infrastructures/",
+    "featured_media": 39229,
+    "modified": "2026-10-25T08:38:35"
+  },
+  "paths": {
+    "dir": "law/2025/39227-directive-issued-to-stipulate-compensation-payments-for-dama",
+    "pdf": "law/2025/39227-directive-issued-to-stipulate-compensation-payments-for-dama/source.pdf",
+    "metadata": "law/2025/39227-directive-issued-to-stipulate-compensation-payments-for-dama/metadata.json",
+    "text": "law/2025/39227-directive-issued-to-stipulate-compensation-payments-for-dama/text.txt",
+    "content": "law/2025/39227-directive-issued-to-stipulate-compensation-payments-for-dama/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:58:54.572Z"
+}

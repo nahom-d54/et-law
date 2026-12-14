@@ -1,0 +1,63 @@
+{
+  "id": 40934,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Regulation No. 566/2025 Council of Ministers Regulation to Amend Investment Incentives Regulation",
+    "am": "የኢንቨስትመንት ማበረታቻ የሚኒስትሮች ምክር ቤት ደንብን ለማሻሻል የወጣ ደንብ ቁጥር 566/2017"
+  },
+  "document_number": "566/2025 · 566/2017",
+  "date": "2026-01-27",
+  "date_ethiopian": "ጥር 30÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "Ammended",
+  "urls": {
+    "page": "https://justice.gov.et/law/regulation-no-566-2025-council-of-ministers-regulation-to-amend-investment-incentives-regulation/",
+    "canonical": "https://justice.gov.et/am/law/regulation-no-566-2025-council-of-ministers-regulation-to-amend-investment-incentives-regulation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-566-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4491,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-566-2017.pdf",
+    "source": "catalog",
+    "file": "law/2026/40934-regulation-no-566-2025-council-of-ministers-regulation-to-am/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 706648,
+    "sha256": "2f996aafd8aa8fc5e2ba33326efe0f85d53e1018decdc8cf14d3ffc79e38d00e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40934,
+    "path": "/law/regulation-no-566-2025-council-of-ministers-regulation-to-amend-investment-incentives-regulation/",
+    "featured_media": 40936,
+    "modified": "2026-10-23T19:11:25"
+  },
+  "paths": {
+    "dir": "law/2026/40934-regulation-no-566-2025-council-of-ministers-regulation-to-am",
+    "pdf": "law/2026/40934-regulation-no-566-2025-council-of-ministers-regulation-to-am/source.pdf",
+    "metadata": "law/2026/40934-regulation-no-566-2025-council-of-ministers-regulation-to-am/metadata.json",
+    "text": "law/2026/40934-regulation-no-566-2025-council-of-ministers-regulation-to-am/text.txt",
+    "content": "law/2026/40934-regulation-no-566-2025-council-of-ministers-regulation-to-am/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:38.206Z",
+  "content": {
+    "file": "law/2026/40934-regulation-no-566-2025-council-of-ministers-regulation-to-am/content.txt",
+    "chars": 695
+  }
+}

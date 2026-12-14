@@ -1,0 +1,63 @@
+{
+  "id": 39873,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation Issued to Provide for the Marketing System of Petroleum Products Proclamation No. 1363/2024",
+    "am": "የነዳጅ ውጤቶችን የግብይት ሥርዓት ለመደንገግ የወጣ አዋጅ ቁጥር 1363/2017"
+  },
+  "document_number": "1363/2024 · 1363/2017",
+  "date": "2025-12-26",
+  "date_ethiopian": "የካቲት 24÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-issued-to-provide-for-the-marketing-system-of-petroleum-products-proclamation-no-1363-2024/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-issued-to-provide-for-the-marketing-system-of-petroleum-products-proclamation-no-1363-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1363-2017-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Logistics & Supply Chain",
+      "Transport and Logistics"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4782,
+      4553,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1363-2017-1.pdf",
+    "source": "catalog",
+    "file": "law/2025/39873-a-proclamation-issued-to-provide-for-the-marketing-system-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1326777,
+    "sha256": "9ddcb8091433cdf8b4cc75dc617613ab22d66339d762430911ce6daddd83b860"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 39873,
+    "path": "/law/a-proclamation-issued-to-provide-for-the-marketing-system-of-petroleum-products-proclamation-no-1363-2024/",
+    "featured_media": 39874,
+    "modified": "2026-11-17T14:02:32"
+  },
+  "paths": {
+    "dir": "law/2025/39873-a-proclamation-issued-to-provide-for-the-marketing-system-of",
+    "pdf": "law/2025/39873-a-proclamation-issued-to-provide-for-the-marketing-system-of/source.pdf",
+    "metadata": "law/2025/39873-a-proclamation-issued-to-provide-for-the-marketing-system-of/metadata.json",
+    "text": "law/2025/39873-a-proclamation-issued-to-provide-for-the-marketing-system-of/text.txt",
+    "content": "law/2025/39873-a-proclamation-issued-to-provide-for-the-marketing-system-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:09.285Z",
+  "content": {
+    "file": "law/2025/39873-a-proclamation-issued-to-provide-for-the-marketing-system-of/content.txt",
+    "chars": 998
+  }
+}

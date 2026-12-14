@@ -1,0 +1,63 @@
+{
+  "id": 40939,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Regulation No. 559/2025 Council of Ministers Regulation to Amendment for Immigration Regulation No. 114/2005",
+    "am": "የኢሚግሬሽን የሚኒስትሮች ምክር ቤት ደንብ ቁጥር ፩፻፲፬ / ፩ሺ፱፻፺፯ን ለማሻሻል የወጣ ደንብ ቁጥር 559/2017"
+  },
+  "document_number": "559/2025 · 559/2017",
+  "date": "2026-01-27",
+  "date_ethiopian": "ጥቅምት 18÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "Ammended",
+  "urls": {
+    "page": "https://justice.gov.et/law/regulation-no-559-2025-council-of-ministers-regulation-to-amendment-for-immigration-regulation-no-114-2005/",
+    "canonical": "https://justice.gov.et/am/law/regulation-no-559-2025-council-of-ministers-regulation-to-amendment-for-immigration-regulation-no-114-2005/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-559-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Constitutional & Administrative"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4768,
+      4439,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-559-2017.pdf",
+    "source": "catalog",
+    "file": "law/2026/40939-regulation-no-559-2025-council-of-ministers-regulation-to-am/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 843650,
+    "sha256": "e09fc4056f8394120bad3339fa6721fb7f2df55ac43c45e496833a64d3df67be"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40939,
+    "path": "/law/regulation-no-559-2025-council-of-ministers-regulation-to-amendment-for-immigration-regulation-no-114-2005/",
+    "featured_media": 40941,
+    "modified": "2026-10-23T19:11:28"
+  },
+  "paths": {
+    "dir": "law/2026/40939-regulation-no-559-2025-council-of-ministers-regulation-to-am",
+    "pdf": "law/2026/40939-regulation-no-559-2025-council-of-ministers-regulation-to-am/source.pdf",
+    "metadata": "law/2026/40939-regulation-no-559-2025-council-of-ministers-regulation-to-am/metadata.json",
+    "text": "law/2026/40939-regulation-no-559-2025-council-of-ministers-regulation-to-am/text.txt",
+    "content": "law/2026/40939-regulation-no-559-2025-council-of-ministers-regulation-to-am/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:38.647Z",
+  "content": {
+    "file": "law/2026/40939-regulation-no-559-2025-council-of-ministers-regulation-to-am/content.txt",
+    "chars": 576
+  }
+}

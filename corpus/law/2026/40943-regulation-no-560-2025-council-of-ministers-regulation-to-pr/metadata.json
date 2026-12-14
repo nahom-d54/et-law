@@ -1,0 +1,63 @@
+{
+  "id": 40943,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Regulation No. 560/2025 Council of Ministers Regulation to Provide for the Immigration and Citizenship Service Employees Administration",
+    "am": "የኢሚግሬሽንና ዜግነት አገልግሎት ሠራተኞች አስተዳደርን ለመደንገግ የወጣ የሚኒስትሮች ምክር ቤት ደንብ ቁጥር 560/2017"
+  },
+  "document_number": "560/2025 · 560/2017",
+  "date": "2026-01-27",
+  "date_ethiopian": "ጥቅምት 29÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/regulation-no-560-2025-council-of-ministers-regulation-to-provide-for-the-immigration-and-citizenship-service-employees/",
+    "canonical": "https://justice.gov.et/am/law/regulation-no-560-2025-council-of-ministers-regulation-to-provide-for-the-immigration-and-citizenship-service-employees/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-560-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Constitutional & Administrative"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4768,
+      4439,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-560-2017.pdf",
+    "source": "catalog",
+    "file": "law/2026/40943-regulation-no-560-2025-council-of-ministers-regulation-to-pr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1219853,
+    "sha256": "4ffd80e8343fbd7f397dba20760a12e77debd90ea376d9893049a64aed3cab17"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40943,
+    "path": "/law/regulation-no-560-2025-council-of-ministers-regulation-to-provide-for-the-immigration-and-citizenship-service-employees/",
+    "featured_media": 40947,
+    "modified": "2026-10-23T19:11:32"
+  },
+  "paths": {
+    "dir": "law/2026/40943-regulation-no-560-2025-council-of-ministers-regulation-to-pr",
+    "pdf": "law/2026/40943-regulation-no-560-2025-council-of-ministers-regulation-to-pr/source.pdf",
+    "metadata": "law/2026/40943-regulation-no-560-2025-council-of-ministers-regulation-to-pr/metadata.json",
+    "text": "law/2026/40943-regulation-no-560-2025-council-of-ministers-regulation-to-pr/text.txt",
+    "content": "law/2026/40943-regulation-no-560-2025-council-of-ministers-regulation-to-pr/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:38.868Z",
+  "content": {
+    "file": "law/2026/40943-regulation-no-560-2025-council-of-ministers-regulation-to-pr/content.txt",
+    "chars": 625
+  }
+}

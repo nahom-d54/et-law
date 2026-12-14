@@ -1,0 +1,69 @@
+{
+  "id": 39870,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Health Service Administration and Regulation Proclamation No. 1362/2024",
+    "am": "የጤና አገልግሎት አስተዳደር እና ቁጥጥር አዋጅ ቁጥር 1362/2017"
+  },
+  "document_number": "1362/2024 · 1362/2017",
+  "date": "2025-12-26",
+  "date_ethiopian": "ግንቦት 12÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/health-service-administration-and-regulation-proclamation-no-1362-2024-2/",
+    "canonical": "https://justice.gov.et/am/law/health-service-administration-and-regulation-proclamation-no-1362-2024-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/12/አዋጅ-ቁጥር-1362-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations",
+      "Regulations"
+    ],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Health & Safety",
+      "Healthcare Services",
+      "Public Health & Crisis Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4470,
+      4572,
+      36327,
+      4512,
+      17,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/12/አዋጅ-ቁጥር-1362-2017.pdf",
+    "source": "featured_media",
+    "file": "law/2025/39870-health-service-administration-and-regulation-proclamation-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 503403,
+    "sha256": "6f8fb1dd3f7dc04a33ba5b8e3e930a97ffa13041545206da33a281cb60db5a06"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 39870,
+    "path": "/law/health-service-administration-and-regulation-proclamation-no-1362-2024-2/",
+    "featured_media": 39871,
+    "modified": "2026-10-23T19:07:53"
+  },
+  "paths": {
+    "dir": "law/2025/39870-health-service-administration-and-regulation-proclamation-no",
+    "pdf": "law/2025/39870-health-service-administration-and-regulation-proclamation-no/source.pdf",
+    "metadata": "law/2025/39870-health-service-administration-and-regulation-proclamation-no/metadata.json",
+    "text": "law/2025/39870-health-service-administration-and-regulation-proclamation-no/text.txt",
+    "content": "law/2025/39870-health-service-administration-and-regulation-proclamation-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:06.720Z",
+  "content": {
+    "file": "law/2025/39870-health-service-administration-and-regulation-proclamation-no/content.txt",
+    "chars": 1141
+  }
+}

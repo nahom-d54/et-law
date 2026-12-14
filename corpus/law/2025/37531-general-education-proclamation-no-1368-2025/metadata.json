@@ -1,0 +1,61 @@
+{
+  "id": 37531,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "የአጠቃላይ ትምህርት አዋጅ ቁጥር 1368/2017 • General Education Proclamation No. 1368/2025",
+    "am": "የአጠቃላይ ትምህርት አዋጅ ቁጥር 1368/2017"
+  },
+  "document_number": "Proclamation No 1368/2025 · አዋጅ ቁጥር 1368/2017",
+  "date": "2025-04-10",
+  "date_ethiopian": "ሚያዚያ 2፥ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/general-education-proclamation-no-1368-2025/",
+    "canonical": "https://justice.gov.et/am/law/general-education-proclamation-no-1368-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/1368.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Education"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4205,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/1368.pdf",
+    "source": "catalog",
+    "file": "law/2025/37531-general-education-proclamation-no-1368-2025/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1319161,
+    "sha256": "3688f1fff3ffbda686f1b204758aee2f62b4465783f7a05803887e89e8047eff"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 37531,
+    "path": "/law/general-education-proclamation-no-1368-2025/",
+    "featured_media": 38055,
+    "modified": "2025-08-28T22:33:20"
+  },
+  "paths": {
+    "dir": "law/2025/37531-general-education-proclamation-no-1368-2025",
+    "pdf": "law/2025/37531-general-education-proclamation-no-1368-2025/source.pdf",
+    "metadata": "law/2025/37531-general-education-proclamation-no-1368-2025/metadata.json",
+    "text": "law/2025/37531-general-education-proclamation-no-1368-2025/text.txt",
+    "content": "law/2025/37531-general-education-proclamation-no-1368-2025/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:58:45.330Z",
+  "content": {
+    "file": "law/2025/37531-general-education-proclamation-no-1368-2025/content.txt",
+    "chars": 1202
+  }
+}

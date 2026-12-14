@@ -1,0 +1,61 @@
+{
+  "id": 39896,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Air Transport Agreement Signed Between the Government of the Federal Democratic Republic of Ethiopia and the Austrian Federal Government Proclamation No. 1380/2024",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በኦስትሪያ ፌዴራል መንግስት መካከል የተፈረመውን የአየር ትራንስፖርት ስምምነት ለማጸደቅ የወጣ አዋጅ ቁጥር 1380/2017"
+  },
+  "document_number": "1380/2024 · 1380/2017",
+  "date": "2025-12-26",
+  "date_ethiopian": "ግንቦት 14÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-air-transport-agreement-signed-between-the-government-of-the-federal-democratic-republic/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-air-transport-agreement-signed-between-the-government-of-the-federal-democratic-republic/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1380-2017-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Transport & Aviation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4472,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/12/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1380-2017-1.pdf",
+    "source": "catalog",
+    "file": "law/2025/39896-a-proclamation-to-ratify-the-air-transport-agreement-signed/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 444538,
+    "sha256": "520045e30c8090886c68c1af33a2646935ad826d353d9308882fb02717768aa7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 39896,
+    "path": "/law/a-proclamation-to-ratify-the-air-transport-agreement-signed-between-the-government-of-the-federal-democratic-republic/",
+    "featured_media": 39897,
+    "modified": "2026-11-17T14:02:16"
+  },
+  "paths": {
+    "dir": "law/2025/39896-a-proclamation-to-ratify-the-air-transport-agreement-signed",
+    "pdf": "law/2025/39896-a-proclamation-to-ratify-the-air-transport-agreement-signed/source.pdf",
+    "metadata": "law/2025/39896-a-proclamation-to-ratify-the-air-transport-agreement-signed/metadata.json",
+    "text": "law/2025/39896-a-proclamation-to-ratify-the-air-transport-agreement-signed/text.txt",
+    "content": "law/2025/39896-a-proclamation-to-ratify-the-air-transport-agreement-signed/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:16.786Z",
+  "content": {
+    "file": "law/2025/39896-a-proclamation-to-ratify-the-air-transport-agreement-signed/content.txt",
+    "chars": 760
+  }
+}

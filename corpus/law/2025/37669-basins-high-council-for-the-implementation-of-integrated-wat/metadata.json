@@ -1,0 +1,63 @@
+{
+  "id": 37669,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Basins’ High Council for the Implementation of Integrated Water Resource Management Establishment Proclamation",
+    "am": "የተቀናጀ ውሃ ሀብት አስተዳደር ማስፈጸሚያ የተፋሰሶች ከፍተኛ ምክር ቤት ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamtion no. 1375 · አዋጅ ቁጥር 1375/2017",
+  "date": "2025-05-13",
+  "date_ethiopian": "ግንቦት 5፥2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/basins-high-council-for-the-implementation-of-integrated-water-resource-management-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/basins-high-council-for-the-implementation-of-integrated-water-resource-management-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/08/1375.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy & Renewable Resources",
+      "Environment & Natural Resources"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4502,
+      4500,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/08/1375.pdf",
+    "source": "catalog",
+    "file": "law/2025/37669-basins-high-council-for-the-implementation-of-integrated-wat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1219528,
+    "sha256": "94a101a7b2f3f55a221e09f7efbad897731de2ae9cf0282b8ec7ea7034c6bf4d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 37669,
+    "path": "/law/basins-high-council-for-the-implementation-of-integrated-water-resource-management-establishment-proclamation/",
+    "featured_media": 37670,
+    "modified": "2026-11-17T14:04:28"
+  },
+  "paths": {
+    "dir": "law/2025/37669-basins-high-council-for-the-implementation-of-integrated-wat",
+    "pdf": "law/2025/37669-basins-high-council-for-the-implementation-of-integrated-wat/source.pdf",
+    "metadata": "law/2025/37669-basins-high-council-for-the-implementation-of-integrated-wat/metadata.json",
+    "text": "law/2025/37669-basins-high-council-for-the-implementation-of-integrated-wat/text.txt",
+    "content": "law/2025/37669-basins-high-council-for-the-implementation-of-integrated-wat/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:58:50.022Z",
+  "content": {
+    "file": "law/2025/37669-basins-high-council-for-the-implementation-of-integrated-wat/content.txt",
+    "chars": 1385
+  }
+}
