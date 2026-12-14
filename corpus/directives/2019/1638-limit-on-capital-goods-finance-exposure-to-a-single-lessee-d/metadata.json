@@ -1,0 +1,64 @@
+{
+  "id": 1638,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Limit on Capital Goods Finance Exposure to a Single Lessee (Directive No. 285/2020)",
+    "am": "የካፒታል እቃዎች ፋይናንስ አገልግሎት ለአንድ ተከራይ የሚሰጠው የፋይናንስ ገደብ መመሪያ ቁጥር 285/2020"
+  },
+  "document_number": "285/2020",
+  "date": "2019-02-06",
+  "date_ethiopian": "ጥር 29፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/limit-on-capital-goods-finance-exposure-to-a-single-lessee-directive-no-285-2020/",
+    "canonical": "https://justice.gov.et/am/directives/limit-on-capital-goods-finance-exposure-to-a-single-lessee-directive-no-285-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/02/Limit-on-Capital-Goods-Finance-Exposure-to-a-Single-Lessee-Directive-No.-285-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/02/Limit-on-Capital-Goods-Finance-Exposure-to-a-Single-Lessee-Directive-No.-285-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1638-limit-on-capital-goods-finance-exposure-to-a-single-lessee-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2572757,
+    "sha256": "5b6fc31c7734e548a50899f3991fd25115872c78de5ea80c488692b1c4460ea6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1638,
+    "path": "/directives/limit-on-capital-goods-finance-exposure-to-a-single-lessee-directive-no-285-2020/",
+    "featured_media": 25044,
+    "modified": "2025-04-12T01:16:48"
+  },
+  "paths": {
+    "dir": "directives/2019/1638-limit-on-capital-goods-finance-exposure-to-a-single-lessee-d",
+    "pdf": "directives/2019/1638-limit-on-capital-goods-finance-exposure-to-a-single-lessee-d/source.pdf",
+    "metadata": "directives/2019/1638-limit-on-capital-goods-finance-exposure-to-a-single-lessee-d/metadata.json",
+    "text": "directives/2019/1638-limit-on-capital-goods-finance-exposure-to-a-single-lessee-d/text.txt",
+    "content": "directives/2019/1638-limit-on-capital-goods-finance-exposure-to-a-single-lessee-d/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:24.360Z",
+  "content": {
+    "file": "directives/2019/1638-limit-on-capital-goods-finance-exposure-to-a-single-lessee-d/content.txt",
+    "chars": 1100
+  }
+}

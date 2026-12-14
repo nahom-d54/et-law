@@ -1,0 +1,64 @@
+{
+  "id": 1637,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Requirements for Licensing of Capital Goods Finance Business (Directive No. 284/2020)",
+    "am": "የካፒታል እቃዎች ፋይናንስ ንግድ ፈቃድ ለማግኘት የሚያስፈልጉት መስፈርቶች መመሪያ ቁጥር 284/2020"
+  },
+  "document_number": "284/2020",
+  "date": "2019-02-15",
+  "date_ethiopian": "የካቲት 18፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/requirements-for-licensing-of-capital-goods-finance-business-directive-no-284-2020/",
+    "canonical": "https://justice.gov.et/am/directives/requirements-for-licensing-of-capital-goods-finance-business-directive-no-284-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/02/Requirements-for-Licensing-of-Capital-Goods-Finance-Business-Directive-No.-284-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4493,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/02/Requirements-for-Licensing-of-Capital-Goods-Finance-Business-Directive-No.-284-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1637-requirements-for-licensing-of-capital-goods-finance-business/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 252670,
+    "sha256": "735ff884cc89b524ba639dbdd845ff015de75d93b8001d2abd73bc776cb34667"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1637,
+    "path": "/directives/requirements-for-licensing-of-capital-goods-finance-business-directive-no-284-2020/",
+    "featured_media": 25041,
+    "modified": "2025-04-12T01:09:23"
+  },
+  "paths": {
+    "dir": "directives/2019/1637-requirements-for-licensing-of-capital-goods-finance-business",
+    "pdf": "directives/2019/1637-requirements-for-licensing-of-capital-goods-finance-business/source.pdf",
+    "metadata": "directives/2019/1637-requirements-for-licensing-of-capital-goods-finance-business/metadata.json",
+    "text": "directives/2019/1637-requirements-for-licensing-of-capital-goods-finance-business/text.txt",
+    "content": "directives/2019/1637-requirements-for-licensing-of-capital-goods-finance-business/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:27.084Z",
+  "content": {
+    "file": "directives/2019/1637-requirements-for-licensing-of-capital-goods-finance-business/content.txt",
+    "chars": 701
+  }
+}

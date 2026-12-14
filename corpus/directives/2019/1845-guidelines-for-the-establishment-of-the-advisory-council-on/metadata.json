@@ -1,0 +1,64 @@
+{
+  "id": 1845,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Establishment of the Advisory Council on Culture, Tourism and Sports Affairs (Directive No. 487/2013)",
+    "am": "የባህል፣ ቱሪዝምና ስፖርት ጉዳዮች አማካሪ ጉባኤ ማቋቋሚያ መመሪያ ቁጥር 487/2013"
+  },
+  "document_number": "487/2013",
+  "date": "2019-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-establishment-of-the-advisory-council-on-culture-tourism-and-sports-affairs-directive-no-487-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-establishment-of-the-advisory-council-on-culture-tourism-and-sports-affairs-directive-no-487-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/05/Guidelines-for-the-Establishment-of-the-Advisory-Council-on-Culture-Tourism-and-Sports-Affairs-Directive-No.-487-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/05/Guidelines-for-the-Establishment-of-the-Advisory-Council-on-Culture-Tourism-and-Sports-Affairs-Directive-No.-487-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1845-guidelines-for-the-establishment-of-the-advisory-council-on/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7894221,
+    "sha256": "e3f6fac566a92bbf800a3778cba1290cdfaa2e766bdd2aa6fd7dd5fde9f6fa8d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1845,
+    "path": "/directives/guidelines-for-the-establishment-of-the-advisory-council-on-culture-tourism-and-sports-affairs-directive-no-487-2013/",
+    "featured_media": 31703,
+    "modified": "2025-05-04T17:45:47"
+  },
+  "paths": {
+    "dir": "directives/2019/1845-guidelines-for-the-establishment-of-the-advisory-council-on",
+    "pdf": "directives/2019/1845-guidelines-for-the-establishment-of-the-advisory-council-on/source.pdf",
+    "metadata": "directives/2019/1845-guidelines-for-the-establishment-of-the-advisory-council-on/metadata.json",
+    "text": "directives/2019/1845-guidelines-for-the-establishment-of-the-advisory-council-on/text.txt",
+    "content": "directives/2019/1845-guidelines-for-the-establishment-of-the-advisory-council-on/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:53.224Z",
+  "content": {
+    "file": "directives/2019/1845-guidelines-for-the-establishment-of-the-advisory-council-on/content.txt",
+    "chars": 655
+  }
+}

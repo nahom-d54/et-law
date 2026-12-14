@@ -1,0 +1,60 @@
+{
+  "id": 1773,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Energy Efficiency Labeling For House Hold Single Plate Resistor Based Electric Enjera Stove (Directive No. 415/2013)",
+    "am": "ለቤት ነጠላ ፕሌት ሪዚስተር የኤሌክትሪክ እንጀራ ምጣድ የሃይል ውጤታማነት መለያ (መመሪያ ቁጥር 415/2013)"
+  },
+  "document_number": "415/2013",
+  "date": "2019-12-01",
+  "date_ethiopian": "ኅዳር 21፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/energy-efficiency-labeling-for-house-hold-single-plate-resistor-based-electric-enjera-stove-directive-no-415-2013/",
+    "canonical": "https://justice.gov.et/am/directives/energy-efficiency-labeling-for-house-hold-single-plate-resistor-based-electric-enjera-stove-directive-no-415-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/12/Energy-Efficiency-Labeling-For-House-Hold-Single-Plate-Resistor-Based-Electric-Enjera-Stove-Directive-No.-415-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4517,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/12/Energy-Efficiency-Labeling-For-House-Hold-Single-Plate-Resistor-Based-Electric-Enjera-Stove-Directive-No.-415-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1773-energy-efficiency-labeling-for-house-hold-single-plate-resis/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6359787,
+    "sha256": "94f0b4593c8a9de10908e0b0c0c14106fd3d5d61888486bb9092d36b4e09ac54"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1773,
+    "path": "/directives/energy-efficiency-labeling-for-house-hold-single-plate-resistor-based-electric-enjera-stove-directive-no-415-2013/",
+    "featured_media": 30657,
+    "modified": "2025-04-30T11:40:04"
+  },
+  "paths": {
+    "dir": "directives/2019/1773-energy-efficiency-labeling-for-house-hold-single-plate-resis",
+    "pdf": "directives/2019/1773-energy-efficiency-labeling-for-house-hold-single-plate-resis/source.pdf",
+    "metadata": "directives/2019/1773-energy-efficiency-labeling-for-house-hold-single-plate-resis/metadata.json",
+    "text": "directives/2019/1773-energy-efficiency-labeling-for-house-hold-single-plate-resis/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:27:52.937Z"
+}

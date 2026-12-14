@@ -1,0 +1,64 @@
+{
+  "id": 1779,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Quality of Service Standards for Grid Supply (Directive No. 421/2020)",
+    "am": "ለግሪድ አቅርቦት የአገልግሎት ደረጃዎች ጥራት መመሪያ ቁጥር 421/2020"
+  },
+  "document_number": "421/2020",
+  "date": "2019-09-01",
+  "date_ethiopian": "ነሐሴ 26፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/quality-of-service-standards-for-grid-supply-directive-no-421-2020/",
+    "canonical": "https://justice.gov.et/am/directives/quality-of-service-standards-for-grid-supply-directive-no-421-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/09/Quality-of-Service-Standards-for-Grid-Supply-Directive-No.-421-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4517,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/09/Quality-of-Service-Standards-for-Grid-Supply-Directive-No.-421-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1779-quality-of-service-standards-for-grid-supply-directive-no-42/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 15622210,
+    "sha256": "dd1c7b057f68927ff4f7a460db3f3a089844984163e132c1dfcb39ecdc1be6ad"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1779,
+    "path": "/directives/quality-of-service-standards-for-grid-supply-directive-no-421-2020/",
+    "featured_media": 13742,
+    "modified": "2025-04-03T05:46:01"
+  },
+  "paths": {
+    "dir": "directives/2019/1779-quality-of-service-standards-for-grid-supply-directive-no-42",
+    "pdf": "directives/2019/1779-quality-of-service-standards-for-grid-supply-directive-no-42/source.pdf",
+    "metadata": "directives/2019/1779-quality-of-service-standards-for-grid-supply-directive-no-42/metadata.json",
+    "text": "directives/2019/1779-quality-of-service-standards-for-grid-supply-directive-no-42/text.txt",
+    "content": "directives/2019/1779-quality-of-service-standards-for-grid-supply-directive-no-42/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:36.525Z",
+  "content": {
+    "file": "directives/2019/1779-quality-of-service-standards-for-grid-supply-directive-no-42/content.txt",
+    "chars": 4101
+  }
+}

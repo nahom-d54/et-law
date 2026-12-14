@@ -1,0 +1,60 @@
+{
+  "id": 1775,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Energy Efficiency Service Providers and Energy Auditors Licensing Directive No. 417/2013",
+    "am": "የኢነርጂ ውጤታማነት አገልግሎት አቅራቢዎች እና የኢነርጂ ኦዲተሮች ፈቃድ አሰጣጥ መመሪያ ቁጥር 417/2013"
+  },
+  "document_number": "417/2013",
+  "date": "2019-11-01",
+  "date_ethiopian": "ጥቅምት 21፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/energy-efficiency-service-providers-and-energy-auditors-licensing-directive-no-417-2013/",
+    "canonical": "https://justice.gov.et/am/directives/energy-efficiency-service-providers-and-energy-auditors-licensing-directive-no-417-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/11/Energy-Efficiency-Service-Providers-and-Energy-Auditors-Licensing-Directive-No.-417-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4517,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/11/Energy-Efficiency-Service-Providers-and-Energy-Auditors-Licensing-Directive-No.-417-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1775-energy-efficiency-service-providers-and-energy-auditors-lice/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6802608,
+    "sha256": "bcba5569da09785eed8fcfe1c719a9f17ed34b149a3fc26ac22cf9b264e57637"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1775,
+    "path": "/directives/energy-efficiency-service-providers-and-energy-auditors-licensing-directive-no-417-2013/",
+    "featured_media": 30661,
+    "modified": "2025-04-30T12:44:06"
+  },
+  "paths": {
+    "dir": "directives/2019/1775-energy-efficiency-service-providers-and-energy-auditors-lice",
+    "pdf": "directives/2019/1775-energy-efficiency-service-providers-and-energy-auditors-lice/source.pdf",
+    "metadata": "directives/2019/1775-energy-efficiency-service-providers-and-energy-auditors-lice/metadata.json",
+    "text": "directives/2019/1775-energy-efficiency-service-providers-and-energy-auditors-lice/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:27:45.610Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1880,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Performance of On-the-Job Training for Leaders, Instructors, and Trainers of Technical and Vocational Education and Training Institutions (Directive No 522/2013)",
+    "am": "የቴክኒክና ሙያ ትምህርትና ስልጠና ተቋማት አመራሮች፣ ኢንስትራክተሮች እና አሰልጣኞች የሥራ ላይ ሥልጠና አፈፃፀም መመሪያ ቁጥር 522/2013"
+  },
+  "document_number": "522/2013",
+  "date": "2019-05-17",
+  "date_ethiopian": "ግንቦት 9፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/performance-of-on-the-job-training-for-leaders-instructors-and-trainers-of-technical-and-vocational-education-and-training-institutions-directive-no-522-2013/",
+    "canonical": "https://justice.gov.et/am/directives/performance-of-on-the-job-training-for-leaders-instructors-and-trainers-of-technical-and-vocational-education-and-training-institutions-directive-no-522-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/05/522-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/05/522-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1880-performance-of-on-the-job-training-for-leaders-instructors-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 49608652,
+    "sha256": "82c9a03da17b1bafcc610820adcd1e75d7ce383711d85bbb6c683eb5a2c95857"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1880,
+    "path": "/directives/performance-of-on-the-job-training-for-leaders-instructors-and-trainers-of-technical-and-vocational-education-and-training-institutions-directive-no-522-2013/",
+    "featured_media": 33381,
+    "modified": "2025-05-08T09:34:40"
+  },
+  "paths": {
+    "dir": "directives/2019/1880-performance-of-on-the-job-training-for-leaders-instructors-a",
+    "pdf": "directives/2019/1880-performance-of-on-the-job-training-for-leaders-instructors-a/source.pdf",
+    "metadata": "directives/2019/1880-performance-of-on-the-job-training-for-leaders-instructors-a/metadata.json",
+    "text": "directives/2019/1880-performance-of-on-the-job-training-for-leaders-instructors-a/text.txt",
+    "content": "directives/2019/1880-performance-of-on-the-job-training-for-leaders-instructors-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:55.721Z",
+  "content": {
+    "file": "directives/2019/1880-performance-of-on-the-job-training-for-leaders-instructors-a/content.txt",
+    "chars": 623
+  }
+}

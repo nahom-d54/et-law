@@ -1,0 +1,66 @@
+{
+  "id": 1815,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Requirements and Implementation of the Right to Use Tax-Free Agricultural Mechanization Machinery, Technologies and Equipment for Agricultural Use Exempt From Any Taxes and Duties (Directive No. 457/2013)",
+    "am": "ከማናቸውም ቀረጥ እና ታክስ ነጻ የተደረጉ ለግብርና አገልግሎት የሚውሉ የግብርና ሜካናይዜሽን ማሽነሪዎች ቴክኖሎጂዎች እና እቃዎች ከታክስና ቀረጥ ነፃ መብትን ለመጠቀም የሚየበቁ መስፈርቶችና የአፈፃጸም መመሪያ ቁጥር 457/2013"
+  },
+  "document_number": "457/2013",
+  "date": "2019-11-11",
+  "date_ethiopian": "ህዳር 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/requirements-and-implementation-of-the-right-to-use-tax-free-agricultural-mechanization-machinery-technologies-and-equipment-for-agricultural-use-exempt-from-any-taxes-and-duties-directive-no-457-2013/",
+    "canonical": "https://justice.gov.et/am/directives/requirements-and-implementation-of-the-right-to-use-tax-free-agricultural-mechanization-machinery-technologies-and-equipment-for-agricultural-use-exempt-from-any-taxes-and-duties-directive-no-457-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Requirements-and-implementation-of-the-right-to-use-tax-free-agricultural-mechanization-machinery-technologies-and-equipment-for-agricultural-use-exempt-from-any-taxes-and-duties-Directive-No.-4572013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Customs & Tariffs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      4605,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Requirements-and-implementation-of-the-right-to-use-tax-free-agricultural-mechanization-machinery-technologies-and-equipment-for-agricultural-use-exempt-from-any-taxes-and-duties-Directive-No.-4572013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1815-requirements-and-implementation-of-the-right-to-use-tax-free/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 31002557,
+    "sha256": "6bce804a0cf650bd2d32b3626b61780552d291f23fa7a09d0d455c8d953f2624"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1815,
+    "path": "/directives/requirements-and-implementation-of-the-right-to-use-tax-free-agricultural-mechanization-machinery-technologies-and-equipment-for-agricultural-use-exempt-from-any-taxes-and-duties-directive-no-457-2013/",
+    "featured_media": 6893,
+    "modified": "2025-04-16T17:00:54"
+  },
+  "paths": {
+    "dir": "directives/2019/1815-requirements-and-implementation-of-the-right-to-use-tax-free",
+    "pdf": "directives/2019/1815-requirements-and-implementation-of-the-right-to-use-tax-free/source.pdf",
+    "metadata": "directives/2019/1815-requirements-and-implementation-of-the-right-to-use-tax-free/metadata.json",
+    "text": "directives/2019/1815-requirements-and-implementation-of-the-right-to-use-tax-free/text.txt",
+    "content": "directives/2019/1815-requirements-and-implementation-of-the-right-to-use-tax-free/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:47.835Z",
+  "content": {
+    "file": "directives/2019/1815-requirements-and-implementation-of-the-right-to-use-tax-free/content.txt",
+    "chars": 2051
+  }
+}

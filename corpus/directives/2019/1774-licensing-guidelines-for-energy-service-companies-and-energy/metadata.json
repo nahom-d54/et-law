@@ -1,0 +1,62 @@
+{
+  "id": 1774,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing Guidelines for Energy Service Companies and Energy Auditors (Directive No. 416/2013)",
+    "am": "የኢነርጂ አገልግሎት ሰጪ ኩባንያዎች እና ኢነርጂ ኦዲተሮች የፈቃድ አሰጣጥ መመሪያ ቁጥር 416/2013"
+  },
+  "document_number": "416/2013",
+  "date": "2019-11-11",
+  "date_ethiopian": "ኅዳር 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-guidelines-for-energy-service-companies-and-energy-auditors-directive-no-416-2013/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-guidelines-for-energy-service-companies-and-energy-auditors-directive-no-416-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/11/Licensing-Guidelines-for-Energy-Service-Companies-and-Energy-Auditors-Directive-No.-416-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy",
+      "Mining & Natural Resources"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4218,
+      4507,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/11/Licensing-Guidelines-for-Energy-Service-Companies-and-Energy-Auditors-Directive-No.-416-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1774-licensing-guidelines-for-energy-service-companies-and-energy/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7016230,
+    "sha256": "121453dc18144eba07de11184c3c47af5bfb29730dffdd5dc66d7c00b25f2827"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1774,
+    "path": "/directives/licensing-guidelines-for-energy-service-companies-and-energy-auditors-directive-no-416-2013/",
+    "featured_media": 30658,
+    "modified": "2025-04-30T12:32:01"
+  },
+  "paths": {
+    "dir": "directives/2019/1774-licensing-guidelines-for-energy-service-companies-and-energy",
+    "pdf": "directives/2019/1774-licensing-guidelines-for-energy-service-companies-and-energy/source.pdf",
+    "metadata": "directives/2019/1774-licensing-guidelines-for-energy-service-companies-and-energy/metadata.json",
+    "text": "directives/2019/1774-licensing-guidelines-for-energy-service-companies-and-energy/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:27:46.177Z"
+}

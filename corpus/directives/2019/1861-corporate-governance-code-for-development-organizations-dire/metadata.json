@@ -1,0 +1,64 @@
+{
+  "id": 1861,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Corporate Governance Code for Development Organizations (Directive No. 503/2013)",
+    "am": "የልማት ድርጅቶች የኮርፖሬት ገቨርናንስ ኮድ (መመሪያ ቁጥር 503/2013)"
+  },
+  "document_number": "503/2013",
+  "date": "2019-10-15",
+  "date_ethiopian": "ጥቅምት 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/corporate-governance-code-for-development-organizations-directive-no-503-2013/",
+    "canonical": "https://justice.gov.et/am/directives/corporate-governance-code-for-development-organizations-directive-no-503-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Corporate-Governance-Code-for-Development-Organizations-Directive-No.-503-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Corporate-Governance-Code-for-Development-Organizations-Directive-No.-503-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1861-corporate-governance-code-for-development-organizations-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 9129910,
+    "sha256": "58e77e20dd4fb0b089cb149ab7cb0a766034d132f98e3a44b4e268b364261895"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1861,
+    "path": "/directives/corporate-governance-code-for-development-organizations-directive-no-503-2013/",
+    "featured_media": 8532,
+    "modified": "2026-10-22T17:42:42"
+  },
+  "paths": {
+    "dir": "directives/2019/1861-corporate-governance-code-for-development-organizations-dire",
+    "pdf": "directives/2019/1861-corporate-governance-code-for-development-organizations-dire/source.pdf",
+    "metadata": "directives/2019/1861-corporate-governance-code-for-development-organizations-dire/metadata.json",
+    "text": "directives/2019/1861-corporate-governance-code-for-development-organizations-dire/text.txt",
+    "content": "directives/2019/1861-corporate-governance-code-for-development-organizations-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:43.583Z",
+  "content": {
+    "file": "directives/2019/1861-corporate-governance-code-for-development-organizations-dire/content.txt",
+    "chars": 741
+  }
+}

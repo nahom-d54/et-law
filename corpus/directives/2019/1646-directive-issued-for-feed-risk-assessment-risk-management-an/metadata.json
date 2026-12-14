@@ -1,0 +1,66 @@
+{
+  "id": 1646,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued for Feed Risk Assessment, Risk Management and Risk Communication (Directive No. 291/2021)",
+    "am": "ለምግብ ስጋት ግምገማ፣ ለአደጋ አስተዳደር እና ለአደጋ ግንኙነት የወጣ መመሪያ ቁጥር 291/2021"
+  },
+  "document_number": "291/2021",
+  "date": "2019-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-for-feed-risk-assessment-risk-management-and-risk-communication-directive-no-291-2021/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-for-feed-risk-assessment-risk-management-and-risk-communication-directive-no-291-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/06/Directive-Issued-for-Feed-Risk-Assessment-Risk-Management-and-Risk-Communication-Directive-No.-291-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Animal Welfare",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4573,
+      4470,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/06/Directive-Issued-for-Feed-Risk-Assessment-Risk-Management-and-Risk-Communication-Directive-No.-291-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1646-directive-issued-for-feed-risk-assessment-risk-management-an/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 287114,
+    "sha256": "62a08f5acb4ce99ae1cb712b4e24637b1f23a026b7588301f50501664bebb8e7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1646,
+    "path": "/directives/directive-issued-for-feed-risk-assessment-risk-management-and-risk-communication-directive-no-291-2021/",
+    "featured_media": 25070,
+    "modified": "2025-04-12T09:00:56"
+  },
+  "paths": {
+    "dir": "directives/2019/1646-directive-issued-for-feed-risk-assessment-risk-management-an",
+    "pdf": "directives/2019/1646-directive-issued-for-feed-risk-assessment-risk-management-an/source.pdf",
+    "metadata": "directives/2019/1646-directive-issued-for-feed-risk-assessment-risk-management-an/metadata.json",
+    "text": "directives/2019/1646-directive-issued-for-feed-risk-assessment-risk-management-an/text.txt",
+    "content": "directives/2019/1646-directive-issued-for-feed-risk-assessment-risk-management-an/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:07.610Z",
+  "content": {
+    "file": "directives/2019/1646-directive-issued-for-feed-risk-assessment-risk-management-an/content.txt",
+    "chars": 2414
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1636,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Capital Goods Finance Operational Modality (Directive No. 283/2020)",
+    "am": "የካፒታል እቃዎች ፋይናንስ አሠራር ሁኔታ (መመሪያ ቁጥር 283/2020)"
+  },
+  "document_number": "283/2020",
+  "date": "2019-02-25",
+  "date_ethiopian": "የካቲት 18፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/capital-goods-finance-operational-modality-directive-no-283-2020/",
+    "canonical": "https://justice.gov.et/am/directives/capital-goods-finance-operational-modality-directive-no-283-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/02/Capital-Goods-Finance-Operational-Modality-Directive-No.-283-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4491,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/02/Capital-Goods-Finance-Operational-Modality-Directive-No.-283-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1636-capital-goods-finance-operational-modality-directive-no-283/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2545347,
+    "sha256": "baab1a72cbf729aa5fabdb27f16c589393f570ac549b4e5558ed01b3426c61b4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1636,
+    "path": "/directives/capital-goods-finance-operational-modality-directive-no-283-2020/",
+    "featured_media": 24990,
+    "modified": "2025-04-12T00:52:47"
+  },
+  "paths": {
+    "dir": "directives/2019/1636-capital-goods-finance-operational-modality-directive-no-283",
+    "pdf": "directives/2019/1636-capital-goods-finance-operational-modality-directive-no-283/source.pdf",
+    "metadata": "directives/2019/1636-capital-goods-finance-operational-modality-directive-no-283/metadata.json",
+    "text": "directives/2019/1636-capital-goods-finance-operational-modality-directive-no-283/text.txt",
+    "content": "directives/2019/1636-capital-goods-finance-operational-modality-directive-no-283/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:28.609Z",
+  "content": {
+    "file": "directives/2019/1636-capital-goods-finance-operational-modality-directive-no-283/content.txt",
+    "chars": 930
+  }
+}

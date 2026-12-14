@@ -1,0 +1,64 @@
+{
+  "id": 1733,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ministry of Health Guidelines for Health Professionals Dress Code (Directive No. 375/2013)",
+    "am": "የጤና ሚኒስቴር የጤና ባለሞያዎች የስራ ላይ የአለባበስ ስርዓት (መመሪያ ቁጥር 375/2013)"
+  },
+  "document_number": "375/2013",
+  "date": "2019-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ministry-of-health-guidelines-for-health-professionals-dress-code-directive-no-375-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ministry-of-health-guidelines-for-health-professionals-dress-code-directive-no-375-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/08/Ministry-of-Health-Guidelines-for-Health-Professionals-Dress-Code-Directive-No.-375-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/08/Ministry-of-Health-Guidelines-for-Health-Professionals-Dress-Code-Directive-No.-375-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1733-ministry-of-health-guidelines-for-health-professionals-dress/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1635231,
+    "sha256": "d1ae4917b93b1f78e7db4655e88961b93df6aee828b2693ca8fb5a28c6d0dbdb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1733,
+    "path": "/directives/ministry-of-health-guidelines-for-health-professionals-dress-code-directive-no-375-2013/",
+    "featured_media": 13723,
+    "modified": "2025-04-03T05:31:18"
+  },
+  "paths": {
+    "dir": "directives/2019/1733-ministry-of-health-guidelines-for-health-professionals-dress",
+    "pdf": "directives/2019/1733-ministry-of-health-guidelines-for-health-professionals-dress/source.pdf",
+    "metadata": "directives/2019/1733-ministry-of-health-guidelines-for-health-professionals-dress/metadata.json",
+    "text": "directives/2019/1733-ministry-of-health-guidelines-for-health-professionals-dress/text.txt",
+    "content": "directives/2019/1733-ministry-of-health-guidelines-for-health-professionals-dress/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:31.990Z",
+  "content": {
+    "file": "directives/2019/1733-ministry-of-health-guidelines-for-health-professionals-dress/content.txt",
+    "chars": 784
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1803,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Management and Staff Guideline for Outpatient Treatment (Directive No. 445/2013)",
+    "am": "አመራሮችና ሰራተኞች የውጪ ህክምና መመሪያ ቁጥር 445/2013"
+  },
+  "document_number": "445/2013",
+  "date": "2019-12-30",
+  "date_ethiopian": "ታህሳስ 20፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/management-and-staff-guideline-for-outpatient-treatment-directive-no-445-2013/",
+    "canonical": "https://justice.gov.et/am/directives/management-and-staff-guideline-for-outpatient-treatment-directive-no-445-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/12/Management-and-Staff-Guideline-for-Outpatient-Treatment-Directive-No.-4452013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Healthcare Services"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      36327,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/12/Management-and-Staff-Guideline-for-Outpatient-Treatment-Directive-No.-4452013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1803-management-and-staff-guideline-for-outpatient-treatment-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 281094,
+    "sha256": "745f7c85a8e1ca6d36250410602be4acc64f405aebcf55825d5fe555fdbf263e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1803,
+    "path": "/directives/management-and-staff-guideline-for-outpatient-treatment-directive-no-445-2013/",
+    "featured_media": 32141,
+    "modified": "2025-05-05T12:44:41"
+  },
+  "paths": {
+    "dir": "directives/2019/1803-management-and-staff-guideline-for-outpatient-treatment-dire",
+    "pdf": "directives/2019/1803-management-and-staff-guideline-for-outpatient-treatment-dire/source.pdf",
+    "metadata": "directives/2019/1803-management-and-staff-guideline-for-outpatient-treatment-dire/metadata.json",
+    "text": "directives/2019/1803-management-and-staff-guideline-for-outpatient-treatment-dire/text.txt",
+    "content": "directives/2019/1803-management-and-staff-guideline-for-outpatient-treatment-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:04.404Z",
+  "content": {
+    "file": "directives/2019/1803-management-and-staff-guideline-for-outpatient-treatment-dire/content.txt",
+    "chars": 506
+  }
+}

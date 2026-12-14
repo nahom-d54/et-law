@@ -1,0 +1,66 @@
+{
+  "id": 1864,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Internal Audit Guidelines for Government Development Organizations (Directive No. 506/2013)",
+    "am": "የመንግስት የልማት ድርጅቶች የውስጥ ኦዲት መመሪያ ቁጥር 506/2013"
+  },
+  "document_number": "506/2013",
+  "date": "2019-01-09",
+  "date_ethiopian": "ጥር 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/internal-audit-guidelines-for-government-development-organizations-directive-no-506-2013/",
+    "canonical": "https://justice.gov.et/am/directives/internal-audit-guidelines-for-government-development-organizations-directive-no-506-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Internal-Audit-Guidelines-for-Government-Development-Organizations-Directive-No.-506-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4883,
+      4443,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Internal-Audit-Guidelines-for-Government-Development-Organizations-Directive-No.-506-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1864-internal-audit-guidelines-for-government-development-organiz/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 10703886,
+    "sha256": "62a98cf8786f35ed5e4bd12c60b42c516a5dda6584a29ce2437d39c56579b5ed"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1864,
+    "path": "/directives/internal-audit-guidelines-for-government-development-organizations-directive-no-506-2013/",
+    "featured_media": 8545,
+    "modified": "2026-10-22T17:29:14"
+  },
+  "paths": {
+    "dir": "directives/2019/1864-internal-audit-guidelines-for-government-development-organiz",
+    "pdf": "directives/2019/1864-internal-audit-guidelines-for-government-development-organiz/source.pdf",
+    "metadata": "directives/2019/1864-internal-audit-guidelines-for-government-development-organiz/metadata.json",
+    "text": "directives/2019/1864-internal-audit-guidelines-for-government-development-organiz/text.txt",
+    "content": "directives/2019/1864-internal-audit-guidelines-for-government-development-organiz/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:20.293Z",
+  "content": {
+    "file": "directives/2019/1864-internal-audit-guidelines-for-government-development-organiz/content.txt",
+    "chars": 717
+  }
+}

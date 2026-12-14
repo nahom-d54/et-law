@@ -1,0 +1,64 @@
+{
+  "id": 1761,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Civil Service Commission Performance Appraisal Guidelines (Directive No. 403/2013)",
+    "am": "የሲቪል ሰርቪስ ኮሚሽን የስራ አፈጻጸም ምዘና መመሪያ ቁጥር 403/2013"
+  },
+  "document_number": "403/2013",
+  "date": "2019-12-11",
+  "date_ethiopian": "ታኅሣሥ 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/civil-service-commission-performance-appraisal-guidelines-directive-no-403-2013/",
+    "canonical": "https://justice.gov.et/am/directives/civil-service-commission-performance-appraisal-guidelines-directive-no-403-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/12/Civil-Service-Commission-Performance-Appraisal-Guidelines-Directive-No.-403-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/12/Civil-Service-Commission-Performance-Appraisal-Guidelines-Directive-No.-403-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1761-civil-service-commission-performance-appraisal-guidelines-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 537862,
+    "sha256": "d2587cc8b11977b2e7ded06d6dc503b4c5e9a5d989fc4bc24b49aa3f4099cf57"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1761,
+    "path": "/directives/civil-service-commission-performance-appraisal-guidelines-directive-no-403-2013/",
+    "featured_media": 25348,
+    "modified": "2025-04-13T10:41:32"
+  },
+  "paths": {
+    "dir": "directives/2019/1761-civil-service-commission-performance-appraisal-guidelines-di",
+    "pdf": "directives/2019/1761-civil-service-commission-performance-appraisal-guidelines-di/source.pdf",
+    "metadata": "directives/2019/1761-civil-service-commission-performance-appraisal-guidelines-di/metadata.json",
+    "text": "directives/2019/1761-civil-service-commission-performance-appraisal-guidelines-di/text.txt",
+    "content": "directives/2019/1761-civil-service-commission-performance-appraisal-guidelines-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:56.847Z",
+  "content": {
+    "file": "directives/2019/1761-civil-service-commission-performance-appraisal-guidelines-di/content.txt",
+    "chars": 1359
+  }
+}

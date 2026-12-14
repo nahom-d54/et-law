@@ -1,0 +1,64 @@
+{
+  "id": 1808,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Procurement Implementation Directive No. 450/2013",
+    "am": "የግዥ አፈጻጸም መመሪያ ቁጥር 450/2013"
+  },
+  "document_number": "450/2013",
+  "date": "2019-12-31",
+  "date_ethiopian": "ታህሳስ 21፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/procurement-implementation-directive-no-450-2013/",
+    "canonical": "https://justice.gov.et/am/directives/procurement-implementation-directive-no-450-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Procurement-Implementation-Directive-No.-4502013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Procurement-Implementation-Directive-No.-4502013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1808-procurement-implementation-directive-no-450-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1544583,
+    "sha256": "6f8c6b8b5b1d8b0f66caf4c87bfcce9c010f7f50cd2925ed2ca575cc5ee12129"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1808,
+    "path": "/directives/procurement-implementation-directive-no-450-2013/",
+    "featured_media": 6683,
+    "modified": "2025-04-16T17:08:00"
+  },
+  "paths": {
+    "dir": "directives/2019/1808-procurement-implementation-directive-no-450-2013",
+    "pdf": "directives/2019/1808-procurement-implementation-directive-no-450-2013/source.pdf",
+    "metadata": "directives/2019/1808-procurement-implementation-directive-no-450-2013/metadata.json",
+    "text": "directives/2019/1808-procurement-implementation-directive-no-450-2013/text.txt",
+    "content": "directives/2019/1808-procurement-implementation-directive-no-450-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:04.661Z",
+  "content": {
+    "file": "directives/2019/1808-procurement-implementation-directive-no-450-2013/content.txt",
+    "chars": 910
+  }
+}

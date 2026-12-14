@@ -1,0 +1,66 @@
+{
+  "id": 1813,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Certificate of Qualification and Management Guide for Agricultural Input Supply and Service Center Directive  No. 455/2013",
+    "am": "ለግብርና ግብአት አቅርቦትና አገልግሎት ማዕከላት የብቃት ማረጋገጫ አሰጣጥና አስተዳደር መመሪያ ቁጥር 455/2013"
+  },
+  "document_number": "455/2013",
+  "date": "2019-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-issuance-and-management-of-certification-for-agricultural-input-supply-and-service-centers-directive-no-455-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-issuance-and-management-of-certification-for-agricultural-input-supply-and-service-centers-directive-no-455-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/02/Guidelines-for-the-Issuance-and-Management-of-Certification-for-Agricultural-Input-Supply-and-Service-Centers-Directive-No.-4552013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/02/Guidelines-for-the-Issuance-and-Management-of-Certification-for-Agricultural-Input-Supply-and-Service-Centers-Directive-No.-4552013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1813-guidelines-for-the-issuance-and-management-of-certification/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6586007,
+    "sha256": "894e9da1d8bfe4f5478f3cc993baf977a413e126c9d649d7448b4566e4cc9935"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1813,
+    "path": "/directives/guidelines-for-the-issuance-and-management-of-certification-for-agricultural-input-supply-and-service-centers-directive-no-455-2013/",
+    "featured_media": 32190,
+    "modified": "2025-05-05T13:48:15"
+  },
+  "paths": {
+    "dir": "directives/2019/1813-guidelines-for-the-issuance-and-management-of-certification",
+    "pdf": "directives/2019/1813-guidelines-for-the-issuance-and-management-of-certification/source.pdf",
+    "metadata": "directives/2019/1813-guidelines-for-the-issuance-and-management-of-certification/metadata.json",
+    "text": "directives/2019/1813-guidelines-for-the-issuance-and-management-of-certification/text.txt",
+    "content": "directives/2019/1813-guidelines-for-the-issuance-and-management-of-certification/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:24.554Z",
+  "content": {
+    "file": "directives/2019/1813-guidelines-for-the-issuance-and-management-of-certification/content.txt",
+    "chars": 1035
+  }
+}

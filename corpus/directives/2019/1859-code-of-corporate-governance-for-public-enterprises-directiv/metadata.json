@@ -1,0 +1,64 @@
+{
+  "id": 1859,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Code of Corporate Governance for Public Enterprises Directive No. 501/2020",
+    "am": "የመንግስት የልማት ድርጅቶች የኮርፖሬት አስተዳደር መመሪያ ቁጥር 501/2020"
+  },
+  "document_number": "501/2020",
+  "date": "2019-07-01",
+  "date_ethiopian": "ሰኔ 24፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/code-of-corporate-governance-for-public-enterprises-directive-no-501-2020/",
+    "canonical": "https://justice.gov.et/am/directives/code-of-corporate-governance-for-public-enterprises-directive-no-501-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/07/Code-of-Corporate-Governance-for-Public-Enterprises-Directive-No.-501-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/07/Code-of-Corporate-Governance-for-Public-Enterprises-Directive-No.-501-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1859-code-of-corporate-governance-for-public-enterprises-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 8661131,
+    "sha256": "9acf233c75b658db396cba8d89d75b6cc9a472657725a8583b75fdcf679d03bd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1859,
+    "path": "/directives/code-of-corporate-governance-for-public-enterprises-directive-no-501-2020/",
+    "featured_media": 31762,
+    "modified": "2026-10-22T17:36:15"
+  },
+  "paths": {
+    "dir": "directives/2019/1859-code-of-corporate-governance-for-public-enterprises-directiv",
+    "pdf": "directives/2019/1859-code-of-corporate-governance-for-public-enterprises-directiv/source.pdf",
+    "metadata": "directives/2019/1859-code-of-corporate-governance-for-public-enterprises-directiv/metadata.json",
+    "text": "directives/2019/1859-code-of-corporate-governance-for-public-enterprises-directiv/text.txt",
+    "content": "directives/2019/1859-code-of-corporate-governance-for-public-enterprises-directiv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:23.955Z",
+  "content": {
+    "file": "directives/2019/1859-code-of-corporate-governance-for-public-enterprises-directiv/content.txt",
+    "chars": 1145
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1730,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Alcohol Advertising and Sales Guide (Directive No. 372/2013)",
+    "am": "የአልኮል ማስታወቂያና ሽያጭ መመሪያ ቁጥር 372/2013"
+  },
+  "document_number": "372/2013",
+  "date": "2019-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/alcohol-advertising-and-sales-guide-directive-no-372-2013/",
+    "canonical": "https://justice.gov.et/am/directives/alcohol-advertising-and-sales-guide-directive-no-372-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/06/Alcohol-Advertising-and-Sales-Guide-Directive-No.-372-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Media & Entertainment",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4888,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/06/Alcohol-Advertising-and-Sales-Guide-Directive-No.-372-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1730-alcohol-advertising-and-sales-guide-directive-no-372-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 173851,
+    "sha256": "3619eff90c278a4fd25e4ab01c6a20e613f3a08790f344b9abf9fd0b15d6dced"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1730,
+    "path": "/directives/alcohol-advertising-and-sales-guide-directive-no-372-2013/",
+    "featured_media": 25308,
+    "modified": "2025-04-12T23:26:13"
+  },
+  "paths": {
+    "dir": "directives/2019/1730-alcohol-advertising-and-sales-guide-directive-no-372-2013",
+    "pdf": "directives/2019/1730-alcohol-advertising-and-sales-guide-directive-no-372-2013/source.pdf",
+    "metadata": "directives/2019/1730-alcohol-advertising-and-sales-guide-directive-no-372-2013/metadata.json",
+    "text": "directives/2019/1730-alcohol-advertising-and-sales-guide-directive-no-372-2013/text.txt",
+    "content": "directives/2019/1730-alcohol-advertising-and-sales-guide-directive-no-372-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:12.728Z",
+  "content": {
+    "file": "directives/2019/1730-alcohol-advertising-and-sales-guide-directive-no-372-2013/content.txt",
+    "chars": 696
+  }
+}

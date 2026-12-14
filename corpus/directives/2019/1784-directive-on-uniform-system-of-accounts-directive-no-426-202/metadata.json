@@ -1,0 +1,64 @@
+{
+  "id": 1784,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on Uniform System of Accounts (Directive No. 426/2020)",
+    "am": "አንድ ወጥ የሂሳብ ስርዓት መመሪያ ቁጥር 426/2020"
+  },
+  "document_number": "426/2020",
+  "date": "2019-08-01",
+  "date_ethiopian": "ሐምሌ 25፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-uniform-system-of-accounts-directive-no-426-2020/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-uniform-system-of-accounts-directive-no-426-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/08/Directive-on-Uniform-System-of-Accounts-Directive-No.-426-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4883,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/08/Directive-on-Uniform-System-of-Accounts-Directive-No.-426-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1784-directive-on-uniform-system-of-accounts-directive-no-426-202/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2625947,
+    "sha256": "a5357143a054d69fbfe2ae1685d0375c056df9b2d73d107f8f62e76ee4d6bcba"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1784,
+    "path": "/directives/directive-on-uniform-system-of-accounts-directive-no-426-2020/",
+    "featured_media": 30666,
+    "modified": "2025-04-30T13:00:35"
+  },
+  "paths": {
+    "dir": "directives/2019/1784-directive-on-uniform-system-of-accounts-directive-no-426-202",
+    "pdf": "directives/2019/1784-directive-on-uniform-system-of-accounts-directive-no-426-202/source.pdf",
+    "metadata": "directives/2019/1784-directive-on-uniform-system-of-accounts-directive-no-426-202/metadata.json",
+    "text": "directives/2019/1784-directive-on-uniform-system-of-accounts-directive-no-426-202/text.txt",
+    "content": "directives/2019/1784-directive-on-uniform-system-of-accounts-directive-no-426-202/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:29.384Z",
+  "content": {
+    "file": "directives/2019/1784-directive-on-uniform-system-of-accounts-directive-no-426-202/content.txt",
+    "chars": 2695
+  }
+}

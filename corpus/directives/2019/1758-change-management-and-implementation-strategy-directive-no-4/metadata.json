@@ -1,0 +1,64 @@
+{
+  "id": 1758,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Change Management and Implementation Strategy (Directive No. 400/2013)",
+    "am": "የለውጥ አመራርና ትግበራ ማሳለጫ ቢጋር (መመሪያ ቁጥር 400/2013)"
+  },
+  "document_number": "400/2013",
+  "date": "2019-04-09",
+  "date_ethiopian": "ሚያዝያ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/change-management-and-implementation-strategy-directive-no-400-2013/",
+    "canonical": "https://justice.gov.et/am/directives/change-management-and-implementation-strategy-directive-no-400-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/04/Change-Management-and-Implementation-Strategy-Directive-No.-400-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/04/Change-Management-and-Implementation-Strategy-Directive-No.-400-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1758-change-management-and-implementation-strategy-directive-no-4/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1329444,
+    "sha256": "661b7015a2da0caf079323eda7a3b842832a27933db2f2ab5ec7074fa6c1497c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1758,
+    "path": "/directives/change-management-and-implementation-strategy-directive-no-400-2013/",
+    "featured_media": 25344,
+    "modified": "2025-04-13T10:22:37"
+  },
+  "paths": {
+    "dir": "directives/2019/1758-change-management-and-implementation-strategy-directive-no-4",
+    "pdf": "directives/2019/1758-change-management-and-implementation-strategy-directive-no-4/source.pdf",
+    "metadata": "directives/2019/1758-change-management-and-implementation-strategy-directive-no-4/metadata.json",
+    "text": "directives/2019/1758-change-management-and-implementation-strategy-directive-no-4/text.txt",
+    "content": "directives/2019/1758-change-management-and-implementation-strategy-directive-no-4/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:48.275Z",
+  "content": {
+    "file": "directives/2019/1758-change-management-and-implementation-strategy-directive-no-4/content.txt",
+    "chars": 1333
+  }
+}

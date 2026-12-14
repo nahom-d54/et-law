@@ -1,0 +1,66 @@
+{
+  "id": 1781,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive to Provide for Processing of Certificate of Professional Competency for Geothermal Operations Consulting Service and Technical Works Applications (Directive No. 423/2020)",
+    "am": "ለጂኦተርማል ኦፕሬሽንስ አማካሪ አገልግሎት እና ቴክኒካል ስራዎች አፕሊኬሽኖች የባለሙያ ብቃት ሰርተፍኬት ለማሰራት የሚሰጥ መመሪያ ቁጥር 423/2020"
+  },
+  "document_number": "423/2020",
+  "date": "2019-12-23",
+  "date_ethiopian": "ታኅሣሥ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-to-provide-for-processing-of-certificate-of-professional-competency-for-geothermal-operations-consulting-service-and-technical-works-applications-directive-no-423-2020/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-to-provide-for-processing-of-certificate-of-professional-competency-for-geothermal-operations-consulting-service-and-technical-works-applications-directive-no-423-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/12/A-Directive-to-Provide-for-Processing-of-Certificate-of-Professional-Competency-for-Geothermal-Operations-Consulting-Service-and-Technical-Works-Applications-Directive-No.-423-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Renewable Resources",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4502,
+      5398,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/12/A-Directive-to-Provide-for-Processing-of-Certificate-of-Professional-Competency-for-Geothermal-Operations-Consulting-Service-and-Technical-Works-Applications-Directive-No.-423-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1781-a-directive-to-provide-for-processing-of-certificate-of-prof/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6052016,
+    "sha256": "b24a6e89db0cf9b019f94319eeca2298fc6c62a770d450994b1bedf3856047af"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1781,
+    "path": "/directives/a-directive-to-provide-for-processing-of-certificate-of-professional-competency-for-geothermal-operations-consulting-service-and-technical-works-applications-directive-no-423-2020/",
+    "featured_media": 30660,
+    "modified": "2025-04-30T12:47:57"
+  },
+  "paths": {
+    "dir": "directives/2019/1781-a-directive-to-provide-for-processing-of-certificate-of-prof",
+    "pdf": "directives/2019/1781-a-directive-to-provide-for-processing-of-certificate-of-prof/source.pdf",
+    "metadata": "directives/2019/1781-a-directive-to-provide-for-processing-of-certificate-of-prof/metadata.json",
+    "text": "directives/2019/1781-a-directive-to-provide-for-processing-of-certificate-of-prof/text.txt",
+    "content": "directives/2019/1781-a-directive-to-provide-for-processing-of-certificate-of-prof/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:57.703Z",
+  "content": {
+    "file": "directives/2019/1781-a-directive-to-provide-for-processing-of-certificate-of-prof/content.txt",
+    "chars": 308
+  }
+}

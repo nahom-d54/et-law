@@ -1,0 +1,66 @@
+{
+  "id": 1857,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Allocation of Positions for Teachers, Principals, and Supervisors (Directive No. 499/2013)",
+    "am": "የመምህራን፣ የርዕሳነ መምህራንና ሱፐርቫይዘር የሥራ መደቦች የድልድል አፈጻጸም መመሪያ ቁጥር 499/2013"
+  },
+  "document_number": "499/2013",
+  "date": "2019-12-11",
+  "date_ethiopian": "ታኅሳስ 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-allocation-of-positions-for-teachers-principals-and-supervisors-directive-no-499-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-allocation-of-positions-for-teachers-principals-and-supervisors-directive-no-499-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/12/Guidelines-for-the-Allocation-of-Positions-for-Teachers-Principals-and-Supervisors-Directive-No.-499-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/12/Guidelines-for-the-Allocation-of-Positions-for-Teachers-Principals-and-Supervisors-Directive-No.-499-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1857-guidelines-for-the-allocation-of-positions-for-teachers-prin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3872281,
+    "sha256": "9efcad74e6aa102f0d5542049e670e0a4163bb5849fd422d47985eb0d236b375"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1857,
+    "path": "/directives/guidelines-for-the-allocation-of-positions-for-teachers-principals-and-supervisors-directive-no-499-2013/",
+    "featured_media": 31760,
+    "modified": "2025-05-04T18:21:21"
+  },
+  "paths": {
+    "dir": "directives/2019/1857-guidelines-for-the-allocation-of-positions-for-teachers-prin",
+    "pdf": "directives/2019/1857-guidelines-for-the-allocation-of-positions-for-teachers-prin/source.pdf",
+    "metadata": "directives/2019/1857-guidelines-for-the-allocation-of-positions-for-teachers-prin/metadata.json",
+    "text": "directives/2019/1857-guidelines-for-the-allocation-of-positions-for-teachers-prin/text.txt",
+    "content": "directives/2019/1857-guidelines-for-the-allocation-of-positions-for-teachers-prin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:56.913Z",
+  "content": {
+    "file": "directives/2019/1857-guidelines-for-the-allocation-of-positions-for-teachers-prin/content.txt",
+    "chars": 546
+  }
+}

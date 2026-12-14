@@ -1,0 +1,64 @@
+{
+  "id": 1772,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Electrical Work Qualification Certificate Issuance Guidelines (Amendment) (Directive No. 414/2013)",
+    "am": "የኤሌክትሪክ ሥራ ሙያ ብቃት ማረጋገጫ ምስክር ወረቀት አሰጣጥ (ማሻሻያ) መመሪያ ቁጥር 414/2013"
+  },
+  "document_number": "414/2013",
+  "date": "2019-11-20",
+  "date_ethiopian": "ኅዳር 11፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/electrical-work-qualification-certificate-issuance-guidelines-amendment/",
+    "canonical": "https://justice.gov.et/am/directives/electrical-work-qualification-certificate-issuance-guidelines-amendment/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/11/Electrical-Work-Qualification-Certificate-Issuance-Guidelines-Amendment-Directive-No.-414-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Training"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4590,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/11/Electrical-Work-Qualification-Certificate-Issuance-Guidelines-Amendment-Directive-No.-414-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1772-electrical-work-qualification-certificate-issuance-guideline/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 279360,
+    "sha256": "9801ec05e9cb03b23e17ff315a0748de99edc3f5e737033d975172e464e3e4b1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1772,
+    "path": "/directives/electrical-work-qualification-certificate-issuance-guidelines-amendment/",
+    "featured_media": 30656,
+    "modified": "2025-04-30T11:30:54"
+  },
+  "paths": {
+    "dir": "directives/2019/1772-electrical-work-qualification-certificate-issuance-guideline",
+    "pdf": "directives/2019/1772-electrical-work-qualification-certificate-issuance-guideline/source.pdf",
+    "metadata": "directives/2019/1772-electrical-work-qualification-certificate-issuance-guideline/metadata.json",
+    "text": "directives/2019/1772-electrical-work-qualification-certificate-issuance-guideline/text.txt",
+    "content": "directives/2019/1772-electrical-work-qualification-certificate-issuance-guideline/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:49.910Z",
+  "content": {
+    "file": "directives/2019/1772-electrical-work-qualification-certificate-issuance-guideline/content.txt",
+    "chars": 322
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1789,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Determining the Conditions under which Refugees Move and Live Outside Refugee Camps (Directive No. 431/2013)",
+    "am": "ስደተኞች ከስደተኛ መጠለያ ጣቢያ ውጭ የሚንቀሳቀሱበትና የሚኖሩበትን ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 431/2013"
+  },
+  "document_number": "431/2013",
+  "date": "2019-12-30",
+  "date_ethiopian": "ታህሳስ 20፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-determining-the-conditions-under-which-refugees-move-and-live-outside-refugee-camps-directive-no-431-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-determining-the-conditions-under-which-refugees-move-and-live-outside-refugee-camps-directive-no-431-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/12/Guidelines-Determining-the-Conditions-under-which-Refugees-Move-and-Live-Outside-Refugee-Camps-Directive-No.-4312013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/12/Guidelines-Determining-the-Conditions-under-which-Refugees-Move-and-Live-Outside-Refugee-Camps-Directive-No.-4312013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1789-guidelines-determining-the-conditions-under-which-refugees-m/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 679071,
+    "sha256": "eb6904081055c9426dd85db48ea73b6112661649f693d8f03cef3fd9d7484945"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1789,
+    "path": "/directives/guidelines-determining-the-conditions-under-which-refugees-move-and-live-outside-refugee-camps-directive-no-431-2013/",
+    "featured_media": 32073,
+    "modified": "2025-05-05T12:07:57"
+  },
+  "paths": {
+    "dir": "directives/2019/1789-guidelines-determining-the-conditions-under-which-refugees-m",
+    "pdf": "directives/2019/1789-guidelines-determining-the-conditions-under-which-refugees-m/source.pdf",
+    "metadata": "directives/2019/1789-guidelines-determining-the-conditions-under-which-refugees-m/metadata.json",
+    "text": "directives/2019/1789-guidelines-determining-the-conditions-under-which-refugees-m/text.txt",
+    "content": "directives/2019/1789-guidelines-determining-the-conditions-under-which-refugees-m/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:59.966Z",
+  "content": {
+    "file": "directives/2019/1789-guidelines-determining-the-conditions-under-which-refugees-m/content.txt",
+    "chars": 1172
+  }
+}

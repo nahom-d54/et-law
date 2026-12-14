@@ -1,0 +1,64 @@
+{
+  "id": 1792,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Improved Guidelines on Employee Grievance Handling and Resolution Process (Directive No. 434/2013)",
+    "am": "የተሸሻለ የሠራተኛ ቅሬታ አቀራረብና አፈታት አፈፃፀም መመሪያ ቁጥር 434/2013"
+  },
+  "document_number": "434/2013",
+  "date": "2019-11-11",
+  "date_ethiopian": "ህዳር 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/improved-guidelines-on-employee-grievance-handling-and-resolution-process-directive-no-434-2013/",
+    "canonical": "https://justice.gov.et/am/directives/improved-guidelines-on-employee-grievance-handling-and-resolution-process-directive-no-434-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/11/Improved-Guidelines-on-employee-grievance-handling-and-resolution-process-Directive-No.-4342013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/11/Improved-Guidelines-on-employee-grievance-handling-and-resolution-process-Directive-No.-4342013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1792-improved-guidelines-on-employee-grievance-handling-and-resol/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 578076,
+    "sha256": "d04083c54636602a8b625495eb5e87544078c4676cab7ee5d11c7a9ba9376655"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1792,
+    "path": "/directives/improved-guidelines-on-employee-grievance-handling-and-resolution-process-directive-no-434-2013/",
+    "featured_media": 32092,
+    "modified": "2025-05-05T12:13:25"
+  },
+  "paths": {
+    "dir": "directives/2019/1792-improved-guidelines-on-employee-grievance-handling-and-resol",
+    "pdf": "directives/2019/1792-improved-guidelines-on-employee-grievance-handling-and-resol/source.pdf",
+    "metadata": "directives/2019/1792-improved-guidelines-on-employee-grievance-handling-and-resol/metadata.json",
+    "text": "directives/2019/1792-improved-guidelines-on-employee-grievance-handling-and-resol/text.txt",
+    "content": "directives/2019/1792-improved-guidelines-on-employee-grievance-handling-and-resol/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:47.531Z",
+  "content": {
+    "file": "directives/2019/1792-improved-guidelines-on-employee-grievance-handling-and-resol/content.txt",
+    "chars": 536
+  }
+}

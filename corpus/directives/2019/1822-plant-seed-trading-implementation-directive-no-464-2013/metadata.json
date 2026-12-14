@@ -1,0 +1,64 @@
+{
+  "id": 1822,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Plant Seed Trading Implementation (Directive No. 464/2013)",
+    "am": "የዕጽዋት ዘር ግብይት ማስፈጸሚያ (መመሪያ ቁጥር 464/2013)"
+  },
+  "document_number": "464/2013",
+  "date": "2019-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/plant-seed-trading-implementation-directive-no-464-2013/",
+    "canonical": "https://justice.gov.et/am/directives/plant-seed-trading-implementation-directive-no-464-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/02/Plant-Seed-Trading-Implementation-Directive-No.-4642013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/02/Plant-Seed-Trading-Implementation-Directive-No.-4642013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1822-plant-seed-trading-implementation-directive-no-464-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 8669209,
+    "sha256": "6c2973329ae34ae79369602d3fd9be5c381bd8aa436d54d5182fc92a52326311"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1822,
+    "path": "/directives/plant-seed-trading-implementation-directive-no-464-2013/",
+    "featured_media": 32715,
+    "modified": "2025-05-06T10:55:15"
+  },
+  "paths": {
+    "dir": "directives/2019/1822-plant-seed-trading-implementation-directive-no-464-2013",
+    "pdf": "directives/2019/1822-plant-seed-trading-implementation-directive-no-464-2013/source.pdf",
+    "metadata": "directives/2019/1822-plant-seed-trading-implementation-directive-no-464-2013/metadata.json",
+    "text": "directives/2019/1822-plant-seed-trading-implementation-directive-no-464-2013/text.txt",
+    "content": "directives/2019/1822-plant-seed-trading-implementation-directive-no-464-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:26.700Z",
+  "content": {
+    "file": "directives/2019/1822-plant-seed-trading-implementation-directive-no-464-2013/content.txt",
+    "chars": 714
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": 1780,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "General Procedures for Energy Auditing (Directive No. 422/2020)",
+    "am": "የኢነርጂ ኦዲት አጠቃላይ ሂደቶች (መመሪያ ቁጥር 422/2020)"
+  },
+  "document_number": "422/2020",
+  "date": "2019-07-21",
+  "date_ethiopian": "ሐምሌ 14፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/general-procedures-for-energy-auditing-directive-no-422-2020/",
+    "canonical": "https://justice.gov.et/am/directives/general-procedures-for-energy-auditing-directive-no-422-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/07/General-Procedures-for-Energy-Auditing-Directive-No.-422-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4517,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/07/General-Procedures-for-Energy-Auditing-Directive-No.-422-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1780-general-procedures-for-energy-auditing-directive-no-422-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7495247,
+    "sha256": "786b96e2635db3070a10d423b360a7d4580271f0fb14749a2d559157522877a6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1780,
+    "path": "/directives/general-procedures-for-energy-auditing-directive-no-422-2020/",
+    "featured_media": 13746,
+    "modified": "2025-04-03T05:46:11"
+  },
+  "paths": {
+    "dir": "directives/2019/1780-general-procedures-for-energy-auditing-directive-no-422-2020",
+    "pdf": "directives/2019/1780-general-procedures-for-energy-auditing-directive-no-422-2020/source.pdf",
+    "metadata": "directives/2019/1780-general-procedures-for-energy-auditing-directive-no-422-2020/metadata.json",
+    "text": "directives/2019/1780-general-procedures-for-energy-auditing-directive-no-422-2020/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:27:29.315Z"
+}

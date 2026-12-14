@@ -1,0 +1,64 @@
+{
+  "id": 1862,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Risk Management Guidelines for Government Development Organizations (Directive No. 504/2013)",
+    "am": "የመንግስት የልማት ድርጅቶች የስጋት ስራ አመራር መመሪያ ቁጥር 504/2013"
+  },
+  "document_number": "504/2013",
+  "date": "2019-01-09",
+  "date_ethiopian": "ጥር 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/risk-management-guidelines-for-government-development-organizations-directive-no-504-2013/",
+    "canonical": "https://justice.gov.et/am/directives/risk-management-guidelines-for-government-development-organizations-directive-no-504-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Risk-Management-Guidelines-for-Government-Development-Organizations-Directive-No.-504-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Disaster Management & Humanitarian Aid"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4788,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Risk-Management-Guidelines-for-Government-Development-Organizations-Directive-No.-504-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1862-risk-management-guidelines-for-government-development-organi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 9343194,
+    "sha256": "6efd7fe6a49e5b6624a1d7ff273f708b37e6e7c1a2a307bba1cad781b68d2a9c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1862,
+    "path": "/directives/risk-management-guidelines-for-government-development-organizations-directive-no-504-2013/",
+    "featured_media": 8539,
+    "modified": "2026-10-22T17:28:46"
+  },
+  "paths": {
+    "dir": "directives/2019/1862-risk-management-guidelines-for-government-development-organi",
+    "pdf": "directives/2019/1862-risk-management-guidelines-for-government-development-organi/source.pdf",
+    "metadata": "directives/2019/1862-risk-management-guidelines-for-government-development-organi/metadata.json",
+    "text": "directives/2019/1862-risk-management-guidelines-for-government-development-organi/text.txt",
+    "content": "directives/2019/1862-risk-management-guidelines-for-government-development-organi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:18.573Z",
+  "content": {
+    "file": "directives/2019/1862-risk-management-guidelines-for-government-development-organi/content.txt",
+    "chars": 517
+  }
+}

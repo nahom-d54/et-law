@@ -1,0 +1,66 @@
+{
+  "id": 1720,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Model Community Pharmacy Operating Instructions (Directive No. 362/2013)",
+    "am": "የሞዴል ማህበረሰብ መድኃኒት ቤት አሠራር መመሪያ ቁጥር 362/2013"
+  },
+  "document_number": "362/2013",
+  "date": "2019-01-20",
+  "date_ethiopian": "ጥር 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/model-community-pharmacy-operating-instructions-directive-no-362-2013/",
+    "canonical": "https://justice.gov.et/am/directives/model-community-pharmacy-operating-instructions-directive-no-362-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/01/Model-Community-Pharmacy-Operating-Instructions-Directive-No.-362-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Community Development",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4769,
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/01/Model-Community-Pharmacy-Operating-Instructions-Directive-No.-362-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1720-model-community-pharmacy-operating-instructions-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1133947,
+    "sha256": "1aec8e06c2d60e6f07533beb1449cf98afb62661c90d1aa4200ab5bb653daefa"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1720,
+    "path": "/directives/model-community-pharmacy-operating-instructions-directive-no-362-2013/",
+    "featured_media": 25280,
+    "modified": "2025-04-12T22:12:17"
+  },
+  "paths": {
+    "dir": "directives/2019/1720-model-community-pharmacy-operating-instructions-directive-no",
+    "pdf": "directives/2019/1720-model-community-pharmacy-operating-instructions-directive-no/source.pdf",
+    "metadata": "directives/2019/1720-model-community-pharmacy-operating-instructions-directive-no/metadata.json",
+    "text": "directives/2019/1720-model-community-pharmacy-operating-instructions-directive-no/text.txt",
+    "content": "directives/2019/1720-model-community-pharmacy-operating-instructions-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:22.562Z",
+  "content": {
+    "file": "directives/2019/1720-model-community-pharmacy-operating-instructions-directive-no/content.txt",
+    "chars": 1229
+  }
+}

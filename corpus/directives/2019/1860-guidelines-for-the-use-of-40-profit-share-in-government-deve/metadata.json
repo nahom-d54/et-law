@@ -1,0 +1,66 @@
+{
+  "id": 1860,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Use of 40% Profit Share in Government Development Enterprises (Directive No. 502/2013)",
+    "am": "የመንግስት የልማት ድርጅቶች የ40% የትርፍ ድርሻ አጠቃቀም መመሪያ ቁጥር 502/2013"
+  },
+  "document_number": "502/2013",
+  "date": "2019-12-17",
+  "date_ethiopian": "ታኅሳስ 7፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-use-of-40-profit-share-in-government-development-enterprises-directive-no-502-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-use-of-40-profit-share-in-government-development-enterprises-directive-no-502-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-the-Use-of-40-Profit-Share-in-Government-Development-Enterprises-Directive-No.-502-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-the-Use-of-40-Profit-Share-in-Government-Development-Enterprises-Directive-No.-502-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1860-guidelines-for-the-use-of-40-profit-share-in-government-deve/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4469352,
+    "sha256": "1841455eaf59c99819f925fdd95466cd4d6a7943f076455a16b24fc881ebb231"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1860,
+    "path": "/directives/guidelines-for-the-use-of-40-profit-share-in-government-development-enterprises-directive-no-502-2013/",
+    "featured_media": 8524,
+    "modified": "2026-10-22T17:35:49"
+  },
+  "paths": {
+    "dir": "directives/2019/1860-guidelines-for-the-use-of-40-profit-share-in-government-deve",
+    "pdf": "directives/2019/1860-guidelines-for-the-use-of-40-profit-share-in-government-deve/source.pdf",
+    "metadata": "directives/2019/1860-guidelines-for-the-use-of-40-profit-share-in-government-deve/metadata.json",
+    "text": "directives/2019/1860-guidelines-for-the-use-of-40-profit-share-in-government-deve/text.txt",
+    "content": "directives/2019/1860-guidelines-for-the-use-of-40-profit-share-in-government-deve/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:57.213Z",
+  "content": {
+    "file": "directives/2019/1860-guidelines-for-the-use-of-40-profit-share-in-government-deve/content.txt",
+    "chars": 1269
+  }
+}

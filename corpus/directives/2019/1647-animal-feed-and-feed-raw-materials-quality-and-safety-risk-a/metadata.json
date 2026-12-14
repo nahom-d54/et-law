@@ -1,0 +1,66 @@
+{
+  "id": 1647,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Animal Feed and Feed Raw Materials Quality and Safety Risk Assessment, Management, and Communication Directive No. 291/2013",
+    "am": "የእንስሳት መኖ እና የመኖ ጥሬ ዕቃዎች የጥራትና ደህንነት ስጋት ግምገማ፤ አስተዳደርና ተግባቦት መመሪያ ቁጥር 291/2013"
+  },
+  "document_number": "291/2013",
+  "date": "2019-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/animal-feed-and-feed-raw-materials-quality-and-safety-risk-assessment-management-and-communication-directive-directive-no-291-2013/",
+    "canonical": "https://justice.gov.et/am/directives/animal-feed-and-feed-raw-materials-quality-and-safety-risk-assessment-management-and-communication-directive-directive-no-291-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/06/Animal-Feed-and-Feed-Raw-Materials-Quality-and-Safety-Risk-Assessment-Management-and-Communication-Directive-No.-291-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Animal Welfare",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4573,
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/06/Animal-Feed-and-Feed-Raw-Materials-Quality-and-Safety-Risk-Assessment-Management-and-Communication-Directive-No.-291-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1647-animal-feed-and-feed-raw-materials-quality-and-safety-risk-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 293756,
+    "sha256": "2cd57209466b097de5297c72fdbe5f69f14c033c444564b4656207d7c9cc3b66"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1647,
+    "path": "/directives/animal-feed-and-feed-raw-materials-quality-and-safety-risk-assessment-management-and-communication-directive-directive-no-291-2013/",
+    "featured_media": 25073,
+    "modified": "2025-04-12T09:06:02"
+  },
+  "paths": {
+    "dir": "directives/2019/1647-animal-feed-and-feed-raw-materials-quality-and-safety-risk-a",
+    "pdf": "directives/2019/1647-animal-feed-and-feed-raw-materials-quality-and-safety-risk-a/source.pdf",
+    "metadata": "directives/2019/1647-animal-feed-and-feed-raw-materials-quality-and-safety-risk-a/metadata.json",
+    "text": "directives/2019/1647-animal-feed-and-feed-raw-materials-quality-and-safety-risk-a/text.txt",
+    "content": "directives/2019/1647-animal-feed-and-feed-raw-materials-quality-and-safety-risk-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:11.155Z",
+  "content": {
+    "file": "directives/2019/1647-animal-feed-and-feed-raw-materials-quality-and-safety-risk-a/content.txt",
+    "chars": 1644
+  }
+}

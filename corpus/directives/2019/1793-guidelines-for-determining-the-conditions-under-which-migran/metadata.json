@@ -1,0 +1,66 @@
+{
+  "id": 1793,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Determining the Conditions under which Migrants are Employed (Directive No. 435/2013)",
+    "am": "ከስደት ተመላሾች ጉዳይ ኤጀንሲ ስደተኞች በሥራ ላይ የሚሠማሩበትን ሁኔታ ለመወሰን የወጣ የአሠራር መመሪያ ቁጥር 435/2013"
+  },
+  "document_number": "435/2013",
+  "date": "2019-12-30",
+  "date_ethiopian": "ታህሳስ 20፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-determining-the-conditions-under-which-migrants-are-employed-directive-no-435-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-determining-the-conditions-under-which-migrants-are-employed-directive-no-435-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/12/Guidelines-for-Determining-the-Conditions-under-which-Migrants-are-Employed-Directive-No.-4352013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4455,
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/12/Guidelines-for-Determining-the-Conditions-under-which-Migrants-are-Employed-Directive-No.-4352013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1793-guidelines-for-determining-the-conditions-under-which-migran/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 335322,
+    "sha256": "b54cb81e9fe5c2e82c8bdf13bdbcd51c1f45afb5e7c36b93a1ea65f137fbd8ee"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1793,
+    "path": "/directives/guidelines-for-determining-the-conditions-under-which-migrants-are-employed-directive-no-435-2013/",
+    "featured_media": 32093,
+    "modified": "2025-05-05T12:15:09"
+  },
+  "paths": {
+    "dir": "directives/2019/1793-guidelines-for-determining-the-conditions-under-which-migran",
+    "pdf": "directives/2019/1793-guidelines-for-determining-the-conditions-under-which-migran/source.pdf",
+    "metadata": "directives/2019/1793-guidelines-for-determining-the-conditions-under-which-migran/metadata.json",
+    "text": "directives/2019/1793-guidelines-for-determining-the-conditions-under-which-migran/text.txt",
+    "content": "directives/2019/1793-guidelines-for-determining-the-conditions-under-which-migran/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:01.501Z",
+  "content": {
+    "file": "directives/2019/1793-guidelines-for-determining-the-conditions-under-which-migran/content.txt",
+    "chars": 923
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1865,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Disclosure Implementation Guidelines for Government Development Organizations (Directive No. 507/2013)",
+    "am": "የመንግስት የልማት ድርጅቶች የዲስክሎዠር አፈፃፀም መመሪያ ቁጥር 507/2013"
+  },
+  "document_number": "507/2013",
+  "date": "2019-01-09",
+  "date_ethiopian": "ጥር 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/disclosure-implementation-guidelines-for-government-development-organizations-directive-no-507-2013/",
+    "canonical": "https://justice.gov.et/am/directives/disclosure-implementation-guidelines-for-government-development-organizations-directive-no-507-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Disclosure-Implementation-Guidelines-for-Government-Development-Organizations-Directive-No.-507-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4443,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Disclosure-Implementation-Guidelines-for-Government-Development-Organizations-Directive-No.-507-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1865-disclosure-implementation-guidelines-for-government-developm/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5787801,
+    "sha256": "dbc44889b6e9393a8adf840eb661a1e7853540bf1764a1733bfe550ec85b4195"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1865,
+    "path": "/directives/disclosure-implementation-guidelines-for-government-development-organizations-directive-no-507-2013/",
+    "featured_media": 8546,
+    "modified": "2026-10-23T07:52:56"
+  },
+  "paths": {
+    "dir": "directives/2019/1865-disclosure-implementation-guidelines-for-government-developm",
+    "pdf": "directives/2019/1865-disclosure-implementation-guidelines-for-government-developm/source.pdf",
+    "metadata": "directives/2019/1865-disclosure-implementation-guidelines-for-government-developm/metadata.json",
+    "text": "directives/2019/1865-disclosure-implementation-guidelines-for-government-developm/text.txt",
+    "content": "directives/2019/1865-disclosure-implementation-guidelines-for-government-developm/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:20.867Z",
+  "content": {
+    "file": "directives/2019/1865-disclosure-implementation-guidelines-for-government-developm/content.txt",
+    "chars": 680
+  }
+}

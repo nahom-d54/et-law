@@ -1,0 +1,64 @@
+{
+  "id": 1778,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Energy Efficiency Strategy For Industries, Buildings and Appliances (Directive No. 420/2020)",
+    "am": "የኢነርጂ ውጤታማነት ስትራቴጂ ለኢንዱስትሪ፣ ህንፃዎች እና መገልገያዎች መመሪያ ቁጥር 420/2020"
+  },
+  "document_number": "420/2020",
+  "date": "2019-12-01",
+  "date_ethiopian": "ኅዳር 22፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/energy-efficiency-strategy-for-industries-buildings-and-appliances-directive-no-420-2020/",
+    "canonical": "https://justice.gov.et/am/directives/energy-efficiency-strategy-for-industries-buildings-and-appliances-directive-no-420-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/12/Energy-Efficiency-Strategy-For-Industries-Buildings-and-Appliances-Directive-No.-420-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4517,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/12/Energy-Efficiency-Strategy-For-Industries-Buildings-and-Appliances-Directive-No.-420-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1778-energy-efficiency-strategy-for-industries-buildings-and-appl/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 16579154,
+    "sha256": "cc9e5cedadcc9df925b01a5224d06494ab4f686608d5e96323c6c0912bcfd68b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1778,
+    "path": "/directives/energy-efficiency-strategy-for-industries-buildings-and-appliances-directive-no-420-2020/",
+    "featured_media": 13744,
+    "modified": "2025-04-16T16:10:41"
+  },
+  "paths": {
+    "dir": "directives/2019/1778-energy-efficiency-strategy-for-industries-buildings-and-appl",
+    "pdf": "directives/2019/1778-energy-efficiency-strategy-for-industries-buildings-and-appl/source.pdf",
+    "metadata": "directives/2019/1778-energy-efficiency-strategy-for-industries-buildings-and-appl/metadata.json",
+    "text": "directives/2019/1778-energy-efficiency-strategy-for-industries-buildings-and-appl/text.txt",
+    "content": "directives/2019/1778-energy-efficiency-strategy-for-industries-buildings-and-appl/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:53.159Z",
+  "content": {
+    "file": "directives/2019/1778-energy-efficiency-strategy-for-industries-buildings-and-appl/content.txt",
+    "chars": 7613
+  }
+}

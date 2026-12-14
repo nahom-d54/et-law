@@ -1,0 +1,64 @@
+{
+  "id": 1844,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Culture, Tourism and Sports Cooperation and Support Guidelines (Revised)  (Directive No. 486/2013)",
+    "am": "የባህል፣ ቱሪዝምና ስፖርት የትብብርና የድጋፍ አሠጣጥ (የተሻሻለ)  መመሪያ ቁጥር 486/2013"
+  },
+  "document_number": "486/2013",
+  "date": "2019-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/culture-tourism-and-sports-cooperation-and-support-guidelines-revised-directive-no-486-2013/",
+    "canonical": "https://justice.gov.et/am/directives/culture-tourism-and-sports-cooperation-and-support-guidelines-revised-directive-no-486-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Culture-Tourism-and-Sports-Cooperation-and-Support-Guidelines-Revised-Directive-No.-486-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Culture, Sports & Recreation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4574,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Culture-Tourism-and-Sports-Cooperation-and-Support-Guidelines-Revised-Directive-No.-486-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1844-culture-tourism-and-sports-cooperation-and-support-guideline/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 406707,
+    "sha256": "81ae2296ecc4c4c394fb41eb37bed93f8ee30c738abb7626068b45b48b8760ff"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1844,
+    "path": "/directives/culture-tourism-and-sports-cooperation-and-support-guidelines-revised-directive-no-486-2013/",
+    "featured_media": 31701,
+    "modified": "2025-05-04T17:43:02"
+  },
+  "paths": {
+    "dir": "directives/2019/1844-culture-tourism-and-sports-cooperation-and-support-guideline",
+    "pdf": "directives/2019/1844-culture-tourism-and-sports-cooperation-and-support-guideline/source.pdf",
+    "metadata": "directives/2019/1844-culture-tourism-and-sports-cooperation-and-support-guideline/metadata.json",
+    "text": "directives/2019/1844-culture-tourism-and-sports-cooperation-and-support-guideline/text.txt",
+    "content": "directives/2019/1844-culture-tourism-and-sports-cooperation-and-support-guideline/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:38.634Z",
+  "content": {
+    "file": "directives/2019/1844-culture-tourism-and-sports-cooperation-and-support-guideline/content.txt",
+    "chars": 759
+  }
+}

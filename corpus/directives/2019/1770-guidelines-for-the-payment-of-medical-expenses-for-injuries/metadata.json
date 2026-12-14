@@ -1,0 +1,60 @@
+{
+  "id": 1770,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Payment of Medical Expenses for Injuries Sustained While on the Job by Federal Government Employees (Directive No. 412/2103)",
+    "am": "የፌዴራል መንግስት ሠራተኞች በስራ ላይ ሳሉ ለሚደርስ ጉዳት የህክምና መጪ አከፋፈል መመሪያ ቁጥር 412/2013"
+  },
+  "document_number": "412/2013",
+  "date": "2019-12-22",
+  "date_ethiopian": "ታህሳስ 14፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-payment-of-medical-expenses-for-injuries-sustained-while-on-the-job-by-federal-government-employees-directive-no-412-2103/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-payment-of-medical-expenses-for-injuries-sustained-while-on-the-job-by-federal-government-employees-directive-no-412-2103/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/12/Guidelines-for-the-Payment-of-Medical-Expenses-for-Injuries-Sustained-While-on-the-Job-by-Federal-Government-Employees-Directive-No.-412-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/12/Guidelines-for-the-Payment-of-Medical-Expenses-for-Injuries-Sustained-While-on-the-Job-by-Federal-Government-Employees-Directive-No.-412-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1770-guidelines-for-the-payment-of-medical-expenses-for-injuries/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1549877,
+    "sha256": "b965927bec13d0903ed2142759023f5ede7dab1dc863f22c5cfe4993009f4f5a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1770,
+    "path": "/directives/guidelines-for-the-payment-of-medical-expenses-for-injuries-sustained-while-on-the-job-by-federal-government-employees-directive-no-412-2103/",
+    "featured_media": 30652,
+    "modified": "2025-04-30T11:21:03"
+  },
+  "paths": {
+    "dir": "directives/2019/1770-guidelines-for-the-payment-of-medical-expenses-for-injuries",
+    "pdf": "directives/2019/1770-guidelines-for-the-payment-of-medical-expenses-for-injuries/source.pdf",
+    "metadata": "directives/2019/1770-guidelines-for-the-payment-of-medical-expenses-for-injuries/metadata.json",
+    "text": "directives/2019/1770-guidelines-for-the-payment-of-medical-expenses-for-injuries/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:27:57.368Z"
+}

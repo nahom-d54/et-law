@@ -1,0 +1,66 @@
+{
+  "id": 1718,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Food Registration Guide (Directive No. 360/2013)",
+    "am": "የምግብ ምዝገባ መመሪያ ቁጥር 360/2013"
+  },
+  "document_number": "360/2013",
+  "date": "2019-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/food-registration-guide-directive-no-360-2013/",
+    "canonical": "https://justice.gov.et/am/directives/food-registration-guide-directive-no-360-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/06/Food-Registration-Guide-Directive-No.-360-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Food & Nutrition"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4774,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/06/Food-Registration-Guide-Directive-No.-360-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1718-food-registration-guide-directive-no-360-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 555034,
+    "sha256": "34e895aceb509631ceac1606a491a7fc7555762bf7fa64f3461e4ef048ccdbc6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1718,
+    "path": "/directives/food-registration-guide-directive-no-360-2013/",
+    "featured_media": 23691,
+    "modified": "2025-04-10T02:24:18"
+  },
+  "paths": {
+    "dir": "directives/2019/1718-food-registration-guide-directive-no-360-2013",
+    "pdf": "directives/2019/1718-food-registration-guide-directive-no-360-2013/source.pdf",
+    "metadata": "directives/2019/1718-food-registration-guide-directive-no-360-2013/metadata.json",
+    "text": "directives/2019/1718-food-registration-guide-directive-no-360-2013/text.txt",
+    "content": "directives/2019/1718-food-registration-guide-directive-no-360-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:12.168Z",
+  "content": {
+    "file": "directives/2019/1718-food-registration-guide-directive-no-360-2013/content.txt",
+    "chars": 616
+  }
+}

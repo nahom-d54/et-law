@@ -1,0 +1,66 @@
+{
+  "id": 1863,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Corporate Social Responsibility Service Delivery by Government Development Organizations (Directive No. 505/2013)",
+    "am": "የመንግስት የልማት ድርጅቶች የኮርፖሬት ማህበራዊ አገልግሎት አሰጣጥ መመሪያ ቁጥር 505/2013"
+  },
+  "document_number": "505/2013",
+  "date": "2019-01-09",
+  "date_ethiopian": "ጥር 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-corporate-social-responsibility-service-delivery-by-government-development-organizations-directive-no-505-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-corporate-social-responsibility-service-delivery-by-government-development-organizations-directive-no-505-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/01/Guidelines-for-Corporate-Social-Responsibility-Service-Delivery-by-Government-Development-Organizations-Directive-No.-505-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance",
+      "Social Development Programs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4584,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/01/Guidelines-for-Corporate-Social-Responsibility-Service-Delivery-by-Government-Development-Organizations-Directive-No.-505-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1863-guidelines-for-corporate-social-responsibility-service-deliv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3827052,
+    "sha256": "d20db189b7a8c1fcb3d2e485530e1b91cb1dd70d79d892790731e0ff4fb69d4d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1863,
+    "path": "/directives/guidelines-for-corporate-social-responsibility-service-delivery-by-government-development-organizations-directive-no-505-2013/",
+    "featured_media": 31764,
+    "modified": "2026-10-22T17:35:20"
+  },
+  "paths": {
+    "dir": "directives/2019/1863-guidelines-for-corporate-social-responsibility-service-deliv",
+    "pdf": "directives/2019/1863-guidelines-for-corporate-social-responsibility-service-deliv/source.pdf",
+    "metadata": "directives/2019/1863-guidelines-for-corporate-social-responsibility-service-deliv/metadata.json",
+    "text": "directives/2019/1863-guidelines-for-corporate-social-responsibility-service-deliv/text.txt",
+    "content": "directives/2019/1863-guidelines-for-corporate-social-responsibility-service-deliv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:19.930Z",
+  "content": {
+    "file": "directives/2019/1863-guidelines-for-corporate-social-responsibility-service-deliv/content.txt",
+    "chars": 1028
+  }
+}

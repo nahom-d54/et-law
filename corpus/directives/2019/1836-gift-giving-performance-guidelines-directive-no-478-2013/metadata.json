@@ -1,0 +1,64 @@
+{
+  "id": 1836,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Gift-Giving Performance Guidelines (Directive No. 478/2013)",
+    "am": "የስጦታ አሰጣጥ አፈጻጸም መመሪያ ቁጥር 478/2013"
+  },
+  "document_number": "478/2013",
+  "date": "2019-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/gift-giving-performance-guidelines-directive-no-478-2013/",
+    "canonical": "https://justice.gov.et/am/directives/gift-giving-performance-guidelines-directive-no-478-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/08/Gift-Giving-Performance-Guidelines-Directive-No.-478-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National & World Heritage Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5403,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/08/Gift-Giving-Performance-Guidelines-Directive-No.-478-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1836-gift-giving-performance-guidelines-directive-no-478-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 302800,
+    "sha256": "de2c2ecf53b3cb2182f7bdc69990a81be7ef90ca81337ba82688964ea9ff17d9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1836,
+    "path": "/directives/gift-giving-performance-guidelines-directive-no-478-2013/",
+    "featured_media": 31680,
+    "modified": "2025-05-04T17:09:26"
+  },
+  "paths": {
+    "dir": "directives/2019/1836-gift-giving-performance-guidelines-directive-no-478-2013",
+    "pdf": "directives/2019/1836-gift-giving-performance-guidelines-directive-no-478-2013/source.pdf",
+    "metadata": "directives/2019/1836-gift-giving-performance-guidelines-directive-no-478-2013/metadata.json",
+    "text": "directives/2019/1836-gift-giving-performance-guidelines-directive-no-478-2013/text.txt",
+    "content": "directives/2019/1836-gift-giving-performance-guidelines-directive-no-478-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:31.998Z",
+  "content": {
+    "file": "directives/2019/1836-gift-giving-performance-guidelines-directive-no-478-2013/content.txt",
+    "chars": 605
+  }
+}

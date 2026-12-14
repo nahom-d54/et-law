@@ -1,0 +1,66 @@
+{
+  "id": 1722,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Workers Uniforms, Work Clothes, and Work Equipment Licensing Guidelines (Directive No. 364/2013)",
+    "am": "የሠራተኞች የደንብ ልብስ፣ የስራ ልብስና የስራ መሣሪያ አፈቃቀድና አሰጣጥ መመሪያ ቁጥር 364/2013"
+  },
+  "document_number": "364/2013",
+  "date": "2019-11-11",
+  "date_ethiopian": "ኅዳር 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/workers-uniforms-work-clothes-and-work-equipment-licensing-guidelines-directive-no-364-2013/",
+    "canonical": "https://justice.gov.et/am/directives/workers-uniforms-work-clothes-and-work-equipment-licensing-guidelines-directive-no-364-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/11/Workers-Uniforms-Work-Clothes-and-Work-Equipment-Licensing-Guidelines-Directive-No.-364-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/11/Workers-Uniforms-Work-Clothes-and-Work-Equipment-Licensing-Guidelines-Directive-No.-364-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1722-workers-uniforms-work-clothes-and-work-equipment-licensing-g/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 684286,
+    "sha256": "b940e33e188e750aeb7ca9d819d2db74fa62a2fb1cac8da967b15d09a315ef45"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1722,
+    "path": "/directives/workers-uniforms-work-clothes-and-work-equipment-licensing-guidelines-directive-no-364-2013/",
+    "featured_media": 25286,
+    "modified": "2025-04-12T22:23:34"
+  },
+  "paths": {
+    "dir": "directives/2019/1722-workers-uniforms-work-clothes-and-work-equipment-licensing-g",
+    "pdf": "directives/2019/1722-workers-uniforms-work-clothes-and-work-equipment-licensing-g/source.pdf",
+    "metadata": "directives/2019/1722-workers-uniforms-work-clothes-and-work-equipment-licensing-g/metadata.json",
+    "text": "directives/2019/1722-workers-uniforms-work-clothes-and-work-equipment-licensing-g/text.txt",
+    "content": "directives/2019/1722-workers-uniforms-work-clothes-and-work-equipment-licensing-g/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:45.892Z",
+  "content": {
+    "file": "directives/2019/1722-workers-uniforms-work-clothes-and-work-equipment-licensing-g/content.txt",
+    "chars": 744
+  }
+}

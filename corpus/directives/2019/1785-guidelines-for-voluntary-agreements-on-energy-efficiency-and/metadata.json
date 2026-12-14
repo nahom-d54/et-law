@@ -1,0 +1,60 @@
+{
+  "id": 1785,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Voluntary Agreements on Energy Efficiency and Conservation with Energy-Intensive Industries (Directive No. 427/2013)",
+    "am": "ከፍተኛ ሀይል ተጠቃሚ ኢንዱስትሪዎች ጋር የሚደረግ የኢነሪጂ ብቃትና ቁጠባ የፈቃደኝነት ስምምነት መመሪያ ቁጥር 427/2013"
+  },
+  "document_number": "427/2013",
+  "date": "2019-07-01",
+  "date_ethiopian": "ግንቦት 24፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-voluntary-agreements-on-energy-efficiency-and-conservation-with-energy-intensive-industries-directive-no-427-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-voluntary-agreements-on-energy-efficiency-and-conservation-with-energy-intensive-industries-directive-no-427-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/07/Guidelines-for-Voluntary-Agreements-on-Energy-Efficiency-and-Conservation-with-Energy-Intensive-Industries-Directive-No.-427-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4517,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/07/Guidelines-for-Voluntary-Agreements-on-Energy-Efficiency-and-Conservation-with-Energy-Intensive-Industries-Directive-No.-427-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1785-guidelines-for-voluntary-agreements-on-energy-efficiency-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2962893,
+    "sha256": "da697bd340946d0fb747b8c7b12e2021c9160653502cd62a81c1a84e5df68fb9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1785,
+    "path": "/directives/guidelines-for-voluntary-agreements-on-energy-efficiency-and-conservation-with-energy-intensive-industries-directive-no-427-2013/",
+    "featured_media": 13747,
+    "modified": "2025-04-03T05:51:06"
+  },
+  "paths": {
+    "dir": "directives/2019/1785-guidelines-for-voluntary-agreements-on-energy-efficiency-and",
+    "pdf": "directives/2019/1785-guidelines-for-voluntary-agreements-on-energy-efficiency-and/source.pdf",
+    "metadata": "directives/2019/1785-guidelines-for-voluntary-agreements-on-energy-efficiency-and/metadata.json",
+    "text": "directives/2019/1785-guidelines-for-voluntary-agreements-on-energy-efficiency-and/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:27:23.462Z"
+}

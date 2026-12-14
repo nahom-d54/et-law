@@ -1,0 +1,64 @@
+{
+  "id": 1628,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amending the Conditions for Allowing the Importation of Vehicles Free of Customs Duties and Taxes (Directive No. 275/2013)",
+    "am": "ተሸከርካሪዎችን ከጉምሩክ ቀረጥና ታክስ ነፃ ማስገባት ስለሚፈቀድበት ሁኔታ የወጣ የማሻሻያ መመሪያ ቁጥር 275/2013"
+  },
+  "document_number": "275/2013",
+  "date": "2019-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amending-the-conditions-for-allowing-the-importation-of-vehicles-free-of-customs-duties-and-taxes-directive-no-275-2013/",
+    "canonical": "https://justice.gov.et/am/directives/amending-the-conditions-for-allowing-the-importation-of-vehicles-free-of-customs-duties-and-taxes-directive-no-275-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/03/Amending-the-Conditions-for-Allowing-the-Importation-of-Vehicles-Free-of-Customs-Duties-and-Taxes-Directive-No.-275-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/03/Amending-the-Conditions-for-Allowing-the-Importation-of-Vehicles-Free-of-Customs-Duties-and-Taxes-Directive-No.-275-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1628-amending-the-conditions-for-allowing-the-importation-of-vehi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6728953,
+    "sha256": "75a8cdb31334f67c95bafbfd8ef3fa9b93d9a1c9f50dc48cd03de6ea4b6d4eeb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1628,
+    "path": "/directives/amending-the-conditions-for-allowing-the-importation-of-vehicles-free-of-customs-duties-and-taxes-directive-no-275-2013/",
+    "featured_media": 24879,
+    "modified": "2025-04-11T23:57:41"
+  },
+  "paths": {
+    "dir": "directives/2019/1628-amending-the-conditions-for-allowing-the-importation-of-vehi",
+    "pdf": "directives/2019/1628-amending-the-conditions-for-allowing-the-importation-of-vehi/source.pdf",
+    "metadata": "directives/2019/1628-amending-the-conditions-for-allowing-the-importation-of-vehi/metadata.json",
+    "text": "directives/2019/1628-amending-the-conditions-for-allowing-the-importation-of-vehi/text.txt",
+    "content": "directives/2019/1628-amending-the-conditions-for-allowing-the-importation-of-vehi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:37.992Z",
+  "content": {
+    "file": "directives/2019/1628-amending-the-conditions-for-allowing-the-importation-of-vehi/content.txt",
+    "chars": 384
+  }
+}
