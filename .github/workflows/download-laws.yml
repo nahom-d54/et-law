@@ -29,6 +29,11 @@ on:
         required: true
         default: true
         type: boolean
+      shrink_pdfs:
+        description: "Shrink/split PDFs over 95 MB so they fit GitHub (uses pypdf, Ghostscript, or splits pages)"
+        required: true
+        default: true
+        type: boolean
       publish:
         description: "Commit the corpus to this repo, or only keep a workflow artifact"
         required: true
@@ -67,14 +72,12 @@ jobs:
           node-version: "22"
 
       - name: Set up Python
-        if: ${{ inputs.extract_text }}
         uses: actions/setup-python@v5
         with:
           python-version: "3.12"
           cache: pip
 
-      - name: Install PDF text extractor
-        if: ${{ inputs.extract_text }}
+      - name: Install Python dependencies
         run: pip install -r requirements.txt
 
       - name: Download corpus
@@ -97,6 +100,17 @@ jobs:
           CONCURRENCY: ${{ inputs.concurrency }}
           FORCE: ${{ inputs.force }}
 
+      - name: Shrink PDFs over 95 MB
+        if: ${{ inputs.shrink_pdfs }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          if command -v apt-get >/dev/null 2>&1; then
+            sudo apt-get update -qq
+            sudo apt-get install -y -qq ghostscript > /dev/null
+          fi
+          python shrink-pdfs.py --out corpus --limit-mb 95
+
       - name: Extract PDF text
         if: ${{ inputs.extract_text }}
         shell: bash
@@ -110,7 +124,7 @@ jobs:
           if [ -f corpus/manifest.jsonl ]; then
             docs=$(wc -l < corpus/manifest.jsonl | tr -d ' ')
           fi
-          pdfs=$(find corpus -type f -name 'source.pdf' | wc -l | tr -d ' ')
+          pdfs=$(find corpus -type f -name 'source*.pdf' | wc -l | tr -d ' ')
           texts=$(find corpus -type f -name 'text.txt' | wc -l | tr -d ' ')
           skipped=$(node -e "try{console.log(JSON.parse(require('fs').readFileSync('corpus/skipped.json','utf8')).count)}catch{console.log(0)}")
           size=$(du -sh corpus 2>/dev/null | cut -f1 || echo "0")
@@ -172,28 +186,49 @@ jobs:
           if [ -f corpus/manifest.jsonl ]; then
             FILE_LIMIT_MB="${FILE_LIMIT_MB}" node <<'NODE'
           const fs = require('fs');
+          const path = require('path');
           const limitMb = Number(process.env.FILE_LIMIT_MB);
           const limit = limitMb * 1024 * 1024;
           const docs = fs.readFileSync('corpus/manifest.jsonl', 'utf8')
             .trim().split('\n').filter(Boolean).map((line) => JSON.parse(line));
-          const large = docs
-            .filter((d) => (d.bytes || 0) > limit)
-            .map((d) => ({
-              id: d.id,
-              type: d.type,
-              title_en: d.title_en,
-              title_am: d.title_am,
-              document_number: d.document_number,
-              date: d.date,
-              status: d.status,
-              path: d.path,
-              url: d.url,
-              pdf_url: d.pdf_url,
-              pdf: d.pdf,
-              bytes: d.bytes,
-              sha256: d.sha256,
+
+          const byPdf = new Map();
+          const byDir = new Map();
+          for (const d of docs) {
+            for (const p of [d.pdf, ...(d.pdf_parts || [])].filter(Boolean)) byPdf.set(p, d);
+            if (d.dir) byDir.set(d.dir.replace(/\/+$/, ''), d);
+          }
+
+          const walk = (dir) => fs.readdirSync(dir, { withFileTypes: true }).flatMap((entry) => {
+            const full = path.join(dir, entry.name);
+            return entry.isDirectory() ? walk(full) : [full];
+          });
+
+          const large = [];
+          for (const file of walk('corpus')) {
+            const size = fs.statSync(file).size;
+            if (size <= limit) continue;
+            const rel = path.relative('corpus', file).split(path.sep).join('/');
+            const dir = path.posix.dirname(rel);
+            const doc = byPdf.get(rel) || byDir.get(dir) || {};
+            large.push({
+              id: doc.id ?? null,
+              type: doc.type ?? null,
+              title_en: doc.title_en ?? null,
+              title_am: doc.title_am ?? null,
+              document_number: doc.document_number ?? null,
+              date: doc.date ?? null,
+              status: doc.status ?? null,
+              path: doc.path ?? null,
+              url: doc.url ?? null,
+              pdf_url: doc.pdf_url ?? null,
+              pdf: doc.pdf ?? rel,
+              file: rel,
+              bytes: size,
+              sha256: doc.sha256 ?? null,
               reason: 'exceeds-github-100mb-file-limit',
-            }));
+            });
+          }
           fs.writeFileSync(
             'corpus/large-files.json',
             JSON.stringify({ limit_mb: limitMb, count: large.length, items: large }, null, 2) + '\n',

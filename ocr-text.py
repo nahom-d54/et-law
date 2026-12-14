@@ -227,7 +227,8 @@ def main() -> None:
 
     def process(doc: dict) -> dict:
         doc_started = time.time()
-        pdf_path = out_dir / doc["pdf"]
+        pdf_rels = doc.get("pdf_parts") or [doc["pdf"]]
+        pdf_paths = [out_dir / rel for rel in pdf_rels]
         ocr_rel = f"{doc['dir']}/ocr.txt"
         ocr_path = out_dir / ocr_rel
         meta_path = out_dir / doc["dir"] / "metadata.json"
@@ -246,14 +247,23 @@ def main() -> None:
             "at": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
         }
 
-        if not pdf_path.exists():
+        missing = [rel for rel, path in zip(pdf_rels, pdf_paths) if not path.exists()]
+        if missing:
             info.update(status="missing-pdf", chars=0, pages=0,
+                        error=f"missing: {', '.join(missing)}",
                         seconds=round(time.time() - doc_started, 1))
             return info
 
         try:
-            text, pages = ocr_pdf(pdf_path, args.lang, args.dpi, args.psm,
-                                  args.page_limit)
+            texts = []
+            pages = 0
+            for path in pdf_paths:
+                part_text, part_pages = ocr_pdf(
+                    path, args.lang, args.dpi, args.psm, args.page_limit,
+                )
+                texts.append(part_text)
+                pages += part_pages
+            text = normalize("\n\n".join(texts))
         except Exception as exc:  # noqa: BLE001
             info.update(status="error", chars=0, pages=0, error=str(exc),
                         seconds=round(time.time() - doc_started, 1))

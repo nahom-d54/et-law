@@ -70,6 +70,16 @@ def extract_pdf(pdf_path: Path) -> tuple[str, int]:
     return normalize("\n".join(pages)), len(reader.pages)
 
 
+def extract_pdfs(pdf_paths: list[Path]) -> tuple[str, int]:
+    texts = []
+    total_pages = 0
+    for path in pdf_paths:
+        text, pages = extract_pdf(path)
+        texts.append(text)
+        total_pages += pages
+    return normalize("\n\n".join(texts)), total_pages
+
+
 def main() -> None:
     parser = argparse.ArgumentParser()
     parser.add_argument("--out", default="corpus", help="corpus directory")
@@ -106,13 +116,15 @@ def main() -> None:
 
     try:
         for idx, doc in enumerate(docs, 1):
-            pdf_path = out_dir / doc["pdf"]
+            pdf_rels = doc.get("pdf_parts") or [doc["pdf"]]
+            pdf_paths = [out_dir / rel for rel in pdf_rels]
             text_path = out_dir / doc["text"]
             meta_path = out_dir / doc["dir"] / "metadata.json"
             label = f"[{idx}/{len(docs)}] {doc['type']}/{doc['id']}"
 
-            if not pdf_path.exists():
-                print(f"{label} MISSING {doc['pdf']}")
+            missing = [rel for rel, path in zip(pdf_rels, pdf_paths) if not path.exists()]
+            if missing:
+                print(f"{label} MISSING {', '.join(missing)}")
                 failed += 1
                 continue
 
@@ -124,7 +136,7 @@ def main() -> None:
                     continue
             else:
                 try:
-                    text, pages = extract_pdf(pdf_path)
+                    text, pages = extract_pdfs(pdf_paths)
                 except Exception as exc:  # noqa: BLE001
                     print(f"{label} ERROR {exc}")
                     failed += 1

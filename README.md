@@ -32,8 +32,9 @@ Before the first click, commit and push `source.json`, the two scripts and the
 workflow (the corpus is committed by the workflow itself):
 
 ```bash
-git add source.json download-laws.mjs extract-text.py requirements.txt \
-        README.md .gitignore .github/workflows/download-laws.yml
+git add source.json download-laws.mjs extract-text.py shrink-pdfs.py ocr-text.py \
+        ocr-colab.ipynb requirements.txt README.md .gitignore \
+        .github/workflows/download-laws.yml
 git commit -m "Add law corpus downloader"
 git push
 ```
@@ -47,6 +48,7 @@ Then open **Actions → Download law corpus → Run workflow** and choose:
 | `concurrency` | `5` | Parallel downloads |
 | `force` | `false` | Re-download existing files |
 | `extract_text` | `true` | Run `extract-text.py` after downloading |
+| `shrink_pdfs` | `true` | Shrink/split PDFs over 95 MB before committing |
 | `publish` | `commit` | `commit` pushes the corpus to the branch (in batches); `artifact` keeps it as a downloadable workflow artifact |
 | `batch_mb` | `250` | Max size in MB of each corpus commit/push batch (commit mode) |
 
@@ -59,12 +61,15 @@ runs, and those skips are recorded in `corpus/skipped.json`.
 
 ### Repository size warning
 
-GitHub rejects files over 100 MB. The workflow skips any file larger than
-95 MB and records it in `corpus/large-files.json` (with its `pdf_url`); the
-Colab notebook downloads those PDFs directly from the source site. The full
-corpus is several GB of PDFs (check `du -sh corpus`). Batching keeps each push
-small, but the repository itself will still grow to the full corpus size. If
-that is too much:
+GitHub rejects files over 100 MB. When `shrink_pdfs` is enabled the workflow
+runs `shrink-pdfs.py` first: PDFs over 95 MB are re-compressed with pypdf,
+then Ghostscript if installed, and split into `source.pdf`, `source.part2.pdf`,
+... if they still don't fit. Only files that still exceed 95 MB (e.g. a single
+page larger than the limit) are skipped and recorded in
+`corpus/large-files.json`; the Colab notebook downloads those from the source
+site. The full corpus is several GB of PDFs (check `du -sh corpus`). Batching
+keeps each push small, but the repository itself will still grow to the full
+corpus size. If that is too much:
 
 - set `publish: artifact` (download `law-corpus` from the run page), or
 - run one type at a time, e.g. `types: law` then `types: directives,treaty`, or
@@ -83,9 +88,10 @@ corpus/
   ocr-manifest.jsonl   one line per OCR job (chars, pages, language, status)
   README.md            auto-generated summary
   <type>/<year>/<id>-<slug>/
-    source.pdf         original PDF from justice.gov.et
+    source.pdf         original PDF from justice.gov.et (or part 1 if split)
+    source.partN.pdf   extra page-range parts only when a PDF had to be split
     metadata.json      titles (en/am), proclamation number, dates, status,
-                       taxonomies, canonical URLs, sha256, provenance
+                       taxonomies, canonical URLs, sha256, shrink info, provenance
     content.txt        page summary text from the site (when present)
     text.txt           full PDF text (created by extract-text.py)
     ocr.txt            Tesseract OCR text (created by ocr-text.py)
@@ -94,6 +100,37 @@ corpus/
 `skipped.json` contains `id`, `type`, `name_en`, `name_am`, `document_number`,
 `date`, `status`, the catalog `path`, absolute `url`, `dir` and a `reason` of
 `already-downloaded`, `no-pdf` or `error`.
+
+## Shrinking large PDFs (`shrink-pdfs.py`)
+
+GitHub rejects files over 100 MiB. `shrink-pdfs.py` makes oversized PDFs fit:
+
+```bash
+python shrink-pdfs.py --out corpus                 # default limit 95 MiB
+python shrink-pdfs.py --out corpus --limit-mb 90
+python shrink-pdfs.py --out corpus --list          # show oversized PDFs only
+python shrink-pdfs.py --out corpus --force         # reprocess handled files
+```
+
+For each PDF over the limit it tries, in order:
+
+1. **pypdf** — re-save with compressed content streams and deduplicated objects.
+2. **Ghostscript** (if `gs` is on PATH) — re-distill with `/printer`, `/ebook`,
+   then `/screen` presets (downsamples scanned images).
+3. **Split** — divide the pages into parts that each fit under the limit:
+   `source.pdf`, `source.part2.pdf`, `source.part3.pdf`, ...
+
+It updates `metadata.json` (an `attachment.shrink` block and `attachment.parts`)
+and `manifest.jsonl` (`pdf_parts`), and writes `corpus/shrink-report.json`.
+`extract-text.py` and `ocr-text.py` automatically read all parts in order.
+The GitHub workflow runs this automatically before committing unless
+`shrink_pdfs` is set to false.
+
+Install Ghostscript for better image compression (optional but recommended):
+
+```bash
+sudo apt-get install -y ghostscript     # Debian/Ubuntu — installed by the workflow
+```
 
 Documents are grouped by `law`, `directives` and `treaty`, then by Gregorian
 publication year, then by `<catalog id>-<slug>`.
