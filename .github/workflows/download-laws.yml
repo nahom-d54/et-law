@@ -1,6 +1,6 @@
 name: Download law corpus
 
-# Manual trigger: Actions → "Download law corpus" → Run workflow.
+# Manual trigger: Actions -> "Download law corpus" -> Run workflow.
 on:
   workflow_dispatch:
     inputs:
@@ -124,7 +124,7 @@ jobs:
           } >> "$GITHUB_STEP_SUMMARY"
 
           if [ "${size_mb}" -gt 1800 ]; then
-            echo "::warning::Corpus is ${size} — GitHub may reject a push above ~2 GB. Consider publish=artifact or download one type per run."
+            echo "::warning::Corpus is ${size} - GitHub may reject a push above ~2 GB. Consider publish=artifact or download one type per run."
           fi
 
           big=$(find corpus -type f -size +95M -printf '%s %p\n' 2>/dev/null | sort -nr | head -5 || true)
