@@ -1,6 +1,6 @@
 # Ethiopian Law Corpus
 
-Generated from `source.json` on 2026-12-14T16:41:21.088Z.
+Generated from `source.json` on 2026-12-14T19:01:17.712Z.
 
 ## Layout
 
@@ -61,4 +61,4 @@ for (const doc of docs) {
   (`already-downloaded`, `no-pdf` or `error`).
 - For scanned/legacy PDFs run `python ocr-text.py --out corpus` (Tesseract)
   or use `ocr-colab.ipynb` on Google Colab.
-- Counts: 3729 documents, 3624 PDFs, 105 failures.
+- Counts: 3729 documents, 3721 PDFs, 3 failures.
