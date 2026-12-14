@@ -1,0 +1,169 @@
+name: Download law corpus
+
+# Manual trigger: Actions → "Download law corpus" → Run workflow.
+on:
+  workflow_dispatch:
+    inputs:
+      types:
+        description: "Comma-separated catalog types"
+        required: true
+        default: "law,directives,treaty"
+        type: string
+      limit:
+        description: "Maximum documents to download (0 = all)"
+        required: true
+        default: "0"
+        type: string
+      concurrency:
+        description: "Parallel downloads"
+        required: true
+        default: "5"
+        type: string
+      force:
+        description: "Re-download documents that already exist"
+        required: true
+        default: false
+        type: boolean
+      extract_text:
+        description: "Extract full text from PDFs with pypdf"
+        required: true
+        default: true
+        type: boolean
+      publish:
+        description: "Commit the corpus to this repo, or only keep a workflow artifact"
+        required: true
+        default: "commit"
+        type: choice
+        options:
+          - commit
+          - artifact
+
+permissions:
+  contents: write
+
+concurrency:
+  group: law-corpus-download
+  cancel-in-progress: false
+
+jobs:
+  download:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Set up Python
+        if: ${{ inputs.extract_text }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install PDF text extractor
+        if: ${{ inputs.extract_text }}
+        run: pip install -r requirements.txt
+
+      - name: Download corpus
+        shell: bash
+        run: |
+          set -euo pipefail
+          args=(--out corpus --types "${TYPES}" --concurrency "${CONCURRENCY}")
+
+          if [ "${LIMIT}" != "0" ]; then
+            args+=(--limit "${LIMIT}")
+          fi
+          if [ "${FORCE}" = "true" ]; then
+            args+=(--force)
+          fi
+
+          node download-laws.mjs "${args[@]}"
+        env:
+          TYPES: ${{ inputs.types }}
+          LIMIT: ${{ inputs.limit }}
+          CONCURRENCY: ${{ inputs.concurrency }}
+          FORCE: ${{ inputs.force }}
+
+      - name: Extract PDF text
+        if: ${{ inputs.extract_text }}
+        shell: bash
+        run: python extract-text.py --out corpus
+
+      - name: Summarize corpus
+        shell: bash
+        run: |
+          set -euo pipefail
+          docs=0
+          if [ -f corpus/manifest.jsonl ]; then
+            docs=$(wc -l < corpus/manifest.jsonl | tr -d ' ')
+          fi
+          pdfs=$(find corpus -type f -name 'source.pdf' | wc -l | tr -d ' ')
+          texts=$(find corpus -type f -name 'text.txt' | wc -l | tr -d ' ')
+          skipped=$(node -e "try{console.log(JSON.parse(require('fs').readFileSync('corpus/skipped.json','utf8')).count)}catch{console.log(0)}")
+          size=$(du -sh corpus 2>/dev/null | cut -f1 || echo "0")
+          size_mb=$(du -sm corpus 2>/dev/null | cut -f1 || echo "0")
+
+          {
+            echo "### Law corpus"
+            echo ""
+            echo "| Metric | Value |"
+            echo "| --- | --- |"
+            echo "| Manifest documents | ${docs} |"
+            echo "| PDFs downloaded | ${pdfs} |"
+            echo "| Text files extracted | ${texts} |"
+            echo "| Skipped in this run | ${skipped} |"
+            echo "| Corpus size | ${size} |"
+          } >> "$GITHUB_STEP_SUMMARY"
+
+          if [ "${size_mb}" -gt 1800 ]; then
+            echo "::warning::Corpus is ${size} — GitHub may reject a push above ~2 GB. Consider publish=artifact or download one type per run."
+          fi
+
+          big=$(find corpus -type f -size +95M -printf '%s %p\n' 2>/dev/null | sort -nr | head -5 || true)
+          if [ -n "${big}" ]; then
+            echo ""
+            echo "**Files larger than 95 MB (GitHub rejects files over 100 MB):**"
+            echo '```'
+            echo "${big}"
+            echo '```'
+            echo "::warning::Files over 100 MB cannot be committed to GitHub."
+          fi
+
+      - name: Commit corpus to repository
+        if: ${{ inputs.publish == 'commit' }}
+        shell: bash
+        run: |
+          set -euo pipefail
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          # Large binary pushes need a bigger HTTP buffer.
+          git config http.postBuffer 524288000
+
+          git add -A corpus
+
+          if git diff --cached --quiet; then
+            echo "Corpus is already up to date; nothing to commit."
+            exit 0
+          fi
+
+          docs=$(wc -l < corpus/manifest.jsonl | tr -d ' ')
+          git commit -m "Update law corpus (${docs} documents)"
+          git push origin "HEAD:${GITHUB_REF_NAME}"
+
+      - name: Upload corpus as workflow artifact
+        if: ${{ inputs.publish == 'artifact' }}
+        uses: actions/upload-artifact@v4
+        with:
+          name: law-corpus
+          path: corpus
+          compression-level: 0
+          retention-days: 30
