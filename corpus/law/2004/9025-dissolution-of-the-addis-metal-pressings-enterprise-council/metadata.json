@@ -1,0 +1,69 @@
+{
+  "id": 9025,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Dissolution of the Addis Metal Pressings Enterprise Council of Ministers Regulation",
+    "am": "የአዲስ ሜታል ፕረሲነገስ ድርጅትን ለማፍረስ የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 102/2004 · ደንብ ቁጥር 102/1996",
+  "date": "2004-04-02",
+  "date_ethiopian": "መጋቢት 24፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/dissolution-of-the-addis-metal-pressings-enterprise-council-of-ministers-regulation-regulation-no-102-2004/",
+    "canonical": "https://justice.gov.et/am/law/dissolution-of-the-addis-metal-pressings-enterprise-council-of-ministers-regulation-regulation-no-102-2004/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-102-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Corporate & Business Registration",
+      "Public Service & Governance",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4439,
+      4493,
+      4443,
+      4561,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-102-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/9025-dissolution-of-the-addis-metal-pressings-enterprise-council/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 84307,
+    "sha256": "44a49365a17cdd810d81dbbd3281650457350c99fb72fa7c5a78480174654711"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9025,
+    "path": "/law/dissolution-of-the-addis-metal-pressings-enterprise-council-of-ministers-regulation-regulation-no-102-2004/",
+    "featured_media": 9029,
+    "modified": "2026-10-23T19:20:34"
+  },
+  "paths": {
+    "dir": "law/2004/9025-dissolution-of-the-addis-metal-pressings-enterprise-council",
+    "pdf": "law/2004/9025-dissolution-of-the-addis-metal-pressings-enterprise-council/source.pdf",
+    "metadata": "law/2004/9025-dissolution-of-the-addis-metal-pressings-enterprise-council/metadata.json",
+    "text": "law/2004/9025-dissolution-of-the-addis-metal-pressings-enterprise-council/text.txt",
+    "content": "law/2004/9025-dissolution-of-the-addis-metal-pressings-enterprise-council/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:36.622Z",
+  "content": {
+    "file": "law/2004/9025-dissolution-of-the-addis-metal-pressings-enterprise-council/content.txt",
+    "chars": 284
+  }
+}

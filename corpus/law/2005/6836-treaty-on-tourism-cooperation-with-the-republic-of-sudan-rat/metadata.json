@@ -1,0 +1,63 @@
+{
+  "id": 6836,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Treaty Signed on Tourism Cooperation with the Republic of Sudan",
+    "am": "በኢ.ፌ.ዲ.ሪ መንግስትና በሱዳን ሪፐብሊክ መንግስት መካከል በቱሪዝም መስክ ትብብር ለማድረግ የተፈረመውን ስምምነት ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 437/2005 · አዋጅ ቁጥር 437/1997",
+  "date": "2005-02-07",
+  "date_ethiopian": "ጥር 30፥ 1997",
+  "ethiopian_year": 1997,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/treaty-on-tourism-cooperation-with-the-republic-of-sudan-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/treaty-on-tourism-cooperation-with-the-republic-of-sudan-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-437-1997.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Tourism and Hospitality"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4554,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-437-1997.pdf",
+    "source": "catalog",
+    "file": "law/2005/6836-treaty-on-tourism-cooperation-with-the-republic-of-sudan-rat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 119123,
+    "sha256": "1e5639f08da9ead071843504fe752c968e42aac809abc5e878d04da76af59574"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6836,
+    "path": "/law/treaty-on-tourism-cooperation-with-the-republic-of-sudan-ratification-proclamation/",
+    "featured_media": 6840,
+    "modified": "2025-04-27T11:29:07"
+  },
+  "paths": {
+    "dir": "law/2005/6836-treaty-on-tourism-cooperation-with-the-republic-of-sudan-rat",
+    "pdf": "law/2005/6836-treaty-on-tourism-cooperation-with-the-republic-of-sudan-rat/source.pdf",
+    "metadata": "law/2005/6836-treaty-on-tourism-cooperation-with-the-republic-of-sudan-rat/metadata.json",
+    "text": "law/2005/6836-treaty-on-tourism-cooperation-with-the-republic-of-sudan-rat/text.txt",
+    "content": "law/2005/6836-treaty-on-tourism-cooperation-with-the-republic-of-sudan-rat/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:00:52.193Z",
+  "content": {
+    "file": "law/2005/6836-treaty-on-tourism-cooperation-with-the-republic-of-sudan-rat/content.txt",
+    "chars": 664
+  }
+}

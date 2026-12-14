@@ -1,0 +1,63 @@
+{
+  "id": 7447,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Coffee Agreement 2001 Ratification Proclamation",
+    "am": "የዓለም አቀፍ የቡና ስምምነት 2002 ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 316/2003 · አዋጅ ቁጥር 316/1995",
+  "date": "2003-02-06",
+  "date_ethiopian": "ጥር 29፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-coffee-agreement-2001-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-coffee-agreement-2001-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-316-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Trade Regulations",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4461,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-316-1995.pdf",
+    "source": "catalog",
+    "file": "law/2003/7447-international-coffee-agreement-2001-ratification-proclamatio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 103895,
+    "sha256": "e8fc879f3b63681e48a85ae73395eb07a7e10494f324a356d5f38c88a80cc23a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7447,
+    "path": "/law/international-coffee-agreement-2001-ratification-proclamation/",
+    "featured_media": 7458,
+    "modified": "2025-05-05T13:40:40"
+  },
+  "paths": {
+    "dir": "law/2003/7447-international-coffee-agreement-2001-ratification-proclamatio",
+    "pdf": "law/2003/7447-international-coffee-agreement-2001-ratification-proclamatio/source.pdf",
+    "metadata": "law/2003/7447-international-coffee-agreement-2001-ratification-proclamatio/metadata.json",
+    "text": "law/2003/7447-international-coffee-agreement-2001-ratification-proclamatio/text.txt",
+    "content": "law/2003/7447-international-coffee-agreement-2001-ratification-proclamatio/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:18.679Z",
+  "content": {
+    "file": "law/2003/7447-international-coffee-agreement-2001-ratification-proclamatio/content.txt",
+    "chars": 500
+  }
+}

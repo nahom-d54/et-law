@@ -1,0 +1,57 @@
+{
+  "id": 6790,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Convention on the Prohibition of the Use, Stockpiling Production and Transfer of Anti-Personnel Mines and on their Destruction Ratification Proclamation",
+    "am": "ጸረ-ሰው ፈንጂዎችን መጠቀም፣ ማከማቸት፣ ማምረትና   ማስተላለፍን ለመከላከልና ጨርሶ ለማውደም የወጣውን   ስምምነት ማጽደቂያ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 428/2004 · አዋጅ ቁጥር 428/1997",
+  "date": "2004-11-25",
+  "date_ethiopian": "ህዳር 16፥ 1997",
+  "ethiopian_year": 1997,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/convention-on-the-prohibition-of-anti-personnel-mines-and-their-destruction-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/convention-on-the-prohibition-of-anti-personnel-mines-and-their-destruction-ratification-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "National Security",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4569,
+      4460,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6790,
+    "path": "/law/convention-on-the-prohibition-of-anti-personnel-mines-and-their-destruction-ratification-proclamation/",
+    "featured_media": 6792,
+    "modified": "2025-04-27T11:15:26"
+  },
+  "paths": {
+    "dir": "law/2004/6790-convention-on-the-prohibition-of-anti-personnel-mines-and-th",
+    "pdf": "law/2004/6790-convention-on-the-prohibition-of-anti-personnel-mines-and-th/source.pdf",
+    "metadata": "law/2004/6790-convention-on-the-prohibition-of-anti-personnel-mines-and-th/metadata.json",
+    "text": "law/2004/6790-convention-on-the-prohibition-of-anti-personnel-mines-and-th/text.txt",
+    "content": "law/2004/6790-convention-on-the-prohibition-of-anti-personnel-mines-and-th/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:00:34.827Z",
+  "content": {
+    "file": "law/2004/6790-convention-on-the-prohibition-of-anti-personnel-mines-and-th/content.txt",
+    "chars": 665
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

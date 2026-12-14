@@ -1,0 +1,63 @@
+{
+  "id": 12898,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Financing Agreement for Financing the Urban Water Supply a Sanitation Project Ratification Proclamation",
+    "am": "ለከተሞች መጠጥ ውሃና ሳንቴሽን ፕሮጀክት ማስፈፀሚያ ዓለም ዐቀፍ የልማት ማኅበር ብድር ለማግኘት የተፈረመ የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No.538/2007 · አዋጅ ቁጥር 538/1999",
+  "date": "2007-07-23",
+  "date_ethiopian": "ሐምሌ 16፥ 1999",
+  "ethiopian_year": 1999,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-financing-agreement-for-financing-the-urban-water-supply-a-sanitation-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-financing-agreement-for-financing-the-urban-water-supply-a-sanitation-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-538-1999.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Water Resources & Sanitation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4772,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-538-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/12898-international-development-association-financing-agreement-fo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 144429,
+    "sha256": "437c4c281b5fb35827b8074a4fbaa17b74e44888538ee86174cd3247efbd31f2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 12898,
+    "path": "/law/international-development-association-financing-agreement-for-financing-the-urban-water-supply-a-sanitation-project-ratification-proclamation/",
+    "featured_media": 12911,
+    "modified": "2025-05-05T17:12:47"
+  },
+  "paths": {
+    "dir": "law/2007/12898-international-development-association-financing-agreement-fo",
+    "pdf": "law/2007/12898-international-development-association-financing-agreement-fo/source.pdf",
+    "metadata": "law/2007/12898-international-development-association-financing-agreement-fo/metadata.json",
+    "text": "law/2007/12898-international-development-association-financing-agreement-fo/text.txt",
+    "content": "law/2007/12898-international-development-association-financing-agreement-fo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:02:58.711Z",
+  "content": {
+    "file": "law/2007/12898-international-development-association-financing-agreement-fo/content.txt",
+    "chars": 787
+  }
+}

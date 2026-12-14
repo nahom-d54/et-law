@@ -1,0 +1,61 @@
+{
+  "id": 7627,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ratification of the Protocol to the Treaty Establishing the African Economic Community Relating to the Pan-African Parliament Proclamation",
+    "am": "የመላ አፍሪካን ፓርላማ ለማቋቋም በአፍሪካ የኢኮኖሚ ማኅበረሰብ ማቋቋሚያ ስምምነት ሥር የወጣውን ፕሮቶኮል ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 332/2003 · አዋጅ ቁጥር 332/1995",
+  "date": "2003-04-29",
+  "date_ethiopian": "ሚያዝያ 21፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ratification-of-the-protocol-to-the-treaty-establishing-the-african-economic-community-relating-to-the-pan-african-parliament-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ratification-of-the-protocol-to-the-treaty-establishing-the-african-economic-community-relating-to-the-pan-african-parliament-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-332-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-332-1995.pdf",
+    "source": "catalog",
+    "file": "law/2003/7627-ratification-of-the-protocol-to-the-treaty-establishing-the/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 157418,
+    "sha256": "46a833e04c7d5a18556bc7f5f7ac45c654a3807a49f4266f999b217aee9f2c1b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7627,
+    "path": "/law/ratification-of-the-protocol-to-the-treaty-establishing-the-african-economic-community-relating-to-the-pan-african-parliament-proclamation/",
+    "featured_media": 7637,
+    "modified": "2025-05-05T15:16:17"
+  },
+  "paths": {
+    "dir": "law/2003/7627-ratification-of-the-protocol-to-the-treaty-establishing-the",
+    "pdf": "law/2003/7627-ratification-of-the-protocol-to-the-treaty-establishing-the/source.pdf",
+    "metadata": "law/2003/7627-ratification-of-the-protocol-to-the-treaty-establishing-the/metadata.json",
+    "text": "law/2003/7627-ratification-of-the-protocol-to-the-treaty-establishing-the/text.txt",
+    "content": "law/2003/7627-ratification-of-the-protocol-to-the-treaty-establishing-the/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:32.060Z",
+  "content": {
+    "file": "law/2003/7627-ratification-of-the-protocol-to-the-treaty-establishing-the/content.txt",
+    "chars": 1481
+  }
+}

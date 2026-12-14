@@ -1,0 +1,67 @@
+{
+  "id": 6451,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Council of Ministers Regulation To Amend the Ethiopian electric Power Corporation Establishment",
+    "am": "የኢትዮጵያ ኤሌክትሪክ ኃይል ኮርፖሬሽን ማቋቋሚያ ደንብ ለማሻሻል የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 140/2007 · ደንብ ቁጥር 140/1999",
+  "date": "2007-08-03",
+  "date_ethiopian": "ሐምሌ 27፥ 1999",
+  "ethiopian_year": 1999,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/council-of-ministers-regulation-to-amend-the-ethiopian-electric-power-corporation-establishment-council-of-ministers-regulation-no-140-2007/",
+    "canonical": "https://justice.gov.et/am/law/council-of-ministers-regulation-to-amend-the-ethiopian-electric-power-corporation-establishment-council-of-ministers-regulation-no-140-2007/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-140-1999.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Energy & Mining",
+      "Infrastructure & Construction",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4473,
+      4771,
+      4443,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-140-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/6451-council-of-ministers-regulation-to-amend-the-ethiopian-elect/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1398808,
+    "sha256": "aa01c9e96d708cb4c5be05806fbaadb00b84f35ec4dc384a812d3a69f0dd9473"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6451,
+    "path": "/law/council-of-ministers-regulation-to-amend-the-ethiopian-electric-power-corporation-establishment-council-of-ministers-regulation-no-140-2007/",
+    "featured_media": 6453,
+    "modified": "2025-04-16T09:49:29"
+  },
+  "paths": {
+    "dir": "law/2007/6451-council-of-ministers-regulation-to-amend-the-ethiopian-elect",
+    "pdf": "law/2007/6451-council-of-ministers-regulation-to-amend-the-ethiopian-elect/source.pdf",
+    "metadata": "law/2007/6451-council-of-ministers-regulation-to-amend-the-ethiopian-elect/metadata.json",
+    "text": "law/2007/6451-council-of-ministers-regulation-to-amend-the-ethiopian-elect/text.txt",
+    "content": "law/2007/6451-council-of-ministers-regulation-to-amend-the-ethiopian-elect/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:02:59.812Z",
+  "content": {
+    "file": "law/2007/6451-council-of-ministers-regulation-to-amend-the-ethiopian-elect/content.txt",
+    "chars": 282
+  }
+}

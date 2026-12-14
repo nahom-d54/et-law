@@ -1,0 +1,61 @@
+{
+  "id": 7421,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Definition of Powers and Duties of the Executive Organs of the Federal Democratic Republic of Ethiopia (Amendment) Proclamation",
+    "am": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ አስፈፃሚ  አካላትን ሥልጣንና ተግባር ለመወሰን የወጣ ማሻሻያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 465/2005 · አዋጅ ቁጥር 465/1997",
+  "date": "2005-06-30",
+  "date_ethiopian": "ሰኔ 23፥ 1997",
+  "ethiopian_year": 1997,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation-8/",
+    "canonical": "https://justice.gov.et/am/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation-8/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-465-1997.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Legislative Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4595,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-465-1997.pdf",
+    "source": "catalog",
+    "file": "law/2005/7421-definition-of-powers-and-duties-of-the-executive-organs-of-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 94123,
+    "sha256": "7417280824f1aaeac7201a18879eaf239a7e900b80a70d8377d8e26c532a8cd2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7421,
+    "path": "/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation-8/",
+    "featured_media": 7443,
+    "modified": "2025-04-27T13:20:47"
+  },
+  "paths": {
+    "dir": "law/2005/7421-definition-of-powers-and-duties-of-the-executive-organs-of-t",
+    "pdf": "law/2005/7421-definition-of-powers-and-duties-of-the-executive-organs-of-t/source.pdf",
+    "metadata": "law/2005/7421-definition-of-powers-and-duties-of-the-executive-organs-of-t/metadata.json",
+    "text": "law/2005/7421-definition-of-powers-and-duties-of-the-executive-organs-of-t/text.txt",
+    "content": "law/2005/7421-definition-of-powers-and-duties-of-the-executive-organs-of-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:32.759Z",
+  "content": {
+    "file": "law/2005/7421-definition-of-powers-and-duties-of-the-executive-organs-of-t/content.txt",
+    "chars": 335
+  }
+}

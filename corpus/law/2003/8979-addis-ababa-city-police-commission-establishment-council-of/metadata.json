@@ -1,0 +1,71 @@
+{
+  "id": 8979,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Addis Ababa City Police Commission Establishment Council of Ministers Regulation",
+    "am": "የአዲስ አበባ ከተማ ፖሊስ ኮሚሽን ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 96/2003 · ደንብ ቁጥር 96/1996",
+  "date": "2003-11-07",
+  "date_ethiopian": "ጥቅምት 27፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/addis-ababa-city-police-commission-establishment-council-of-ministers-regulation-regulation-no-96-2003/",
+    "canonical": "https://justice.gov.et/am/law/addis-ababa-city-police-commission-establishment-council-of-ministers-regulation-regulation-no-96-2003/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-96-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Criminal & Procedure",
+      "Federalism & Regional States",
+      "Law Enforcement & Policing",
+      "Public Service & Governance",
+      "Security"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4454,
+      4441,
+      4608,
+      4443,
+      4215,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-96-1996.pdf",
+    "source": "catalog",
+    "file": "law/2003/8979-addis-ababa-city-police-commission-establishment-council-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 403404,
+    "sha256": "875b6c0d088f870a547100232374a842cbdc553eb5bb689c3d7cb1134c34e3b2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8979,
+    "path": "/law/addis-ababa-city-police-commission-establishment-council-of-ministers-regulation-regulation-no-96-2003/",
+    "featured_media": 9002,
+    "modified": "2025-05-05T15:05:40"
+  },
+  "paths": {
+    "dir": "law/2003/8979-addis-ababa-city-police-commission-establishment-council-of",
+    "pdf": "law/2003/8979-addis-ababa-city-police-commission-establishment-council-of/source.pdf",
+    "metadata": "law/2003/8979-addis-ababa-city-police-commission-establishment-council-of/metadata.json",
+    "text": "law/2003/8979-addis-ababa-city-police-commission-establishment-council-of/text.txt",
+    "content": "law/2003/8979-addis-ababa-city-police-commission-establishment-council-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:09.621Z",
+  "content": {
+    "file": "law/2003/8979-addis-ababa-city-police-commission-establishment-council-of/content.txt",
+    "chars": 274
+  }
+}

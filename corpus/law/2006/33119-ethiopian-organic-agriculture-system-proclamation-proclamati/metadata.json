@@ -1,0 +1,61 @@
+{
+  "id": 33119,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Organic Agriculture System Proclamation",
+    "am": "የኢትዮጵያ የተፈጥሮ ግብርና ሥርዓት አዋጅ"
+  },
+  "document_number": "Proclamation No. 488/2006 · አዋጅ ቁጥር 488/1998",
+  "date": "2006-03-08",
+  "date_ethiopian": "መጋቢት 30፥ 1998",
+  "ethiopian_year": 1998,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-organic-agriculture-system-proclamation-proclamation-no-488-2006/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-organic-agriculture-system-proclamation-proclamation-no-488-2006/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/05/አዋጅ-ቁጥር-488-1998.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Agriculture"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4217,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/05/አዋጅ-ቁጥር-488-1998.pdf",
+    "source": "featured_media",
+    "file": "law/2006/33119-ethiopian-organic-agriculture-system-proclamation-proclamati/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 248905,
+    "sha256": "9ddb4d158a5f5e6a909891f990366d7efd638f975f12d260c9868969a6f90ebf"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 33119,
+    "path": "/law/ethiopian-organic-agriculture-system-proclamation-proclamation-no-488-2006/",
+    "featured_media": 33120,
+    "modified": "2025-08-21T16:38:32"
+  },
+  "paths": {
+    "dir": "law/2006/33119-ethiopian-organic-agriculture-system-proclamation-proclamati",
+    "pdf": "law/2006/33119-ethiopian-organic-agriculture-system-proclamation-proclamati/source.pdf",
+    "metadata": "law/2006/33119-ethiopian-organic-agriculture-system-proclamation-proclamati/metadata.json",
+    "text": "law/2006/33119-ethiopian-organic-agriculture-system-proclamation-proclamati/text.txt",
+    "content": "law/2006/33119-ethiopian-organic-agriculture-system-proclamation-proclamati/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:02:01.201Z",
+  "content": {
+    "file": "law/2006/33119-ethiopian-organic-agriculture-system-proclamation-proclamati/content.txt",
+    "chars": 1983
+  }
+}

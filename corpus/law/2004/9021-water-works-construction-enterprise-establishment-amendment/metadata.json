@@ -1,0 +1,67 @@
+{
+  "id": 9021,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Water Works Construction Enterprise Establishment (Amendment) Council of Ministers Regulation",
+    "am": "የውሃ ሥራዎች ኮንስትራክሽን ድርጅት ማቋቋሚያ (ማሻሻያ) ደንብ"
+  },
+  "document_number": "Regulation No. 109/2004 · ደንብ ቁጥር 109/1996",
+  "date": "2004-08-23",
+  "date_ethiopian": "ነሐሴ 17፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/water-works-construction-enterprise-establishment-amendment-council-of-ministers-regulation-regulation-no-109-2004/",
+    "canonical": "https://justice.gov.et/am/law/water-works-construction-enterprise-establishment-amendment-council-of-ministers-regulation-regulation-no-109-2004/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-109-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Corporate & Business Registration",
+      "Infrastructure & Construction",
+      "Water Resources & Sanitation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4493,
+      4771,
+      4772,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-109-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/9021-water-works-construction-enterprise-establishment-amendment/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 124763,
+    "sha256": "5f0f2750e5ff0fed2ec5d6861ab122a657d13f387d30a5afb1f08623cfc3cfc8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9021,
+    "path": "/law/water-works-construction-enterprise-establishment-amendment-council-of-ministers-regulation-regulation-no-109-2004/",
+    "featured_media": 9039,
+    "modified": "2025-04-12T04:10:57"
+  },
+  "paths": {
+    "dir": "law/2004/9021-water-works-construction-enterprise-establishment-amendment",
+    "pdf": "law/2004/9021-water-works-construction-enterprise-establishment-amendment/source.pdf",
+    "metadata": "law/2004/9021-water-works-construction-enterprise-establishment-amendment/metadata.json",
+    "text": "law/2004/9021-water-works-construction-enterprise-establishment-amendment/text.txt",
+    "content": "law/2004/9021-water-works-construction-enterprise-establishment-amendment/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:58.974Z",
+  "content": {
+    "file": "law/2004/9021-water-works-construction-enterprise-establishment-amendment/content.txt",
+    "chars": 297
+  }
+}

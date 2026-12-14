@@ -1,0 +1,63 @@
+{
+  "id": 38059,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Saudi Fund for Development Loan Agreement for Financing Azezo-Metema Road Project Ratification Proclamation No.476/2005.",
+    "am": "ለአዘዞ-መተማ የመንገድ ሥራ ፕሮጀክት ማስፈጸሚያ የሚውል ብድር ለማገኘት ከሳዑዲ የልማት ፈንድ ጋር የተፈረመው የብድር ስምምነት ማጽደቂያ አዋጅ ቁጥር 476/1998"
+  },
+  "document_number": "Proclamation No.476/2005. · አዋጅ ቁጥር 476/1998",
+  "date": "2005-11-17",
+  "date_ethiopian": "ህዳር 8፥ 1998",
+  "ethiopian_year": 1998,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/saudi-fund-for-development-loan-agreement-for-financing-azezo-metema-road-project-ratification-proclamation-no-476-2005/",
+    "canonical": "https://justice.gov.et/am/law/saudi-fund-for-development-loan-agreement-for-financing-azezo-metema-road-project-ratification-proclamation-no-476-2005/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2005/11/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-476-1998.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2005/11/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-476-1998.pdf",
+    "source": "catalog",
+    "file": "law/2005/38059-saudi-fund-for-development-loan-agreement-for-financing-azez/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 368684,
+    "sha256": "d8823f015efd79fcffa89baa2c526d1bdc3743858b41fbe7132dde5726e5befe"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 38059,
+    "path": "/law/saudi-fund-for-development-loan-agreement-for-financing-azezo-metema-road-project-ratification-proclamation-no-476-2005/",
+    "featured_media": 44165,
+    "modified": "2026-11-17T14:36:41"
+  },
+  "paths": {
+    "dir": "law/2005/38059-saudi-fund-for-development-loan-agreement-for-financing-azez",
+    "pdf": "law/2005/38059-saudi-fund-for-development-loan-agreement-for-financing-azez/source.pdf",
+    "metadata": "law/2005/38059-saudi-fund-for-development-loan-agreement-for-financing-azez/metadata.json",
+    "text": "law/2005/38059-saudi-fund-for-development-loan-agreement-for-financing-azez/text.txt",
+    "content": "law/2005/38059-saudi-fund-for-development-loan-agreement-for-financing-azez/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:46.548Z",
+  "content": {
+    "file": "law/2005/38059-saudi-fund-for-development-loan-agreement-for-financing-azez/content.txt",
+    "chars": 651
+  }
+}

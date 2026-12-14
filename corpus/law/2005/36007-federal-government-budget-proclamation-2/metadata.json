@@ -1,0 +1,61 @@
+{
+  "id": 36007,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Government Budget Proclamation",
+    "am": "የፌዴራል መንግሥት የበጀት አዋጅ"
+  },
+  "document_number": "Proclamation No.469/2005 · አዋጅ ቁጥር 469/1997",
+  "date": "2005-07-08",
+  "date_ethiopian": "ሐምሌ 1÷ 1997",
+  "ethiopian_year": 1997,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-government-budget-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/federal-government-budget-proclamation-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/469.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/469.pdf",
+    "source": "catalog",
+    "file": "law/2005/36007-federal-government-budget-proclamation-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2546312,
+    "sha256": "4f5c0879636e1034cf4426de161b1c240ff2dfa7b4455be4660ad01419c36dd7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36007,
+    "path": "/law/federal-government-budget-proclamation-2/",
+    "featured_media": 36010,
+    "modified": "2026-11-17T14:36:45"
+  },
+  "paths": {
+    "dir": "law/2005/36007-federal-government-budget-proclamation-2",
+    "pdf": "law/2005/36007-federal-government-budget-proclamation-2/source.pdf",
+    "metadata": "law/2005/36007-federal-government-budget-proclamation-2/metadata.json",
+    "text": "law/2005/36007-federal-government-budget-proclamation-2/text.txt",
+    "content": "law/2005/36007-federal-government-budget-proclamation-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:35.735Z",
+  "content": {
+    "file": "law/2005/36007-federal-government-budget-proclamation-2/content.txt",
+    "chars": 488
+  }
+}

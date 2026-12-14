@@ -1,0 +1,61 @@
+{
+  "id": 33165,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Sugar Development Agency Establishment Proclamation",
+    "am": "የኢትዮጵያ ስኳር ልማት ኤጀንሲ ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 504/2006 · አዋጅ ቁጥር 504/1998",
+  "date": "2006-07-27",
+  "date_ethiopian": "ሐምሌ 20፥ 1998",
+  "ethiopian_year": 1998,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-sugar-development-agency-establishment-proclamation-proclamation-no-504-2006/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-sugar-development-agency-establishment-proclamation-proclamation-no-504-2006/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-504-1998.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Development"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4242,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-504-1998.pdf",
+    "source": "catalog",
+    "file": "law/2006/33165-ethiopian-sugar-development-agency-establishment-proclamatio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 288060,
+    "sha256": "9025e1d8796d23fe8699c15bcd3fbfcd3b7cbd2ada47510e508d14e470356269"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 33165,
+    "path": "/law/ethiopian-sugar-development-agency-establishment-proclamation-proclamation-no-504-2006/",
+    "featured_media": 33166,
+    "modified": "2026-10-24T08:24:37"
+  },
+  "paths": {
+    "dir": "law/2006/33165-ethiopian-sugar-development-agency-establishment-proclamatio",
+    "pdf": "law/2006/33165-ethiopian-sugar-development-agency-establishment-proclamatio/source.pdf",
+    "metadata": "law/2006/33165-ethiopian-sugar-development-agency-establishment-proclamatio/metadata.json",
+    "text": "law/2006/33165-ethiopian-sugar-development-agency-establishment-proclamatio/text.txt",
+    "content": "law/2006/33165-ethiopian-sugar-development-agency-establishment-proclamatio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:02:13.391Z",
+  "content": {
+    "file": "law/2006/33165-ethiopian-sugar-development-agency-establishment-proclamatio/content.txt",
+    "chars": 549
+  }
+}

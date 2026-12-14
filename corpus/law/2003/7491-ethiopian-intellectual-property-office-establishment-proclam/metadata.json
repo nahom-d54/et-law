@@ -1,0 +1,63 @@
+{
+  "id": 7491,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Intellectual Property Office Establishment Proclamation",
+    "am": "የኢትዮጵያ አእምሯዊ ንብረት ጽሕፈት ቤት ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 320/2003 · አዋጅ ቁጥር 320/1995",
+  "date": "2003-04-08",
+  "date_ethiopian": "መጋቢት 30፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-intellectual-property-office-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-intellectual-property-office-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-320-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Intellectual Property (Patents, Trademarks, Copyrights)"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4489,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-320-1995.pdf",
+    "source": "catalog",
+    "file": "law/2003/7491-ethiopian-intellectual-property-office-establishment-proclam/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 466230,
+    "sha256": "492f49fadfd6521180e4c603832d051b11d78120bfb163d32675ac3e705f5dd9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7491,
+    "path": "/law/ethiopian-intellectual-property-office-establishment-proclamation/",
+    "featured_media": 7495,
+    "modified": "2025-05-05T13:42:04"
+  },
+  "paths": {
+    "dir": "law/2003/7491-ethiopian-intellectual-property-office-establishment-proclam",
+    "pdf": "law/2003/7491-ethiopian-intellectual-property-office-establishment-proclam/source.pdf",
+    "metadata": "law/2003/7491-ethiopian-intellectual-property-office-establishment-proclam/metadata.json",
+    "text": "law/2003/7491-ethiopian-intellectual-property-office-establishment-proclam/text.txt",
+    "content": "law/2003/7491-ethiopian-intellectual-property-office-establishment-proclam/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:23.394Z",
+  "content": {
+    "file": "law/2003/7491-ethiopian-intellectual-property-office-establishment-proclam/content.txt",
+    "chars": 417
+  }
+}

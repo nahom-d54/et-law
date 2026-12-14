@@ -1,0 +1,61 @@
+{
+  "id": 6815,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Protocol for the Inter-Parliamentary Union of IGAD Member States Ratification Proclamation",
+    "am": "የኢጋድ አባል ሀገራት በይነ-ፖርላሜንታዊ ህብረት መመስረቻ ፕሮቶኮል ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 396/2003 · አዋጅ ቁጥር 396/1996",
+  "date": "2004-03-25",
+  "date_ethiopian": "መጋቢት 16፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/protocol-for-the-inter-parliamentary-union-of-igad-member-states-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/protocol-for-the-inter-parliamentary-union-of-igad-member-states-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-396-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-396-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/6815-protocol-for-the-inter-parliamentary-union-of-igad-member-st/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 167703,
+    "sha256": "53a9d6643a8d5201cf20e81ae9006656676d42c35990a338eaf4d2a6bdcf461a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6815,
+    "path": "/law/protocol-for-the-inter-parliamentary-union-of-igad-member-states-ratification-proclamation/",
+    "featured_media": 6819,
+    "modified": "2025-05-05T16:32:58"
+  },
+  "paths": {
+    "dir": "law/2004/6815-protocol-for-the-inter-parliamentary-union-of-igad-member-st",
+    "pdf": "law/2004/6815-protocol-for-the-inter-parliamentary-union-of-igad-member-st/source.pdf",
+    "metadata": "law/2004/6815-protocol-for-the-inter-parliamentary-union-of-igad-member-st/metadata.json",
+    "text": "law/2004/6815-protocol-for-the-inter-parliamentary-union-of-igad-member-st/text.txt",
+    "content": "law/2004/6815-protocol-for-the-inter-parliamentary-union-of-igad-member-st/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:34.375Z",
+  "content": {
+    "file": "law/2004/6815-protocol-for-the-inter-parliamentary-union-of-igad-member-st/content.txt",
+    "chars": 1030
+  }
+}

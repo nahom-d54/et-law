@@ -1,0 +1,63 @@
+{
+  "id": 7682,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The African Development Fund Loan Agreement for Financing the Harar Water Supply and Sanitation project Ratification Proclamation",
+    "am": "ለሐረር ከተማ የንፁህ ውሃ አቅርቦት ፕሮጀክት ማስፈፀሚያ ከአፍሪካ ልማት ፈንድ ብድር ለማግኘት የተፈረመ የብድር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No.340/2003 · አዋጅ ቁጥር 340/1995",
+  "date": "2003-05-22",
+  "date_ethiopian": "ግንቦት 14፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-african-development-fund-loan-agreement-for-financing-the-harar-water-supply-and-sanitation-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-african-development-fund-loan-agreement-for-financing-the-harar-water-supply-and-sanitation-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-340-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Water Resources & Sanitation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4772,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-340-1995.pdf",
+    "source": "catalog",
+    "file": "law/2003/7682-the-african-development-fund-loan-agreement-for-financing-th/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 249622,
+    "sha256": "b1b13ba6c518874359c628ec0808a3766672d7acb86702cbdaffa872747beff1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7682,
+    "path": "/law/the-african-development-fund-loan-agreement-for-financing-the-harar-water-supply-and-sanitation-project-ratification-proclamation/",
+    "featured_media": 7683,
+    "modified": "2025-05-05T15:18:51"
+  },
+  "paths": {
+    "dir": "law/2003/7682-the-african-development-fund-loan-agreement-for-financing-th",
+    "pdf": "law/2003/7682-the-african-development-fund-loan-agreement-for-financing-th/source.pdf",
+    "metadata": "law/2003/7682-the-african-development-fund-loan-agreement-for-financing-th/metadata.json",
+    "text": "law/2003/7682-the-african-development-fund-loan-agreement-for-financing-th/text.txt",
+    "content": "law/2003/7682-the-african-development-fund-loan-agreement-for-financing-th/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:37.937Z",
+  "content": {
+    "file": "law/2003/7682-the-african-development-fund-loan-agreement-for-financing-th/content.txt",
+    "chars": 830
+  }
+}

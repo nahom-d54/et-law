@@ -1,0 +1,63 @@
+{
+  "id": 12927,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Agreement on Customs Cooperation and Anti-Smuggling and Illicit Trafficking between the member States of the Sana'a Forum Ratification Proclamation",
+    "am": "በሰነዓ ፎረም አባል አገራት መካከል በጉምሩክ ዙሪያ በጋራ ለመሥራትና ኮንትሮባንዳንና ሕገ-ወጥ ንግድን ለመከላከል የተደረገው የትብብር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No.540/2007 · አዋጅ ቁጥር 540/1999",
+  "date": "2007-08-21",
+  "date_ethiopian": "ነሐሴ 15፥ 1999",
+  "ethiopian_year": 1999,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agreement-on-customs-cooperation-and-anti-smuggling-and-illicit-trafficking-between-the-member-states-of-the-sanaa-forum-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/agreement-on-customs-cooperation-and-anti-smuggling-and-illicit-trafficking-between-the-member-states-of-the-sanaa-forum-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-540-1999.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4575,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-540-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/12927-agreement-on-customs-cooperation-and-anti-smuggling-and-illi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 114294,
+    "sha256": "c368450d114b020f40bf0c2516476aad61109bfc5c39f63d39379293b586233d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 12927,
+    "path": "/law/agreement-on-customs-cooperation-and-anti-smuggling-and-illicit-trafficking-between-the-member-states-of-the-sanaa-forum-ratification-proclamation/",
+    "featured_media": 12931,
+    "modified": "2025-05-05T17:13:35"
+  },
+  "paths": {
+    "dir": "law/2007/12927-agreement-on-customs-cooperation-and-anti-smuggling-and-illi",
+    "pdf": "law/2007/12927-agreement-on-customs-cooperation-and-anti-smuggling-and-illi/source.pdf",
+    "metadata": "law/2007/12927-agreement-on-customs-cooperation-and-anti-smuggling-and-illi/metadata.json",
+    "text": "law/2007/12927-agreement-on-customs-cooperation-and-anti-smuggling-and-illi/text.txt",
+    "content": "law/2007/12927-agreement-on-customs-cooperation-and-anti-smuggling-and-illi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:01.135Z",
+  "content": {
+    "file": "law/2007/12927-agreement-on-customs-cooperation-and-anti-smuggling-and-illi/content.txt",
+    "chars": 507
+  }
+}

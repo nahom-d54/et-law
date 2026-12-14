@@ -1,0 +1,63 @@
+{
+  "id": 6543,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Nationality Proclamation",
+    "am": "የኢትዮጵያ ዜግነት አዋጅ"
+  },
+  "document_number": "Proclamation No. 378/2003 · አዋጅ ቁጥር 378/1996",
+  "date": "2003-12-23",
+  "date_ethiopian": "ታህሳሰ 13፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-nationality-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-nationality-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-378-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Citizenship & Immigration",
+      "National Identity & International Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4768,
+      4505,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-378-1996.pdf",
+    "source": "catalog",
+    "file": "law/2003/6543-ethiopian-nationality-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 552260,
+    "sha256": "16d859bc5817e645e68b59f0daa53d88edb889fa1d7fb36bfa47c6fcba5e2fd1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6543,
+    "path": "/law/ethiopian-nationality-proclamation/",
+    "featured_media": 6545,
+    "modified": "2025-05-05T16:10:26"
+  },
+  "paths": {
+    "dir": "law/2003/6543-ethiopian-nationality-proclamation",
+    "pdf": "law/2003/6543-ethiopian-nationality-proclamation/source.pdf",
+    "metadata": "law/2003/6543-ethiopian-nationality-proclamation/metadata.json",
+    "text": "law/2003/6543-ethiopian-nationality-proclamation/text.txt",
+    "content": "law/2003/6543-ethiopian-nationality-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:11.606Z",
+  "content": {
+    "file": "law/2003/6543-ethiopian-nationality-proclamation/content.txt",
+    "chars": 298
+  }
+}

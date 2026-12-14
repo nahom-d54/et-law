@@ -1,0 +1,63 @@
+{
+  "id": 6878,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "1997 Fiscal Year Supplementary Budget Proclamation",
+    "am": "1997 በጀት ዓመት የፌዴራል መንግስት ተጨማሪ በጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 444/2005 · አዋጅ ቁጥር 444/1997",
+  "date": "2005-05-05",
+  "date_ethiopian": "ሚያዝያ 27፥ 1997",
+  "ethiopian_year": 1997,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/1997-fiscal-year-supplementary-budget-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/1997-fiscal-year-supplementary-budget-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-444-1997.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting",
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      4582,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-444-1997.pdf",
+    "source": "catalog",
+    "file": "law/2005/6878-1997-fiscal-year-supplementary-budget-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 613653,
+    "sha256": "b64d7667f3c57cb612972eaa1840a60300b8a8f44bc04386d5275e16cf819fd8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6878,
+    "path": "/law/1997-fiscal-year-supplementary-budget-proclamation/",
+    "featured_media": 6883,
+    "modified": "2025-04-27T12:34:12"
+  },
+  "paths": {
+    "dir": "law/2005/6878-1997-fiscal-year-supplementary-budget-proclamation",
+    "pdf": "law/2005/6878-1997-fiscal-year-supplementary-budget-proclamation/source.pdf",
+    "metadata": "law/2005/6878-1997-fiscal-year-supplementary-budget-proclamation/metadata.json",
+    "text": "law/2005/6878-1997-fiscal-year-supplementary-budget-proclamation/text.txt",
+    "content": "law/2005/6878-1997-fiscal-year-supplementary-budget-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:12.051Z",
+  "content": {
+    "file": "law/2005/6878-1997-fiscal-year-supplementary-budget-proclamation/content.txt",
+    "chars": 270
+  }
+}

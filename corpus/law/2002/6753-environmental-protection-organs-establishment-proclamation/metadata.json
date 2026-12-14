@@ -1,0 +1,63 @@
+{
+  "id": 6753,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Environmental Protection Organs Establishment Proclamation",
+    "am": "የአካባቢ ጥበቃ አካላት ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 295/2002 · አዋጅ ቁጥር 295/1995",
+  "date": "2002-10-31",
+  "date_ethiopian": "ጥቅምት 21፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/environmental-protection-organs-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/environmental-protection-organs-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-295-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Environmental Protection & Sustainability",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4476,
+      26425,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-295-1995.pdf",
+    "source": "catalog",
+    "file": "law/2002/6753-environmental-protection-organs-establishment-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 620636,
+    "sha256": "8d82ef272e5c477f7f474afa69327e0a2d4f06b5cccfc9d2aca3092c9bed4900"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6753,
+    "path": "/law/environmental-protection-organs-establishment-proclamation/",
+    "featured_media": 6762,
+    "modified": "2025-04-27T08:30:25"
+  },
+  "paths": {
+    "dir": "law/2002/6753-environmental-protection-organs-establishment-proclamation",
+    "pdf": "law/2002/6753-environmental-protection-organs-establishment-proclamation/source.pdf",
+    "metadata": "law/2002/6753-environmental-protection-organs-establishment-proclamation/metadata.json",
+    "text": "law/2002/6753-environmental-protection-organs-establishment-proclamation/text.txt",
+    "content": "law/2002/6753-environmental-protection-organs-establishment-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:00.989Z",
+  "content": {
+    "file": "law/2002/6753-environmental-protection-organs-establishment-proclamation/content.txt",
+    "chars": 692
+  }
+}

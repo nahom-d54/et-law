@@ -1,0 +1,69 @@
+{
+  "id": 8829,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Regulations to Provide for the Re-Establishment of the Ethiopian Civil Service College",
+    "am": "የኢትዮጵያ ሲቪል ሰርቪስ ኮሌጅን እንደገና ለማቋቋም የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 121/2006 · ደንብ ቁጥር 121/1998",
+  "date": "2006-01-20",
+  "date_ethiopian": "ጥር 12፥ 1998",
+  "ethiopian_year": 1998,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/regulations-to-provide-for-the-re-establishment-of-the-ethiopian-civil-service-college-council-of-ministers-charter-regulations-no-121-2006/",
+    "canonical": "https://justice.gov.et/am/law/regulations-to-provide-for-the-re-establishment-of-the-ethiopian-civil-service-college-council-of-ministers-charter-regulations-no-121-2006/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-121-1998.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Public Service & Governance",
+      "Social & Welfare"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4471,
+      4590,
+      4443,
+      4576,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-121-1998.pdf",
+    "source": "catalog",
+    "file": "law/2006/8829-regulations-to-provide-for-the-re-establishment-of-the-ethio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 820169,
+    "sha256": "fdf2344f55090bde32e10ce0aa8b7cd4606836b0e1ffa63d11872bdefab5f8e3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8829,
+    "path": "/law/regulations-to-provide-for-the-re-establishment-of-the-ethiopian-civil-service-college-council-of-ministers-charter-regulations-no-121-2006/",
+    "featured_media": 8831,
+    "modified": "2025-04-12T04:22:31"
+  },
+  "paths": {
+    "dir": "law/2006/8829-regulations-to-provide-for-the-re-establishment-of-the-ethio",
+    "pdf": "law/2006/8829-regulations-to-provide-for-the-re-establishment-of-the-ethio/source.pdf",
+    "metadata": "law/2006/8829-regulations-to-provide-for-the-re-establishment-of-the-ethio/metadata.json",
+    "text": "law/2006/8829-regulations-to-provide-for-the-re-establishment-of-the-ethio/text.txt",
+    "content": "law/2006/8829-regulations-to-provide-for-the-re-establishment-of-the-ethio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:52.059Z",
+  "content": {
+    "file": "law/2006/8829-regulations-to-provide-for-the-re-establishment-of-the-ethio/content.txt",
+    "chars": 282
+  }
+}

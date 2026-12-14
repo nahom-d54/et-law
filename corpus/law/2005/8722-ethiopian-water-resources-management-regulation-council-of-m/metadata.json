@@ -1,0 +1,65 @@
+{
+  "id": 8722,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Water Resources Management Council of Ministers Regulation",
+    "am": "ስለውሃ ሀብት አስተዳደር የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 115/2005 · ደንብ ቁጥር 115/1997",
+  "date": "2005-03-29",
+  "date_ethiopian": "መጋቢት 20፥ 1997",
+  "ethiopian_year": 1997,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-water-resources-management-regulation-council-of-ministers-regulation-no-115-2005/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-water-resources-management-regulation-council-of-ministers-regulation-no-115-2005/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-115-1997.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Environment & Natural Resources",
+      "Land & Environment",
+      "Water & Natural Resources Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4500,
+      4456,
+      4478,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-115-1997.pdf",
+    "source": "catalog",
+    "file": "law/2005/8722-ethiopian-water-resources-management-regulation-council-of-m/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1209517,
+    "sha256": "9a0a77373a0ef4fad9fc0f377c0e4effd7678707c3feb48dbc87aead538c003c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8722,
+    "path": "/law/ethiopian-water-resources-management-regulation-council-of-ministers-regulation-no-115-2005/",
+    "featured_media": 8723,
+    "modified": "2025-04-16T03:57:13"
+  },
+  "paths": {
+    "dir": "law/2005/8722-ethiopian-water-resources-management-regulation-council-of-m",
+    "pdf": "law/2005/8722-ethiopian-water-resources-management-regulation-council-of-m/source.pdf",
+    "metadata": "law/2005/8722-ethiopian-water-resources-management-regulation-council-of-m/metadata.json",
+    "text": "law/2005/8722-ethiopian-water-resources-management-regulation-council-of-m/text.txt",
+    "content": "law/2005/8722-ethiopian-water-resources-management-regulation-council-of-m/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:00.822Z",
+  "content": {
+    "file": "law/2005/8722-ethiopian-water-resources-management-regulation-council-of-m/content.txt",
+    "chars": 300
+  }
+}

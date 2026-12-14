@@ -1,0 +1,61 @@
+{
+  "id": 33110,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Security Cooperation Between the Federal Democratic Republic of Ethiopia and the Republic of Yemen Agreement Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግሥት እና በየመን ሪፐብሊክ መንግሥት መካከል የተደረገ የደኅንነት ትብብር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 485/2006 · አዋጅ ቁጥር 485/1998",
+  "date": "2006-02-20",
+  "date_ethiopian": "የካቲት 13፥ 1998",
+  "ethiopian_year": 1998,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/the-security-cooperation-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-yemen-agreement-ratification-proclamation-proclamation-no-485-2006/",
+    "canonical": "https://justice.gov.et/am/law/the-security-cooperation-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-yemen-agreement-ratification-proclamation-proclamation-no-485-2006/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-485-1998.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-485-1998.pdf",
+    "source": "catalog",
+    "file": "law/2006/33110-the-security-cooperation-between-the-federal-democratic-repu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 170426,
+    "sha256": "2862ed801fac04df418c302f87c408dd4ac6f6d6a7d67e837dedbef6058dfb26"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 33110,
+    "path": "/law/the-security-cooperation-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-yemen-agreement-ratification-proclamation-proclamation-no-485-2006/",
+    "featured_media": 33111,
+    "modified": "2026-11-17T14:36:35"
+  },
+  "paths": {
+    "dir": "law/2006/33110-the-security-cooperation-between-the-federal-democratic-repu",
+    "pdf": "law/2006/33110-the-security-cooperation-between-the-federal-democratic-repu/source.pdf",
+    "metadata": "law/2006/33110-the-security-cooperation-between-the-federal-democratic-repu/metadata.json",
+    "text": "law/2006/33110-the-security-cooperation-between-the-federal-democratic-repu/text.txt",
+    "content": "law/2006/33110-the-security-cooperation-between-the-federal-democratic-repu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:57.205Z",
+  "content": {
+    "file": "law/2006/33110-the-security-cooperation-between-the-federal-democratic-repu/content.txt",
+    "chars": 497
+  }
+}

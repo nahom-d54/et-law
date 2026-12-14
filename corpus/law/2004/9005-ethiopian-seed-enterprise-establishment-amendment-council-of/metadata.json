@@ -1,0 +1,71 @@
+{
+  "id": 9005,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Seed Enterprise Establishment (Amendment) Council of Ministers Regulation",
+    "am": "የኢትዮጵያ ምርጥ ዘር ድርጅት ማቋቋሚያ (ማሻሻያ) የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 100/2004 · ደንብ ቁጥር 100/1996",
+  "date": "2004-02-25",
+  "date_ethiopian": "የካቲት 17፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-seed-enterprise-establishment-amendment-council-of-ministers-regulation-regulation-no-100-2004/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-seed-enterprise-establishment-amendment-council-of-ministers-regulation-regulation-no-100-2004/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-100-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Biodiversity & Conservation",
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Corporate & Business Registration",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4557,
+      4600,
+      4453,
+      4439,
+      4493,
+      4443,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-100-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/9005-ethiopian-seed-enterprise-establishment-amendment-council-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 85709,
+    "sha256": "9d4bca87159d1617204e0d1e3a376a47cc3e14a8ac374b9bb191906347e2d0f3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9005,
+    "path": "/law/ethiopian-seed-enterprise-establishment-amendment-council-of-ministers-regulation-regulation-no-100-2004/",
+    "featured_media": 9016,
+    "modified": "2026-10-23T19:19:47"
+  },
+  "paths": {
+    "dir": "law/2004/9005-ethiopian-seed-enterprise-establishment-amendment-council-of",
+    "pdf": "law/2004/9005-ethiopian-seed-enterprise-establishment-amendment-council-of/source.pdf",
+    "metadata": "law/2004/9005-ethiopian-seed-enterprise-establishment-amendment-council-of/metadata.json",
+    "text": "law/2004/9005-ethiopian-seed-enterprise-establishment-amendment-council-of/text.txt",
+    "content": "law/2004/9005-ethiopian-seed-enterprise-establishment-amendment-council-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:25.039Z",
+  "content": {
+    "file": "law/2004/9005-ethiopian-seed-enterprise-establishment-amendment-council-of/content.txt",
+    "chars": 286
+  }
+}

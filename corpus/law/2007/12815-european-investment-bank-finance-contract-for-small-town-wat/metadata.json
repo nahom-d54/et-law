@@ -1,0 +1,63 @@
+{
+  "id": 12815,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "European Investment Bank Finance Contract for Small Town Water and Sanitation Programme Ratification Proclamation",
+    "am": "ለአነስተኛ ከተሞች የመጠጥ ውሃና ሳኒቴሽን ፕሮግራም ማስፈፀሚያ የሚውል ብድር ከአውሮፓ ኢንቬስትመንት  ባንክ ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 530/2007 · አዋጅ ቁጥር 530/1999",
+  "date": "2007-06-08",
+  "date_ethiopian": "ግንቦት 30፥ 1999",
+  "ethiopian_year": 1999,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/european-investment-bank-finance-contract-for-small-town-water-and-sanitation-programme-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/european-investment-bank-finance-contract-for-small-town-water-and-sanitation-programme-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-530-1999.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Water Resources & Sanitation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4772,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-530-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/12815-european-investment-bank-finance-contract-for-small-town-wat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 130326,
+    "sha256": "031ccb1e732c32cd178658599cd8cee8379cf7b122e82643a80ce5e709125b70"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 12815,
+    "path": "/law/european-investment-bank-finance-contract-for-small-town-water-and-sanitation-programme-ratification-proclamation/",
+    "featured_media": 12816,
+    "modified": "2025-05-05T17:04:28"
+  },
+  "paths": {
+    "dir": "law/2007/12815-european-investment-bank-finance-contract-for-small-town-wat",
+    "pdf": "law/2007/12815-european-investment-bank-finance-contract-for-small-town-wat/source.pdf",
+    "metadata": "law/2007/12815-european-investment-bank-finance-contract-for-small-town-wat/metadata.json",
+    "text": "law/2007/12815-european-investment-bank-finance-contract-for-small-town-wat/text.txt",
+    "content": "law/2007/12815-european-investment-bank-finance-contract-for-small-town-wat/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:02:51.939Z",
+  "content": {
+    "file": "law/2007/12815-european-investment-bank-finance-contract-for-small-town-wat/content.txt",
+    "chars": 750
+  }
+}

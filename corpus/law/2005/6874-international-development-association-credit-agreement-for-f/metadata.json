@@ -1,0 +1,63 @@
+{
+  "id": 6874,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Credit Agreement for Financing Post Secondary Education Project Ratification Proclamation",
+    "am": "ለድህረ ሁለተኛ ደረጃ ትምህርት አቅም ግንባታ ፕሮጀክት ማስፈፀሚያ የሚውል ገንዘብ ለማግኘት ከዓለም አቀፍ የልማት ማህበር ጋር የተፈረመው የብድር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 443/2005 · አዋጅ ቁጥር 443/1997",
+  "date": "2005-04-06",
+  "date_ethiopian": "መጋቢት 28፥ 1997",
+  "ethiopian_year": 1997,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-credit-agreement-for-financing-post-secondary-education-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-credit-agreement-for-financing-post-secondary-education-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-443-1997.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-443-1997.pdf",
+    "source": "catalog",
+    "file": "law/2005/6874-international-development-association-credit-agreement-for-f/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 131031,
+    "sha256": "f7addc59fbf592b76aa50b5f1859198caf9e0785866c3db45bc662f6959f0fc1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6874,
+    "path": "/law/international-development-association-credit-agreement-for-financing-post-secondary-education-project-ratification-proclamation/",
+    "featured_media": 6876,
+    "modified": "2025-04-27T12:36:27"
+  },
+  "paths": {
+    "dir": "law/2005/6874-international-development-association-credit-agreement-for-f",
+    "pdf": "law/2005/6874-international-development-association-credit-agreement-for-f/source.pdf",
+    "metadata": "law/2005/6874-international-development-association-credit-agreement-for-f/metadata.json",
+    "text": "law/2005/6874-international-development-association-credit-agreement-for-f/text.txt",
+    "content": "law/2005/6874-international-development-association-credit-agreement-for-f/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:02.060Z",
+  "content": {
+    "file": "law/2005/6874-international-development-association-credit-agreement-for-f/content.txt",
+    "chars": 743
+  }
+}

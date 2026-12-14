@@ -1,0 +1,63 @@
+{
+  "id": 7385,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Rural Energy Development and Promotion Center Establishment Proclamation",
+    "am": "የኢትዮጵያ የገጠር ኢነርጅ ልማት ማስፋፊያ ማዕከልን ለማቋቋም የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 269/2001 · አዋጅ ቁጥር 269/1994",
+  "date": "2002-01-31",
+  "date_ethiopian": "ጥር 23፥ 1994",
+  "ethiopian_year": 1994,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-rural-energy-development-and-promotion-center-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-rural-energy-development-and-promotion-center-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-269-1994.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy & Mining",
+      "Social Inclusion & Equity"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4473,
+      27386,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-269-1994.pdf",
+    "source": "catalog",
+    "file": "law/2002/7385-ethiopian-rural-energy-development-and-promotion-center-esta/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1029872,
+    "sha256": "2eb718c77f179e6b7a22381c73acaadcc366529f6af39bc9e280b520294bad9a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7385,
+    "path": "/law/ethiopian-rural-energy-development-and-promotion-center-establishment-proclamation/",
+    "featured_media": 7386,
+    "modified": "2025-04-27T07:24:29"
+  },
+  "paths": {
+    "dir": "law/2002/7385-ethiopian-rural-energy-development-and-promotion-center-esta",
+    "pdf": "law/2002/7385-ethiopian-rural-energy-development-and-promotion-center-esta/source.pdf",
+    "metadata": "law/2002/7385-ethiopian-rural-energy-development-and-promotion-center-esta/metadata.json",
+    "text": "law/2002/7385-ethiopian-rural-energy-development-and-promotion-center-esta/text.txt",
+    "content": "law/2002/7385-ethiopian-rural-energy-development-and-promotion-center-esta/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:44.958Z",
+  "content": {
+    "file": "law/2002/7385-ethiopian-rural-energy-development-and-promotion-center-esta/content.txt",
+    "chars": 826
+  }
+}

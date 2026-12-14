@@ -1,0 +1,63 @@
+{
+  "id": 12256,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "African Development Fund Loan Agreement for Rural Electrification Project II Ratification Proclamation",
+    "am": "ለሁለተኛው የገጠር የኤሌክትሪክ አቅርቦት ፕሮጀክት ማስፈፀሚ ያየሚውል ብድር ከአፍሪካ ልማት ፈንድ ለማግኘት የተ ፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 529/2007 · አዋጅ ቁጥር 529/1999",
+  "date": "2007-06-07",
+  "date_ethiopian": "ግንቦት30፥ 1999",
+  "ethiopian_year": 1999,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/african-development-fund-loan-agreement-for-rural-electrification-project-ii-ratification-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/african-development-fund-loan-agreement-for-rural-electrification-project-ii-ratification-proclamation-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-529-1999.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4491,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-529-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/12256-african-development-fund-loan-agreement-for-rural-electrific/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 127912,
+    "sha256": "b0d80d11f61bc197213b590447d6f517594475aa3b7b38feeed140490d572093"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 12256,
+    "path": "/law/african-development-fund-loan-agreement-for-rural-electrification-project-ii-ratification-proclamation-2/",
+    "featured_media": 12257,
+    "modified": "2026-11-17T14:33:18"
+  },
+  "paths": {
+    "dir": "law/2007/12256-african-development-fund-loan-agreement-for-rural-electrific",
+    "pdf": "law/2007/12256-african-development-fund-loan-agreement-for-rural-electrific/source.pdf",
+    "metadata": "law/2007/12256-african-development-fund-loan-agreement-for-rural-electrific/metadata.json",
+    "text": "law/2007/12256-african-development-fund-loan-agreement-for-rural-electrific/text.txt",
+    "content": "law/2007/12256-african-development-fund-loan-agreement-for-rural-electrific/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:02:49.209Z",
+  "content": {
+    "file": "law/2007/12256-african-development-fund-loan-agreement-for-rural-electrific/content.txt",
+    "chars": 726
+  }
+}

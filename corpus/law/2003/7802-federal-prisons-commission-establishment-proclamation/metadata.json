@@ -1,0 +1,63 @@
+{
+  "id": 7802,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Prisons Commission Establishment Proclamation",
+    "am": "የፌዴራል ማረሚያ ቤቶች ኮሚሽን ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 365/2003 · አዋጅ ቁጥር 365/1995",
+  "date": "2003-09-09",
+  "date_ethiopian": "ጳጉሜ 4፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-prisons-commission-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/federal-prisons-commission-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-365-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Corrections & Prisons",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4780,
+      26425,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-365-1995.pdf",
+    "source": "catalog",
+    "file": "law/2003/7802-federal-prisons-commission-establishment-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 875282,
+    "sha256": "e99e66c9fa8a82a5eb3d22dcc9a899851cb68b5778bf6a7d4d2d266fc22c7fc0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7802,
+    "path": "/law/federal-prisons-commission-establishment-proclamation/",
+    "featured_media": 7803,
+    "modified": "2025-05-05T15:51:01"
+  },
+  "paths": {
+    "dir": "law/2003/7802-federal-prisons-commission-establishment-proclamation",
+    "pdf": "law/2003/7802-federal-prisons-commission-establishment-proclamation/source.pdf",
+    "metadata": "law/2003/7802-federal-prisons-commission-establishment-proclamation/metadata.json",
+    "text": "law/2003/7802-federal-prisons-commission-establishment-proclamation/text.txt",
+    "content": "law/2003/7802-federal-prisons-commission-establishment-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:00.843Z",
+  "content": {
+    "file": "law/2003/7802-federal-prisons-commission-establishment-proclamation/content.txt",
+    "chars": 575
+  }
+}

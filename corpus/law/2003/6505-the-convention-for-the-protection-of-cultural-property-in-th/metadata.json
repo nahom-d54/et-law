@@ -1,0 +1,63 @@
+{
+  "id": 6505,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Convention for the Protection of Cultural Property in the Event of Armed Conflict and its First Protocol Accession Proclamation",
+    "am": "በጦርነት ጊዜ ቅርሶችን ለመጠበቅ የተፈረመውን ስምምነት እና ፕሮቶኮልን ለመቀበል የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 373/2003 · አዋጅ ቁጥር 373/1996",
+  "date": "2003-10-28",
+  "date_ethiopian": "ጥቅምት 17፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-convention-for-the-protection-of-cultural-property-in-the-event-of-armed-conflict-and-its-first-protocol-accession-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-convention-for-the-protection-of-cultural-property-in-the-event-of-armed-conflict-and-its-first-protocol-accession-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-373-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Culture & Arts",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4887,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-373-1996.pdf",
+    "source": "catalog",
+    "file": "law/2003/6505-the-convention-for-the-protection-of-cultural-property-in-th/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 126246,
+    "sha256": "8ed616389f984f5b2a21c7ca38377b492e382340723b8e4fc93b4ba2a5ac2f0d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6505,
+    "path": "/law/the-convention-for-the-protection-of-cultural-property-in-the-event-of-armed-conflict-and-its-first-protocol-accession-proclamation/",
+    "featured_media": 6508,
+    "modified": "2025-05-05T16:04:55"
+  },
+  "paths": {
+    "dir": "law/2003/6505-the-convention-for-the-protection-of-cultural-property-in-th",
+    "pdf": "law/2003/6505-the-convention-for-the-protection-of-cultural-property-in-th/source.pdf",
+    "metadata": "law/2003/6505-the-convention-for-the-protection-of-cultural-property-in-th/metadata.json",
+    "text": "law/2003/6505-the-convention-for-the-protection-of-cultural-property-in-th/text.txt",
+    "content": "law/2003/6505-the-convention-for-the-protection-of-cultural-property-in-th/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:06.747Z",
+  "content": {
+    "file": "law/2003/6505-the-convention-for-the-protection-of-cultural-property-in-th/content.txt",
+    "chars": 695
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "id": 6725,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Government of The Kingdom of Saudi Arabia Air Transport Services Agreement Ratification Proclamation",
+    "am": "ከሳውዲ አረቢያ ንጉሠ ነገስት መንግስት ጋር የተደረገ የአየር ትራንስፖርት አገልግሎት ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 393/2003 · አዋጅ ቁጥር 393/1996",
+  "date": "2004-02-05",
+  "date_ethiopian": "ጥር 27፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/government-of-the-kingdom-of-saudi-arabia-air-transport-services-agreement-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/government-of-the-kingdom-of-saudi-arabia-air-transport-services-agreement-ratification-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade",
+      "Transport & Aviation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      4472,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6725,
+    "path": "/law/government-of-the-kingdom-of-saudi-arabia-air-transport-services-agreement-ratification-proclamation/",
+    "featured_media": 6768,
+    "modified": "2025-05-05T16:28:23"
+  },
+  "paths": {
+    "dir": "law/2004/6725-government-of-the-kingdom-of-saudi-arabia-air-transport-serv",
+    "pdf": "law/2004/6725-government-of-the-kingdom-of-saudi-arabia-air-transport-serv/source.pdf",
+    "metadata": "law/2004/6725-government-of-the-kingdom-of-saudi-arabia-air-transport-serv/metadata.json",
+    "text": "law/2004/6725-government-of-the-kingdom-of-saudi-arabia-air-transport-serv/text.txt",
+    "content": "law/2004/6725-government-of-the-kingdom-of-saudi-arabia-air-transport-serv/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:24.234Z",
+  "content": {
+    "file": "law/2004/6725-government-of-the-kingdom-of-saudi-arabia-air-transport-serv/content.txt",
+    "chars": 852
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

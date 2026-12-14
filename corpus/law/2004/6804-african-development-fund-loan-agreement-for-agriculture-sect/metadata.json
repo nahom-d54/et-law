@@ -1,0 +1,63 @@
+{
+  "id": 6804,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The African Development Fund Loan Agreement for Financing Agriculture Sector Support Project Ratification Proclamation",
+    "am": "ለግብርና ዘርፍ ድጋፍ ሰጭ ፕሮጀክት ከአፍሪካ ልማት   ፈንድ የተገኘው የብድር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 431/2004 · አዋጅ ቁጥር 431/1997",
+  "date": "2004-12-28",
+  "date_ethiopian": "ታህሳስ 19፥ 1997",
+  "ethiopian_year": 1997,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/african-development-fund-loan-agreement-for-agriculture-sector-support-project/",
+    "canonical": "https://justice.gov.et/am/law/african-development-fund-loan-agreement-for-agriculture-sector-support-project/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-431-1997.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4557,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-431-1997.pdf",
+    "source": "catalog",
+    "file": "law/2004/6804-african-development-fund-loan-agreement-for-agriculture-sect/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 123365,
+    "sha256": "aff710abc390ffc0e1cb2eb8153116e9fa285c60ac8e28a8668e20444a356010"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6804,
+    "path": "/law/african-development-fund-loan-agreement-for-agriculture-sector-support-project/",
+    "featured_media": 6805,
+    "modified": "2025-04-27T11:18:29"
+  },
+  "paths": {
+    "dir": "law/2004/6804-african-development-fund-loan-agreement-for-agriculture-sect",
+    "pdf": "law/2004/6804-african-development-fund-loan-agreement-for-agriculture-sect/source.pdf",
+    "metadata": "law/2004/6804-african-development-fund-loan-agreement-for-agriculture-sect/metadata.json",
+    "text": "law/2004/6804-african-development-fund-loan-agreement-for-agriculture-sect/text.txt",
+    "content": "law/2004/6804-african-development-fund-loan-agreement-for-agriculture-sect/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:00:37.837Z",
+  "content": {
+    "file": "law/2004/6804-african-development-fund-loan-agreement-for-agriculture-sect/content.txt",
+    "chars": 878
+  }
+}

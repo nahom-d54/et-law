@@ -1,0 +1,63 @@
+{
+  "id": 7808,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Re-establishment and Modernization of Customs Authority (amendment) Proclamation",
+    "am": "የጉምሩክ ባለሥልጣንን እንደገና ለማቋቋምና አሠራሩን ለመወሰን የወጣውን አዋጅ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 368/2003 · አዋጅ ቁጥር 368/1995",
+  "date": "2003-09-11",
+  "date_ethiopian": "ጳጉሜ 6፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/re-establishment-and-modernization-of-customs-authority-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/re-establishment-and-modernization-of-customs-authority-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-368-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4490,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-368-1995.pdf",
+    "source": "catalog",
+    "file": "law/2003/7808-re-establishment-and-modernization-of-customs-authority-amen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 754521,
+    "sha256": "47cea31f2f3e41ccba76d2081a50b3f9b9fa0dfe85afc41a06f26129975dc33b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7808,
+    "path": "/law/re-establishment-and-modernization-of-customs-authority-amendment-proclamation/",
+    "featured_media": 7813,
+    "modified": "2025-05-05T15:52:03"
+  },
+  "paths": {
+    "dir": "law/2003/7808-re-establishment-and-modernization-of-customs-authority-amen",
+    "pdf": "law/2003/7808-re-establishment-and-modernization-of-customs-authority-amen/source.pdf",
+    "metadata": "law/2003/7808-re-establishment-and-modernization-of-customs-authority-amen/metadata.json",
+    "text": "law/2003/7808-re-establishment-and-modernization-of-customs-authority-amen/text.txt",
+    "content": "law/2003/7808-re-establishment-and-modernization-of-customs-authority-amen/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:03.302Z",
+  "content": {
+    "file": "law/2003/7808-re-establishment-and-modernization-of-customs-authority-amen/content.txt",
+    "chars": 1098
+  }
+}

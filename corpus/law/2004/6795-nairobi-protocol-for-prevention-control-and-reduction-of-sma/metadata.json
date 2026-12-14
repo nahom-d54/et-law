@@ -1,0 +1,63 @@
+{
+  "id": 6795,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Sub regional Nairobi Protocol for Prevention, Control and Reduction of Small Arms and Light Weapons in the Great Likes Region and Horn of Africa Ratification Proclamation",
+    "am": "በአፍሪካ ቀንድ እና በታላላቅ ሀይቆች አካባቢ ህገ-ወጥ   ትናንሽና ቀላል የጦር መሳሪያዎች ዝውውርን   ለመቆጣጠርና ለመከላከል የተፈረመውን የናይሮቢ   ፕሮቶኮል ማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 429/2004 · አዋጅ ቁጥር 429/1997",
+  "date": "2004-11-25",
+  "date_ethiopian": "ህዳር 16፥ 1997",
+  "ethiopian_year": 1997,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/nairobi-protocol-for-prevention-control-and-reduction-of-small-arms-and-light-weapons-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/nairobi-protocol-for-prevention-control-and-reduction-of-small-arms-and-light-weapons-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-429-1997.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "National Security",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4569,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-429-1997.pdf",
+    "source": "catalog",
+    "file": "law/2004/6795-nairobi-protocol-for-prevention-control-and-reduction-of-sma/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 114786,
+    "sha256": "7acbfb1f6abada1ec86e07e154fc4bc380bf0b6a44c0241f9ad5c17b6a66a01d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6795,
+    "path": "/law/nairobi-protocol-for-prevention-control-and-reduction-of-small-arms-and-light-weapons-ratification-proclamation/",
+    "featured_media": 6798,
+    "modified": "2025-04-27T11:16:40"
+  },
+  "paths": {
+    "dir": "law/2004/6795-nairobi-protocol-for-prevention-control-and-reduction-of-sma",
+    "pdf": "law/2004/6795-nairobi-protocol-for-prevention-control-and-reduction-of-sma/source.pdf",
+    "metadata": "law/2004/6795-nairobi-protocol-for-prevention-control-and-reduction-of-sma/metadata.json",
+    "text": "law/2004/6795-nairobi-protocol-for-prevention-control-and-reduction-of-sma/text.txt",
+    "content": "law/2004/6795-nairobi-protocol-for-prevention-control-and-reduction-of-sma/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:00:37.070Z",
+  "content": {
+    "file": "law/2004/6795-nairobi-protocol-for-prevention-control-and-reduction-of-sma/content.txt",
+    "chars": 718
+  }
+}

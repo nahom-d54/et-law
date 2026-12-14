@@ -1,0 +1,61 @@
+{
+  "id": 7558,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Value Added Tax Proclamation",
+    "am": "የተጨማሪ እሴት ታክስ አዋጅ"
+  },
+  "document_number": "Proclamation No. 285/2001 · አዋጅ ቁጥር 285/1994",
+  "date": "2002-07-04",
+  "date_ethiopian": "ሰኔ 27፥ 1994",
+  "ethiopian_year": 1994,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/value-added-tax-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/value-added-tax-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-285-1994.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4490,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-285-1994.pdf",
+    "source": "catalog",
+    "file": "law/2002/7558-value-added-tax-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4672529,
+    "sha256": "c387688116dda6232b727a16aac3808a7b3992fef6614d9f33f6e723b0fd9479"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7558,
+    "path": "/law/value-added-tax-proclamation/",
+    "featured_media": 7562,
+    "modified": "2025-04-27T08:09:00"
+  },
+  "paths": {
+    "dir": "law/2002/7558-value-added-tax-proclamation",
+    "pdf": "law/2002/7558-value-added-tax-proclamation/source.pdf",
+    "metadata": "law/2002/7558-value-added-tax-proclamation/metadata.json",
+    "text": "law/2002/7558-value-added-tax-proclamation/text.txt",
+    "content": "law/2002/7558-value-added-tax-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:53.524Z",
+  "content": {
+    "file": "law/2002/7558-value-added-tax-proclamation/content.txt",
+    "chars": 707
+  }
+}

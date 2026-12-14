@@ -1,0 +1,63 @@
+{
+  "id": 33099,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Access to Genetic Resources and Community Knowledge, and Community Rights Proclamation",
+    "am": "የጀነቲክ ሀብትና የማህበረሰብ ዕውቀት አርክቦት እና የማህበረሰብ መብቶች አዋጅ"
+  },
+  "document_number": "Proclamation No. 482/2005 · አዋጅ ቁጥር 482/1998",
+  "date": "2006-02-27",
+  "date_ethiopian": "የካቲት 20፥ 1998",
+  "ethiopian_year": 1998,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/access-to-genetic-resources-and-community-knowledge-and-community-rights-proclamation-proclamation-no-482-2005/",
+    "canonical": "https://justice.gov.et/am/law/access-to-genetic-resources-and-community-knowledge-and-community-rights-proclamation-proclamation-no-482-2005/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-482-1998.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Agriculture",
+      "Agriculture & Rural Development"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4217,
+      4508,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-482-1998.pdf",
+    "source": "catalog",
+    "file": "law/2006/33099-access-to-genetic-resources-and-community-knowledge-and-comm/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 382438,
+    "sha256": "2ad01da2e116d44421d84822ee00722661b7a75fcd0416d2b7cb2639f065d7ee"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 33099,
+    "path": "/law/access-to-genetic-resources-and-community-knowledge-and-community-rights-proclamation-proclamation-no-482-2005/",
+    "featured_media": 33101,
+    "modified": "2026-10-24T07:32:56"
+  },
+  "paths": {
+    "dir": "law/2006/33099-access-to-genetic-resources-and-community-knowledge-and-comm",
+    "pdf": "law/2006/33099-access-to-genetic-resources-and-community-knowledge-and-comm/source.pdf",
+    "metadata": "law/2006/33099-access-to-genetic-resources-and-community-knowledge-and-comm/metadata.json",
+    "text": "law/2006/33099-access-to-genetic-resources-and-community-knowledge-and-comm/text.txt",
+    "content": "law/2006/33099-access-to-genetic-resources-and-community-knowledge-and-comm/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:57.413Z",
+  "content": {
+    "file": "law/2006/33099-access-to-genetic-resources-and-community-knowledge-and-comm/content.txt",
+    "chars": 1724
+  }
+}

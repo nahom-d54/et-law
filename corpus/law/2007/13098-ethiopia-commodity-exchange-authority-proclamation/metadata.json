@@ -1,0 +1,63 @@
+{
+  "id": 13098,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopia Commodity Exchange Authority Proclamation",
+    "am": "የኢትዮጵያ ምርት ገበያ ባለሥልጣን ለማቋቋም የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 551/2007 · አዋጅ ቁጥር 551/1999",
+  "date": "2007-09-04",
+  "date_ethiopian": "ነሐሴ 29፥1999",
+  "ethiopian_year": 1999,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopia-commodity-exchange-authority-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopia-commodity-exchange-authority-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-551-1999.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4561,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-551-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/13098-ethiopia-commodity-exchange-authority-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1376115,
+    "sha256": "675a1f1dcc838bd221c8c8ae7e1f06f90fc74884b15cb1b11c6eb5f57a36a5ea"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13098,
+    "path": "/law/ethiopia-commodity-exchange-authority-proclamation/",
+    "featured_media": 13112,
+    "modified": "2025-05-05T17:19:19"
+  },
+  "paths": {
+    "dir": "law/2007/13098-ethiopia-commodity-exchange-authority-proclamation",
+    "pdf": "law/2007/13098-ethiopia-commodity-exchange-authority-proclamation/source.pdf",
+    "metadata": "law/2007/13098-ethiopia-commodity-exchange-authority-proclamation/metadata.json",
+    "text": "law/2007/13098-ethiopia-commodity-exchange-authority-proclamation/text.txt",
+    "content": "law/2007/13098-ethiopia-commodity-exchange-authority-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:13.204Z",
+  "content": {
+    "file": "law/2007/13098-ethiopia-commodity-exchange-authority-proclamation/content.txt",
+    "chars": 654
+  }
+}

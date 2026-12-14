@@ -1,0 +1,65 @@
+{
+  "id": 8959,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Customs Tariffs Council of Ministers Amendment Regulation (Amendment) Regulation",
+    "am": "የጉምሩክ ቀረጥ ማስከፈያ የሚኒስትሮች ምክርቤት (ማሻሻያ) ደንብ"
+  },
+  "document_number": "Regulation No. 89/2003 · ደንብ ቁጥር 89/1995",
+  "date": "2003-07-18",
+  "date_ethiopian": "ሐምሌ 11፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-customs-tariffs-council-of-ministers-amendment-regulation-amendment-regulation-regulation-no-89-2003/",
+    "canonical": "https://justice.gov.et/am/law/the-customs-tariffs-council-of-ministers-amendment-regulation-amendment-regulation-regulation-no-89-2003/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Customs & Tariffs",
+      "Export & Import Regulations",
+      "Import Regulations",
+      "Taxation & Revenue",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4605,
+      4602,
+      4603,
+      4490,
+      4561,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8959,
+    "path": "/law/the-customs-tariffs-council-of-ministers-amendment-regulation-amendment-regulation-regulation-no-89-2003/",
+    "featured_media": 8967,
+    "modified": "2025-04-12T04:11:58"
+  },
+  "paths": {
+    "dir": "law/2003/8959-the-customs-tariffs-council-of-ministers-amendment-regulatio",
+    "pdf": "law/2003/8959-the-customs-tariffs-council-of-ministers-amendment-regulatio/source.pdf",
+    "metadata": "law/2003/8959-the-customs-tariffs-council-of-ministers-amendment-regulatio/metadata.json",
+    "text": "law/2003/8959-the-customs-tariffs-council-of-ministers-amendment-regulatio/text.txt",
+    "content": "law/2003/8959-the-customs-tariffs-council-of-ministers-amendment-regulatio/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:53.971Z",
+  "content": {
+    "file": "law/2003/8959-the-customs-tariffs-council-of-ministers-amendment-regulatio/content.txt",
+    "chars": 352
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

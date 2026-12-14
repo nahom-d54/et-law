@@ -1,0 +1,69 @@
+{
+  "id": 8942,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Council of Ministers Value Added Tax Regulations",
+    "am": "የሚኒስትሮች ምክር ቤት የተጨማሪ እሴት ታክስ ደንብ"
+  },
+  "document_number": "Regulation No. 79/2002 · ደንብ ቁጥር 79/1995",
+  "date": "2002-12-31",
+  "date_ethiopian": "ታህሳስ 22፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/council-of-ministers-value-added-tax-regulations-regulation-no-79-2002/",
+    "canonical": "https://justice.gov.et/am/law/council-of-ministers-value-added-tax-regulations-regulation-no-79-2002/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-79-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Public Finance",
+      "Taxation & Revenue",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4439,
+      4582,
+      4490,
+      4561,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-79-1995.pdf",
+    "source": "catalog",
+    "file": "law/2002/8942-council-of-ministers-value-added-tax-regulations-regulation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3913854,
+    "sha256": "789cc6d40e22b02c5d3aeaf6de80e0454a3c5583c08bb5b78f1bc4c7192d3b8f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8942,
+    "path": "/law/council-of-ministers-value-added-tax-regulations-regulation-no-79-2002/",
+    "featured_media": 8949,
+    "modified": "2025-04-12T04:13:04"
+  },
+  "paths": {
+    "dir": "law/2002/8942-council-of-ministers-value-added-tax-regulations-regulation",
+    "pdf": "law/2002/8942-council-of-ministers-value-added-tax-regulations-regulation/source.pdf",
+    "metadata": "law/2002/8942-council-of-ministers-value-added-tax-regulations-regulation/metadata.json",
+    "text": "law/2002/8942-council-of-ministers-value-added-tax-regulations-regulation/text.txt",
+    "content": "law/2002/8942-council-of-ministers-value-added-tax-regulations-regulation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:10.233Z",
+  "content": {
+    "file": "law/2002/8942-council-of-ministers-value-added-tax-regulations-regulation/content.txt",
+    "chars": 288
+  }
+}

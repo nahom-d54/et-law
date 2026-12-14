@@ -1,0 +1,63 @@
+{
+  "id": 7550,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethio-Djibouti Utilization of Port of Djibouti and Services to Cargo in Transit Agreement Ratification Proclamation",
+    "am": "የኢትዮ-ጅቡቲ፣ የጅቡቲ ወደብ አጠቃቀምና  በትራንዚት ላይ ያለ ጭነት አገልግሎት ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 284/2001 · አዋጅ ቁጥር 284/1994",
+  "date": "2002-07-04",
+  "date_ethiopian": "ሰኔ 27፥ 1994",
+  "ethiopian_year": 1994,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethio-djibouti-utilization-of-port-of-djibouti-and-services-to-cargo-in-transit-agreement-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethio-djibouti-utilization-of-port-of-djibouti-and-services-to-cargo-in-transit-agreement-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-284-1994.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade",
+      "Transport and Logistics"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      4553,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-284-1994.pdf",
+    "source": "catalog",
+    "file": "law/2002/7550-ethio-djibouti-utilization-of-port-of-djibouti-and-services/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 126986,
+    "sha256": "a0e085e5d94ce1f0575a8c726877f20aac3d0daa675d5b941d349a9f5139291d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7550,
+    "path": "/law/ethio-djibouti-utilization-of-port-of-djibouti-and-services-to-cargo-in-transit-agreement-ratification-proclamation/",
+    "featured_media": 7551,
+    "modified": "2025-04-27T08:06:34"
+  },
+  "paths": {
+    "dir": "law/2002/7550-ethio-djibouti-utilization-of-port-of-djibouti-and-services",
+    "pdf": "law/2002/7550-ethio-djibouti-utilization-of-port-of-djibouti-and-services/source.pdf",
+    "metadata": "law/2002/7550-ethio-djibouti-utilization-of-port-of-djibouti-and-services/metadata.json",
+    "text": "law/2002/7550-ethio-djibouti-utilization-of-port-of-djibouti-and-services/text.txt",
+    "content": "law/2002/7550-ethio-djibouti-utilization-of-port-of-djibouti-and-services/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:52.580Z",
+  "content": {
+    "file": "law/2002/7550-ethio-djibouti-utilization-of-port-of-djibouti-and-services/content.txt",
+    "chars": 761
+  }
+}

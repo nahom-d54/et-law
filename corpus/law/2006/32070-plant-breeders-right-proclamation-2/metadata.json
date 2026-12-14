@@ -1,0 +1,61 @@
+{
+  "id": 32070,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Plant Breeders' Right Proclamation",
+    "am": "የዕፅዋት አዳቃዮች መብት አዋጅ"
+  },
+  "document_number": "Proclamation No. 481/2005 · አዋጅ ቁጥር 481/1998",
+  "date": "2006-02-27",
+  "date_ethiopian": "የካቲት 20፥ 1998",
+  "ethiopian_year": 1998,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/plant-breeders-right-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/plant-breeders-right-proclamation-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-481-1998.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Biodiversity & Conservation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4600,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-481-1998.pdf",
+    "source": "catalog",
+    "file": "law/2006/32070-plant-breeders-right-proclamation-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 379948,
+    "sha256": "392bfba5470bb1e01fced76d9a9af99a53978575a3e7965dab302a370b3970e5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 32070,
+    "path": "/law/plant-breeders-right-proclamation-2/",
+    "featured_media": 32079,
+    "modified": "2025-05-07T07:51:43"
+  },
+  "paths": {
+    "dir": "law/2006/32070-plant-breeders-right-proclamation-2",
+    "pdf": "law/2006/32070-plant-breeders-right-proclamation-2/source.pdf",
+    "metadata": "law/2006/32070-plant-breeders-right-proclamation-2/metadata.json",
+    "text": "law/2006/32070-plant-breeders-right-proclamation-2/text.txt",
+    "content": "law/2006/32070-plant-breeders-right-proclamation-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:57.306Z",
+  "content": {
+    "file": "law/2006/32070-plant-breeders-right-proclamation-2/content.txt",
+    "chars": 897
+  }
+}

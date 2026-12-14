@@ -1,0 +1,55 @@
+{
+  "id": 13060,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Proclamation to Amend Carriage of Goods by Land Proclamation",
+    "am": "በየብስ የዕቃ ማጓጓዝ ሥራን ለመደንገግ ተሻሽሎ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No.547/2007 · አዋጅ ቁጥር 547/1999",
+  "date": "2007-09-06",
+  "date_ethiopian": "ጳጉሜ 1፥ 1999",
+  "ethiopian_year": 1999,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/proclamation-to-amend-carriage-of-goods-by-land-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/proclamation-to-amend-carriage-of-goods-by-land-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Maritime Transport"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      5399,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13060,
+    "path": "/law/proclamation-to-amend-carriage-of-goods-by-land-proclamation/",
+    "featured_media": 13065,
+    "modified": "2025-05-05T17:18:06"
+  },
+  "paths": {
+    "dir": "law/2007/13060-proclamation-to-amend-carriage-of-goods-by-land-proclamation",
+    "pdf": "law/2007/13060-proclamation-to-amend-carriage-of-goods-by-land-proclamation/source.pdf",
+    "metadata": "law/2007/13060-proclamation-to-amend-carriage-of-goods-by-land-proclamation/metadata.json",
+    "text": "law/2007/13060-proclamation-to-amend-carriage-of-goods-by-land-proclamation/text.txt",
+    "content": "law/2007/13060-proclamation-to-amend-carriage-of-goods-by-land-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:16.297Z",
+  "content": {
+    "file": "law/2007/13060-proclamation-to-amend-carriage-of-goods-by-land-proclamation/content.txt",
+    "chars": 976
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

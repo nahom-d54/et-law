@@ -1,0 +1,63 @@
+{
+  "id": 31986,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "An Inquiry Commission to Investigate the Disorder Occurred in Addis Ababa and in Some Parts of the Country Proclamation",
+    "am": "በአዲስ አበባና በአንዳንድ የሀገራችን አካባቢዎች የተፈጠረውን ሁከት አጣሪ ኮሚሽን ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 478/2005 · አዋጅ ቁጥር 478/1998",
+  "date": "2005-12-21",
+  "date_ethiopian": "ታህሣሥ 12፥ 1998",
+  "ethiopian_year": 1998,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/an-inquiry-commission-to-investigate-the-disorder-occurred-in-addis-ababa-and-in-some-parts-of-the-country-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/an-inquiry-commission-to-investigate-the-disorder-occurred-in-addis-ababa-and-in-some-parts-of-the-country-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-478-1998.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Humanitarian & War Crimes",
+      "Public Safety & Security"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4463,
+      4556,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-478-1998.pdf",
+    "source": "catalog",
+    "file": "law/2005/31986-an-inquiry-commission-to-investigate-the-disorder-occurred-i/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 276548,
+    "sha256": "6db247aaf8a70baa48893d19c0e5b70acd48609530cc25f13ae2dbdffad886a3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 31986,
+    "path": "/law/an-inquiry-commission-to-investigate-the-disorder-occurred-in-addis-ababa-and-in-some-parts-of-the-country-proclamation/",
+    "featured_media": 32002,
+    "modified": "2025-05-05T12:08:58"
+  },
+  "paths": {
+    "dir": "law/2005/31986-an-inquiry-commission-to-investigate-the-disorder-occurred-i",
+    "pdf": "law/2005/31986-an-inquiry-commission-to-investigate-the-disorder-occurred-i/source.pdf",
+    "metadata": "law/2005/31986-an-inquiry-commission-to-investigate-the-disorder-occurred-i/metadata.json",
+    "text": "law/2005/31986-an-inquiry-commission-to-investigate-the-disorder-occurred-i/text.txt",
+    "content": "law/2005/31986-an-inquiry-commission-to-investigate-the-disorder-occurred-i/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:49.075Z",
+  "content": {
+    "file": "law/2005/31986-an-inquiry-commission-to-investigate-the-disorder-occurred-i/content.txt",
+    "chars": 835
+  }
+}

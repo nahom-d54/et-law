@@ -1,0 +1,63 @@
+{
+  "id": 7459,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Rural Electrification Fund Establishment Proclamation",
+    "am": "የገጠር ኤሌክትሪፊኬሽን ፈንድ ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 317/2003 · አዋጅ ቁጥር 317/1995",
+  "date": "2003-02-06",
+  "date_ethiopian": "ጥር 29፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/rural-electrification-fund-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/rural-electrification-fund-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-317-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy & Utilities",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4517,
+      26425,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-317-1995.pdf",
+    "source": "catalog",
+    "file": "law/2003/7459-rural-electrification-fund-establishment-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 667691,
+    "sha256": "484bb97bef5ef8d60a254cf5fa2920a752af15a647a756c1058adf0ff0916988"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7459,
+    "path": "/law/rural-electrification-fund-establishment-proclamation/",
+    "featured_media": 7462,
+    "modified": "2025-05-05T13:40:58"
+  },
+  "paths": {
+    "dir": "law/2003/7459-rural-electrification-fund-establishment-proclamation",
+    "pdf": "law/2003/7459-rural-electrification-fund-establishment-proclamation/source.pdf",
+    "metadata": "law/2003/7459-rural-electrification-fund-establishment-proclamation/metadata.json",
+    "text": "law/2003/7459-rural-electrification-fund-establishment-proclamation/text.txt",
+    "content": "law/2003/7459-rural-electrification-fund-establishment-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:18.897Z",
+  "content": {
+    "file": "law/2003/7459-rural-electrification-fund-establishment-proclamation/content.txt",
+    "chars": 513
+  }
+}

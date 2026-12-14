@@ -1,0 +1,63 @@
+{
+  "id": 6829,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Arab Bank for Economic Development in Africa Loan Agreement for Azezo-Metema Road Project Ratification Proclamation",
+    "am": "ለአዘዞ-መተማ የመንገድ ሥራ ፕሮጀክት ማስፈፀሚያ   ከአረብ ባንክ ለአፍሪካ ኢኮኖሚ ልማት የተገኘው ብድር   ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 435/2005 · አዋጅ ቁጥር 435/1997",
+  "date": "2005-02-07",
+  "date_ethiopian": "ጥር 30፥ 1997",
+  "ethiopian_year": 1997,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/arab-bank-for-economic-development-in-africa-loan-agreement-for-azezo-metema-road-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/arab-bank-for-economic-development-in-africa-loan-agreement-for-azezo-metema-road-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-435-1997-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Transport and Logistics"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4553,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-435-1997-1.pdf",
+    "source": "catalog",
+    "file": "law/2005/6829-arab-bank-for-economic-development-in-africa-loan-agreement/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 119497,
+    "sha256": "d7545ac9a1328fb563530737e55b3eb5d79a1e5fb94b1d8a572cdfc983f715b3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6829,
+    "path": "/law/arab-bank-for-economic-development-in-africa-loan-agreement-for-azezo-metema-road-project-ratification-proclamation/",
+    "featured_media": 6832,
+    "modified": "2025-04-27T11:25:49"
+  },
+  "paths": {
+    "dir": "law/2005/6829-arab-bank-for-economic-development-in-africa-loan-agreement",
+    "pdf": "law/2005/6829-arab-bank-for-economic-development-in-africa-loan-agreement/source.pdf",
+    "metadata": "law/2005/6829-arab-bank-for-economic-development-in-africa-loan-agreement/metadata.json",
+    "text": "law/2005/6829-arab-bank-for-economic-development-in-africa-loan-agreement/text.txt",
+    "content": "law/2005/6829-arab-bank-for-economic-development-in-africa-loan-agreement/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:00:47.873Z",
+  "content": {
+    "file": "law/2005/6829-arab-bank-for-economic-development-in-africa-loan-agreement/content.txt",
+    "chars": 778
+  }
+}

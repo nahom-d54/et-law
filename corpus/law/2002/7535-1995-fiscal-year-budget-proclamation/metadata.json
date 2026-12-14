@@ -1,0 +1,57 @@
+{
+  "id": 7535,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "1995 Fiscal Year Budget Proclamation",
+    "am": "የ1995 በጀት ዓመት የፌዴራል መንግስት የበጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 282/2001 · አዋጅ ቁጥር 282/1994",
+  "date": "2002-07-04",
+  "date_ethiopian": "ሰኔ 27፥ 1994",
+  "ethiopian_year": 1994,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/1995-fiscal-year-budget-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/1995-fiscal-year-budget-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting",
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      4582,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7535,
+    "path": "/law/1995-fiscal-year-budget-proclamation/",
+    "featured_media": 7540,
+    "modified": "2025-04-27T08:04:28"
+  },
+  "paths": {
+    "dir": "law/2002/7535-1995-fiscal-year-budget-proclamation",
+    "pdf": "law/2002/7535-1995-fiscal-year-budget-proclamation/source.pdf",
+    "metadata": "law/2002/7535-1995-fiscal-year-budget-proclamation/metadata.json",
+    "text": "law/2002/7535-1995-fiscal-year-budget-proclamation/text.txt",
+    "content": "law/2002/7535-1995-fiscal-year-budget-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:52.346Z",
+  "content": {
+    "file": "law/2002/7535-1995-fiscal-year-budget-proclamation/content.txt",
+    "chars": 489
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

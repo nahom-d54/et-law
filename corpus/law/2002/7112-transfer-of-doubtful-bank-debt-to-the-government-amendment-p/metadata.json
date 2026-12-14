@@ -1,0 +1,61 @@
+{
+  "id": 7112,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Transfer of Doubtful Bank Debt to the Government (Amendment) Proclamation",
+    "am": "ሊሰበሰብ ያልቻለ የባንኮች ብድር ዕዳን ወደ መንግሥት ስለማስተላለፍ የወጣ ማሻሻያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 306/2002 · አዋጅ ቁጥር 306/1995",
+  "date": "2002-12-17",
+  "date_ethiopian": "ታኅሣሥ 8፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/transfer-of-doubtful-bank-debt-to-the-government-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/transfer-of-doubtful-bank-debt-to-the-government-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-306-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      16891,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-306-1995.pdf",
+    "source": "catalog",
+    "file": "law/2002/7112-transfer-of-doubtful-bank-debt-to-the-government-amendment-p/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 128758,
+    "sha256": "f94a8aa225be2bb0251422337feddca215ef5468437691323df064981b9ecd65"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7112,
+    "path": "/law/transfer-of-doubtful-bank-debt-to-the-government-amendment-proclamation/",
+    "featured_media": 7121,
+    "modified": "2026-10-23T18:57:38"
+  },
+  "paths": {
+    "dir": "law/2002/7112-transfer-of-doubtful-bank-debt-to-the-government-amendment-p",
+    "pdf": "law/2002/7112-transfer-of-doubtful-bank-debt-to-the-government-amendment-p/source.pdf",
+    "metadata": "law/2002/7112-transfer-of-doubtful-bank-debt-to-the-government-amendment-p/metadata.json",
+    "text": "law/2002/7112-transfer-of-doubtful-bank-debt-to-the-government-amendment-p/text.txt",
+    "content": "law/2002/7112-transfer-of-doubtful-bank-debt-to-the-government-amendment-p/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:08.424Z",
+  "content": {
+    "file": "law/2002/7112-transfer-of-doubtful-bank-debt-to-the-government-amendment-p/content.txt",
+    "chars": 277
+  }
+}

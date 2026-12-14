@@ -1,0 +1,61 @@
+{
+  "id": 6979,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Agreement Establishing the Sana’a Forum for Cooperation Ratification Proclamation",
+    "am": "የሰነዓ የትብብር ፎረም ማቋቋሚያ ስምምነትን ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 407/2003 · አዋጅ ቁጥር 407/1996",
+  "date": "2004-06-15",
+  "date_ethiopian": "ሰኔ 8፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agreement-establishing-the-sanaa-forum-for-cooperation-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/agreement-establishing-the-sanaa-forum-for-cooperation-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-407-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-407-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/6979-agreement-establishing-the-sanaa-forum-for-cooperation-ratif/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 109363,
+    "sha256": "de982db267425c3cf6a62f957a9d019699c4302125e6764e76b73cd13f74dc5c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6979,
+    "path": "/law/agreement-establishing-the-sanaa-forum-for-cooperation-ratification-proclamation/",
+    "featured_media": 6980,
+    "modified": "2025-05-05T16:43:41"
+  },
+  "paths": {
+    "dir": "law/2004/6979-agreement-establishing-the-sanaa-forum-for-cooperation-ratif",
+    "pdf": "law/2004/6979-agreement-establishing-the-sanaa-forum-for-cooperation-ratif/source.pdf",
+    "metadata": "law/2004/6979-agreement-establishing-the-sanaa-forum-for-cooperation-ratif/metadata.json",
+    "text": "law/2004/6979-agreement-establishing-the-sanaa-forum-for-cooperation-ratif/text.txt",
+    "content": "law/2004/6979-agreement-establishing-the-sanaa-forum-for-cooperation-ratif/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:47.304Z",
+  "content": {
+    "file": "law/2004/6979-agreement-establishing-the-sanaa-forum-for-cooperation-ratif/content.txt",
+    "chars": 803
+  }
+}

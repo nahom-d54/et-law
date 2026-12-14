@@ -1,0 +1,61 @@
+{
+  "id": 12223,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Civil Servants Proclamation",
+    "am": "የፌዴራል መንግሥት ሠራተኞች አዋጅ"
+  },
+  "document_number": "Proclamation No. 515/2006 · አዋጅ ቁጥር 515/1999",
+  "date": "2007-02-19",
+  "date_ethiopian": "የካቲት 12፥ 1999",
+  "ethiopian_year": 1999,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-civil-servants-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/federal-civil-servants-proclamation-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-515-1999.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4566,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-515-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/12223-federal-civil-servants-proclamation-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3204553,
+    "sha256": "a302a3ab1b9f64709c2dc9234a1983a65a1c978e5ebf9e0895fd4be922e60e25"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 12223,
+    "path": "/law/federal-civil-servants-proclamation-2/",
+    "featured_media": 12224,
+    "modified": "2025-05-05T16:55:00"
+  },
+  "paths": {
+    "dir": "law/2007/12223-federal-civil-servants-proclamation-2",
+    "pdf": "law/2007/12223-federal-civil-servants-proclamation-2/source.pdf",
+    "metadata": "law/2007/12223-federal-civil-servants-proclamation-2/metadata.json",
+    "text": "law/2007/12223-federal-civil-servants-proclamation-2/text.txt",
+    "content": "law/2007/12223-federal-civil-servants-proclamation-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:02:32.254Z",
+  "content": {
+    "file": "law/2007/12223-federal-civil-servants-proclamation-2/content.txt",
+    "chars": 601
+  }
+}

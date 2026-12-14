@@ -1,0 +1,55 @@
+{
+  "id": 7123,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Excise Tax Proclamation",
+    "am": "የኤክሳይዝ ታክስ አዋጅ"
+  },
+  "document_number": "Proclamation No. 307/2002 · አዋጅ ቁጥር 307/1995",
+  "date": "2002-12-31",
+  "date_ethiopian": "ታህሣሥ 22፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/excise-tax-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/excise-tax-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4490,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7123,
+    "path": "/law/excise-tax-proclamation/",
+    "featured_media": 7136,
+    "modified": "2025-05-05T13:29:43"
+  },
+  "paths": {
+    "dir": "law/2002/7123-excise-tax-proclamation",
+    "pdf": "law/2002/7123-excise-tax-proclamation/source.pdf",
+    "metadata": "law/2002/7123-excise-tax-proclamation/metadata.json",
+    "text": "law/2002/7123-excise-tax-proclamation/text.txt",
+    "content": "law/2002/7123-excise-tax-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:09.351Z",
+  "content": {
+    "file": "law/2002/7123-excise-tax-proclamation/content.txt",
+    "chars": 504
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

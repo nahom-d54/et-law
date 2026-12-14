@@ -1,0 +1,63 @@
+{
+  "id": 31963,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Nordic Development Fund Credit Agreement for Partly Financing Road Sector Development Support Project Ratification Proclamation",
+    "am": "ለመንገድ ልማት ዘርፍ ድጋፍ ፕሮግራም ማስፈፀሚያ ከኖርዲክ ልማት ፈንድ ብድር ለማግኘት የተፈረመው የብድር ስምምነት ማዕደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 474/2005 · አዋጅ ቁጥር 474/1998",
+  "date": "2005-11-17",
+  "date_ethiopian": "ህዳር 8፥ 1998",
+  "ethiopian_year": 1998,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/nordic-development-fund-credit-agreement-for-partly-financing-road-sector-development-support-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/nordic-development-fund-credit-agreement-for-partly-financing-road-sector-development-support-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-474-1998.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Transport and Logistics"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4553,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-474-1998.pdf",
+    "source": "catalog",
+    "file": "law/2005/31963-nordic-development-fund-credit-agreement-for-partly-financin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 171522,
+    "sha256": "a27b73a8b46510ba23bd5974847ca3c3e34ecfc398b1c07ab2b7ce2c33416db4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 31963,
+    "path": "/law/nordic-development-fund-credit-agreement-for-partly-financing-road-sector-development-support-project-ratification-proclamation/",
+    "featured_media": 31972,
+    "modified": "2025-05-05T10:51:35"
+  },
+  "paths": {
+    "dir": "law/2005/31963-nordic-development-fund-credit-agreement-for-partly-financin",
+    "pdf": "law/2005/31963-nordic-development-fund-credit-agreement-for-partly-financin/source.pdf",
+    "metadata": "law/2005/31963-nordic-development-fund-credit-agreement-for-partly-financin/metadata.json",
+    "text": "law/2005/31963-nordic-development-fund-credit-agreement-for-partly-financin/text.txt",
+    "content": "law/2005/31963-nordic-development-fund-credit-agreement-for-partly-financin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:44.651Z",
+  "content": {
+    "file": "law/2005/31963-nordic-development-fund-credit-agreement-for-partly-financin/content.txt",
+    "chars": 700
+  }
+}

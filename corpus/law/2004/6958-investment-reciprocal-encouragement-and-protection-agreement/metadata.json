@@ -1,0 +1,61 @@
+{
+  "id": 6958,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Investment Reciprocal Encouragement and Protection Agreement with the Government of the Republic of France Ratification Proclamation",
+    "am": "ከፈረንሳይ ሪፐብሊክ መንግስት ጋር ኢንቨስትመንትን በሁለትዮሽ የማበረታታትና ጥበቃ ለመስጠት የተደረገውን ስምምነት ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 405/2003 · አዋጅ ቁጥር 405/1996",
+  "date": "2004-06-15",
+  "date_ethiopian": "ሰኔ 8፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/investment-reciprocal-encouragement-and-protection-agreement-with-the-government-of-the-republic-of-france-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/investment-reciprocal-encouragement-and-protection-agreement-with-the-government-of-the-republic-of-france-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-405-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-405-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/6958-investment-reciprocal-encouragement-and-protection-agreement/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 118255,
+    "sha256": "93d2f9d16ec4e6138a98d3e2263b394d351909a6103adf444a8664caa637f73e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6958,
+    "path": "/law/investment-reciprocal-encouragement-and-protection-agreement-with-the-government-of-the-republic-of-france-ratification-proclamation/",
+    "featured_media": 6960,
+    "modified": "2025-05-05T16:40:20"
+  },
+  "paths": {
+    "dir": "law/2004/6958-investment-reciprocal-encouragement-and-protection-agreement",
+    "pdf": "law/2004/6958-investment-reciprocal-encouragement-and-protection-agreement/source.pdf",
+    "metadata": "law/2004/6958-investment-reciprocal-encouragement-and-protection-agreement/metadata.json",
+    "text": "law/2004/6958-investment-reciprocal-encouragement-and-protection-agreement/text.txt",
+    "content": "law/2004/6958-investment-reciprocal-encouragement-and-protection-agreement/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:44.734Z",
+  "content": {
+    "file": "law/2004/6958-investment-reciprocal-encouragement-and-protection-agreement/content.txt",
+    "chars": 684
+  }
+}

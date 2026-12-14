@@ -1,0 +1,63 @@
+{
+  "id": 7725,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Amendment to the Protocol Agreement on Port Sudan Utilization Ratification Proclamation",
+    "am": "በኢትዮጵያና በሱዳን መንግስታት መካከል የሱዳን ወደብ አጠቃቀም የፕሮቶኮል ስምምነት ማሻሻያ ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 353/2003 · አዋጅ ቁጥር 353/1995",
+  "date": "2003-07-03",
+  "date_ethiopian": "ሰኔ 26፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-amendment-to-the-protocol-agreement-on-port-sudan-utilization-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-amendment-to-the-protocol-agreement-on-port-sudan-utilization-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-353-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-353-1995.pdf",
+    "source": "catalog",
+    "file": "law/2003/7725-the-amendment-to-the-protocol-agreement-on-port-sudan-utiliz/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 111613,
+    "sha256": "70ad0a2a95d6c1ff5b7137a7a7b8dc86d034689696e48710ae912e530b1fcbd9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7725,
+    "path": "/law/the-amendment-to-the-protocol-agreement-on-port-sudan-utilization-ratification-proclamation/",
+    "featured_media": 7728,
+    "modified": "2025-05-05T15:35:27"
+  },
+  "paths": {
+    "dir": "law/2003/7725-the-amendment-to-the-protocol-agreement-on-port-sudan-utiliz",
+    "pdf": "law/2003/7725-the-amendment-to-the-protocol-agreement-on-port-sudan-utiliz/source.pdf",
+    "metadata": "law/2003/7725-the-amendment-to-the-protocol-agreement-on-port-sudan-utiliz/metadata.json",
+    "text": "law/2003/7725-the-amendment-to-the-protocol-agreement-on-port-sudan-utiliz/text.txt",
+    "content": "law/2003/7725-the-amendment-to-the-protocol-agreement-on-port-sudan-utiliz/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:47.806Z",
+  "content": {
+    "file": "law/2003/7725-the-amendment-to-the-protocol-agreement-on-port-sudan-utiliz/content.txt",
+    "chars": 558
+  }
+}

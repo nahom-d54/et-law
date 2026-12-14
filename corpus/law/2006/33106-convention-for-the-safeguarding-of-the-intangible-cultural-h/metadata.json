@@ -1,0 +1,61 @@
+{
+  "id": 33106,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Convention For the Safeguarding of the Intangible Cultural Heritage Ratification Proclamation",
+    "am": "የኢንታንጀብል ባህላዊ ቅርሶችን ለመጠበቅ የተደረገው ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 484/2006 · አዋጅ ቁጥር 484/1998",
+  "date": "2006-02-20",
+  "date_ethiopian": "የካቲት 13፥ 1998",
+  "ethiopian_year": 1998,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/convention-for-the-safeguarding-of-the-intangible-cultural-heritage-ratification-proclamation-proclamation-no-484-2006/",
+    "canonical": "https://justice.gov.et/am/law/convention-for-the-safeguarding-of-the-intangible-cultural-heritage-ratification-proclamation-proclamation-no-484-2006/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-484-1998.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-484-1998.pdf",
+    "source": "catalog",
+    "file": "law/2006/33106-convention-for-the-safeguarding-of-the-intangible-cultural-h/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 156191,
+    "sha256": "73ae4e6ec3c5ec105d1f6ed1017acabdca635f6da33aa50765e7f57e952356e3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 33106,
+    "path": "/law/convention-for-the-safeguarding-of-the-intangible-cultural-heritage-ratification-proclamation-proclamation-no-484-2006/",
+    "featured_media": 33108,
+    "modified": "2026-11-17T14:36:38"
+  },
+  "paths": {
+    "dir": "law/2006/33106-convention-for-the-safeguarding-of-the-intangible-cultural-h",
+    "pdf": "law/2006/33106-convention-for-the-safeguarding-of-the-intangible-cultural-h/source.pdf",
+    "metadata": "law/2006/33106-convention-for-the-safeguarding-of-the-intangible-cultural-h/metadata.json",
+    "text": "law/2006/33106-convention-for-the-safeguarding-of-the-intangible-cultural-h/text.txt",
+    "content": "law/2006/33106-convention-for-the-safeguarding-of-the-intangible-cultural-h/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:56.552Z",
+  "content": {
+    "file": "law/2006/33106-convention-for-the-safeguarding-of-the-intangible-cultural-h/content.txt",
+    "chars": 549
+  }
+}

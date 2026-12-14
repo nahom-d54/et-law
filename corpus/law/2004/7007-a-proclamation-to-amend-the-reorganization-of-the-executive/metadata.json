@@ -1,0 +1,61 @@
+{
+  "id": 7007,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Amend the Reorganization of the Executive Organs of the Federal Democratic Republic of Ethiopia Proclamation",
+    "am": "የኢትዮጵያ ፊዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ አስፈፃሚ አካላትን አደረጃጀት ለማሻሻል የወጣ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 411/2003 · አዋጅ ቁጥር 411/1996",
+  "date": "2004-08-02",
+  "date_ethiopian": "ሐምሌ 26፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-amend-the-reorganization-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-amend-the-reorganization-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-411-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Legislative Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4595,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-411-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/7007-a-proclamation-to-amend-the-reorganization-of-the-executive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 229851,
+    "sha256": "6400ad36bd9846a646e5e123a586e9cd85fc4253a703abb21e542fffca77045f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7007,
+    "path": "/law/a-proclamation-to-amend-the-reorganization-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
+    "featured_media": 7013,
+    "modified": "2025-04-27T10:33:20"
+  },
+  "paths": {
+    "dir": "law/2004/7007-a-proclamation-to-amend-the-reorganization-of-the-executive",
+    "pdf": "law/2004/7007-a-proclamation-to-amend-the-reorganization-of-the-executive/source.pdf",
+    "metadata": "law/2004/7007-a-proclamation-to-amend-the-reorganization-of-the-executive/metadata.json",
+    "text": "law/2004/7007-a-proclamation-to-amend-the-reorganization-of-the-executive/text.txt",
+    "content": "law/2004/7007-a-proclamation-to-amend-the-reorganization-of-the-executive/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:54.887Z",
+  "content": {
+    "file": "law/2004/7007-a-proclamation-to-amend-the-reorganization-of-the-executive/content.txt",
+    "chars": 317
+  }
+}

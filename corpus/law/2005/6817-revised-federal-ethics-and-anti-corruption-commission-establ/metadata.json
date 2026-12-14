@@ -1,0 +1,63 @@
+{
+  "id": 6817,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Revised Federal Ethics and Anti-Corruption Commission Establishment Proclamation",
+    "am": "የተሻሻለው የፌዴራል የሥነ-ምግባርና የፀረ-ሙስና ኮሚሽን ማቋቋሚያ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 433/2005 · አዋጅ ቁጥር 433/1997",
+  "date": "2005-02-02",
+  "date_ethiopian": "ጥር 25፥ 1997",
+  "ethiopian_year": 1997,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/revised-federal-ethics-and-anti-corruption-commission-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/revised-federal-ethics-and-anti-corruption-commission-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-433-1997.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Anti-Corruption & Bribery",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4486,
+      26425,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-433-1997.pdf",
+    "source": "catalog",
+    "file": "law/2005/6817-revised-federal-ethics-and-anti-corruption-commission-establ/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1255795,
+    "sha256": "001ed0d0e1ccb8d1d66444850e52fe5cf67fdb1ea4432ede7adda79d4eecc5b5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6817,
+    "path": "/law/revised-federal-ethics-and-anti-corruption-commission-establishment-proclamation/",
+    "featured_media": 6821,
+    "modified": "2025-04-27T11:22:30"
+  },
+  "paths": {
+    "dir": "law/2005/6817-revised-federal-ethics-and-anti-corruption-commission-establ",
+    "pdf": "law/2005/6817-revised-federal-ethics-and-anti-corruption-commission-establ/source.pdf",
+    "metadata": "law/2005/6817-revised-federal-ethics-and-anti-corruption-commission-establ/metadata.json",
+    "text": "law/2005/6817-revised-federal-ethics-and-anti-corruption-commission-establ/text.txt",
+    "content": "law/2005/6817-revised-federal-ethics-and-anti-corruption-commission-establ/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:00:43.913Z",
+  "content": {
+    "file": "law/2005/6817-revised-federal-ethics-and-anti-corruption-commission-establ/content.txt",
+    "chars": 1652
+  }
+}

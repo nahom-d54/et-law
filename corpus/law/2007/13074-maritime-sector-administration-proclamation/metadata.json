@@ -1,0 +1,61 @@
+{
+  "id": 13074,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Maritime Sector Administration Proclamation",
+    "am": "የማሪታይም ዘርፍ አስተዳደር አዋጅን ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No.549/2007 · አዋጅ ቁጥር 549/1999",
+  "date": "2007-09-04",
+  "date_ethiopian": "ነሐሴ 29፥ 1999",
+  "ethiopian_year": 1999,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/maritime-sector-administration-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/maritime-sector-administration-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-549-1999.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Maritime Transport"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      5399,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-549-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/13074-maritime-sector-administration-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4336400,
+    "sha256": "33e7906a4ba6571d08849283953166a498fa739d1d0d1f3fa34311b3640c1992"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13074,
+    "path": "/law/maritime-sector-administration-proclamation/",
+    "featured_media": 13080,
+    "modified": "2025-05-05T17:18:53"
+  },
+  "paths": {
+    "dir": "law/2007/13074-maritime-sector-administration-proclamation",
+    "pdf": "law/2007/13074-maritime-sector-administration-proclamation/source.pdf",
+    "metadata": "law/2007/13074-maritime-sector-administration-proclamation/metadata.json",
+    "text": "law/2007/13074-maritime-sector-administration-proclamation/text.txt",
+    "content": "law/2007/13074-maritime-sector-administration-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:11.674Z",
+  "content": {
+    "file": "law/2007/13074-maritime-sector-administration-proclamation/content.txt",
+    "chars": 1092
+  }
+}

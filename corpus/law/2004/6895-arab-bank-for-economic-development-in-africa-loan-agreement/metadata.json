@@ -1,0 +1,63 @@
+{
+  "id": 6895,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Arab Bank for Economic Development in Africa Loan Agreement for Financing the Rural Electrification Project Ratification Proclamation",
+    "am": "ለገጠር ከተሞች ኤሌክትሪክ ስርጭት ፕሮጀክት ማስፈፀሚያ ከአረብ ባንክ በአፍሪካ ኢኮኖሚ ልማት የተገኘው ብድር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 400/2003 · አዋጅ ቁጥር 400/1996",
+  "date": "2004-05-06",
+  "date_ethiopian": "ሚያዚያ 28፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/arab-bank-for-economic-development-in-africa-loan-agreement-for-financing-the-rural-electrification-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/arab-bank-for-economic-development-in-africa-loan-agreement-for-financing-the-rural-electrification-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-400-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Agriculture & Rural Development",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4508,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-400-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/6895-arab-bank-for-economic-development-in-africa-loan-agreement/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 127153,
+    "sha256": "0da29394e63ae7d178e834823373d94a4e14979ab558243c4563b98af7510e30"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6895,
+    "path": "/law/arab-bank-for-economic-development-in-africa-loan-agreement-for-financing-the-rural-electrification-project-ratification-proclamation/",
+    "featured_media": 6901,
+    "modified": "2025-05-05T16:41:26"
+  },
+  "paths": {
+    "dir": "law/2004/6895-arab-bank-for-economic-development-in-africa-loan-agreement",
+    "pdf": "law/2004/6895-arab-bank-for-economic-development-in-africa-loan-agreement/source.pdf",
+    "metadata": "law/2004/6895-arab-bank-for-economic-development-in-africa-loan-agreement/metadata.json",
+    "text": "law/2004/6895-arab-bank-for-economic-development-in-africa-loan-agreement/text.txt",
+    "content": "law/2004/6895-arab-bank-for-economic-development-in-africa-loan-agreement/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:39.858Z",
+  "content": {
+    "file": "law/2004/6895-arab-bank-for-economic-development-in-africa-loan-agreement/content.txt",
+    "chars": 867
+  }
+}

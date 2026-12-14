@@ -1,0 +1,61 @@
+{
+  "id": 12225,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Ethio-Djibouti Preferential Investment Facilitation and Property Acquisition Agreement Ratification Proclamation",
+    "am": "የኢትዮ-ጂቡቲ ልዩ የኢንቨስትመንት ማመቻቻ እና የንብረት ባለቤትነት ስምምነት ማጽደቂያ አዋጅ ቁጥር"
+  },
+  "document_number": "Proclamation No. 516/2006 · አዋጅ ቁጥር 516/1999",
+  "date": "2007-02-19",
+  "date_ethiopian": "የካቲት 12፥ 1999",
+  "ethiopian_year": 1999,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-ethio-djibouti-preferential-investment-facilitation-and-property-acquisition-agreement-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-ethio-djibouti-preferential-investment-facilitation-and-property-acquisition-agreement-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-516-1999.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-516-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/12225-the-ethio-djibouti-preferential-investment-facilitation-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 144317,
+    "sha256": "840a62e0876ee1d901ac7255f943044f982598bebf0e3f9774fefd41d682150f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 12225,
+    "path": "/law/the-ethio-djibouti-preferential-investment-facilitation-and-property-acquisition-agreement-ratification-proclamation/",
+    "featured_media": 12226,
+    "modified": "2025-05-05T16:55:17"
+  },
+  "paths": {
+    "dir": "law/2007/12225-the-ethio-djibouti-preferential-investment-facilitation-and",
+    "pdf": "law/2007/12225-the-ethio-djibouti-preferential-investment-facilitation-and/source.pdf",
+    "metadata": "law/2007/12225-the-ethio-djibouti-preferential-investment-facilitation-and/metadata.json",
+    "text": "law/2007/12225-the-ethio-djibouti-preferential-investment-facilitation-and/text.txt",
+    "content": "law/2007/12225-the-ethio-djibouti-preferential-investment-facilitation-and/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:02:32.416Z",
+  "content": {
+    "file": "law/2007/12225-the-ethio-djibouti-preferential-investment-facilitation-and/content.txt",
+    "chars": 514
+  }
+}

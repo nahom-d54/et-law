@@ -1,0 +1,69 @@
+{
+  "id": 8724,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Development Bank of Ethiopia Re-Establishment Amendment Regulation",
+    "am": "የኢትዮጵያ ልማት ባንክን እንደገና ለማቋቋም የወጣው ደንብ ማሻሻያ ደንብ"
+  },
+  "document_number": "Regulation No. 116/2005 · ደንብ ቁጥር 116/1997",
+  "date": "2005-06-24",
+  "date_ethiopian": "ግንቦት 16፥ 1997",
+  "ethiopian_year": 1997,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/development-bank-of-ethiopia-re-establishment-amendment-regulation-council-of-ministers-regulation-no-116-2005/",
+    "canonical": "https://justice.gov.et/am/law/development-bank-of-ethiopia-re-establishment-amendment-regulation-council-of-ministers-regulation-no-116-2005/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-116-1997.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Financial Services",
+      "Investment & Finance",
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4439,
+      4579,
+      4884,
+      4582,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-116-1997.pdf",
+    "source": "catalog",
+    "file": "law/2005/8724-development-bank-of-ethiopia-re-establishment-amendment-regu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 82303,
+    "sha256": "426a5cfe31da9d398c59fbaffbd0c9da12381009a76cfaaf5bd13502ad7c707c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8724,
+    "path": "/law/development-bank-of-ethiopia-re-establishment-amendment-regulation-council-of-ministers-regulation-no-116-2005/",
+    "featured_media": 8725,
+    "modified": "2025-04-16T03:57:13"
+  },
+  "paths": {
+    "dir": "law/2005/8724-development-bank-of-ethiopia-re-establishment-amendment-regu",
+    "pdf": "law/2005/8724-development-bank-of-ethiopia-re-establishment-amendment-regu/source.pdf",
+    "metadata": "law/2005/8724-development-bank-of-ethiopia-re-establishment-amendment-regu/metadata.json",
+    "text": "law/2005/8724-development-bank-of-ethiopia-re-establishment-amendment-regu/text.txt",
+    "content": "law/2005/8724-development-bank-of-ethiopia-re-establishment-amendment-regu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:26.920Z",
+  "content": {
+    "file": "law/2005/8724-development-bank-of-ethiopia-re-establishment-amendment-regu/content.txt",
+    "chars": 299
+  }
+}

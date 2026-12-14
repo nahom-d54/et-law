@@ -1,0 +1,63 @@
+{
+  "id": 7376,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "African Development Fund Loan Agreement for Financing the Second Structural Adjustment Program Ratification Proclamation",
+    "am": "ለሁለተኛው የመዋቅር ማስተካከያ ፕሮግራም  ማስፈፀሚያ የሚውል ብድር ከአፍሪካ ልማት ፈንድ ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 265/2001 · አዋጅ ቁጥር 265/1994",
+  "date": "2002-01-17",
+  "date_ethiopian": "ጥር 9፥ 1994",
+  "ethiopian_year": 1994,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/african-development-fund-loan-agreement-for-financing-the-second-structural-adjustment-program-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/african-development-fund-loan-agreement-for-financing-the-second-structural-adjustment-program-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-265-1994.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Legislative Affairs",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4595,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-265-1994.pdf",
+    "source": "catalog",
+    "file": "law/2002/7376-african-development-fund-loan-agreement-for-financing-the-se/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 476441,
+    "sha256": "1c6628a811e2f84696f6887c588d4d396e761d9a6886ca5c326536b3944fcfcc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7376,
+    "path": "/law/african-development-fund-loan-agreement-for-financing-the-second-structural-adjustment-program-ratification-proclamation/",
+    "featured_media": 7378,
+    "modified": "2025-04-27T07:18:05"
+  },
+  "paths": {
+    "dir": "law/2002/7376-african-development-fund-loan-agreement-for-financing-the-se",
+    "pdf": "law/2002/7376-african-development-fund-loan-agreement-for-financing-the-se/source.pdf",
+    "metadata": "law/2002/7376-african-development-fund-loan-agreement-for-financing-the-se/metadata.json",
+    "text": "law/2002/7376-african-development-fund-loan-agreement-for-financing-the-se/text.txt",
+    "content": "law/2002/7376-african-development-fund-loan-agreement-for-financing-the-se/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:41.471Z",
+  "content": {
+    "file": "law/2002/7376-african-development-fund-loan-agreement-for-financing-the-se/content.txt",
+    "chars": 800
+  }
+}

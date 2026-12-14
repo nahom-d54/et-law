@@ -1,0 +1,63 @@
+{
+  "id": 7799,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "European Investment Bank Finance Contract for Financing the Urban Power Distribution and Load Dispatch Project Ratification Proclamation",
+    "am": "ለከተሞች ማከፋፈያ መስመር እና የኃይል ስርጭት መቆጣጠሪያ ማዕከል ፕሮጀክት ማስፈጸሚያ ከአውሮፓ ኢንቨስትመንት ባንክ ብድር ለማግኘት የተፈረመው የብድር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 363/2003 · አዋጅ ቁጥር 363/1995",
+  "date": "2003-08-05",
+  "date_ethiopian": "ሐምሌ 29፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/european-investment-bank-finance-contract-for-financing-the-urban-power-distribution-and-load-dispatch-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/european-investment-bank-finance-contract-for-financing-the-urban-power-distribution-and-load-dispatch-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2003/08/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-363-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy & Utilities",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4517,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2003/08/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-363-1995.pdf",
+    "source": "catalog",
+    "file": "law/2003/7799-european-investment-bank-finance-contract-for-financing-the/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 134107,
+    "sha256": "7909e0a17527d483303ed412e15e306dc54f0feda79f101502b4fc6ef935f7ca"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7799,
+    "path": "/law/european-investment-bank-finance-contract-for-financing-the-urban-power-distribution-and-load-dispatch-project-ratification-proclamation/",
+    "featured_media": 13448,
+    "modified": "2025-05-05T15:45:53"
+  },
+  "paths": {
+    "dir": "law/2003/7799-european-investment-bank-finance-contract-for-financing-the",
+    "pdf": "law/2003/7799-european-investment-bank-finance-contract-for-financing-the/source.pdf",
+    "metadata": "law/2003/7799-european-investment-bank-finance-contract-for-financing-the/metadata.json",
+    "text": "law/2003/7799-european-investment-bank-finance-contract-for-financing-the/text.txt",
+    "content": "law/2003/7799-european-investment-bank-finance-contract-for-financing-the/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:58.316Z",
+  "content": {
+    "file": "law/2003/7799-european-investment-bank-finance-contract-for-financing-the/content.txt",
+    "chars": 822
+  }
+}

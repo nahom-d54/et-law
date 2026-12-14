@@ -1,0 +1,61 @@
+{
+  "id": 7389,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "House of Peoples’ Representatives Legislative Procedure, Committees Structure and Working Proclamation",
+    "am": "የህዝብ ተወካዮች ምክር ቤት የህግ አወጣጥ ሥነ-ሥርዓት የኮሚቴዎች አደረጃጀትና አሰራር አዋጅ"
+  },
+  "document_number": "Proclamation No. 271/2001 · አዋጅ ቁጥር 271/1994",
+  "date": "2002-04-23",
+  "date_ethiopian": "ሚያዚያ 15፥ 1994",
+  "ethiopian_year": 1994,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/house-of-peoples-representatives-legislative-procedure-committees-structure-and-working-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/house-of-peoples-representatives-legislative-procedure-committees-structure-and-working-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-271-1994.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Legislative Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4595,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-271-1994.pdf",
+    "source": "catalog",
+    "file": "law/2002/7389-house-of-peoples-representatives-legislative-procedure-commi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6357928,
+    "sha256": "740d56a779d3446310c0a9c90b5a726024d46085e3eabb81794e5cf53df06f71"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7389,
+    "path": "/law/house-of-peoples-representatives-legislative-procedure-committees-structure-and-working-proclamation/",
+    "featured_media": 7390,
+    "modified": "2025-04-27T07:28:26"
+  },
+  "paths": {
+    "dir": "law/2002/7389-house-of-peoples-representatives-legislative-procedure-commi",
+    "pdf": "law/2002/7389-house-of-peoples-representatives-legislative-procedure-commi/source.pdf",
+    "metadata": "law/2002/7389-house-of-peoples-representatives-legislative-procedure-commi/metadata.json",
+    "text": "law/2002/7389-house-of-peoples-representatives-legislative-procedure-commi/text.txt",
+    "content": "law/2002/7389-house-of-peoples-representatives-legislative-procedure-commi/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:45.139Z",
+  "content": {
+    "file": "law/2002/7389-house-of-peoples-representatives-legislative-procedure-commi/content.txt",
+    "chars": 771
+  }
+}

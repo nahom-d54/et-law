@@ -1,0 +1,61 @@
+{
+  "id": 36003,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Criminal Code of the Federal Democratic Republic of Ethiopia, Enacted in 1919",
+    "am": "በ1919 ዓ.ም የወጣው የወንጀለኛ መቅጫ ሕግ"
+  },
+  "document_number": "Proclamation No. 414/2005 · አዋጅ ቁጥር 414/1997",
+  "date": "2005-09-11",
+  "date_ethiopian": "መስከረም 1÷ 1997",
+  "ethiopian_year": 1997,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-criminal-code-of-the-federal-democratic-republic-of-ethiopia-enacted-in-1919/",
+    "canonical": "https://justice.gov.et/am/law/the-criminal-code-of-the-federal-democratic-republic-of-ethiopia-enacted-in-1919/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/414-Criminal-Code-New-Amharic.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Criminal & Procedure"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4454,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/414-Criminal-Code-New-Amharic.pdf",
+    "source": "catalog",
+    "file": "law/2005/36003-the-criminal-code-of-the-federal-democratic-republic-of-ethi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1486760,
+    "sha256": "b97ed7b148f3d7fe2c85556628fcdde46d9b497f47abb8cb0a108d29b12d9a26"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36003,
+    "path": "/law/the-criminal-code-of-the-federal-democratic-republic-of-ethiopia-enacted-in-1919/",
+    "featured_media": 36005,
+    "modified": "2025-08-22T10:03:12"
+  },
+  "paths": {
+    "dir": "law/2005/36003-the-criminal-code-of-the-federal-democratic-republic-of-ethi",
+    "pdf": "law/2005/36003-the-criminal-code-of-the-federal-democratic-republic-of-ethi/source.pdf",
+    "metadata": "law/2005/36003-the-criminal-code-of-the-federal-democratic-republic-of-ethi/metadata.json",
+    "text": "law/2005/36003-the-criminal-code-of-the-federal-democratic-republic-of-ethi/text.txt",
+    "content": "law/2005/36003-the-criminal-code-of-the-federal-democratic-republic-of-ethi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:41.940Z",
+  "content": {
+    "file": "law/2005/36003-the-criminal-code-of-the-federal-democratic-republic-of-ethi/content.txt",
+    "chars": 5948
+  }
+}

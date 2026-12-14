@@ -1,0 +1,67 @@
+{
+  "id": 5953,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Debub University Establishment (Amendment) Regulation",
+    "am": "የደቡብ ዩኒቨርሲቲ ማቋቋሚያ ደንብ ለማሻሻል የወጣ ደንብ"
+  },
+  "document_number": "Regulation No. 127/2006 · ደንብ ቁጥር 127/1998",
+  "date": "2006-02-17",
+  "date_ethiopian": "የካቲት 10፥ 1998",
+  "ethiopian_year": 1998,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/debub-university-establishment-amendment-regulation-council-of-ministers-regulation-no-127-2006/",
+    "canonical": "https://justice.gov.et/am/law/debub-university-establishment-amendment-regulation-council-of-ministers-regulation-no-127-2006/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-127-1999.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Social & Welfare",
+      "University Registration & Administration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4590,
+      4576,
+      4775,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-127-1999.pdf",
+    "source": "catalog",
+    "file": "law/2006/5953-debub-university-establishment-amendment-regulation-council/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1114762,
+    "sha256": "7ac48f3ee43d6304e51ccd106a98b6ad785cfb627336ed42b5bb77ca0b353ac5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5953,
+    "path": "/law/debub-university-establishment-amendment-regulation-council-of-ministers-regulation-no-127-2006/",
+    "featured_media": 5991,
+    "modified": "2025-04-12T05:17:39"
+  },
+  "paths": {
+    "dir": "law/2006/5953-debub-university-establishment-amendment-regulation-council",
+    "pdf": "law/2006/5953-debub-university-establishment-amendment-regulation-council/source.pdf",
+    "metadata": "law/2006/5953-debub-university-establishment-amendment-regulation-council/metadata.json",
+    "text": "law/2006/5953-debub-university-establishment-amendment-regulation-council/text.txt",
+    "content": "law/2006/5953-debub-university-establishment-amendment-regulation-council/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:53.780Z",
+  "content": {
+    "file": "law/2006/5953-debub-university-establishment-amendment-regulation-council/content.txt",
+    "chars": 273
+  }
+}

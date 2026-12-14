@@ -1,0 +1,61 @@
+{
+  "id": 13066,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Multimodal Transport of Goods Proclamation",
+    "am": "የመልቲ ሞዳል ትራንስፖርት አዋጅ"
+  },
+  "document_number": "Proclamation No. 548/2007 · አዋጅ ቁጥር 548/1999",
+  "date": "2007-09-04",
+  "date_ethiopian": "ነሐሴ 29፥ 1999",
+  "ethiopian_year": 1999,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/multimodal-transport-of-goods-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/multimodal-transport-of-goods-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-548-1999.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4553,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-548-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/13066-multimodal-transport-of-goods-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1537244,
+    "sha256": "5a0ffb9345aeb94ccaeba999c36c3f46f1bffa55fe25dd30e9abdef53f7db920"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13066,
+    "path": "/law/multimodal-transport-of-goods-proclamation/",
+    "featured_media": 13072,
+    "modified": "2025-05-05T17:18:41"
+  },
+  "paths": {
+    "dir": "law/2007/13066-multimodal-transport-of-goods-proclamation",
+    "pdf": "law/2007/13066-multimodal-transport-of-goods-proclamation/source.pdf",
+    "metadata": "law/2007/13066-multimodal-transport-of-goods-proclamation/metadata.json",
+    "text": "law/2007/13066-multimodal-transport-of-goods-proclamation/text.txt",
+    "content": "law/2007/13066-multimodal-transport-of-goods-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:09.623Z",
+  "content": {
+    "file": "law/2007/13066-multimodal-transport-of-goods-proclamation/content.txt",
+    "chars": 815
+  }
+}

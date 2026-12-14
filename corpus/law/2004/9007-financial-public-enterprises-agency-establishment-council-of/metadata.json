@@ -1,0 +1,71 @@
+{
+  "id": 9007,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Financial Public Enterprises Agency Establishment Council of Ministers Regulation",
+    "am": "የመንግስት የፋይናንስ ድርጅቶች ኤጀንሲ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 98/2004 · ደንብ ቁጥር 98/1996",
+  "date": "2004-01-30",
+  "date_ethiopian": "ጥር 21፥ 1996",
+  "ethiopian_year": 2001,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/financial-public-enterprises-agency-establishment-council-of-ministers-regulation-regulation-no-98-2004/",
+    "canonical": "https://justice.gov.et/am/law/financial-public-enterprises-agency-establishment-council-of-ministers-regulation-regulation-no-98-2004/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-98-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Banking & Finance",
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Corporate & Business Registration",
+      "Financial Services",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4492,
+      4453,
+      4439,
+      4493,
+      4579,
+      4443,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-98-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/9007-financial-public-enterprises-agency-establishment-council-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 173795,
+    "sha256": "2a4ba3440fd66f51e2a01479e75c1b854ea0c5b939b6cc62242bfc93e4ef8665"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9007,
+    "path": "/law/financial-public-enterprises-agency-establishment-council-of-ministers-regulation-regulation-no-98-2004/",
+    "featured_media": 9013,
+    "modified": "2025-04-12T04:11:41"
+  },
+  "paths": {
+    "dir": "law/2004/9007-financial-public-enterprises-agency-establishment-council-of",
+    "pdf": "law/2004/9007-financial-public-enterprises-agency-establishment-council-of/source.pdf",
+    "metadata": "law/2004/9007-financial-public-enterprises-agency-establishment-council-of/metadata.json",
+    "text": "law/2004/9007-financial-public-enterprises-agency-establishment-council-of/text.txt",
+    "content": "law/2004/9007-financial-public-enterprises-agency-establishment-council-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:21.614Z",
+  "content": {
+    "file": "law/2004/9007-financial-public-enterprises-agency-establishment-council-of/content.txt",
+    "chars": 278
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 7078,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "1997 Fiscal Year Budget Proclamation for Federal Government Budget Proclamation",
+    "am": "1997 በጀት ዓመት የፌዴራል መንግስት የበጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 419/2003 · አዋጅ ቁጥር 419/1996",
+  "date": "2004-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/1997-fiscal-year-budget-proclamation-for-federal-government-budget-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/1997-fiscal-year-budget-proclamation-for-federal-government-budget-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-419-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting",
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      4582,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-419-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/7078-1997-fiscal-year-budget-proclamation-for-federal-government/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4589071,
+    "sha256": "ef9658f573e63349648d08d0aa7305aa6914cd6bf89010831a8d7878cb7febb4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7078,
+    "path": "/law/1997-fiscal-year-budget-proclamation-for-federal-government-budget-proclamation/",
+    "featured_media": 7084,
+    "modified": "2025-04-27T10:50:15"
+  },
+  "paths": {
+    "dir": "law/2004/7078-1997-fiscal-year-budget-proclamation-for-federal-government",
+    "pdf": "law/2004/7078-1997-fiscal-year-budget-proclamation-for-federal-government/source.pdf",
+    "metadata": "law/2004/7078-1997-fiscal-year-budget-proclamation-for-federal-government/metadata.json",
+    "text": "law/2004/7078-1997-fiscal-year-budget-proclamation-for-federal-government/text.txt",
+    "content": "law/2004/7078-1997-fiscal-year-budget-proclamation-for-federal-government/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:51.422Z",
+  "content": {
+    "file": "law/2004/7078-1997-fiscal-year-budget-proclamation-for-federal-government/content.txt",
+    "chars": 488
+  }
+}

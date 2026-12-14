@@ -1,0 +1,63 @@
+{
+  "id": 7676,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Credit Agreement for Financing Ethiopian Social Rehabilitation and Development Fund Project Ratification Proclamation",
+    "am": "ለኢትዮጵያ ማህበራዊ ታድሶና ልማት ፈንድ ፕሮጀክት ማስፈጸሚያ ከዓለም አቀፍ የልማት ማህበር የተገኘው ተጨማሪ ብድርስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 338/2003 · አዋጅ ቁጥር 338/1995",
+  "date": "2003-05-15",
+  "date_ethiopian": "ግንቦት 7፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-credit-agreement-for-financing-ethiopian-social-rehabilitation-and-development-fund-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-credit-agreement-for-financing-ethiopian-social-rehabilitation-and-development-fund-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-338-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loan and Development Programs",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26026,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-338-1995.pdf",
+    "source": "catalog",
+    "file": "law/2003/7676-international-development-association-credit-agreement-for-f/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 200792,
+    "sha256": "21936fe93e458507c0cfbbaa23cd7760ae7ba52a0f155874d71c1e37b804acba"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7676,
+    "path": "/law/international-development-association-credit-agreement-for-financing-ethiopian-social-rehabilitation-and-development-fund-project-ratification-proclamation/",
+    "featured_media": 7677,
+    "modified": "2025-05-05T15:18:01"
+  },
+  "paths": {
+    "dir": "law/2003/7676-international-development-association-credit-agreement-for-f",
+    "pdf": "law/2003/7676-international-development-association-credit-agreement-for-f/source.pdf",
+    "metadata": "law/2003/7676-international-development-association-credit-agreement-for-f/metadata.json",
+    "text": "law/2003/7676-international-development-association-credit-agreement-for-f/text.txt",
+    "content": "law/2003/7676-international-development-association-credit-agreement-for-f/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:36.157Z",
+  "content": {
+    "file": "law/2003/7676-international-development-association-credit-agreement-for-f/content.txt",
+    "chars": 934
+  }
+}

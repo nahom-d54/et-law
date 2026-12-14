@@ -1,0 +1,63 @@
+{
+  "id": 7705,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ratification of the Convention for the Pacific Settlement of International Disputes (1899)Proclamation",
+    "am": "ዓለም አቀፍ ውዝግቦችን በሰላማዊ መንገድ ለመፍታት የወጣው ኮንቬንሽን ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 348/2003 · አዋጅ ቁጥር 348/1995",
+  "date": "2003-06-24",
+  "date_ethiopian": "ሰኔ 17፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ratification-of-the-convention-for-the-pacific-settlement-of-international-disputes-1899-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ratification-of-the-convention-for-the-pacific-settlement-of-international-disputes-1899-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-348-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Dispute Resolution & Judiciary",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4458,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-348-1995.pdf",
+    "source": "catalog",
+    "file": "law/2003/7705-ratification-of-the-convention-for-the-pacific-settlement-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 114135,
+    "sha256": "abfc5750aabf0c7e9a4480d366e6be1f16532dce3c5d204ca54771a6fd02c8d9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7705,
+    "path": "/law/ratification-of-the-convention-for-the-pacific-settlement-of-international-disputes-1899-proclamation/",
+    "featured_media": 7706,
+    "modified": "2025-05-05T15:25:12"
+  },
+  "paths": {
+    "dir": "law/2003/7705-ratification-of-the-convention-for-the-pacific-settlement-of",
+    "pdf": "law/2003/7705-ratification-of-the-convention-for-the-pacific-settlement-of/source.pdf",
+    "metadata": "law/2003/7705-ratification-of-the-convention-for-the-pacific-settlement-of/metadata.json",
+    "text": "law/2003/7705-ratification-of-the-convention-for-the-pacific-settlement-of/text.txt",
+    "content": "law/2003/7705-ratification-of-the-convention-for-the-pacific-settlement-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:43.540Z",
+  "content": {
+    "file": "law/2003/7705-ratification-of-the-convention-for-the-pacific-settlement-of/content.txt",
+    "chars": 702
+  }
+}

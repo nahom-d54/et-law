@@ -1,0 +1,55 @@
+{
+  "id": 7370,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Civil Servants Proclamation",
+    "am": "የፌዴራል መንግስት ሠራተኞች አዋጅ"
+  },
+  "document_number": "Proclamation No. 262/2001 · አዋጅ ቁጥር 262/1994",
+  "date": "2002-01-03",
+  "date_ethiopian": "ታህሳስ 25፥ 1994",
+  "ethiopian_year": 1994,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-civil-servants-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/federal-civil-servants-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4566,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7370,
+    "path": "/law/federal-civil-servants-proclamation/",
+    "featured_media": 7371,
+    "modified": "2025-04-27T07:11:49"
+  },
+  "paths": {
+    "dir": "law/2002/7370-federal-civil-servants-proclamation",
+    "pdf": "law/2002/7370-federal-civil-servants-proclamation/source.pdf",
+    "metadata": "law/2002/7370-federal-civil-servants-proclamation/metadata.json",
+    "text": "law/2002/7370-federal-civil-servants-proclamation/text.txt",
+    "content": "law/2002/7370-federal-civil-servants-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:57:39.821Z",
+  "content": {
+    "file": "law/2002/7370-federal-civil-servants-proclamation/content.txt",
+    "chars": 1319
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

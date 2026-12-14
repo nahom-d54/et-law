@@ -1,0 +1,63 @@
+{
+  "id": 6864,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Convention for the Suppression of Terrorist Bombings (1998) Ratification Proclamation",
+    "am": "የአሸባሪዎችን የፈንጂ ጥቃት ለመከላከል የወጣው ዓለም አቀፍ ኮንቬንሽን ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 301/2002 · አዋጅ ቁጥር 301/1995",
+  "date": "2002-12-10",
+  "date_ethiopian": "ታህሣሥ 1፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-convention-for-the-suppression-of-terrorist-bombings-1998-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-convention-for-the-suppression-of-terrorist-bombings-1998-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-301-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Human Trafficking & Organized Crime",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4488,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-301-1995.pdf",
+    "source": "catalog",
+    "file": "law/2002/6864-international-convention-for-the-suppression-of-terrorist-bo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 116528,
+    "sha256": "b439fa565885e9e59273b72eddae4757bbffe6eefa6a87a34b31cb998e382e80"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6864,
+    "path": "/law/international-convention-for-the-suppression-of-terrorist-bombings-1998-ratification-proclamation/",
+    "featured_media": 6898,
+    "modified": "2025-05-05T13:24:49"
+  },
+  "paths": {
+    "dir": "law/2002/6864-international-convention-for-the-suppression-of-terrorist-bo",
+    "pdf": "law/2002/6864-international-convention-for-the-suppression-of-terrorist-bo/source.pdf",
+    "metadata": "law/2002/6864-international-convention-for-the-suppression-of-terrorist-bo/metadata.json",
+    "text": "law/2002/6864-international-convention-for-the-suppression-of-terrorist-bo/text.txt",
+    "content": "law/2002/6864-international-convention-for-the-suppression-of-terrorist-bo/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:05.044Z",
+  "content": {
+    "file": "law/2002/6864-international-convention-for-the-suppression-of-terrorist-bo/content.txt",
+    "chars": 809
+  }
+}

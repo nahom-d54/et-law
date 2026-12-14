@@ -1,0 +1,67 @@
+{
+  "id": 8690,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Arbaminch University Establishing Council of Ministers Charter Regulations",
+    "am": "የአርባምንጭ ዩኒቨርሲቲን ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ (ቻርተር)"
+  },
+  "document_number": "Regulation No. 111/2004 · ደንብ ቁጥር 111/1997",
+  "date": "2004-09-20",
+  "date_ethiopian": "መስከረም 10፥ 1997",
+  "ethiopian_year": 1997,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/arbaminch-university-establishing-council-of-ministers-charter-regulation-council-of-ministers-regulation-no-119-2005/",
+    "canonical": "https://justice.gov.et/am/law/arbaminch-university-establishing-council-of-ministers-charter-regulation-council-of-ministers-regulation-no-119-2005/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-111-1997.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Social & Welfare",
+      "University Registration & Administration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4590,
+      4576,
+      4775,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-111-1997.pdf",
+    "source": "catalog",
+    "file": "law/2004/8690-arbaminch-university-establishing-council-of-ministers-chart/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1128543,
+    "sha256": "8bda6a316bcc1304d929b69aa969479ebb32e79018157e291e2c8f7f5629fff1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8690,
+    "path": "/law/arbaminch-university-establishing-council-of-ministers-charter-regulation-council-of-ministers-regulation-no-119-2005/",
+    "featured_media": 8707,
+    "modified": "2025-04-02T05:14:29"
+  },
+  "paths": {
+    "dir": "law/2004/8690-arbaminch-university-establishing-council-of-ministers-chart",
+    "pdf": "law/2004/8690-arbaminch-university-establishing-council-of-ministers-chart/source.pdf",
+    "metadata": "law/2004/8690-arbaminch-university-establishing-council-of-ministers-chart/metadata.json",
+    "text": "law/2004/8690-arbaminch-university-establishing-council-of-ministers-chart/text.txt",
+    "content": "law/2004/8690-arbaminch-university-establishing-council-of-ministers-chart/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:00:01.721Z",
+  "content": {
+    "file": "law/2004/8690-arbaminch-university-establishing-council-of-ministers-chart/content.txt",
+    "chars": 277
+  }
+}

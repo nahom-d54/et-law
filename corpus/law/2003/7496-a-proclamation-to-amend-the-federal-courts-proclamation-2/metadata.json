@@ -1,0 +1,61 @@
+{
+  "id": 7496,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Amend the Federal Courts Proclamation",
+    "am": "የፌዴራል ፍርድ ቤቶች አዋጅን ለማሻሻል የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 321/2003 · አዋጅ ቁጥር 321/1995",
+  "date": "2003-04-08",
+  "date_ethiopian": "መጋቢት 30፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-amend-the-federal-courts-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-amend-the-federal-courts-proclamation-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-321-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Courts & Judicial System"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4465,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-321-1995.pdf",
+    "source": "catalog",
+    "file": "law/2003/7496-a-proclamation-to-amend-the-federal-courts-proclamation-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 187568,
+    "sha256": "bfedd77b77a94985c08e08c1d690f50b3f36bbf528f0520751abc50d6a5df510"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7496,
+    "path": "/law/a-proclamation-to-amend-the-federal-courts-proclamation-2/",
+    "featured_media": 7507,
+    "modified": "2025-05-05T14:59:48"
+  },
+  "paths": {
+    "dir": "law/2003/7496-a-proclamation-to-amend-the-federal-courts-proclamation-2",
+    "pdf": "law/2003/7496-a-proclamation-to-amend-the-federal-courts-proclamation-2/source.pdf",
+    "metadata": "law/2003/7496-a-proclamation-to-amend-the-federal-courts-proclamation-2/metadata.json",
+    "text": "law/2003/7496-a-proclamation-to-amend-the-federal-courts-proclamation-2/text.txt",
+    "content": "law/2003/7496-a-proclamation-to-amend-the-federal-courts-proclamation-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:24.644Z",
+  "content": {
+    "file": "law/2003/7496-a-proclamation-to-amend-the-federal-courts-proclamation-2/content.txt",
+    "chars": 237
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 7063,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Convention Against the Taking of Hostages (1979) Ratification Proclamation",
+    "am": "እገታን ለመከላከል የወጣውን ዓለም አቀፍ ኮንቬንሽን ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 304/2002 · አዋጅ ቁጥር 304/1995",
+  "date": "2002-12-10",
+  "date_ethiopian": "ታህሳስ 1፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-convention-against-the-taking-of-hostages-1979-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-convention-against-the-taking-of-hostages-1979-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-304-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Human Trafficking & Organized Crime",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4488,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-304-1995.pdf",
+    "source": "catalog",
+    "file": "law/2002/7063-international-convention-against-the-taking-of-hostages-1979/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 113554,
+    "sha256": "041f932cc0690f36fed90c46f869772d0babb78496ca4b0b51620a774470f6f8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7063,
+    "path": "/law/international-convention-against-the-taking-of-hostages-1979-ratification-proclamation/",
+    "featured_media": 7082,
+    "modified": "2025-05-05T13:28:29"
+  },
+  "paths": {
+    "dir": "law/2002/7063-international-convention-against-the-taking-of-hostages-1979",
+    "pdf": "law/2002/7063-international-convention-against-the-taking-of-hostages-1979/source.pdf",
+    "metadata": "law/2002/7063-international-convention-against-the-taking-of-hostages-1979/metadata.json",
+    "text": "law/2002/7063-international-convention-against-the-taking-of-hostages-1979/text.txt",
+    "content": "law/2002/7063-international-convention-against-the-taking-of-hostages-1979/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:07.162Z",
+  "content": {
+    "file": "law/2002/7063-international-convention-against-the-taking-of-hostages-1979/content.txt",
+    "chars": 797
+  }
+}

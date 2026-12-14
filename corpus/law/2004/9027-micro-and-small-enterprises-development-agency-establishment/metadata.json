@@ -1,0 +1,67 @@
+{
+  "id": 9027,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Micro and Small Enterprises Development Agency Establishment (Amendment) Council of Ministers Regulation",
+    "am": "የጥቃቅንና አነስተኛ የንግድ ስራዎች ልማት ድርጅት ማቋቋሚያ (ማሻሻያ) የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 104/2004 · ደንብ ቁጥር 104/1996",
+  "date": "2004-06-25",
+  "date_ethiopian": "ሰኔ 18፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/micro-and-small-enterprises-development-agency-establishment-amendment-council-of-ministers-regulation-council-of-ministers-regulation-no-104-2004/",
+    "canonical": "https://justice.gov.et/am/law/micro-and-small-enterprises-development-agency-establishment-amendment-council-of-ministers-regulation-council-of-ministers-regulation-no-104-2004/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-104-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Corporate & Business Registration",
+      "Entrepreneurship & Small Business Development",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4493,
+      4586,
+      4561,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-104-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/9027-micro-and-small-enterprises-development-agency-establishment/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 117990,
+    "sha256": "957fdce224770dfafc56deb8f8bb12ff1c60aa2ffe43e4ed5cb84dd33a2122ac"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9027,
+    "path": "/law/micro-and-small-enterprises-development-agency-establishment-amendment-council-of-ministers-regulation-council-of-ministers-regulation-no-104-2004/",
+    "featured_media": 9031,
+    "modified": "2025-04-12T05:17:05"
+  },
+  "paths": {
+    "dir": "law/2004/9027-micro-and-small-enterprises-development-agency-establishment",
+    "pdf": "law/2004/9027-micro-and-small-enterprises-development-agency-establishment/source.pdf",
+    "metadata": "law/2004/9027-micro-and-small-enterprises-development-agency-establishment/metadata.json",
+    "text": "law/2004/9027-micro-and-small-enterprises-development-agency-establishment/text.txt",
+    "content": "law/2004/9027-micro-and-small-enterprises-development-agency-establishment/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:49.050Z",
+  "content": {
+    "file": "law/2004/9027-micro-and-small-enterprises-development-agency-establishment/content.txt",
+    "chars": 211
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 33141,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Saudi Fund for Development Loan Agreement for Financing the Assosa-Kurmuk Road Project Ratification Proclamation",
+    "am": "ለአሶሳ ኩርሙክ የመንገድ ሥራ ፕሮጀክት ማስፈፀሚያ የሚውል ብድር ከሳውዲ ልማት ፈነንድ ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 496/2006 · አዋጅ ቁጥር 496/1998",
+  "date": "2006-06-29",
+  "date_ethiopian": "ሰኔ 22፥ 1998",
+  "ethiopian_year": 1998,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/saudi-fund-for-development-loan-agreement-for-financing-the-assosa-kurmuk-road-project-ratification-proclamation-proclamation-no-496-2006/",
+    "canonical": "https://justice.gov.et/am/law/saudi-fund-for-development-loan-agreement-for-financing-the-assosa-kurmuk-road-project-ratification-proclamation-proclamation-no-496-2006/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-496-1998.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-496-1998.pdf",
+    "source": "catalog",
+    "file": "law/2006/33141-saudi-fund-for-development-loan-agreement-for-financing-the/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 167590,
+    "sha256": "8b22ee5f3db79dfdb1aeecdecff24cb047b47e5ac3c80242db5b891db4f2b332"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 33141,
+    "path": "/law/saudi-fund-for-development-loan-agreement-for-financing-the-assosa-kurmuk-road-project-ratification-proclamation-proclamation-no-496-2006/",
+    "featured_media": 33142,
+    "modified": "2026-11-17T14:36:32"
+  },
+  "paths": {
+    "dir": "law/2006/33141-saudi-fund-for-development-loan-agreement-for-financing-the",
+    "pdf": "law/2006/33141-saudi-fund-for-development-loan-agreement-for-financing-the/source.pdf",
+    "metadata": "law/2006/33141-saudi-fund-for-development-loan-agreement-for-financing-the/metadata.json",
+    "text": "law/2006/33141-saudi-fund-for-development-loan-agreement-for-financing-the/text.txt",
+    "content": "law/2006/33141-saudi-fund-for-development-loan-agreement-for-financing-the/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:02:09.780Z",
+  "content": {
+    "file": "law/2006/33141-saudi-fund-for-development-loan-agreement-for-financing-the/content.txt",
+    "chars": 808
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 12237,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "OPEC Fund for International Development Debt Relief Agreement Ratification Proclamation",
+    "am": "ከኦፔክ ፈንድ ለዓለም አቀፍ ልማት ጋር የተደረገው የዕዳ ቅነሳ ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 522/2006 · አዋጅ ቁጥር 522/1999",
+  "date": "2007-05-15",
+  "date_ethiopian": "ግንቦት 7፥ 1999",
+  "ethiopian_year": 1999,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/opec-fund-for-international-development-debt-relief-agreement-ratification-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/opec-fund-for-international-development-debt-relief-agreement-ratification-proclamation-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-522-1999.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Finance",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4563,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-522-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/12237-opec-fund-for-international-development-debt-relief-agreemen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 127228,
+    "sha256": "64743c50b246e3772ab5dd90e315e0bbcbe95ad9a6a8a61153ad7f7ef348fd27"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 12237,
+    "path": "/law/opec-fund-for-international-development-debt-relief-agreement-ratification-proclamation-2/",
+    "featured_media": 12238,
+    "modified": "2025-05-05T17:01:37"
+  },
+  "paths": {
+    "dir": "law/2007/12237-opec-fund-for-international-development-debt-relief-agreemen",
+    "pdf": "law/2007/12237-opec-fund-for-international-development-debt-relief-agreemen/source.pdf",
+    "metadata": "law/2007/12237-opec-fund-for-international-development-debt-relief-agreemen/metadata.json",
+    "text": "law/2007/12237-opec-fund-for-international-development-debt-relief-agreemen/text.txt",
+    "content": "law/2007/12237-opec-fund-for-international-development-debt-relief-agreemen/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:02:40.334Z",
+  "content": {
+    "file": "law/2007/12237-opec-fund-for-international-development-debt-relief-agreemen/content.txt",
+    "chars": 728
+  }
+}

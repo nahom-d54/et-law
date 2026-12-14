@@ -1,0 +1,63 @@
+{
+  "id": 7418,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Protection of Telecommunications and Electric Power Networks Proclamation",
+    "am": "የቴሌኮሚኒኬሽንና የኤሌክትሪክ ኃይል አውታሮችን  ደህንነት ለመጠበቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 464/2005 · አዋጅ ቁጥር 464/1997",
+  "date": "2005-06-30",
+  "date_ethiopian": "ሰኔ 23፥ 1997",
+  "ethiopian_year": 1997,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/protection-of-telecommunications-and-electric-power-networks-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/protection-of-telecommunications-and-electric-power-networks-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-464-1997.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Information and Communication Technology (ICT)",
+      "Public Safety & Security"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4762,
+      4556,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-464-1997.pdf",
+    "source": "catalog",
+    "file": "law/2005/7418-protection-of-telecommunications-and-electric-power-networks/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 212346,
+    "sha256": "147523b3a848d645bfa1471008bad5316e0a34b288803fa03ac724bd743f1bc7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7418,
+    "path": "/law/protection-of-telecommunications-and-electric-power-networks-proclamation/",
+    "featured_media": 7434,
+    "modified": "2025-04-27T13:19:57"
+  },
+  "paths": {
+    "dir": "law/2005/7418-protection-of-telecommunications-and-electric-power-networks",
+    "pdf": "law/2005/7418-protection-of-telecommunications-and-electric-power-networks/source.pdf",
+    "metadata": "law/2005/7418-protection-of-telecommunications-and-electric-power-networks/metadata.json",
+    "text": "law/2005/7418-protection-of-telecommunications-and-electric-power-networks/text.txt",
+    "content": "law/2005/7418-protection-of-telecommunications-and-electric-power-networks/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:01:30.160Z",
+  "content": {
+    "file": "law/2005/7418-protection-of-telecommunications-and-electric-power-networks/content.txt",
+    "chars": 778
+  }
+}

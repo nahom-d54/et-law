@@ -1,0 +1,73 @@
+{
+  "id": 8958,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Revised Regulation on the Importation of Goods on Franco-Valuta Basis Council of Ministers Regulation",
+    "am": "ያለ ዉጭ ምንዛሬ ክፍያ ወደ ሃገር ዉስጥ ስሚገቡ ዕቃዎች ተሸሽሎ የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 88/2003 · ደንብ ቁጥር 88/1995",
+  "date": "2003-07-18",
+  "date_ethiopian": "ሐምሌ 11፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-revised-regulation-on-the-importation-of-goods-on-franco-valuta-basis-council-of-ministers-regulation-regulation-no-88-2003/",
+    "canonical": "https://justice.gov.et/am/law/the-revised-regulation-on-the-importation-of-goods-on-franco-valuta-basis-council-of-ministers-regulation-regulation-no-88-2003/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Customs & Import Regulations",
+      "Customs & Tariffs",
+      "Export & Import Regulations",
+      "Financial Markets",
+      "Foreign Exchange Regulations",
+      "Import Regulations",
+      "International & Regional",
+      "International Trade Regulations",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4598,
+      4605,
+      4602,
+      4581,
+      4607,
+      4603,
+      4459,
+      4461,
+      4561,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8958,
+    "path": "/law/the-revised-regulation-on-the-importation-of-goods-on-franco-valuta-basis-council-of-ministers-regulation-regulation-no-88-2003/",
+    "featured_media": 8966,
+    "modified": "2025-04-12T04:12:29"
+  },
+  "paths": {
+    "dir": "law/2003/8958-the-revised-regulation-on-the-importation-of-goods-on-franco",
+    "pdf": "law/2003/8958-the-revised-regulation-on-the-importation-of-goods-on-franco/source.pdf",
+    "metadata": "law/2003/8958-the-revised-regulation-on-the-importation-of-goods-on-franco/metadata.json",
+    "text": "law/2003/8958-the-revised-regulation-on-the-importation-of-goods-on-franco/text.txt",
+    "content": "law/2003/8958-the-revised-regulation-on-the-importation-of-goods-on-franco/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:53.827Z",
+  "content": {
+    "file": "law/2003/8958-the-revised-regulation-on-the-importation-of-goods-on-franco/content.txt",
+    "chars": 211
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

@@ -1,0 +1,73 @@
+{
+  "id": 8945,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Airports Enterprise Establishment Council of Ministers Regulations",
+    "am": "የኢትዮጵያ ኤርፖርቶች ድርጅትን ለማቋቋም የወጣ ደንብ"
+  },
+  "document_number": "Regulation No. 82/2003 · ደንብ ቁጥር 82/1995",
+  "date": "2003-01-24",
+  "date_ethiopian": "ጥር 16፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-airports-enterprise-establishment-council-of-ministers-regulations/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-airports-enterprise-establishment-council-of-ministers-regulations/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-82-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Corporate & Business Registration",
+      "Public Service & Governance",
+      "Trade & Commercial Regulations",
+      "Transport & Aviation",
+      "Transportation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4439,
+      4493,
+      4443,
+      4561,
+      4472,
+      4315,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-82-1995.pdf",
+    "source": "catalog",
+    "file": "law/2003/8945-ethiopian-airports-enterprise-establishment-council-of-minis/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 177407,
+    "sha256": "e6a06893357c3331cccd5ee9c1cd97f8da033047938d3bf53f1c3d816f268248"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8945,
+    "path": "/law/ethiopian-airports-enterprise-establishment-council-of-ministers-regulations/",
+    "featured_media": 8952,
+    "modified": "2025-04-12T05:15:34"
+  },
+  "paths": {
+    "dir": "law/2003/8945-ethiopian-airports-enterprise-establishment-council-of-minis",
+    "pdf": "law/2003/8945-ethiopian-airports-enterprise-establishment-council-of-minis/source.pdf",
+    "metadata": "law/2003/8945-ethiopian-airports-enterprise-establishment-council-of-minis/metadata.json",
+    "text": "law/2003/8945-ethiopian-airports-enterprise-establishment-council-of-minis/text.txt",
+    "content": "law/2003/8945-ethiopian-airports-enterprise-establishment-council-of-minis/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:15.566Z",
+  "content": {
+    "file": "law/2003/8945-ethiopian-airports-enterprise-establishment-council-of-minis/content.txt",
+    "chars": 286
+  }
+}

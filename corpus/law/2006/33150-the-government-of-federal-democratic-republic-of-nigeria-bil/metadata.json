@@ -1,0 +1,61 @@
+{
+  "id": 33150,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Government of Federal Democratic Republic of Nigeria Bilateral Air Transport Services Agreement Ratification Proclamation",
+    "am": "ከናይጄሪያ ፌዴራላዊ ዲሞክራሲያዊ መንግሥት ጋር የተደረገ የአየር አገልግሎት ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 499/2006 · አዋጅ ቁጥር 499/1998",
+  "date": "2006-07-07",
+  "date_ethiopian": "ሰኔ 30፥ 1998",
+  "ethiopian_year": 1999,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/the-government-of-federal-democratic-republic-of-nigeria-bilateral-air-transport-services-agreement-ratification-proclamation-proclamation-no-499-2006/",
+    "canonical": "https://justice.gov.et/am/law/the-government-of-federal-democratic-republic-of-nigeria-bilateral-air-transport-services-agreement-ratification-proclamation-proclamation-no-499-2006/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-499-1998.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Transport & Aviation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4472,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-499-1998.pdf",
+    "source": "catalog",
+    "file": "law/2006/33150-the-government-of-federal-democratic-republic-of-nigeria-bil/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 177483,
+    "sha256": "b64b68b25daec345e55295f3e18f1a618e7ededb3181bbd8aaffa1c983a63362"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 33150,
+    "path": "/law/the-government-of-federal-democratic-republic-of-nigeria-bilateral-air-transport-services-agreement-ratification-proclamation-proclamation-no-499-2006/",
+    "featured_media": 33151,
+    "modified": "2026-10-24T07:57:27"
+  },
+  "paths": {
+    "dir": "law/2006/33150-the-government-of-federal-democratic-republic-of-nigeria-bil",
+    "pdf": "law/2006/33150-the-government-of-federal-democratic-republic-of-nigeria-bil/source.pdf",
+    "metadata": "law/2006/33150-the-government-of-federal-democratic-republic-of-nigeria-bil/metadata.json",
+    "text": "law/2006/33150-the-government-of-federal-democratic-republic-of-nigeria-bil/text.txt",
+    "content": "law/2006/33150-the-government-of-federal-democratic-republic-of-nigeria-bil/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:02:11.064Z",
+  "content": {
+    "file": "law/2006/33150-the-government-of-federal-democratic-republic-of-nigeria-bil/content.txt",
+    "chars": 748
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 12954,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Revised Export Trade Duty Incentive Scheme Establishing Proclamation",
+    "am": "የተሻሻለው የወጪ ንግድ የቀረጥ ማበረታቻ ሥርዓት ማዕደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No.543/2007 · አዋጅ ቁጥር 543/1999",
+  "date": "2007-09-04",
+  "date_ethiopian": "ነሐሴ 29፥ 1999",
+  "ethiopian_year": 1999,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-revised-export-trade-duty-incentive-scheme-establishing-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-revised-export-trade-duty-incentive-scheme-establishing-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-543-1999.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Export Regulations",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4604,
+      4561,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-543-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/12954-the-revised-export-trade-duty-incentive-scheme-establishing/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1171291,
+    "sha256": "f7e9619c13c84823b8851420f481dc6cf457a5b6515049fb90d2ff91bb445fde"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 12954,
+    "path": "/law/the-revised-export-trade-duty-incentive-scheme-establishing-proclamation/",
+    "featured_media": 13040,
+    "modified": "2025-05-05T17:17:03"
+  },
+  "paths": {
+    "dir": "law/2007/12954-the-revised-export-trade-duty-incentive-scheme-establishing",
+    "pdf": "law/2007/12954-the-revised-export-trade-duty-incentive-scheme-establishing/source.pdf",
+    "metadata": "law/2007/12954-the-revised-export-trade-duty-incentive-scheme-establishing/metadata.json",
+    "text": "law/2007/12954-the-revised-export-trade-duty-incentive-scheme-establishing/text.txt",
+    "content": "law/2007/12954-the-revised-export-trade-duty-incentive-scheme-establishing/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:08.961Z",
+  "content": {
+    "file": "law/2007/12954-the-revised-export-trade-duty-incentive-scheme-establishing/content.txt",
+    "chars": 644
+  }
+}

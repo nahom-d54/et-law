@@ -1,0 +1,63 @@
+{
+  "id": 6781,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Arab Bank for Economic Development in Africa Loan Agreement for Financing Kibre Mengist Town Water Supply Project Ratification Proclamation",
+    "am": "ለክብረመንግስት ከተማ የውኃ አቅርቦት ፕሮጀክት   ማስፈፀሚያ የሚውል ብድር ለማግኘት የተፈረመው   የብድር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 426/2004 · አዋጅ ቁጥር 426/1997",
+  "date": "2004-11-02",
+  "date_ethiopian": "ጥቅምት 23፥ 1997",
+  "ethiopian_year": 1997,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/arab-bank-for-economic-development-in-africa-loan-agreement-for-kibre-mengist-town-water-supply-project/",
+    "canonical": "https://justice.gov.et/am/law/arab-bank-for-economic-development-in-africa-loan-agreement-for-kibre-mengist-town-water-supply-project/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-426-1997.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Water & Natural Resources Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4478,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-426-1997.pdf",
+    "source": "catalog",
+    "file": "law/2004/6781-arab-bank-for-economic-development-in-africa-loan-agreement/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 131586,
+    "sha256": "871ae72be788af9ee39cafed30ed89705a376b1805dc9ad67880a3977b972b0b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6781,
+    "path": "/law/arab-bank-for-economic-development-in-africa-loan-agreement-for-kibre-mengist-town-water-supply-project/",
+    "featured_media": 6785,
+    "modified": "2025-04-27T11:01:49"
+  },
+  "paths": {
+    "dir": "law/2004/6781-arab-bank-for-economic-development-in-africa-loan-agreement",
+    "pdf": "law/2004/6781-arab-bank-for-economic-development-in-africa-loan-agreement/source.pdf",
+    "metadata": "law/2004/6781-arab-bank-for-economic-development-in-africa-loan-agreement/metadata.json",
+    "text": "law/2004/6781-arab-bank-for-economic-development-in-africa-loan-agreement/text.txt",
+    "content": "law/2004/6781-arab-bank-for-economic-development-in-africa-loan-agreement/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:00:25.318Z",
+  "content": {
+    "file": "law/2004/6781-arab-bank-for-economic-development-in-africa-loan-agreement/content.txt",
+    "chars": 851
+  }
+}

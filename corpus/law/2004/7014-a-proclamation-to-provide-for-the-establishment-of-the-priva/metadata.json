@@ -1,0 +1,63 @@
+{
+  "id": 7014,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Provide for the Establishment of the Privatization and Public Enterprises Supervising Authority",
+    "am": "የፕራይቬታይዜሽንና የመንግስት የልማት ድርጅቶች ተቆጣጣሪ ባለስልጣንን ለማቋቋም የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 412/2003 · አዋጅ ቁጥር 412/1996",
+  "date": "2004-08-02",
+  "date_ethiopian": "ሐምሌ 26፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-provide-for-the-establishment-of-the-privatization-and-public-enterprises-supervising-authority/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-provide-for-the-establishment-of-the-privatization-and-public-enterprises-supervising-authority/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-412-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Corporate Governance",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4770,
+      26425,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-412-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/7014-a-proclamation-to-provide-for-the-establishment-of-the-priva/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 633338,
+    "sha256": "bce576e7a1a380d0fbcd255e348c352d1cc2c89a6e083776897786d63a553423"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7014,
+    "path": "/law/a-proclamation-to-provide-for-the-establishment-of-the-privatization-and-public-enterprises-supervising-authority/",
+    "featured_media": 7016,
+    "modified": "2025-04-27T10:28:04"
+  },
+  "paths": {
+    "dir": "law/2004/7014-a-proclamation-to-provide-for-the-establishment-of-the-priva",
+    "pdf": "law/2004/7014-a-proclamation-to-provide-for-the-establishment-of-the-priva/source.pdf",
+    "metadata": "law/2004/7014-a-proclamation-to-provide-for-the-establishment-of-the-priva/metadata.json",
+    "text": "law/2004/7014-a-proclamation-to-provide-for-the-establishment-of-the-priva/text.txt",
+    "content": "law/2004/7014-a-proclamation-to-provide-for-the-establishment-of-the-priva/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:55.364Z",
+  "content": {
+    "file": "law/2004/7014-a-proclamation-to-provide-for-the-establishment-of-the-priva/content.txt",
+    "chars": 996
+  }
+}

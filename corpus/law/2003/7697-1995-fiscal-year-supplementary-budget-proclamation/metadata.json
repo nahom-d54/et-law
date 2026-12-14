@@ -1,0 +1,57 @@
+{
+  "id": 7697,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "1995 Fiscal Year Supplementary Budget Proclamation",
+    "am": "የ1995 በጀት አመት የፌዴራል መንግስት ተጨማሪ በጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 344/2003 · አዋጅ ቁጥር 344/1995",
+  "date": "2003-06-03",
+  "date_ethiopian": "ግንቦት 26፥1995",
+  "ethiopian_year": 1995,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/1995-fiscal-year-supplementary-budget-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/1995-fiscal-year-supplementary-budget-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting",
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      4582,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7697,
+    "path": "/law/1995-fiscal-year-supplementary-budget-proclamation/",
+    "featured_media": 7698,
+    "modified": "2025-05-05T15:24:00"
+  },
+  "paths": {
+    "dir": "law/2003/7697-1995-fiscal-year-supplementary-budget-proclamation",
+    "pdf": "law/2003/7697-1995-fiscal-year-supplementary-budget-proclamation/source.pdf",
+    "metadata": "law/2003/7697-1995-fiscal-year-supplementary-budget-proclamation/metadata.json",
+    "text": "law/2003/7697-1995-fiscal-year-supplementary-budget-proclamation/text.txt",
+    "content": "law/2003/7697-1995-fiscal-year-supplementary-budget-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:40.168Z",
+  "content": {
+    "file": "law/2003/7697-1995-fiscal-year-supplementary-budget-proclamation/content.txt",
+    "chars": 267
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

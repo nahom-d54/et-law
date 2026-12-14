@@ -1,0 +1,63 @@
+{
+  "id": 12217,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Loan Agreement for Electricity Access (Rural) Expansion Project Ratification Proclamation",
+    "am": "ለገጠር የኤሌክትሪክ አቅርቦት ማስፋፊያ ፕሮጀክት ማስፈፀሚያ የሚውል ብድር ከዓለም ዐቀፍ የልማት ማኅበር ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 512/2006 · አዋጅ ቁጥር 512/1999",
+  "date": "2007-01-22",
+  "date_ethiopian": "ጥር 14፥ 1999",
+  "ethiopian_year": 1999,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-loan-agreement-for-electricity-access-rural-expansion-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-loan-agreement-for-electricity-access-rural-expansion-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-512-1999.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Agriculture & Rural Development",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4508,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-512-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/12217-international-development-association-loan-agreement-for-ele/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 132030,
+    "sha256": "08116b30843c5e906bb5168f2cace3587a888b50cf31833a45c40a727904e795"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 12217,
+    "path": "/law/international-development-association-loan-agreement-for-electricity-access-rural-expansion-project-ratification-proclamation/",
+    "featured_media": 12218,
+    "modified": "2025-05-05T16:57:27"
+  },
+  "paths": {
+    "dir": "law/2007/12217-international-development-association-loan-agreement-for-ele",
+    "pdf": "law/2007/12217-international-development-association-loan-agreement-for-ele/source.pdf",
+    "metadata": "law/2007/12217-international-development-association-loan-agreement-for-ele/metadata.json",
+    "text": "law/2007/12217-international-development-association-loan-agreement-for-ele/text.txt",
+    "content": "law/2007/12217-international-development-association-loan-agreement-for-ele/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:02:24.015Z",
+  "content": {
+    "file": "law/2007/12217-international-development-association-loan-agreement-for-ele/content.txt",
+    "chars": 765
+  }
+}

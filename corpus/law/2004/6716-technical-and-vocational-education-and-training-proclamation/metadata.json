@@ -1,0 +1,63 @@
+{
+  "id": 6716,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Technical and Vocational Education and Training Proclamation",
+    "am": "የቴክኒክና ሙያ ትምህርት ስልጠና አዋጅ"
+  },
+  "document_number": "Proclamation No. 391/2003 · አዋጅ ቁጥር 391/1996",
+  "date": "2004-03-01",
+  "date_ethiopian": "የካቲት 22፥ 1996",
+  "ethiopian_year": 1996,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/technical-and-vocational-education-and-training-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/technical-and-vocational-education-and-training-proclamation-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-391-1996.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4590,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-391-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/6716-technical-and-vocational-education-and-training-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2210424,
+    "sha256": "433dc15053630a4756958fb30181a39c86092514a298ea63dd7a6fad69d1d6e5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6716,
+    "path": "/law/technical-and-vocational-education-and-training-proclamation-2/",
+    "featured_media": 6719,
+    "modified": "2025-05-05T16:25:51"
+  },
+  "paths": {
+    "dir": "law/2004/6716-technical-and-vocational-education-and-training-proclamation",
+    "pdf": "law/2004/6716-technical-and-vocational-education-and-training-proclamation/source.pdf",
+    "metadata": "law/2004/6716-technical-and-vocational-education-and-training-proclamation/metadata.json",
+    "text": "law/2004/6716-technical-and-vocational-education-and-training-proclamation/text.txt",
+    "content": "law/2004/6716-technical-and-vocational-education-and-training-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:28.059Z",
+  "content": {
+    "file": "law/2004/6716-technical-and-vocational-education-and-training-proclamation/content.txt",
+    "chars": 1440
+  }
+}

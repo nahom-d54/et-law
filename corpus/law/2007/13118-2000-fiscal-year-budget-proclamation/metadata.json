@@ -1,0 +1,57 @@
+{
+  "id": 13118,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "2000 Fiscal year Budget Proclamation",
+    "am": "2000 በጀት ዓመት የፌዴራል መንግሥት የበጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 552/2007 · አዋጅ ቁጥር 552/1999",
+  "date": "2007-09-04",
+  "date_ethiopian": "ነሐሴ 29፥1999",
+  "ethiopian_year": 1999,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/2000-fiscal-year-budget-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/2000-fiscal-year-budget-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting",
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      4582,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13118,
+    "path": "/law/2000-fiscal-year-budget-proclamation/",
+    "featured_media": 13124,
+    "modified": "2025-05-05T17:19:34"
+  },
+  "paths": {
+    "dir": "law/2007/13118-2000-fiscal-year-budget-proclamation",
+    "pdf": "law/2007/13118-2000-fiscal-year-budget-proclamation/source.pdf",
+    "metadata": "law/2007/13118-2000-fiscal-year-budget-proclamation/metadata.json",
+    "text": "law/2007/13118-2000-fiscal-year-budget-proclamation/text.txt",
+    "content": "law/2007/13118-2000-fiscal-year-budget-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:14.192Z",
+  "content": {
+    "file": "law/2007/13118-2000-fiscal-year-budget-proclamation/content.txt",
+    "chars": 488
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

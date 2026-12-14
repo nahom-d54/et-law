@@ -1,0 +1,57 @@
+{
+  "id": 7411,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Addis Ababa City Government Revised Charter Proclamation",
+    "am": "የተሻሻለው የአዲስ አበባ ከተማ አስተዳደር ቻርተር አዋጅ"
+  },
+  "document_number": "Proclamation No. 311/2003 · አዋጅ ቁጥር 311/1995",
+  "date": "2003-01-16",
+  "date_ethiopian": "ታህሳስ 28፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-addis-ababa-city-government-revised-charter-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-addis-ababa-city-government-revised-charter-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Federalism & Regional States",
+      "Legislative Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4441,
+      4595,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7411,
+    "path": "/law/the-addis-ababa-city-government-revised-charter-proclamation/",
+    "featured_media": 7415,
+    "modified": "2025-05-05T13:38:45"
+  },
+  "paths": {
+    "dir": "law/2003/7411-the-addis-ababa-city-government-revised-charter-proclamation",
+    "pdf": "law/2003/7411-the-addis-ababa-city-government-revised-charter-proclamation/source.pdf",
+    "metadata": "law/2003/7411-the-addis-ababa-city-government-revised-charter-proclamation/metadata.json",
+    "text": "law/2003/7411-the-addis-ababa-city-government-revised-charter-proclamation/text.txt",
+    "content": "law/2003/7411-the-addis-ababa-city-government-revised-charter-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:58:12.581Z",
+  "content": {
+    "file": "law/2003/7411-the-addis-ababa-city-government-revised-charter-proclamation/content.txt",
+    "chars": 1960
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

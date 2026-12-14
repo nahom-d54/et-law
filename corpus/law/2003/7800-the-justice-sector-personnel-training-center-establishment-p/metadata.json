@@ -1,0 +1,63 @@
+{
+  "id": 7800,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Justice Sector Personnel Training Centre Establishment Proclamation",
+    "am": "የፍትህ አካላት ባለሙያዎች የስልጠና ማዕከልን ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 364/2003 · አዋጅ ቁጥር 364/1995",
+  "date": "2003-09-09",
+  "date_ethiopian": "ጳጉሜ 4፥ 1995",
+  "ethiopian_year": 1995,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-justice-sector-personnel-training-center-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-justice-sector-personnel-training-center-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-364-1995.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Legal Research & Education"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4787,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-364-1995.pdf",
+    "source": "catalog",
+    "file": "law/2003/7800-the-justice-sector-personnel-training-center-establishment-p/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 330552,
+    "sha256": "6f2893d21600d6811127374f13c3eee0c3019f8681bed5f99307027835bf597e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7800,
+    "path": "/law/the-justice-sector-personnel-training-center-establishment-proclamation/",
+    "featured_media": 7801,
+    "modified": "2025-05-05T15:50:59"
+  },
+  "paths": {
+    "dir": "law/2003/7800-the-justice-sector-personnel-training-center-establishment-p",
+    "pdf": "law/2003/7800-the-justice-sector-personnel-training-center-establishment-p/source.pdf",
+    "metadata": "law/2003/7800-the-justice-sector-personnel-training-center-establishment-p/metadata.json",
+    "text": "law/2003/7800-the-justice-sector-personnel-training-center-establishment-p/text.txt",
+    "content": "law/2003/7800-the-justice-sector-personnel-training-center-establishment-p/content.txt"
+  },
+  "fetched_at": "2026-12-14T15:59:00.054Z",
+  "content": {
+    "file": "law/2003/7800-the-justice-sector-personnel-training-center-establishment-p/content.txt",
+    "chars": 533
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 12826,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "River Basin Councils and Authorities Proclamation",
+    "am": "የተፋሰስ ምክር ቤቶችና ባለሥልጣናት አዋጅ"
+  },
+  "document_number": "Proclamation No.534/2007 · አዋጅ ቁጥር 534/1999",
+  "date": "2007-07-23",
+  "date_ethiopian": "ሐምሌ 16፥ 1999",
+  "ethiopian_year": 1999,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/river-basin-councils-and-authorities-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/river-basin-councils-and-authorities-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-534-1999.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Water & Natural Resources Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4478,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-534-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/12826-river-basin-councils-and-authorities-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 749904,
+    "sha256": "3694a526d5853fed39df2888c33e1bb24794eaf3aad2f480aa322a09c6696d88"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 12826,
+    "path": "/law/river-basin-councils-and-authorities-proclamation/",
+    "featured_media": 12827,
+    "modified": "2025-05-05T17:07:56"
+  },
+  "paths": {
+    "dir": "law/2007/12826-river-basin-councils-and-authorities-proclamation",
+    "pdf": "law/2007/12826-river-basin-councils-and-authorities-proclamation/source.pdf",
+    "metadata": "law/2007/12826-river-basin-councils-and-authorities-proclamation/metadata.json",
+    "text": "law/2007/12826-river-basin-councils-and-authorities-proclamation/text.txt",
+    "content": "law/2007/12826-river-basin-councils-and-authorities-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:02:55.417Z",
+  "content": {
+    "file": "law/2007/12826-river-basin-councils-and-authorities-proclamation/content.txt",
+    "chars": 1581
+  }
+}
