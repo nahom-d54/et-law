@@ -1,0 +1,64 @@
+{
+  "id": 1710,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Drug Fund and Supply Agency Warehouse and Inventory Management Directive No. 352/2013",
+    "am": "የመድሃኒት ፈንድና አቅርቦት ኤጀንሲ የመጋዘንና ክምችት አስተዳደር መመሪያ ቁጥር 352/2013"
+  },
+  "document_number": "352/2013",
+  "date": "2017-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/drug-fund-and-supply-agency-warehouse-and-inventory-management-directive-no-352-2013/",
+    "canonical": "https://justice.gov.et/am/directives/drug-fund-and-supply-agency-warehouse-and-inventory-management-directive-no-352-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/09/Drug-Fund-and-Supply-Agency-Warehouse-and-Inventory-Management-Directive-No.-352-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/09/Drug-Fund-and-Supply-Agency-Warehouse-and-Inventory-Management-Directive-No.-352-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1710-drug-fund-and-supply-agency-warehouse-and-inventory-manageme/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 365051,
+    "sha256": "913d0f132703f63f37be640e4ca76e3b3abc3c5be971000308331c5014668832"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1710,
+    "path": "/directives/drug-fund-and-supply-agency-warehouse-and-inventory-management-directive-no-352-2013/",
+    "featured_media": 23659,
+    "modified": "2025-04-10T01:59:38"
+  },
+  "paths": {
+    "dir": "directives/2017/1710-drug-fund-and-supply-agency-warehouse-and-inventory-manageme",
+    "pdf": "directives/2017/1710-drug-fund-and-supply-agency-warehouse-and-inventory-manageme/source.pdf",
+    "metadata": "directives/2017/1710-drug-fund-and-supply-agency-warehouse-and-inventory-manageme/metadata.json",
+    "text": "directives/2017/1710-drug-fund-and-supply-agency-warehouse-and-inventory-manageme/text.txt",
+    "content": "directives/2017/1710-drug-fund-and-supply-agency-warehouse-and-inventory-manageme/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:01.453Z",
+  "content": {
+    "file": "directives/2017/1710-drug-fund-and-supply-agency-warehouse-and-inventory-manageme/content.txt",
+    "chars": 595
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": 1632,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Determine the Manner in Which Foreign Nationals Participate in Mining Production and Precious Mineral Trade Activities (Directive No. 279/2013)",
+    "am": "የማዕድን ማምረት ሥራ እና  የከበሩ ጌጣጌጥ ማዕድናት  ግብይት ሥራ ላይ የውጭ ሀገር ዜጎች የሚሳተፉበትን አግባብ ለመወሰን የወጣ መመሪያ ቁጥር 279/2013"
+  },
+  "document_number": "279/2013",
+  "date": "2017-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-determine-the-manner-in-which-foreign-nationals-participate-in-mining-production-and-precious-mineral-trade-activities-directive-no-279-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-determine-the-manner-in-which-foreign-nationals-participate-in-mining-production-and-precious-mineral-trade-activities-directive-no-279-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/09/Directive-Issued-to-Determine-the-Manner-in-Which-Foreign-Nationals-Participate-in-Mining-Production-and-Precious-Mineral-Trade-Activities-Directive-No.-279-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Investment & Trade Regulations",
+      "Mining & Natural Resources"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4768,
+      4491,
+      4507,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/09/Directive-Issued-to-Determine-the-Manner-in-Which-Foreign-Nationals-Participate-in-Mining-Production-and-Precious-Mineral-Trade-Activities-Directive-No.-279-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1632-directive-issued-to-determine-the-manner-in-which-foreign-na/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1008898,
+    "sha256": "31ca103258af62b6d19bd283eecc8ae8489394f380baf3abae8284de2862630f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1632,
+    "path": "/directives/directive-issued-to-determine-the-manner-in-which-foreign-nationals-participate-in-mining-production-and-precious-mineral-trade-activities-directive-no-279-2013/",
+    "featured_media": 24904,
+    "modified": "2025-04-12T00:18:55"
+  },
+  "paths": {
+    "dir": "directives/2017/1632-directive-issued-to-determine-the-manner-in-which-foreign-na",
+    "pdf": "directives/2017/1632-directive-issued-to-determine-the-manner-in-which-foreign-na/source.pdf",
+    "metadata": "directives/2017/1632-directive-issued-to-determine-the-manner-in-which-foreign-na/metadata.json",
+    "text": "directives/2017/1632-directive-issued-to-determine-the-manner-in-which-foreign-na/text.txt",
+    "content": "directives/2017/1632-directive-issued-to-determine-the-manner-in-which-foreign-na/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:01.008Z",
+  "content": {
+    "file": "directives/2017/1632-directive-issued-to-determine-the-manner-in-which-foreign-na/content.txt",
+    "chars": 999
+  }
+}

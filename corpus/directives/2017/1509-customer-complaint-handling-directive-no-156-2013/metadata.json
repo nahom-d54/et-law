@@ -1,0 +1,64 @@
+{
+  "id": 1509,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Customer Complaint Handling Directive No. 156/2013",
+    "am": "የተገልጋዮች ቅሬታ ማስተናገጃ (መመሪያ ቁጥር 156/2013)"
+  },
+  "document_number": "156/2013",
+  "date": "2017-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/customer-complaint-handling-directive-no-156-2013/",
+    "canonical": "https://justice.gov.et/am/directives/customer-complaint-handling-directive-no-156-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/11/Customer-Complaint-Handling-Directive-No.-156-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/11/Customer-Complaint-Handling-Directive-No.-156-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1509-customer-complaint-handling-directive-no-156-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 21048988,
+    "sha256": "599310dca4f5890f218599fd010d93ae6062b2d6f795d6a8e241b1b891e50a2c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1509,
+    "path": "/directives/customer-complaint-handling-directive-no-156-2013/",
+    "featured_media": 23461,
+    "modified": "2025-04-10T00:27:12"
+  },
+  "paths": {
+    "dir": "directives/2017/1509-customer-complaint-handling-directive-no-156-2013",
+    "pdf": "directives/2017/1509-customer-complaint-handling-directive-no-156-2013/source.pdf",
+    "metadata": "directives/2017/1509-customer-complaint-handling-directive-no-156-2013/metadata.json",
+    "text": "directives/2017/1509-customer-complaint-handling-directive-no-156-2013/text.txt",
+    "content": "directives/2017/1509-customer-complaint-handling-directive-no-156-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:32.317Z",
+  "content": {
+    "file": "directives/2017/1509-customer-complaint-handling-directive-no-156-2013/content.txt",
+    "chars": 464
+  }
+}

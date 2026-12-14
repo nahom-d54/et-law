@@ -1,0 +1,64 @@
+{
+  "id": 8594,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Use of Vehicle Parking Tapes Directive No. 682/2013",
+    "am": "የተሽከርካሪ ማስቆሚያ ታፔላ የአጠቃቀም መመሪያ ቁጥር 682/2013"
+  },
+  "document_number": "682/2013",
+  "date": "2016-11-10",
+  "date_ethiopian": "ህዳር 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-use-of-vehicle-parking-tapes-directive-no-682-2013/",
+    "canonical": "https://justice.gov.et/am/directives/the-use-of-vehicle-parking-tapes-directive-no-682-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/11/The-Use-of-Vehicle-Parking-Tapes-Directive-No.-682-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37520,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/11/The-Use-of-Vehicle-Parking-Tapes-Directive-No.-682-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/8594-the-use-of-vehicle-parking-tapes-directive-no-682-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 12203463,
+    "sha256": "50605aa540b9bfd29dfd370efa74103aa5b4259c2d09deae119ada6304852578"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8594,
+    "path": "/directives/the-use-of-vehicle-parking-tapes-directive-no-682-2013/",
+    "featured_media": 34648,
+    "modified": "2025-05-14T10:52:42"
+  },
+  "paths": {
+    "dir": "directives/2016/8594-the-use-of-vehicle-parking-tapes-directive-no-682-2013",
+    "pdf": "directives/2016/8594-the-use-of-vehicle-parking-tapes-directive-no-682-2013/source.pdf",
+    "metadata": "directives/2016/8594-the-use-of-vehicle-parking-tapes-directive-no-682-2013/metadata.json",
+    "text": "directives/2016/8594-the-use-of-vehicle-parking-tapes-directive-no-682-2013/text.txt",
+    "content": "directives/2016/8594-the-use-of-vehicle-parking-tapes-directive-no-682-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:41.665Z",
+  "content": {
+    "file": "directives/2016/8594-the-use-of-vehicle-parking-tapes-directive-no-682-2013/content.txt",
+    "chars": 630
+  }
+}

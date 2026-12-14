@@ -1,0 +1,66 @@
+{
+  "id": 1827,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "ETH-NADO Doping Control Testing Procedures (Directive No. 469/2020)",
+    "am": "ETH-NADO ዶፒንግ የቁጥጥር ሙከራ ሂደቶች (መመሪያ ቁጥር 469/2020)"
+  },
+  "document_number": "469/2020",
+  "date": "2017-10-01",
+  "date_ethiopian": "መስከረም 21፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/eth-nado-doping-control-testing-procedures-directive-no-469-2020/",
+    "canonical": "https://justice.gov.et/am/directives/eth-nado-doping-control-testing-procedures-directive-no-469-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/10/ETH-NADO-Doping-Control-Testing-Procedures-Directive-No.-4692020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Criminal Procedure",
+      "Sports & Recreation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4485,
+      4562,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/10/ETH-NADO-Doping-Control-Testing-Procedures-Directive-No.-4692020.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1827-eth-nado-doping-control-testing-procedures-directive-no-469/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 679458,
+    "sha256": "967df97c0701ebe833643fa78fc0f93d6f21bf4b1bb2a483a5ce63c8606092ff"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1827,
+    "path": "/directives/eth-nado-doping-control-testing-procedures-directive-no-469-2020/",
+    "featured_media": 32725,
+    "modified": "2025-05-06T11:12:36"
+  },
+  "paths": {
+    "dir": "directives/2017/1827-eth-nado-doping-control-testing-procedures-directive-no-469",
+    "pdf": "directives/2017/1827-eth-nado-doping-control-testing-procedures-directive-no-469/source.pdf",
+    "metadata": "directives/2017/1827-eth-nado-doping-control-testing-procedures-directive-no-469/metadata.json",
+    "text": "directives/2017/1827-eth-nado-doping-control-testing-procedures-directive-no-469/text.txt",
+    "content": "directives/2017/1827-eth-nado-doping-control-testing-procedures-directive-no-469/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:12.515Z",
+  "content": {
+    "file": "directives/2017/1827-eth-nado-doping-control-testing-procedures-directive-no-469/content.txt",
+    "chars": 1093
+  }
+}

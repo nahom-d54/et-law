@@ -1,0 +1,64 @@
+{
+  "id": 5467,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Marketing of Grain Products (Directive No. 529/2013)",
+    "am": "የጥራጥሬ ምርቶች ግብይት (መመሪያ ቁጥር 529/2013)"
+  },
+  "document_number": "529/2013",
+  "date": "2016-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/trade-of-raw-products-directive-no-529-2013/",
+    "canonical": "https://justice.gov.et/am/directives/trade-of-raw-products-directive-no-529-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/10/Marketing-of-Grain-Products-Directive-No.-529-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/10/Marketing-of-Grain-Products-Directive-No.-529-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/5467-trade-of-raw-products-directive-no-529-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 765688,
+    "sha256": "67c7f74bbacd000cad3264929a1799d5bf183740ad1faaa133cba36ce34513fd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5467,
+    "path": "/directives/trade-of-raw-products-directive-no-529-2013/",
+    "featured_media": 33784,
+    "modified": "2025-05-10T20:20:48"
+  },
+  "paths": {
+    "dir": "directives/2016/5467-trade-of-raw-products-directive-no-529-2013",
+    "pdf": "directives/2016/5467-trade-of-raw-products-directive-no-529-2013/source.pdf",
+    "metadata": "directives/2016/5467-trade-of-raw-products-directive-no-529-2013/metadata.json",
+    "text": "directives/2016/5467-trade-of-raw-products-directive-no-529-2013/text.txt",
+    "content": "directives/2016/5467-trade-of-raw-products-directive-no-529-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:38.250Z",
+  "content": {
+    "file": "directives/2016/5467-trade-of-raw-products-directive-no-529-2013/content.txt",
+    "chars": 163
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1410,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "External Loan and Supplier's Credit (Directives No. 58/2020)",
+    "am": "የውጭ ብድር እና የብድር አቅራቢ መመሪያ ቁጥር 58/2020"
+  },
+  "document_number": "58/2020",
+  "date": "2017-10-03",
+  "date_ethiopian": "መስከረም 23፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/external-loan-and-suppliers-credit-directives-no-58-2020/",
+    "canonical": "https://justice.gov.et/am/directives/external-loan-and-suppliers-credit-directives-no-58-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/10/External-Loan-and-Suppliers-Credit-Directives-No.-58-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Loans & Financing Agreements"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4571,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/10/External-Loan-and-Suppliers-Credit-Directives-No.-58-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1410-external-loan-and-suppliers-credit-directives-no-58-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 462742,
+    "sha256": "15b8a57935359389d3609d81e7a8014a71ddd7a8ab34a570268ebe0b96c64a56"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1410,
+    "path": "/directives/external-loan-and-suppliers-credit-directives-no-58-2020/",
+    "featured_media": 20132,
+    "modified": "2025-04-03T17:34:18"
+  },
+  "paths": {
+    "dir": "directives/2017/1410-external-loan-and-suppliers-credit-directives-no-58-2020",
+    "pdf": "directives/2017/1410-external-loan-and-suppliers-credit-directives-no-58-2020/source.pdf",
+    "metadata": "directives/2017/1410-external-loan-and-suppliers-credit-directives-no-58-2020/metadata.json",
+    "text": "directives/2017/1410-external-loan-and-suppliers-credit-directives-no-58-2020/text.txt",
+    "content": "directives/2017/1410-external-loan-and-suppliers-credit-directives-no-58-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:20.544Z",
+  "content": {
+    "file": "directives/2017/1410-external-loan-and-suppliers-credit-directives-no-58-2020/content.txt",
+    "chars": 763
+  }
+}

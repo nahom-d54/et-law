@@ -1,0 +1,60 @@
+{
+  "id": 5345,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "F.D.R.E Ministry of Science and Technology National General Education Science and Mathematics Teachers and Students Award Directive No. 568/2013",
+    "am": "የኢ.ፌ.ዲ.ሪ ሳይንስና ቴክኖሎጂ ሚኒስቴር ሀገር አቀፍ የአጠቃላይ ትምህርት የሳይንስና ሒሳብ መምህራን እና ተማሪዎች የሽልማት መመሪያ ቁጥር 568/2013"
+  },
+  "document_number": "568/2013",
+  "date": "2016-04-09",
+  "date_ethiopian": "ሚያዚያ 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/f-d-r-e-ministry-of-science-and-technology-national-general-education-science-and-mathematics-teachers-and-students-award-directive-no-568-2013/",
+    "canonical": "https://justice.gov.et/am/directives/f-d-r-e-ministry-of-science-and-technology-national-general-education-science-and-mathematics-teachers-and-students-award-directive-no-568-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/04/F.D.R.E-Ministry-of-Science-and-Technology-National-General-Education-Science-and-Mathematics-Teachers-and-Students-Award-Directive-No.-568-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/04/F.D.R.E-Ministry-of-Science-and-Technology-National-General-Education-Science-and-Mathematics-Teachers-and-Students-Award-Directive-No.-568-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2016/5345-f-d-r-e-ministry-of-science-and-technology-national-general/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1250529,
+    "sha256": "ce850ea8b55830358da755a63ddb4d523213b8d51b8d07b729e3ee15518b1156"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5345,
+    "path": "/directives/f-d-r-e-ministry-of-science-and-technology-national-general-education-science-and-mathematics-teachers-and-students-award-directive-no-568-2013/",
+    "featured_media": 33798,
+    "modified": "2025-05-10T20:52:08"
+  },
+  "paths": {
+    "dir": "directives/2016/5345-f-d-r-e-ministry-of-science-and-technology-national-general",
+    "pdf": "directives/2016/5345-f-d-r-e-ministry-of-science-and-technology-national-general/source.pdf",
+    "metadata": "directives/2016/5345-f-d-r-e-ministry-of-science-and-technology-national-general/metadata.json",
+    "text": "directives/2016/5345-f-d-r-e-ministry-of-science-and-technology-national-general/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:24:25.703Z"
+}

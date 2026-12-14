@@ -1,0 +1,68 @@
+{
+  "id": 1819,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Animal Medicine and Feed Entry and Exit Permit Issuance and Control (Directive No. 461/2013)",
+    "am": "የእንስሳት መድኃኒትና መኖ የመግቢያና መውጫ ፈቃድ አሰጣጥ እና ቁጥጥር መመሪያ ቁጥር 461/2013"
+  },
+  "document_number": "461/2013",
+  "date": "2017-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/animal-medicine-and-feed-entry-and-exit-permit-issuance-and-control-directive-no-461-2013/",
+    "canonical": "https://justice.gov.et/am/directives/animal-medicine-and-feed-entry-and-exit-permit-issuance-and-control-directive-no-461-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/07/Animal-Medicine-and-Feed-Entry-and-Exit-Permit-Issuance-and-Control-Directive-No.-4612013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Animal Welfare",
+      "Export & Import Regulations",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4573,
+      4602,
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/07/Animal-Medicine-and-Feed-Entry-and-Exit-Permit-Issuance-and-Control-Directive-No.-4612013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1819-animal-medicine-and-feed-entry-and-exit-permit-issuance-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 477022,
+    "sha256": "fe7e34c239144791bcaffd081763b6cd924ef54209a4d94a7ccf57d7db287da8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1819,
+    "path": "/directives/animal-medicine-and-feed-entry-and-exit-permit-issuance-and-control-directive-no-461-2013/",
+    "featured_media": 32710,
+    "modified": "2025-05-06T10:46:55"
+  },
+  "paths": {
+    "dir": "directives/2017/1819-animal-medicine-and-feed-entry-and-exit-permit-issuance-and",
+    "pdf": "directives/2017/1819-animal-medicine-and-feed-entry-and-exit-permit-issuance-and/source.pdf",
+    "metadata": "directives/2017/1819-animal-medicine-and-feed-entry-and-exit-permit-issuance-and/metadata.json",
+    "text": "directives/2017/1819-animal-medicine-and-feed-entry-and-exit-permit-issuance-and/text.txt",
+    "content": "directives/2017/1819-animal-medicine-and-feed-entry-and-exit-permit-issuance-and/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:54.263Z",
+  "content": {
+    "file": "directives/2017/1819-animal-medicine-and-feed-entry-and-exit-permit-issuance-and/content.txt",
+    "chars": 909
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1615,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Improve the Use of the Second Category (A) of the Customs Tariff Regulation Directive No. 234/2013 (Directive No. 262/2013)",
+    "am": "የጉምሩክ ታሪፍ ደንብ ሁለተኛ መደብ (ሀ) አጠቃቀም መመሪያ ቁጥር 234/2013ን ለማሻሻል የወጣ መመሪያ ቁጥር 262/2013"
+  },
+  "document_number": "262/2013",
+  "date": "2017-12-06",
+  "date_ethiopian": "ኅዳር 27፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-improve-the-use-of-the-second-category-a-of-the-customs-tariff-regulation-directive-no-234-2013-directive-no-261-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-improve-the-use-of-the-second-category-a-of-the-customs-tariff-regulation-directive-no-234-2013-directive-no-261-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/12/Directive-Issued-to-Improve-the-Use-of-the-Second-Category-A-of-the-Customs-Tariff-Regulation-Directive-No.-234-2013-Directive-No.-262-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Tariffs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4605,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/12/Directive-Issued-to-Improve-the-Use-of-the-Second-Category-A-of-the-Customs-Tariff-Regulation-Directive-No.-234-2013-Directive-No.-262-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1615-directive-issued-to-improve-the-use-of-the-second-category-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 579294,
+    "sha256": "99cf1d8e199786e955b6d3995c99c21d6f679a1b904a7564de9b730f8b706b20"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1615,
+    "path": "/directives/directive-issued-to-improve-the-use-of-the-second-category-a-of-the-customs-tariff-regulation-directive-no-234-2013-directive-no-261-2013/",
+    "featured_media": 24657,
+    "modified": "2025-04-11T22:00:14"
+  },
+  "paths": {
+    "dir": "directives/2017/1615-directive-issued-to-improve-the-use-of-the-second-category-a",
+    "pdf": "directives/2017/1615-directive-issued-to-improve-the-use-of-the-second-category-a/source.pdf",
+    "metadata": "directives/2017/1615-directive-issued-to-improve-the-use-of-the-second-category-a/metadata.json",
+    "text": "directives/2017/1615-directive-issued-to-improve-the-use-of-the-second-category-a/text.txt",
+    "content": "directives/2017/1615-directive-issued-to-improve-the-use-of-the-second-category-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:35.961Z",
+  "content": {
+    "file": "directives/2017/1615-directive-issued-to-improve-the-use-of-the-second-category-a/content.txt",
+    "chars": 101
+  }
+}

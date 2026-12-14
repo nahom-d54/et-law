@@ -1,0 +1,64 @@
+{
+  "id": 1729,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Drug Fund and Supply Agency Asset Inventory, Deficiency and Surplus Registration and Compensation Implementation Guidelines (Directive No. 371/2013)",
+    "am": "የመድኃኒት ፈንድና አቅርቦት ኤጀንሲ ንብረት ቆጠራ፣ የጉድለትና ብልጫ ምዝገባና ማካካሻ አፈፃፀም (መመሪያ ቁጥር 371/2013)"
+  },
+  "document_number": "371/2013",
+  "date": "2017-07-10",
+  "date_ethiopian": "ሐምሌ 3፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/drug-fund-and-supply-agency-asset-inventory-deficiency-and-surplus-registration-and-compensation-implementation-guidelines-directive-no-371-2013/",
+    "canonical": "https://justice.gov.et/am/directives/drug-fund-and-supply-agency-asset-inventory-deficiency-and-surplus-registration-and-compensation-implementation-guidelines-directive-no-371-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/07/Drug-Fund-and-Supply-Agency-Asset-Inventory-Deficiency-and-Surplus-Registration-and-Compensation-Implementation-Guidelines-Directive-No.-371-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/07/Drug-Fund-and-Supply-Agency-Asset-Inventory-Deficiency-and-Surplus-Registration-and-Compensation-Implementation-Guidelines-Directive-No.-371-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1729-drug-fund-and-supply-agency-asset-inventory-deficiency-and-s/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6686078,
+    "sha256": "066f4a29e648a1f57760a2424b4080a3a57c2fe216dfa343a6e705a20afce5ff"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1729,
+    "path": "/directives/drug-fund-and-supply-agency-asset-inventory-deficiency-and-surplus-registration-and-compensation-implementation-guidelines-directive-no-371-2013/",
+    "featured_media": 25305,
+    "modified": "2025-04-12T23:23:19"
+  },
+  "paths": {
+    "dir": "directives/2017/1729-drug-fund-and-supply-agency-asset-inventory-deficiency-and-s",
+    "pdf": "directives/2017/1729-drug-fund-and-supply-agency-asset-inventory-deficiency-and-s/source.pdf",
+    "metadata": "directives/2017/1729-drug-fund-and-supply-agency-asset-inventory-deficiency-and-s/metadata.json",
+    "text": "directives/2017/1729-drug-fund-and-supply-agency-asset-inventory-deficiency-and-s/text.txt",
+    "content": "directives/2017/1729-drug-fund-and-supply-agency-asset-inventory-deficiency-and-s/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:56.212Z",
+  "content": {
+    "file": "directives/2017/1729-drug-fund-and-supply-agency-asset-inventory-deficiency-and-s/content.txt",
+    "chars": 1089
+  }
+}

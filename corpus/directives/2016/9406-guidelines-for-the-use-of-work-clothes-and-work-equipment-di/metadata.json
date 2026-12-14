@@ -1,0 +1,64 @@
+{
+  "id": 9406,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Use of Work Clothes and Work Equipment (Directive No. 819/2013)",
+    "am": "የሥራ ልብስና የሥራ መሣሪያዎች አጠቃቀም መመሪያ ቁጥር 819/2013"
+  },
+  "document_number": "819/2013",
+  "date": "2016-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-use-of-work-clothes-and-work-equipment-directive-no-819-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-use-of-work-clothes-and-work-equipment-directive-no-819-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/10/Guidelines-for-the-Use-of-Work-Clothes-and-Work-Equipment-Directive-No.-819-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/10/Guidelines-for-the-Use-of-Work-Clothes-and-Work-Equipment-Directive-No.-819-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/9406-guidelines-for-the-use-of-work-clothes-and-work-equipment-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 299935,
+    "sha256": "00764cd877f30589fb4bc5bce33bdae3b09ff46e38d08a9183d28b39f8a26176"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9406,
+    "path": "/directives/guidelines-for-the-use-of-work-clothes-and-work-equipment-directive-no-819-2013/",
+    "featured_media": 33934,
+    "modified": "2025-05-11T14:36:41"
+  },
+  "paths": {
+    "dir": "directives/2016/9406-guidelines-for-the-use-of-work-clothes-and-work-equipment-di",
+    "pdf": "directives/2016/9406-guidelines-for-the-use-of-work-clothes-and-work-equipment-di/source.pdf",
+    "metadata": "directives/2016/9406-guidelines-for-the-use-of-work-clothes-and-work-equipment-di/metadata.json",
+    "text": "directives/2016/9406-guidelines-for-the-use-of-work-clothes-and-work-equipment-di/text.txt",
+    "content": "directives/2016/9406-guidelines-for-the-use-of-work-clothes-and-work-equipment-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:39.388Z",
+  "content": {
+    "file": "directives/2016/9406-guidelines-for-the-use-of-work-clothes-and-work-equipment-di/content.txt",
+    "chars": 339
+  }
+}

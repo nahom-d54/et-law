@@ -1,0 +1,64 @@
+{
+  "id": 1713,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Drug and Medical Facilities Distribution and Distribution Management Guide (Directive No. 355/2013)",
+    "am": "የመድሃኒትና የህክምና መገልገያዎች የስርጭትና የመኪና ስምሪት አስተዳደር መመሪያ ቁጥር 355/2013"
+  },
+  "document_number": "355/2013",
+  "date": "2017-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/drug-and-medical-facilities-distribution-and-distribution-management-guide-directive-no-355-2013/",
+    "canonical": "https://justice.gov.et/am/directives/drug-and-medical-facilities-distribution-and-distribution-management-guide-directive-no-355-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/09/Drug-and-Medical-Facilities-Distribution-and-Distribution-Management-Guide-Directive-No.-355-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/09/Drug-and-Medical-Facilities-Distribution-and-Distribution-Management-Guide-Directive-No.-355-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1713-drug-and-medical-facilities-distribution-and-distribution-ma/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6158534,
+    "sha256": "5effdaa17c0bae645c057f1c0707dd2dbb70dde632d51f8976cfada3d359a8a5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1713,
+    "path": "/directives/drug-and-medical-facilities-distribution-and-distribution-management-guide-directive-no-355-2013/",
+    "featured_media": 23679,
+    "modified": "2025-04-10T02:08:34"
+  },
+  "paths": {
+    "dir": "directives/2017/1713-drug-and-medical-facilities-distribution-and-distribution-ma",
+    "pdf": "directives/2017/1713-drug-and-medical-facilities-distribution-and-distribution-ma/source.pdf",
+    "metadata": "directives/2017/1713-drug-and-medical-facilities-distribution-and-distribution-ma/metadata.json",
+    "text": "directives/2017/1713-drug-and-medical-facilities-distribution-and-distribution-ma/text.txt",
+    "content": "directives/2017/1713-drug-and-medical-facilities-distribution-and-distribution-ma/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:09.875Z",
+  "content": {
+    "file": "directives/2017/1713-drug-and-medical-facilities-distribution-and-distribution-ma/content.txt",
+    "chars": 621
+  }
+}

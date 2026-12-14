@@ -1,0 +1,64 @@
+{
+  "id": 6302,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Merger Directive (Directive No. 550/2013)",
+    "am": "የውህደት መመሪያ (መመሪያ ቁጥር 550/2013)"
+  },
+  "document_number": "550/2013",
+  "date": "2016-03-18",
+  "date_ethiopian": "መጋቢት 9፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/merger-directive-directive-no-550-2013/",
+    "canonical": "https://justice.gov.et/am/directives/merger-directive-directive-no-550-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/03/Merger-Directive-Directive-No.-550-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/03/Merger-Directive-Directive-No.-550-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/6302-merger-directive-directive-no-550-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4444863,
+    "sha256": "5810682d30542c4cb3a2fdfe1344bca5668d7ce63eb70de27724dd6be2611f2f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6302,
+    "path": "/directives/merger-directive-directive-no-550-2013/",
+    "featured_media": 33977,
+    "modified": "2025-05-11T17:58:29"
+  },
+  "paths": {
+    "dir": "directives/2016/6302-merger-directive-directive-no-550-2013",
+    "pdf": "directives/2016/6302-merger-directive-directive-no-550-2013/source.pdf",
+    "metadata": "directives/2016/6302-merger-directive-directive-no-550-2013/metadata.json",
+    "text": "directives/2016/6302-merger-directive-directive-no-550-2013/text.txt",
+    "content": "directives/2016/6302-merger-directive-directive-no-550-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:23.426Z",
+  "content": {
+    "file": "directives/2016/6302-merger-directive-directive-no-550-2013/content.txt",
+    "chars": 514
+  }
+}

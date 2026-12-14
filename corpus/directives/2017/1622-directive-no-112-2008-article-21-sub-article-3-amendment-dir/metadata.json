@@ -1,0 +1,64 @@
+{
+  "id": 1622,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "​​Directive No. 112/2008 Article 21 Sub-Article 3 Amendment (Directive No. 269/2013)",
+    "am": "መመርያ ቁጥር 112/2008 አንቀጽ 21 ንዑስ አንቀጽ 3 ማሻሻያ የወጣ መመሪያ ቁጥር 269/2013"
+  },
+  "document_number": "269/2013",
+  "date": "2017-01-12",
+  "date_ethiopian": "ጥር 4÷2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-no-112-2008-article-21-sub-article-3-amendment-directive-no-269-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-no-112-2008-article-21-sub-article-3-amendment-directive-no-269-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/269-%E1%88%98%E1%88%98%E1%88%AD%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-112-2008-%E1%8A%A0%E1%8A%95%E1%89%80%E1%8C%BD-21-%E1%8A%95%E1%8B%91%E1%88%B5-%E1%8A%A0%E1%8A%95%E1%89%80%E1%8C%BD-3-%E1%88%9B%E1%88%BB%E1%88%BB%E1%8B%AB-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/269-%E1%88%98%E1%88%98%E1%88%AD%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-112-2008-%E1%8A%A0%E1%8A%95%E1%89%80%E1%8C%BD-21-%E1%8A%95%E1%8B%91%E1%88%B5-%E1%8A%A0%E1%8A%95%E1%89%80%E1%8C%BD-3-%E1%88%9B%E1%88%BB%E1%88%BB%E1%8B%AB-2.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1622-directive-no-112-2008-article-21-sub-article-3-amendment-dir/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1757315,
+    "sha256": "c20b16aa5f31690a9bbdc7581eed595112f49173e4bc01e40e9ff983d82ecd17"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1622,
+    "path": "/directives/directive-no-112-2008-article-21-sub-article-3-amendment-directive-no-269-2013/",
+    "featured_media": 4118,
+    "modified": "2025-04-03T05:00:35"
+  },
+  "paths": {
+    "dir": "directives/2017/1622-directive-no-112-2008-article-21-sub-article-3-amendment-dir",
+    "pdf": "directives/2017/1622-directive-no-112-2008-article-21-sub-article-3-amendment-dir/source.pdf",
+    "metadata": "directives/2017/1622-directive-no-112-2008-article-21-sub-article-3-amendment-dir/metadata.json",
+    "text": "directives/2017/1622-directive-no-112-2008-article-21-sub-article-3-amendment-dir/text.txt",
+    "content": "directives/2017/1622-directive-no-112-2008-article-21-sub-article-3-amendment-dir/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:44.556Z",
+  "content": {
+    "file": "directives/2017/1622-directive-no-112-2008-article-21-sub-article-3-amendment-dir/content.txt",
+    "chars": 143
+  }
+}

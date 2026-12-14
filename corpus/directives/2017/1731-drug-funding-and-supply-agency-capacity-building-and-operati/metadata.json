@@ -1,0 +1,64 @@
+{
+  "id": 1731,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Drug Funding and Supply Agency Capacity Building and Operational Improvement Study Guideline (Directive No. 373/2013)",
+    "am": "የመድኃኒት ፈንድና አቅርቦት ኤጀንሲ የአቅም ግንባታ እና የአሰራር ማሻሻያ ጥናት መመሪያ ቁጥር 373/2013"
+  },
+  "document_number": "373/2013",
+  "date": "2017-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/drug-funding-and-supply-agency-capacity-building-and-operational-improvement-study-guideline-directive-no-373-2013/",
+    "canonical": "https://justice.gov.et/am/directives/drug-funding-and-supply-agency-capacity-building-and-operational-improvement-study-guideline-directive-no-373-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/08/Drug-Funding-and-Supply-Agency-Capacity-Building-and-Operational-Improvement-Study-Guideline-Directive-No.-373-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/08/Drug-Funding-and-Supply-Agency-Capacity-Building-and-Operational-Improvement-Study-Guideline-Directive-No.-373-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1731-drug-funding-and-supply-agency-capacity-building-and-operati/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 8331268,
+    "sha256": "195eff24039888d60a7ac0ab9f5b2f3840627cdc992b26ee2139fa8d63af7f22"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1731,
+    "path": "/directives/drug-funding-and-supply-agency-capacity-building-and-operational-improvement-study-guideline-directive-no-373-2013/",
+    "featured_media": 25309,
+    "modified": "2025-04-12T23:30:34"
+  },
+  "paths": {
+    "dir": "directives/2017/1731-drug-funding-and-supply-agency-capacity-building-and-operati",
+    "pdf": "directives/2017/1731-drug-funding-and-supply-agency-capacity-building-and-operati/source.pdf",
+    "metadata": "directives/2017/1731-drug-funding-and-supply-agency-capacity-building-and-operati/metadata.json",
+    "text": "directives/2017/1731-drug-funding-and-supply-agency-capacity-building-and-operati/text.txt",
+    "content": "directives/2017/1731-drug-funding-and-supply-agency-capacity-building-and-operati/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:57.707Z",
+  "content": {
+    "file": "directives/2017/1731-drug-funding-and-supply-agency-capacity-building-and-operati/content.txt",
+    "chars": 936
+  }
+}

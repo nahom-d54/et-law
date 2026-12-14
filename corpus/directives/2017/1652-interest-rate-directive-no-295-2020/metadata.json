@@ -1,0 +1,66 @@
+{
+  "id": 1652,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Interest Rate (Directive No. 295/2020)",
+    "am": "የወለድ ተመን (መመሪያ ቁጥር 295/2020)"
+  },
+  "document_number": "295/2020",
+  "date": "2017-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/interest-rate-directive-no-295-2020/",
+    "canonical": "https://justice.gov.et/am/directives/interest-rate-directive-no-295-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/10/Interest-Rate-Directive-No.-295-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations",
+      "Credit and Borrowing"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      33442,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/10/Interest-Rate-Directive-No.-295-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1652-interest-rate-directive-no-295-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 503961,
+    "sha256": "9ba4911e9bbbe4e74f9b1796a233697c295ce96dc8fbf51fd4b341ff870fdbd8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1652,
+    "path": "/directives/interest-rate-directive-no-295-2020/",
+    "featured_media": 25087,
+    "modified": "2025-04-12T09:26:13"
+  },
+  "paths": {
+    "dir": "directives/2017/1652-interest-rate-directive-no-295-2020",
+    "pdf": "directives/2017/1652-interest-rate-directive-no-295-2020/source.pdf",
+    "metadata": "directives/2017/1652-interest-rate-directive-no-295-2020/metadata.json",
+    "text": "directives/2017/1652-interest-rate-directive-no-295-2020/text.txt",
+    "content": "directives/2017/1652-interest-rate-directive-no-295-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:28.781Z",
+  "content": {
+    "file": "directives/2017/1652-interest-rate-directive-no-295-2020/content.txt",
+    "chars": 192
+  }
+}

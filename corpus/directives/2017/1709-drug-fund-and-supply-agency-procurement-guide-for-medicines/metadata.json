@@ -1,0 +1,64 @@
+{
+  "id": 1709,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Drug Fund and Supply Agency Procurement Guide for Medicines and Medical Equipment Directive No. 351/2013",
+    "am": "የመድኃኒት ፈንድ እና አቅርቦት ኤጀንሲ መድኃኒትና ህክምና መገልገያ ግዥ መመሪያ ቁጥር 351/2013"
+  },
+  "document_number": "351/2013",
+  "date": "2017-12-10",
+  "date_ethiopian": "ታህሳስ 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/drug-fund-and-supply-agency-procurement-guide-for-medicines-and-medical-equipment-351-2013/",
+    "canonical": "https://justice.gov.et/am/directives/drug-fund-and-supply-agency-procurement-guide-for-medicines-and-medical-equipment-351-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/351-%E1%8B%A8%E1%88%98%E1%8B%B5%E1%8A%83%E1%8A%92%E1%89%B5-%E1%8D%88%E1%8A%95%E1%8B%B5-%E1%8A%A5%E1%8A%93-%E1%8A%A0%E1%89%85%E1%88%AD%E1%89%A6%E1%89%B5-%E1%8A%A4%E1%8C%80%E1%8A%95%E1%88%B2-%E1%88%98%E1%8B%B5%E1%88%93%E1%8A%92%E1%89%B5%E1%8A%93-%E1%88%85%E1%8A%AD%E1%88%9D%E1%8A%93-%E1%88%98%E1%8C%88%E1%88%8D%E1%8C%88%E1%8B%AB-%E1%8C%8D%E1%8B%A5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-351-201311.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/351-%E1%8B%A8%E1%88%98%E1%8B%B5%E1%8A%83%E1%8A%92%E1%89%B5-%E1%8D%88%E1%8A%95%E1%8B%B5-%E1%8A%A5%E1%8A%93-%E1%8A%A0%E1%89%85%E1%88%AD%E1%89%A6%E1%89%B5-%E1%8A%A4%E1%8C%80%E1%8A%95%E1%88%B2-%E1%88%98%E1%8B%B5%E1%88%93%E1%8A%92%E1%89%B5%E1%8A%93-%E1%88%85%E1%8A%AD%E1%88%9D%E1%8A%93-%E1%88%98%E1%8C%88%E1%88%8D%E1%8C%88%E1%8B%AB-%E1%8C%8D%E1%8B%A5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-351-201311.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1709-drug-fund-and-supply-agency-procurement-guide-for-medicines/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 475846,
+    "sha256": "5188b4adae7758dc1b8721d02e9d088f080b4dee6f36b1efd9d4b4423dedaa14"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1709,
+    "path": "/directives/drug-fund-and-supply-agency-procurement-guide-for-medicines-and-medical-equipment-351-2013/",
+    "featured_media": 23642,
+    "modified": "2025-04-10T01:56:44"
+  },
+  "paths": {
+    "dir": "directives/2017/1709-drug-fund-and-supply-agency-procurement-guide-for-medicines",
+    "pdf": "directives/2017/1709-drug-fund-and-supply-agency-procurement-guide-for-medicines/source.pdf",
+    "metadata": "directives/2017/1709-drug-fund-and-supply-agency-procurement-guide-for-medicines/metadata.json",
+    "text": "directives/2017/1709-drug-fund-and-supply-agency-procurement-guide-for-medicines/text.txt",
+    "content": "directives/2017/1709-drug-fund-and-supply-agency-procurement-guide-for-medicines/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:36.918Z",
+  "content": {
+    "file": "directives/2017/1709-drug-fund-and-supply-agency-procurement-guide-for-medicines/content.txt",
+    "chars": 429
+  }
+}

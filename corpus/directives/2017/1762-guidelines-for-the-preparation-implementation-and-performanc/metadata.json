@@ -1,0 +1,64 @@
+{
+  "id": 1762,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Preparation, Implementation, and Performance Evaluation of Results-Based Plans for Federal Public Service Institutions (Directive 404/2013)",
+    "am": "የፌደራል ፐብሊክ ሰርቪስ መስሪያ ቤቶች የውጤት ተኮር ዕቅድ ዝግጅት፣ ትግበራና አፈጻጸም ምዘና መመሪያ ቁጥር 404/2013"
+  },
+  "document_number": "404/2013",
+  "date": "2017-12-10",
+  "date_ethiopian": "ታኅሣሥ 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-preparation-implementation-and-performance-evaluation-of-results-based-plans-for-federal-public-service-institutions-directive-404-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-preparation-implementation-and-performance-evaluation-of-results-based-plans-for-federal-public-service-institutions-directive-404-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/12/Guidelines-for-the-Preparation-Implementation-and-Performance-Evaluation-of-Results-Based-Plans-for-Federal-Public-Service-Institutions-Directive-404-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/12/Guidelines-for-the-Preparation-Implementation-and-Performance-Evaluation-of-Results-Based-Plans-for-Federal-Public-Service-Institutions-Directive-404-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1762-guidelines-for-the-preparation-implementation-and-performanc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4744106,
+    "sha256": "f91c1b8ff4abe73405b0cf2a9c525ed0f8cfea21dcd362069704419752d6417c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1762,
+    "path": "/directives/guidelines-for-the-preparation-implementation-and-performance-evaluation-of-results-based-plans-for-federal-public-service-institutions-directive-404-2013/",
+    "featured_media": 25350,
+    "modified": "2025-04-13T10:46:16"
+  },
+  "paths": {
+    "dir": "directives/2017/1762-guidelines-for-the-preparation-implementation-and-performanc",
+    "pdf": "directives/2017/1762-guidelines-for-the-preparation-implementation-and-performanc/source.pdf",
+    "metadata": "directives/2017/1762-guidelines-for-the-preparation-implementation-and-performanc/metadata.json",
+    "text": "directives/2017/1762-guidelines-for-the-preparation-implementation-and-performanc/text.txt",
+    "content": "directives/2017/1762-guidelines-for-the-preparation-implementation-and-performanc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:37.252Z",
+  "content": {
+    "file": "directives/2017/1762-guidelines-for-the-preparation-implementation-and-performanc/content.txt",
+    "chars": 910
+  }
+}

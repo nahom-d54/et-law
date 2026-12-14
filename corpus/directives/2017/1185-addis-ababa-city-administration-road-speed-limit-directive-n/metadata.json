@@ -1,0 +1,64 @@
+{
+  "id": 1185,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Road Speed ​​Limit Directive No. 39/2013",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር የመንገድ ፍጥነት ወሰን መመሪያ ቁጥር 39/2013"
+  },
+  "document_number": "39/2013",
+  "date": "2017-10-12",
+  "date_ethiopian": "ጥቅምት 2፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-road-speed-limit-directive-no-39-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-road-speed-limit-directive-no-39-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/10/Addis-Ababa-City-Administration-Road-Speed-%E2%80%8B%E2%80%8BLimit-Directive-No.-39-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37520,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/10/Addis-Ababa-City-Administration-Road-Speed-%E2%80%8B%E2%80%8BLimit-Directive-No.-39-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1185-addis-ababa-city-administration-road-speed-limit-directive-n/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2749282,
+    "sha256": "478f226c644fd122e4c004fc33e914ba0e1dff5a0c40bd2465acdaa508822353"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1185,
+    "path": "/directives/addis-ababa-city-administration-road-speed-limit-directive-no-39-2013/",
+    "featured_media": 32916,
+    "modified": "2025-05-06T22:39:34"
+  },
+  "paths": {
+    "dir": "directives/2017/1185-addis-ababa-city-administration-road-speed-limit-directive-n",
+    "pdf": "directives/2017/1185-addis-ababa-city-administration-road-speed-limit-directive-n/source.pdf",
+    "metadata": "directives/2017/1185-addis-ababa-city-administration-road-speed-limit-directive-n/metadata.json",
+    "text": "directives/2017/1185-addis-ababa-city-administration-road-speed-limit-directive-n/text.txt",
+    "content": "directives/2017/1185-addis-ababa-city-administration-road-speed-limit-directive-n/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:31.883Z",
+  "content": {
+    "file": "directives/2017/1185-addis-ababa-city-administration-road-speed-limit-directive-n/content.txt",
+    "chars": 843
+  }
+}

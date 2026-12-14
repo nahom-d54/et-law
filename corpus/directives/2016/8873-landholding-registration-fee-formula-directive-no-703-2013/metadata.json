@@ -1,0 +1,66 @@
+{
+  "id": 8873,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Landholding Registration Fee Formula Directive No. 703/2013",
+    "am": "የመሬት ይዞታ ምዝገባ ክፍያ ቀመር መመሪያ ቁጥር 703/2013"
+  },
+  "document_number": "703/2013",
+  "date": "2016-01-10",
+  "date_ethiopian": "ጥር 1፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/landholding-registration-fee-formula-directive-no-703-2013/",
+    "canonical": "https://justice.gov.et/am/directives/landholding-registration-fee-formula-directive-no-703-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/01/Landholding-Registration-Fee-Formula-Directive-No.-703-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Land Tenure & Ownership",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4474,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/01/Landholding-Registration-Fee-Formula-Directive-No.-703-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/8873-landholding-registration-fee-formula-directive-no-703-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1328172,
+    "sha256": "8b841811b006a888ecb9d5902f6b4144e66e026a8262e367a5391842a3466b88"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8873,
+    "path": "/directives/landholding-registration-fee-formula-directive-no-703-2013/",
+    "featured_media": 33986,
+    "modified": "2025-05-11T18:20:04"
+  },
+  "paths": {
+    "dir": "directives/2016/8873-landholding-registration-fee-formula-directive-no-703-2013",
+    "pdf": "directives/2016/8873-landholding-registration-fee-formula-directive-no-703-2013/source.pdf",
+    "metadata": "directives/2016/8873-landholding-registration-fee-formula-directive-no-703-2013/metadata.json",
+    "text": "directives/2016/8873-landholding-registration-fee-formula-directive-no-703-2013/text.txt",
+    "content": "directives/2016/8873-landholding-registration-fee-formula-directive-no-703-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:21.946Z",
+  "content": {
+    "file": "directives/2016/8873-landholding-registration-fee-formula-directive-no-703-2013/content.txt",
+    "chars": 997
+  }
+}

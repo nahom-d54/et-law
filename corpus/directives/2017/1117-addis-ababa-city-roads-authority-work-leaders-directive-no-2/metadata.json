@@ -1,0 +1,64 @@
+{
+  "id": 1117,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Roads Authority Work Leaders' Management Guide (Directive No. 25/2013)",
+    "am": "የአዲስ አበባ ከተማ መንገዶች ባለስልጣን የሥራ መሪዎች መተዳደሪያ መመሪያ ቁጥር 25/2013"
+  },
+  "document_number": "25/2013",
+  "date": "2017-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-roads-authority-work-leaders-directive-no-25-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-roads-authority-work-leaders-directive-no-25-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/06/Addis-Ababa-City-Roads-Authority-Work-Leaders-Management-Guide-Directive-No.-25-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4553,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/06/Addis-Ababa-City-Roads-Authority-Work-Leaders-Management-Guide-Directive-No.-25-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1117-addis-ababa-city-roads-authority-work-leaders-directive-no-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 736767,
+    "sha256": "cc9cb3be6886e5ae953212313872bddc0f498b9d4dbdc25189f18a59f1519cd2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1117,
+    "path": "/directives/addis-ababa-city-roads-authority-work-leaders-directive-no-25-2013/",
+    "featured_media": 32881,
+    "modified": "2025-05-06T21:30:20"
+  },
+  "paths": {
+    "dir": "directives/2017/1117-addis-ababa-city-roads-authority-work-leaders-directive-no-2",
+    "pdf": "directives/2017/1117-addis-ababa-city-roads-authority-work-leaders-directive-no-2/source.pdf",
+    "metadata": "directives/2017/1117-addis-ababa-city-roads-authority-work-leaders-directive-no-2/metadata.json",
+    "text": "directives/2017/1117-addis-ababa-city-roads-authority-work-leaders-directive-no-2/text.txt",
+    "content": "directives/2017/1117-addis-ababa-city-roads-authority-work-leaders-directive-no-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:51.360Z",
+  "content": {
+    "file": "directives/2017/1117-addis-ababa-city-roads-authority-work-leaders-directive-no-2/content.txt",
+    "chars": 616
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1432,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Implementation of Student Placement in Higher Education Institutions (Directive No. 80/2013)",
+    "am": "በከፍተኛ ትምህርት ተቋማት የተማሪዎች ምደባ አፈጻጸም መመሪያ ቁጥር 80/2013"
+  },
+  "document_number": "80/2013",
+  "date": "2017-08-14",
+  "date_ethiopian": "ነሐሴ 8፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-implementation-of-student-placement-in-higher-education-institutions-directive-no-80-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-implementation-of-student-placement-in-higher-education-institutions-directive-no-80-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/08/Guidelines-for-the-Implementation-of-Student-Placement-in-Higher-Education-Institutions-Directive-No.-80-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/08/Guidelines-for-the-Implementation-of-Student-Placement-in-Higher-Education-Institutions-Directive-No.-80-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1432-guidelines-for-the-implementation-of-student-placement-in-hi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 161065,
+    "sha256": "1f9e752a027b7f7e874984d88f2c83fa2440889666bb45baf01a0abeff8479fc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1432,
+    "path": "/directives/guidelines-for-the-implementation-of-student-placement-in-higher-education-institutions-directive-no-80-2013/",
+    "featured_media": 13627,
+    "modified": "2025-04-03T04:15:11"
+  },
+  "paths": {
+    "dir": "directives/2017/1432-guidelines-for-the-implementation-of-student-placement-in-hi",
+    "pdf": "directives/2017/1432-guidelines-for-the-implementation-of-student-placement-in-hi/source.pdf",
+    "metadata": "directives/2017/1432-guidelines-for-the-implementation-of-student-placement-in-hi/metadata.json",
+    "text": "directives/2017/1432-guidelines-for-the-implementation-of-student-placement-in-hi/text.txt",
+    "content": "directives/2017/1432-guidelines-for-the-implementation-of-student-placement-in-hi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:00.433Z",
+  "content": {
+    "file": "directives/2017/1432-guidelines-for-the-implementation-of-student-placement-in-hi/content.txt",
+    "chars": 147
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1208,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Establishing Private Wings in Public Health Facilities Operational Manual of Addis Ababa Health Bureau (Directive Number 62/2021)",
+    "am": "የአዲስ አበባ ጤና ቢሮ በሕዝብ ጤና ተቋማት ውስጥ የግል ክንፎችን ለማቋቋም የወጣ መመሪያ ቁጥር 62/2021"
+  },
+  "document_number": "62/2021",
+  "date": "2017-04-09",
+  "date_ethiopian": "ሚያዝያ 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/establishing-private-wings-in-public-health-facilities-operational-manual-of-addis-ababa-health-bureau-directive-number-62-2021/",
+    "canonical": "https://justice.gov.et/am/directives/establishing-private-wings-in-public-health-facilities-operational-manual-of-addis-ababa-health-bureau-directive-number-62-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/04/Establishing-Private-Wings-in-Public-Health-Facilities-Operational-Manual-Of-Addis-Ababa-Health-Bureau-Directive-Number-62-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Healthcare Services"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      36327,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/04/Establishing-Private-Wings-in-Public-Health-Facilities-Operational-Manual-Of-Addis-Ababa-Health-Bureau-Directive-Number-62-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1208-establishing-private-wings-in-public-health-facilities-opera/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1979664,
+    "sha256": "f28692589d6c9853fd0c40ccc7ee2004c1447683f1307a00d71468a4d5d076f1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1208,
+    "path": "/directives/establishing-private-wings-in-public-health-facilities-operational-manual-of-addis-ababa-health-bureau-directive-number-62-2021/",
+    "featured_media": 33290,
+    "modified": "2025-05-07T21:11:19"
+  },
+  "paths": {
+    "dir": "directives/2017/1208-establishing-private-wings-in-public-health-facilities-opera",
+    "pdf": "directives/2017/1208-establishing-private-wings-in-public-health-facilities-opera/source.pdf",
+    "metadata": "directives/2017/1208-establishing-private-wings-in-public-health-facilities-opera/metadata.json",
+    "text": "directives/2017/1208-establishing-private-wings-in-public-health-facilities-opera/text.txt",
+    "content": "directives/2017/1208-establishing-private-wings-in-public-health-facilities-opera/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:49.301Z",
+  "content": {
+    "file": "directives/2017/1208-establishing-private-wings-in-public-health-facilities-opera/content.txt",
+    "chars": 1264
+  }
+}

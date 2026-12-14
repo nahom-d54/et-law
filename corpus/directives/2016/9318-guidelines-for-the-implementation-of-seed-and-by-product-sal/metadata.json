@@ -1,0 +1,66 @@
+{
+  "id": 9318,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Implementation of Seed and By-Product Sales (Directive No. 816/2013)",
+    "am": "የዘርና ተረፈ ምርት ሽያጭ አፈፃፀም መመሪያ ቁጥር 816/2013"
+  },
+  "document_number": "816/2013",
+  "date": "2016-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-implementation-of-seed-and-by-product-sales-directive-no-816-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-implementation-of-seed-and-by-product-sales-directive-no-816-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/10/Guidelines-for-the-Implementation-of-Seed-and-By-Product-Sales-Directive-No.-816-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/10/Guidelines-for-the-Implementation-of-Seed-and-By-Product-Sales-Directive-No.-816-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/9318-guidelines-for-the-implementation-of-seed-and-by-product-sal/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 325450,
+    "sha256": "f72e89338e52ba0f8dc957b3d457083dd0d656491e0718ba3228069ae9146f0f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9318,
+    "path": "/directives/guidelines-for-the-implementation-of-seed-and-by-product-sales-directive-no-816-2013/",
+    "featured_media": 33938,
+    "modified": "2025-05-11T14:43:23"
+  },
+  "paths": {
+    "dir": "directives/2016/9318-guidelines-for-the-implementation-of-seed-and-by-product-sal",
+    "pdf": "directives/2016/9318-guidelines-for-the-implementation-of-seed-and-by-product-sal/source.pdf",
+    "metadata": "directives/2016/9318-guidelines-for-the-implementation-of-seed-and-by-product-sal/metadata.json",
+    "text": "directives/2016/9318-guidelines-for-the-implementation-of-seed-and-by-product-sal/text.txt",
+    "content": "directives/2016/9318-guidelines-for-the-implementation-of-seed-and-by-product-sal/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:39.062Z",
+  "content": {
+    "file": "directives/2016/9318-guidelines-for-the-implementation-of-seed-and-by-product-sal/content.txt",
+    "chars": 714
+  }
+}

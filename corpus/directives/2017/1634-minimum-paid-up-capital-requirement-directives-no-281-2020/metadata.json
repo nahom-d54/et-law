@@ -1,0 +1,64 @@
+{
+  "id": 1634,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Minimum Paid Up Capital Requirement (Directive No. 281/2020)",
+    "am": "የቢዝነስ አይነት በመሠረት የሚያስፈልገው ዝቅተኛ የተከፈለ ካፒታል (መመሪያ ቁጥር 281/2020)"
+  },
+  "document_number": "281/2020",
+  "date": "2017-06-12",
+  "date_ethiopian": "ሰኔ 5፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/minimum-paid-up-capital-requirement-directives-no-281-2020/",
+    "canonical": "https://justice.gov.et/am/directives/minimum-paid-up-capital-requirement-directives-no-281-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/06/Minimum-Paid-Up-Capital-Requirement-Directive-No.-281-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4491,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/06/Minimum-Paid-Up-Capital-Requirement-Directive-No.-281-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1634-minimum-paid-up-capital-requirement-directives-no-281-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1087159,
+    "sha256": "b09b4131ae30ee3a30b993ab06e2535d480e2e47c834ae224020957f0168262a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1634,
+    "path": "/directives/minimum-paid-up-capital-requirement-directives-no-281-2020/",
+    "featured_media": 24987,
+    "modified": "2025-04-12T00:44:14"
+  },
+  "paths": {
+    "dir": "directives/2017/1634-minimum-paid-up-capital-requirement-directives-no-281-2020",
+    "pdf": "directives/2017/1634-minimum-paid-up-capital-requirement-directives-no-281-2020/source.pdf",
+    "metadata": "directives/2017/1634-minimum-paid-up-capital-requirement-directives-no-281-2020/metadata.json",
+    "text": "directives/2017/1634-minimum-paid-up-capital-requirement-directives-no-281-2020/text.txt",
+    "content": "directives/2017/1634-minimum-paid-up-capital-requirement-directives-no-281-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:51.468Z",
+  "content": {
+    "file": "directives/2017/1634-minimum-paid-up-capital-requirement-directives-no-281-2020/content.txt",
+    "chars": 1025
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1664,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Interest Rates Applicable to Microfinance Institutions (Directive No. 307/2020)",
+    "am": "በማይክሮፋይናንስ ተቋማት ላይ የሚተገበሩ የወለድ ተመኖች (መመሪያ ቁጥር 307/2020)"
+  },
+  "document_number": "307/2020",
+  "date": "2017-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/interest-rates-applicable-to-microfinance-institutions-directive-no-307-2020/",
+    "canonical": "https://justice.gov.et/am/directives/interest-rates-applicable-to-microfinance-institutions-directive-no-307-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/10/Interest-Rates-Applicable-to-Microfinance-Institutions-Directive-No.-307-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Credit and Borrowing"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      33442,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/10/Interest-Rates-Applicable-to-Microfinance-Institutions-Directive-No.-307-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1664-interest-rates-applicable-to-microfinance-institutions-direc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2478047,
+    "sha256": "438725168e9da7a67704234ceb8c3e9c1aa767faa1f9a395d343f4e6949cea47"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1664,
+    "path": "/directives/interest-rates-applicable-to-microfinance-institutions-directive-no-307-2020/",
+    "featured_media": 25123,
+    "modified": "2025-04-12T11:14:01"
+  },
+  "paths": {
+    "dir": "directives/2017/1664-interest-rates-applicable-to-microfinance-institutions-direc",
+    "pdf": "directives/2017/1664-interest-rates-applicable-to-microfinance-institutions-direc/source.pdf",
+    "metadata": "directives/2017/1664-interest-rates-applicable-to-microfinance-institutions-direc/metadata.json",
+    "text": "directives/2017/1664-interest-rates-applicable-to-microfinance-institutions-direc/text.txt",
+    "content": "directives/2017/1664-interest-rates-applicable-to-microfinance-institutions-direc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:30.279Z",
+  "content": {
+    "file": "directives/2017/1664-interest-rates-applicable-to-microfinance-institutions-direc/content.txt",
+    "chars": 255
+  }
+}

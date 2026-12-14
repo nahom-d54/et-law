@@ -1,0 +1,66 @@
+{
+  "id": 1589,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Administrative Penalties for Failure To Properly Fulfill Financial Responsibility (Directive No. 236/2013)",
+    "am": "የፋይናንስ ኃላፊነትን በአግባቡ ባለመወጣት የሚወሰዱ አስተዳደራዊ እርምጃዎች (መመሪያ ቁጥር 236/2013)"
+  },
+  "document_number": "236/2013",
+  "date": "2017-03-17",
+  "date_ethiopian": "መጋቢት 8፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/administrative-penalties-for-failure-to-fulfill-financial-responsibility-directive-no-236-2013/",
+    "canonical": "https://justice.gov.et/am/directives/administrative-penalties-for-failure-to-fulfill-financial-responsibility-directive-no-236-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/03/Administrative-Penalties-for-Failure-To-Properly-Fulfill-Financial-Responsibility-Directive-No.-236-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4883,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/03/Administrative-Penalties-for-Failure-To-Properly-Fulfill-Financial-Responsibility-Directive-No.-236-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1589-administrative-penalties-for-failure-to-fulfill-financial-re/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 489853,
+    "sha256": "29df875d7d23e4574f12ff47e8677f6867f6277b4d792cd2d93f68be581b357e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1589,
+    "path": "/directives/administrative-penalties-for-failure-to-fulfill-financial-responsibility-directive-no-236-2013/",
+    "featured_media": 24026,
+    "modified": "2025-04-10T17:05:20"
+  },
+  "paths": {
+    "dir": "directives/2017/1589-administrative-penalties-for-failure-to-fulfill-financial-re",
+    "pdf": "directives/2017/1589-administrative-penalties-for-failure-to-fulfill-financial-re/source.pdf",
+    "metadata": "directives/2017/1589-administrative-penalties-for-failure-to-fulfill-financial-re/metadata.json",
+    "text": "directives/2017/1589-administrative-penalties-for-failure-to-fulfill-financial-re/text.txt",
+    "content": "directives/2017/1589-administrative-penalties-for-failure-to-fulfill-financial-re/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:47.247Z",
+  "content": {
+    "file": "directives/2017/1589-administrative-penalties-for-failure-to-fulfill-financial-re/content.txt",
+    "chars": 134
+  }
+}

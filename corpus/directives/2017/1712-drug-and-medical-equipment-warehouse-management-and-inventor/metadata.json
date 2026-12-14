@@ -1,0 +1,64 @@
+{
+  "id": 1712,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Drug and Medical Equipment Warehouse Management and Inventory Management Guide Directive No. 354/2013",
+    "am": "የመድሃኒትና የሕክምና መገልገያዎች መጋዘን አያያዝና ክምችት አስተዳደር መመሪያ 354/2013"
+  },
+  "document_number": "354/2013",
+  "date": "2017-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/drug-and-medical-equipment-warehouse-management-and-inventory-management-guide-directive-no-354-2013/",
+    "canonical": "https://justice.gov.et/am/directives/drug-and-medical-equipment-warehouse-management-and-inventory-management-guide-directive-no-354-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/09/Drug-and-Medical-Equipment-Warehouse-Management-and-Inventory-Management-Guide-Directive-No.-354-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/09/Drug-and-Medical-Equipment-Warehouse-Management-and-Inventory-Management-Guide-Directive-No.-354-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1712-drug-and-medical-equipment-warehouse-management-and-inventor/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 8127834,
+    "sha256": "e657fb23791a5146f45f9cd27e4e7ef1e288699b6ce3988d6044259c4ebe8c12"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1712,
+    "path": "/directives/drug-and-medical-equipment-warehouse-management-and-inventory-management-guide-directive-no-354-2013/",
+    "featured_media": 23676,
+    "modified": "2025-04-10T02:06:19"
+  },
+  "paths": {
+    "dir": "directives/2017/1712-drug-and-medical-equipment-warehouse-management-and-inventor",
+    "pdf": "directives/2017/1712-drug-and-medical-equipment-warehouse-management-and-inventor/source.pdf",
+    "metadata": "directives/2017/1712-drug-and-medical-equipment-warehouse-management-and-inventor/metadata.json",
+    "text": "directives/2017/1712-drug-and-medical-equipment-warehouse-management-and-inventor/text.txt",
+    "content": "directives/2017/1712-drug-and-medical-equipment-warehouse-management-and-inventor/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:09.593Z",
+  "content": {
+    "file": "directives/2017/1712-drug-and-medical-equipment-warehouse-management-and-inventor/content.txt",
+    "chars": 594
+  }
+}

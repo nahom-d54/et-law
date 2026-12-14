@@ -1,0 +1,66 @@
+{
+  "id": 1417,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Limits on Birr and Foreign Currency Holding (Directives No. 65/2020)",
+    "am": "የብር እና የውጭ ምንዛሬ ገንዘብ ይዞታ ገደብ (መመሪያ ቁጥር 65/2020)"
+  },
+  "document_number": "65/2020",
+  "date": "2017-10-03",
+  "date_ethiopian": "መስከረም 23፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/limits-on-birr-and-foreign-currency-holding-directives-no-65-2020/",
+    "canonical": "https://justice.gov.et/am/directives/limits-on-birr-and-foreign-currency-holding-directives-no-65-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/10/Limits-on-Birr-and-Foreign-Currency-Holding-Directives-No.-65-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/10/Limits-on-Birr-and-Foreign-Currency-Holding-Directives-No.-65-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1417-limits-on-birr-and-foreign-currency-holding-directives-no-65/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 498356,
+    "sha256": "fb068373bed1ef769c6146bf446d4efd2a1bc8e48b8fc7f670ce5b574068de54"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1417,
+    "path": "/directives/limits-on-birr-and-foreign-currency-holding-directives-no-65-2020/",
+    "featured_media": 18115,
+    "modified": "2025-04-03T04:06:05"
+  },
+  "paths": {
+    "dir": "directives/2017/1417-limits-on-birr-and-foreign-currency-holding-directives-no-65",
+    "pdf": "directives/2017/1417-limits-on-birr-and-foreign-currency-holding-directives-no-65/source.pdf",
+    "metadata": "directives/2017/1417-limits-on-birr-and-foreign-currency-holding-directives-no-65/metadata.json",
+    "text": "directives/2017/1417-limits-on-birr-and-foreign-currency-holding-directives-no-65/text.txt",
+    "content": "directives/2017/1417-limits-on-birr-and-foreign-currency-holding-directives-no-65/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:22.339Z",
+  "content": {
+    "file": "directives/2017/1417-limits-on-birr-and-foreign-currency-holding-directives-no-65/content.txt",
+    "chars": 537
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1828,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "ETH-NADO Information Sharing and Privacy Guideline (Directive No. 470/2020)",
+    "am": "ETH-NADO የመረጃ መጋራት እና የግላዊነት መመሪያ ቁጥር 470/2020"
+  },
+  "document_number": "470/2020",
+  "date": "2017-10-01",
+  "date_ethiopian": "መስከረም 21፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/eth-nado-information-sharing-and-privacy-guideline-no-470-2020/",
+    "canonical": "https://justice.gov.et/am/directives/eth-nado-information-sharing-and-privacy-guideline-no-470-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/10/ETH-NADO-Information-sharing-and-privacy-Guideline-No.-4702020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4599,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/10/ETH-NADO-Information-sharing-and-privacy-Guideline-No.-4702020.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1828-eth-nado-information-sharing-and-privacy-guideline-no-470-20/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 446100,
+    "sha256": "d1381358ed0c78b70bf0a4fc8398eba654ed656c66711a38bdd26296aef426cc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1828,
+    "path": "/directives/eth-nado-information-sharing-and-privacy-guideline-no-470-2020/",
+    "featured_media": 32727,
+    "modified": "2025-05-06T11:14:09"
+  },
+  "paths": {
+    "dir": "directives/2017/1828-eth-nado-information-sharing-and-privacy-guideline-no-470-20",
+    "pdf": "directives/2017/1828-eth-nado-information-sharing-and-privacy-guideline-no-470-20/source.pdf",
+    "metadata": "directives/2017/1828-eth-nado-information-sharing-and-privacy-guideline-no-470-20/metadata.json",
+    "text": "directives/2017/1828-eth-nado-information-sharing-and-privacy-guideline-no-470-20/text.txt",
+    "content": "directives/2017/1828-eth-nado-information-sharing-and-privacy-guideline-no-470-20/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:13.870Z",
+  "content": {
+    "file": "directives/2017/1828-eth-nado-information-sharing-and-privacy-guideline-no-470-20/content.txt",
+    "chars": 1826
+  }
+}

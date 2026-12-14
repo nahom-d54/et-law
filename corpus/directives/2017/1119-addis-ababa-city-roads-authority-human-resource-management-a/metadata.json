@@ -1,0 +1,64 @@
+{
+  "id": 1119,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Roads Authority Human Resource Management and Development Directive No. 27/2013",
+    "am": "የአዲስ አበባ ከተማ መንገዶች ባለስልጣን የሰው ሃብት የሥራ አመራርና ልማት መመሪያ ቁጥር 27/2013"
+  },
+  "document_number": "27/2013",
+  "date": "2017-04-09",
+  "date_ethiopian": "ሚያዚያ 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-roads-authority-human-resource-management-and-development-directive-no-27-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-roads-authority-human-resource-management-and-development-directive-no-27-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/04/Addis-Ababa-City-Roads-Authority-Human-Resource-Management-and-Development-Directive-No.-27-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/04/Addis-Ababa-City-Roads-Authority-Human-Resource-Management-and-Development-Directive-No.-27-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1119-addis-ababa-city-roads-authority-human-resource-management-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 277157,
+    "sha256": "4d1afe11c664ee251d2ed3d841492fa01143165bed61a89cff256e1b0d141059"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1119,
+    "path": "/directives/addis-ababa-city-roads-authority-human-resource-management-and-development-directive-no-27-2013/",
+    "featured_media": 32884,
+    "modified": "2025-05-06T21:34:36"
+  },
+  "paths": {
+    "dir": "directives/2017/1119-addis-ababa-city-roads-authority-human-resource-management-a",
+    "pdf": "directives/2017/1119-addis-ababa-city-roads-authority-human-resource-management-a/source.pdf",
+    "metadata": "directives/2017/1119-addis-ababa-city-roads-authority-human-resource-management-a/metadata.json",
+    "text": "directives/2017/1119-addis-ababa-city-roads-authority-human-resource-management-a/text.txt",
+    "content": "directives/2017/1119-addis-ababa-city-roads-authority-human-resource-management-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:47.880Z",
+  "content": {
+    "file": "directives/2017/1119-addis-ababa-city-roads-authority-human-resource-management-a/content.txt",
+    "chars": 604
+  }
+}

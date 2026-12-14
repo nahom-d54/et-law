@@ -1,0 +1,64 @@
+{
+  "id": 1508,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Customs Tariff Class-A Detailed Implementation Directive No. 155/2013",
+    "am": "የጉምሩክ ታሪፍ መደብ-ሀ ዝርዝር አፈጻጸም መመሪያ ቁጥር 155/2013"
+  },
+  "document_number": "155/2013",
+  "date": "2017-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/customs-tariff-class-a-detailed-implementation-directive-no-155-2013/",
+    "canonical": "https://justice.gov.et/am/directives/customs-tariff-class-a-detailed-implementation-directive-no-155-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/07/Customs-Tariff-Class-A-Detailed-Implementation-Directive-No.-155-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/07/Customs-Tariff-Class-A-Detailed-Implementation-Directive-No.-155-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1508-customs-tariff-class-a-detailed-implementation-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 9672401,
+    "sha256": "9f3e26564b48a4d170d4e0855d9467b8cc1b5698a58d4c03bf43fc4cf481b95e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1508,
+    "path": "/directives/customs-tariff-class-a-detailed-implementation-directive-no-155-2013/",
+    "featured_media": 23456,
+    "modified": "2025-04-10T00:24:35"
+  },
+  "paths": {
+    "dir": "directives/2017/1508-customs-tariff-class-a-detailed-implementation-directive-no",
+    "pdf": "directives/2017/1508-customs-tariff-class-a-detailed-implementation-directive-no/source.pdf",
+    "metadata": "directives/2017/1508-customs-tariff-class-a-detailed-implementation-directive-no/metadata.json",
+    "text": "directives/2017/1508-customs-tariff-class-a-detailed-implementation-directive-no/text.txt",
+    "content": "directives/2017/1508-customs-tariff-class-a-detailed-implementation-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:53.750Z",
+  "content": {
+    "file": "directives/2017/1508-customs-tariff-class-a-detailed-implementation-directive-no/content.txt",
+    "chars": 241
+  }
+}

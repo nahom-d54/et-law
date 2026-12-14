@@ -1,0 +1,64 @@
+{
+  "id": 1714,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Price Reliability Guide for Medicines, Medical Equipment and Equipment (Directive No. 356/2013)",
+    "am": "የመድሃኒቶች፣ የሕክምና ቁሳቁስና መሳሪያዎች የዋጋ አተማመን መመሪያ ቁጥር 356/2013"
+  },
+  "document_number": "356/2013",
+  "date": "2017-07-10",
+  "date_ethiopian": "ሐምሌ 3፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/price-reliability-guide-for-medicines-medical-equipment-and-equipment-directive-no-356-2013/",
+    "canonical": "https://justice.gov.et/am/directives/price-reliability-guide-for-medicines-medical-equipment-and-equipment-directive-no-356-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/07/Price-Reliability-Guide-for-Medicines-Medical-Equipment-and-Equipment-Directive-No.-356-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/07/Price-Reliability-Guide-for-Medicines-Medical-Equipment-and-Equipment-Directive-No.-356-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1714-price-reliability-guide-for-medicines-medical-equipment-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 8412825,
+    "sha256": "ba801503a409801ff85226c6cb4c7a7e96a3347f770422d44c4d6a8c85ddd16d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1714,
+    "path": "/directives/price-reliability-guide-for-medicines-medical-equipment-and-equipment-directive-no-356-2013/",
+    "featured_media": 23682,
+    "modified": "2025-04-10T02:11:11"
+  },
+  "paths": {
+    "dir": "directives/2017/1714-price-reliability-guide-for-medicines-medical-equipment-and",
+    "pdf": "directives/2017/1714-price-reliability-guide-for-medicines-medical-equipment-and/source.pdf",
+    "metadata": "directives/2017/1714-price-reliability-guide-for-medicines-medical-equipment-and/metadata.json",
+    "text": "directives/2017/1714-price-reliability-guide-for-medicines-medical-equipment-and/text.txt",
+    "content": "directives/2017/1714-price-reliability-guide-for-medicines-medical-equipment-and/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:55.674Z",
+  "content": {
+    "file": "directives/2017/1714-price-reliability-guide-for-medicines-medical-equipment-and/content.txt",
+    "chars": 989
+  }
+}

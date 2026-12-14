@@ -1,0 +1,64 @@
+{
+  "id": 1245,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa Cooperative Agency Code of Conduct for Consumer Cooperatives (Directive No. 98/2014)",
+    "am": "የአዲስ አበባ ህብረት ሥራ ኤጀንሲ የሸማቾች ህብረትስራ ማህበራት የሥነ-ምግባር መመሪያ ቁጥር 98/2014"
+  },
+  "document_number": "98/2014",
+  "date": "2017-03-28",
+  "date_ethiopian": "መጋቢት 19፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-cooperative-agency-code-of-conduct-for-consumer-cooperatives-directive-no-98-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-cooperative-agency-code-of-conduct-for-consumer-cooperatives-directive-no-98-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/098-%E1%8B%A8%E1%8A%A0%E1%8B%B2%E1%88%B5-%E1%8A%A0%E1%89%A0%E1%89%A3-%E1%88%85%E1%89%A5%E1%88%A8%E1%89%B5-%E1%88%B5%E1%88%AB-%E1%8A%A4%E1%8C%80%E1%8A%95%E1%88%B2-%E1%88%B5%E1%88%AB-%E1%88%88%E1%88%9A%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%A9-%E1%8B%A8%E1%88%B8%E1%88%9B%E1%89%BD%E1%88%A0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%88%A5%E1%88%AB-%E1%8A%A0%E1%88%98%E1%88%AB%E1%88%AD-%E1%8B%A8%E1%88%B5%E1%8A%90-%E1%88%9D%E1%8C%8D%E1%89%A3%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/098-%E1%8B%A8%E1%8A%A0%E1%8B%B2%E1%88%B5-%E1%8A%A0%E1%89%A0%E1%89%A3-%E1%88%85%E1%89%A5%E1%88%A8%E1%89%B5-%E1%88%B5%E1%88%AB-%E1%8A%A4%E1%8C%80%E1%8A%95%E1%88%B2-%E1%88%B5%E1%88%AB-%E1%88%88%E1%88%9A%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%A9-%E1%8B%A8%E1%88%B8%E1%88%9B%E1%89%BD%E1%88%A0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%88%A5%E1%88%AB-%E1%8A%A0%E1%88%98%E1%88%AB%E1%88%AD-%E1%8B%A8%E1%88%B5%E1%8A%90-%E1%88%9D%E1%8C%8D%E1%89%A3%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB1.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1245-addis-ababa-cooperative-agency-code-of-conduct-for-consumer/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1054978,
+    "sha256": "01703a21e64d4649f51098a8e16f7fadc7838adc21a52afae1cb4f893f6ba39f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1245,
+    "path": "/directives/addis-ababa-cooperative-agency-code-of-conduct-for-consumer-cooperatives-directive-no-98-2014/",
+    "featured_media": 11446,
+    "modified": "2025-04-29T00:03:45"
+  },
+  "paths": {
+    "dir": "directives/2017/1245-addis-ababa-cooperative-agency-code-of-conduct-for-consumer",
+    "pdf": "directives/2017/1245-addis-ababa-cooperative-agency-code-of-conduct-for-consumer/source.pdf",
+    "metadata": "directives/2017/1245-addis-ababa-cooperative-agency-code-of-conduct-for-consumer/metadata.json",
+    "text": "directives/2017/1245-addis-ababa-cooperative-agency-code-of-conduct-for-consumer/text.txt",
+    "content": "directives/2017/1245-addis-ababa-cooperative-agency-code-of-conduct-for-consumer/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:47.312Z",
+  "content": {
+    "file": "directives/2017/1245-addis-ababa-cooperative-agency-code-of-conduct-for-consumer/content.txt",
+    "chars": 711
+  }
+}

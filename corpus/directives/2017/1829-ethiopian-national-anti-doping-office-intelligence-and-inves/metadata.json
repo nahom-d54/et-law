@@ -1,0 +1,66 @@
+{
+  "id": 1829,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian National Anti-Doping Office Intelligence and Investigation Procedure (Directive No. 471/2020)",
+    "am": "የኢትዮጵያ ብሔራዊ ፀረ-አበረታች ቅመሞች የቢሮ ኢንተለጀንስ እና ምርመራ አሰራር መመሪያ ቁጥር 471/2020"
+  },
+  "document_number": "471/2020",
+  "date": "2017-10-01",
+  "date_ethiopian": "መስከረም 21፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-national-anti-doping-office-intelligence-and-investigation-procedure-directive-no-471-2020/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-national-anti-doping-office-intelligence-and-investigation-procedure-directive-no-471-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/10/471-ETH-NADO-Intelligence-AND-INVESTIGATION-PROCEDURE-FINAL-NUMBER-471-2020-2-18-2-17-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Law Enforcement & Policing",
+      "Sports & Recreation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4608,
+      4562,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/10/471-ETH-NADO-Intelligence-AND-INVESTIGATION-PROCEDURE-FINAL-NUMBER-471-2020-2-18-2-17-1.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1829-ethiopian-national-anti-doping-office-intelligence-and-inves/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 608195,
+    "sha256": "8b12aceb20b7600c1fa06b8c9bca372f29b429b70900f25e37832664f6a23e03"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1829,
+    "path": "/directives/ethiopian-national-anti-doping-office-intelligence-and-investigation-procedure-directive-no-471-2020/",
+    "featured_media": 33363,
+    "modified": "2025-05-13T15:02:04"
+  },
+  "paths": {
+    "dir": "directives/2017/1829-ethiopian-national-anti-doping-office-intelligence-and-inves",
+    "pdf": "directives/2017/1829-ethiopian-national-anti-doping-office-intelligence-and-inves/source.pdf",
+    "metadata": "directives/2017/1829-ethiopian-national-anti-doping-office-intelligence-and-inves/metadata.json",
+    "text": "directives/2017/1829-ethiopian-national-anti-doping-office-intelligence-and-inves/text.txt",
+    "content": "directives/2017/1829-ethiopian-national-anti-doping-office-intelligence-and-inves/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:18.990Z",
+  "content": {
+    "file": "directives/2017/1829-ethiopian-national-anti-doping-office-intelligence-and-inves/content.txt",
+    "chars": 1686
+  }
+}

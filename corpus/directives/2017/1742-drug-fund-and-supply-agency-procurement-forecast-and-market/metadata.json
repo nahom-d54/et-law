@@ -1,0 +1,64 @@
+{
+  "id": 1742,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Drug Fund and Supply Agency Procurement Forecast and Market Research Work Guide (Directive No. 384/2013)",
+    "am": "የመድኃኒት ፈንድና አቅርቦት ኤጀንሲ የግዥ ትንበያና የገበያ ጥናት ስራ መመሪያ ቁጥር 384/2013"
+  },
+  "document_number": "384/2013",
+  "date": "2017-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/drug-fund-and-supply-agency-procurement-forecast-and-market-research-work-guide-directive-no-384-2013/",
+    "canonical": "https://justice.gov.et/am/directives/drug-fund-and-supply-agency-procurement-forecast-and-market-research-work-guide-directive-no-384-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/08/Drug-Fund-and-Supply-Agency-Procurement-Forecast-and-Market-Research-Work-Guide-Directive-No.-384-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/08/Drug-Fund-and-Supply-Agency-Procurement-Forecast-and-Market-Research-Work-Guide-Directive-No.-384-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1742-drug-fund-and-supply-agency-procurement-forecast-and-market/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7737414,
+    "sha256": "ae049a7e484fcbdb59f8ade4067d8e09bb777db3036e6890a9923318ae65f5a8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1742,
+    "path": "/directives/drug-fund-and-supply-agency-procurement-forecast-and-market-research-work-guide-directive-no-384-2013/",
+    "featured_media": 25327,
+    "modified": "2025-04-13T00:45:28"
+  },
+  "paths": {
+    "dir": "directives/2017/1742-drug-fund-and-supply-agency-procurement-forecast-and-market",
+    "pdf": "directives/2017/1742-drug-fund-and-supply-agency-procurement-forecast-and-market/source.pdf",
+    "metadata": "directives/2017/1742-drug-fund-and-supply-agency-procurement-forecast-and-market/metadata.json",
+    "text": "directives/2017/1742-drug-fund-and-supply-agency-procurement-forecast-and-market/text.txt",
+    "content": "directives/2017/1742-drug-fund-and-supply-agency-procurement-forecast-and-market/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:59.457Z",
+  "content": {
+    "file": "directives/2017/1742-drug-fund-and-supply-agency-procurement-forecast-and-market/content.txt",
+    "chars": 858
+  }
+}

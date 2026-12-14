@@ -1,0 +1,60 @@
+{
+  "id": 5627,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "F.D.R.E Ministry of Science and Technology National Technical and Vocational Education and Training Awards Guide Directive No. 570/2013",
+    "am": "የኢ.ፌ.ዲ.ሪ የሳይንስና ቴክኖሎጂ ሚኒስቴር ሀገር አቀፍ የቴክኒክና ሙያ ትምህርትና ስልጠና የሽልማት መመሪያ ቁጥር 570/2013"
+  },
+  "document_number": "570/2013",
+  "date": "2016-04-09",
+  "date_ethiopian": "ሚያዚያ 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/f-d-r-e-ministry-of-science-and-technology-national-technical-and-vocational-education-and-training-awards-guide-directive-no-570-2013/",
+    "canonical": "https://justice.gov.et/am/directives/f-d-r-e-ministry-of-science-and-technology-national-technical-and-vocational-education-and-training-awards-guide-directive-no-570-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/04/F.D.R.E-Ministry-of-Science-and-Technology-National-Technical-and-Vocational-Education-and-Training-Awards-Guide-Directive-No.-570-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/04/F.D.R.E-Ministry-of-Science-and-Technology-National-Technical-and-Vocational-Education-and-Training-Awards-Guide-Directive-No.-570-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2016/5627-f-d-r-e-ministry-of-science-and-technology-national-technica/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 892358,
+    "sha256": "08c5cfbd01c3fa74aa5c91e6b4f66bbf1bc6dada31c398f2dff838d1c4e7cc77"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5627,
+    "path": "/directives/f-d-r-e-ministry-of-science-and-technology-national-technical-and-vocational-education-and-training-awards-guide-directive-no-570-2013/",
+    "featured_media": 33800,
+    "modified": "2025-05-10T20:55:02"
+  },
+  "paths": {
+    "dir": "directives/2016/5627-f-d-r-e-ministry-of-science-and-technology-national-technica",
+    "pdf": "directives/2016/5627-f-d-r-e-ministry-of-science-and-technology-national-technica/source.pdf",
+    "metadata": "directives/2016/5627-f-d-r-e-ministry-of-science-and-technology-national-technica/metadata.json",
+    "text": "directives/2016/5627-f-d-r-e-ministry-of-science-and-technology-national-technica/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:24:27.067Z"
+}

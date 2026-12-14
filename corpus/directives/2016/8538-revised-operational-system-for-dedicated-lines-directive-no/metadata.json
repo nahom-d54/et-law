@@ -1,0 +1,64 @@
+{
+  "id": 8538,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Operational System For Dedicated Lines (Directive No. 672/2013)",
+    "am": "በብቸኝነት የሚሰጡ መስመሮችን በተመለከተ የተዘጋጀ የተሻሻለ የአሰራር ስርዓት (መመሪያ ቁጥር 672/2013)"
+  },
+  "document_number": "672/2013",
+  "date": "2016-04-09",
+  "date_ethiopian": "ሚያዝያ 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-operational-system-for-dedicated-lines-directive-no-672-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-operational-system-for-dedicated-lines-directive-no-672-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/04/Revised-Operational-System-For-Dedicated-Lines-Directive-No.-672-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/04/Revised-Operational-System-For-Dedicated-Lines-Directive-No.-672-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/8538-revised-operational-system-for-dedicated-lines-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 18639604,
+    "sha256": "c8eac607996913b9a0152483281d703ed9b7c55fa9c1c22f845a1bedf7784774"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8538,
+    "path": "/directives/revised-operational-system-for-dedicated-lines-directive-no-672-2013/",
+    "featured_media": 8621,
+    "modified": "2025-04-18T12:14:29"
+  },
+  "paths": {
+    "dir": "directives/2016/8538-revised-operational-system-for-dedicated-lines-directive-no",
+    "pdf": "directives/2016/8538-revised-operational-system-for-dedicated-lines-directive-no/source.pdf",
+    "metadata": "directives/2016/8538-revised-operational-system-for-dedicated-lines-directive-no/metadata.json",
+    "text": "directives/2016/8538-revised-operational-system-for-dedicated-lines-directive-no/text.txt",
+    "content": "directives/2016/8538-revised-operational-system-for-dedicated-lines-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:27.091Z",
+  "content": {
+    "file": "directives/2016/8538-revised-operational-system-for-dedicated-lines-directive-no/content.txt",
+    "chars": 650
+  }
+}

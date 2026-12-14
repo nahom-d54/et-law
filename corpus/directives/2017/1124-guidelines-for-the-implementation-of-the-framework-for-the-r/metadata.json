@@ -1,0 +1,66 @@
+{
+  "id": 1124,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Implementation of the Framework for the Rehabilitation of Farmers in Development (Directive No. 30/2013)",
+    "am": "የልማት ተነሺ አርሶ አደሮች መልሶ ማቋቋሚያ ድጋፍ ማዕቀፍ አፈጻጸም መመሪያ ቁጥር 30/2013"
+  },
+  "document_number": "30/2013",
+  "date": "2017-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-implementation-of-the-framework-for-the-rehabilitation-of-farmers-in-development-directive-no-30-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-implementation-of-the-framework-for-the-rehabilitation-of-farmers-in-development-directive-no-30-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/07/Guidelines-for-the-Implementation-of-the-Framework-for-the-Rehabilitation-of-Farmers-in-Development-Directive-No.-30-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Land Tenure & Ownership"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      4474,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/07/Guidelines-for-the-Implementation-of-the-Framework-for-the-Rehabilitation-of-Farmers-in-Development-Directive-No.-30-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1124-guidelines-for-the-implementation-of-the-framework-for-the-r/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 682495,
+    "sha256": "f713254b1219103919be77e1fe63616646088d02628b7c6ba9c8ab8f8afc3369"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1124,
+    "path": "/directives/guidelines-for-the-implementation-of-the-framework-for-the-rehabilitation-of-farmers-in-development-directive-no-30-2013/",
+    "featured_media": 32887,
+    "modified": "2025-05-06T21:46:41"
+  },
+  "paths": {
+    "dir": "directives/2017/1124-guidelines-for-the-implementation-of-the-framework-for-the-r",
+    "pdf": "directives/2017/1124-guidelines-for-the-implementation-of-the-framework-for-the-r/source.pdf",
+    "metadata": "directives/2017/1124-guidelines-for-the-implementation-of-the-framework-for-the-r/metadata.json",
+    "text": "directives/2017/1124-guidelines-for-the-implementation-of-the-framework-for-the-r/text.txt",
+    "content": "directives/2017/1124-guidelines-for-the-implementation-of-the-framework-for-the-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:53.384Z",
+  "content": {
+    "file": "directives/2017/1124-guidelines-for-the-implementation-of-the-framework-for-the-r/content.txt",
+    "chars": 1076
+  }
+}

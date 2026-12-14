@@ -1,0 +1,68 @@
+{
+  "id": 6076,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Providing Recruitment Support for Foreign Professionals Working in the Tourism Sector (Directive No. 475/2013)",
+    "am": "በቱሪዝም ዘርፍ ለሚሰማሩ የውጭ ሀገር ባለሙያዎች ቅጥር ድጋፍ አሠጣጥ መመሪያ ቁጥር 475/2013"
+  },
+  "document_number": "475/2013",
+  "date": "2016-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-providing-recruitment-support-for-foreign-professionals-working-in-the-tourism-sector-directive-no-475-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-providing-recruitment-support-for-foreign-professionals-working-in-the-tourism-sector-directive-no-475-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/08/Guidelines-for-Providing-Recruitment-Support-for-Foreign-Professionals-Working-in-the-Tourism-Sector-Directive-No.-475-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Labor & Employment",
+      "Tourism and Hospitality"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4768,
+      4455,
+      4554,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/08/Guidelines-for-Providing-Recruitment-Support-for-Foreign-Professionals-Working-in-the-Tourism-Sector-Directive-No.-475-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/6076-guidelines-for-providing-recruitment-support-for-foreign-pro/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 346341,
+    "sha256": "3c224ade741299588921d40ef1d496e5f3b00322c2d106705149cbc0abfd44a1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6076,
+    "path": "/directives/guidelines-for-providing-recruitment-support-for-foreign-professionals-working-in-the-tourism-sector-directive-no-475-2013/",
+    "featured_media": 13751,
+    "modified": "2025-04-03T17:53:29"
+  },
+  "paths": {
+    "dir": "directives/2016/6076-guidelines-for-providing-recruitment-support-for-foreign-pro",
+    "pdf": "directives/2016/6076-guidelines-for-providing-recruitment-support-for-foreign-pro/source.pdf",
+    "metadata": "directives/2016/6076-guidelines-for-providing-recruitment-support-for-foreign-pro/metadata.json",
+    "text": "directives/2016/6076-guidelines-for-providing-recruitment-support-for-foreign-pro/text.txt",
+    "content": "directives/2016/6076-guidelines-for-providing-recruitment-support-for-foreign-pro/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:36.990Z",
+  "content": {
+    "file": "directives/2016/6076-guidelines-for-providing-recruitment-support-for-foreign-pro/content.txt",
+    "chars": 658
+  }
+}

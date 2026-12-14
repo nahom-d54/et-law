@@ -1,0 +1,60 @@
+{
+  "id": 5342,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "National Science and Technology Innovators and Institutions, Indigenous Innovators, and Owners of Special Talents Award Directive No. 567/2013",
+    "am": "ሀገራዊ የሳይንስና ቴክኖሎጂ የፈጠራ ሰዎችና ተቋማት፣ ሀገር-በቀል የፈጠራ ሰዎች እና የልዩ ተሰጥኦ ባለቤቶች የሽልማት መመሪያ ቁጥር 567/2013"
+  },
+  "document_number": "567/2013",
+  "date": "2016-04-09",
+  "date_ethiopian": "ሚያዚያ 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/national-science-and-technology-innovators-and-institutions-indigenous-innovators-and-owners-of-special-talents-award-directive-no-567-2013/",
+    "canonical": "https://justice.gov.et/am/directives/national-science-and-technology-innovators-and-institutions-indigenous-innovators-and-owners-of-special-talents-award-directive-no-567-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/04/National-Science-and-Technology-Innovators-and-Institutions-Indigenous-Innovators-and-Owners-of-Special-Talents-Award-Directive-No.-567-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/04/National-Science-and-Technology-Innovators-and-Institutions-Indigenous-Innovators-and-Owners-of-Special-Talents-Award-Directive-No.-567-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2016/5342-national-science-and-technology-innovators-and-institutions/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2411004,
+    "sha256": "c8ed2ff7339cbded1d745b14e6c83786c142f167585aecfcbd398f32f7748da2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5342,
+    "path": "/directives/national-science-and-technology-innovators-and-institutions-indigenous-innovators-and-owners-of-special-talents-award-directive-no-567-2013/",
+    "featured_media": 33797,
+    "modified": "2025-05-10T20:50:32"
+  },
+  "paths": {
+    "dir": "directives/2016/5342-national-science-and-technology-innovators-and-institutions",
+    "pdf": "directives/2016/5342-national-science-and-technology-innovators-and-institutions/source.pdf",
+    "metadata": "directives/2016/5342-national-science-and-technology-innovators-and-institutions/metadata.json",
+    "text": "directives/2016/5342-national-science-and-technology-innovators-and-institutions/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:24:25.473Z"
+}

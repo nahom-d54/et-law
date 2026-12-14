@@ -1,0 +1,60 @@
+{
+  "id": 5339,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Award Guidelines for University Students Who Have Achieved Outstanding Creative Results in Science and Technology (Directive No. 566/2013)",
+    "am": "በሳይንስና ቴክኖሎጂ የላቀ የፈጠራ ውጤት ያስመዘገቡ የዩኒቨርስቲ ተማሪዎች የሽልማት መመሪያ ቁጥር 566/2013"
+  },
+  "document_number": "566/2013",
+  "date": "2016-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/award-guidelines-for-university-students-who-have-achieved-outstanding-creative-results-in-science-and-technology-directive-no-566-2013/",
+    "canonical": "https://justice.gov.et/am/directives/award-guidelines-for-university-students-who-have-achieved-outstanding-creative-results-in-science-and-technology-directive-no-566-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/03/Award-Guidelines-for-University-Students-Who-Have-Achieved-Outstanding-Creative-Results-in-Science-and-Technology-Directive-No.-566-2013-1-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/03/Award-Guidelines-for-University-Students-Who-Have-Achieved-Outstanding-Creative-Results-in-Science-and-Technology-Directive-No.-566-2013-1-1.pdf",
+    "source": "catalog",
+    "file": "directives/2016/5339-award-guidelines-for-university-students-who-have-achieved-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 660999,
+    "sha256": "531269e249230f56353758fcf8f316b9f9871c70f0b48e718e75db34d396e1e7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5339,
+    "path": "/directives/award-guidelines-for-university-students-who-have-achieved-outstanding-creative-results-in-science-and-technology-directive-no-566-2013/",
+    "featured_media": 33796,
+    "modified": "2025-05-10T20:48:15"
+  },
+  "paths": {
+    "dir": "directives/2016/5339-award-guidelines-for-university-students-who-have-achieved-o",
+    "pdf": "directives/2016/5339-award-guidelines-for-university-students-who-have-achieved-o/source.pdf",
+    "metadata": "directives/2016/5339-award-guidelines-for-university-students-who-have-achieved-o/metadata.json",
+    "text": "directives/2016/5339-award-guidelines-for-university-students-who-have-achieved-o/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:24:23.207Z"
+}

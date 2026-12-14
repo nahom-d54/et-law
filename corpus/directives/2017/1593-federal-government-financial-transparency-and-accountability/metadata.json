@@ -1,0 +1,64 @@
+{
+  "id": 1593,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Government Financial Transparency and Accountability Directive No. 240/2013",
+    "am": "የፌዴራል መንግሥት የፋይናንስ ግልጽነትና ተጠያቂነት መመሪያ ቁጥር 240/2013"
+  },
+  "document_number": "240/2013",
+  "date": "2017-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-government-financial-transparency-and-accountability-directive-no-240-2013/",
+    "canonical": "https://justice.gov.et/am/directives/federal-government-financial-transparency-and-accountability-directive-no-240-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/08/Federal-Government-Financial-Transparency-and-Accountability-Directive-No.-240-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transparency & Accountability"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5479,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/08/Federal-Government-Financial-Transparency-and-Accountability-Directive-No.-240-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1593-federal-government-financial-transparency-and-accountability/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 612357,
+    "sha256": "7b990b8b3af2fa555062013ee9c66f55b02f8d870bade372bbd017d4f73c6327"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1593,
+    "path": "/directives/federal-government-financial-transparency-and-accountability-directive-no-240-2013/",
+    "featured_media": 34513,
+    "modified": "2025-05-13T09:20:18"
+  },
+  "paths": {
+    "dir": "directives/2017/1593-federal-government-financial-transparency-and-accountability",
+    "pdf": "directives/2017/1593-federal-government-financial-transparency-and-accountability/source.pdf",
+    "metadata": "directives/2017/1593-federal-government-financial-transparency-and-accountability/metadata.json",
+    "text": "directives/2017/1593-federal-government-financial-transparency-and-accountability/text.txt",
+    "content": "directives/2017/1593-federal-government-financial-transparency-and-accountability/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:57.336Z",
+  "content": {
+    "file": "directives/2017/1593-federal-government-financial-transparency-and-accountability/content.txt",
+    "chars": 107
+  }
+}

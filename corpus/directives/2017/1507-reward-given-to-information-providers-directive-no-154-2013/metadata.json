@@ -1,0 +1,66 @@
+{
+  "id": 1507,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines on Rewards for Providing Factual Information (Directive No. 154/2013)",
+    "am": "ለተጨባጭ መረጃ አቅራቢ ስለሚሰጥ ሽልማት የወጣ መመሪያ ቁጥር 154/2013"
+  },
+  "document_number": "154/2013",
+  "date": "2017-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/reward-given-to-information-providers-directive-no-154-2013/",
+    "canonical": "https://justice.gov.et/am/directives/reward-given-to-information-providers-directive-no-154-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/07/Guidelines-on-Rewards-for-Providing-Factual-Information-Directive-No.-154-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/07/Guidelines-on-Rewards-for-Providing-Factual-Information-Directive-No.-154-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1507-reward-given-to-information-providers-directive-no-154-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 40533041,
+    "sha256": "151e62a64fe29dffeea7b381ac7ecc28a0d9aeec5d3e5697cfd7b64c5a8bd9ac"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1507,
+    "path": "/directives/reward-given-to-information-providers-directive-no-154-2013/",
+    "featured_media": 23420,
+    "modified": "2025-04-10T00:21:27"
+  },
+  "paths": {
+    "dir": "directives/2017/1507-reward-given-to-information-providers-directive-no-154-2013",
+    "pdf": "directives/2017/1507-reward-given-to-information-providers-directive-no-154-2013/source.pdf",
+    "metadata": "directives/2017/1507-reward-given-to-information-providers-directive-no-154-2013/metadata.json",
+    "text": "directives/2017/1507-reward-given-to-information-providers-directive-no-154-2013/text.txt",
+    "content": "directives/2017/1507-reward-given-to-information-providers-directive-no-154-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:53.535Z",
+  "content": {
+    "file": "directives/2017/1507-reward-given-to-information-providers-directive-no-154-2013/content.txt",
+    "chars": 947
+  }
+}

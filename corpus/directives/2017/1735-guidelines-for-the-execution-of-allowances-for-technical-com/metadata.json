@@ -1,0 +1,64 @@
+{
+  "id": 1735,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Execution of Allowances for Technical Committees Under the Ethiopian Food, Drug, and Healthcare Administration and Control Authority (Directive No. 377/2013)",
+    "am": "የኢትዮጵያ የምግብ፣ የመድኃኒትና የጤና እንክብካቤ አስተዳደርና ቁጥጥር ባለስልጣን ስር ለሚገኙ የቴክኒክ ኮሚቴዎች የአበል ክፍያ አፈጻጸም መመሪያ ቁጥር 377/2013"
+  },
+  "document_number": "377/2013",
+  "date": "2017-11-11",
+  "date_ethiopian": "ኅዳር 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-execution-of-allowances-for-technical-committees-under-the-ethiopian-food-drug-and-healthcare-administration-and-control-authority-directive-no-377-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-execution-of-allowances-for-technical-committees-under-the-ethiopian-food-drug-and-healthcare-administration-and-control-authority-directive-no-377-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/11/Guidelines-for-the-Execution-of-Allowances-for-Technical-Committees-Under-the-Ethiopian-Food-Drug-and-Healthcare-Administration-and-Control-Authority-Directive-No.-377-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/11/Guidelines-for-the-Execution-of-Allowances-for-Technical-Committees-Under-the-Ethiopian-Food-Drug-and-Healthcare-Administration-and-Control-Authority-Directive-No.-377-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1735-guidelines-for-the-execution-of-allowances-for-technical-com/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 235670,
+    "sha256": "b27c8a04a0d4d3a67013de07d1cd6cb1441f33ea448568f1762320fa58dfdfba"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1735,
+    "path": "/directives/guidelines-for-the-execution-of-allowances-for-technical-committees-under-the-ethiopian-food-drug-and-healthcare-administration-and-control-authority-directive-no-377-2013/",
+    "featured_media": 25316,
+    "modified": "2025-04-13T00:09:36"
+  },
+  "paths": {
+    "dir": "directives/2017/1735-guidelines-for-the-execution-of-allowances-for-technical-com",
+    "pdf": "directives/2017/1735-guidelines-for-the-execution-of-allowances-for-technical-com/source.pdf",
+    "metadata": "directives/2017/1735-guidelines-for-the-execution-of-allowances-for-technical-com/metadata.json",
+    "text": "directives/2017/1735-guidelines-for-the-execution-of-allowances-for-technical-com/text.txt",
+    "content": "directives/2017/1735-guidelines-for-the-execution-of-allowances-for-technical-com/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:34.070Z",
+  "content": {
+    "file": "directives/2017/1735-guidelines-for-the-execution-of-allowances-for-technical-com/content.txt",
+    "chars": 1248
+  }
+}

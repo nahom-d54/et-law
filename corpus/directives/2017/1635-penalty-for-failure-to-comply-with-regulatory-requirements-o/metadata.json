@@ -1,0 +1,64 @@
+{
+  "id": 1635,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Penalty for Failure to Comply with Regulatory Requirements of Capital Goods Finance Business (Directive No. 282/2020)",
+    "am": "የካፒታል እቃዎች ፋይናንስ ንግድ ህግ የመጣስ ቅጣት (መመሪያ ቁጥር 282/2020)"
+  },
+  "document_number": "282/2020",
+  "date": "2017-06-05",
+  "date_ethiopian": "ሰኔ 5፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/penalty-for-failure-to-comply-with-regulatory-requirements-of-capital-goods-finance-business-directives-no-282-2020/",
+    "canonical": "https://justice.gov.et/am/directives/penalty-for-failure-to-comply-with-regulatory-requirements-of-capital-goods-finance-business-directives-no-282-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/06/Penalty-for-Failure-to-Comply-with-Regulatory-Requirements-of-Capital-Goods-Finance-Business-Directive-No.-282-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/06/Penalty-for-Failure-to-Comply-with-Regulatory-Requirements-of-Capital-Goods-Finance-Business-Directive-No.-282-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1635-penalty-for-failure-to-comply-with-regulatory-requirements-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 982111,
+    "sha256": "ce3c60f3ee61ec9041e8d102d88fd3582b0039e4d825b4a80fc6547242d2e7d1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1635,
+    "path": "/directives/penalty-for-failure-to-comply-with-regulatory-requirements-of-capital-goods-finance-business-directives-no-282-2020/",
+    "featured_media": 25015,
+    "modified": "2025-04-12T00:57:20"
+  },
+  "paths": {
+    "dir": "directives/2017/1635-penalty-for-failure-to-comply-with-regulatory-requirements-o",
+    "pdf": "directives/2017/1635-penalty-for-failure-to-comply-with-regulatory-requirements-o/source.pdf",
+    "metadata": "directives/2017/1635-penalty-for-failure-to-comply-with-regulatory-requirements-o/metadata.json",
+    "text": "directives/2017/1635-penalty-for-failure-to-comply-with-regulatory-requirements-o/text.txt",
+    "content": "directives/2017/1635-penalty-for-failure-to-comply-with-regulatory-requirements-o/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:51.209Z",
+  "content": {
+    "file": "directives/2017/1635-penalty-for-failure-to-comply-with-regulatory-requirements-o/content.txt",
+    "chars": 1016
+  }
+}

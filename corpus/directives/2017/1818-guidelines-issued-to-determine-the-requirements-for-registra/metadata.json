@@ -1,0 +1,66 @@
+{
+  "id": 1818,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Requirements for Registration and Work Permit Qualification for Animal Feed and Feed Raw Material Manufacturers, Importers, Wholesalers, Exporters and Retailers (Directive No. 460/2013)",
+    "am": "የእንስሳት መኖ እና የመኖ ጥሬ ዕቃዎች አምራች፣ አስመጪ፣ ጅምላ አከፋፋይ፣ ላኪ እና ችርቻሮ ንግድ ድርጅቶች የምዝገባና የሥራ ፈቃድ የብቃት ማረጋገጫ መስፈርቶችን ለመወሰን የወጣ መመሪያ ቁጥር 460/2013"
+  },
+  "document_number": "460/2013",
+  "date": "2017-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-requirements-for-registration-and-work-permit-qualification-for-animal-feed-and-feed-raw-material-manufacturers-importers-wholesalers-exporters-and-retailers-directi/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-requirements-for-registration-and-work-permit-qualification-for-animal-feed-and-feed-raw-material-manufacturers-importers-wholesalers-exporters-and-retailers-directi/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/08/Requirements-for-Registration-and-Work-Permit-Qualification-for-Animal-Feed-and-Feed-Raw-Material-Manufacturers-Importers-Wholesalers-Exporters-and-Retailers-Directive-No.-4602013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Health & Veterinary Services"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4885,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/08/Requirements-for-Registration-and-Work-Permit-Qualification-for-Animal-Feed-and-Feed-Raw-Material-Manufacturers-Importers-Wholesalers-Exporters-and-Retailers-Directive-No.-4602013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1818-guidelines-issued-to-determine-the-requirements-for-registra/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 920915,
+    "sha256": "fc13bc026143100a1b0232ac1a7ef792e2e837af994f675c05e9755792594fb0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1818,
+    "path": "/directives/guidelines-issued-to-determine-the-requirements-for-registration-and-work-permit-qualification-for-animal-feed-and-feed-raw-material-manufacturers-importers-wholesalers-exporters-and-retailers-directi/",
+    "featured_media": 34671,
+    "modified": "2025-05-14T11:47:05"
+  },
+  "paths": {
+    "dir": "directives/2017/1818-guidelines-issued-to-determine-the-requirements-for-registra",
+    "pdf": "directives/2017/1818-guidelines-issued-to-determine-the-requirements-for-registra/source.pdf",
+    "metadata": "directives/2017/1818-guidelines-issued-to-determine-the-requirements-for-registra/metadata.json",
+    "text": "directives/2017/1818-guidelines-issued-to-determine-the-requirements-for-registra/text.txt",
+    "content": "directives/2017/1818-guidelines-issued-to-determine-the-requirements-for-registra/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:59.728Z",
+  "content": {
+    "file": "directives/2017/1818-guidelines-issued-to-determine-the-requirements-for-registra/content.txt",
+    "chars": 1000
+  }
+}

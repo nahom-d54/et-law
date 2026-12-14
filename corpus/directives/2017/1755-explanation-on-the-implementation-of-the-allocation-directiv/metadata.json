@@ -1,0 +1,64 @@
+{
+  "id": 1755,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanation on the Implementation of the Allocation (Directive No. 397/2013)",
+    "am": "በድልድል አፈጻጸም ላይ የተዘጋጀ ማብራሪያ (መመሪያ ቁጥር 397/2013)"
+  },
+  "document_number": "397/2013",
+  "date": "2017-05-04",
+  "date_ethiopian": "ግንቦት 4፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/explanation-on-the-implementation-of-the-allocation-directive-no-397-2013/",
+    "canonical": "https://justice.gov.et/am/directives/explanation-on-the-implementation-of-the-allocation-directive-no-397-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/05/Explanation-on-the-Implementation-of-the-Allocation-Directive-No.-379-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4455,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/05/Explanation-on-the-Implementation-of-the-Allocation-Directive-No.-379-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1755-explanation-on-the-implementation-of-the-allocation-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 185427,
+    "sha256": "6bb85fd206a7280acb163fc80a48c2194ecd9b2bfb7a29ca3a733f0d6df1bc00"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1755,
+    "path": "/directives/explanation-on-the-implementation-of-the-allocation-directive-no-397-2013/",
+    "featured_media": 13740,
+    "modified": "2025-04-03T05:38:13"
+  },
+  "paths": {
+    "dir": "directives/2017/1755-explanation-on-the-implementation-of-the-allocation-directiv",
+    "pdf": "directives/2017/1755-explanation-on-the-implementation-of-the-allocation-directiv/source.pdf",
+    "metadata": "directives/2017/1755-explanation-on-the-implementation-of-the-allocation-directiv/metadata.json",
+    "text": "directives/2017/1755-explanation-on-the-implementation-of-the-allocation-directiv/text.txt",
+    "content": "directives/2017/1755-explanation-on-the-implementation-of-the-allocation-directiv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:49.452Z",
+  "content": {
+    "file": "directives/2017/1755-explanation-on-the-implementation-of-the-allocation-directiv/content.txt",
+    "chars": 380
+  }
+}

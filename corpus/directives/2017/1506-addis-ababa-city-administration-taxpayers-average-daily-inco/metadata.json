@@ -1,0 +1,64 @@
+{
+  "id": 1506,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Taxpayers Average Daily Income Estimate Data Collection Implementation Directive No. 153/2013",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር ግብር ከፋዮች አማካይ የቀን ገቢ ግምት መረጃ ማሰባሰቢያ ማስፈጸሚያ መመሪያ ቁጥር 153/2013"
+  },
+  "document_number": "153/2013",
+  "date": "2017-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-taxpayers-average-daily-income-estimate-data-collection-implementation-directive-no-153-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-taxpayers-average-daily-income-estimate-data-collection-implementation-directive-no-153-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/03/Addis-Ababa-City-Administration-Taxpayers-Average-Daily-Income-Estimate-Data-Collection-Implementation-Directive-No.-153-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/03/Addis-Ababa-City-Administration-Taxpayers-Average-Daily-Income-Estimate-Data-Collection-Implementation-Directive-No.-153-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1506-addis-ababa-city-administration-taxpayers-average-daily-inco/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 34304727,
+    "sha256": "729dfb35bf2083225bc3aa7149e505ce2fcf110b974a278ae938ef657e7765cf"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1506,
+    "path": "/directives/addis-ababa-city-administration-taxpayers-average-daily-income-estimate-data-collection-implementation-directive-no-153-2013/",
+    "featured_media": 23417,
+    "modified": "2025-04-09T23:56:04"
+  },
+  "paths": {
+    "dir": "directives/2017/1506-addis-ababa-city-administration-taxpayers-average-daily-inco",
+    "pdf": "directives/2017/1506-addis-ababa-city-administration-taxpayers-average-daily-inco/source.pdf",
+    "metadata": "directives/2017/1506-addis-ababa-city-administration-taxpayers-average-daily-inco/metadata.json",
+    "text": "directives/2017/1506-addis-ababa-city-administration-taxpayers-average-daily-inco/text.txt",
+    "content": "directives/2017/1506-addis-ababa-city-administration-taxpayers-average-daily-inco/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:46.066Z",
+  "content": {
+    "file": "directives/2017/1506-addis-ababa-city-administration-taxpayers-average-daily-inco/content.txt",
+    "chars": 294
+  }
+}

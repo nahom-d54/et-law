@@ -1,0 +1,64 @@
+{
+  "id": 1191,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Vehicle Parking Base Development Management Directive No. 45/2013",
+    "am": "በአዲስ አበባ ከተማ አስተዳደር የተሸከርካሪ ማቆሚያ መሰረት ልማት አስተዳደር መመሪያ ቁጥር 45/2013"
+  },
+  "document_number": "45/2013",
+  "date": "2017-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-vehicle-parking-base-development-management-directive-no-45-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-vehicle-parking-base-development-management-directive-no-45-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/02/Addis-Ababa-City-Administration-Vehicle-Parking-Base-Development-Management-Directive-No.-45-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4553,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/02/Addis-Ababa-City-Administration-Vehicle-Parking-Base-Development-Management-Directive-No.-45-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2017/1191-addis-ababa-city-administration-vehicle-parking-base-develop/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4319714,
+    "sha256": "ddade4a954934a25ec0b91820844a28fbee1a931567d6865142344aa90dde73d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1191,
+    "path": "/directives/addis-ababa-city-administration-vehicle-parking-base-development-management-directive-no-45-2013/",
+    "featured_media": 32937,
+    "modified": "2025-05-06T22:58:12"
+  },
+  "paths": {
+    "dir": "directives/2017/1191-addis-ababa-city-administration-vehicle-parking-base-develop",
+    "pdf": "directives/2017/1191-addis-ababa-city-administration-vehicle-parking-base-develop/source.pdf",
+    "metadata": "directives/2017/1191-addis-ababa-city-administration-vehicle-parking-base-develop/metadata.json",
+    "text": "directives/2017/1191-addis-ababa-city-administration-vehicle-parking-base-develop/text.txt",
+    "content": "directives/2017/1191-addis-ababa-city-administration-vehicle-parking-base-develop/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:45.077Z",
+  "content": {
+    "file": "directives/2017/1191-addis-ababa-city-administration-vehicle-parking-base-develop/content.txt",
+    "chars": 1005
+  }
+}

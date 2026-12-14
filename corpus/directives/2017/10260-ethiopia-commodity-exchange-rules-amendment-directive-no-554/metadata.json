@@ -1,0 +1,64 @@
+{
+  "id": 10260,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopia Commodity Exchange Rules Amendment (Directive No. 554/2013)",
+    "am": "የኢትዮጵያ ምርት ገበያ ደንብ ማሻሻያ (መመሪያ ቁጥር 554/2013)"
+  },
+  "document_number": "554/2013",
+  "date": "2017-06-22",
+  "date_ethiopian": "ሰኔ 15፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopia-commodity-exchange-rules-amendment-directive-no-554-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopia-commodity-exchange-rules-amendment-directive-no-554-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Ethiopia-Commodity-Exchange-Rules-Amendment-Directive-No.-554-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Ethiopia-Commodity-Exchange-Rules-Amendment-Directive-No.-554-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/10260-ethiopia-commodity-exchange-rules-amendment-directive-no-554/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 793445,
+    "sha256": "35de2c635f295e5dc59e8d2440065c9b5f90c46cf61fdefa22a8af2351b5e344"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10260,
+    "path": "/directives/ethiopia-commodity-exchange-rules-amendment-directive-no-554-2013/",
+    "featured_media": 10266,
+    "modified": "2025-02-18T19:22:42"
+  },
+  "paths": {
+    "dir": "directives/2017/10260-ethiopia-commodity-exchange-rules-amendment-directive-no-554",
+    "pdf": "directives/2017/10260-ethiopia-commodity-exchange-rules-amendment-directive-no-554/source.pdf",
+    "metadata": "directives/2017/10260-ethiopia-commodity-exchange-rules-amendment-directive-no-554/metadata.json",
+    "text": "directives/2017/10260-ethiopia-commodity-exchange-rules-amendment-directive-no-554/text.txt",
+    "content": "directives/2017/10260-ethiopia-commodity-exchange-rules-amendment-directive-no-554/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:53.136Z",
+  "content": {
+    "file": "directives/2017/10260-ethiopia-commodity-exchange-rules-amendment-directive-no-554/content.txt",
+    "chars": 404
+  }
+}
