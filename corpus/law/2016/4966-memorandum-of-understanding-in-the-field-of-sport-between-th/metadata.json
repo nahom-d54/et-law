@@ -1,0 +1,63 @@
+{
+  "id": 4966,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Memorandum of Understanding in the Field of Sport between the Government of the Federal Democratic Republic of Ethiopia and the Government of the People’s Democratic Republic of Algeria Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በአልጄሪያ ሕዝባዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት መካከል በስፖርት ዘርፍ ለመተባበር የተደረገውን የመግባቢያ ሰነድ ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 963/2016 · አዋጅ ቁጥር 963/2016",
+  "date": "2016-07-29",
+  "date_ethiopian": "ሐምሌ 22፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/memorandum-of-understanding-in-the-field-of-sport-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-peoples-democratic-republic-of-algeria-ratification-pr/",
+    "canonical": "https://justice.gov.et/am/law/memorandum-of-understanding-in-the-field-of-sport-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-peoples-democratic-republic-of-algeria-ratification-pr/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-963-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Culture, Sports & Recreation",
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4574,
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-963-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/4966-memorandum-of-understanding-in-the-field-of-sport-between-th/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 360208,
+    "sha256": "f67d43f3848ca619d0b2846bf42f08504dd96647009ba5bb2b81d6e1b31affd7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4966,
+    "path": "/law/memorandum-of-understanding-in-the-field-of-sport-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-peoples-democratic-republic-of-algeria-ratification-pr/",
+    "featured_media": 4979,
+    "modified": "2025-04-29T11:57:31"
+  },
+  "paths": {
+    "dir": "law/2016/4966-memorandum-of-understanding-in-the-field-of-sport-between-th",
+    "pdf": "law/2016/4966-memorandum-of-understanding-in-the-field-of-sport-between-th/source.pdf",
+    "metadata": "law/2016/4966-memorandum-of-understanding-in-the-field-of-sport-between-th/metadata.json",
+    "text": "law/2016/4966-memorandum-of-understanding-in-the-field-of-sport-between-th/text.txt",
+    "content": "law/2016/4966-memorandum-of-understanding-in-the-field-of-sport-between-th/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:52.401Z",
+  "content": {
+    "file": "law/2016/4966-memorandum-of-understanding-in-the-field-of-sport-between-th/content.txt",
+    "chars": 603
+  }
+}

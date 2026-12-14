@@ -1,0 +1,61 @@
+{
+  "id": 5737,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Framework Agreement for Cooperation between the Government of the Federal Democratic Republic of Ethiopia and the Oriental Republic of Uruguay Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በኡራጋይ ኦሬንታል ሪፐብሊክ መካከል የተፈረመውን የትብብር ማዕቀፍ ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 931/2016 · አዋጅ ቁጥር 931/2008",
+  "date": "2016-02-10",
+  "date_ethiopian": "የካቲት 2፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/framework-agreement-for-cooperation-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-oriental-republic-of-uruguay-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/framework-agreement-for-cooperation-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-oriental-republic-of-uruguay-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-931-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-931-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/5737-framework-agreement-for-cooperation-between-the-government-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 365896,
+    "sha256": "605accc68e9b1307146b20a46cb28642c26d5f5fd528744fc3fa1f138d3e226a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5737,
+    "path": "/law/framework-agreement-for-cooperation-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-oriental-republic-of-uruguay-ratification-proclamation/",
+    "featured_media": 5741,
+    "modified": "2025-04-29T10:13:04"
+  },
+  "paths": {
+    "dir": "law/2016/5737-framework-agreement-for-cooperation-between-the-government-o",
+    "pdf": "law/2016/5737-framework-agreement-for-cooperation-between-the-government-o/source.pdf",
+    "metadata": "law/2016/5737-framework-agreement-for-cooperation-between-the-government-o/metadata.json",
+    "text": "law/2016/5737-framework-agreement-for-cooperation-between-the-government-o/text.txt",
+    "content": "law/2016/5737-framework-agreement-for-cooperation-between-the-government-o/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:10.605Z",
+  "content": {
+    "file": "law/2016/5737-framework-agreement-for-cooperation-between-the-government-o/content.txt",
+    "chars": 557
+  }
+}

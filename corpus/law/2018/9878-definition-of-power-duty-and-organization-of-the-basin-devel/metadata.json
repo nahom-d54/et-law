@@ -1,0 +1,67 @@
+{
+  "id": 9878,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Definition of Power, Duty and Organization of the  Basin Development Authority Regulation",
+    "am": "የተፋሰሶች ልማት ባለስልጣንን ሥልጣን፤ ተግባር እና አደረጃጀት  ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 441/2018 · ደንብ ቁጥር 441/2011",
+  "date": "2018-12-21",
+  "date_ethiopian": "ታህሳስ 12፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/definition-of-power-duty-and-organization-of-the-basin-development-authority-regulation-council-of-ministers-regulation-no-441-2018/",
+    "canonical": "https://justice.gov.et/am/law/definition-of-power-duty-and-organization-of-the-basin-development-authority-regulation-council-of-ministers-regulation-no-441-2018/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-441-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Agriculture",
+      "Agriculture & Rural Development",
+      "Land & Environment",
+      "Water & Natural Resources Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4217,
+      4508,
+      4456,
+      4478,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-441-2011.pdf",
+    "source": "catalog",
+    "file": "law/2018/9878-definition-of-power-duty-and-organization-of-the-basin-devel/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 541296,
+    "sha256": "a48e221ea28447162e52d3a43733e2385e19de440256eb5d7af848edca7c586a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9878,
+    "path": "/law/definition-of-power-duty-and-organization-of-the-basin-development-authority-regulation-council-of-ministers-regulation-no-441-2018/",
+    "featured_media": 9879,
+    "modified": "2025-04-16T15:03:24"
+  },
+  "paths": {
+    "dir": "law/2018/9878-definition-of-power-duty-and-organization-of-the-basin-devel",
+    "pdf": "law/2018/9878-definition-of-power-duty-and-organization-of-the-basin-devel/source.pdf",
+    "metadata": "law/2018/9878-definition-of-power-duty-and-organization-of-the-basin-devel/metadata.json",
+    "text": "law/2018/9878-definition-of-power-duty-and-organization-of-the-basin-devel/text.txt",
+    "content": "law/2018/9878-definition-of-power-duty-and-organization-of-the-basin-devel/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:28.628Z",
+  "content": {
+    "file": "law/2018/9878-definition-of-power-duty-and-organization-of-the-basin-devel/content.txt",
+    "chars": 224
+  }
+}

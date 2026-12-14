@@ -1,0 +1,63 @@
+{
+  "id": 3111,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Excise Tax (Amendment) Proclamation",
+    "am": "የኤክሳይዝ ታክስ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 1229/2020 · አዋጅ ቁጥር  1229/2013",
+  "date": "2020-12-02",
+  "date_ethiopian": "ህዳር 23፥ 2013",
+  "ethiopian_year": 2013,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/excise-tax-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/excise-tax-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1229-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4490,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1229-2013-1.pdf",
+    "source": "catalog",
+    "file": "law/2020/3111-excise-tax-amendment-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1086799,
+    "sha256": "ff73e38aef33978023b11233536d25bda91d679ce6c7f51d87d640fbe333de87"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 3111,
+    "path": "/law/excise-tax-amendment-proclamation/",
+    "featured_media": 3117,
+    "modified": "2025-05-06T22:59:36"
+  },
+  "paths": {
+    "dir": "law/2020/3111-excise-tax-amendment-proclamation",
+    "pdf": "law/2020/3111-excise-tax-amendment-proclamation/source.pdf",
+    "metadata": "law/2020/3111-excise-tax-amendment-proclamation/metadata.json",
+    "text": "law/2020/3111-excise-tax-amendment-proclamation/text.txt",
+    "content": "law/2020/3111-excise-tax-amendment-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:16:36.851Z",
+  "content": {
+    "file": "law/2020/3111-excise-tax-amendment-proclamation/content.txt",
+    "chars": 393
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 4548,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Agreement Establishing the African Continental Free Trade Area, Ratification Proclamation",
+    "am": "የአፍሪካ አህጉራዊ ነፃ የንግድ ቀጣና ስምምነት ለማፅደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1124/2019 · አዋጅ ቁጥር 1124/2011",
+  "date": "2019-04-05",
+  "date_ethiopian": "መጋቢት 27፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agreement-establishing-the-african-continental-free-trade-area-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/agreement-establishing-the-african-continental-free-trade-area-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1124-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "International Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4461,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1124-2011.pdf",
+    "source": "catalog",
+    "file": "law/2019/4548-agreement-establishing-the-african-continental-free-trade-ar/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 140403,
+    "sha256": "12a1c6d0bbc1ea01c24eaacf468ff6634fb4e731850adac44e18a524ce769e04"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4548,
+    "path": "/law/agreement-establishing-the-african-continental-free-trade-area-ratification-proclamation/",
+    "featured_media": 4549,
+    "modified": "2025-05-03T22:27:45"
+  },
+  "paths": {
+    "dir": "law/2019/4548-agreement-establishing-the-african-continental-free-trade-ar",
+    "pdf": "law/2019/4548-agreement-establishing-the-african-continental-free-trade-ar/source.pdf",
+    "metadata": "law/2019/4548-agreement-establishing-the-african-continental-free-trade-ar/metadata.json",
+    "text": "law/2019/4548-agreement-establishing-the-african-continental-free-trade-ar/text.txt",
+    "content": "law/2019/4548-agreement-establishing-the-african-continental-free-trade-ar/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:43.203Z",
+  "content": {
+    "file": "law/2019/4548-agreement-establishing-the-african-continental-free-trade-ar/content.txt",
+    "chars": 541
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 4588,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Cooperation Agreement between the Government of the Federal Democratic Republic of Ethiopia and the Government of the Republic of Ghana in the Field of Communication, Information, and Media Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በጋና ሪፐብሊክ መንግስት መካከል በኮሙኒኬሽን፣ ኢንፎርሜሽን እና ሚዲያ ዘርፍ የተፈረመው የትብብር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1128/2019 · አዋጅ ቁጥር 1128/2011",
+  "date": "2019-04-17",
+  "date_ethiopian": "ሚያዚያ 9፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/cooperation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-thegovernment-of-the-republic-of-ghana-in-the-field-of-communication-information-and-media-ratification/",
+    "canonical": "https://justice.gov.et/am/law/cooperation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-thegovernment-of-the-republic-of-ghana-in-the-field-of-communication-information-and-media-ratification/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1128-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Information and Communication Technology (ICT)",
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4762,
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1128-2011.pdf",
+    "source": "catalog",
+    "file": "law/2019/4588-cooperation-agreement-between-the-government-of-the-federal/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 288905,
+    "sha256": "b04666f9d223675b9b958dcf6c5d6aa841e2a0c64ceccf426ee3d226bdc721e3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4588,
+    "path": "/law/cooperation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-thegovernment-of-the-republic-of-ghana-in-the-field-of-communication-information-and-media-ratification/",
+    "featured_media": 4607,
+    "modified": "2025-05-03T22:32:18"
+  },
+  "paths": {
+    "dir": "law/2019/4588-cooperation-agreement-between-the-government-of-the-federal",
+    "pdf": "law/2019/4588-cooperation-agreement-between-the-government-of-the-federal/source.pdf",
+    "metadata": "law/2019/4588-cooperation-agreement-between-the-government-of-the-federal/metadata.json",
+    "text": "law/2019/4588-cooperation-agreement-between-the-government-of-the-federal/text.txt",
+    "content": "law/2019/4588-cooperation-agreement-between-the-government-of-the-federal/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:45.906Z",
+  "content": {
+    "file": "law/2019/4588-cooperation-agreement-between-the-government-of-the-federal/content.txt",
+    "chars": 598
+  }
+}

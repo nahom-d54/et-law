@@ -1,0 +1,63 @@
+{
+  "id": 12693,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Proclamation for the Establishment of the Office of Federal Auditor General Proclamation (Amendment)",
+    "am": "የፌዴራል ዋና ኦዲተር መስሪያ ቤት ማቋቋሚያ አዋጅ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 1146/2019 · አዋጅ ቁጥር 1146/2011",
+  "date": "2019-08-15",
+  "date_ethiopian": "ነሐሴ 9፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/proclamation-for-the-establishment-of-the-office-of-federal-auditor-general-proclamation-amendment/",
+    "canonical": "https://justice.gov.et/am/law/proclamation-for-the-establishment-of-the-office-of-federal-auditor-general-proclamation-amendment/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1146-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Financial Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4883,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1146-2011.pdf",
+    "source": "catalog",
+    "file": "law/2019/12693-proclamation-for-the-establishment-of-the-office-of-federal/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 293303,
+    "sha256": "57b797af23e4a40aa5582966709159aaa8696ebcdef9f415b38ac3a574e91b9d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 12693,
+    "path": "/law/proclamation-for-the-establishment-of-the-office-of-federal-auditor-general-proclamation-amendment/",
+    "featured_media": 12694,
+    "modified": "2025-05-04T21:35:00"
+  },
+  "paths": {
+    "dir": "law/2019/12693-proclamation-for-the-establishment-of-the-office-of-federal",
+    "pdf": "law/2019/12693-proclamation-for-the-establishment-of-the-office-of-federal/source.pdf",
+    "metadata": "law/2019/12693-proclamation-for-the-establishment-of-the-office-of-federal/metadata.json",
+    "text": "law/2019/12693-proclamation-for-the-establishment-of-the-office-of-federal/text.txt",
+    "content": "law/2019/12693-proclamation-for-the-establishment-of-the-office-of-federal/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:15:39.326Z",
+  "content": {
+    "file": "law/2019/12693-proclamation-for-the-establishment-of-the-office-of-federal/content.txt",
+    "chars": 317
+  }
+}

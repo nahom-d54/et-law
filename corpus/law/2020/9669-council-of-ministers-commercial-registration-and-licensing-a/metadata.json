@@ -1,0 +1,63 @@
+{
+  "id": 9669,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Council of Ministers Commercial Registration and  Licensing (Amendment) Regulation",
+    "am": "የንግድ ምዝገባና ፈቃድ የሚኒስትሮች ምክር ቤት  (ማሻሻያ) ደንብ"
+  },
+  "document_number": "Regulation No. 461/2019 · ደንብ ቁጥር 461/2012",
+  "date": "2020-01-21",
+  "date_ethiopian": "ጥር 12፥ 2012",
+  "ethiopian_year": 2012,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/council-of-ministers-commercial-registration-and-licensing-amendment-regulation-council-of-ministers-regulation-no-461-2019/",
+    "canonical": "https://justice.gov.et/am/law/council-of-ministers-commercial-registration-and-licensing-amendment-regulation-council-of-ministers-regulation-no-461-2019/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-461-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Corporate & Business Registration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4493,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-461-2012.pdf",
+    "source": "catalog",
+    "file": "law/2020/9669-council-of-ministers-commercial-registration-and-licensing-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 649322,
+    "sha256": "948ade597513ff554134dc48e02d495c33ddeb709ea5cf42e0ad2a3b8d2146b9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9669,
+    "path": "/law/council-of-ministers-commercial-registration-and-licensing-amendment-regulation-council-of-ministers-regulation-no-461-2019/",
+    "featured_media": 9670,
+    "modified": "2025-04-16T05:39:22"
+  },
+  "paths": {
+    "dir": "law/2020/9669-council-of-ministers-commercial-registration-and-licensing-a",
+    "pdf": "law/2020/9669-council-of-ministers-commercial-registration-and-licensing-a/source.pdf",
+    "metadata": "law/2020/9669-council-of-ministers-commercial-registration-and-licensing-a/metadata.json",
+    "text": "law/2020/9669-council-of-ministers-commercial-registration-and-licensing-a/text.txt",
+    "content": "law/2020/9669-council-of-ministers-commercial-registration-and-licensing-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:15:51.613Z",
+  "content": {
+    "file": "law/2020/9669-council-of-ministers-commercial-registration-and-licensing-a/content.txt",
+    "chars": 292
+  }
+}

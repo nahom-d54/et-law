@@ -1,0 +1,59 @@
+{
+  "id": 4240,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "State of Emergency Proclamation for the Maintenance of Public Peace and Security Renewal Proclamation",
+    "am": "የአስቸኳይ ጊዜ አዋጅን ለማደስ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1004/2017 · አዋጅ ቁጥር 1004/2009",
+  "date": "2017-04-19",
+  "date_ethiopian": "ሚያዚያ 11፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/state-of-emergency-proclamation-for-the-maintenance-of-public-peace-and-security-renewal-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/state-of-emergency-proclamation-for-the-maintenance-of-public-peace-and-security-renewal-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "National Security",
+      "Public Safety & Security"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4569,
+      4556,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4240,
+    "path": "/law/state-of-emergency-proclamation-for-the-maintenance-of-public-peace-and-security-renewal-proclamation/",
+    "featured_media": 4247,
+    "modified": "2025-04-29T16:24:10"
+  },
+  "paths": {
+    "dir": "law/2017/4240-state-of-emergency-proclamation-for-the-maintenance-of-publi",
+    "pdf": "law/2017/4240-state-of-emergency-proclamation-for-the-maintenance-of-publi/source.pdf",
+    "metadata": "law/2017/4240-state-of-emergency-proclamation-for-the-maintenance-of-publi/metadata.json",
+    "text": "law/2017/4240-state-of-emergency-proclamation-for-the-maintenance-of-publi/text.txt",
+    "content": "law/2017/4240-state-of-emergency-proclamation-for-the-maintenance-of-publi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:22.675Z",
+  "content": {
+    "file": "law/2017/4240-state-of-emergency-proclamation-for-the-maintenance-of-publi/content.txt",
+    "chars": 986
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

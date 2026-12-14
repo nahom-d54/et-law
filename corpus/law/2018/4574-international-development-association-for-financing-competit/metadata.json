@@ -1,0 +1,63 @@
+{
+  "id": 4574,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association for Financing Competitiveness and Job Creation Project Ratification Proclamation",
+    "am": "ለተወዳዳሪነት እና ስራ ፈጠራ ፕሮጀክት ማስፈጸሚያ የሚውል የተጨማሪ ብድር ከዓለም አቀፍ የልማት ማህበር ለማግኘት የተፈረመው የብድር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No.1098/2018 · አዋጅ ቁጥር 1098/2011",
+  "date": "2018-11-29",
+  "date_ethiopian": "ህዳር 20፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-for-financing-competitiveness-and-job-creation-project-ratification-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-for-financing-competitiveness-and-job-creation-project-ratification-proclamation-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1098-2011-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Entrepreneurship & Small Business Development",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4586,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1098-2011-1.pdf",
+    "source": "catalog",
+    "file": "law/2018/4574-international-development-association-for-financing-competit/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 275842,
+    "sha256": "5031d12b6dc59e14493b50df7bf2872dad701bbd16fa287f61d1243ed00c5e57"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4574,
+    "path": "/law/international-development-association-for-financing-competitiveness-and-job-creation-project-ratification-proclamation-2/",
+    "featured_media": 4575,
+    "modified": "2025-05-03T21:19:29"
+  },
+  "paths": {
+    "dir": "law/2018/4574-international-development-association-for-financing-competit",
+    "pdf": "law/2018/4574-international-development-association-for-financing-competit/source.pdf",
+    "metadata": "law/2018/4574-international-development-association-for-financing-competit/metadata.json",
+    "text": "law/2018/4574-international-development-association-for-financing-competit/text.txt",
+    "content": "law/2018/4574-international-development-association-for-financing-competit/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:27.048Z",
+  "content": {
+    "file": "law/2018/4574-international-development-association-for-financing-competit/content.txt",
+    "chars": 851
+  }
+}

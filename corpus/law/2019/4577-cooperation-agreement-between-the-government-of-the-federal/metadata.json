@@ -1,0 +1,63 @@
+{
+  "id": 4577,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Cooperation Agreement between the Government of the Federal Democratic Republic Rwanda in the Field of Communication, Information and Media Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በሩዋንዳ ሪፐብሊክ መንግስት መካከል በኮሙኒኬሽን፣ በኢንፎርሜሽን እና ሚዲያ ዘርፍ የተደረገ የትብብር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1108 /2019 · አዋጅ ቁጥር 1108/2011",
+  "date": "2019-02-01",
+  "date_ethiopian": "ጥር 23፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/cooperation-agreement-between-the-government-of-the-federal-democratic-republic-rwanda-in-the-field-of-communication-information-and-media-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/cooperation-agreement-between-the-government-of-the-federal-democratic-republic-rwanda-in-the-field-of-communication-information-and-media-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1108-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Information and Communication Technology (ICT)",
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4762,
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1108-2011.pdf",
+    "source": "catalog",
+    "file": "law/2019/4577-cooperation-agreement-between-the-government-of-the-federal/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 245123,
+    "sha256": "7468a8a17097adbcce9f53af886c6fbb66c2cada0ea624d3a0684b199690303d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4577,
+    "path": "/law/cooperation-agreement-between-the-government-of-the-federal-democratic-republic-rwanda-in-the-field-of-communication-information-and-media-ratification-proclamation/",
+    "featured_media": 4581,
+    "modified": "2025-05-03T21:50:13"
+  },
+  "paths": {
+    "dir": "law/2019/4577-cooperation-agreement-between-the-government-of-the-federal",
+    "pdf": "law/2019/4577-cooperation-agreement-between-the-government-of-the-federal/source.pdf",
+    "metadata": "law/2019/4577-cooperation-agreement-between-the-government-of-the-federal/metadata.json",
+    "text": "law/2019/4577-cooperation-agreement-between-the-government-of-the-federal/text.txt",
+    "content": "law/2019/4577-cooperation-agreement-between-the-government-of-the-federal/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:34.067Z",
+  "content": {
+    "file": "law/2019/4577-cooperation-agreement-between-the-government-of-the-federal/content.txt",
+    "chars": 614
+  }
+}

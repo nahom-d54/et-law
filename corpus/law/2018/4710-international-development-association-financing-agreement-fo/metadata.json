@@ -1,0 +1,63 @@
+{
+  "id": 4710,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Financing Agreement for Financing Urban Institutional and Infrastructure Development Program Ratification Proclamation",
+    "am": "ለከተሞች መሠረተ ልማት ማስፋፊያ ፕሮግራም ማስፈፀሚያ የሚውል ብድር ከዓለም አቀፍ የልማት ማህበር ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1087/2018 · አዋጅ ቁጥር 1087/2010",
+  "date": "2018-06-29",
+  "date_ethiopian": "ሰኔ 22፥ 2010",
+  "ethiopian_year": 2010,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-financing-agreement-for-financing-urban-institutional-and-infrastructure-development-program-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-financing-agreement-for-financing-urban-institutional-and-infrastructure-development-program-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1087-2010.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Construction & Urban Development",
+      "Infrastructure & Construction"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4560,
+      4771,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1087-2010.pdf",
+    "source": "catalog",
+    "file": "law/2018/4710-international-development-association-financing-agreement-fo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 290846,
+    "sha256": "78897592744a48fcd4d89c7f9750e321183e98bf3c51ea24be5abc54a1f1e89f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4710,
+    "path": "/law/international-development-association-financing-agreement-for-financing-urban-institutional-and-infrastructure-development-program-ratification-proclamation/",
+    "featured_media": 4718,
+    "modified": "2025-05-03T20:28:00"
+  },
+  "paths": {
+    "dir": "law/2018/4710-international-development-association-financing-agreement-fo",
+    "pdf": "law/2018/4710-international-development-association-financing-agreement-fo/source.pdf",
+    "metadata": "law/2018/4710-international-development-association-financing-agreement-fo/metadata.json",
+    "text": "law/2018/4710-international-development-association-financing-agreement-fo/text.txt",
+    "content": "law/2018/4710-international-development-association-financing-agreement-fo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:18.090Z",
+  "content": {
+    "file": "law/2018/4710-international-development-association-financing-agreement-fo/content.txt",
+    "chars": 956
+  }
+}

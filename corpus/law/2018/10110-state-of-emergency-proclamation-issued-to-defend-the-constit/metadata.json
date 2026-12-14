@@ -1,0 +1,61 @@
+{
+  "id": 10110,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "State of Emergency Proclamation Issued to Defend the Constitution and the Constitutional Order from Threat Proclamation Council of Ministers Regulation",
+    "am": "ሕገ-መንግሥቱንና ሕገ-መንግሥታዊ ሥርዓቱን ከአደጋ ለመከላከል የወጣ የአስቸኳይ ጊዜ አዋጅ ማስፈፀሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 424/2017 · ደንብ ቁጥር 424/2010",
+  "date": "2018-02-26",
+  "date_ethiopian": "የካቲት 19፥ 2010",
+  "ethiopian_year": 2010,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/state-of-emergency-proclamation-issued-to-defend-the-constitution-and-the-constitutional-order-from-threat-proclamation-council-of-ministers-regulation-council-of-ministers-regulation-no-424-2017/",
+    "canonical": "https://justice.gov.et/am/law/state-of-emergency-proclamation-issued-to-defend-the-constitution-and-the-constitutional-order-from-threat-proclamation-council-of-ministers-regulation-council-of-ministers-regulation-no-424-2017/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative",
+      "National Security",
+      "Public Safety & Security"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4439,
+      4569,
+      4556,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10110,
+    "path": "/law/state-of-emergency-proclamation-issued-to-defend-the-constitution-and-the-constitutional-order-from-threat-proclamation-council-of-ministers-regulation-council-of-ministers-regulation-no-424-2017/",
+    "featured_media": 10115,
+    "modified": "2025-08-22T12:52:46"
+  },
+  "paths": {
+    "dir": "law/2018/10110-state-of-emergency-proclamation-issued-to-defend-the-constit",
+    "pdf": "law/2018/10110-state-of-emergency-proclamation-issued-to-defend-the-constit/source.pdf",
+    "metadata": "law/2018/10110-state-of-emergency-proclamation-issued-to-defend-the-constit/metadata.json",
+    "text": "law/2018/10110-state-of-emergency-proclamation-issued-to-defend-the-constit/text.txt",
+    "content": "law/2018/10110-state-of-emergency-proclamation-issued-to-defend-the-constit/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:09.712Z",
+  "content": {
+    "file": "law/2018/10110-state-of-emergency-proclamation-issued-to-defend-the-constit/content.txt",
+    "chars": 535
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

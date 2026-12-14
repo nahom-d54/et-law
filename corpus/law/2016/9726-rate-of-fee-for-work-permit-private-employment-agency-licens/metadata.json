@@ -1,0 +1,59 @@
+{
+  "id": 9726,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Rate of Fee for Work Permit, Private Employment Agency License and Approval of Contract of Employment Council of Ministers Regulation.",
+    "am": "የሥራ ፈቃድ፣ የግል ሥራና ሠራተኛ አገናኝ ኤጀንሲ ፈቃድ እና የሥራ ውል ማፅደቂያ የአገልግሎት ዋጋ ክፍያዎች የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 394/2016 · ደንብ ቁጥር 394/2009",
+  "date": "2016-12-12",
+  "date_ethiopian": "ታህሳስ 3፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/rate-of-fee-for-work-permit-private-employment-agency-license-and-approval-of-contract-of-employment-council-of-ministers-regulation-council-of-ministers-regulation-no-394-2016/",
+    "canonical": "https://justice.gov.et/am/law/rate-of-fee-for-work-permit-private-employment-agency-license-and-approval-of-contract-of-employment-council-of-ministers-regulation-council-of-ministers-regulation-no-394-2016/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Employment Contracts & Rights",
+      "Labor & Employment",
+      "Labor Proclamation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4480,
+      4455,
+      4479,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9726,
+    "path": "/law/rate-of-fee-for-work-permit-private-employment-agency-license-and-approval-of-contract-of-employment-council-of-ministers-regulation-council-of-ministers-regulation-no-394-2016/",
+    "featured_media": 9730,
+    "modified": "2025-04-16T04:57:10"
+  },
+  "paths": {
+    "dir": "law/2016/9726-rate-of-fee-for-work-permit-private-employment-agency-licens",
+    "pdf": "law/2016/9726-rate-of-fee-for-work-permit-private-employment-agency-licens/source.pdf",
+    "metadata": "law/2016/9726-rate-of-fee-for-work-permit-private-employment-agency-licens/metadata.json",
+    "text": "law/2016/9726-rate-of-fee-for-work-permit-private-employment-agency-licens/text.txt",
+    "content": "law/2016/9726-rate-of-fee-for-work-permit-private-employment-agency-licens/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:10.795Z",
+  "content": {
+    "file": "law/2016/9726-rate-of-fee-for-work-permit-private-employment-agency-licens/content.txt",
+    "chars": 442
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

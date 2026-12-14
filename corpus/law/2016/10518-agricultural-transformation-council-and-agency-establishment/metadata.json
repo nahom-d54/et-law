@@ -1,0 +1,69 @@
+{
+  "id": 10518,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Agricultural Transformation Council and Agency Establishment Council of Ministers (Amendment) Regulation",
+    "am": "የግብርና ትራንስፎርሜሽን ምክር ቤት እና ኤጀንሲ ማቋቋሚያ ደንብ (ማሻሻያ) የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 380/2016 · ደንብ ቁጥር 380/2008",
+  "date": "2016-03-24",
+  "date_ethiopian": "መጋቢት 16፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agricultural-transformation-council-and-agency-establishment-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-380-2016/",
+    "canonical": "https://justice.gov.et/am/law/agricultural-transformation-council-and-agency-establishment-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-380-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-380-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Agriculture",
+      "Agriculture & Land Use",
+      "Agriculture & Rural Development",
+      "Research and Development",
+      "Science & Technology"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4217,
+      4557,
+      4508,
+      4760,
+      4518,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-380-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/10518-agricultural-transformation-council-and-agency-establishment/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 223374,
+    "sha256": "637b6ac21f6a2203b999c2ce2b640e9e2f449cb2c88835e53e0cb37152908c67"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10518,
+    "path": "/law/agricultural-transformation-council-and-agency-establishment-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-380-2016/",
+    "featured_media": 10528,
+    "modified": "2025-04-12T04:45:59"
+  },
+  "paths": {
+    "dir": "law/2016/10518-agricultural-transformation-council-and-agency-establishment",
+    "pdf": "law/2016/10518-agricultural-transformation-council-and-agency-establishment/source.pdf",
+    "metadata": "law/2016/10518-agricultural-transformation-council-and-agency-establishment/metadata.json",
+    "text": "law/2016/10518-agricultural-transformation-council-and-agency-establishment/text.txt",
+    "content": "law/2016/10518-agricultural-transformation-council-and-agency-establishment/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:22.364Z",
+  "content": {
+    "file": "law/2016/10518-agricultural-transformation-council-and-agency-establishment/content.txt",
+    "chars": 237
+  }
+}

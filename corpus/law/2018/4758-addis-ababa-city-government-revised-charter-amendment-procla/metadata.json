@@ -1,0 +1,61 @@
+{
+  "id": 4758,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Addis Ababa City Government Revised Charter (Amendment) Proclamation",
+    "am": "የተሻሻለዉ የአዲስ አባባ ከተማ አስተዳደር ቻርተር (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 1094/2018 · አዋጅ ቁጥር 1094/2010",
+  "date": "2018-08-16",
+  "date_ethiopian": "ነሐሴ 10፥ 2010",
+  "ethiopian_year": 2010,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/addis-ababa-city-government-revised-charter-amendment-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/addis-ababa-city-government-revised-charter-amendment-proclamation-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1094-2010.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Administrative Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1094-2010.pdf",
+    "source": "catalog",
+    "file": "law/2018/4758-addis-ababa-city-government-revised-charter-amendment-procla/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 157992,
+    "sha256": "222c95533b50684949a001a8ba632679be1efa86fbb4c7fd800a476e6631af07"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4758,
+    "path": "/law/addis-ababa-city-government-revised-charter-amendment-proclamation-2/",
+    "featured_media": 4778,
+    "modified": "2025-05-03T20:41:36"
+  },
+  "paths": {
+    "dir": "law/2018/4758-addis-ababa-city-government-revised-charter-amendment-procla",
+    "pdf": "law/2018/4758-addis-ababa-city-government-revised-charter-amendment-procla/source.pdf",
+    "metadata": "law/2018/4758-addis-ababa-city-government-revised-charter-amendment-procla/metadata.json",
+    "text": "law/2018/4758-addis-ababa-city-government-revised-charter-amendment-procla/text.txt",
+    "content": "law/2018/4758-addis-ababa-city-government-revised-charter-amendment-procla/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:21.615Z",
+  "content": {
+    "file": "law/2018/4758-addis-ababa-city-government-revised-charter-amendment-procla/content.txt",
+    "chars": 835
+  }
+}

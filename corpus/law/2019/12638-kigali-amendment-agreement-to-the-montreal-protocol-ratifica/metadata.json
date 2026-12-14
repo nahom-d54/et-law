@@ -1,0 +1,61 @@
+{
+  "id": 12638,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Kigali Amendment Agreement to the Montreal Protocol Ratification Proclamation",
+    "am": "በሞንትሪያል ፕሮቶኮል ላይ የተደረገውን የኪጋሊ ማሻሻያ ስምምነት ማፀደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1129/2019 · አዋጅ ቁጥር 1129/2011",
+  "date": "2019-05-08",
+  "date_ethiopian": "ሚያዚያ 30፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/kigali-amendment-agreement-to-the-montreal-protocol-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/kigali-amendment-agreement-to-the-montreal-protocol-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1129-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1129-2011.pdf",
+    "source": "catalog",
+    "file": "law/2019/12638-kigali-amendment-agreement-to-the-montreal-protocol-ratifica/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 631332,
+    "sha256": "a5cb504de2bed9624318f11bc71fdcac15dfc2ec297212281598c91cb718a284"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 12638,
+    "path": "/law/kigali-amendment-agreement-to-the-montreal-protocol-ratification-proclamation/",
+    "featured_media": 12639,
+    "modified": "2025-05-03T22:33:27"
+  },
+  "paths": {
+    "dir": "law/2019/12638-kigali-amendment-agreement-to-the-montreal-protocol-ratifica",
+    "pdf": "law/2019/12638-kigali-amendment-agreement-to-the-montreal-protocol-ratifica/source.pdf",
+    "metadata": "law/2019/12638-kigali-amendment-agreement-to-the-montreal-protocol-ratifica/metadata.json",
+    "text": "law/2019/12638-kigali-amendment-agreement-to-the-montreal-protocol-ratifica/text.txt",
+    "content": "law/2019/12638-kigali-amendment-agreement-to-the-montreal-protocol-ratifica/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:56.567Z",
+  "content": {
+    "file": "law/2019/12638-kigali-amendment-agreement-to-the-montreal-protocol-ratifica/content.txt",
+    "chars": 665
+  }
+}

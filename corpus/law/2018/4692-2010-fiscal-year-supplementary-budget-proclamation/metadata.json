@@ -1,0 +1,57 @@
+{
+  "id": 4692,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "2010 Fiscal Year Supplementary Budget Proclamation",
+    "am": "የ2010 ዓ.ም በጀት አመት የፌዴራል መንግስት ተጨማሪ በጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 1078/2018 · አዋጅ ቁጥር 1078/2010",
+  "date": "2018-03-26",
+  "date_ethiopian": "መጋቢት 17፥ 2010",
+  "ethiopian_year": 2010,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/2010-fiscal-year-supplementary-budget-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/2010-fiscal-year-supplementary-budget-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting",
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      4582,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4692,
+    "path": "/law/2010-fiscal-year-supplementary-budget-proclamation/",
+    "featured_media": 4695,
+    "modified": "2025-05-01T09:55:20"
+  },
+  "paths": {
+    "dir": "law/2018/4692-2010-fiscal-year-supplementary-budget-proclamation",
+    "pdf": "law/2018/4692-2010-fiscal-year-supplementary-budget-proclamation/source.pdf",
+    "metadata": "law/2018/4692-2010-fiscal-year-supplementary-budget-proclamation/metadata.json",
+    "text": "law/2018/4692-2010-fiscal-year-supplementary-budget-proclamation/text.txt",
+    "content": "law/2018/4692-2010-fiscal-year-supplementary-budget-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:14.860Z",
+  "content": {
+    "file": "law/2018/4692-2010-fiscal-year-supplementary-budget-proclamation/content.txt",
+    "chars": 289
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

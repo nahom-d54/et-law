@@ -1,0 +1,63 @@
+{
+  "id": 5365,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Financing Agreement for the Urban Productive Safety Net Project Ratification Proclamation",
+    "am": "ለከተሞች ልማታዊ ሴፍትኔት ፕሮጀክት ማስፈፀሚያ የሚውል ብድር ከዓለም ዓቀፍ የልማት ማህበር ለማግኘት የተፈረመው የብድር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 940/2016 · አዋጅ ቁጥር 940/2008",
+  "date": "2016-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-financing-agreement-for-the-urban-productive-safety-net-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-financing-agreement-for-the-urban-productive-safety-net-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-940-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Social Development Programs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4584,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-940-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/5365-international-development-association-financing-agreement-fo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 291656,
+    "sha256": "07b7437d4c461a3de04fdd18b986dcca6f58f20d451a728b284b291f06564207"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5365,
+    "path": "/law/international-development-association-financing-agreement-for-the-urban-productive-safety-net-project-ratification-proclamation/",
+    "featured_media": 5367,
+    "modified": "2025-04-29T10:34:39"
+  },
+  "paths": {
+    "dir": "law/2016/5365-international-development-association-financing-agreement-fo",
+    "pdf": "law/2016/5365-international-development-association-financing-agreement-fo/source.pdf",
+    "metadata": "law/2016/5365-international-development-association-financing-agreement-fo/metadata.json",
+    "text": "law/2016/5365-international-development-association-financing-agreement-fo/text.txt",
+    "content": "law/2016/5365-international-development-association-financing-agreement-fo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:31.863Z",
+  "content": {
+    "file": "law/2016/5365-international-development-association-financing-agreement-fo/content.txt",
+    "chars": 788
+  }
+}

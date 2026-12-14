@@ -1,0 +1,61 @@
+{
+  "id": 4913,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Memorandum of Understanding between the Government of the Federal Democratic Republic of Ethiopia and the Republic of Kenya Cooperate in the Area of Civil/Public Service Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግሥትና በኬንያ ሪፐብሊክ መንግሥት መካከል በሲቪል/በሕዝብ አገልግሎት ዙሪያ ለመተባበር የተደረገው የመግባቢያ ሰነድ ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 966/2016 · አዋጅ ቁጥር 966/2008",
+  "date": "2016-07-25",
+  "date_ethiopian": "ሐምሌ 18፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/memorandum-of-understanding-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-kenya-cooperate-in-the-area-of-civil-public-service-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/memorandum-of-understanding-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-kenya-cooperate-in-the-area-of-civil-public-service-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-966-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4443,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-966-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/4913-memorandum-of-understanding-between-the-government-of-the-fe/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 249909,
+    "sha256": "ab922f138e9c1430472da83cdce52884fd803266d915a528007e294074e3dced"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4913,
+    "path": "/law/memorandum-of-understanding-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-kenya-cooperate-in-the-area-of-civil-public-service-ratification-proclamation/",
+    "featured_media": 4915,
+    "modified": "2025-04-29T11:53:28"
+  },
+  "paths": {
+    "dir": "law/2016/4913-memorandum-of-understanding-between-the-government-of-the-fe",
+    "pdf": "law/2016/4913-memorandum-of-understanding-between-the-government-of-the-fe/source.pdf",
+    "metadata": "law/2016/4913-memorandum-of-understanding-between-the-government-of-the-fe/metadata.json",
+    "text": "law/2016/4913-memorandum-of-understanding-between-the-government-of-the-fe/text.txt",
+    "content": "law/2016/4913-memorandum-of-understanding-between-the-government-of-the-fe/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:49.491Z",
+  "content": {
+    "file": "law/2016/4913-memorandum-of-understanding-between-the-government-of-the-fe/content.txt",
+    "chars": 597
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 4516,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Industrial Chemical Registration and Administration Proclamation",
+    "am": "የኢንዱስትሪ ኬሚካሎች ምዝገባና አስተዳደር  አዋጅ"
+  },
+  "document_number": "Proclamation No. 1075/2018 · አዋጅ ቁጥር 1075/2010",
+  "date": "2018-04-05",
+  "date_ethiopian": "መጋቢት 27፥ 2010",
+  "ethiopian_year": 2009,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/industrial-chemical-registration-and-administration-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/industrial-chemical-registration-and-administration-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1075-2010.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Industry & Manufacturing",
+      "Public Safety & Security"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4773,
+      4556,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1075-2010.pdf",
+    "source": "catalog",
+    "file": "law/2018/4516-industrial-chemical-registration-and-administration-proclama/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 261760,
+    "sha256": "beada0514d4474f372794d1c63918ab852c5e09731eedc1d63c9c222839a856d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4516,
+    "path": "/law/industrial-chemical-registration-and-administration-proclamation/",
+    "featured_media": 4524,
+    "modified": "2025-05-01T09:53:03"
+  },
+  "paths": {
+    "dir": "law/2018/4516-industrial-chemical-registration-and-administration-proclama",
+    "pdf": "law/2018/4516-industrial-chemical-registration-and-administration-proclama/source.pdf",
+    "metadata": "law/2018/4516-industrial-chemical-registration-and-administration-proclama/metadata.json",
+    "text": "law/2018/4516-industrial-chemical-registration-and-administration-proclama/text.txt",
+    "content": "law/2018/4516-industrial-chemical-registration-and-administration-proclama/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:15.264Z",
+  "content": {
+    "file": "law/2018/4516-industrial-chemical-registration-and-administration-proclama/content.txt",
+    "chars": 677
+  }
+}

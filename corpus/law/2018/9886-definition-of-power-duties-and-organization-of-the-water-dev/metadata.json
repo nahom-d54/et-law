@@ -1,0 +1,67 @@
+{
+  "id": 9886,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Definition of Power, Duties and Organization  of the Water Development Commission Council  of Ministers Regulation",
+    "am": "የውሃ ልማት አደረጃጀት ኮሚሽንን ሥልጣን፤ ተግባር እና ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 442/2018 · ደንብ ቁጥር 442/2011",
+  "date": "2018-12-25",
+  "date_ethiopian": "ታህሳስ 16፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/definition-of-power-duties-and-organization-of-the-water-development-commission-council-of-ministers-regulation-council-of-ministers-regulation-no-442-2018/",
+    "canonical": "https://justice.gov.et/am/law/definition-of-power-duties-and-organization-of-the-water-development-commission-council-of-ministers-regulation-council-of-ministers-regulation-no-442-2018/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-442-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative",
+      "Land & Environment",
+      "Water & Natural Resources Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4439,
+      4456,
+      4478,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-442-2011.pdf",
+    "source": "catalog",
+    "file": "law/2018/9886-definition-of-power-duties-and-organization-of-the-water-dev/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 185397,
+    "sha256": "3233f3307ad6ea6b50f66a280aeff7de3d992a4cba510344a968bc710c3054bd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9886,
+    "path": "/law/definition-of-power-duties-and-organization-of-the-water-development-commission-council-of-ministers-regulation-council-of-ministers-regulation-no-442-2018/",
+    "featured_media": 9887,
+    "modified": "2026-10-23T19:22:16"
+  },
+  "paths": {
+    "dir": "law/2018/9886-definition-of-power-duties-and-organization-of-the-water-dev",
+    "pdf": "law/2018/9886-definition-of-power-duties-and-organization-of-the-water-dev/source.pdf",
+    "metadata": "law/2018/9886-definition-of-power-duties-and-organization-of-the-water-dev/metadata.json",
+    "text": "law/2018/9886-definition-of-power-duties-and-organization-of-the-water-dev/text.txt",
+    "content": "law/2018/9886-definition-of-power-duties-and-organization-of-the-water-dev/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:29.566Z",
+  "content": {
+    "file": "law/2018/9886-definition-of-power-duties-and-organization-of-the-water-dev/content.txt",
+    "chars": 230
+  }
+}

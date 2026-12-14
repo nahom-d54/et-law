@@ -1,0 +1,61 @@
+{
+  "id": 10091,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "National Animal Genetic Improvement Institute Establishment Council of Ministers Regulation",
+    "am": "የብሔራዊ የእንስሳት ዝርያ ማሻሻያ ኢንስቲትዩት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 422/2018 · ደንብ ቁጥር 422/2010",
+  "date": "2017-01-20",
+  "date_ethiopian": "ጥር 12፥ 2010",
+  "ethiopian_year": 2010,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/national-animal-genetic-improvement-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-422-2018/",
+    "canonical": "https://justice.gov.et/am/law/national-animal-genetic-improvement-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-422-2018/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Animal Welfare",
+      "Biotechnology and Nanotechnology",
+      "Research and Development",
+      "Science & Technology"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4573,
+      4763,
+      4760,
+      4518,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10091,
+    "path": "/law/national-animal-genetic-improvement-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-422-2018/",
+    "featured_media": 10097,
+    "modified": "2025-04-16T14:59:56"
+  },
+  "paths": {
+    "dir": "law/2017/10091-national-animal-genetic-improvement-institute-establishment",
+    "pdf": "law/2017/10091-national-animal-genetic-improvement-institute-establishment/source.pdf",
+    "metadata": "law/2017/10091-national-animal-genetic-improvement-institute-establishment/metadata.json",
+    "text": "law/2017/10091-national-animal-genetic-improvement-institute-establishment/text.txt",
+    "content": "law/2017/10091-national-animal-genetic-improvement-institute-establishment/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:15.979Z",
+  "content": {
+    "file": "law/2017/10091-national-animal-genetic-improvement-institute-establishment/content.txt",
+    "chars": 212
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

@@ -1,0 +1,57 @@
+{
+  "id": 5834,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "2008 (E.C) Fiscal Year Federal Government Supplementary Budget Proclamation",
+    "am": "2008 በጀት ዓመት የፌዴራል መንግሥት ተጨማሪ በጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 921/2016 · አዋጅ ቁጥር 921/2008",
+  "date": "2016-01-29",
+  "date_ethiopian": "ጥር 20፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/2008-e-c-fiscal-year-federal-government-supplementary-budget-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/2008-e-c-fiscal-year-federal-government-supplementary-budget-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting",
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      4582,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5834,
+    "path": "/law/2008-e-c-fiscal-year-federal-government-supplementary-budget-proclamation/",
+    "featured_media": 5841,
+    "modified": "2025-04-29T09:58:48"
+  },
+  "paths": {
+    "dir": "law/2016/5834-2008-e-c-fiscal-year-federal-government-supplementary-budget",
+    "pdf": "law/2016/5834-2008-e-c-fiscal-year-federal-government-supplementary-budget/source.pdf",
+    "metadata": "law/2016/5834-2008-e-c-fiscal-year-federal-government-supplementary-budget/metadata.json",
+    "text": "law/2016/5834-2008-e-c-fiscal-year-federal-government-supplementary-budget/text.txt",
+    "content": "law/2016/5834-2008-e-c-fiscal-year-federal-government-supplementary-budget/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:06.211Z",
+  "content": {
+    "file": "law/2016/5834-2008-e-c-fiscal-year-federal-government-supplementary-budget/content.txt",
+    "chars": 337
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

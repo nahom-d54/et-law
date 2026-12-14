@@ -1,0 +1,63 @@
+{
+  "id": 3137,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "2012 Fiscal Year Supplementary Budget Proclamation",
+    "am": "በ2012 በጀት አመት የፌደራል መንግሥት የተጨማሪ በጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 1203/2020 · አዋጅ ቁጥር 1203/2012",
+  "date": "2020-06-17",
+  "date_ethiopian": "ሰኔ 10፥ 2012",
+  "ethiopian_year": 2012,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/fiscal-year-supplementary-budget-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/fiscal-year-supplementary-budget-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1203-2012-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      4490,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1203-2012-1.pdf",
+    "source": "catalog",
+    "file": "law/2020/3137-fiscal-year-supplementary-budget-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 975034,
+    "sha256": "4e69952491fc7287b7a1e97e9cc10f08361c5eb9f3d2a7ee30d489e34fcdcdfe"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 3137,
+    "path": "/law/fiscal-year-supplementary-budget-proclamation/",
+    "featured_media": 3164,
+    "modified": "2025-05-01T00:24:47"
+  },
+  "paths": {
+    "dir": "law/2020/3137-fiscal-year-supplementary-budget-proclamation",
+    "pdf": "law/2020/3137-fiscal-year-supplementary-budget-proclamation/source.pdf",
+    "metadata": "law/2020/3137-fiscal-year-supplementary-budget-proclamation/metadata.json",
+    "text": "law/2020/3137-fiscal-year-supplementary-budget-proclamation/text.txt",
+    "content": "law/2020/3137-fiscal-year-supplementary-budget-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:16:19.811Z",
+  "content": {
+    "file": "law/2020/3137-fiscal-year-supplementary-budget-proclamation/content.txt",
+    "chars": 377
+  }
+}

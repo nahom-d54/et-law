@@ -1,0 +1,63 @@
+{
+  "id": 5781,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Agreement between the Government of the Federal Democratic Republic of Ethiopia and the Government of the Republic of Seychelles on Abolition of Visas for Holders of Diplomatic or Service Passports Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስትና በሲሸልስ ሪፐብሊክ መንግስት መካከል የዲፕሎማቲክ ወይም ሰርቪስ ፓስፖርቶች ለያዙ ሰዎች ቪዛን ለማስቀረት የተፈረመው ስምምነት የፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 925 /2016 · አዋጅ ቁጥር 925 /2008",
+  "date": "2016-02-09",
+  "date_ethiopian": "የካቲት 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-seychelles-on-abolition-of-visas-for-holders-of-diplomatic-or-service-passports-ra/",
+    "canonical": "https://justice.gov.et/am/law/agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-seychelles-on-abolition-of-visas-for-holders-of-diplomatic-or-service-passports-ra/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-925-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      4462,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-925-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/5781-agreement-between-the-government-of-the-federal-democratic-r/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 367496,
+    "sha256": "6e42290816e79c6e3eb720bf2bf0e13c25a7c0ac3d04e657b48db1317c170582"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5781,
+    "path": "/law/agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-seychelles-on-abolition-of-visas-for-holders-of-diplomatic-or-service-passports-ra/",
+    "featured_media": 5786,
+    "modified": "2025-04-29T10:06:03"
+  },
+  "paths": {
+    "dir": "law/2016/5781-agreement-between-the-government-of-the-federal-democratic-r",
+    "pdf": "law/2016/5781-agreement-between-the-government-of-the-federal-democratic-r/source.pdf",
+    "metadata": "law/2016/5781-agreement-between-the-government-of-the-federal-democratic-r/metadata.json",
+    "text": "law/2016/5781-agreement-between-the-government-of-the-federal-democratic-r/text.txt",
+    "content": "law/2016/5781-agreement-between-the-government-of-the-federal-democratic-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:08.848Z",
+  "content": {
+    "file": "law/2016/5781-agreement-between-the-government-of-the-federal-democratic-r/content.txt",
+    "chars": 617
+  }
+}

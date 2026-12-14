@@ -1,0 +1,61 @@
+{
+  "id": 9862,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Revenues and Customs Authority Employees Administration Council of Ministers (Amendment) Regulations",
+    "am": "የኢትዮጵያ ገቢዎችና ጉምሩክ ባለስልጣን ሠራተኞች አስተዳደር የሚኒስትሮች ምክር ቤት (ማሻሻያ) ደንብ"
+  },
+  "document_number": "Regulation No. 408/2017 · ደንብ ቁጥር 408/2009",
+  "date": "2017-08-29",
+  "date_ethiopian": "ነሔሴ 23፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-revenues-and-customs-authority-employees-administration-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-408-2017/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-revenues-and-customs-authority-employees-administration-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-408-2017/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Customs",
+      "Labor & Employment",
+      "Public Service Employment",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4303,
+      4455,
+      4566,
+      4490,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9862,
+    "path": "/law/ethiopian-revenues-and-customs-authority-employees-administration-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-408-2017/",
+    "featured_media": 9908,
+    "modified": "2025-04-16T05:07:21"
+  },
+  "paths": {
+    "dir": "law/2017/9862-ethiopian-revenues-and-customs-authority-employees-administr",
+    "pdf": "law/2017/9862-ethiopian-revenues-and-customs-authority-employees-administr/source.pdf",
+    "metadata": "law/2017/9862-ethiopian-revenues-and-customs-authority-employees-administr/metadata.json",
+    "text": "law/2017/9862-ethiopian-revenues-and-customs-authority-employees-administr/text.txt",
+    "content": "law/2017/9862-ethiopian-revenues-and-customs-authority-employees-administr/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:50.746Z",
+  "content": {
+    "file": "law/2017/9862-ethiopian-revenues-and-customs-authority-employees-administr/content.txt",
+    "chars": 328
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

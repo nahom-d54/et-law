@@ -1,0 +1,61 @@
+{
+  "id": 4470,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "General Cooperation Agreement between the Government of the Federal Democratic Republic of Ethiopia and the Government of the Bolivarian Republic of Venezuela Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግሥት  እና በቬንዝዌላ ቦሊቫሪያን ሪፐብሊክ መንግሥት መካከል  የተደረገ የጠቅላላ ትብብር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1058/2017 · አዋጅ ቁጥር 1058/2010",
+  "date": "2017-12-11",
+  "date_ethiopian": "ታህሳስ 3፥ 2010",
+  "ethiopian_year": 2010,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/general-cooperation-agreement-between-ethiopia-and-venezuela-ratification-proclamation-proclamation-no-1058-2017/",
+    "canonical": "https://justice.gov.et/am/law/general-cooperation-agreement-between-ethiopia-and-venezuela-ratification-proclamation-proclamation-no-1058-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1058-2010.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1058-2010.pdf",
+    "source": "catalog",
+    "file": "law/2017/4470-general-cooperation-agreement-between-ethiopia-and-venezuela/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 174319,
+    "sha256": "3ba45d1d0bca83607d4dd9fb037fc7d5cc0ba94f9da6b17ef7dde3b16ce6f506"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4470,
+    "path": "/law/general-cooperation-agreement-between-ethiopia-and-venezuela-ratification-proclamation-proclamation-no-1058-2017/",
+    "featured_media": 4662,
+    "modified": "2025-05-01T09:25:58"
+  },
+  "paths": {
+    "dir": "law/2017/4470-general-cooperation-agreement-between-ethiopia-and-venezuela",
+    "pdf": "law/2017/4470-general-cooperation-agreement-between-ethiopia-and-venezuela/source.pdf",
+    "metadata": "law/2017/4470-general-cooperation-agreement-between-ethiopia-and-venezuela/metadata.json",
+    "text": "law/2017/4470-general-cooperation-agreement-between-ethiopia-and-venezuela/text.txt",
+    "content": "law/2017/4470-general-cooperation-agreement-between-ethiopia-and-venezuela/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:00.337Z",
+  "content": {
+    "file": "law/2017/4470-general-cooperation-agreement-between-ethiopia-and-venezuela/content.txt",
+    "chars": 570
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 4570,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Movable Property Security Right Proclamation",
+    "am": "በተንቀሳቃሽ ንብረት ላይ የሚመሰረት የዋስትና መብት አዋጅ"
+  },
+  "document_number": "Proclamation No. 1147/2019 · አዋጅ ቁጥር 1147/2011",
+  "date": "2019-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/movable-property-security-right-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/movable-property-security-right-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1147-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Property & Ownership"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4449,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1147-2011.pdf",
+    "source": "catalog",
+    "file": "law/2019/4570-movable-property-security-right-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1695960,
+    "sha256": "e365d411d57af060065a890d19d01b43061720b3ea7e60f23e28e1ef0a86a8fc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4570,
+    "path": "/law/movable-property-security-right-proclamation/",
+    "featured_media": 4571,
+    "modified": "2025-05-04T21:32:26"
+  },
+  "paths": {
+    "dir": "law/2019/4570-movable-property-security-right-proclamation",
+    "pdf": "law/2019/4570-movable-property-security-right-proclamation/source.pdf",
+    "metadata": "law/2019/4570-movable-property-security-right-proclamation/metadata.json",
+    "text": "law/2019/4570-movable-property-security-right-proclamation/text.txt",
+    "content": "law/2019/4570-movable-property-security-right-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:15:15.097Z",
+  "content": {
+    "file": "law/2019/4570-movable-property-security-right-proclamation/content.txt",
+    "chars": 905
+  }
+}

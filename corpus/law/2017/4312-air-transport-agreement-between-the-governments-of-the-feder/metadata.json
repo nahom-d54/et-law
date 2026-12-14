@@ -1,0 +1,57 @@
+{
+  "id": 4312,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Air Transport Agreement between the Governments of the Federal Democratic Republic of Ethiopia and the Government of Ireland Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስትና አየርላንድ መንግሥት መካከል የተዯረገው የአየር ትራንስፖርት ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1020/2017 · አዋጅ ቁጥር 1020/2009",
+  "date": "2017-06-13",
+  "date_ethiopian": "ሰኔ 6፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/air-transport-agreement-between-the-governments-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-ireland-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/air-transport-agreement-between-the-governments-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-ireland-ratification-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4460,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4312,
+    "path": "/law/air-transport-agreement-between-the-governments-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-ireland-ratification-proclamation/",
+    "featured_media": 4313,
+    "modified": "2025-04-29T16:54:34"
+  },
+  "paths": {
+    "dir": "law/2017/4312-air-transport-agreement-between-the-governments-of-the-feder",
+    "pdf": "law/2017/4312-air-transport-agreement-between-the-governments-of-the-feder/source.pdf",
+    "metadata": "law/2017/4312-air-transport-agreement-between-the-governments-of-the-feder/metadata.json",
+    "text": "law/2017/4312-air-transport-agreement-between-the-governments-of-the-feder/text.txt",
+    "content": "law/2017/4312-air-transport-agreement-between-the-governments-of-the-feder/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:30.792Z",
+  "content": {
+    "file": "law/2017/4312-air-transport-agreement-between-the-governments-of-the-feder/content.txt",
+    "chars": 536
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

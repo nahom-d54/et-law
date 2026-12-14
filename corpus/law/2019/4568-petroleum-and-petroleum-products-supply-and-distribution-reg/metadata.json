@@ -1,0 +1,63 @@
+{
+  "id": 4568,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Petroleum and Petroleum Products Supply and Distribution Regulatory Authority Establishment Proclamation",
+    "am": "የነዳጅና የነዳጅ ውጤቶች አቅርቦትና ሥርጭት ተቆጣጣሪ ባለሥልጣንን ለማቋቋም የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1145/2019 · አዋጅ ቁጥር  1145/2011",
+  "date": "2019-07-15",
+  "date_ethiopian": "ሐምሌ 8፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/petroleum-and-petroleum-products-supply-and-distribution-regulatory-authority-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/petroleum-and-petroleum-products-supply-and-distribution-regulatory-authority-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1145-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy & Mining",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4473,
+      26425,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1145-2011.pdf",
+    "source": "catalog",
+    "file": "law/2019/4568-petroleum-and-petroleum-products-supply-and-distribution-reg/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 416435,
+    "sha256": "c81fe6c184b51e4b20cd0e14f8d26cd0af0cf1987c9e6913bd794ed672cf4620"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4568,
+    "path": "/law/petroleum-and-petroleum-products-supply-and-distribution-regulatory-authority-establishment-proclamation/",
+    "featured_media": 4569,
+    "modified": "2025-05-04T21:28:56"
+  },
+  "paths": {
+    "dir": "law/2019/4568-petroleum-and-petroleum-products-supply-and-distribution-reg",
+    "pdf": "law/2019/4568-petroleum-and-petroleum-products-supply-and-distribution-reg/source.pdf",
+    "metadata": "law/2019/4568-petroleum-and-petroleum-products-supply-and-distribution-reg/metadata.json",
+    "text": "law/2019/4568-petroleum-and-petroleum-products-supply-and-distribution-reg/text.txt",
+    "content": "law/2019/4568-petroleum-and-petroleum-products-supply-and-distribution-reg/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:15:00.691Z",
+  "content": {
+    "file": "law/2019/4568-petroleum-and-petroleum-products-supply-and-distribution-reg/content.txt",
+    "chars": 1083
+  }
+}

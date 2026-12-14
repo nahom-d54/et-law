@@ -1,0 +1,63 @@
+{
+  "id": 3525,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "African Union Convention for the Protection and Assistance of Internally Displaced Persons in Africa Ratification Proclamation",
+    "am": "በአገር ውስጥ የተፈናቀሉ ሰዎችን ለመጠበቅና ድጋፍ የማድረግ የአፍሪካ ህብረት ስምምነት (የካምፓላ ስምምነት) ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1187/2020 · አዋጅ ቁጥር 1187/2012",
+  "date": "2020-03-13",
+  "date_ethiopian": "መጋቢት 04፥ 2012",
+  "ethiopian_year": 2012,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/african-union-convention-for-the-protection-and-assistance-of-internally-displaced-persons-in-africa-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/african-union-convention-for-the-protection-and-assistance-of-internally-displaced-persons-in-africa-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1187-2012-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Human Rights & Fundamental Freedoms",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4444,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1187-2012-1.pdf",
+    "source": "catalog",
+    "file": "law/2020/3525-african-union-convention-for-the-protection-and-assistance-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 260158,
+    "sha256": "332e25b9935cb2736f78018192eae99db2bb5199c97557a7fb03f5a59d975e33"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 3525,
+    "path": "/law/african-union-convention-for-the-protection-and-assistance-of-internally-displaced-persons-in-africa-ratification-proclamation/",
+    "featured_media": 3530,
+    "modified": "2025-05-04T22:48:22"
+  },
+  "paths": {
+    "dir": "law/2020/3525-african-union-convention-for-the-protection-and-assistance-o",
+    "pdf": "law/2020/3525-african-union-convention-for-the-protection-and-assistance-o/source.pdf",
+    "metadata": "law/2020/3525-african-union-convention-for-the-protection-and-assistance-o/metadata.json",
+    "text": "law/2020/3525-african-union-convention-for-the-protection-and-assistance-o/text.txt",
+    "content": "law/2020/3525-african-union-convention-for-the-protection-and-assistance-o/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:15:58.353Z",
+  "content": {
+    "file": "law/2020/3525-african-union-convention-for-the-protection-and-assistance-o/content.txt",
+    "chars": 625
+  }
+}

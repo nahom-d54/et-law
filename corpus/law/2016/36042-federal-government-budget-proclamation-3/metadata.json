@@ -1,0 +1,57 @@
+{
+  "id": 36042,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Government Budget Proclamation",
+    "am": "የፈደራል መንግሥት የበጀት አዋጅ"
+  },
+  "document_number": "Proclamation No. 971/2016 · አዋጅ ቁጥር 971/2008",
+  "date": "2016-08-12",
+  "date_ethiopian": "ነሐሴ 6÷ 2008",
+  "ethiopian_year": 2008,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-government-budget-proclamation-3/",
+    "canonical": "https://justice.gov.et/am/law/federal-government-budget-proclamation-3/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting",
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      4582,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36042,
+    "path": "/law/federal-government-budget-proclamation-3/",
+    "featured_media": 36045,
+    "modified": "2026-11-17T14:09:10"
+  },
+  "paths": {
+    "dir": "law/2016/36042-federal-government-budget-proclamation-3",
+    "pdf": "law/2016/36042-federal-government-budget-proclamation-3/source.pdf",
+    "metadata": "law/2016/36042-federal-government-budget-proclamation-3/metadata.json",
+    "text": "law/2016/36042-federal-government-budget-proclamation-3/text.txt",
+    "content": "law/2016/36042-federal-government-budget-proclamation-3/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:56.906Z",
+  "content": {
+    "file": "law/2016/36042-federal-government-budget-proclamation-3/content.txt",
+    "chars": 487
+  },
+  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+}

@@ -1,0 +1,63 @@
+{
+  "id": 4552,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Prevention and Suppression of the Financing of the Proliferation of Weapons of Mass Destruction Proclamation",
+    "am": "የጅምላ ጨራሽ መሣሪያዎች ብዜትን በገንዘብ መደገፍን ለመከላከል እና ለመቆጣጠር የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1132/2019 · አዋጅ ቁጥር 1132/2011",
+  "date": "2019-04-19",
+  "date_ethiopian": "ሚያዚያ 11፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/prevention-and-suppression-of-the-financing-of-the-proliferation-of-weapons-of-mass-destruction-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/prevention-and-suppression-of-the-financing-of-the-proliferation-of-weapons-of-mass-destruction-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1132-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Humanitarian & War Crimes",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4463,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1132-2011.pdf",
+    "source": "catalog",
+    "file": "law/2019/4552-prevention-and-suppression-of-the-financing-of-the-prolifera/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 257540,
+    "sha256": "f0a075cb7268cd24eb8be44323f78f625ae5d3be601ce1acadc4765b8a8ffd7c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4552,
+    "path": "/law/prevention-and-suppression-of-the-financing-of-the-proliferation-of-weapons-of-mass-destruction-proclamation/",
+    "featured_media": 4553,
+    "modified": "2025-05-03T22:51:36"
+  },
+  "paths": {
+    "dir": "law/2019/4552-prevention-and-suppression-of-the-financing-of-the-prolifera",
+    "pdf": "law/2019/4552-prevention-and-suppression-of-the-financing-of-the-prolifera/source.pdf",
+    "metadata": "law/2019/4552-prevention-and-suppression-of-the-financing-of-the-prolifera/metadata.json",
+    "text": "law/2019/4552-prevention-and-suppression-of-the-financing-of-the-prolifera/text.txt",
+    "content": "law/2019/4552-prevention-and-suppression-of-the-financing-of-the-prolifera/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:49.415Z",
+  "content": {
+    "file": "law/2019/4552-prevention-and-suppression-of-the-financing-of-the-prolifera/content.txt",
+    "chars": 935
+  }
+}

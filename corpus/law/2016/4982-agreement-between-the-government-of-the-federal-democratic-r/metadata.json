@@ -1,0 +1,63 @@
+{
+  "id": 4982,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Agreement between the Government of the Federal Democratic Republic of Ethiopia and the Government of the People’s Democratic Republic of Algeria in the field of Technical and Vocational Education and Training Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስትና በአልጄሪያ ሕዝባዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት መካከል የተደረገው የቴክኒክና ሙያ ትምህርትና ሥልጠና መስክ ትብብር ስምምነት ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 962/2016 · አዋጅ ቁጥር 962/2008",
+  "date": "2016-07-29",
+  "date_ethiopian": "ሐምሌ 22፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-peoples-democratic-republic-of-algeria-in-the-field-of-technical-and-vocational-education-and/",
+    "canonical": "https://justice.gov.et/am/law/agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-peoples-democratic-republic-of-algeria-in-the-field-of-technical-and-vocational-education-and/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-962-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Education & Training",
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4590,
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-962-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/4982-agreement-between-the-government-of-the-federal-democratic-r/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 268915,
+    "sha256": "6010f29f919810ad94f52b21e98d00e061686dafa183071a898fe8ce2a2de3bd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4982,
+    "path": "/law/agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-peoples-democratic-republic-of-algeria-in-the-field-of-technical-and-vocational-education-and/",
+    "featured_media": 4990,
+    "modified": "2025-04-29T11:41:01"
+  },
+  "paths": {
+    "dir": "law/2016/4982-agreement-between-the-government-of-the-federal-democratic-r",
+    "pdf": "law/2016/4982-agreement-between-the-government-of-the-federal-democratic-r/source.pdf",
+    "metadata": "law/2016/4982-agreement-between-the-government-of-the-federal-democratic-r/metadata.json",
+    "text": "law/2016/4982-agreement-between-the-government-of-the-federal-democratic-r/text.txt",
+    "content": "law/2016/4982-agreement-between-the-government-of-the-federal-democratic-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:52.595Z",
+  "content": {
+    "file": "law/2016/4982-agreement-between-the-government-of-the-federal-democratic-r/content.txt",
+    "chars": 624
+  }
+}

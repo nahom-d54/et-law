@@ -1,0 +1,61 @@
+{
+  "id": 3371,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Single Audit Proclamation",
+    "am": "የውጭ ኦዲት ድግግሞሽን ለማስቀረት የወጣ የነጠላ ኦዲት አዋጅ"
+  },
+  "document_number": "Proclamation No. 1251/2013 · አዋጅ ቁጥር 1251/2013",
+  "date": "2021-07-07",
+  "date_ethiopian": "ሰኔ 30፥ 2013",
+  "ethiopian_year": 2013,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/single-audit-proclamation-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/single-audit-proclamation-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1251-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Financial Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4883,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1251-2013.pdf",
+    "source": "catalog",
+    "file": "law/2021/3371-single-audit-proclamation-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1255527,
+    "sha256": "cc414b5142e00a0578fffffa537abcdf93a3a9a432c795bdaa765cba42f267d4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 3371,
+    "path": "/law/single-audit-proclamation-proclamation/",
+    "featured_media": 3504,
+    "modified": "2025-05-05T00:32:59"
+  },
+  "paths": {
+    "dir": "law/2021/3371-single-audit-proclamation-proclamation",
+    "pdf": "law/2021/3371-single-audit-proclamation-proclamation/source.pdf",
+    "metadata": "law/2021/3371-single-audit-proclamation-proclamation/metadata.json",
+    "text": "law/2021/3371-single-audit-proclamation-proclamation/text.txt",
+    "content": "law/2021/3371-single-audit-proclamation-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:16:46.533Z",
+  "content": {
+    "file": "law/2021/3371-single-audit-proclamation-proclamation/content.txt",
+    "chars": 1440
+  }
+}

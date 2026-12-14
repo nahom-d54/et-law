@@ -1,0 +1,61 @@
+{
+  "id": 9927,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Mineral, Petroleum and Bio-Fuel Establishment Council of Ministers Regulation (Amendment) Regulation",
+    "am": "የኢትዮጵያ ማዕድን፣ ነዳጅና ባዮፊዩል ኮርፖሬሽን ማቋቋሚያ ደንብ (ማሻሻያ) የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 413/2017 · ደንብ ቁጥር 413/2009",
+  "date": "2017-08-31",
+  "date_ethiopian": "ነሐሴ 25፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-mineral-petroleum-and-bio-fuel-establishment-council-of-ministers-regulation-amendment-regulation-council-of-ministers-regulation-no-413-2017/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-mineral-petroleum-and-bio-fuel-establishment-council-of-ministers-regulation-amendment-regulation-council-of-ministers-regulation-no-413-2017/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Energy",
+      "Energy & Mining",
+      "Environment & Natural Resources",
+      "Mining & Natural Resources"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4218,
+      4473,
+      4500,
+      4507,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9927,
+    "path": "/law/ethiopian-mineral-petroleum-and-bio-fuel-establishment-council-of-ministers-regulation-amendment-regulation-council-of-ministers-regulation-no-413-2017/",
+    "featured_media": 9933,
+    "modified": "2025-04-16T14:59:44"
+  },
+  "paths": {
+    "dir": "law/2017/9927-ethiopian-mineral-petroleum-and-bio-fuel-establishment-counc",
+    "pdf": "law/2017/9927-ethiopian-mineral-petroleum-and-bio-fuel-establishment-counc/source.pdf",
+    "metadata": "law/2017/9927-ethiopian-mineral-petroleum-and-bio-fuel-establishment-counc/metadata.json",
+    "text": "law/2017/9927-ethiopian-mineral-petroleum-and-bio-fuel-establishment-counc/text.txt",
+    "content": "law/2017/9927-ethiopian-mineral-petroleum-and-bio-fuel-establishment-counc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:52.441Z",
+  "content": {
+    "file": "law/2017/9927-ethiopian-mineral-petroleum-and-bio-fuel-establishment-counc/content.txt",
+    "chars": 305
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

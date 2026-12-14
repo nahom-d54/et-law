@@ -1,0 +1,63 @@
+{
+  "id": 4466,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Agreement between the Government of the Federal Democratic Republic of Ethiopia and the Government of the Republic of Djibouti on Passenger Road Transport Service Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በጂቡቲ ሪፐብሊክ መንግስት መካከል በመንገደኞች ትራንስፖርት አገልገሎት የተደረገዉን ስምምነት ለማፅደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1055/2017 · አዋጅ ቁጥር 1055/2010",
+  "date": "2017-11-24",
+  "date_ethiopian": "ሕዳር 15፥ 2010",
+  "ethiopian_year": 2010,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agreement-between-ethiopia-and-djibouti-on-passenger-road-transport-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/agreement-between-ethiopia-and-djibouti-on-passenger-road-transport-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1055-2010.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade",
+      "Public and Private Transportation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      37520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1055-2010.pdf",
+    "source": "catalog",
+    "file": "law/2017/4466-agreement-between-ethiopia-and-djibouti-on-passenger-road-tr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 213554,
+    "sha256": "c831ca3d73f88685852ea9c2fa062e6e463b935a3716e5e3836d628c260fb1f4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4466,
+    "path": "/law/agreement-between-ethiopia-and-djibouti-on-passenger-road-transport-ratification-proclamation/",
+    "featured_media": 4643,
+    "modified": "2025-05-01T09:23:16"
+  },
+  "paths": {
+    "dir": "law/2017/4466-agreement-between-ethiopia-and-djibouti-on-passenger-road-tr",
+    "pdf": "law/2017/4466-agreement-between-ethiopia-and-djibouti-on-passenger-road-tr/source.pdf",
+    "metadata": "law/2017/4466-agreement-between-ethiopia-and-djibouti-on-passenger-road-tr/metadata.json",
+    "text": "law/2017/4466-agreement-between-ethiopia-and-djibouti-on-passenger-road-tr/text.txt",
+    "content": "law/2017/4466-agreement-between-ethiopia-and-djibouti-on-passenger-road-tr/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:56.729Z",
+  "content": {
+    "file": "law/2017/4466-agreement-between-ethiopia-and-djibouti-on-passenger-road-tr/content.txt",
+    "chars": 553
+  }
+}

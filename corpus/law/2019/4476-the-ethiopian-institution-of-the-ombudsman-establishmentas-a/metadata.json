@@ -1,0 +1,63 @@
+{
+  "id": 4476,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Ethiopian Institution of the Ombudsman Establishment(As Amended) Proclamation",
+    "am": "የኢትዮጵያ ሕዝብ ዕንባ ጠባቂ ተቋም ማቋቋሚያ (እንደተሻሻለ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 1142/2019 · አዋጅ ቁጥር 1142/2011",
+  "date": "2019-05-27",
+  "date_ethiopian": "ግንቦት 19፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-ethiopian-institution-of-the-ombudsman-establishmentas-amended-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-ethiopian-institution-of-the-ombudsman-establishmentas-amended-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1142-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Human Rights & Fundamental Freedoms"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4444,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1142-2011.pdf",
+    "source": "catalog",
+    "file": "law/2019/4476-the-ethiopian-institution-of-the-ombudsman-establishmentas-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1274727,
+    "sha256": "af6b806e5aa2534e5037f79eb8adbc0c915d282646cd31341baac6e3e35d7605"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4476,
+    "path": "/law/the-ethiopian-institution-of-the-ombudsman-establishmentas-amended-proclamation/",
+    "featured_media": 4489,
+    "modified": "2025-05-03T23:05:55"
+  },
+  "paths": {
+    "dir": "law/2019/4476-the-ethiopian-institution-of-the-ombudsman-establishmentas-a",
+    "pdf": "law/2019/4476-the-ethiopian-institution-of-the-ombudsman-establishmentas-a/source.pdf",
+    "metadata": "law/2019/4476-the-ethiopian-institution-of-the-ombudsman-establishmentas-a/metadata.json",
+    "text": "law/2019/4476-the-ethiopian-institution-of-the-ombudsman-establishmentas-a/text.txt",
+    "content": "law/2019/4476-the-ethiopian-institution-of-the-ombudsman-establishmentas-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:58.157Z",
+  "content": {
+    "file": "law/2019/4476-the-ethiopian-institution-of-the-ombudsman-establishmentas-a/content.txt",
+    "chars": 1188
+  }
+}

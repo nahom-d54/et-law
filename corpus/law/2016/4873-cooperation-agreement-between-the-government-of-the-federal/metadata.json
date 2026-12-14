@@ -1,0 +1,57 @@
+{
+  "id": 4873,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Cooperation Agreement between the Government of the Federal Democratic Republic of Ethiopia and the Kingdom of Saudi Arabia in the fields of Agriculture, Livestock and Fisheries Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግሥት እና በሳዑዲ ዓረቢያ ንጉሣዊ መንግሥት መካከል በግብርና፣ በእንስሳት እና በዓሣ ሀብት ዙሪያ የተደረገው የትብብር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 968/2016 · አዋጅ ቁጥር 968/2008",
+  "date": "2016-07-29",
+  "date_ethiopian": "ሐምሌ 28፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/cooperation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-kingdom-of-saudi-arabia-in-the-fields-of-agriculture-livestock-and-fisheries-ratification-proclamati/",
+    "canonical": "https://justice.gov.et/am/law/cooperation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-kingdom-of-saudi-arabia-in-the-fields-of-agriculture-livestock-and-fisheries-ratification-proclamati/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Agriculture & Land Use",
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4557,
+      4520,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4873,
+    "path": "/law/cooperation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-kingdom-of-saudi-arabia-in-the-fields-of-agriculture-livestock-and-fisheries-ratification-proclamati/",
+    "featured_media": 13028,
+    "modified": "2025-04-29T11:55:06"
+  },
+  "paths": {
+    "dir": "law/2016/4873-cooperation-agreement-between-the-government-of-the-federal",
+    "pdf": "law/2016/4873-cooperation-agreement-between-the-government-of-the-federal/source.pdf",
+    "metadata": "law/2016/4873-cooperation-agreement-between-the-government-of-the-federal/metadata.json",
+    "text": "law/2016/4873-cooperation-agreement-between-the-government-of-the-federal/text.txt",
+    "content": "law/2016/4873-cooperation-agreement-between-the-government-of-the-federal/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:51.576Z",
+  "content": {
+    "file": "law/2016/4873-cooperation-agreement-between-the-government-of-the-federal/content.txt",
+    "chars": 600
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

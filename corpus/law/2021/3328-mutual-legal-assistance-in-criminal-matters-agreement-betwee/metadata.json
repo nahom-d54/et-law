@@ -1,0 +1,63 @@
+{
+  "id": 3328,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Mutual Legal Assistance in Criminal Matters Agreement between the Federal Democratic Republic of Ethiopia and the Republic of Uganda Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በኡጋንዳ ሪፐብሊክ መንግስት መካከል የተደረገውን በወንጀል ጉዳዮች የጋራ የፍትሕ ትብብር ስምምነት ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1245/2021 · አዋጅ ቁጥር 1245/2014",
+  "date": "2021-04-08",
+  "date_ethiopian": "መጋቢት 30፥ 2013",
+  "ethiopian_year": 2013,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/mutual-legal-assistance-in-criminal-matters-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-uganda-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/mutual-legal-assistance-in-criminal-matters-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-uganda-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1245-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1245-2013.pdf",
+    "source": "catalog",
+    "file": "law/2021/3328-mutual-legal-assistance-in-criminal-matters-agreement-betwee/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 997735,
+    "sha256": "91679f136c7f51126b4d8beb9059bb3afaec2e03855741fce365ef0049f8c724"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 3328,
+    "path": "/law/mutual-legal-assistance-in-criminal-matters-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-uganda-ratification-proclamation/",
+    "featured_media": 3330,
+    "modified": "2025-05-07T00:06:38"
+  },
+  "paths": {
+    "dir": "law/2021/3328-mutual-legal-assistance-in-criminal-matters-agreement-betwee",
+    "pdf": "law/2021/3328-mutual-legal-assistance-in-criminal-matters-agreement-betwee/source.pdf",
+    "metadata": "law/2021/3328-mutual-legal-assistance-in-criminal-matters-agreement-betwee/metadata.json",
+    "text": "law/2021/3328-mutual-legal-assistance-in-criminal-matters-agreement-betwee/text.txt",
+    "content": "law/2021/3328-mutual-legal-assistance-in-criminal-matters-agreement-betwee/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:16:43.825Z",
+  "content": {
+    "file": "law/2021/3328-mutual-legal-assistance-in-criminal-matters-agreement-betwee/content.txt",
+    "chars": 877
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 4672,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Expropriation of Land Holdings for Public Purposes, Payments of Compensation, and Resettlement of Displaced People Proclamation",
+    "am": "ለሕዝብ ጥቅም ሲባል የመሬት ይዞታ የሚለቀቅበት፣ ካሳ የሚከፈልበት እና ተነሺዎች መልሰው የሚቋቋሙበትን ሁኔታ ለመወሰን የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1161/2019 · አዋጅ ቁጥር  1161/2011",
+  "date": "2019-09-23",
+  "date_ethiopian": "መስከረም 19፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/expropriation-of-land-holdings-for-public-purposes-payments-of-compensation-and-resettlement-of-displaced-people-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/expropriation-of-land-holdings-for-public-purposes-payments-of-compensation-and-resettlement-of-displaced-people-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1161-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Land Tenure & Ownership"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4474,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1161-2011.pdf",
+    "source": "catalog",
+    "file": "law/2019/4672-expropriation-of-land-holdings-for-public-purposes-payments/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 758260,
+    "sha256": "bd2c2bc9f0a891953a1d54cfa40291b25c13147fe51f7dd0a1315b4dabd701b0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4672,
+    "path": "/law/expropriation-of-land-holdings-for-public-purposes-payments-of-compensation-and-resettlement-of-displaced-people-proclamation/",
+    "featured_media": 4673,
+    "modified": "2025-05-04T21:56:54"
+  },
+  "paths": {
+    "dir": "law/2019/4672-expropriation-of-land-holdings-for-public-purposes-payments",
+    "pdf": "law/2019/4672-expropriation-of-land-holdings-for-public-purposes-payments/source.pdf",
+    "metadata": "law/2019/4672-expropriation-of-land-holdings-for-public-purposes-payments/metadata.json",
+    "text": "law/2019/4672-expropriation-of-land-holdings-for-public-purposes-payments/text.txt",
+    "content": "law/2019/4672-expropriation-of-land-holdings-for-public-purposes-payments/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:15:43.890Z",
+  "content": {
+    "file": "law/2019/4672-expropriation-of-land-holdings-for-public-purposes-payments/content.txt",
+    "chars": 1925
+  }
+}

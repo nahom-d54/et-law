@@ -1,0 +1,65 @@
+{
+  "id": 9685,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Eka Kotebe Hospital Establishment, Council of  Ministers Regulation",
+    "am": "የኤካ ኮተቤ ሆስፒታል ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 467/2019 · ደንብ ቁጥር 467/2012",
+  "date": "2020-05-01",
+  "date_ethiopian": "ሚያዚያ 23፥ 2012",
+  "ethiopian_year": 2012,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/eka-kotebe-hospital-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-467-2019/",
+    "canonical": "https://justice.gov.et/am/law/eka-kotebe-hospital-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-467-2019/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-467-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Public Health",
+      "Public Health & Crisis Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4470,
+      4438,
+      4512,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-467-2012.pdf",
+    "source": "catalog",
+    "file": "law/2020/9685-eka-kotebe-hospital-establishment-council-of-ministers-regul/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 204852,
+    "sha256": "762c7e854d747fd6777b0f604013b7c3a52da178addaecb9d58d63aadcdc81b4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9685,
+    "path": "/law/eka-kotebe-hospital-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-467-2019/",
+    "featured_media": 9686,
+    "modified": "2025-04-16T05:41:50"
+  },
+  "paths": {
+    "dir": "law/2020/9685-eka-kotebe-hospital-establishment-council-of-ministers-regul",
+    "pdf": "law/2020/9685-eka-kotebe-hospital-establishment-council-of-ministers-regul/source.pdf",
+    "metadata": "law/2020/9685-eka-kotebe-hospital-establishment-council-of-ministers-regul/metadata.json",
+    "text": "law/2020/9685-eka-kotebe-hospital-establishment-council-of-ministers-regul/text.txt",
+    "content": "law/2020/9685-eka-kotebe-hospital-establishment-council-of-ministers-regul/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:16:14.079Z",
+  "content": {
+    "file": "law/2020/9685-eka-kotebe-hospital-establishment-council-of-ministers-regul/content.txt",
+    "chars": 217
+  }
+}

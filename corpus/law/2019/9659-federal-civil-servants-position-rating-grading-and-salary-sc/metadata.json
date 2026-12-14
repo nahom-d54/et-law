@@ -1,0 +1,63 @@
+{
+  "id": 9659,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Civil Servants Position Rating, Grading  and Salary Scale Council of Ministers Regulation",
+    "am": "የፌደራል መንግሥት ሠራተኞች የሥራ መደቦች ምዘና፣ ደረጃዎች ምደባና የደመወዝ ስኬል"
+  },
+  "document_number": "Regulation No. 455/2019 · ደንብ ቁጥር 455/2012",
+  "date": "2019-10-02",
+  "date_ethiopian": "መስከረም 21፥ 2012",
+  "ethiopian_year": 2012,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-civil-servants-position-rating-grading-and-salary-scale-council-of-ministers-regulation-council-of-ministers-regulation-no-455-2019/",
+    "canonical": "https://justice.gov.et/am/law/federal-civil-servants-position-rating-grading-and-salary-scale-council-of-ministers-regulation-council-of-ministers-regulation-no-455-2019/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-455-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4443,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-455-2012.pdf",
+    "source": "catalog",
+    "file": "law/2019/9659-federal-civil-servants-position-rating-grading-and-salary-sc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 289323,
+    "sha256": "06d0f4f640b0a9d4cb6bf760d7ad58f183467308cc7f47fb92ade06f3905be14"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9659,
+    "path": "/law/federal-civil-servants-position-rating-grading-and-salary-scale-council-of-ministers-regulation-council-of-ministers-regulation-no-455-2019/",
+    "featured_media": 9660,
+    "modified": "2026-10-23T19:21:54"
+  },
+  "paths": {
+    "dir": "law/2019/9659-federal-civil-servants-position-rating-grading-and-salary-sc",
+    "pdf": "law/2019/9659-federal-civil-servants-position-rating-grading-and-salary-sc/source.pdf",
+    "metadata": "law/2019/9659-federal-civil-servants-position-rating-grading-and-salary-sc/metadata.json",
+    "text": "law/2019/9659-federal-civil-servants-position-rating-grading-and-salary-sc/text.txt",
+    "content": "law/2019/9659-federal-civil-servants-position-rating-grading-and-salary-sc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:15:45.410Z",
+  "content": {
+    "file": "law/2019/9659-federal-civil-servants-position-rating-grading-and-salary-sc/content.txt",
+    "chars": 136
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "id": 3072,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Amend the Ethiopian Electoral, Political Parties Registration and Election's Code of Conduct Proclamation No. 1162/2019",
+    "am": "የኢትዮጵያ የምርጫ የፖለቲካ ፓርቲዎች ምዝገባና የምርጫ ስነ ምግባር አዋጅ ቁጥር 1162/2011 ለማሻሻል የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1235/2021 · አዋጅ ቁጥር 1235/2013",
+  "date": "2021-03-04",
+  "date_ethiopian": "የካቲት 25፥ 2013",
+  "ethiopian_year": 2013,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-amend-the-the-ethiopian-electoral-political-parties-registration-and-elections-code-of-conduct-proclamation-no-1162-2019-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-amend-the-the-ethiopian-electoral-political-parties-registration-and-elections-code-of-conduct-proclamation-no-1162-2019-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1235-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Civil & Obligations",
+      "Constitutional & Administrative",
+      "Elections & Voting",
+      "Electoral System",
+      "Freedom of Speech & Expression",
+      "Political Parties & Organizations",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4446,
+      4439,
+      4593,
+      4445,
+      4591,
+      4594,
+      4443,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1235-2013.pdf",
+    "source": "catalog",
+    "file": "law/2021/3072-a-proclamation-to-amend-the-the-ethiopian-electoral-politica/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1280392,
+    "sha256": "717c4f7ba8fcd5abedba1584cd6c16a56ea2b7cfb7fa29f24b20f63bd0d921a7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 3072,
+    "path": "/law/a-proclamation-to-amend-the-the-ethiopian-electoral-political-parties-registration-and-elections-code-of-conduct-proclamation-no-1162-2019-proclamation/",
+    "featured_media": 14030,
+    "modified": "2025-05-06T23:23:10"
+  },
+  "paths": {
+    "dir": "law/2021/3072-a-proclamation-to-amend-the-the-ethiopian-electoral-politica",
+    "pdf": "law/2021/3072-a-proclamation-to-amend-the-the-ethiopian-electoral-politica/source.pdf",
+    "metadata": "law/2021/3072-a-proclamation-to-amend-the-the-ethiopian-electoral-politica/metadata.json",
+    "text": "law/2021/3072-a-proclamation-to-amend-the-the-ethiopian-electoral-politica/text.txt",
+    "content": "law/2021/3072-a-proclamation-to-amend-the-the-ethiopian-electoral-politica/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:16:41.586Z",
+  "content": {
+    "file": "law/2021/3072-a-proclamation-to-amend-the-the-ethiopian-electoral-politica/content.txt",
+    "chars": 308
+  }
+}

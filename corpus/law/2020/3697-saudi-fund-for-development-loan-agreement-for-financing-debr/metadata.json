@@ -1,0 +1,63 @@
+{
+  "id": 3697,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Saudi Fund for Development Loan Agreement for Financing DebreMarcos-Mota Road Rehabilitation and Upgrading Project Ratification Proclamation",
+    "am": "ለደብረማርቆስ-ሞጣ የመንገድ ሥራ ማሻሻያና ማሳደጊያ ፕሮጀክት ማስፈፀሚያ የሚውል ብድር ከሳዑዲ የልማት ፈንድ ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1195/2020 · አዋጅ ቁጥር 1195/2012",
+  "date": "2020-05-22",
+  "date_ethiopian": "ግንቦት 14፥ 2012",
+  "ethiopian_year": 2012,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/saudi-fund-for-development-loan-agreement-for-financing-debre-marcos-mota-road-rehabilitation-and-upgrading-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/saudi-fund-for-development-loan-agreement-for-financing-debre-marcos-mota-road-rehabilitation-and-upgrading-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1195-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Transport and Logistics"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4553,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1195-2012.pdf",
+    "source": "catalog",
+    "file": "law/2020/3697-saudi-fund-for-development-loan-agreement-for-financing-debr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 994970,
+    "sha256": "53f801ec4545511cad4d7faf3c921b022334a21051f0ba0fc0cec2e360370e41"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 3697,
+    "path": "/law/saudi-fund-for-development-loan-agreement-for-financing-debre-marcos-mota-road-rehabilitation-and-upgrading-project-ratification-proclamation/",
+    "featured_media": 3774,
+    "modified": "2025-05-04T23:17:31"
+  },
+  "paths": {
+    "dir": "law/2020/3697-saudi-fund-for-development-loan-agreement-for-financing-debr",
+    "pdf": "law/2020/3697-saudi-fund-for-development-loan-agreement-for-financing-debr/source.pdf",
+    "metadata": "law/2020/3697-saudi-fund-for-development-loan-agreement-for-financing-debr/metadata.json",
+    "text": "law/2020/3697-saudi-fund-for-development-loan-agreement-for-financing-debr/text.txt",
+    "content": "law/2020/3697-saudi-fund-for-development-loan-agreement-for-financing-debr/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:16:17.044Z",
+  "content": {
+    "file": "law/2020/3697-saudi-fund-for-development-loan-agreement-for-financing-debr/content.txt",
+    "chars": 838
+  }
+}

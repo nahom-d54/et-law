@@ -1,0 +1,63 @@
+{
+  "id": 3690,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Financing Agreement for Financing the Africa CDC Regional Investment Project Ratification Proclamation",
+    "am": "ለአፍሪካ የበሽታ መቆጣጠሪያና መከላከያ ማዕከል ክፍለ አህጉራዊ ኢንቨስትመንት ፕሮጀክት ማስፈፀሚያ የሚውል ብድር ከዓለም አቀፍ የልማት ማህበር ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1192/2020 · አዋጅ ቁጥር 1192/2012",
+  "date": "2020-04-22",
+  "date_ethiopian": "ሚያዚያ 14፥ 2012",
+  "ethiopian_year": 2012,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-financing-agreement-for-financing-the-africa-cdc-regional-investment-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-financing-agreement-for-financing-the-africa-cdc-regional-investment-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1192-2012-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Public Health & Crisis Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4512,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1192-2012-1.pdf",
+    "source": "catalog",
+    "file": "law/2020/3690-international-development-association-financing-agreement-fo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 153374,
+    "sha256": "e7d1eea3caf511128cca99d90b6dcce97e65755df51e0b00ac3cd21acaf7d65d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 3690,
+    "path": "/law/international-development-association-financing-agreement-for-financing-the-africa-cdc-regional-investment-project-ratification-proclamation/",
+    "featured_media": 3692,
+    "modified": "2025-05-04T22:54:39"
+  },
+  "paths": {
+    "dir": "law/2020/3690-international-development-association-financing-agreement-fo",
+    "pdf": "law/2020/3690-international-development-association-financing-agreement-fo/source.pdf",
+    "metadata": "law/2020/3690-international-development-association-financing-agreement-fo/metadata.json",
+    "text": "law/2020/3690-international-development-association-financing-agreement-fo/text.txt",
+    "content": "law/2020/3690-international-development-association-financing-agreement-fo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:16:11.884Z",
+  "content": {
+    "file": "law/2020/3690-international-development-association-financing-agreement-fo/content.txt",
+    "chars": 856
+  }
+}

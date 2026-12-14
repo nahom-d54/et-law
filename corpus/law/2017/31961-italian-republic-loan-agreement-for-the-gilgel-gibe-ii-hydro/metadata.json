@@ -1,0 +1,57 @@
+{
+  "id": 31961,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Italian Republic Loan Agreement for the Gilgel Gibe II Hydroelectric Project Ratification Proclamation",
+    "am": "ለግልገል ጊቤ II የኤሌክትሪክ ኃይል ፕሮጀክት ማስፈፀሚያ የሚውል ብድር ከጣልያን ሪፐብሊክ መንግሥታት ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 472/2005 · አዋጅ ቁጥር 472/1998",
+  "date": "2017-11-17",
+  "date_ethiopian": "ህዳር 5፥ 1998",
+  "ethiopian_year": 1998,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/italian-republic-loan-agreement-for-the-gilgel-gibe-ii-hydroelectric-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/italian-republic-loan-agreement-for-the-gilgel-gibe-ii-hydroelectric-project-ratification-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy & Renewable Resources",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4502,
+      4571,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 31961,
+    "path": "/law/italian-republic-loan-agreement-for-the-gilgel-gibe-ii-hydroelectric-project-ratification-proclamation/",
+    "featured_media": 31968,
+    "modified": "2025-05-13T01:37:14"
+  },
+  "paths": {
+    "dir": "law/2017/31961-italian-republic-loan-agreement-for-the-gilgel-gibe-ii-hydro",
+    "pdf": "law/2017/31961-italian-republic-loan-agreement-for-the-gilgel-gibe-ii-hydro/source.pdf",
+    "metadata": "law/2017/31961-italian-republic-loan-agreement-for-the-gilgel-gibe-ii-hydro/metadata.json",
+    "text": "law/2017/31961-italian-republic-loan-agreement-for-the-gilgel-gibe-ii-hydro/text.txt",
+    "content": "law/2017/31961-italian-republic-loan-agreement-for-the-gilgel-gibe-ii-hydro/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:55.829Z",
+  "content": {
+    "file": "law/2017/31961-italian-republic-loan-agreement-for-the-gilgel-gibe-ii-hydro/content.txt",
+    "chars": 744
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

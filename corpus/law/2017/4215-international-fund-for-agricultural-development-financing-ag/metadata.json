@@ -1,0 +1,63 @@
+{
+  "id": 4215,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Fund for agricultural Development Financing Agreement for Financing the Participatory Small Scale Irrigation Development Program Phase II Ratification Proclamation",
+    "am": "ለሁለተኛው አሳታፊ አነስተኛ የመስኖ ልማት ፕሮግራም ማስፈጸሚያ የሚውል ብድር ከዓለም አቀፍ የግብርና ልማት ፈንድ ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 999/2017 · አዋጅ ቁጥር 999/2009",
+  "date": "2017-03-13",
+  "date_ethiopian": "መጋቢት 4፥ 2009",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-fund-for-agricultural-development-financing-agreement-for-financing-the-participatory-small-scale-irrigation-development-programme-phase-ii-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-fund-for-agricultural-development-financing-agreement-for-financing-the-participatory-small-scale-irrigation-development-programme-phase-ii-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-999-2009.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4557,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-999-2009.pdf",
+    "source": "catalog",
+    "file": "law/2017/4215-international-fund-for-agricultural-development-financing-ag/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 358458,
+    "sha256": "d8c00d245ec2d2698db5af5a5e9326cbf34075f7a1944d9bec832fd53d8dba72"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4215,
+    "path": "/law/international-fund-for-agricultural-development-financing-agreement-for-financing-the-participatory-small-scale-irrigation-development-programme-phase-ii-ratification-proclamation/",
+    "featured_media": 4221,
+    "modified": "2025-04-29T13:16:19"
+  },
+  "paths": {
+    "dir": "law/2017/4215-international-fund-for-agricultural-development-financing-ag",
+    "pdf": "law/2017/4215-international-fund-for-agricultural-development-financing-ag/source.pdf",
+    "metadata": "law/2017/4215-international-fund-for-agricultural-development-financing-ag/metadata.json",
+    "text": "law/2017/4215-international-fund-for-agricultural-development-financing-ag/text.txt",
+    "content": "law/2017/4215-international-fund-for-agricultural-development-financing-ag/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:20.784Z",
+  "content": {
+    "file": "law/2017/4215-international-fund-for-agricultural-development-financing-ag/content.txt",
+    "chars": 813
+  }
+}

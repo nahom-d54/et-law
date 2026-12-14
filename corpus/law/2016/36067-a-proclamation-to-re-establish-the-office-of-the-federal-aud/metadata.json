@@ -1,0 +1,61 @@
+{
+  "id": 36067,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Re-Establish the Office of the Federal Auditor General",
+    "am": "የኢትዮጵያ ፌደራላዊ ዲሞክራሲያዊ ሪፐብሊክ የፌዴራል ዋናው ኦዲተር መሥሪያ ቤት ማቋቋሚያ አዋጅን እንደገና ለማቋቋም የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 982/2016 · አዋጅ ቁጥር 982/2009",
+  "date": "2016-09-22",
+  "date_ethiopian": "መስከረም 11÷ 2009",
+  "ethiopian_year": 2009,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-re-establish-the-office-of-the-federal-auditor-general/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-re-establish-the-office-of-the-federal-auditor-general/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/982.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/982.pdf",
+    "source": "catalog",
+    "file": "law/2016/36067-a-proclamation-to-re-establish-the-office-of-the-federal-aud/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 697175,
+    "sha256": "ebbc9b4009525e70ca0a2b513680df5d916a3d978a58409f4dfb46ba5b425745"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36067,
+    "path": "/law/a-proclamation-to-re-establish-the-office-of-the-federal-auditor-general/",
+    "featured_media": 36069,
+    "modified": "2026-11-17T14:10:05"
+  },
+  "paths": {
+    "dir": "law/2016/36067-a-proclamation-to-re-establish-the-office-of-the-federal-aud",
+    "pdf": "law/2016/36067-a-proclamation-to-re-establish-the-office-of-the-federal-aud/source.pdf",
+    "metadata": "law/2016/36067-a-proclamation-to-re-establish-the-office-of-the-federal-aud/metadata.json",
+    "text": "law/2016/36067-a-proclamation-to-re-establish-the-office-of-the-federal-aud/text.txt",
+    "content": "law/2016/36067-a-proclamation-to-re-establish-the-office-of-the-federal-aud/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:06.643Z",
+  "content": {
+    "file": "law/2016/36067-a-proclamation-to-re-establish-the-office-of-the-federal-aud/content.txt",
+    "chars": 1474
+  }
+}

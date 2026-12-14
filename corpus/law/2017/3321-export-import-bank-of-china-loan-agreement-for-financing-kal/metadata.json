@@ -1,0 +1,63 @@
+{
+  "id": 3321,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Export-Import Bank of China Loan Agreement for Financing Kality Ring Road Interchange Tulu Dimtu Roundabout Road and Kality Ring Road Bulbula-Kilinto Roundabout Road Projects Ratification Proclamation",
+    "am": "ከቃሊቲ-ቀለበት መንገድ አደባባይ እስከ ቱሉ ዲምቱ አደባባይ መንገድ እንዲሁም ከቃሊቲ ቀለበት መንገድ፣ በቡልቡላ እስከ ቂሊንጦ አደባባይ መንገድ ፕሮጀክት ማስፈፀሚያ በቻይና ኤክስፖርት-ኢምፖርት ባንክ የተገኘው ብድር ስምምነት ማፅደቂያ አዋጅ ገጽ"
+  },
+  "document_number": "Proclamation No. 988/2017 · አዋጅ ቁጥር 988/2009",
+  "date": "2017-01-13",
+  "date_ethiopian": "ጥር 5፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/export-import-bank-of-china-loan-agreement-for-financing-kality-ring-road-interchange-tulu-dimtu-roundabout-road-and-kality-ring-road-bulbula-kilinto-roundabout-road-projects-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/export-import-bank-of-china-loan-agreement-for-financing-kality-ring-road-interchange-tulu-dimtu-roundabout-road-and-kality-ring-road-bulbula-kilinto-roundabout-road-projects-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-988-2009.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Transport and Logistics"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4553,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-988-2009.pdf",
+    "source": "catalog",
+    "file": "law/2017/3321-export-import-bank-of-china-loan-agreement-for-financing-kal/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 238049,
+    "sha256": "6931a85fabf0110a780416d9bb9c17adc13fe1ec0490a26f08cc115d968599a8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 3321,
+    "path": "/law/export-import-bank-of-china-loan-agreement-for-financing-kality-ring-road-interchange-tulu-dimtu-roundabout-road-and-kality-ring-road-bulbula-kilinto-roundabout-road-projects-ratification-proclamation/",
+    "featured_media": 3337,
+    "modified": "2025-04-29T13:03:13"
+  },
+  "paths": {
+    "dir": "law/2017/3321-export-import-bank-of-china-loan-agreement-for-financing-kal",
+    "pdf": "law/2017/3321-export-import-bank-of-china-loan-agreement-for-financing-kal/source.pdf",
+    "metadata": "law/2017/3321-export-import-bank-of-china-loan-agreement-for-financing-kal/metadata.json",
+    "text": "law/2017/3321-export-import-bank-of-china-loan-agreement-for-financing-kal/text.txt",
+    "content": "law/2017/3321-export-import-bank-of-china-loan-agreement-for-financing-kal/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:14.860Z",
+  "content": {
+    "file": "law/2017/3321-export-import-bank-of-china-loan-agreement-for-financing-kal/content.txt",
+    "chars": 877
+  }
+}

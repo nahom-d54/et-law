@@ -1,0 +1,63 @@
+{
+  "id": 5348,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Convention between the Government of the Federal Democratic Republic of Ethiopia and the Government of the Kingdom of Saudi Arabia for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion with Respect to Taxes on Income Ratification Proclamation",
+    "am": "በገቢ ላይ የሚከፈለዉን ግብር በሚመለከት ተደራራቢ ግብርን ለማስቀረት እና በታክስ ላይ የሚፈፀም ማጭበርበር ለመከላከል በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግሰት እና በሳዑዲ አረቢያ መንግስት መካከል የተደረገዉ ስምምነት ማፀደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 947/2016 · አዋጅ ቁጥር 947/2008",
+  "date": "2016-05-16",
+  "date_ethiopian": "ግንቦት 8፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/convention-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-kingdom-of-saudi-arabia-for-the-avoidance-of-double-taxation-and-the-prevention-of-fiscal-eva/",
+    "canonical": "https://justice.gov.et/am/law/convention-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-kingdom-of-saudi-arabia-for-the-avoidance-of-double-taxation-and-the-prevention-of-fiscal-eva/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-947-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      4490,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-947-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/5348-convention-between-the-government-of-the-federal-democratic/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 301687,
+    "sha256": "4be2769f7661b55925a1f44619517bacecba35e75a4fa5ab5dfd904abd99257f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5348,
+    "path": "/law/convention-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-kingdom-of-saudi-arabia-for-the-avoidance-of-double-taxation-and-the-prevention-of-fiscal-eva/",
+    "featured_media": 5349,
+    "modified": "2025-04-29T10:53:04"
+  },
+  "paths": {
+    "dir": "law/2016/5348-convention-between-the-government-of-the-federal-democratic",
+    "pdf": "law/2016/5348-convention-between-the-government-of-the-federal-democratic/source.pdf",
+    "metadata": "law/2016/5348-convention-between-the-government-of-the-federal-democratic/metadata.json",
+    "text": "law/2016/5348-convention-between-the-government-of-the-federal-democratic/text.txt",
+    "content": "law/2016/5348-convention-between-the-government-of-the-federal-democratic/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:39.454Z",
+  "content": {
+    "file": "law/2016/5348-convention-between-the-government-of-the-federal-democratic/content.txt",
+    "chars": 653
+  }
+}

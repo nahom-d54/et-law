@@ -1,0 +1,61 @@
+{
+  "id": 14024,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Loan Agreement Between the Government of the Federal Democratic Republic of Ethiopia and the Saudi Fund for Development",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በሳዑዲ የልማት ፈንድ መካከል የተደረገውን የብድር ስምምነት ለማፅደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1193/2020 · አዋጅ ቁጥር 1193/2012",
+  "date": "2020-05-21",
+  "date_ethiopian": "ግንቦት 12፥ 2012",
+  "ethiopian_year": 2012,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-loan-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-saudi-fund-for-development/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-loan-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-saudi-fund-for-development/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1193-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1193-2012.pdf",
+    "source": "catalog",
+    "file": "law/2020/14024-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 157678,
+    "sha256": "1e80ff56b72ccb63584ba7b50957c3c8284ef28e15751f78f459951b9e3fcd5f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 14024,
+    "path": "/law/a-proclamation-to-ratify-the-loan-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-saudi-fund-for-development/",
+    "featured_media": 14025,
+    "modified": "2025-05-04T23:07:19"
+  },
+  "paths": {
+    "dir": "law/2020/14024-a-proclamation-to-ratify-the-loan-agreement-between-the-gove",
+    "pdf": "law/2020/14024-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/source.pdf",
+    "metadata": "law/2020/14024-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/metadata.json",
+    "text": "law/2020/14024-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/text.txt",
+    "content": "law/2020/14024-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:16:16.827Z",
+  "content": {
+    "file": "law/2020/14024-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/content.txt",
+    "chars": 810
+  }
+}

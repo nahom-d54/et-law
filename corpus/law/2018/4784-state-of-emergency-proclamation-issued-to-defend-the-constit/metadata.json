@@ -1,0 +1,55 @@
+{
+  "id": 4784,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "State of Emergency Proclamation Issued to Defend the Constitution and Constitutional Order From Threat Council of Ministers Proclamation",
+    "am": "ሕገ መንግስቱንና ሕገ መንግስታዊ ሥርዓቱን ከአደጋ ለመከላከል የወጣ የሚኒስትሮች ምክር ቤት የአስቸኳይ ጊዜ አዋጅ"
+  },
+  "document_number": "Proclamation No. 2/2018 · አዋጅ ቁጥር 2/2010",
+  "date": "2018-03-23",
+  "date_ethiopian": "መጋቢት 14፥ 2010",
+  "ethiopian_year": 2010,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/state-of-emergency-proclamation-issued-to-defend-the-constitution-and-constitutional-order-from-threat-council-of-ministers-proclamation-proclamation-no-2-2018/",
+    "canonical": "https://justice.gov.et/am/law/state-of-emergency-proclamation-issued-to-defend-the-constitution-and-constitutional-order-from-threat-council-of-ministers-proclamation-proclamation-no-2-2018/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4784,
+    "path": "/law/state-of-emergency-proclamation-issued-to-defend-the-constitution-and-constitutional-order-from-threat-council-of-ministers-proclamation-proclamation-no-2-2018/",
+    "featured_media": 4785,
+    "modified": "2025-04-18T06:39:50"
+  },
+  "paths": {
+    "dir": "law/2018/4784-state-of-emergency-proclamation-issued-to-defend-the-constit",
+    "pdf": "law/2018/4784-state-of-emergency-proclamation-issued-to-defend-the-constit/source.pdf",
+    "metadata": "law/2018/4784-state-of-emergency-proclamation-issued-to-defend-the-constit/metadata.json",
+    "text": "law/2018/4784-state-of-emergency-proclamation-issued-to-defend-the-constit/text.txt",
+    "content": "law/2018/4784-state-of-emergency-proclamation-issued-to-defend-the-constit/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:12.998Z",
+  "content": {
+    "file": "law/2018/4784-state-of-emergency-proclamation-issued-to-defend-the-constit/content.txt",
+    "chars": 1499
+  },
+  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+}

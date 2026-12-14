@@ -1,0 +1,61 @@
+{
+  "id": 36047,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Loan Agreement Between the Government of the Federal Democratic Republic of Ethiopia and the International Development Association",
+    "am": "በኢትዮጵያ ፌደራላዊ ዲሞክራሲያዊ ዲሞክራሲያዊ ሪፐብሊክ መንግሥት እና በዓለም አቀፍ የልማት ማህበር መካከል የተደረገውን የብድር ስምምነት ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 976/2016 · አዋጅ ቁጥር 976/2008",
+  "date": "2016-09-08",
+  "date_ethiopian": "ጳጉሜ 3÷ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-loan-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-2/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-loan-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/976.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/976.pdf",
+    "source": "catalog",
+    "file": "law/2016/36047-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 322755,
+    "sha256": "3e8c10c34d16edceb1e720745e085ea7227a3995de806587a8231b70bf7a0ecb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36047,
+    "path": "/law/a-proclamation-to-ratify-the-loan-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-2/",
+    "featured_media": 36049,
+    "modified": "2026-11-17T14:08:58"
+  },
+  "paths": {
+    "dir": "law/2016/36047-a-proclamation-to-ratify-the-loan-agreement-between-the-gove",
+    "pdf": "law/2016/36047-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/source.pdf",
+    "metadata": "law/2016/36047-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/metadata.json",
+    "text": "law/2016/36047-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/text.txt",
+    "content": "law/2016/36047-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:01.001Z",
+  "content": {
+    "file": "law/2016/36047-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/content.txt",
+    "chars": 850
+  }
+}

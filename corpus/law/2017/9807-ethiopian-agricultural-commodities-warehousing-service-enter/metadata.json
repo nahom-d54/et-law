@@ -1,0 +1,61 @@
+{
+  "id": 9807,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Agricultural Commodities Warehousing Service Enterprise Dissolution Council of Ministers Regulation",
+    "am": "የኢትዮጵያ የግብርና ምርቶች መጋዘን አገልግሎት ድርጅትን ማፍረሻ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 404/2017 · ደንብ ቁጥር 404/2009",
+  "date": "2017-05-17",
+  "date_ethiopian": "ግንቦት 9፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-agricultural-commodities-warehousing-service-enterprise-dissolution-council-of-ministers-regulation-council-of-ministers-regulation-no-404-2017/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-agricultural-commodities-warehousing-service-enterprise-dissolution-council-of-ministers-regulation-council-of-ministers-regulation-no-404-2017/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Agriculture",
+      "Agriculture & Rural Development",
+      "Commercial & Business",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4217,
+      4508,
+      4453,
+      4491,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9807,
+    "path": "/law/ethiopian-agricultural-commodities-warehousing-service-enterprise-dissolution-council-of-ministers-regulation-council-of-ministers-regulation-no-404-2017/",
+    "featured_media": 9828,
+    "modified": "2026-10-23T19:22:10"
+  },
+  "paths": {
+    "dir": "law/2017/9807-ethiopian-agricultural-commodities-warehousing-service-enter",
+    "pdf": "law/2017/9807-ethiopian-agricultural-commodities-warehousing-service-enter/source.pdf",
+    "metadata": "law/2017/9807-ethiopian-agricultural-commodities-warehousing-service-enter/metadata.json",
+    "text": "law/2017/9807-ethiopian-agricultural-commodities-warehousing-service-enter/text.txt",
+    "content": "law/2017/9807-ethiopian-agricultural-commodities-warehousing-service-enter/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:24.535Z",
+  "content": {
+    "file": "law/2017/9807-ethiopian-agricultural-commodities-warehousing-service-enter/content.txt",
+    "chars": 284
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

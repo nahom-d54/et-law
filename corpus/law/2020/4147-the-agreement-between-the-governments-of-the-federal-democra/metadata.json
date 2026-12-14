@@ -1,0 +1,63 @@
+{
+  "id": 4147,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Agreement between the Governments of the Federal Democratic Republic of Ethiopia and the State of Qatar on the Promotion and Reciprocal Protection of Investment Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በኳታር መንግስታት መካከል የተፈረመው የኢንቨስትመንት ማስፋፋት እና ጥበቃ ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1212/2020 · አዋጅ ቁጥር 1212/2020",
+  "date": "2020-07-21",
+  "date_ethiopian": "ሐምሌ 14፥ 2012",
+  "ethiopian_year": 2012,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-agreement-between-the-governments-of-the-federal-democratic-republic-of-ethiopia-and-the-state-of-qatar-on-the-promotion-and-reciprocal-protection-of-investment-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-agreement-between-the-governments-of-the-federal-democratic-republic-of-ethiopia-and-the-state-of-qatar-on-the-promotion-and-reciprocal-protection-of-investment-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1212-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Investment & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4506,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1212-2012.pdf",
+    "source": "catalog",
+    "file": "law/2020/4147-the-agreement-between-the-governments-of-the-federal-democra/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 141179,
+    "sha256": "8d24a95857e4d9fa1f18b8b3b874210423ae0a1c8bf2a97f51c6e3a8b095e63e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4147,
+    "path": "/law/the-agreement-between-the-governments-of-the-federal-democratic-republic-of-ethiopia-and-the-state-of-qatar-on-the-promotion-and-reciprocal-protection-of-investment-ratification-proclamation/",
+    "featured_media": 4149,
+    "modified": "2025-05-06T11:49:47"
+  },
+  "paths": {
+    "dir": "law/2020/4147-the-agreement-between-the-governments-of-the-federal-democra",
+    "pdf": "law/2020/4147-the-agreement-between-the-governments-of-the-federal-democra/source.pdf",
+    "metadata": "law/2020/4147-the-agreement-between-the-governments-of-the-federal-democra/metadata.json",
+    "text": "law/2020/4147-the-agreement-between-the-governments-of-the-federal-democra/text.txt",
+    "content": "law/2020/4147-the-agreement-between-the-governments-of-the-federal-democra/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:16:24.920Z",
+  "content": {
+    "file": "law/2020/4147-the-agreement-between-the-governments-of-the-federal-democra/content.txt",
+    "chars": 560
+  }
+}

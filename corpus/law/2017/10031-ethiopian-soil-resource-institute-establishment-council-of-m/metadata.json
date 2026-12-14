@@ -1,0 +1,63 @@
+{
+  "id": 10031,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Soil Resource Institute Establishment Council of Ministers Regulation",
+    "am": "የኢትዮጵያ የአፈር ሀብት ኢንስቲትዩት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 418/2017 · ደንብ ቁጥር 418/2010",
+  "date": "2017-11-24",
+  "date_ethiopian": "ሕዳር 15፥ 2010",
+  "ethiopian_year": 2010,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-soil-resource-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-418-2017/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-soil-resource-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-418-2017/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Environment",
+      "Environment & Natural Resources",
+      "Environmental Protection & Sustainability",
+      "Land & Environment",
+      "Water & Natural Resources Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4202,
+      4500,
+      4476,
+      4456,
+      4478,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10031,
+    "path": "/law/ethiopian-soil-resource-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-418-2017/",
+    "featured_media": 10055,
+    "modified": "2025-04-16T14:59:50"
+  },
+  "paths": {
+    "dir": "law/2017/10031-ethiopian-soil-resource-institute-establishment-council-of-m",
+    "pdf": "law/2017/10031-ethiopian-soil-resource-institute-establishment-council-of-m/source.pdf",
+    "metadata": "law/2017/10031-ethiopian-soil-resource-institute-establishment-council-of-m/metadata.json",
+    "text": "law/2017/10031-ethiopian-soil-resource-institute-establishment-council-of-m/text.txt",
+    "content": "law/2017/10031-ethiopian-soil-resource-institute-establishment-council-of-m/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:57.554Z",
+  "content": {
+    "file": "law/2017/10031-ethiopian-soil-resource-institute-establishment-council-of-m/content.txt",
+    "chars": 1688
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

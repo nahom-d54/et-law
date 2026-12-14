@@ -1,0 +1,75 @@
+{
+  "id": 9833,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Definition of Powers, Duties and Organization of the Customs  Commission Regulation",
+    "am": "የጉምሩክ ኮሚሽንን ተግባር፣ ኃላፊነት እና አደረጃጀት ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 437/2018 · ደንብ ቁጥር  437/2011",
+  "date": "2018-12-17",
+  "date_ethiopian": "ታህሳስ 8፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/definition-of-powers-duties-and-organization-of-the-customs-commission-regulation-council-of-ministers-regulation-no-437-2018/",
+    "canonical": "https://justice.gov.et/am/law/definition-of-powers-duties-and-organization-of-the-customs-commission-regulation-council-of-ministers-regulation-no-437-2018/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-437-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Corporate Governance",
+      "Customs",
+      "Customs & Tariffs",
+      "Export & Import Regulations",
+      "Investment & Trade Regulations",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4439,
+      4770,
+      4303,
+      4605,
+      4602,
+      4491,
+      4443,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-437-2011.pdf",
+    "source": "catalog",
+    "file": "law/2018/9833-definition-of-powers-duties-and-organization-of-the-customs/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 962219,
+    "sha256": "60d5360785ae2352aa595bfe9a51a441cbbb42f9ec9af7b79590d59dd52e986c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9833,
+    "path": "/law/definition-of-powers-duties-and-organization-of-the-customs-commission-regulation-council-of-ministers-regulation-no-437-2018/",
+    "featured_media": 9840,
+    "modified": "2025-04-16T05:30:32"
+  },
+  "paths": {
+    "dir": "law/2018/9833-definition-of-powers-duties-and-organization-of-the-customs",
+    "pdf": "law/2018/9833-definition-of-powers-duties-and-organization-of-the-customs/source.pdf",
+    "metadata": "law/2018/9833-definition-of-powers-duties-and-organization-of-the-customs/metadata.json",
+    "text": "law/2018/9833-definition-of-powers-duties-and-organization-of-the-customs/text.txt",
+    "content": "law/2018/9833-definition-of-powers-duties-and-organization-of-the-customs/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:27.245Z",
+  "content": {
+    "file": "law/2018/9833-definition-of-powers-duties-and-organization-of-the-customs/content.txt",
+    "chars": 476
+  }
+}

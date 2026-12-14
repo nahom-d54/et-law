@@ -1,0 +1,55 @@
+{
+  "id": 5762,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Treaty of Friendship and Cooperation between the Government of the Federal Democratic Republic of Ethiopia and the Government of the Republic of Senegal Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በሴኔጋል ሪፐብሊክ መንግስት መካከል የተፈረመውን የወዳጅነትና የትብብር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 928/2016 · አዋጅ ቁጥር 928/2008",
+  "date": "2016-02-16",
+  "date_ethiopian": "የካቲት 8፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/treaty-of-friendship-and-cooperation-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-senegal-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/treaty-of-friendship-and-cooperation-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-senegal-ratification-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5762,
+    "path": "/law/treaty-of-friendship-and-cooperation-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-senegal-ratification-proclamation/",
+    "featured_media": 5764,
+    "modified": "2025-04-29T10:10:04"
+  },
+  "paths": {
+    "dir": "law/2016/5762-treaty-of-friendship-and-cooperation-between-the-government",
+    "pdf": "law/2016/5762-treaty-of-friendship-and-cooperation-between-the-government/source.pdf",
+    "metadata": "law/2016/5762-treaty-of-friendship-and-cooperation-between-the-government/metadata.json",
+    "text": "law/2016/5762-treaty-of-friendship-and-cooperation-between-the-government/text.txt",
+    "content": "law/2016/5762-treaty-of-friendship-and-cooperation-between-the-government/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:16.005Z",
+  "content": {
+    "file": "law/2016/5762-treaty-of-friendship-and-cooperation-between-the-government/content.txt",
+    "chars": 574
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

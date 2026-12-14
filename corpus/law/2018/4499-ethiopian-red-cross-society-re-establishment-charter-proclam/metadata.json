@@ -1,0 +1,63 @@
+{
+  "id": 4499,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Red Cross Society Re-Establishment Charter Proclamation",
+    "am": "የኢትዮጵያ ቀይ መስቀል ማኅበርን እንደገና ለማቋቋም የወጣ ቻርተር አዋጅ"
+  },
+  "document_number": "Proclamation No. 1067/2018 · አዋጅ ቁጥር 1067/2010",
+  "date": "2018-01-26",
+  "date_ethiopian": "ጥር 18፥ 2010",
+  "ethiopian_year": 2010,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-red-cross-society-re-establishment-charter-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-red-cross-society-re-establishment-charter-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1067-2010.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Health & Humanitarian Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4515,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1067-2010.pdf",
+    "source": "catalog",
+    "file": "law/2018/4499-ethiopian-red-cross-society-re-establishment-charter-proclam/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 740506,
+    "sha256": "7e252e752140868b29c0a12fba2c25f4f4d08b57c84497d50d1881f6c24f570a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4499,
+    "path": "/law/ethiopian-red-cross-society-re-establishment-charter-proclamation/",
+    "featured_media": 4500,
+    "modified": "2025-05-01T09:40:24"
+  },
+  "paths": {
+    "dir": "law/2018/4499-ethiopian-red-cross-society-re-establishment-charter-proclam",
+    "pdf": "law/2018/4499-ethiopian-red-cross-society-re-establishment-charter-proclam/source.pdf",
+    "metadata": "law/2018/4499-ethiopian-red-cross-society-re-establishment-charter-proclam/metadata.json",
+    "text": "law/2018/4499-ethiopian-red-cross-society-re-establishment-charter-proclam/text.txt",
+    "content": "law/2018/4499-ethiopian-red-cross-society-re-establishment-charter-proclam/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:06.386Z",
+  "content": {
+    "file": "law/2018/4499-ethiopian-red-cross-society-re-establishment-charter-proclam/content.txt",
+    "chars": 2045
+  }
+}

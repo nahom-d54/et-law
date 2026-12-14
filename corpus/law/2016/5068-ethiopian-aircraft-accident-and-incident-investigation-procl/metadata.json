@@ -1,0 +1,63 @@
+{
+  "id": 5068,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Aircraft Accident and Incident Investigation Proclamation",
+    "am": "የኢትዮጵያ የአውሮፕላን አደጋ እና የአደጋ አጋጣሚ ምርመራ አዋጅ"
+  },
+  "document_number": "Proclamation No. 957/2016 · አዋጅ ቁጥር 957/2008",
+  "date": "2016-07-07",
+  "date_ethiopian": "ሐምሌ 5፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-aircraft-accident-and-incident-investigation-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-aircraft-accident-and-incident-investigation-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-957-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Public Safety & Security",
+      "Transport & Aviation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4556,
+      4472,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-957-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/5068-ethiopian-aircraft-accident-and-incident-investigation-procl/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 601548,
+    "sha256": "148aa8ec281c30f07bcbb71cf613a5bf6be58ff6bed40f85ec3300efb83be311"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5068,
+    "path": "/law/ethiopian-aircraft-accident-and-incident-investigation-proclamation/",
+    "featured_media": 5070,
+    "modified": "2025-04-29T11:09:10"
+  },
+  "paths": {
+    "dir": "law/2016/5068-ethiopian-aircraft-accident-and-incident-investigation-procl",
+    "pdf": "law/2016/5068-ethiopian-aircraft-accident-and-incident-investigation-procl/source.pdf",
+    "metadata": "law/2016/5068-ethiopian-aircraft-accident-and-incident-investigation-procl/metadata.json",
+    "text": "law/2016/5068-ethiopian-aircraft-accident-and-incident-investigation-procl/text.txt",
+    "content": "law/2016/5068-ethiopian-aircraft-accident-and-incident-investigation-procl/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:46.543Z",
+  "content": {
+    "file": "law/2016/5068-ethiopian-aircraft-accident-and-incident-investigation-procl/content.txt",
+    "chars": 863
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 36071,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Tax Administration Proclamation",
+    "am": "የፌደራል የታክስ አስተዳደር አዋጅ"
+  },
+  "document_number": "Proclamation No. 983/2016 · አዋጅ ቁጥር 983/2008",
+  "date": "2016-08-20",
+  "date_ethiopian": "ነሐሴ 14÷ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-tax-administration-proclamation-3/",
+    "canonical": "https://justice.gov.et/am/law/federal-tax-administration-proclamation-3/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/08/983.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4490,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/08/983.pdf",
+    "source": "catalog",
+    "file": "law/2016/36071-federal-tax-administration-proclamation-3/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7521457,
+    "sha256": "cb7600783aeabdfc3dfa3b09dfd3b31dfc0a874fdbd0be2cf013cbb16d528581"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36071,
+    "path": "/law/federal-tax-administration-proclamation-3/",
+    "featured_media": 36072,
+    "modified": "2026-11-17T14:09:01"
+  },
+  "paths": {
+    "dir": "law/2016/36071-federal-tax-administration-proclamation-3",
+    "pdf": "law/2016/36071-federal-tax-administration-proclamation-3/source.pdf",
+    "metadata": "law/2016/36071-federal-tax-administration-proclamation-3/metadata.json",
+    "text": "law/2016/36071-federal-tax-administration-proclamation-3/text.txt",
+    "content": "law/2016/36071-federal-tax-administration-proclamation-3/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:59.419Z",
+  "content": {
+    "file": "law/2016/36071-federal-tax-administration-proclamation-3/content.txt",
+    "chars": 707
+  }
+}

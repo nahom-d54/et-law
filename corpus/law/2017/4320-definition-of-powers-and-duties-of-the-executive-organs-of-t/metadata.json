@@ -1,0 +1,55 @@
+{
+  "id": 4320,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Provide for the Amendment of the Definition of Power and Duties of the Executive Organs of the Government of the Federal Democratic Republic of Ethiopia Proclamation",
+    "am": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት አስፈፃሚ አካላትን ሥልጣንና ተግባር መወሰኛ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 1021/2017 · አዋጅ ቁጥር 1021/2009",
+  "date": "2017-06-16",
+  "date_ethiopian": "ሰኔ 9፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-government-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-government-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Legislative Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4595,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4320,
+    "path": "/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-government-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation/",
+    "featured_media": 4322,
+    "modified": "2025-04-29T16:58:11"
+  },
+  "paths": {
+    "dir": "law/2017/4320-definition-of-powers-and-duties-of-the-executive-organs-of-t",
+    "pdf": "law/2017/4320-definition-of-powers-and-duties-of-the-executive-organs-of-t/source.pdf",
+    "metadata": "law/2017/4320-definition-of-powers-and-duties-of-the-executive-organs-of-t/metadata.json",
+    "text": "law/2017/4320-definition-of-powers-and-duties-of-the-executive-organs-of-t/text.txt",
+    "content": "law/2017/4320-definition-of-powers-and-duties-of-the-executive-organs-of-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:31.991Z",
+  "content": {
+    "file": "law/2017/4320-definition-of-powers-and-duties-of-the-executive-organs-of-t/content.txt",
+    "chars": 359
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

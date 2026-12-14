@@ -1,0 +1,61 @@
+{
+  "id": 3040,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Microfinance Business (Amendment) Proclamation",
+    "am": "የአነስተኛ ፋይናንስ ሥራ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 1164/2019 · አዋጅ ቁጥር 1164/2012",
+  "date": "2020-01-09",
+  "date_ethiopian": "ታህሣሥ 30፥ 2012",
+  "ethiopian_year": 2012,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/microfinance-business-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/microfinance-business-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1164-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Banking & Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4492,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1164-2012.pdf",
+    "source": "catalog",
+    "file": "law/2020/3040-microfinance-business-amendment-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 611810,
+    "sha256": "0c4205d8c80802a5ab2d9f653aa8f582d35e1e19bcac8d7f99c039ceb4612a27"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 3040,
+    "path": "/law/microfinance-business-amendment-proclamation/",
+    "featured_media": 3060,
+    "modified": "2025-05-04T21:58:36"
+  },
+  "paths": {
+    "dir": "law/2020/3040-microfinance-business-amendment-proclamation",
+    "pdf": "law/2020/3040-microfinance-business-amendment-proclamation/source.pdf",
+    "metadata": "law/2020/3040-microfinance-business-amendment-proclamation/metadata.json",
+    "text": "law/2020/3040-microfinance-business-amendment-proclamation/text.txt",
+    "content": "law/2020/3040-microfinance-business-amendment-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:15:49.380Z",
+  "content": {
+    "file": "law/2020/3040-microfinance-business-amendment-proclamation/content.txt",
+    "chars": 249
+  }
+}

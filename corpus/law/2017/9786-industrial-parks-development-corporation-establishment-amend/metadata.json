@@ -1,0 +1,65 @@
+{
+  "id": 9786,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Industrial Parks' Development Corporation Establishment (Amendment) Council of Ministers Regulation",
+    "am": "የኢንዱስትሪ ፓርኮች ልማት ኮርፖሬሽንን ለማቋቋም የወጣ የሚኒስትሮች ምክር ቤት (ማሻሻያ) ደንብ"
+  },
+  "document_number": "Regulation No. 402/2017 · ደንብ ቁጥር 402/2009",
+  "date": "2017-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/industrial-parks-development-corporation-establishment-amendment-council-of-ministers-regulation-council-of-ministers-regulation-no-402-2017/",
+    "canonical": "https://justice.gov.et/am/law/industrial-parks-development-corporation-establishment-amendment-council-of-ministers-regulation-council-of-ministers-regulation-no-402-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-402-2009.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Industry & Manufacturing",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4773,
+      4491,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-402-2009.pdf",
+    "source": "catalog",
+    "file": "law/2017/9786-industrial-parks-development-corporation-establishment-amend/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 516259,
+    "sha256": "5dd972f8e52afa167442448f44ee5f0db37101764a734dd6231cbe1fab18c9cd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9786,
+    "path": "/law/industrial-parks-development-corporation-establishment-amendment-council-of-ministers-regulation-council-of-ministers-regulation-no-402-2017/",
+    "featured_media": 9792,
+    "modified": "2025-08-22T12:48:41"
+  },
+  "paths": {
+    "dir": "law/2017/9786-industrial-parks-development-corporation-establishment-amend",
+    "pdf": "law/2017/9786-industrial-parks-development-corporation-establishment-amend/source.pdf",
+    "metadata": "law/2017/9786-industrial-parks-development-corporation-establishment-amend/metadata.json",
+    "text": "law/2017/9786-industrial-parks-development-corporation-establishment-amend/text.txt",
+    "content": "law/2017/9786-industrial-parks-development-corporation-establishment-amend/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:23.190Z",
+  "content": {
+    "file": "law/2017/9786-industrial-parks-development-corporation-establishment-amend/content.txt",
+    "chars": 343
+  }
+}

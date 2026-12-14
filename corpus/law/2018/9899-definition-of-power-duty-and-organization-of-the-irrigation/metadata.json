@@ -1,0 +1,69 @@
+{
+  "id": 9899,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Definition of Power, duty and organization of the  Irrigation Development Commission Regulation",
+    "am": "የመስኖ ልማት ኮሚሽንን ሥልጣን፣ ተግባር እና  አደረጃጀት ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት  ደንብ"
+  },
+  "document_number": "Regulation No. 444/2018 · ደንብ ቁጥር 444/2011",
+  "date": "2018-12-28",
+  "date_ethiopian": "ታህሳስ 19፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/definition-of-power-duty-and-organization-of-the-irrigation-development-commission-council-of-ministers-regulation-council-of-ministers-regulation-no-444-2018/",
+    "canonical": "https://justice.gov.et/am/law/definition-of-power-duty-and-organization-of-the-irrigation-development-commission-council-of-ministers-regulation-council-of-ministers-regulation-no-444-2018/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-444-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Agriculture",
+      "Agriculture & Land Use",
+      "Agriculture & Rural Development",
+      "Land & Environment",
+      "Water & Natural Resources Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4217,
+      4557,
+      4508,
+      4456,
+      4478,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-444-2011.pdf",
+    "source": "catalog",
+    "file": "law/2018/9899-definition-of-power-duty-and-organization-of-the-irrigation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 935365,
+    "sha256": "57579c44a69deec35ce30e4895b9583a980750e21146481205eead256111349e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9899,
+    "path": "/law/definition-of-power-duty-and-organization-of-the-irrigation-development-commission-council-of-ministers-regulation-council-of-ministers-regulation-no-444-2018/",
+    "featured_media": 9900,
+    "modified": "2025-04-16T16:54:13"
+  },
+  "paths": {
+    "dir": "law/2018/9899-definition-of-power-duty-and-organization-of-the-irrigation",
+    "pdf": "law/2018/9899-definition-of-power-duty-and-organization-of-the-irrigation/source.pdf",
+    "metadata": "law/2018/9899-definition-of-power-duty-and-organization-of-the-irrigation/metadata.json",
+    "text": "law/2018/9899-definition-of-power-duty-and-organization-of-the-irrigation/text.txt",
+    "content": "law/2018/9899-definition-of-power-duty-and-organization-of-the-irrigation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:30.635Z",
+  "content": {
+    "file": "law/2018/9899-definition-of-power-duty-and-organization-of-the-irrigation/content.txt",
+    "chars": 226
+  }
+}

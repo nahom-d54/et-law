@@ -1,0 +1,63 @@
+{
+  "id": 10516,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Armauer Hansen Research Institute Establishment Council of Ministers Regulation",
+    "am": "የአርማወር ሐንሰን የምርምር ኢንስቲትዩት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 376/2016 · ደንብ ቁጥር 376/2008",
+  "date": "2016-02-19",
+  "date_ethiopian": "የካቲት 11፥2008",
+  "ethiopian_year": 2008,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/armauer-hansen-research-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-376-2016/",
+    "canonical": "https://justice.gov.et/am/law/armauer-hansen-research-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-376-2016/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Health & Pharmaceuticals",
+      "Research and Development",
+      "Science & Technology",
+      "Technology & Innovation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4470,
+      4760,
+      4518,
+      4886,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10516,
+    "path": "/law/armauer-hansen-research-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-376-2016/",
+    "featured_media": 10524,
+    "modified": "2025-04-12T05:25:31"
+  },
+  "paths": {
+    "dir": "law/2016/10516-armauer-hansen-research-institute-establishment-council-of-m",
+    "pdf": "law/2016/10516-armauer-hansen-research-institute-establishment-council-of-m/source.pdf",
+    "metadata": "law/2016/10516-armauer-hansen-research-institute-establishment-council-of-m/metadata.json",
+    "text": "law/2016/10516-armauer-hansen-research-institute-establishment-council-of-m/text.txt",
+    "content": "law/2016/10516-armauer-hansen-research-institute-establishment-council-of-m/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:18.394Z",
+  "content": {
+    "file": "law/2016/10516-armauer-hansen-research-institute-establishment-council-of-m/content.txt",
+    "chars": 237
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

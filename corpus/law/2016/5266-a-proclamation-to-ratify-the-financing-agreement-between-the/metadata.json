@@ -1,0 +1,61 @@
+{
+  "id": 5266,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Financing Agreement for the Public Financial Management Project Ratification Proclamation",
+    "am": "ለመንግስት ፋይናንስ አስተዳደር ፕሮጀክት ማሰፈፀሚያ የሚውል ብድር ከዓለም ዓቀፍ የልማት ማህበር ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 953/2016 · አዋጅ ቁጥር 953/2008",
+  "date": "2016-05-13",
+  "date_ethiopian": "ግንቦት 5፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-financing-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-2/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-financing-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-953-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Financial Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4883,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-953-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/5266-a-proclamation-to-ratify-the-financing-agreement-between-the/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 292775,
+    "sha256": "22879e33097ad3fa8ed46f8550b9712dcfd52f75f262a947220313cf72ff3027"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5266,
+    "path": "/law/a-proclamation-to-ratify-the-financing-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-2/",
+    "featured_media": 5296,
+    "modified": "2025-04-29T11:04:18"
+  },
+  "paths": {
+    "dir": "law/2016/5266-a-proclamation-to-ratify-the-financing-agreement-between-the",
+    "pdf": "law/2016/5266-a-proclamation-to-ratify-the-financing-agreement-between-the/source.pdf",
+    "metadata": "law/2016/5266-a-proclamation-to-ratify-the-financing-agreement-between-the/metadata.json",
+    "text": "law/2016/5266-a-proclamation-to-ratify-the-financing-agreement-between-the/text.txt",
+    "content": "law/2016/5266-a-proclamation-to-ratify-the-financing-agreement-between-the/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:33.563Z",
+  "content": {
+    "file": "law/2016/5266-a-proclamation-to-ratify-the-financing-agreement-between-the/content.txt",
+    "chars": 774
+  }
+}

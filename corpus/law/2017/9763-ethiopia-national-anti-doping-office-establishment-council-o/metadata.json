@@ -1,0 +1,59 @@
+{
+  "id": 9763,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopia National Anti-Doping Office Establishment Council of Ministers Regulation",
+    "am": "የኢትዮጵያ ብሔራዊ ፀረ-አበረታች ቅመሞች ጽሕፈት ቤት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 400/2017 · ደንብ ቁጥር 400/2009",
+  "date": "2017-03-24",
+  "date_ethiopian": "መጋቢት 15፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopia-national-anti-doping-office-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-400-2017/",
+    "canonical": "https://justice.gov.et/am/law/ethiopia-national-anti-doping-office-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-400-2017/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Law Enforcement & Policing",
+      "Sports & Recreation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4470,
+      4608,
+      4562,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9763,
+    "path": "/law/ethiopia-national-anti-doping-office-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-400-2017/",
+    "featured_media": 9774,
+    "modified": "2025-04-16T05:02:09"
+  },
+  "paths": {
+    "dir": "law/2017/9763-ethiopia-national-anti-doping-office-establishment-council-o",
+    "pdf": "law/2017/9763-ethiopia-national-anti-doping-office-establishment-council-o/source.pdf",
+    "metadata": "law/2017/9763-ethiopia-national-anti-doping-office-establishment-council-o/metadata.json",
+    "text": "law/2017/9763-ethiopia-national-anti-doping-office-establishment-council-o/text.txt",
+    "content": "law/2017/9763-ethiopia-national-anti-doping-office-establishment-council-o/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:21.311Z",
+  "content": {
+    "file": "law/2017/9763-ethiopia-national-anti-doping-office-establishment-council-o/content.txt",
+    "chars": 504
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

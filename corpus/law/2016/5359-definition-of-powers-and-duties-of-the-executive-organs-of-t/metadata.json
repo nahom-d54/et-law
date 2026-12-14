@@ -1,0 +1,55 @@
+{
+  "id": 5359,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Definition of Powers and Duties of the Executive Organs of the Federal Democratic Republic of Ethiopia (Amendment) Proclamation",
+    "am": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ አስፈጻሚ አካላትን ስልጣንና ተግባር መወሰኛ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 942 /2016 · አዋጅ ቁጥር 942 /2008",
+  "date": "2016-05-02",
+  "date_ethiopian": "ሚያዚያ 24፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Legislative Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4595,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5359,
+    "path": "/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation/",
+    "featured_media": 5360,
+    "modified": "2025-04-29T10:35:59"
+  },
+  "paths": {
+    "dir": "law/2016/5359-definition-of-powers-and-duties-of-the-executive-organs-of-t",
+    "pdf": "law/2016/5359-definition-of-powers-and-duties-of-the-executive-organs-of-t/source.pdf",
+    "metadata": "law/2016/5359-definition-of-powers-and-duties-of-the-executive-organs-of-t/metadata.json",
+    "text": "law/2016/5359-definition-of-powers-and-duties-of-the-executive-organs-of-t/text.txt",
+    "content": "law/2016/5359-definition-of-powers-and-duties-of-the-executive-organs-of-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:30.333Z",
+  "content": {
+    "file": "law/2016/5359-definition-of-powers-and-duties-of-the-executive-organs-of-t/content.txt",
+    "chars": 316
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

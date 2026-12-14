@@ -1,0 +1,63 @@
+{
+  "id": 4233,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Export-Import Bank of China Loan Agreement for Addis Ababa Bole International Airport Terminal 1, VIP Terminal, and Associated Works Project Ratification Proclamation",
+    "am": "ለአዲስ አበባ ቦሌ ዓለም አቀፍ አውሮፕላን ማረፊያ ተርሚናል 1፣ የቪ.አይ.ፒ ተርሚናል እና ተዛማጅ ሥራዎች ፕሮጀክት ማስፈፀሚያ የሚውል ብድር ከቻይና የኤክስፖርት-ኢምፖርት ባንክ ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1002/2017 · አዋጅ ቁጥር 1002/2009",
+  "date": "2017-02-22",
+  "date_ethiopian": "የካቲት 15፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/export-import-bank-of-china-loan-agreement-for-addis-ababa-bole-international-airport-terminal-1-vip-terminal-and-associated-works-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/export-import-bank-of-china-loan-agreement-for-addis-ababa-bole-international-airport-terminal-1-vip-terminal-and-associated-works-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1002-2009.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Transport & Aviation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4472,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1002-2009.pdf",
+    "source": "catalog",
+    "file": "law/2017/4233-export-import-bank-of-china-loan-agreement-for-addis-ababa-b/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 295919,
+    "sha256": "a0f3e685939c66d7527a1dadab9b8bc26b5d67a0e1fb4ae5432c6a83a2456fb6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4233,
+    "path": "/law/export-import-bank-of-china-loan-agreement-for-addis-ababa-bole-international-airport-terminal-1-vip-terminal-and-associated-works-project-ratification-proclamation/",
+    "featured_media": 4234,
+    "modified": "2025-04-29T16:22:30"
+  },
+  "paths": {
+    "dir": "law/2017/4233-export-import-bank-of-china-loan-agreement-for-addis-ababa-b",
+    "pdf": "law/2017/4233-export-import-bank-of-china-loan-agreement-for-addis-ababa-b/source.pdf",
+    "metadata": "law/2017/4233-export-import-bank-of-china-loan-agreement-for-addis-ababa-b/metadata.json",
+    "text": "law/2017/4233-export-import-bank-of-china-loan-agreement-for-addis-ababa-b/text.txt",
+    "content": "law/2017/4233-export-import-bank-of-china-loan-agreement-for-addis-ababa-b/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:18.349Z",
+  "content": {
+    "file": "law/2017/4233-export-import-bank-of-china-loan-agreement-for-addis-ababa-b/content.txt",
+    "chars": 832
+  }
+}

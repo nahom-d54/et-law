@@ -1,0 +1,73 @@
+{
+  "id": 9750,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Housing Corporation Establishment Council of Ministers Regulation",
+    "am": "የፌደራል ቤቶች ኮርፖሬሽን ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 398/2017 · ደንብ ቁጥር 398/2009",
+  "date": "2017-03-03",
+  "date_ethiopian": "የካቲት 24፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-housing-corporation-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-398-2017/",
+    "canonical": "https://justice.gov.et/am/law/federal-housing-corporation-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-398-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-398-2009.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative",
+      "Construction & Urban Development",
+      "Land & Environment",
+      "Rural & Urban Land Regulations",
+      "Social & Welfare",
+      "Urban Development"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4439,
+      4560,
+      4456,
+      4475,
+      4576,
+      4583,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-398-2009.pdf",
+    "source": "catalog",
+    "file": "law/2017/9750-federal-housing-corporation-establishment-council-of-ministe/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 300811,
+    "sha256": "a70e8c2ab162ed3f59d0a3b29eb949ee400cc4be04709bee74b29de375ea805d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9750,
+    "path": "/law/federal-housing-corporation-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-398-2017/",
+    "featured_media": 9751,
+    "modified": "2025-08-22T12:47:16"
+  },
+  "paths": {
+    "dir": "law/2017/9750-federal-housing-corporation-establishment-council-of-ministe",
+    "pdf": "law/2017/9750-federal-housing-corporation-establishment-council-of-ministe/source.pdf",
+    "metadata": "law/2017/9750-federal-housing-corporation-establishment-council-of-ministe/metadata.json",
+    "text": "law/2017/9750-federal-housing-corporation-establishment-council-of-ministe/text.txt",
+    "content": "law/2017/9750-federal-housing-corporation-establishment-council-of-ministe/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:18.790Z",
+  "content": {
+    "file": "law/2017/9750-federal-housing-corporation-establishment-council-of-ministe/content.txt",
+    "chars": 279
+  }
+}

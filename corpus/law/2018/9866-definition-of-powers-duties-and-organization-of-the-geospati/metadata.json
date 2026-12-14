@@ -1,0 +1,65 @@
+{
+  "id": 9866,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Definition of Powers, Duties and Organization of the Geospatial Information Institute Regulation",
+    "am": "የጂኦ-ስፓሺያል ኢንፎርሜሽን ኢንስቲትዩትን ተግባር፣ ኃላፊነት እና አደረጃጀት ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 440/2018 · ደንብ ቁጥር 440/2011",
+  "date": "2018-12-25",
+  "date_ethiopian": "ታህሳስ 16፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/definition-of-powers-duties-and-organization-of-the-geospatial-information-institute-regulation-council-of-ministers-regulation-no-440-2018/",
+    "canonical": "https://justice.gov.et/am/law/definition-of-powers-duties-and-organization-of-the-geospatial-information-institute-regulation-council-of-ministers-regulation-no-440-2018/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-440-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations",
+      "Science & Technology",
+      "Space Science and Aerospace"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4599,
+      4518,
+      4764,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-440-2011.pdf",
+    "source": "catalog",
+    "file": "law/2018/9866-definition-of-powers-duties-and-organization-of-the-geospati/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 379883,
+    "sha256": "03512b4a0a2e7330f14e4c9b235a3a626325a036e1db2a2553f67b6baab5d8f3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9866,
+    "path": "/law/definition-of-powers-duties-and-organization-of-the-geospatial-information-institute-regulation-council-of-ministers-regulation-no-440-2018/",
+    "featured_media": 9876,
+    "modified": "2025-04-16T15:03:10"
+  },
+  "paths": {
+    "dir": "law/2018/9866-definition-of-powers-duties-and-organization-of-the-geospati",
+    "pdf": "law/2018/9866-definition-of-powers-duties-and-organization-of-the-geospati/source.pdf",
+    "metadata": "law/2018/9866-definition-of-powers-duties-and-organization-of-the-geospati/metadata.json",
+    "text": "law/2018/9866-definition-of-powers-duties-and-organization-of-the-geospati/text.txt",
+    "content": "law/2018/9866-definition-of-powers-duties-and-organization-of-the-geospati/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:28.668Z",
+  "content": {
+    "file": "law/2018/9866-definition-of-powers-duties-and-organization-of-the-geospati/content.txt",
+    "chars": 593
+  }
+}

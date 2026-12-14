@@ -1,0 +1,63 @@
+{
+  "id": 4865,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Framework Agreement on Cooperation in the Military Field between the Government of the Federal Democratic Republic of Ethiopia and Government of the Republic of Turkey Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በቱርክ ሪፐብሊክ መንግስት መካከል በወታደራዊ መስክ ለመተባበር የተደረገውን የትብብር ስምምነት ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 969/2016 · አዋጅ ቁጥር 969/2008",
+  "date": "2016-08-09",
+  "date_ethiopian": "ነሐሴ 3፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/framework-agreement-on-cooperation-in-the-military-field-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-government-of-the-republic-of-turkey-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/framework-agreement-on-cooperation-in-the-military-field-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-government-of-the-republic-of-turkey-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-969-2008-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade",
+      "National Security"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      4569,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-969-2008-1.pdf",
+    "source": "catalog",
+    "file": "law/2016/4865-framework-agreement-on-cooperation-in-the-military-field-bet/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 300114,
+    "sha256": "981df1cdf39600eeff6b8a333b9c1f5912c48b77624e538002f6a217bdd0ad3a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4865,
+    "path": "/law/framework-agreement-on-cooperation-in-the-military-field-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-government-of-the-republic-of-turkey-ratification-proclamation/",
+    "featured_media": 4867,
+    "modified": "2026-11-17T14:09:13"
+  },
+  "paths": {
+    "dir": "law/2016/4865-framework-agreement-on-cooperation-in-the-military-field-bet",
+    "pdf": "law/2016/4865-framework-agreement-on-cooperation-in-the-military-field-bet/source.pdf",
+    "metadata": "law/2016/4865-framework-agreement-on-cooperation-in-the-military-field-bet/metadata.json",
+    "text": "law/2016/4865-framework-agreement-on-cooperation-in-the-military-field-bet/text.txt",
+    "content": "law/2016/4865-framework-agreement-on-cooperation-in-the-military-field-bet/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:54.677Z",
+  "content": {
+    "file": "law/2016/4865-framework-agreement-on-cooperation-in-the-military-field-bet/content.txt",
+    "chars": 572
+  }
+}

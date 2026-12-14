@@ -1,0 +1,63 @@
+{
+  "id": 3847,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Italian Republic Loan Agreement for Financing the Health Sector Sustainable Development Goals Program-for-Results Ratification Proclamation",
+    "am": "የጤናውን ዘርፍ ዘላቂ የልማት ግቦች ለማሳካት ለሚከናወነው በውጤት ላይ የተመሰረተ ፕሮግራም ማስፈፀሚያ የሚውል ብድር ከጣሊያን ሪፐብሊክ መንግሥት ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1198/2020 · አዋጅ ቁጥር 1198/2012",
+  "date": "2020-05-21",
+  "date_ethiopian": "ግንቦት 14፥ 2012",
+  "ethiopian_year": 2012,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/italian-republic-loan-agreement-for-financing-the-health-sector-sustainable-development-goals-program-for-results-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/italian-republic-loan-agreement-for-financing-the-health-sector-sustainable-development-goals-program-for-results-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1198-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Healthcare Services",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      36327,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1198-2012.pdf",
+    "source": "catalog",
+    "file": "law/2020/3847-italian-republic-loan-agreement-for-financing-the-health-sec/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 523294,
+    "sha256": "ed6b74d2f18ccb984306868ada843fb72b680733718ca8afe7b8844a273ed125"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 3847,
+    "path": "/law/italian-republic-loan-agreement-for-financing-the-health-sector-sustainable-development-goals-program-for-results-ratification-proclamation/",
+    "featured_media": 3848,
+    "modified": "2025-05-04T23:30:17"
+  },
+  "paths": {
+    "dir": "law/2020/3847-italian-republic-loan-agreement-for-financing-the-health-sec",
+    "pdf": "law/2020/3847-italian-republic-loan-agreement-for-financing-the-health-sec/source.pdf",
+    "metadata": "law/2020/3847-italian-republic-loan-agreement-for-financing-the-health-sec/metadata.json",
+    "text": "law/2020/3847-italian-republic-loan-agreement-for-financing-the-health-sec/text.txt",
+    "content": "law/2020/3847-italian-republic-loan-agreement-for-financing-the-health-sec/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:16:15.590Z",
+  "content": {
+    "file": "law/2020/3847-italian-republic-loan-agreement-for-financing-the-health-sec/content.txt",
+    "chars": 805
+  }
+}

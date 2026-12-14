@@ -1,0 +1,59 @@
+{
+  "id": 10513,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Urban Job Creation and Food Security Agency Establishment Council of Ministers Regulation",
+    "am": "የፌዴራል የከተሞች የሥራ ዕድል ፈጠራና የምግብ ዋስትና ኤጀንሲ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 374/2016 · ደንብ ቁጥር 374/2008",
+  "date": "2016-02-16",
+  "date_ethiopian": "የካቲት 8፥2008",
+  "ethiopian_year": 2008,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-urban-job-creation-and-food-security-agency-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-374-2016/",
+    "canonical": "https://justice.gov.et/am/law/federal-urban-job-creation-and-food-security-agency-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-374-2016/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Labor & Employment",
+      "Social & Welfare",
+      "Social Development Programs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4455,
+      4576,
+      4584,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10513,
+    "path": "/law/federal-urban-job-creation-and-food-security-agency-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-374-2016/",
+    "featured_media": 10523,
+    "modified": "2025-04-16T14:56:19"
+  },
+  "paths": {
+    "dir": "law/2016/10513-federal-urban-job-creation-and-food-security-agency-establis",
+    "pdf": "law/2016/10513-federal-urban-job-creation-and-food-security-agency-establis/source.pdf",
+    "metadata": "law/2016/10513-federal-urban-job-creation-and-food-security-agency-establis/metadata.json",
+    "text": "law/2016/10513-federal-urban-job-creation-and-food-security-agency-establis/text.txt",
+    "content": "law/2016/10513-federal-urban-job-creation-and-food-security-agency-establis/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:17.116Z",
+  "content": {
+    "file": "law/2016/10513-federal-urban-job-creation-and-food-security-agency-establis/content.txt",
+    "chars": 237
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

@@ -1,0 +1,63 @@
+{
+  "id": 5251,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Fund for Agricultural Development Additional Financing Agreement for Financing the Pastoral Community Development Project III Ratification Proclamation",
+    "am": "ለሦስተኛው የአርብቶ አደር አካባቢዎች ልማት ፕሮጀክት ማስፈጸሚያ የሚውል ተጨማሪ ብድር ከዓለም አቀፍ የግብርና ልማት ፈንድ ለማግኘት የተፈረመው የብድር ስምምነት ማስፈጸሚያ"
+  },
+  "document_number": "Proclamation No. 956/2016 · አዋጅ ቁጥር 956/2008",
+  "date": "2016-07-12",
+  "date_ethiopian": "ሰኔ 8፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-fund-for-agricultural-development-additional-financing-agreement-for-financing-the-pastoral-community-development-project-iii-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-fund-for-agricultural-development-additional-financing-agreement-for-financing-the-pastoral-community-development-project-iii-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-956-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4557,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-956-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/5251-international-fund-for-agricultural-development-additional-f/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 324058,
+    "sha256": "2c4d2995c2a39c7487de43b3113f24f47ec779be200a4e0f8a5d68095d1c4f1e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5251,
+    "path": "/law/international-fund-for-agricultural-development-additional-financing-agreement-for-financing-the-pastoral-community-development-project-iii-ratification-proclamation/",
+    "featured_media": 5252,
+    "modified": "2025-04-29T11:24:17"
+  },
+  "paths": {
+    "dir": "law/2016/5251-international-fund-for-agricultural-development-additional-f",
+    "pdf": "law/2016/5251-international-fund-for-agricultural-development-additional-f/source.pdf",
+    "metadata": "law/2016/5251-international-fund-for-agricultural-development-additional-f/metadata.json",
+    "text": "law/2016/5251-international-fund-for-agricultural-development-additional-f/text.txt",
+    "content": "law/2016/5251-international-fund-for-agricultural-development-additional-f/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:46.823Z",
+  "content": {
+    "file": "law/2016/5251-international-fund-for-agricultural-development-additional-f/content.txt",
+    "chars": 775
+  }
+}

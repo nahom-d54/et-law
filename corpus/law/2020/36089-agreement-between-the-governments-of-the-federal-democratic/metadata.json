@@ -1,0 +1,61 @@
+{
+  "id": 36089,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Agreement Between the Governments of the Federal Democratic Republic of Ethiopia and the Republic of Djibouti on the Transit of Natural Gas Pipeline Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌደራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በጅቡቲ ሪፐብሊክ መንግስታት መካከል የተፈረመው የተፈጥሮ ጋዝ ማስተላለፊያ በይነ መንግስታዊ ስምምነት ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1175/2020 · አዋጅ ቁጥር 1175/2012",
+  "date": "2020-02-07",
+  "date_ethiopian": "ጥር 29÷ 2012",
+  "ethiopian_year": 2012,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agreement-between-the-governments-of-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-djibouti-on-the-transit-of-natural-gas-pipeline-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/agreement-between-the-governments-of-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-djibouti-on-the-transit-of-natural-gas-pipeline-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/1175.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/1175.pdf",
+    "source": "catalog",
+    "file": "law/2020/36089-agreement-between-the-governments-of-the-federal-democratic/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 747494,
+    "sha256": "e0fe036dcd877e30b0e39c2fe1ef0d271db4ed5a7bd6fb07483f59fa7c8fe5ab"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36089,
+    "path": "/law/agreement-between-the-governments-of-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-djibouti-on-the-transit-of-natural-gas-pipeline-ratification-proclamation/",
+    "featured_media": 36091,
+    "modified": "2025-08-21T17:24:40"
+  },
+  "paths": {
+    "dir": "law/2020/36089-agreement-between-the-governments-of-the-federal-democratic",
+    "pdf": "law/2020/36089-agreement-between-the-governments-of-the-federal-democratic/source.pdf",
+    "metadata": "law/2020/36089-agreement-between-the-governments-of-the-federal-democratic/metadata.json",
+    "text": "law/2020/36089-agreement-between-the-governments-of-the-federal-democratic/text.txt",
+    "content": "law/2020/36089-agreement-between-the-governments-of-the-federal-democratic/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:15:53.777Z",
+  "content": {
+    "file": "law/2020/36089-agreement-between-the-governments-of-the-federal-democratic/content.txt",
+    "chars": 563
+  }
+}

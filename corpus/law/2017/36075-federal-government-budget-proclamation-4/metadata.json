@@ -1,0 +1,57 @@
+{
+  "id": 36075,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Government Budget Proclamation",
+    "am": "የፌደራል መንግሥት የበጀት አዋጅ"
+  },
+  "document_number": "Proclamation No.1047/2017 · አዋጅ ቁጥር1047/2009",
+  "date": "2017-08-31",
+  "date_ethiopian": "ነሐሴ 25÷ 2009",
+  "ethiopian_year": 2009,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-government-budget-proclamation-4/",
+    "canonical": "https://justice.gov.et/am/law/federal-government-budget-proclamation-4/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting",
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      4582,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36075,
+    "path": "/law/federal-government-budget-proclamation-4/",
+    "featured_media": 36077,
+    "modified": "2025-08-21T17:15:40"
+  },
+  "paths": {
+    "dir": "law/2017/36075-federal-government-budget-proclamation-4",
+    "pdf": "law/2017/36075-federal-government-budget-proclamation-4/source.pdf",
+    "metadata": "law/2017/36075-federal-government-budget-proclamation-4/metadata.json",
+    "text": "law/2017/36075-federal-government-budget-proclamation-4/text.txt",
+    "content": "law/2017/36075-federal-government-budget-proclamation-4/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:52.604Z",
+  "content": {
+    "file": "law/2017/36075-federal-government-budget-proclamation-4/content.txt",
+    "chars": 486
+  },
+  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+}

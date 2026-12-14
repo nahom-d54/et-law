@@ -1,0 +1,57 @@
+{
+  "id": 5352,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Prisons Commission Establishment (Amendment) Proclamation",
+    "am": "የፌዴራል ማረሚያ ቤቶች ኮሚሽን ማቋቋሚያ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 945/2016 · አዋጅ ቁጥር 945/2016",
+  "date": "2016-05-02",
+  "date_ethiopian": "ሚያዝያ 24፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-prisons-commission-establishment-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/federal-prisons-commission-establishment-amendment-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Corrections & Prisons",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4780,
+      26425,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5352,
+    "path": "/law/federal-prisons-commission-establishment-amendment-proclamation/",
+    "featured_media": 5353,
+    "modified": "2025-04-29T10:38:40"
+  },
+  "paths": {
+    "dir": "law/2016/5352-federal-prisons-commission-establishment-amendment-proclamat",
+    "pdf": "law/2016/5352-federal-prisons-commission-establishment-amendment-proclamat/source.pdf",
+    "metadata": "law/2016/5352-federal-prisons-commission-establishment-amendment-proclamat/metadata.json",
+    "text": "law/2016/5352-federal-prisons-commission-establishment-amendment-proclamat/text.txt",
+    "content": "law/2016/5352-federal-prisons-commission-establishment-amendment-proclamat/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:27.437Z",
+  "content": {
+    "file": "law/2016/5352-federal-prisons-commission-establishment-amendment-proclamat/content.txt",
+    "chars": 255
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

@@ -1,0 +1,61 @@
+{
+  "id": 4926,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Agreement between the Government of the Federal Democratic Republic of Ethiopia and the Government of Republic of Sudan on Trade, Economic and Technical Cooperation Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስትና በሱዳን ሪፐብሊክ መንግስት መካከል የተደረገው የንግድ፣ ኢኮኖሚና ቴክኒክ ትብብር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 965/2016 · አዋጅ ቁጥር 965/2008",
+  "date": "2016-07-20",
+  "date_ethiopian": "ሐምሌ 13፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-republic-of-sudan-on-trade-economic-and-technical-cooperation-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-republic-of-sudan-on-trade-economic-and-technical-cooperation-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-965-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-965-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/4926-the-agreement-between-the-government-of-the-federal-democrat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 212119,
+    "sha256": "1bfaf361292ac02d4bf36b15e427d4357c25568de9e299bf0fc779c591911c6e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4926,
+    "path": "/law/the-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-republic-of-sudan-on-trade-economic-and-technical-cooperation-ratification-proclamation/",
+    "featured_media": 4933,
+    "modified": "2025-04-29T11:47:00"
+  },
+  "paths": {
+    "dir": "law/2016/4926-the-agreement-between-the-government-of-the-federal-democrat",
+    "pdf": "law/2016/4926-the-agreement-between-the-government-of-the-federal-democrat/source.pdf",
+    "metadata": "law/2016/4926-the-agreement-between-the-government-of-the-federal-democrat/metadata.json",
+    "text": "law/2016/4926-the-agreement-between-the-government-of-the-federal-democrat/text.txt",
+    "content": "law/2016/4926-the-agreement-between-the-government-of-the-federal-democrat/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:47.572Z",
+  "content": {
+    "file": "law/2016/4926-the-agreement-between-the-government-of-the-federal-democrat/content.txt",
+    "chars": 572
+  }
+}

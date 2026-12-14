@@ -1,0 +1,63 @@
+{
+  "id": 5774,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Agreement Between the Government of the Federal Democratic Republic of Ethiopia and the Government of the Republic of Tunisia on the Waiver of Visa Requirements for Holders of Diplomatic, Special, or Service Passports Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዴሞክራሲያዊ ሪፐብሊክ መንግስት እና በቱኒዚያ ሪፐብሊክ መንግስት መካከል የዲፕሎማቲክ  ልዩ ወይም ሰርቪስ ፓስፖርቶች ለያዙ ሰዎች ቪዛን ለማስቀረት የተደረገ የትብብር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 926/2016 · አዋጅ ቁጥር 926/2008",
+  "date": "2016-02-16",
+  "date_ethiopian": "የካቲት 8፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-tunisia-on-the-waiver-of-visa-requirements-for-holders-of-diplomatic-special-or-se/",
+    "canonical": "https://justice.gov.et/am/law/agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-tunisia-on-the-waiver-of-visa-requirements-for-holders-of-diplomatic-special-or-se/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-926-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-926-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/5774-agreement-between-the-government-of-the-federal-democratic-r/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 246019,
+    "sha256": "0f11cf650c4cd04ff0eced5aa2a442a90f5f6c7e6185d37a95539cf6673f64e5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5774,
+    "path": "/law/agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-tunisia-on-the-waiver-of-visa-requirements-for-holders-of-diplomatic-special-or-se/",
+    "featured_media": 5779,
+    "modified": "2025-04-29T10:04:36"
+  },
+  "paths": {
+    "dir": "law/2016/5774-agreement-between-the-government-of-the-federal-democratic-r",
+    "pdf": "law/2016/5774-agreement-between-the-government-of-the-federal-democratic-r/source.pdf",
+    "metadata": "law/2016/5774-agreement-between-the-government-of-the-federal-democratic-r/metadata.json",
+    "text": "law/2016/5774-agreement-between-the-government-of-the-federal-democratic-r/text.txt",
+    "content": "law/2016/5774-agreement-between-the-government-of-the-federal-democratic-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:16.048Z",
+  "content": {
+    "file": "law/2016/5774-agreement-between-the-government-of-the-federal-democratic-r/content.txt",
+    "chars": 633
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 4556,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Commercial Registration and Business Licensing (Amendment) Proclamation",
+    "am": "የንግድ ምዝገባና ፈቃድ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 1150/2019 · አዋጅ ቁጥር 1152/2011",
+  "date": "2019-08-09",
+  "date_ethiopian": "ነሐሴ 3፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/commercial-registration-and-business-licensing-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/commercial-registration-and-business-licensing-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1150-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Corporate & Business Registration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4493,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1150-2011.pdf",
+    "source": "catalog",
+    "file": "law/2019/4556-commercial-registration-and-business-licensing-amendment-pro/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 933849,
+    "sha256": "b28a12c0f456f517cd39a0b1209195084b395d34e009385cb574feef7c8366ba"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4556,
+    "path": "/law/commercial-registration-and-business-licensing-amendment-proclamation/",
+    "featured_media": 4557,
+    "modified": "2025-05-04T21:34:23"
+  },
+  "paths": {
+    "dir": "law/2019/4556-commercial-registration-and-business-licensing-amendment-pro",
+    "pdf": "law/2019/4556-commercial-registration-and-business-licensing-amendment-pro/source.pdf",
+    "metadata": "law/2019/4556-commercial-registration-and-business-licensing-amendment-pro/metadata.json",
+    "text": "law/2019/4556-commercial-registration-and-business-licensing-amendment-pro/text.txt",
+    "content": "law/2019/4556-commercial-registration-and-business-licensing-amendment-pro/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:15:15.956Z",
+  "content": {
+    "file": "law/2019/4556-commercial-registration-and-business-licensing-amendment-pro/content.txt",
+    "chars": 466
+  }
+}

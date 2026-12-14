@@ -1,0 +1,52 @@
+{
+  "id": 36059,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Provide for Geothermal Resources Development",
+    "am": "የጂኦተርማል ሀብት ልማት የወጣ አዋጅ"
+  },
+  "document_number": "981/2016 · 981/2009",
+  "date": "2016-09-16",
+  "date_ethiopian": "መስከረም 6÷ 2009",
+  "ethiopian_year": 2009,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-provide-for-geothermal-resources-development/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-provide-for-geothermal-resources-development/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Renewable Resources"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4502
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36059,
+    "path": "/law/a-proclamation-to-provide-for-geothermal-resources-development/",
+    "featured_media": 36061,
+    "modified": "2025-07-01T17:39:29"
+  },
+  "paths": {
+    "dir": "law/2016/36059-a-proclamation-to-provide-for-geothermal-resources-developme",
+    "pdf": "law/2016/36059-a-proclamation-to-provide-for-geothermal-resources-developme/source.pdf",
+    "metadata": "law/2016/36059-a-proclamation-to-provide-for-geothermal-resources-developme/metadata.json",
+    "text": "law/2016/36059-a-proclamation-to-provide-for-geothermal-resources-developme/text.txt",
+    "content": "law/2016/36059-a-proclamation-to-provide-for-geothermal-resources-developme/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:03.948Z",
+  "content": {
+    "file": "law/2016/36059-a-proclamation-to-provide-for-geothermal-resources-developme/content.txt",
+    "chars": 850
+  },
+  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+}

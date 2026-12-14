@@ -1,0 +1,63 @@
+{
+  "id": 4583,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Agreement on Mutual Visa Exemption for Holders of Diplomatic or Service Passports between the Government of the Federal Democratic Republic of Ethiopia and the Government of the Republic of Cote d’Ivoire Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በኮትዲቯር ሪፐብሊክ መንግስት መካከል የዲፕሎማቲክ ወይም ሰርቪስ ፓስፖርት ለያዙ ሰዎች ቪዛን ለማስቀረት የተፈረመውን የትብብር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1126/2019 · አዋጅ ቁጥር 1126/2011",
+  "date": "2019-04-18",
+  "date_ethiopian": "ሚያዚያ 10፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agreement-on-mutual-visa-exemption-for-holders-of-diplomatic-or-service-passports-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-cote-divoi/",
+    "canonical": "https://justice.gov.et/am/law/agreement-on-mutual-visa-exemption-for-holders-of-diplomatic-or-service-passports-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-cote-divoi/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1126-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Citizenship & Immigration",
+      "National Identity & International Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4768,
+      4505,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1126-2011.pdf",
+    "source": "catalog",
+    "file": "law/2019/4583-agreement-on-mutual-visa-exemption-for-holders-of-diplomatic/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 630231,
+    "sha256": "0fb28c9955661065449c37c38aabfc523fb5907cb5dc5e6b3e265720ab524482"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4583,
+    "path": "/law/agreement-on-mutual-visa-exemption-for-holders-of-diplomatic-or-service-passports-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-cote-divoi/",
+    "featured_media": 4586,
+    "modified": "2025-05-03T22:30:08"
+  },
+  "paths": {
+    "dir": "law/2019/4583-agreement-on-mutual-visa-exemption-for-holders-of-diplomatic",
+    "pdf": "law/2019/4583-agreement-on-mutual-visa-exemption-for-holders-of-diplomatic/source.pdf",
+    "metadata": "law/2019/4583-agreement-on-mutual-visa-exemption-for-holders-of-diplomatic/metadata.json",
+    "text": "law/2019/4583-agreement-on-mutual-visa-exemption-for-holders-of-diplomatic/text.txt",
+    "content": "law/2019/4583-agreement-on-mutual-visa-exemption-for-holders-of-diplomatic/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:14:46.209Z",
+  "content": {
+    "file": "law/2019/4583-agreement-on-mutual-visa-exemption-for-holders-of-diplomatic/content.txt",
+    "chars": 630
+  }
+}

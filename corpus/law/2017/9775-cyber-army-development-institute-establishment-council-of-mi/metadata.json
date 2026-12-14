@@ -1,0 +1,59 @@
+{
+  "id": 9775,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Cyber Army Development Institute Establishment Council of Ministers Regulation",
+    "am": "የሳይበር ሠራዊት ልማት ኢንስትቲዩት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 401 /2017 · ደንብ ቁጥር 401/2009",
+  "date": "2017-05-04",
+  "date_ethiopian": "ሚያዚያ 26፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/cyber-army-development-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-401-2017/",
+    "canonical": "https://justice.gov.et/am/law/cyber-army-development-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-401-2017/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Cybersecurity",
+      "Information and Communication Technology (ICT)",
+      "Science & Technology"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4783,
+      4762,
+      4518,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9775,
+    "path": "/law/cyber-army-development-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-401-2017/",
+    "featured_media": 9784,
+    "modified": "2025-04-16T14:58:58"
+  },
+  "paths": {
+    "dir": "law/2017/9775-cyber-army-development-institute-establishment-council-of-mi",
+    "pdf": "law/2017/9775-cyber-army-development-institute-establishment-council-of-mi/source.pdf",
+    "metadata": "law/2017/9775-cyber-army-development-institute-establishment-council-of-mi/metadata.json",
+    "text": "law/2017/9775-cyber-army-development-institute-establishment-council-of-mi/text.txt",
+    "content": "law/2017/9775-cyber-army-development-institute-establishment-council-of-mi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:22.822Z",
+  "content": {
+    "file": "law/2017/9775-cyber-army-development-institute-establishment-council-of-mi/content.txt",
+    "chars": 373
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

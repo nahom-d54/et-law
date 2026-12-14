@@ -1,0 +1,65 @@
+{
+  "id": 4355,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Japan International Co-operation Agency Agreement for Financing Women Entrepreneurship Development Program Ratification Proclamation",
+    "am": "ለሴቶች የንግድ ስራ ፈጠራ ብቃት ማሳደጊያ ፕሮግራም ማስፈፀሚያ የሚውል ብድር ከጃፓን ዓለም አቀፍ የትብብር ድርጅት ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1029/2017 · አዋጅ ቁጥር 1029/2009",
+  "date": "2017-07-14",
+  "date_ethiopian": "ሐምሌ 7፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/japan-international-co-operation-agency-agreement-for-financing-women-entrepreneurship-development-program-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/japan-international-co-operation-agency-agreement-for-financing-women-entrepreneurship-development-program-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1029-2009.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Entrepreneurship & Small Business Development",
+      "Gender Equality",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4586,
+      4577,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1029-2009.pdf",
+    "source": "catalog",
+    "file": "law/2017/4355-japan-international-co-operation-agency-agreement-for-financ/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 370382,
+    "sha256": "c55ba74886530cb3a8d82178b46769f141d6d232993a1c25ea856918dfbb8a69"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4355,
+    "path": "/law/japan-international-co-operation-agency-agreement-for-financing-women-entrepreneurship-development-program-ratification-proclamation/",
+    "featured_media": 4356,
+    "modified": "2025-04-29T17:08:39"
+  },
+  "paths": {
+    "dir": "law/2017/4355-japan-international-co-operation-agency-agreement-for-financ",
+    "pdf": "law/2017/4355-japan-international-co-operation-agency-agreement-for-financ/source.pdf",
+    "metadata": "law/2017/4355-japan-international-co-operation-agency-agreement-for-financ/metadata.json",
+    "text": "law/2017/4355-japan-international-co-operation-agency-agreement-for-financ/text.txt",
+    "content": "law/2017/4355-japan-international-co-operation-agency-agreement-for-financ/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:40.996Z",
+  "content": {
+    "file": "law/2017/4355-japan-international-co-operation-agency-agreement-for-financ/content.txt",
+    "chars": 800
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 5711,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Rights and Benefits of Outgoing Heads of State and Government, Senior Government Officials, Members of Parliament, and Judges (Amendment) Proclamation",
+    "am": "ከኃላፊነት የተነሱ የሀገርና የመንግስት መሪዎች፣ ከፍተኛ የመንግስት ኃላፊዎች፣ የምክር ቤት አባሎች እና ዳኞች የሚያገኟቸውን መብቶችና ጥቅሞች መወሰኛ (ማሻሻያ)"
+  },
+  "document_number": "Proclamation No. 934 /2016 · አዋጅ ቁጥር 934 /2008",
+  "date": "2016-02-16",
+  "date_ethiopian": "የካቲት 8፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/rights-and-benefits-of-outgoing-heads-of-state-and-government-senior-government-officials-members-of-parliament-and-judges-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/rights-and-benefits-of-outgoing-heads-of-state-and-government-senior-government-officials-members-of-parliament-and-judges-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-934-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Public Service & Governance",
+      "Social Security & Pensions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4443,
+      4483,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-934-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/5711-rights-and-benefits-of-outgoing-heads-of-state-and-governmen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 292738,
+    "sha256": "bda82f526d856899b6aab5a448a077bdab38befdd2b09d0c33944a7a9f6159b1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5711,
+    "path": "/law/rights-and-benefits-of-outgoing-heads-of-state-and-government-senior-government-officials-members-of-parliament-and-judges-amendment-proclamation/",
+    "featured_media": 5718,
+    "modified": "2025-04-29T10:23:05"
+  },
+  "paths": {
+    "dir": "law/2016/5711-rights-and-benefits-of-outgoing-heads-of-state-and-governmen",
+    "pdf": "law/2016/5711-rights-and-benefits-of-outgoing-heads-of-state-and-governmen/source.pdf",
+    "metadata": "law/2016/5711-rights-and-benefits-of-outgoing-heads-of-state-and-governmen/metadata.json",
+    "text": "law/2016/5711-rights-and-benefits-of-outgoing-heads-of-state-and-governmen/text.txt",
+    "content": "law/2016/5711-rights-and-benefits-of-outgoing-heads-of-state-and-governmen/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:12:15.172Z",
+  "content": {
+    "file": "law/2016/5711-rights-and-benefits-of-outgoing-heads-of-state-and-governmen/content.txt",
+    "chars": 348
+  }
+}

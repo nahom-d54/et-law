@@ -1,0 +1,63 @@
+{
+  "id": 4036,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "African Development Bank Loan Agreement for the Mekelle-Dallol and Semera-Afdera Power Supply for Industrial Development and Access Scale-up Project, Ratification Proclamation",
+    "am": "ለመቀሌ-ዳሎል እና ሠመራ-አፍዴራ የኤሌክትሪክ ኃይል ማስተላለፊያ ፕሮጀክት ማስፈፀሚያ የሚውል ብድር ከአፍሪካ ልማት ባንክ ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 998/2017 · አዋጅ ቁጥር 998/2009",
+  "date": "2017-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/african-development-bank-loan-agreement-for-the-mekelle-dallol-and-semera-afdera-power-supply-for-industrial-development-and-access-scale-up-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/african-development-bank-loan-agreement-for-the-mekelle-dallol-and-semera-afdera-power-supply-for-industrial-development-and-access-scale-up-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-998-2009.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy & Utilities",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4517,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-998-2009.pdf",
+    "source": "catalog",
+    "file": "law/2017/4036-african-development-bank-loan-agreement-for-the-mekelle-dall/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 235523,
+    "sha256": "e174e040f9c272321633bea5b29917b571dbf39c715cd0dd022332d39ed86559"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4036,
+    "path": "/law/african-development-bank-loan-agreement-for-the-mekelle-dallol-and-semera-afdera-power-supply-for-industrial-development-and-access-scale-up-project-ratification-proclamation/",
+    "featured_media": 4037,
+    "modified": "2025-04-29T13:14:37"
+  },
+  "paths": {
+    "dir": "law/2017/4036-african-development-bank-loan-agreement-for-the-mekelle-dall",
+    "pdf": "law/2017/4036-african-development-bank-loan-agreement-for-the-mekelle-dall/source.pdf",
+    "metadata": "law/2017/4036-african-development-bank-loan-agreement-for-the-mekelle-dall/metadata.json",
+    "text": "law/2017/4036-african-development-bank-loan-agreement-for-the-mekelle-dall/text.txt",
+    "content": "law/2017/4036-african-development-bank-loan-agreement-for-the-mekelle-dall/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:20.586Z",
+  "content": {
+    "file": "law/2017/4036-african-development-bank-loan-agreement-for-the-mekelle-dall/content.txt",
+    "chars": 871
+  }
+}

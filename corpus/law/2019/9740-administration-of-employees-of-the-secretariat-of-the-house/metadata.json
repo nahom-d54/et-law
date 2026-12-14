@@ -1,0 +1,67 @@
+{
+  "id": 9740,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Administration of Employees of the Secretariat of the  House of Peoples’ Representatives Regulation",
+    "am": "የህዝብ ተወካዮች ምክር ቤት ጽህፈት ቤት የሠራተኞች አስተዳደር ደንብ"
+  },
+  "document_number": "Regulation No. 10/2019 · ደንብ ቁጥር 10/2011",
+  "date": "2019-08-12",
+  "date_ethiopian": "ነሐሴ 6፥ 2011",
+  "ethiopian_year": 2011,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/administration-of-employees-of-the-secretariat-of-the-house-of-peoples-representatives-regulation-regulation-no-10-2019/",
+    "canonical": "https://justice.gov.et/am/law/administration-of-employees-of-the-secretariat-of-the-house-of-peoples-representatives-regulation-regulation-no-10-2019/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-10-2011.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Labor & Employment",
+      "Public Service & Governance",
+      "Public Service Employment"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4455,
+      4443,
+      4566,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-10-2011.pdf",
+    "source": "catalog",
+    "file": "law/2019/9740-administration-of-employees-of-the-secretariat-of-the-house/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1087026,
+    "sha256": "7071a26e1d221fff76f0383b00046edd49c8abfc9ae7b84449367b945af92c1b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9740,
+    "path": "/law/administration-of-employees-of-the-secretariat-of-the-house-of-peoples-representatives-regulation-regulation-no-10-2019/",
+    "featured_media": 9748,
+    "modified": "2025-04-16T09:03:28"
+  },
+  "paths": {
+    "dir": "law/2019/9740-administration-of-employees-of-the-secretariat-of-the-house",
+    "pdf": "law/2019/9740-administration-of-employees-of-the-secretariat-of-the-house/source.pdf",
+    "metadata": "law/2019/9740-administration-of-employees-of-the-secretariat-of-the-house/metadata.json",
+    "text": "law/2019/9740-administration-of-employees-of-the-secretariat-of-the-house/text.txt",
+    "content": "law/2019/9740-administration-of-employees-of-the-secretariat-of-the-house/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:15:28.909Z",
+  "content": {
+    "file": "law/2019/9740-administration-of-employees-of-the-secretariat-of-the-house/content.txt",
+    "chars": 959
+  }
+}

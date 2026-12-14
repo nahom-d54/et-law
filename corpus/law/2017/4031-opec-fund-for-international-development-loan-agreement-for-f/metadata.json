@@ -1,0 +1,63 @@
+{
+  "id": 4031,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "OPEC Fund for International Development Loan Agreement for Financing the Hamusit-Estie Road Project, Ratification Proclamation",
+    "am": "ለሀሙሲት-እስቴ የመንገድ ፕሮጀክት ማስፈፀሚያ የሚውል ብድር ከነዳጅ አምራችና ላኪ አገራት ፈንድ ለዓለም አቀፍ ልማት ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 997/2017 · አዋጅ ቁጥር 997/2009",
+  "date": "2017-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/opec-fund-for-international-development-loan-agreement-for-financing-the-hamusit-estie-road-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/opec-fund-for-international-development-loan-agreement-for-financing-the-hamusit-estie-road-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-997-2009.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Transport and Logistics"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      4553,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-997-2009.pdf",
+    "source": "catalog",
+    "file": "law/2017/4031-opec-fund-for-international-development-loan-agreement-for-f/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 233677,
+    "sha256": "dd65eb98c20f235b1d3986f2f32be7674b4cdebbdfe2c258849836171ccce441"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4031,
+    "path": "/law/opec-fund-for-international-development-loan-agreement-for-financing-the-hamusit-estie-road-project-ratification-proclamation/",
+    "featured_media": 4033,
+    "modified": "2025-04-29T13:13:54"
+  },
+  "paths": {
+    "dir": "law/2017/4031-opec-fund-for-international-development-loan-agreement-for-f",
+    "pdf": "law/2017/4031-opec-fund-for-international-development-loan-agreement-for-f/source.pdf",
+    "metadata": "law/2017/4031-opec-fund-for-international-development-loan-agreement-for-f/metadata.json",
+    "text": "law/2017/4031-opec-fund-for-international-development-loan-agreement-for-f/text.txt",
+    "content": "law/2017/4031-opec-fund-for-international-development-loan-agreement-for-f/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:19.548Z",
+  "content": {
+    "file": "law/2017/4031-opec-fund-for-international-development-loan-agreement-for-f/content.txt",
+    "chars": 775
+  }
+}

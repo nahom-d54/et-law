@@ -1,0 +1,59 @@
+{
+  "id": 9718,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Space Science and Technology Council and Institute Establishment Council of Ministers Regulation",
+    "am": "ኢትዮጵያ ስፔስ ሳይንስና ቴክኖሎጂ ምክር ቤት እና  ኢንስቲትዩት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 393/2016 · ደንብ ቁጥር 393/2009",
+  "date": "2016-11-01",
+  "date_ethiopian": "ህዳር 7፥ 2009",
+  "ethiopian_year": 2009,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-space-science-and-technology-council-and-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-393-2016/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-space-science-and-technology-council-and-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-393-2016/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Science & Technology",
+      "Space Science and Aerospace",
+      "Telecommunications & Media"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4518,
+      4764,
+      4469,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9718,
+    "path": "/law/ethiopian-space-science-and-technology-council-and-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-393-2016/",
+    "featured_media": 9724,
+    "modified": "2026-10-23T19:22:03"
+  },
+  "paths": {
+    "dir": "law/2016/9718-ethiopian-space-science-and-technology-council-and-institute",
+    "pdf": "law/2016/9718-ethiopian-space-science-and-technology-council-and-institute/source.pdf",
+    "metadata": "law/2016/9718-ethiopian-space-science-and-technology-council-and-institute/metadata.json",
+    "text": "law/2016/9718-ethiopian-space-science-and-technology-council-and-institute/text.txt",
+    "content": "law/2016/9718-ethiopian-space-science-and-technology-council-and-institute/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:13:10.002Z",
+  "content": {
+    "file": "law/2016/9718-ethiopian-space-science-and-technology-council-and-institute/content.txt",
+    "chars": 219
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}
