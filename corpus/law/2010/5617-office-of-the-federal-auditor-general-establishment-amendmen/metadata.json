@@ -1,0 +1,69 @@
+{
+  "id": 5617,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Office of the Federal Auditor General Establishment (Amendment) Proclamation",
+    "am": "የፌዴራል ዋና ኦዲተር መስሪያ ቤት ማቋቋሚያ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 669/2010 · አዋጅ ቁጥር  669/2002",
+  "date": "2010-05-11",
+  "date_ethiopian": "ግንቦት 3፥ 2002",
+  "ethiopian_year": 2002,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/office-of-the-federal-auditor-general-establishment-amendment-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/office-of-the-federal-auditor-general-establishment-amendment-proclamation-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2010/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-669-2002.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative",
+      "Courts & Judicial System",
+      "Dispute Resolution & Judiciary",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4439,
+      4465,
+      4458,
+      4443,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2010/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-669-2002.pdf",
+    "source": "catalog",
+    "file": "law/2010/5617-office-of-the-federal-auditor-general-establishment-amendmen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 301014,
+    "sha256": "78c5f7839d3a1ff7e55ab5c79f4249d3c1233a0602ed740c6e55f259a7d7a623"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5617,
+    "path": "/law/office-of-the-federal-auditor-general-establishment-amendment-proclamation-2/",
+    "featured_media": 13925,
+    "modified": "2025-04-27T22:07:26"
+  },
+  "paths": {
+    "dir": "law/2010/5617-office-of-the-federal-auditor-general-establishment-amendmen",
+    "pdf": "law/2010/5617-office-of-the-federal-auditor-general-establishment-amendmen/source.pdf",
+    "metadata": "law/2010/5617-office-of-the-federal-auditor-general-establishment-amendmen/metadata.json",
+    "text": "law/2010/5617-office-of-the-federal-auditor-general-establishment-amendmen/text.txt",
+    "content": "law/2010/5617-office-of-the-federal-auditor-general-establishment-amendmen/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:46.995Z",
+  "content": {
+    "file": "law/2010/5617-office-of-the-federal-auditor-general-establishment-amendmen/content.txt",
+    "chars": 1753
+  }
+}

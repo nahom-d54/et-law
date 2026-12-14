@@ -1,0 +1,61 @@
+{
+  "id": 35731,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Financing Agreement Between the Federal Democratic Republic of Ethiopia and the International Development Association",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በዓለም ዐቀፍ የልማት ማኅበር መካከል የተደረገውን የብድር ስምምነት ለማፅደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 667/2010 · አዋጅ ቁጥር 667/2002",
+  "date": "2010-03-19",
+  "date_ethiopian": "መጋቢት 10፥ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-financing-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-financing-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/06/667-international-development-association-financing-agreement-for-ae.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loan and Development Programs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26026,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/06/667-international-development-association-financing-agreement-for-ae.pdf",
+    "source": "catalog",
+    "file": "law/2010/35731-a-proclamation-to-ratify-the-financing-agreement-between-the/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 490417,
+    "sha256": "806ba2dbc1d2d2d011854b8bbba7601cc34e1eea207ca402cad1e7e124ed5f72"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35731,
+    "path": "/law/a-proclamation-to-ratify-the-financing-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association/",
+    "featured_media": 35734,
+    "modified": "2026-11-17T14:33:00"
+  },
+  "paths": {
+    "dir": "law/2010/35731-a-proclamation-to-ratify-the-financing-agreement-between-the",
+    "pdf": "law/2010/35731-a-proclamation-to-ratify-the-financing-agreement-between-the/source.pdf",
+    "metadata": "law/2010/35731-a-proclamation-to-ratify-the-financing-agreement-between-the/metadata.json",
+    "text": "law/2010/35731-a-proclamation-to-ratify-the-financing-agreement-between-the/text.txt",
+    "content": "law/2010/35731-a-proclamation-to-ratify-the-financing-agreement-between-the/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:43.779Z",
+  "content": {
+    "file": "law/2010/35731-a-proclamation-to-ratify-the-financing-agreement-between-the/content.txt",
+    "chars": 787
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": 6421,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Sports Commission Establishment Proclamation",
+    "am": "የስፖርት ኮሚሽን ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 692/2010 · አዋጅ ቁጥር 692/2003",
+  "date": "2010-10-27",
+  "date_ethiopian": "ጥቅምት 17፥ 2003",
+  "ethiopian_year": 2003,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/sports-commission-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/sports-commission-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2010/10/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-692-2003.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative",
+      "Public Service & Governance",
+      "Sports & Recreation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4439,
+      4443,
+      4562,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2010/10/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-692-2003.pdf",
+    "source": "catalog",
+    "file": "law/2010/6421-sports-commission-establishment-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 15667785,
+    "sha256": "549de5566210335edb1197192ae21265633b773d3b485544494d1f7fe983b17a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6421,
+    "path": "/law/sports-commission-establishment-proclamation/",
+    "featured_media": 13268,
+    "modified": "2025-04-27T22:34:36"
+  },
+  "paths": {
+    "dir": "law/2010/6421-sports-commission-establishment-proclamation",
+    "pdf": "law/2010/6421-sports-commission-establishment-proclamation/source.pdf",
+    "metadata": "law/2010/6421-sports-commission-establishment-proclamation/metadata.json",
+    "text": "law/2010/6421-sports-commission-establishment-proclamation/text.txt",
+    "content": "law/2010/6421-sports-commission-establishment-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:05:58.827Z",
+  "content": {
+    "file": "law/2010/6421-sports-commission-establishment-proclamation/content.txt",
+    "chars": 651
+  }
+}

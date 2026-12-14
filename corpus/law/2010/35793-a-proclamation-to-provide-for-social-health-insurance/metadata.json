@@ -1,0 +1,57 @@
+{
+  "id": 35793,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Provide for Social Health Insurance",
+    "am": "ስለማኅበራዊ ጤና መድኅን የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 690/2002 · አዋጅ ቁጥር 690/2002",
+  "date": "2010-08-19",
+  "date_ethiopian": "ነሐሴ 3÷ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-provide-for-social-health-insurance/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-provide-for-social-health-insurance/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Health & Safety",
+      "Social Security & Pensions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4572,
+      4483,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35793,
+    "path": "/law/a-proclamation-to-provide-for-social-health-insurance/",
+    "featured_media": 35795,
+    "modified": "2026-11-17T14:22:16"
+  },
+  "paths": {
+    "dir": "law/2010/35793-a-proclamation-to-provide-for-social-health-insurance",
+    "pdf": "law/2010/35793-a-proclamation-to-provide-for-social-health-insurance/source.pdf",
+    "metadata": "law/2010/35793-a-proclamation-to-provide-for-social-health-insurance/metadata.json",
+    "text": "law/2010/35793-a-proclamation-to-provide-for-social-health-insurance/text.txt",
+    "content": "law/2010/35793-a-proclamation-to-provide-for-social-health-insurance/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:05:49.376Z",
+  "content": {
+    "file": "law/2010/35793-a-proclamation-to-provide-for-social-health-insurance/content.txt",
+    "chars": 602
+  },
+  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+}

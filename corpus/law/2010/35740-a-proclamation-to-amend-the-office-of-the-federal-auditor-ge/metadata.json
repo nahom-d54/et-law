@@ -1,0 +1,61 @@
+{
+  "id": 35740,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Amend the Office of the Federal Auditor General Establishment Proclamation",
+    "am": "የፌዴራል ዋና ኦዲተር መሥሪያ ቤት ማቋቋሚያ አዋጅን ለማሻሻል የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 669/2010 · አዋጅ ቁጥር 669/2002",
+  "date": "2010-05-11",
+  "date_ethiopian": "ግንቦት 03፥ 2010",
+  "ethiopian_year": 2010,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-amend-the-office-of-the-federal-auditor-general-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-amend-the-office-of-the-federal-auditor-general-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/06/669.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4582,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/06/669.pdf",
+    "source": "catalog",
+    "file": "law/2010/35740-a-proclamation-to-amend-the-office-of-the-federal-auditor-ge/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 301014,
+    "sha256": "78c5f7839d3a1ff7e55ab5c79f4249d3c1233a0602ed740c6e55f259a7d7a623"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35740,
+    "path": "/law/a-proclamation-to-amend-the-office-of-the-federal-auditor-general-establishment-proclamation/",
+    "featured_media": 35742,
+    "modified": "2026-11-17T14:23:43"
+  },
+  "paths": {
+    "dir": "law/2010/35740-a-proclamation-to-amend-the-office-of-the-federal-auditor-ge",
+    "pdf": "law/2010/35740-a-proclamation-to-amend-the-office-of-the-federal-auditor-ge/source.pdf",
+    "metadata": "law/2010/35740-a-proclamation-to-amend-the-office-of-the-federal-auditor-ge/metadata.json",
+    "text": "law/2010/35740-a-proclamation-to-amend-the-office-of-the-federal-auditor-ge/text.txt",
+    "content": "law/2010/35740-a-proclamation-to-amend-the-office-of-the-federal-auditor-ge/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:47.734Z",
+  "content": {
+    "file": "law/2010/35740-a-proclamation-to-amend-the-office-of-the-federal-auditor-ge/content.txt",
+    "chars": 1688
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 35787,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Loan Agreement Between the Federal Democratic Republic of Ethiopia and the International Development Association",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በዓለም አቀፍ የልማት ማህበር መካከል የተደረገውን የብድር ስምምነት ለማፅደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 688/2010 · አዋጅ ቁጥር 688/2002",
+  "date": "2010-07-16",
+  "date_ethiopian": "ሐምሌ 9÷ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-2/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/06/688.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loan and Development Programs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26026,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/06/688.pdf",
+    "source": "catalog",
+    "file": "law/2010/35787-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 152947,
+    "sha256": "2ae02120f4223932e6e90934df000a1b8753523258f1de818b2380a7da5f3442"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35787,
+    "path": "/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-2/",
+    "featured_media": 35789,
+    "modified": "2026-11-17T14:23:20"
+  },
+  "paths": {
+    "dir": "law/2010/35787-a-proclamation-to-ratify-the-loan-agreement-between-the-fede",
+    "pdf": "law/2010/35787-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/source.pdf",
+    "metadata": "law/2010/35787-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/metadata.json",
+    "text": "law/2010/35787-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/text.txt",
+    "content": "law/2010/35787-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:59.878Z",
+  "content": {
+    "file": "law/2010/35787-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/content.txt",
+    "chars": 849
+  }
+}

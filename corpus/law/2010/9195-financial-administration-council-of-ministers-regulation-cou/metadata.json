@@ -1,0 +1,61 @@
+{
+  "id": 9195,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Financial Administration Council of Ministers Regulation",
+    "am": "የፋይናንስ አስተዳደር የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 190/2010 · ደንብ ቁጥር 190/2002",
+  "date": "2010-10-04",
+  "date_ethiopian": "መስከረም 24፥ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/financial-administration-council-of-ministers-regulation-council-of-ministers-regulation-no-190-2010/",
+    "canonical": "https://justice.gov.et/am/law/financial-administration-council-of-ministers-regulation-council-of-ministers-regulation-no-190-2010/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Financial Management",
+      "Public Finance",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4883,
+      4582,
+      4443,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9195,
+    "path": "/law/financial-administration-council-of-ministers-regulation-council-of-ministers-regulation-no-190-2010/",
+    "featured_media": 9208,
+    "modified": "2025-04-16T04:21:38"
+  },
+  "paths": {
+    "dir": "law/2010/9195-financial-administration-council-of-ministers-regulation-cou",
+    "pdf": "law/2010/9195-financial-administration-council-of-ministers-regulation-cou/source.pdf",
+    "metadata": "law/2010/9195-financial-administration-council-of-ministers-regulation-cou/metadata.json",
+    "text": "law/2010/9195-financial-administration-council-of-ministers-regulation-cou/text.txt",
+    "content": "law/2010/9195-financial-administration-council-of-ministers-regulation-cou/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:05:57.639Z",
+  "content": {
+    "file": "law/2010/9195-financial-administration-council-of-ministers-regulation-cou/content.txt",
+    "chars": 328
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

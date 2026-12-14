@@ -1,0 +1,61 @@
+{
+  "id": 5746,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Mining Operations Proclamation",
+    "am": "የማዕድን ስራዎች አዋጅ"
+  },
+  "document_number": "Proclamation No. 678/2010 · አዋጅ ቁጥር 678/2002",
+  "date": "2010-08-04",
+  "date_ethiopian": "ሐምሌ 28፥ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/mining-operations-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/mining-operations-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy & Mining",
+      "Environment & Natural Resources",
+      "Land & Environment",
+      "Land Tenure & Ownership"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4473,
+      4500,
+      4456,
+      4474,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5746,
+    "path": "/law/mining-operations-proclamation/",
+    "featured_media": 13947,
+    "modified": "2025-03-30T19:23:55"
+  },
+  "paths": {
+    "dir": "law/2010/5746-mining-operations-proclamation",
+    "pdf": "law/2010/5746-mining-operations-proclamation/source.pdf",
+    "metadata": "law/2010/5746-mining-operations-proclamation/metadata.json",
+    "text": "law/2010/5746-mining-operations-proclamation/text.txt",
+    "content": "law/2010/5746-mining-operations-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:05:33.328Z",
+  "content": {
+    "file": "law/2010/5746-mining-operations-proclamation/content.txt",
+    "chars": 896
+  },
+  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+}

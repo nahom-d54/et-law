@@ -1,0 +1,61 @@
+{
+  "id": 35770,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Promote Sustainable Development of Mineral Resources",
+    "am": "ዘላቂ የሆነ የማዕድን ሃብት ልማት ለማምጣት የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 678/2010 · አዋጅ ቁጥር 678/2002",
+  "date": "2010-08-04",
+  "date_ethiopian": "ሐምሌ 28÷ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-promote-sustainable-development-of-mineral-resources/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-promote-sustainable-development-of-mineral-resources/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/06/678.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy & Mining"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4473,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/06/678.pdf",
+    "source": "catalog",
+    "file": "law/2010/35770-a-proclamation-to-promote-sustainable-development-of-mineral/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 24681135,
+    "sha256": "85dd97e1682d410e1f5d114b1e683e9ac632adb05f52b3b179d1dec450b98099"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35770,
+    "path": "/law/a-proclamation-to-promote-sustainable-development-of-mineral-resources/",
+    "featured_media": 35772,
+    "modified": "2026-11-17T14:22:22"
+  },
+  "paths": {
+    "dir": "law/2010/35770-a-proclamation-to-promote-sustainable-development-of-mineral",
+    "pdf": "law/2010/35770-a-proclamation-to-promote-sustainable-development-of-mineral/source.pdf",
+    "metadata": "law/2010/35770-a-proclamation-to-promote-sustainable-development-of-mineral/metadata.json",
+    "text": "law/2010/35770-a-proclamation-to-promote-sustainable-development-of-mineral/text.txt",
+    "content": "law/2010/35770-a-proclamation-to-promote-sustainable-development-of-mineral/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:05:34.002Z",
+  "content": {
+    "file": "law/2010/35770-a-proclamation-to-promote-sustainable-development-of-mineral/content.txt",
+    "chars": 803
+  }
+}

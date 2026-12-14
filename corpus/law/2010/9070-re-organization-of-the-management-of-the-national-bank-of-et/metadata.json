@@ -1,0 +1,71 @@
+{
+  "id": 9070,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Re-Organization of the Management of the National Bank of Ethiopia Council of Ministers Regulation",
+    "am": "የኢትዮጵያ ብሔራዊ ባንክ አስተዳደርን እንደገና ለማደራጀት የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 172/2009 · ደንብ ቁጥር 172/2002",
+  "date": "2010-02-12",
+  "date_ethiopian": "የካቲት 5፥ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/re-organization-of-the-management-of-the-national-bank-of-ethiopia-council-of-ministers-regulation-council-of-ministers-regulation-no-172-2009/",
+    "canonical": "https://justice.gov.et/am/law/re-organization-of-the-management-of-the-national-bank-of-ethiopia-council-of-ministers-regulation-council-of-ministers-regulation-no-172-2009/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-172-2002.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Banking & Finance",
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Financial Management",
+      "Financial Services",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4492,
+      4453,
+      4439,
+      4883,
+      4579,
+      4443,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-172-2002.pdf",
+    "source": "catalog",
+    "file": "law/2010/9070-re-organization-of-the-management-of-the-national-bank-of-et/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2764856,
+    "sha256": "f6552bb73b51dee27ecd0574e191d35ba16134fe7d7f5affec8f7fc6ec90483a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9070,
+    "path": "/law/re-organization-of-the-management-of-the-national-bank-of-ethiopia-council-of-ministers-regulation-council-of-ministers-regulation-no-172-2009/",
+    "featured_media": 9075,
+    "modified": "2025-04-16T04:15:33"
+  },
+  "paths": {
+    "dir": "law/2010/9070-re-organization-of-the-management-of-the-national-bank-of-et",
+    "pdf": "law/2010/9070-re-organization-of-the-management-of-the-national-bank-of-et/source.pdf",
+    "metadata": "law/2010/9070-re-organization-of-the-management-of-the-national-bank-of-et/metadata.json",
+    "text": "law/2010/9070-re-organization-of-the-management-of-the-national-bank-of-et/text.txt",
+    "content": "law/2010/9070-re-organization-of-the-management-of-the-national-bank-of-et/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:41.836Z",
+  "content": {
+    "file": "law/2010/9070-re-organization-of-the-management-of-the-national-bank-of-et/content.txt",
+    "chars": 262
+  }
+}

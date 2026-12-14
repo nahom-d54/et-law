@@ -1,0 +1,69 @@
+{
+  "id": 9062,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Electric Power Corporation Re-Establishment Council of Ministers Regulation",
+    "am": "የኢትዮጵያ ኤሌክትሪክ ኃይል ኮርፖሬሽን እንደገና ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 170/2009 · ደንብ ቁጥር 170/2002",
+  "date": "2010-02-12",
+  "date_ethiopian": "የካቲት 5፥ 2002",
+  "ethiopian_year": 2002,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-electric-power-corporation-re-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-170-2009/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-electric-power-corporation-re-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-170-2009/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-170-2002.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Energy",
+      "Energy & Mining",
+      "Energy & Utilities",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4218,
+      4473,
+      4517,
+      4443,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-170-2002.pdf",
+    "source": "catalog",
+    "file": "law/2010/9062-ethiopian-electric-power-corporation-re-establishment-counci/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2907260,
+    "sha256": "fc2e59005d55e09d709c6a5db050ab4bab44e95006c8925bb34153449dc66da9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9062,
+    "path": "/law/ethiopian-electric-power-corporation-re-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-170-2009/",
+    "featured_media": 9063,
+    "modified": "2025-04-02T05:52:58"
+  },
+  "paths": {
+    "dir": "law/2010/9062-ethiopian-electric-power-corporation-re-establishment-counci",
+    "pdf": "law/2010/9062-ethiopian-electric-power-corporation-re-establishment-counci/source.pdf",
+    "metadata": "law/2010/9062-ethiopian-electric-power-corporation-re-establishment-counci/metadata.json",
+    "text": "law/2010/9062-ethiopian-electric-power-corporation-re-establishment-counci/text.txt",
+    "content": "law/2010/9062-ethiopian-electric-power-corporation-re-establishment-counci/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:41.348Z",
+  "content": {
+    "file": "law/2010/9062-ethiopian-electric-power-corporation-re-establishment-counci/content.txt",
+    "chars": 283
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "id": 9109,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Information Technology Park Corporation Establishment Council of Ministers Regulation",
+    "am": "የኢንፎርሜሽን ቴክኖሎጂ ፓርክ ኮርፖሬሽን ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 177/2010 · ደንብ ቁጥር 177/2002",
+  "date": "2010-05-21",
+  "date_ethiopian": "ግንቦት 13፥ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/information-technology-park-corporation-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-177-2010/",
+    "canonical": "https://justice.gov.et/am/law/information-technology-park-corporation-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-177-2010/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-177-2002.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Information and Communication Technology (ICT)",
+      "Information and Communications Technology (ICT) Regulations",
+      "Science & Technology",
+      "Telecommunications & Media"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4762,
+      4599,
+      4518,
+      4469,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-177-2002.pdf",
+    "source": "catalog",
+    "file": "law/2010/9109-information-technology-park-corporation-establishment-counci/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1390806,
+    "sha256": "1ecfb746e25cc67d4af3e0462f4229c66b11fee63e3bf2ba18aa3af0edff63ed"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9109,
+    "path": "/law/information-technology-park-corporation-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-177-2010/",
+    "featured_media": 9110,
+    "modified": "2026-10-23T19:21:19"
+  },
+  "paths": {
+    "dir": "law/2010/9109-information-technology-park-corporation-establishment-counci",
+    "pdf": "law/2010/9109-information-technology-park-corporation-establishment-counci/source.pdf",
+    "metadata": "law/2010/9109-information-technology-park-corporation-establishment-counci/metadata.json",
+    "text": "law/2010/9109-information-technology-park-corporation-establishment-counci/text.txt",
+    "content": "law/2010/9109-information-technology-park-corporation-establishment-counci/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:48.553Z",
+  "content": {
+    "file": "law/2010/9109-information-technology-park-corporation-establishment-counci/content.txt",
+    "chars": 284
+  }
+}

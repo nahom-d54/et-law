@@ -1,0 +1,57 @@
+{
+  "id": 35805,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Amend the Definition of Powers and Duties of the Executive Organs of the Federal Democratic Republic of Ethiopia Proclamation",
+    "am": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ አስፈጻሚ አካላትን ሥልጣንና ተግባር ለመወሰን የወጣውን አዋጅ ለማሻሻል የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 723/2010 · አዋጅ ቁጥር 723/2002",
+  "date": "2010-12-02",
+  "date_ethiopian": "ኅዳር 12÷ 2002",
+  "ethiopian_year": 2002,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-amend-the-definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-amend-the-definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4443,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35805,
+    "path": "/law/a-proclamation-to-amend-the-definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
+    "featured_media": 35807,
+    "modified": "2026-11-17T14:22:04"
+  },
+  "paths": {
+    "dir": "law/2010/35805-a-proclamation-to-amend-the-definition-of-powers-and-duties",
+    "pdf": "law/2010/35805-a-proclamation-to-amend-the-definition-of-powers-and-duties/source.pdf",
+    "metadata": "law/2010/35805-a-proclamation-to-amend-the-definition-of-powers-and-duties/metadata.json",
+    "text": "law/2010/35805-a-proclamation-to-amend-the-definition-of-powers-and-duties/text.txt",
+    "content": "law/2010/35805-a-proclamation-to-amend-the-definition-of-powers-and-duties/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:07.957Z",
+  "content": {
+    "file": "law/2010/35805-a-proclamation-to-amend-the-definition-of-powers-and-duties/content.txt",
+    "chars": 329
+  },
+  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+}

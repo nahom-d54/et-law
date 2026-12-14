@@ -1,0 +1,67 @@
+{
+  "id": 38042,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Justice and Legal Research and Training Institute Establishment Proclamation No. 1071/2018",
+    "am": "የፌደራል የፍትህና የሕግ ምርምር እናሥልጠና ኢንስቲትዩት ማቋቋሚያ አዋጅ ቁጥር 1071/2010"
+  },
+  "document_number": "Proclamation No. 1071/2018 · አዋጅ ቁጥር 1071/2010",
+  "date": "2010-02-02",
+  "date_ethiopian": "ጥር 25 ፥2010",
+  "ethiopian_year": 2010,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/1071-2010-federal-justice-and-legal-research-and-training-institute-establishment-proclamation-no-1071-2018/",
+    "canonical": "https://justice.gov.et/am/law/1071-2010-federal-justice-and-legal-research-and-training-institute-establishment-proclamation-no-1071-2018/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/08/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1071-2010.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Education",
+      "Education & Training",
+      "Legal & Judicial",
+      "Legal Research & Education"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4205,
+      4590,
+      4784,
+      4787,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/08/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1071-2010.pdf",
+    "source": "catalog",
+    "file": "law/2010/38042-1071-2010-federal-justice-and-legal-research-and-training-in/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 333596,
+    "sha256": "c785bb9fc8352529dfc7fb205bc160a2024b218fe1d2843be8621074dbeafa91"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 38042,
+    "path": "/law/1071-2010-federal-justice-and-legal-research-and-training-institute-establishment-proclamation-no-1071-2018/",
+    "featured_media": 38045,
+    "modified": "2026-11-17T14:33:05"
+  },
+  "paths": {
+    "dir": "law/2010/38042-1071-2010-federal-justice-and-legal-research-and-training-in",
+    "pdf": "law/2010/38042-1071-2010-federal-justice-and-legal-research-and-training-in/source.pdf",
+    "metadata": "law/2010/38042-1071-2010-federal-justice-and-legal-research-and-training-in/metadata.json",
+    "text": "law/2010/38042-1071-2010-federal-justice-and-legal-research-and-training-in/text.txt",
+    "content": "law/2010/38042-1071-2010-federal-justice-and-legal-research-and-training-in/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:40.068Z",
+  "content": {
+    "file": "law/2010/38042-1071-2010-federal-justice-and-legal-research-and-training-in/content.txt",
+    "chars": 1639
+  }
+}

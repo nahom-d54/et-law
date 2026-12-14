@@ -1,0 +1,63 @@
+{
+  "id": 5454,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "African Development Fund Loan Agreement for Financing Hawassa-Agere Mariam Road Project Ratification Proclamation",
+    "am": "ለሐዋሳ አገረ-ማርያም የመንገድ ፕሮጀክት ማስፈፀሚያ ከአፍሪካ ልማት ፈንድ ጋር የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 739/2012 · አዋጅ ቁጥር 739/2004",
+  "date": "2010-05-28",
+  "date_ethiopian": "ግንቦት 20፥ 2004",
+  "ethiopian_year": 2004,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/african-development-fund-loan-agreement-for-financing-hawassa-agere-mariam-road-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/african-development-fund-loan-agreement-for-financing-hawassa-agere-mariam-road-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-739-2004.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Development",
+      "Transportation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4242,
+      4315,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-739-2004.pdf",
+    "source": "catalog",
+    "file": "law/2010/5454-african-development-fund-loan-agreement-for-financing-hawass/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 222912,
+    "sha256": "f3fe345d5c5b944d8b78d3600800f80459cbfd2896ca7f5953adfe17c2854987"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5454,
+    "path": "/law/african-development-fund-loan-agreement-for-financing-hawassa-agere-mariam-road-project-ratification-proclamation/",
+    "featured_media": 5455,
+    "modified": "2025-04-30T01:02:48"
+  },
+  "paths": {
+    "dir": "law/2010/5454-african-development-fund-loan-agreement-for-financing-hawass",
+    "pdf": "law/2010/5454-african-development-fund-loan-agreement-for-financing-hawass/source.pdf",
+    "metadata": "law/2010/5454-african-development-fund-loan-agreement-for-financing-hawass/metadata.json",
+    "text": "law/2010/5454-african-development-fund-loan-agreement-for-financing-hawass/text.txt",
+    "content": "law/2010/5454-african-development-fund-loan-agreement-for-financing-hawass/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:50.517Z",
+  "content": {
+    "file": "law/2010/5454-african-development-fund-loan-agreement-for-financing-hawass/content.txt",
+    "chars": 748
+  }
+}

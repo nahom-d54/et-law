@@ -1,0 +1,67 @@
+{
+  "id": 10003,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Wolkite University Establishment Council of Ministers Regulation",
+    "am": "ወልቅጤ ዩኒቨርሲቲን ለማቋቋም የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 219/2011 · ደንብ ቁጥር 219/2003",
+  "date": "2011-05-16",
+  "date_ethiopian": "ግንቦት 8፥ 2003",
+  "ethiopian_year": 2003,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/wolkite-university-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-219-2011/",
+    "canonical": "https://justice.gov.et/am/law/wolkite-university-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-219-2011/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-219-2003.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Social & Welfare",
+      "University Registration & Administration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4590,
+      4576,
+      4775,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-219-2003.pdf",
+    "source": "catalog",
+    "file": "law/2011/10003-wolkite-university-establishment-council-of-ministers-regula/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1249801,
+    "sha256": "b62426741f6d7235d14de2c35b7d924796b6f716e9f88b223dd8a5f11b7d9ad9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10003,
+    "path": "/law/wolkite-university-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-219-2011/",
+    "featured_media": 10006,
+    "modified": "2025-04-12T04:28:38"
+  },
+  "paths": {
+    "dir": "law/2011/10003-wolkite-university-establishment-council-of-ministers-regula",
+    "pdf": "law/2011/10003-wolkite-university-establishment-council-of-ministers-regula/source.pdf",
+    "metadata": "law/2011/10003-wolkite-university-establishment-council-of-ministers-regula/metadata.json",
+    "text": "law/2011/10003-wolkite-university-establishment-council-of-ministers-regula/text.txt",
+    "content": "law/2011/10003-wolkite-university-establishment-council-of-ministers-regula/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:37.166Z",
+  "content": {
+    "file": "law/2011/10003-wolkite-university-establishment-council-of-ministers-regula/content.txt",
+    "chars": 279
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "id": 35758,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian National Anthem Proclamation",
+    "am": "የኢትዮጵያ ብሔራዊ መዝሙር አዋጅ"
+  },
+  "document_number": "Proclamation No. 673/2010 · አዋጅ ቁጥር  673/2002",
+  "date": "2010-05-22",
+  "date_ethiopian": "ግንቦት 03፥ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-national-anthem-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-national-anthem-proclamation-2/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "National Identity & International Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4505,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35758,
+    "path": "/law/ethiopian-national-anthem-proclamation-2/",
+    "featured_media": 35760,
+    "modified": "2026-11-17T14:23:37"
+  },
+  "paths": {
+    "dir": "law/2010/35758-ethiopian-national-anthem-proclamation-2",
+    "pdf": "law/2010/35758-ethiopian-national-anthem-proclamation-2/source.pdf",
+    "metadata": "law/2010/35758-ethiopian-national-anthem-proclamation-2/metadata.json",
+    "text": "law/2010/35758-ethiopian-national-anthem-proclamation-2/text.txt",
+    "content": "law/2010/35758-ethiopian-national-anthem-proclamation-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:49.881Z",
+  "content": {
+    "file": "law/2010/35758-ethiopian-national-anthem-proclamation-2/content.txt",
+    "chars": 459
+  },
+  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+}

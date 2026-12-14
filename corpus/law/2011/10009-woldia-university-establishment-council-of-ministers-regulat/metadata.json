@@ -1,0 +1,67 @@
+{
+  "id": 10009,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Council of Ministers Regulation to Provide for the Establishment of Woldia University",
+    "am": "ወልዲያ ዩኒቨርሲቲ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 220/2011 · ደንብ ቁጥር 220/2003",
+  "date": "2011-05-17",
+  "date_ethiopian": "ግንቦት 8፥ 2003",
+  "ethiopian_year": 2003,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/woldia-university-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-220-2011/",
+    "canonical": "https://justice.gov.et/am/law/woldia-university-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-220-2011/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-220-2003.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Social & Welfare",
+      "University Registration & Administration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4590,
+      4576,
+      4775,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-220-2003.pdf",
+    "source": "catalog",
+    "file": "law/2011/10009-woldia-university-establishment-council-of-ministers-regulat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1466456,
+    "sha256": "2dc82c4c989877ba495e6859bc0952dd5d94cf78b872a27c32a755e137ad561d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10009,
+    "path": "/law/woldia-university-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-220-2011/",
+    "featured_media": 10011,
+    "modified": "2025-04-12T04:28:23"
+  },
+  "paths": {
+    "dir": "law/2011/10009-woldia-university-establishment-council-of-ministers-regulat",
+    "pdf": "law/2011/10009-woldia-university-establishment-council-of-ministers-regulat/source.pdf",
+    "metadata": "law/2011/10009-woldia-university-establishment-council-of-ministers-regulat/metadata.json",
+    "text": "law/2011/10009-woldia-university-establishment-council-of-ministers-regulat/text.txt",
+    "content": "law/2011/10009-woldia-university-establishment-council-of-ministers-regulat/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:37.944Z",
+  "content": {
+    "file": "law/2011/10009-woldia-university-establishment-council-of-ministers-regulat/content.txt",
+    "chars": 279
+  }
+}

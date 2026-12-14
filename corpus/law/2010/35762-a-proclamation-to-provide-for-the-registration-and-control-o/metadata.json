@@ -1,0 +1,61 @@
+{
+  "id": 35762,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Provide for the Registration and Control of Pesticide",
+    "am": "ስለፀረ-ተባይ ምዝገባና ቁጥጥር የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 674/2010 · አዋጅ ቁጥር 674/2002",
+  "date": "2010-08-25",
+  "date_ethiopian": "ነሐሴ 9÷ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-provide-for-the-registration-and-control-of-pesticide/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-provide-for-the-registration-and-control-of-pesticide/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/06/674.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Agriculture & Rural Development"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4508,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/06/674.pdf",
+    "source": "catalog",
+    "file": "law/2010/35762-a-proclamation-to-provide-for-the-registration-and-control-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 307522,
+    "sha256": "aef1c1b0af19f68ff7501140a339cc6d72cda8d2fb3bc0e19c45a072421fc44d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35762,
+    "path": "/law/a-proclamation-to-provide-for-the-registration-and-control-of-pesticide/",
+    "featured_media": 35764,
+    "modified": "2026-11-17T14:22:13"
+  },
+  "paths": {
+    "dir": "law/2010/35762-a-proclamation-to-provide-for-the-registration-and-control-o",
+    "pdf": "law/2010/35762-a-proclamation-to-provide-for-the-registration-and-control-o/source.pdf",
+    "metadata": "law/2010/35762-a-proclamation-to-provide-for-the-registration-and-control-o/metadata.json",
+    "text": "law/2010/35762-a-proclamation-to-provide-for-the-registration-and-control-o/text.txt",
+    "content": "law/2010/35762-a-proclamation-to-provide-for-the-registration-and-control-o/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:05:53.513Z",
+  "content": {
+    "file": "law/2010/35762-a-proclamation-to-provide-for-the-registration-and-control-o/content.txt",
+    "chars": 736
+  }
+}

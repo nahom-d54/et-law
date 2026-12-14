@@ -1,0 +1,61 @@
+{
+  "id": 5587,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Disclosure and Registration of Assets Proclamation",
+    "am": "የሀብት ማሳወቂያና ማስመዝገቢያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 668/2010 · አዋጅ ቁጥር 668/2002",
+  "date": "2010-04-12",
+  "date_ethiopian": "ሚያዝያ 4፥ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/disclosure-and-registration-of-assets-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/disclosure-and-registration-of-assets-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Civil & Obligations",
+      "Constitutional & Administrative",
+      "Property & Ownership",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4446,
+      4439,
+      4449,
+      4443,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5587,
+    "path": "/law/disclosure-and-registration-of-assets-proclamation/",
+    "featured_media": 13922,
+    "modified": "2025-04-27T22:03:27"
+  },
+  "paths": {
+    "dir": "law/2010/5587-disclosure-and-registration-of-assets-proclamation",
+    "pdf": "law/2010/5587-disclosure-and-registration-of-assets-proclamation/source.pdf",
+    "metadata": "law/2010/5587-disclosure-and-registration-of-assets-proclamation/metadata.json",
+    "text": "law/2010/5587-disclosure-and-registration-of-assets-proclamation/text.txt",
+    "content": "law/2010/5587-disclosure-and-registration-of-assets-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:44.178Z",
+  "content": {
+    "file": "law/2010/5587-disclosure-and-registration-of-assets-proclamation/content.txt",
+    "chars": 708
+  },
+  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+}

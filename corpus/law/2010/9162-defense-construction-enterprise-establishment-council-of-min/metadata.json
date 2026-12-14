@@ -1,0 +1,73 @@
+{
+  "id": 9162,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Defense Construction Enterprise Establishment Council of Ministers Regulation",
+    "am": "የመከላከያ ኮንስትራክሽን ኢንተርፕራይዝ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 185/2010 · ደንብ ቁጥር 185/2002",
+  "date": "2010-07-28",
+  "date_ethiopian": "ሐምሌ 21፥ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/defense-construction-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-168-2010/",
+    "canonical": "https://justice.gov.et/am/law/defense-construction-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-168-2010/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-185-2002.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Construction",
+      "Construction & Urban Development",
+      "Construction & Urban Planning",
+      "Infrastructure & Construction",
+      "National Security",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4430,
+      4560,
+      4551,
+      4771,
+      4569,
+      4443,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-185-2002.pdf",
+    "source": "catalog",
+    "file": "law/2010/9162-defense-construction-enterprise-establishment-council-of-min/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1827299,
+    "sha256": "198db12f48123e94afb7f47eb7fcc630aee4dca26eab158e81fb5faab0b226f7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9162,
+    "path": "/law/defense-construction-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-168-2010/",
+    "featured_media": 9167,
+    "modified": "2025-04-16T08:57:24"
+  },
+  "paths": {
+    "dir": "law/2010/9162-defense-construction-enterprise-establishment-council-of-min",
+    "pdf": "law/2010/9162-defense-construction-enterprise-establishment-council-of-min/source.pdf",
+    "metadata": "law/2010/9162-defense-construction-enterprise-establishment-council-of-min/metadata.json",
+    "text": "law/2010/9162-defense-construction-enterprise-establishment-council-of-min/text.txt",
+    "content": "law/2010/9162-defense-construction-enterprise-establishment-council-of-min/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:05:24.631Z",
+  "content": {
+    "file": "law/2010/9162-defense-construction-enterprise-establishment-council-of-min/content.txt",
+    "chars": 281
+  }
+}

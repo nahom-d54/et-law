@@ -1,0 +1,63 @@
+{
+  "id": 35801,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Instruments Amending the Constitution and Convention of the International Telecommunication Union",
+    "am": "የዓለም አቀፍ የቴሌኮሚውኒኬሽን ሕብረት ኮንስቲትዩሽን እና ኮንቬንሽን ሳይ የተደረጉ ማሻሻያዎችን ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 722/2010 · አዋጅ ቁጥር 722/2002",
+  "date": "2010-12-02",
+  "date_ethiopian": "ኅዳር 12÷ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-instruments-amending-the-constitution-and-convention-of-the-international-telecommunication-union/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-instruments-amending-the-constitution-and-convention-of-the-international-telecommunication-union/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/06/722.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Telecommunications & Media",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4469,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/06/722.pdf",
+    "source": "catalog",
+    "file": "law/2010/35801-a-proclamation-to-ratify-the-instruments-amending-the-consti/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 166101,
+    "sha256": "dd6fdf3d3385beecdfb632e839c5bf1c4c4c684dd79aba0a83400bef39a35e6a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35801,
+    "path": "/law/a-proclamation-to-ratify-the-instruments-amending-the-constitution-and-convention-of-the-international-telecommunication-union/",
+    "featured_media": 35803,
+    "modified": "2026-11-17T14:22:07"
+  },
+  "paths": {
+    "dir": "law/2010/35801-a-proclamation-to-ratify-the-instruments-amending-the-consti",
+    "pdf": "law/2010/35801-a-proclamation-to-ratify-the-instruments-amending-the-consti/source.pdf",
+    "metadata": "law/2010/35801-a-proclamation-to-ratify-the-instruments-amending-the-consti/metadata.json",
+    "text": "law/2010/35801-a-proclamation-to-ratify-the-instruments-amending-the-consti/text.txt",
+    "content": "law/2010/35801-a-proclamation-to-ratify-the-instruments-amending-the-consti/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:07.268Z",
+  "content": {
+    "file": "law/2010/35801-a-proclamation-to-ratify-the-instruments-amending-the-consti/content.txt",
+    "chars": 777
+  }
+}

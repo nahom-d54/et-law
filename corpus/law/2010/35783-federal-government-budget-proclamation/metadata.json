@@ -1,0 +1,58 @@
+{
+  "id": 35783,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Government Budget Proclamation",
+    "am": "የፌደራል መንግሥት የበጀት አዋጅ"
+  },
+  "document_number": "687/2010 · 687/2002",
+  "date": "2010-09-22",
+  "date_ethiopian": "መስከረም 12÷ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-government-budget-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/federal-government-budget-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/06/687.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4582
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/06/687.pdf",
+    "source": "catalog",
+    "file": "law/2010/35783-federal-government-budget-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 286297,
+    "sha256": "eda1c0fc918575fc2e6bde8bdf3c20020e9b8849dd17d9f3ea9c9204508de62b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35783,
+    "path": "/law/federal-government-budget-proclamation/",
+    "featured_media": 35785,
+    "modified": "2025-06-28T21:18:05"
+  },
+  "paths": {
+    "dir": "law/2010/35783-federal-government-budget-proclamation",
+    "pdf": "law/2010/35783-federal-government-budget-proclamation/source.pdf",
+    "metadata": "law/2010/35783-federal-government-budget-proclamation/metadata.json",
+    "text": "law/2010/35783-federal-government-budget-proclamation/text.txt",
+    "content": "law/2010/35783-federal-government-budget-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:05:56.813Z",
+  "content": {
+    "file": "law/2010/35783-federal-government-budget-proclamation/content.txt",
+    "chars": 496
+  }
+}

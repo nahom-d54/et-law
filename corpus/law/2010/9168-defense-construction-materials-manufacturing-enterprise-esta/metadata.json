@@ -1,0 +1,73 @@
+{
+  "id": 9168,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Defense Construction Materials Manufacturing Enterprise Establishment Council of Ministers Regulation",
+    "am": "የመከላከያ ግንባታ ግብዓቶች ማምረቻ ድርጅት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 186/2010 · ደንብ ቁጥር 186/2002",
+  "date": "2010-08-13",
+  "date_ethiopian": "ነሐሴ 7፥ 2002",
+  "ethiopian_year": 2002,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/defense-construction-materials-manufacturing-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-186-2010/",
+    "canonical": "https://justice.gov.et/am/law/defense-construction-materials-manufacturing-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-186-2010/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-186-2002.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Construction & Urban Development",
+      "Corporate & Business Registration",
+      "Industry & Manufacturing",
+      "National Security",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4439,
+      4560,
+      4493,
+      4773,
+      4569,
+      4443,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-186-2002.pdf",
+    "source": "catalog",
+    "file": "law/2010/9168-defense-construction-materials-manufacturing-enterprise-esta/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1723146,
+    "sha256": "7a069bdf393d9d5aec1951a535d24c0c7e31efac89d3d9adaa8d1d5b3a501108"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9168,
+    "path": "/law/defense-construction-materials-manufacturing-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-186-2010/",
+    "featured_media": 9170,
+    "modified": "2025-04-16T10:14:06"
+  },
+  "paths": {
+    "dir": "law/2010/9168-defense-construction-materials-manufacturing-enterprise-esta",
+    "pdf": "law/2010/9168-defense-construction-materials-manufacturing-enterprise-esta/source.pdf",
+    "metadata": "law/2010/9168-defense-construction-materials-manufacturing-enterprise-esta/metadata.json",
+    "text": "law/2010/9168-defense-construction-materials-manufacturing-enterprise-esta/text.txt",
+    "content": "law/2010/9168-defense-construction-materials-manufacturing-enterprise-esta/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:05:41.228Z",
+  "content": {
+    "file": "law/2010/9168-defense-construction-materials-manufacturing-enterprise-esta/content.txt",
+    "chars": 284
+  }
+}

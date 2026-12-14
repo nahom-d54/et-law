@@ -1,0 +1,67 @@
+{
+  "id": 9083,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Genet Hotel Enterprise Establishment Council of Ministers Regulation",
+    "am": "የገነት ሆቴል ድርጅት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 175/2009 · ደንብ ቁጥር 175/2002",
+  "date": "2010-03-17",
+  "date_ethiopian": "መጋቢት 8፥ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/genet-hotel-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-175-2009/",
+    "canonical": "https://justice.gov.et/am/law/genet-hotel-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-175-2009/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-175-2002.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Corporate & Business Registration",
+      "Telecommunications & Media",
+      "Tourism and Hospitality"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4493,
+      4469,
+      4554,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-175-2002.pdf",
+    "source": "catalog",
+    "file": "law/2010/9083-genet-hotel-enterprise-establishment-council-of-ministers-re/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1750659,
+    "sha256": "95d804de0e8ae50f6d49bec742127560edfcc7f7f9de7aa5a5fbefaaf71bb3ca"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9083,
+    "path": "/law/genet-hotel-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-175-2009/",
+    "featured_media": 9092,
+    "modified": "2025-04-16T04:16:55"
+  },
+  "paths": {
+    "dir": "law/2010/9083-genet-hotel-enterprise-establishment-council-of-ministers-re",
+    "pdf": "law/2010/9083-genet-hotel-enterprise-establishment-council-of-ministers-re/source.pdf",
+    "metadata": "law/2010/9083-genet-hotel-enterprise-establishment-council-of-ministers-re/metadata.json",
+    "text": "law/2010/9083-genet-hotel-enterprise-establishment-council-of-ministers-re/text.txt",
+    "content": "law/2010/9083-genet-hotel-enterprise-establishment-council-of-ministers-re/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:43.605Z",
+  "content": {
+    "file": "law/2010/9083-genet-hotel-enterprise-establishment-council-of-ministers-re/content.txt",
+    "chars": 287
+  }
+}

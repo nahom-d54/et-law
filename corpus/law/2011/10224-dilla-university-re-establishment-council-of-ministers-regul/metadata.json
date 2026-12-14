@@ -1,0 +1,67 @@
+{
+  "id": 10224,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Dilla University Re-Establishment Council of Ministers Regulation",
+    "am": "የዲላ ዩኒቨርሲቲ እንደገና ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 238/2011 · ደንብ ቁጥር 238/2003",
+  "date": "2011-05-20",
+  "date_ethiopian": "ግንቦት 12፥ 2003",
+  "ethiopian_year": 2003,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/dilla-university-re-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-238-2011/",
+    "canonical": "https://justice.gov.et/am/law/dilla-university-re-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-238-2011/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-238-2003.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Social & Welfare",
+      "University Registration & Administration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4590,
+      4576,
+      4775,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-238-2003.pdf",
+    "source": "catalog",
+    "file": "law/2011/10224-dilla-university-re-establishment-council-of-ministers-regul/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1183012,
+    "sha256": "560874c54276ae5f48e4826685a40b845c54e2e9fbf25523b5616a748ed3522f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10224,
+    "path": "/law/dilla-university-re-establishment-council-of-ministers-regulation-council-of-ministers-regulations-no-238-2011/",
+    "featured_media": 10226,
+    "modified": "2025-04-12T04:26:05"
+  },
+  "paths": {
+    "dir": "law/2011/10224-dilla-university-re-establishment-council-of-ministers-regul",
+    "pdf": "law/2011/10224-dilla-university-re-establishment-council-of-ministers-regul/source.pdf",
+    "metadata": "law/2011/10224-dilla-university-re-establishment-council-of-ministers-regul/metadata.json",
+    "text": "law/2011/10224-dilla-university-re-establishment-council-of-ministers-regul/text.txt",
+    "content": "law/2011/10224-dilla-university-re-establishment-council-of-ministers-regul/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:06:42.125Z",
+  "content": {
+    "file": "law/2011/10224-dilla-university-re-establishment-council-of-ministers-regul/content.txt",
+    "chars": 280
+  }
+}

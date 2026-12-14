@@ -1,0 +1,63 @@
+{
+  "id": 5577,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Financing Agreement for  Eastern Africa Agricultural Productivity Project Ratification",
+    "am": "ለምሥራቅ አፍሪካ የግብርና ምርታማነት ማሻሻያ ፕሮጀክት  ማስፈፀሚያ የሚውል ገንዘብ ለማግኘት ከዓለም ዐቀፍ የልማት  ማኀበር ጋር የተፈረመው የፋይናንስ ስመምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 667/2010 · አዋጅ ቁጥር  667/2002",
+  "date": "2010-03-19",
+  "date_ethiopian": "መጋቢት 7፥ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-financing-agreement-for-eastern-africa-agricultural-productivity-project-ratification/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-financing-agreement-for-eastern-africa-agricultural-productivity-project-ratification/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2010/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-667-2002-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2010/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-667-2002-1.pdf",
+    "source": "catalog",
+    "file": "law/2010/5577-international-development-association-financing-agreement-fo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 846897,
+    "sha256": "55196e8c39609b35a667a3b80316f4243d186508784d7dc7494d6a61d1f13013"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5577,
+    "path": "/law/international-development-association-financing-agreement-for-eastern-africa-agricultural-productivity-project-ratification/",
+    "featured_media": 13918,
+    "modified": "2025-04-27T21:58:40"
+  },
+  "paths": {
+    "dir": "law/2010/5577-international-development-association-financing-agreement-fo",
+    "pdf": "law/2010/5577-international-development-association-financing-agreement-fo/source.pdf",
+    "metadata": "law/2010/5577-international-development-association-financing-agreement-fo/metadata.json",
+    "text": "law/2010/5577-international-development-association-financing-agreement-fo/text.txt",
+    "content": "law/2010/5577-international-development-association-financing-agreement-fo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:43.650Z",
+  "content": {
+    "file": "law/2010/5577-international-development-association-financing-agreement-fo/content.txt",
+    "chars": 823
+  }
+}

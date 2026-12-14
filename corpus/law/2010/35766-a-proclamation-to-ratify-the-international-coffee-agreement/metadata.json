@@ -1,0 +1,61 @@
+{
+  "id": 35766,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the International Coffee Agreement 2007",
+    "am": "የ2007 የዓለም አቀፍ የቡና ስምምነትን ለማፅደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 675/2010 · አዋጅ ቁጥር 675/2002",
+  "date": "2010-06-11",
+  "date_ethiopian": "ሰኔ 4÷ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-international-coffee-agreement-2007/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-international-coffee-agreement-2007/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/06/675.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/06/675.pdf",
+    "source": "catalog",
+    "file": "law/2010/35766-a-proclamation-to-ratify-the-international-coffee-agreement/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 141808,
+    "sha256": "002315154883fbca307e68af07250682e37caefa780b914634c0bef4bcae8606"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35766,
+    "path": "/law/a-proclamation-to-ratify-the-international-coffee-agreement-2007/",
+    "featured_media": 35769,
+    "modified": "2026-11-17T14:23:34"
+  },
+  "paths": {
+    "dir": "law/2010/35766-a-proclamation-to-ratify-the-international-coffee-agreement",
+    "pdf": "law/2010/35766-a-proclamation-to-ratify-the-international-coffee-agreement/source.pdf",
+    "metadata": "law/2010/35766-a-proclamation-to-ratify-the-international-coffee-agreement/metadata.json",
+    "text": "law/2010/35766-a-proclamation-to-ratify-the-international-coffee-agreement/text.txt",
+    "content": "law/2010/35766-a-proclamation-to-ratify-the-international-coffee-agreement/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:54.410Z",
+  "content": {
+    "file": "law/2010/35766-a-proclamation-to-ratify-the-international-coffee-agreement/content.txt",
+    "chars": 483
+  }
+}

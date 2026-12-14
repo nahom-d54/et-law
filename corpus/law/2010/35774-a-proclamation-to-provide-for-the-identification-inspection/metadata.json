@@ -1,0 +1,61 @@
+{
+  "id": 35774,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Provide for the Identification, Inspection and Registration of Vehicles",
+    "am": "ስለተሽከርካሪ መለያ፣ መመርመሪያና መመዝገቢያ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 681/2010 · አዋጅ ቁጥር 681/2002",
+  "date": "2010-08-11",
+  "date_ethiopian": "ነሐሴ 5÷ 2002",
+  "ethiopian_year": 2002,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-provide-for-the-identification-inspection-and-registration-of-vehicles/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-provide-for-the-identification-inspection-and-registration-of-vehicles/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/06/681.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Public and Private Transportation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      37520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/06/681.pdf",
+    "source": "catalog",
+    "file": "law/2010/35774-a-proclamation-to-provide-for-the-identification-inspection/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 322748,
+    "sha256": "cb40d9a05a6b14346142471a63e2246708c0b8f6fb702acc66dc0484167995be"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35774,
+    "path": "/law/a-proclamation-to-provide-for-the-identification-inspection-and-registration-of-vehicles/",
+    "featured_media": 35776,
+    "modified": "2026-11-17T14:22:20"
+  },
+  "paths": {
+    "dir": "law/2010/35774-a-proclamation-to-provide-for-the-identification-inspection",
+    "pdf": "law/2010/35774-a-proclamation-to-provide-for-the-identification-inspection/source.pdf",
+    "metadata": "law/2010/35774-a-proclamation-to-provide-for-the-identification-inspection/metadata.json",
+    "text": "law/2010/35774-a-proclamation-to-provide-for-the-identification-inspection/text.txt",
+    "content": "law/2010/35774-a-proclamation-to-provide-for-the-identification-inspection/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:05:38.594Z",
+  "content": {
+    "file": "law/2010/35774-a-proclamation-to-provide-for-the-identification-inspection/content.txt",
+    "chars": 521
+  }
+}

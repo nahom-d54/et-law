@@ -1,0 +1,61 @@
+{
+  "id": 35736,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Provide for the Disclosure and Registration of Assets",
+    "am": "ሀብትን ለማሳወቅና ለማስመዝገብ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No 668/2010 · አዋጅ ቁጥር 668/2002",
+  "date": "2010-04-12",
+  "date_ethiopian": "ሚያዝያ 12፥ 2010",
+  "ethiopian_year": 2010,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-provide-for-the-disclosure-and-registration-of-assets/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-provide-for-the-disclosure-and-registration-of-assets/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/06/668-disclosure-and-registration-of-assets-proclamation.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4443,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/06/668-disclosure-and-registration-of-assets-proclamation.pdf",
+    "source": "catalog",
+    "file": "law/2010/35736-a-proclamation-to-provide-for-the-disclosure-and-registratio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 248688,
+    "sha256": "ac537b72ca7bed6aa5f3d5c5a6996032d4a87a9c328fcc2d310d0ad6e7215545"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 35736,
+    "path": "/law/a-proclamation-to-provide-for-the-disclosure-and-registration-of-assets/",
+    "featured_media": 35738,
+    "modified": "2026-11-17T14:32:57"
+  },
+  "paths": {
+    "dir": "law/2010/35736-a-proclamation-to-provide-for-the-disclosure-and-registratio",
+    "pdf": "law/2010/35736-a-proclamation-to-provide-for-the-disclosure-and-registratio/source.pdf",
+    "metadata": "law/2010/35736-a-proclamation-to-provide-for-the-disclosure-and-registratio/metadata.json",
+    "text": "law/2010/35736-a-proclamation-to-provide-for-the-disclosure-and-registratio/text.txt",
+    "content": "law/2010/35736-a-proclamation-to-provide-for-the-disclosure-and-registratio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:45.325Z",
+  "content": {
+    "file": "law/2010/35736-a-proclamation-to-provide-for-the-disclosure-and-registratio/content.txt",
+    "chars": 697
+  }
+}
