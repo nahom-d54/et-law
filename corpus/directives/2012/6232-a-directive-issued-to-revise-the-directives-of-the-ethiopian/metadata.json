@@ -1,0 +1,64 @@
+{
+  "id": 6232,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive Issued to Revise the Directives of the Ethiopian Commodity Market Authority for the Third Time (Directive No. 585/2013)",
+    "am": "የኢትዮጵያ ምርት ገበያ ባለስልጣን መመሪያን ለሦሥተኛ ጊዜ ለማሻሻል የወጣ መመሪያ ቁጥር 585/2013"
+  },
+  "document_number": "585/2013",
+  "date": "2012-01-30",
+  "date_ethiopian": "ጥር 24፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-issued-to-revise-the-directives-of-the-ethiopian-commodity-market-authority-for-the-third-time-directive-no-585-2013/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-issued-to-revise-the-directives-of-the-ethiopian-commodity-market-authority-for-the-third-time-directive-no-585-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/01/A-Directive-Issued-to-Revise-the-Directives-of-the-Ethiopian-Commodity-Market-Authority-for-the-Third-Time-Directive-No.-585-2013-2-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/01/A-Directive-Issued-to-Revise-the-Directives-of-the-Ethiopian-Commodity-Market-Authority-for-the-Third-Time-Directive-No.-585-2013-2-1.pdf",
+    "source": "catalog",
+    "file": "directives/2012/6232-a-directive-issued-to-revise-the-directives-of-the-ethiopian/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 218553,
+    "sha256": "b98580043538a9e92cff117142944798a74b80f37eea10be7f324bc18f22b96c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6232,
+    "path": "/directives/a-directive-issued-to-revise-the-directives-of-the-ethiopian-commodity-market-authority-for-the-third-time-directive-no-585-2013/",
+    "featured_media": 33815,
+    "modified": "2025-05-10T21:33:40"
+  },
+  "paths": {
+    "dir": "directives/2012/6232-a-directive-issued-to-revise-the-directives-of-the-ethiopian",
+    "pdf": "directives/2012/6232-a-directive-issued-to-revise-the-directives-of-the-ethiopian/source.pdf",
+    "metadata": "directives/2012/6232-a-directive-issued-to-revise-the-directives-of-the-ethiopian/metadata.json",
+    "text": "directives/2012/6232-a-directive-issued-to-revise-the-directives-of-the-ethiopian/text.txt",
+    "content": "directives/2012/6232-a-directive-issued-to-revise-the-directives-of-the-ethiopian/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:26.558Z",
+  "content": {
+    "file": "directives/2012/6232-a-directive-issued-to-revise-the-directives-of-the-ethiopian/content.txt",
+    "chars": 277
+  }
+}

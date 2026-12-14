@@ -1,0 +1,64 @@
+{
+  "id": 1875,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Joint Development Performance (Directive No. 517/2013)",
+    "am": "የጋራ ልማት አፈጻጸም (መመሪያ ቁጥር 517/2013)"
+  },
+  "document_number": "517/2013",
+  "date": "2012-11-10",
+  "date_ethiopian": "ጥር 15፥ 2013",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/joint-development-performance-directive-no-517-2013/",
+    "canonical": "https://justice.gov.et/am/directives/joint-development-performance-directive-no-517-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/11/517-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/11/517-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1875-joint-development-performance-directive-no-517-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 309825,
+    "sha256": "c83749ec81af3fdc78faf8408fa25399ef216fdde2bf6db9853894ab8ad58dcb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1875,
+    "path": "/directives/joint-development-performance-directive-no-517-2013/",
+    "featured_media": 33373,
+    "modified": "2025-05-08T09:16:27"
+  },
+  "paths": {
+    "dir": "directives/2012/1875-joint-development-performance-directive-no-517-2013",
+    "pdf": "directives/2012/1875-joint-development-performance-directive-no-517-2013/source.pdf",
+    "metadata": "directives/2012/1875-joint-development-performance-directive-no-517-2013/metadata.json",
+    "text": "directives/2012/1875-joint-development-performance-directive-no-517-2013/text.txt",
+    "content": "directives/2012/1875-joint-development-performance-directive-no-517-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:54.822Z",
+  "content": {
+    "file": "directives/2012/1875-joint-development-performance-directive-no-517-2013/content.txt",
+    "chars": 1118
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1239,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Seasonal Lease Base Price Announcement (Directive No. 92/2014)",
+    "am": "ለወቅታዊ የሊዝ መነሻ ዋጋ ማስታወቂያ የወጣ መመሪያ ቁጥር 92/2014"
+  },
+  "document_number": "92/2014",
+  "date": "2012-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-seasonal-lease-base-price-announcement-directive-no-92-2014/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-seasonal-lease-base-price-announcement-directive-no-92-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/05/Guidelines-for-the-Seasonal-Lease-Base-Price-Announcement-Directive-No.-92-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Rural & Urban Land Regulations"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4475,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/05/Guidelines-for-the-Seasonal-Lease-Base-Price-Announcement-Directive-No.-92-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1239-guidelines-for-the-seasonal-lease-base-price-announcement-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 399316,
+    "sha256": "16c15d609198eeb5a683249cc7a0d939a25057a5a75255bb8d73fe2ef91bae9f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1239,
+    "path": "/directives/guidelines-for-the-seasonal-lease-base-price-announcement-directive-no-92-2014/",
+    "featured_media": 34708,
+    "modified": "2025-05-14T14:59:00"
+  },
+  "paths": {
+    "dir": "directives/2012/1239-guidelines-for-the-seasonal-lease-base-price-announcement-di",
+    "pdf": "directives/2012/1239-guidelines-for-the-seasonal-lease-base-price-announcement-di/source.pdf",
+    "metadata": "directives/2012/1239-guidelines-for-the-seasonal-lease-base-price-announcement-di/metadata.json",
+    "text": "directives/2012/1239-guidelines-for-the-seasonal-lease-base-price-announcement-di/text.txt",
+    "content": "directives/2012/1239-guidelines-for-the-seasonal-lease-base-price-announcement-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:32.535Z",
+  "content": {
+    "file": "directives/2012/1239-guidelines-for-the-seasonal-lease-base-price-announcement-di/content.txt",
+    "chars": 238
+  }
+}

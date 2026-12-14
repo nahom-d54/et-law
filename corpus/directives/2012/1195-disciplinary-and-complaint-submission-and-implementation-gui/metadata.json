@@ -1,0 +1,64 @@
+{
+  "id": 1195,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Disciplinary and Complaint Submission and Implementation Guideline for Government Employees (Directive No. 49/2013)",
+    "am": "የመንግስት ሠራተኞች የዲሲፕሊንና የቅሬታ አቀራረብና አፈፃፀም መመሪያ ቁጥር 49/2013"
+  },
+  "document_number": "49/2013",
+  "date": "2012-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/disciplinary-and-complaint-submission-and-implementation-guideline-for-government-employees-directive-no-49-2013/",
+    "canonical": "https://justice.gov.et/am/directives/disciplinary-and-complaint-submission-and-implementation-guideline-for-government-employees-directive-no-49-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/07/Disciplinary-and-Complaint-Submission-and-Implementation-Guideline-for-Government-Employees-Directive-No.-49-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4566,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/07/Disciplinary-and-Complaint-Submission-and-Implementation-Guideline-for-Government-Employees-Directive-No.-49-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1195-disciplinary-and-complaint-submission-and-implementation-gui/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 966990,
+    "sha256": "180bb47b63e8760eeb536b71785241e469e0912fae3a7d65c192658e772e1404"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1195,
+    "path": "/directives/disciplinary-and-complaint-submission-and-implementation-guideline-for-government-employees-directive-no-49-2013/",
+    "featured_media": 32957,
+    "modified": "2025-05-06T23:43:22"
+  },
+  "paths": {
+    "dir": "directives/2012/1195-disciplinary-and-complaint-submission-and-implementation-gui",
+    "pdf": "directives/2012/1195-disciplinary-and-complaint-submission-and-implementation-gui/source.pdf",
+    "metadata": "directives/2012/1195-disciplinary-and-complaint-submission-and-implementation-gui/metadata.json",
+    "text": "directives/2012/1195-disciplinary-and-complaint-submission-and-implementation-gui/text.txt",
+    "content": "directives/2012/1195-disciplinary-and-complaint-submission-and-implementation-gui/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:40.879Z",
+  "content": {
+    "file": "directives/2012/1195-disciplinary-and-complaint-submission-and-implementation-gui/content.txt",
+    "chars": 718
+  }
+}

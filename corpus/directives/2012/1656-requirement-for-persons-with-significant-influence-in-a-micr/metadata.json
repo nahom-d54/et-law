@@ -1,0 +1,66 @@
+{
+  "id": 1656,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Requirements for Persons with Significant Influence in a Microfinance Institution (Directive No. 299/2020)",
+    "am": "በማይክሮፋይናንስ ተቋማት ውስጥ ጉልህ ተጽዕኖ ለሚያሳድሩ ሰዎች የሚያስፈልጓቸው መስፈርቶች (መመሪያ ቁጥር 299/2020)"
+  },
+  "document_number": "299/2020",
+  "date": "2012-06-01",
+  "date_ethiopian": "ግንቦት 24፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/requirement-for-persons-with-significant-influence-in-a-micro-finance-institutions-directive-no-299-2020/",
+    "canonical": "https://justice.gov.et/am/directives/requirement-for-persons-with-significant-influence-in-a-micro-finance-institutions-directive-no-299-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/06/Requirements-for-Persons-with-Significant-Influence-in-a-Microfinance-Institution-Directive-No.-299-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4770,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/06/Requirements-for-Persons-with-Significant-Influence-in-a-Microfinance-Institution-Directive-No.-299-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1656-requirement-for-persons-with-significant-influence-in-a-micr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4465024,
+    "sha256": "7f82d9d123f31448606d4dc0e1cf200b7dd2ca0eb7c73f9c9cd1e498c58aeb5b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1656,
+    "path": "/directives/requirement-for-persons-with-significant-influence-in-a-micro-finance-institutions-directive-no-299-2020/",
+    "featured_media": 25101,
+    "modified": "2025-04-12T10:06:44"
+  },
+  "paths": {
+    "dir": "directives/2012/1656-requirement-for-persons-with-significant-influence-in-a-micr",
+    "pdf": "directives/2012/1656-requirement-for-persons-with-significant-influence-in-a-micr/source.pdf",
+    "metadata": "directives/2012/1656-requirement-for-persons-with-significant-influence-in-a-micr/metadata.json",
+    "text": "directives/2012/1656-requirement-for-persons-with-significant-influence-in-a-micr/text.txt",
+    "content": "directives/2012/1656-requirement-for-persons-with-significant-influence-in-a-micr/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:36.303Z",
+  "content": {
+    "file": "directives/2012/1656-requirement-for-persons-with-significant-influence-in-a-micr/content.txt",
+    "chars": 851
+  }
+}

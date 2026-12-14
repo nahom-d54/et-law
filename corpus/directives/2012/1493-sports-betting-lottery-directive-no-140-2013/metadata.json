@@ -1,0 +1,68 @@
+{
+  "id": 1493,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Sports Betting Lottery Directive No. 140/2013",
+    "am": "የስፖርት ውርርድ ሎተሪ መመሪያ ቁጥር 140/2013"
+  },
+  "document_number": "140/2013",
+  "date": "2012-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/sports-betting-lottery-directive-no-140-2013/",
+    "canonical": "https://justice.gov.et/am/directives/sports-betting-lottery-directive-no-140-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/10/Sports-Betting-Lottery-Directive-No.-140-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Sports & Recreation",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4562,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/10/Sports-Betting-Lottery-Directive-No.-140-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1493-sports-betting-lottery-directive-no-140-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 26073786,
+    "sha256": "9d652da7212d4e086ca5efec4a35e9184fffa4d2acc2b1b1c36b772a602be6f8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1493,
+    "path": "/directives/sports-betting-lottery-directive-no-140-2013/",
+    "featured_media": 22904,
+    "modified": "2025-04-08T02:29:10"
+  },
+  "paths": {
+    "dir": "directives/2012/1493-sports-betting-lottery-directive-no-140-2013",
+    "pdf": "directives/2012/1493-sports-betting-lottery-directive-no-140-2013/source.pdf",
+    "metadata": "directives/2012/1493-sports-betting-lottery-directive-no-140-2013/metadata.json",
+    "text": "directives/2012/1493-sports-betting-lottery-directive-no-140-2013/text.txt",
+    "content": "directives/2012/1493-sports-betting-lottery-directive-no-140-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:51.628Z",
+  "content": {
+    "file": "directives/2012/1493-sports-betting-lottery-directive-no-140-2013/content.txt",
+    "chars": 826
+  }
+}

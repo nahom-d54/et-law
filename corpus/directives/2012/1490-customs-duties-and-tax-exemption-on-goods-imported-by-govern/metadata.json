@@ -1,0 +1,64 @@
+{
+  "id": 1490,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Customs Duties and Tax Exemption on Goods Imported by Government Offices, Institutions of Higher Education and Charitable Organizations (Directive No. 137/2013)",
+    "am": "መንግስታዊ መሥሪያ ቤቶች፣ የከፍተኛ የትምህርት ተቋማት፣ የበጎ አድራጎት ድርጅቶች እና ማህበራት ከጉምሩክ ቀረጥና ታክስ ነፃ ስለሚያስገቧቸው ዕቃዎች የወጣ መመሪያ ቁጥር 137/2013"
+  },
+  "document_number": "137/2013",
+  "date": "2012-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/customs-duties-and-tax-exemption-on-goods-imported-by-government-offices-institutions-of-higher-education-and-charitable-organizations-directive-no-137-2013/",
+    "canonical": "https://justice.gov.et/am/directives/customs-duties-and-tax-exemption-on-goods-imported-by-government-offices-institutions-of-higher-education-and-charitable-organizations-directive-no-137-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/09/Customs-Duties-and-Tax-Exemption-on-Goods-Imported-by-Government-Offices-Institutions-of-Higher-Education-and-Charitable-Organizations-Directive-No.-137-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/09/Customs-Duties-and-Tax-Exemption-on-Goods-Imported-by-Government-Offices-Institutions-of-Higher-Education-and-Charitable-Organizations-Directive-No.-137-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1490-customs-duties-and-tax-exemption-on-goods-imported-by-govern/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3033800,
+    "sha256": "b1b0b3e5eea8bec6e94860646e1518e08f0cb88c2bde6e5dc2622fad5f0d57b8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1490,
+    "path": "/directives/customs-duties-and-tax-exemption-on-goods-imported-by-government-offices-institutions-of-higher-education-and-charitable-organizations-directive-no-137-2013/",
+    "featured_media": 22895,
+    "modified": "2025-04-08T01:33:35"
+  },
+  "paths": {
+    "dir": "directives/2012/1490-customs-duties-and-tax-exemption-on-goods-imported-by-govern",
+    "pdf": "directives/2012/1490-customs-duties-and-tax-exemption-on-goods-imported-by-govern/source.pdf",
+    "metadata": "directives/2012/1490-customs-duties-and-tax-exemption-on-goods-imported-by-govern/metadata.json",
+    "text": "directives/2012/1490-customs-duties-and-tax-exemption-on-goods-imported-by-govern/text.txt",
+    "content": "directives/2012/1490-customs-duties-and-tax-exemption-on-goods-imported-by-govern/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:48.932Z",
+  "content": {
+    "file": "directives/2012/1490-customs-duties-and-tax-exemption-on-goods-imported-by-govern/content.txt",
+    "chars": 492
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1496,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Comprehensive Guide to the Implementation of Customs Procedures and Licensing in the Export Tax Incentive System (Directive No. 143/2013)",
+    "am": "በውጭ ንግድ የቀረጥ ማበረታቻ ሥርዓት የጉምሩክ ሥነ ሥርዓት አፈፃፀምና ፈቃድ አሰጣጥ የተጠቃለለ መመሪያ ቁጥር 143/2013"
+  },
+  "document_number": "143/2013",
+  "date": "2012-12-02",
+  "date_ethiopian": "ኅዳር 23፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/comprehensive-guide-to-the-implementation-of-customs-procedures-and-licensing-in-the-export-tax-incentive-system-directive-no-143-2013/",
+    "canonical": "https://justice.gov.et/am/directives/comprehensive-guide-to-the-implementation-of-customs-procedures-and-licensing-in-the-export-tax-incentive-system-directive-no-143-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/12/A-Comprehensive-Guide-to-the-Implementation-of-Customs-Procedures-and-Licensing-in-the-Export-Tax-Incentive-System-Directive-No.-143-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4602,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/12/A-Comprehensive-Guide-to-the-Implementation-of-Customs-Procedures-and-Licensing-in-the-Export-Tax-Incentive-System-Directive-No.-143-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1496-comprehensive-guide-to-the-implementation-of-customs-procedu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 9722885,
+    "sha256": "c17abc231f9f2b8354d9dda0323602eaa3b34f2fcb39906525df3a08caaf1fda"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1496,
+    "path": "/directives/comprehensive-guide-to-the-implementation-of-customs-procedures-and-licensing-in-the-export-tax-incentive-system-directive-no-143-2013/",
+    "featured_media": 22998,
+    "modified": "2025-04-08T21:05:37"
+  },
+  "paths": {
+    "dir": "directives/2012/1496-comprehensive-guide-to-the-implementation-of-customs-procedu",
+    "pdf": "directives/2012/1496-comprehensive-guide-to-the-implementation-of-customs-procedu/source.pdf",
+    "metadata": "directives/2012/1496-comprehensive-guide-to-the-implementation-of-customs-procedu/metadata.json",
+    "text": "directives/2012/1496-comprehensive-guide-to-the-implementation-of-customs-procedu/text.txt",
+    "content": "directives/2012/1496-comprehensive-guide-to-the-implementation-of-customs-procedu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:55.423Z",
+  "content": {
+    "file": "directives/2012/1496-comprehensive-guide-to-the-implementation-of-customs-procedu/content.txt",
+    "chars": 480
+  }
+}

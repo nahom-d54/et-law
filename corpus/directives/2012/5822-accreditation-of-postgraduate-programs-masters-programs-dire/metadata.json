@@ -1,0 +1,64 @@
+{
+  "id": 5822,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Accreditation of Postgraduate Programs (Master’s Programs) Directive No. 574/2013",
+    "am": "የድህረ ምረቃ ፕሮግራሞች (ማስተርስ ፕሮግራሞች) እውቅና መስጠት መመሪያ ቁጥር 574/2013"
+  },
+  "document_number": "574/2013",
+  "date": "2012-06-01",
+  "date_ethiopian": "ግንቦት 24፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/accreditation-of-postgraduate-programs-masters-programs-directive-no-574-2013/",
+    "canonical": "https://justice.gov.et/am/directives/accreditation-of-postgraduate-programs-masters-programs-directive-no-574-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/06/Accreditation-of-Postgraduate-Programs-Masters-Programs-Directive-No.-574-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/06/Accreditation-of-Postgraduate-Programs-Masters-Programs-Directive-No.-574-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2012/5822-accreditation-of-postgraduate-programs-masters-programs-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 180315,
+    "sha256": "70cb7a3ffd959c864437116fa917ca60924da6c91763217a933afae5d51cb65a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5822,
+    "path": "/directives/accreditation-of-postgraduate-programs-masters-programs-directive-no-574-2013/",
+    "featured_media": 33810,
+    "modified": "2025-05-10T21:18:00"
+  },
+  "paths": {
+    "dir": "directives/2012/5822-accreditation-of-postgraduate-programs-masters-programs-dire",
+    "pdf": "directives/2012/5822-accreditation-of-postgraduate-programs-masters-programs-dire/source.pdf",
+    "metadata": "directives/2012/5822-accreditation-of-postgraduate-programs-masters-programs-dire/metadata.json",
+    "text": "directives/2012/5822-accreditation-of-postgraduate-programs-masters-programs-dire/text.txt",
+    "content": "directives/2012/5822-accreditation-of-postgraduate-programs-masters-programs-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:36.685Z",
+  "content": {
+    "file": "directives/2012/5822-accreditation-of-postgraduate-programs-masters-programs-dire/content.txt",
+    "chars": 718
+  }
+}

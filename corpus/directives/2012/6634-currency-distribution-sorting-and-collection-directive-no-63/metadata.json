@@ -1,0 +1,64 @@
+{
+  "id": 6634,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Currency Distribution, Sorting, and Collection (Directive No. 638/2021)",
+    "am": "የምንዛሪ ስርጭት፣ ማጣራት እና መሰብሰብ (መመሪያ ቁጥር 638/2021)"
+  },
+  "document_number": "638/2021",
+  "date": "2012-04-02",
+  "date_ethiopian": "መጋቢት 24፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/currency-distribution-sorting-and-collection-directive-no-638-2021/",
+    "canonical": "https://justice.gov.et/am/directives/currency-distribution-sorting-and-collection-directive-no-638-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/04/Currency-Distribution-Sorting-and-Collection-Directive-No.-638-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/04/Currency-Distribution-Sorting-and-Collection-Directive-No.-638-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2012/6634-currency-distribution-sorting-and-collection-directive-no-63/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 254904,
+    "sha256": "3ffc79193f2fcbc808bab62e8e5b064434f3dd6bd63e355fce40000d966537b6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6634,
+    "path": "/directives/currency-distribution-sorting-and-collection-directive-no-638-2021/",
+    "featured_media": 13773,
+    "modified": "2025-04-04T05:32:31"
+  },
+  "paths": {
+    "dir": "directives/2012/6634-currency-distribution-sorting-and-collection-directive-no-63",
+    "pdf": "directives/2012/6634-currency-distribution-sorting-and-collection-directive-no-63/source.pdf",
+    "metadata": "directives/2012/6634-currency-distribution-sorting-and-collection-directive-no-63/metadata.json",
+    "text": "directives/2012/6634-currency-distribution-sorting-and-collection-directive-no-63/text.txt",
+    "content": "directives/2012/6634-currency-distribution-sorting-and-collection-directive-no-63/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:28.757Z",
+  "content": {
+    "file": "directives/2012/6634-currency-distribution-sorting-and-collection-directive-no-63/content.txt",
+    "chars": 466
+  }
+}

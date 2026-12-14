@@ -1,0 +1,60 @@
+{
+  "id": 7826,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Credit Exposures to Single and Related Counterparties (Directive No. 599/2021)",
+    "am": "የግል እና ለተዛማጅ ወገኖች የብድር መጋራት መመሪያ ቁጥር 599/2021"
+  },
+  "document_number": "599/2021",
+  "date": "2012-01-23",
+  "date_ethiopian": "ጥር 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/credit-exposures-to-single-and-related-counterparties-directive-no-599-2021/",
+    "canonical": "https://justice.gov.et/am/directives/credit-exposures-to-single-and-related-counterparties-directive-no-599-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/01/Credit-Exposures-to-Single-and-Related-Counterparties-Directive-No.-599-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4884,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/01/Credit-Exposures-to-Single-and-Related-Counterparties-Directive-No.-599-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2012/7826-credit-exposures-to-single-and-related-counterparties-direct/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 453473,
+    "sha256": "09607fba95ea0ceb105c342622eee193a0265d125f3303c9b0fd690c0f5877fd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7826,
+    "path": "/directives/credit-exposures-to-single-and-related-counterparties-directive-no-599-2021/",
+    "featured_media": 33834,
+    "modified": "2025-05-10T23:43:51"
+  },
+  "paths": {
+    "dir": "directives/2012/7826-credit-exposures-to-single-and-related-counterparties-direct",
+    "pdf": "directives/2012/7826-credit-exposures-to-single-and-related-counterparties-direct/source.pdf",
+    "metadata": "directives/2012/7826-credit-exposures-to-single-and-related-counterparties-direct/metadata.json",
+    "text": "directives/2012/7826-credit-exposures-to-single-and-related-counterparties-direct/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:22:25.713Z"
+}

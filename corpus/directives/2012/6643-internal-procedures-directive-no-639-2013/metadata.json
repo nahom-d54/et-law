@@ -1,0 +1,64 @@
+{
+  "id": 6643,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Internal Procedures Directive No. 639/2013",
+    "am": "የውስጥ አሰራሮች የሚመሩበት የውስጥ መመሪያ ቁጥር 639/2013"
+  },
+  "document_number": "639/2013",
+  "date": "2012-06-12",
+  "date_ethiopian": "ሰኔ 5፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/internal-procedures-directive-no-639-2013/",
+    "canonical": "https://justice.gov.et/am/directives/internal-procedures-directive-no-639-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/06/Internal-Procedures-Directive-No.-639-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/06/Internal-Procedures-Directive-No.-639-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/6643-internal-procedures-directive-no-639-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 630052,
+    "sha256": "7ec52beb7ec84a55fab03eab65a35f65bda01dd6dacbb1d36b24c94bd77ba9d0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6643,
+    "path": "/directives/internal-procedures-directive-no-639-2013/",
+    "featured_media": 33948,
+    "modified": "2025-05-11T15:12:18"
+  },
+  "paths": {
+    "dir": "directives/2012/6643-internal-procedures-directive-no-639-2013",
+    "pdf": "directives/2012/6643-internal-procedures-directive-no-639-2013/source.pdf",
+    "metadata": "directives/2012/6643-internal-procedures-directive-no-639-2013/metadata.json",
+    "text": "directives/2012/6643-internal-procedures-directive-no-639-2013/text.txt",
+    "content": "directives/2012/6643-internal-procedures-directive-no-639-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:37.135Z",
+  "content": {
+    "file": "directives/2012/6643-internal-procedures-directive-no-639-2013/content.txt",
+    "chars": 378
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": 1238,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "City Land Lease Implementation Guide (Directive No. 91/2014)",
+    "am": "የከተማ መሬት ሊዝ አፈጻጸም መመሪያ ቁጥር 91/2014"
+  },
+  "document_number": "91/2014",
+  "date": "2012-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/city-land-lease-implementation-guide-directive-no-91-2014/",
+    "canonical": "https://justice.gov.et/am/directives/city-land-lease-implementation-guide-directive-no-91-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/091-%E1%8B%A8%E1%8A%A8%E1%89%B0%E1%88%9B-%E1%88%98%E1%88%AC%E1%89%B5-%E1%88%8A%E1%8B%9D-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Rural & Urban Land Regulations"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4475,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/091-%E1%8B%A8%E1%8A%A8%E1%89%B0%E1%88%9B-%E1%88%98%E1%88%AC%E1%89%B5-%E1%88%8A%E1%8B%9D-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB1.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1238-city-land-lease-implementation-guide-directive-no-91-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1919531,
+    "sha256": "f62383c0df26bc8f103bf71da57e9c8be5409ddd5248a04240635fb4ce69f5a4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1238,
+    "path": "/directives/city-land-lease-implementation-guide-directive-no-91-2014/",
+    "featured_media": 34703,
+    "modified": "2025-05-14T14:36:04"
+  },
+  "paths": {
+    "dir": "directives/2012/1238-city-land-lease-implementation-guide-directive-no-91-2014",
+    "pdf": "directives/2012/1238-city-land-lease-implementation-guide-directive-no-91-2014/source.pdf",
+    "metadata": "directives/2012/1238-city-land-lease-implementation-guide-directive-no-91-2014/metadata.json",
+    "text": "directives/2012/1238-city-land-lease-implementation-guide-directive-no-91-2014/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:22:30.930Z"
+}

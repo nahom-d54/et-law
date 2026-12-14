@@ -1,0 +1,64 @@
+{
+  "id": 1661,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Manner of Financial and Operational Information Reporting (Directive No. 304/2020)",
+    "am": "የፋይናንስ እና ኦፕሬሽናል መረጃ ሪፖርት የማድረግ ዘዴ (መመሪያ ቁጥር 304/2020)"
+  },
+  "document_number": "304/2020",
+  "date": "2012-11-01",
+  "date_ethiopian": "ጥር 22፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/manner-of-financial-and-operational-information-reporting-directive-no-304-2020/",
+    "canonical": "https://justice.gov.et/am/directives/manner-of-financial-and-operational-information-reporting-directive-no-304-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/11/Manner-of-Financial-and-Operational-Information-Reporting-Directive-No.-304-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/11/Manner-of-Financial-and-Operational-Information-Reporting-Directive-No.-304-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1661-manner-of-financial-and-operational-information-reporting-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 19075986,
+    "sha256": "a463ad0471a892d3a869506a776ebb60d8c79d63a9736716a695375431dec8bc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1661,
+    "path": "/directives/manner-of-financial-and-operational-information-reporting-directive-no-304-2020/",
+    "featured_media": 25116,
+    "modified": "2025-04-12T11:07:07"
+  },
+  "paths": {
+    "dir": "directives/2012/1661-manner-of-financial-and-operational-information-reporting-di",
+    "pdf": "directives/2012/1661-manner-of-financial-and-operational-information-reporting-di/source.pdf",
+    "metadata": "directives/2012/1661-manner-of-financial-and-operational-information-reporting-di/metadata.json",
+    "text": "directives/2012/1661-manner-of-financial-and-operational-information-reporting-di/text.txt",
+    "content": "directives/2012/1661-manner-of-financial-and-operational-information-reporting-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:54.801Z",
+  "content": {
+    "file": "directives/2012/1661-manner-of-financial-and-operational-information-reporting-di/content.txt",
+    "chars": 726
+  }
+}

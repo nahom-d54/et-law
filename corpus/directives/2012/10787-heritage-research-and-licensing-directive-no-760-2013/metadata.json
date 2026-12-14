@@ -1,0 +1,66 @@
+{
+  "id": 10787,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Heritage Research and Licensing Directive No. 760/2013",
+    "am": "የቅርስ ጥናትና ምርምር ፈቃድ አሰጣጥ መመሪያ ቁጥር 760/2013"
+  },
+  "document_number": "760/2013",
+  "date": "2012-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/heritage-research-and-licensing-directive-no-760-2013/",
+    "canonical": "https://justice.gov.et/am/directives/heritage-research-and-licensing-directive-no-760-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/10/Heritage-Research-and-Licensing-Directive-No.-760-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Licensing & Permits",
+      "National & World Heritage Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37616,
+      5403,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/10/Heritage-Research-and-Licensing-Directive-No.-760-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/10787-heritage-research-and-licensing-directive-no-760-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 366290,
+    "sha256": "fb9ed7b2cb9e26438aed4c71418e6cb791d7676f3382cfb23a7c112ee90c3501"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10787,
+    "path": "/directives/heritage-research-and-licensing-directive-no-760-2013/",
+    "featured_media": 34049,
+    "modified": "2025-05-11T21:53:55"
+  },
+  "paths": {
+    "dir": "directives/2012/10787-heritage-research-and-licensing-directive-no-760-2013",
+    "pdf": "directives/2012/10787-heritage-research-and-licensing-directive-no-760-2013/source.pdf",
+    "metadata": "directives/2012/10787-heritage-research-and-licensing-directive-no-760-2013/metadata.json",
+    "text": "directives/2012/10787-heritage-research-and-licensing-directive-no-760-2013/text.txt",
+    "content": "directives/2012/10787-heritage-research-and-licensing-directive-no-760-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:52.336Z",
+  "content": {
+    "file": "directives/2012/10787-heritage-research-and-licensing-directive-no-760-2013/content.txt",
+    "chars": 1245
+  }
+}

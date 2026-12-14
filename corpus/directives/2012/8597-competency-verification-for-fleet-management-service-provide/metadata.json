@@ -1,0 +1,64 @@
+{
+  "id": 8597,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Competency Verification For Fleet Management Service Providers Directive No. 685/2013",
+    "am": "የፍሊት ማኔጅመንት አገልግሎት ሰጪ የብቃት ማረጋገጫ መመሪያ ቁጥር 685/2013"
+  },
+  "document_number": "685/2013",
+  "date": "2012-02-10",
+  "date_ethiopian": "የካቲት 2፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/competency-verification-for-fleet-management-service-providers-directive-no-685-2013/",
+    "canonical": "https://justice.gov.et/am/directives/competency-verification-for-fleet-management-service-providers-directive-no-685-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/02/Competency-Verification-For-Fleet-Management-Service-Providers-Directive-No.-685-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/02/Competency-Verification-For-Fleet-Management-Service-Providers-Directive-No.-685-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/8597-competency-verification-for-fleet-management-service-provide/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 32993654,
+    "sha256": "72d0157ab6aea7b4705ff9a42b63e8c200c1e8a1a5452f0c34ae49cbd223b7f4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8597,
+    "path": "/directives/competency-verification-for-fleet-management-service-providers-directive-no-685-2013/",
+    "featured_media": 34652,
+    "modified": "2025-05-14T11:17:42"
+  },
+  "paths": {
+    "dir": "directives/2012/8597-competency-verification-for-fleet-management-service-provide",
+    "pdf": "directives/2012/8597-competency-verification-for-fleet-management-service-provide/source.pdf",
+    "metadata": "directives/2012/8597-competency-verification-for-fleet-management-service-provide/metadata.json",
+    "text": "directives/2012/8597-competency-verification-for-fleet-management-service-provide/text.txt",
+    "content": "directives/2012/8597-competency-verification-for-fleet-management-service-provide/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:27.177Z",
+  "content": {
+    "file": "directives/2012/8597-competency-verification-for-fleet-management-service-provide/content.txt",
+    "chars": 1892
+  }
+}

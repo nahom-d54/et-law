@@ -1,0 +1,66 @@
+{
+  "id": 8870,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Building Directive (Directive No. 702/2013)",
+    "am": "የሕንፃ መመሪያ (መመሪያ ቁጥር 702/2013)"
+  },
+  "document_number": "702/2013",
+  "date": "2011-05-31",
+  "date_ethiopian": "ግንቦት 23፥ 2003",
+  "ethiopian_year": 2003,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/building-directive-directive-no-702-2013/",
+    "canonical": "https://justice.gov.et/am/directives/building-directive-directive-no-702-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/05/Building-Directive-Directive-No.-702-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Planning",
+      "Property & Ownership"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4551,
+      4449,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/05/Building-Directive-Directive-No.-702-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2011/8870-building-directive-directive-no-702-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 15264212,
+    "sha256": "b98ba5e02311f1f07c7a3bd0004ae76aad4418225984abe75a40ca44c9657a71"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8870,
+    "path": "/directives/building-directive-directive-no-702-2013/",
+    "featured_media": 33984,
+    "modified": "2025-05-11T18:18:54"
+  },
+  "paths": {
+    "dir": "directives/2011/8870-building-directive-directive-no-702-2013",
+    "pdf": "directives/2011/8870-building-directive-directive-no-702-2013/source.pdf",
+    "metadata": "directives/2011/8870-building-directive-directive-no-702-2013/metadata.json",
+    "text": "directives/2011/8870-building-directive-directive-no-702-2013/text.txt",
+    "content": "directives/2011/8870-building-directive-directive-no-702-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:15.484Z",
+  "content": {
+    "file": "directives/2011/8870-building-directive-directive-no-702-2013/content.txt",
+    "chars": 393
+  }
+}

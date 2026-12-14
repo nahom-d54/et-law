@@ -1,0 +1,64 @@
+{
+  "id": 1183,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Urban Land Lease Implementation Directive No. 37/2013",
+    "am": "የከተማ መሬት ሊዝ አፈጻጸም መመሪያ ቁጥር 37/2013"
+  },
+  "document_number": "37/2013",
+  "date": "2012-05-24",
+  "date_ethiopian": "ግንቦት 16፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/urban-land-lease-implementation-directive-no-37-2013/",
+    "canonical": "https://justice.gov.et/am/directives/urban-land-lease-implementation-directive-no-37-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/05/Urban-Land-Lease-Implementation-Directive-No.-37-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Rural & Urban Land Regulations"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4475,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/05/Urban-Land-Lease-Implementation-Directive-No.-37-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1183-urban-land-lease-implementation-directive-no-37-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1404920,
+    "sha256": "20e5604f2e3e18f2ca7dbfe8181075078fd13cd05679cc6565acf5c89f20eb76"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1183,
+    "path": "/directives/urban-land-lease-implementation-directive-no-37-2013/",
+    "featured_media": 32902,
+    "modified": "2025-05-06T22:21:13"
+  },
+  "paths": {
+    "dir": "directives/2012/1183-urban-land-lease-implementation-directive-no-37-2013",
+    "pdf": "directives/2012/1183-urban-land-lease-implementation-directive-no-37-2013/source.pdf",
+    "metadata": "directives/2012/1183-urban-land-lease-implementation-directive-no-37-2013/metadata.json",
+    "text": "directives/2012/1183-urban-land-lease-implementation-directive-no-37-2013/text.txt",
+    "content": "directives/2012/1183-urban-land-lease-implementation-directive-no-37-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:34.526Z",
+  "content": {
+    "file": "directives/2012/1183-urban-land-lease-implementation-directive-no-37-2013/content.txt",
+    "chars": 1715
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1488,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to Directive No. 134/2013 on the Use of Electronic Cargo Control Devices in Vehicles Transporting Outgoing and Incoming Goods (Directive No. 135/2013)",
+    "am": "የኤሌክትሮኒክስ የጭነት መቆጣጠሪያ መሳሪያዎችን ወጪና ገቢ ዕቃዎች በሚያጓጉዙ ተሸከርካሪዎች ስለመጠቀም የወጣ መመሪያ ቁጥር 134/2013ን ለማሻሻል የወጣ መመሪያ ቁጥር 135/2013"
+  },
+  "document_number": "135/2013",
+  "date": "2012-08-20",
+  "date_ethiopian": "ነሐሴ 14፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-directive-no-134-2013-on-the-use-of-electronic-cargo-control-devices-in-vehicles-transporting-outgoing-and-incoming-goods-directive-no-135-2013/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-directive-no-134-2013-on-the-use-of-electronic-cargo-control-devices-in-vehicles-transporting-outgoing-and-incoming-goods-directive-no-135-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/08/Amendment-to-Directive-No.-134-2013-on-the-Use-of-Electronic-Cargo-Control-Devices-in-Vehicles-Transporting-Outgoing-and-Incoming-Goods-Directive-No.-135-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export & Import Regulations",
+      "Technology & Innovation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4602,
+      4886,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/08/Amendment-to-Directive-No.-134-2013-on-the-Use-of-Electronic-Cargo-Control-Devices-in-Vehicles-Transporting-Outgoing-and-Incoming-Goods-Directive-No.-135-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1488-amendment-to-directive-no-134-2013-on-the-use-of-electronic/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 768712,
+    "sha256": "73bd5bcb72ac88fd89df85ea13d8c31cf6ba491a5535d7c2d3adc82ee2312302"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1488,
+    "path": "/directives/amendment-to-directive-no-134-2013-on-the-use-of-electronic-cargo-control-devices-in-vehicles-transporting-outgoing-and-incoming-goods-directive-no-135-2013/",
+    "featured_media": 22889,
+    "modified": "2025-04-08T01:22:18"
+  },
+  "paths": {
+    "dir": "directives/2012/1488-amendment-to-directive-no-134-2013-on-the-use-of-electronic",
+    "pdf": "directives/2012/1488-amendment-to-directive-no-134-2013-on-the-use-of-electronic/source.pdf",
+    "metadata": "directives/2012/1488-amendment-to-directive-no-134-2013-on-the-use-of-electronic/metadata.json",
+    "text": "directives/2012/1488-amendment-to-directive-no-134-2013-on-the-use-of-electronic/text.txt",
+    "content": "directives/2012/1488-amendment-to-directive-no-134-2013-on-the-use-of-electronic/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:48.699Z",
+  "content": {
+    "file": "directives/2012/1488-amendment-to-directive-no-134-2013-on-the-use-of-electronic/content.txt",
+    "chars": 448
+  }
+}

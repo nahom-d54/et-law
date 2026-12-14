@@ -1,0 +1,66 @@
+{
+  "id": 8879,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Leadership, Operations, and Performance Implementation Directive No. 706/2013",
+    "am": "የአመራር፣ የአሠራርና የተግባር አፈፃፀም መመሪያ ቁጥር 706/2013"
+  },
+  "document_number": "706/2013",
+  "date": "2011-12-11",
+  "date_ethiopian": "ታህሳስ 1÷ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/leadership-operations-and-performance-implementation-directive-no-706-2013/",
+    "canonical": "https://justice.gov.et/am/directives/leadership-operations-and-performance-implementation-directive-no-706-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2011/12/Leadership-Operations-and-Performance-Implementation-Directive-No.-706-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2011/12/Leadership-Operations-and-Performance-Implementation-Directive-No.-706-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2011/8879-leadership-operations-and-performance-implementation-directi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 26404116,
+    "sha256": "0ebd38da75a34dbcc9b08c9a54d46f73067a324acad3fc92c6b35910eef3ad4a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8879,
+    "path": "/directives/leadership-operations-and-performance-implementation-directive-no-706-2013/",
+    "featured_media": 33989,
+    "modified": "2025-05-11T18:37:05"
+  },
+  "paths": {
+    "dir": "directives/2011/8879-leadership-operations-and-performance-implementation-directi",
+    "pdf": "directives/2011/8879-leadership-operations-and-performance-implementation-directi/source.pdf",
+    "metadata": "directives/2011/8879-leadership-operations-and-performance-implementation-directi/metadata.json",
+    "text": "directives/2011/8879-leadership-operations-and-performance-implementation-directi/text.txt",
+    "content": "directives/2011/8879-leadership-operations-and-performance-implementation-directi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:24.460Z",
+  "content": {
+    "file": "directives/2011/8879-leadership-operations-and-performance-implementation-directi/content.txt",
+    "chars": 2838
+  }
+}

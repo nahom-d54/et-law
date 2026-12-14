@@ -1,0 +1,64 @@
+{
+  "id": 8875,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Performance Evaluation Implementation Directive No. 705/2013",
+    "am": "የአፈጻጸም ምዘና ማስፈጸሚያ መመሪያ ቁጥር 705/2013"
+  },
+  "document_number": "705/2013",
+  "date": "2012-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/performance-evaluation-implementation-directive-no-705-2013/",
+    "canonical": "https://justice.gov.et/am/directives/performance-evaluation-implementation-directive-no-705-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/07/Performance-Evaluation-Implementation-Directive-No.-705-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/07/Performance-Evaluation-Implementation-Directive-No.-705-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/8875-performance-evaluation-implementation-directive-no-705-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 77116889,
+    "sha256": "ad7542aa6c965f458c557fb816b23e53cdfc0dc23be1326853c88bcf11ced2c4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8875,
+    "path": "/directives/performance-evaluation-implementation-directive-no-705-2013/",
+    "featured_media": 33988,
+    "modified": "2025-05-11T18:32:23"
+  },
+  "paths": {
+    "dir": "directives/2012/8875-performance-evaluation-implementation-directive-no-705-2013",
+    "pdf": "directives/2012/8875-performance-evaluation-implementation-directive-no-705-2013/source.pdf",
+    "metadata": "directives/2012/8875-performance-evaluation-implementation-directive-no-705-2013/metadata.json",
+    "text": "directives/2012/8875-performance-evaluation-implementation-directive-no-705-2013/text.txt",
+    "content": "directives/2012/8875-performance-evaluation-implementation-directive-no-705-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:43.262Z",
+  "content": {
+    "file": "directives/2012/8875-performance-evaluation-implementation-directive-no-705-2013/content.txt",
+    "chars": 780
+  }
+}

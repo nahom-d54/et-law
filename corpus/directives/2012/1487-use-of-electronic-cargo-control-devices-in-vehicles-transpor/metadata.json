@@ -1,0 +1,66 @@
+{
+  "id": 1487,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Use of Electronic Cargo Control Devices in Vehicles Transporting Outgoing and Incoming Goods (Directive No. 134/2013)",
+    "am": "የኤሌክትሮኒክስ የጭነት መቆጣጠሪያ መሳሪያዎችን ወጪና ገቢ ዕቃዎች በሚያጓጉዙ ተሸከርካሪዎች ስለመጠቀም የወጣ መመሪያ ቁጥር 134/2013"
+  },
+  "document_number": "134/2013",
+  "date": "2012-08-20",
+  "date_ethiopian": "ነሐሴ 14፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/use-of-electronic-cargo-control-devices-in-vehicles-transporting-outgoing-and-incoming-goods-directive-no-134-2013/",
+    "canonical": "https://justice.gov.et/am/directives/use-of-electronic-cargo-control-devices-in-vehicles-transporting-outgoing-and-incoming-goods-directive-no-134-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/08/The-Use-of-Electronic-Cargo-Control-Devices-in-Vehicles-Transporting-Outgoing-and-Incoming-Goods-Directive-No.-134-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export & Import Regulations",
+      "Technology & Innovation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4602,
+      4886,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/08/The-Use-of-Electronic-Cargo-Control-Devices-in-Vehicles-Transporting-Outgoing-and-Incoming-Goods-Directive-No.-134-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1487-use-of-electronic-cargo-control-devices-in-vehicles-transpor/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3318455,
+    "sha256": "5976a5ea943d85d125794b5f50ad3bfac11de6a684d14e278d7a4373877f9222"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1487,
+    "path": "/directives/use-of-electronic-cargo-control-devices-in-vehicles-transporting-outgoing-and-incoming-goods-directive-no-134-2013/",
+    "featured_media": 22886,
+    "modified": "2025-04-08T01:22:21"
+  },
+  "paths": {
+    "dir": "directives/2012/1487-use-of-electronic-cargo-control-devices-in-vehicles-transpor",
+    "pdf": "directives/2012/1487-use-of-electronic-cargo-control-devices-in-vehicles-transpor/source.pdf",
+    "metadata": "directives/2012/1487-use-of-electronic-cargo-control-devices-in-vehicles-transpor/metadata.json",
+    "text": "directives/2012/1487-use-of-electronic-cargo-control-devices-in-vehicles-transpor/text.txt",
+    "content": "directives/2012/1487-use-of-electronic-cargo-control-devices-in-vehicles-transpor/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:48.338Z",
+  "content": {
+    "file": "directives/2012/1487-use-of-electronic-cargo-control-devices-in-vehicles-transpor/content.txt",
+    "chars": 299
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1486,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to Directive No. 33/2001 to Determine the Presentation of Customs Declaration Directive No. 133/2013",
+    "am": "የግምሩክ ዲክላራሲዮን አቀራረብን ለመወሰን የወጣውን መመሪያ ቁጥር 33/2001ን ለማሻሻል የወጣ መመሪያ ቁጥር 133/2013"
+  },
+  "document_number": "133/2013",
+  "date": "2012-08-20",
+  "date_ethiopian": "ነሐሴ 14፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-directive-no-33-2001-to-determine-the-presentation-of-customs-declaration-directive-no-133-2013/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-directive-no-33-2001-to-determine-the-presentation-of-customs-declaration-directive-no-133-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/08/Amendment-to-Directive-No.-33-2001-to-Determine-the-Presentation-of-Customs-Declaration-Directive-No.-133-2013-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Tariffs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4605,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/08/Amendment-to-Directive-No.-33-2001-to-Determine-the-Presentation-of-Customs-Declaration-Directive-No.-133-2013-2.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1486-amendment-to-directive-no-33-2001-to-determine-the-presentat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1282073,
+    "sha256": "f1013974745463b96ef7e5afc147d35941f1ef5a7956c9796c94378e7e30571d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1486,
+    "path": "/directives/amendment-to-directive-no-33-2001-to-determine-the-presentation-of-customs-declaration-directive-no-133-2013/",
+    "featured_media": 11532,
+    "modified": "2025-04-08T01:22:22"
+  },
+  "paths": {
+    "dir": "directives/2012/1486-amendment-to-directive-no-33-2001-to-determine-the-presentat",
+    "pdf": "directives/2012/1486-amendment-to-directive-no-33-2001-to-determine-the-presentat/source.pdf",
+    "metadata": "directives/2012/1486-amendment-to-directive-no-33-2001-to-determine-the-presentat/metadata.json",
+    "text": "directives/2012/1486-amendment-to-directive-no-33-2001-to-determine-the-presentat/text.txt",
+    "content": "directives/2012/1486-amendment-to-directive-no-33-2001-to-determine-the-presentat/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:44.915Z",
+  "content": {
+    "file": "directives/2012/1486-amendment-to-directive-no-33-2001-to-determine-the-presentat/content.txt",
+    "chars": 187
+  }
+}

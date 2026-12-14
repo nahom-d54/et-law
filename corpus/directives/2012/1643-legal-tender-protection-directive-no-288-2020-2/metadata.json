@@ -1,0 +1,66 @@
+{
+  "id": 1643,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Legal Tender Protection (Directive No. 288/2020)",
+    "am": "ሕጋዊ ገንዘብ ጥበቃ (መመሪያ ቁጥር 288/2020)"
+  },
+  "document_number": "288/2020",
+  "date": "2012-08-21",
+  "date_ethiopian": "ነሐሴ 15፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/legal-tender-protection-directive-no-288-2020-2/",
+    "canonical": "https://justice.gov.et/am/directives/legal-tender-protection-directive-no-288-2020-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/08/Legal-Tender-Protection-Directive-No.-288-2020-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4442,
+      4443,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/08/Legal-Tender-Protection-Directive-No.-288-2020-1.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1643-legal-tender-protection-directive-no-288-2020-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1063809,
+    "sha256": "7897545e5c6f932384cdcadf6257bb7dd72a3db72ee4280943bb044042fce876"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1643,
+    "path": "/directives/legal-tender-protection-directive-no-288-2020-2/",
+    "featured_media": 34522,
+    "modified": "2025-05-13T09:41:14"
+  },
+  "paths": {
+    "dir": "directives/2012/1643-legal-tender-protection-directive-no-288-2020-2",
+    "pdf": "directives/2012/1643-legal-tender-protection-directive-no-288-2020-2/source.pdf",
+    "metadata": "directives/2012/1643-legal-tender-protection-directive-no-288-2020-2/metadata.json",
+    "text": "directives/2012/1643-legal-tender-protection-directive-no-288-2020-2/text.txt",
+    "content": "directives/2012/1643-legal-tender-protection-directive-no-288-2020-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:48.912Z",
+  "content": {
+    "file": "directives/2012/1643-legal-tender-protection-directive-no-288-2020-2/content.txt",
+    "chars": 868
+  }
+}

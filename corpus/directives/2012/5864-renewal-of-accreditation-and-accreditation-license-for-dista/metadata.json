@@ -1,0 +1,66 @@
+{
+  "id": 5864,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Renewal of Accreditation and Accreditation License for Distance Education of Higher Education Institutions (Directive No. 576/2013)",
+    "am": "የከፍተኛ ትምህርት ተቋም የመጀመሪያ ዲግሪ የርቀት ትምህርት የዕውቅና እና የዕውቅና ፈቃድ ዕድሳት አሰጣጥ መመሪያ ቁጥር 576/2013"
+  },
+  "document_number": "576/2013",
+  "date": "2012-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/renewal-of-accreditation-and-accreditation-license-for-distance-education-of-higher-education-institutions-directive-no-576-2013/",
+    "canonical": "https://justice.gov.et/am/directives/renewal-of-accreditation-and-accreditation-license-for-distance-education-of-higher-education-institutions-directive-no-576-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/07/Renewal-of-Accreditation-and-Accreditation-License-for-Distance-Education-of-Higher-Education-Institutions-Directive-No.-576-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/07/Renewal-of-Accreditation-and-Accreditation-License-for-Distance-Education-of-Higher-Education-Institutions-Directive-No.-576-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2012/5864-renewal-of-accreditation-and-accreditation-license-for-dista/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 417844,
+    "sha256": "fd4635045e74a9d673206158d246983d35d60b86128c37067f0d8aaf4359fe6a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5864,
+    "path": "/directives/renewal-of-accreditation-and-accreditation-license-for-distance-education-of-higher-education-institutions-directive-no-576-2013/",
+    "featured_media": 33803,
+    "modified": "2025-05-10T21:02:48"
+  },
+  "paths": {
+    "dir": "directives/2012/5864-renewal-of-accreditation-and-accreditation-license-for-dista",
+    "pdf": "directives/2012/5864-renewal-of-accreditation-and-accreditation-license-for-dista/source.pdf",
+    "metadata": "directives/2012/5864-renewal-of-accreditation-and-accreditation-license-for-dista/metadata.json",
+    "text": "directives/2012/5864-renewal-of-accreditation-and-accreditation-license-for-dista/text.txt",
+    "content": "directives/2012/5864-renewal-of-accreditation-and-accreditation-license-for-dista/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:40.950Z",
+  "content": {
+    "file": "directives/2012/5864-renewal-of-accreditation-and-accreditation-license-for-dista/content.txt",
+    "chars": 165
+  }
+}

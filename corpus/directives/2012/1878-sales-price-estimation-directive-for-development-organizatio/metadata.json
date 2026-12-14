@@ -1,0 +1,64 @@
+{
+  "id": 1878,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Sales Price Estimation Directive For Development Organizations And Share Companies (Directive 520/2013)",
+    "am": "የልማት ድርጅቶችና አክሲዮን ማኅበራት የሽያጭ ዋጋ ትመና (መመሪያ ቁጥር 520/2013)"
+  },
+  "document_number": "520/2013",
+  "date": "2012-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/sales-price-estimation-directive-for-development-organizations-and-share-companies-directive-520-2013/",
+    "canonical": "https://justice.gov.et/am/directives/sales-price-estimation-directive-for-development-organizations-and-share-companies-directive-520-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/11/520-%E1%8B%A8%E1%88%8D%E1%88%9B%E1%89%B5-%E1%8B%B5%E1%88%AD%E1%8C%85%E1%89%B6%E1%89%BD%E1%8A%93-%E1%8A%A0%E1%8A%AD%E1%88%B2%E1%8B%AE%E1%8A%95-%E1%88%9B%E1%8A%85%E1%89%A0%E1%88%AB%E1%89%B5-%E1%8B%A8%E1%88%BD%E1%8B%AB%E1%8C%AD-%E1%8B%8B%E1%8C%8B-%E1%89%B5%E1%88%98%E1%8A%93-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-5202013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/11/520-%E1%8B%A8%E1%88%8D%E1%88%9B%E1%89%B5-%E1%8B%B5%E1%88%AD%E1%8C%85%E1%89%B6%E1%89%BD%E1%8A%93-%E1%8A%A0%E1%8A%AD%E1%88%B2%E1%8B%AE%E1%8A%95-%E1%88%9B%E1%8A%85%E1%89%A0%E1%88%AB%E1%89%B5-%E1%8B%A8%E1%88%BD%E1%8B%AB%E1%8C%AD-%E1%8B%8B%E1%8C%8B-%E1%89%B5%E1%88%98%E1%8A%93-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-5202013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1878-sales-price-estimation-directive-for-development-organizatio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 782464,
+    "sha256": "0c530d33e1d7e840a3a7f18c3c8f5770da804a43b232de56ad7cd830f6056b6e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1878,
+    "path": "/directives/sales-price-estimation-directive-for-development-organizations-and-share-companies-directive-520-2013/",
+    "featured_media": 33376,
+    "modified": "2026-10-23T07:53:00"
+  },
+  "paths": {
+    "dir": "directives/2012/1878-sales-price-estimation-directive-for-development-organizatio",
+    "pdf": "directives/2012/1878-sales-price-estimation-directive-for-development-organizatio/source.pdf",
+    "metadata": "directives/2012/1878-sales-price-estimation-directive-for-development-organizatio/metadata.json",
+    "text": "directives/2012/1878-sales-price-estimation-directive-for-development-organizatio/text.txt",
+    "content": "directives/2012/1878-sales-price-estimation-directive-for-development-organizatio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:55.139Z",
+  "content": {
+    "file": "directives/2012/1878-sales-price-estimation-directive-for-development-organizatio/content.txt",
+    "chars": 747
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1739,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guideline for the Control of Aid Medicines (Directive No. 381/2013)",
+    "am": "የዕርዳታ መድኃኒቶች ቁጥጥር መመሪያ ቁጥር 381/2013"
+  },
+  "document_number": "381/2013",
+  "date": "2012-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guideline-for-the-control-of-aid-medicines-directive-no-381-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guideline-for-the-control-of-aid-medicines-directive-no-381-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/08/Guideline-for-the-Control-of-Aid-Medicines-Directive-No.-381-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Humanitarian Affairs",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4515,
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/08/Guideline-for-the-Control-of-Aid-Medicines-Directive-No.-381-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1739-guideline-for-the-control-of-aid-medicines-directive-no-381/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 167445,
+    "sha256": "728548fd86d2184ce11637f2a50d38e156f0b2d85ccf5dc99ce33d5d90ea69c2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1739,
+    "path": "/directives/guideline-for-the-control-of-aid-medicines-directive-no-381-2013/",
+    "featured_media": 25323,
+    "modified": "2025-04-13T00:38:38"
+  },
+  "paths": {
+    "dir": "directives/2012/1739-guideline-for-the-control-of-aid-medicines-directive-no-381",
+    "pdf": "directives/2012/1739-guideline-for-the-control-of-aid-medicines-directive-no-381/source.pdf",
+    "metadata": "directives/2012/1739-guideline-for-the-control-of-aid-medicines-directive-no-381/metadata.json",
+    "text": "directives/2012/1739-guideline-for-the-control-of-aid-medicines-directive-no-381/text.txt",
+    "content": "directives/2012/1739-guideline-for-the-control-of-aid-medicines-directive-no-381/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:44.833Z",
+  "content": {
+    "file": "directives/2012/1739-guideline-for-the-control-of-aid-medicines-directive-no-381/content.txt",
+    "chars": 343
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1177,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Property Management Service Delivery Directive No. 31/2013",
+    "am": "የይዞታ አስተዳደር አገልግሎት አሰጣጥ መመሪያ ቁጥር 31/2013"
+  },
+  "document_number": "31/2013",
+  "date": "2012-05-24",
+  "date_ethiopian": "ግንቦት 16፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/property-management-service-delivery-directive-no-31-2013/",
+    "canonical": "https://justice.gov.et/am/directives/property-management-service-delivery-directive-no-31-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/05/Property-Management-Service-Delivery-Directive-No.-31-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Land Tenure & Ownership"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4474,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/05/Property-Management-Service-Delivery-Directive-No.-31-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1177-property-management-service-delivery-directive-no-31-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 835626,
+    "sha256": "59d66e2722979ec5ebb716a2155dd54c85b99f74cefd9b9f81488fb7e2b0aeca"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1177,
+    "path": "/directives/property-management-service-delivery-directive-no-31-2013/",
+    "featured_media": 32888,
+    "modified": "2025-05-06T21:50:07"
+  },
+  "paths": {
+    "dir": "directives/2012/1177-property-management-service-delivery-directive-no-31-2013",
+    "pdf": "directives/2012/1177-property-management-service-delivery-directive-no-31-2013/source.pdf",
+    "metadata": "directives/2012/1177-property-management-service-delivery-directive-no-31-2013/metadata.json",
+    "text": "directives/2012/1177-property-management-service-delivery-directive-no-31-2013/text.txt",
+    "content": "directives/2012/1177-property-management-service-delivery-directive-no-31-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:32.837Z",
+  "content": {
+    "file": "directives/2012/1177-property-management-service-delivery-directive-no-31-2013/content.txt",
+    "chars": 760
+  }
+}

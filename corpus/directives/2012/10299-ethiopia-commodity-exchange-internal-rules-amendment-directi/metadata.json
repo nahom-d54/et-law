@@ -1,0 +1,64 @@
+{
+  "id": 10299,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopia Commodity Exchange Internal Rules Amendment (Directive No. 559/2013)",
+    "am": "የኢትዮጵያ ምርት ገበያ የውስጥ ደንብ ማሻሻያ (መመሪያ ቁጥር 559/2013)"
+  },
+  "document_number": "559/2013",
+  "date": "2012-04-21",
+  "date_ethiopian": "ሚያዚያ 21፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopia-commodity-exchange-internal-rules-amendment-directive-no-559-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopia-commodity-exchange-internal-rules-amendment-directive-no-559-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Ethiopia-Commodity-Exchange-Internal-Rules-Amendment-Directive-No.-559-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Ethiopia-Commodity-Exchange-Internal-Rules-Amendment-Directive-No.-559-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/10299-ethiopia-commodity-exchange-internal-rules-amendment-directi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 522408,
+    "sha256": "2ff5388e9f8601f40ad86ab16c65cad4595643c408a42a8b7fd6ed4742bd57b5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10299,
+    "path": "/directives/ethiopia-commodity-exchange-internal-rules-amendment-directive-no-559-2013/",
+    "featured_media": 10303,
+    "modified": "2025-02-18T20:01:34"
+  },
+  "paths": {
+    "dir": "directives/2012/10299-ethiopia-commodity-exchange-internal-rules-amendment-directi",
+    "pdf": "directives/2012/10299-ethiopia-commodity-exchange-internal-rules-amendment-directi/source.pdf",
+    "metadata": "directives/2012/10299-ethiopia-commodity-exchange-internal-rules-amendment-directi/metadata.json",
+    "text": "directives/2012/10299-ethiopia-commodity-exchange-internal-rules-amendment-directi/text.txt",
+    "content": "directives/2012/10299-ethiopia-commodity-exchange-internal-rules-amendment-directi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:30.258Z",
+  "content": {
+    "file": "directives/2012/10299-ethiopia-commodity-exchange-internal-rules-amendment-directi/content.txt",
+    "chars": 440
+  }
+}

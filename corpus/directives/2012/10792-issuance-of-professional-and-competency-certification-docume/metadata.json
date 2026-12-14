@@ -1,0 +1,64 @@
+{
+  "id": 10792,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Issuance of Professional and Competency Certification Documents for Museum Establishment (Directive No. 764/2013)",
+    "am": "የሙዚየም ማቋቋሚያ የሙያና የብቃት ማረጋገጫ ምሥክር ወረቀት አሰጣጥ ረቂቅ መመሪያ ቁጥር 764/2013"
+  },
+  "document_number": "764/2013",
+  "date": "2012-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issuance-of-professional-and-competency-certification-documents-for-museum-establishment-directive-no-764-2013/",
+    "canonical": "https://justice.gov.et/am/directives/issuance-of-professional-and-competency-certification-documents-for-museum-establishment-directive-no-764-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/10/Issuance-of-Professional-and-Competency-Certification-Documents-for-Museum-Establishment-Directive-No.-764-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/10/Issuance-of-Professional-and-Competency-Certification-Documents-for-Museum-Establishment-Directive-No.-764-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/10792-issuance-of-professional-and-competency-certification-docume/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 465702,
+    "sha256": "1ecf9686d7f33a94dccec2bc0b4dce9237e2b9ebdd7cddfe5ade4d4600d83ea9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10792,
+    "path": "/directives/issuance-of-professional-and-competency-certification-documents-for-museum-establishment-directive-no-764-2013/",
+    "featured_media": 34060,
+    "modified": "2025-05-11T22:38:17"
+  },
+  "paths": {
+    "dir": "directives/2012/10792-issuance-of-professional-and-competency-certification-docume",
+    "pdf": "directives/2012/10792-issuance-of-professional-and-competency-certification-docume/source.pdf",
+    "metadata": "directives/2012/10792-issuance-of-professional-and-competency-certification-docume/metadata.json",
+    "text": "directives/2012/10792-issuance-of-professional-and-competency-certification-docume/text.txt",
+    "content": "directives/2012/10792-issuance-of-professional-and-competency-certification-docume/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:54.786Z",
+  "content": {
+    "file": "directives/2012/10792-issuance-of-professional-and-competency-certification-docume/content.txt",
+    "chars": 762
+  }
+}

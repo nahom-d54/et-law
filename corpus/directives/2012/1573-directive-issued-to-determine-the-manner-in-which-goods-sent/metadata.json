@@ -1,0 +1,64 @@
+{
+  "id": 1573,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued To Determine the Manner in Which Goods Sent to Ethiopia That Have Expired at the Port of Djibouti Will Be Imported and Used or Disposed of by Their Importers (Directive No. 220/2013)",
+    "am": "በጅቡቲ ወደብ ላይ የቆይታ ጊዜያቸው ያለፈ ወደ ኢትዮጵያ የተላኩ ዕቃዎች ወደ ሀገር ውስጥ ገብተው በአስመጪዎቻቸው ጥቅም ላይ የሚውሉበትን ወይም የሚወገዱበትን አኳኋን ለመወሰን የወጣ መመሪያ ቁጥር 220/2013"
+  },
+  "document_number": "220/2013",
+  "date": "2012-06-22",
+  "date_ethiopian": "ሰኔ 15፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-determine-the-manner-in-which-goods-sent-to-ethiopia-that-have-expired-at-the-port-of-djibouti-will-be-imported-and-used-or-disposed-of-by-their-importers-directive-no-220-013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-determine-the-manner-in-which-goods-sent-to-ethiopia-that-have-expired-at-the-port-of-djibouti-will-be-imported-and-used-or-disposed-of-by-their-importers-directive-no-220-013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/06/Directive-Issued-To-Determine-the-Manner-in-Which-Goods-Sent-to-Ethiopia-That-Have-Expired-at-the-Port-of-Djibouti-Will-Be-Imported-and-Used-or-Disposed-of-by-Their-Importers-Directive-No.-220-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/06/Directive-Issued-To-Determine-the-Manner-in-Which-Goods-Sent-to-Ethiopia-That-Have-Expired-at-the-Port-of-Djibouti-Will-Be-Imported-and-Used-or-Disposed-of-by-Their-Importers-Directive-No.-220-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1573-directive-issued-to-determine-the-manner-in-which-goods-sent/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 575975,
+    "sha256": "3e5156fe555d13a3e4d3e4cecfe42fc6da80a8f7a4b07849a0e6d0d6b4b04fb9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1573,
+    "path": "/directives/directive-issued-to-determine-the-manner-in-which-goods-sent-to-ethiopia-that-have-expired-at-the-port-of-djibouti-will-be-imported-and-used-or-disposed-of-by-their-importers-directive-no-220-013/",
+    "featured_media": 23980,
+    "modified": "2025-04-10T14:32:05"
+  },
+  "paths": {
+    "dir": "directives/2012/1573-directive-issued-to-determine-the-manner-in-which-goods-sent",
+    "pdf": "directives/2012/1573-directive-issued-to-determine-the-manner-in-which-goods-sent/source.pdf",
+    "metadata": "directives/2012/1573-directive-issued-to-determine-the-manner-in-which-goods-sent/metadata.json",
+    "text": "directives/2012/1573-directive-issued-to-determine-the-manner-in-which-goods-sent/text.txt",
+    "content": "directives/2012/1573-directive-issued-to-determine-the-manner-in-which-goods-sent/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:40.554Z",
+  "content": {
+    "file": "directives/2012/1573-directive-issued-to-determine-the-manner-in-which-goods-sent/content.txt",
+    "chars": 652
+  }
+}

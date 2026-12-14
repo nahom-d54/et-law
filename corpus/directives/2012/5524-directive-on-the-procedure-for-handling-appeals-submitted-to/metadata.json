@@ -1,0 +1,64 @@
+{
+  "id": 5524,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Procedure for Handling Appeals Submitted to the Board of the Ethiopian Commodity Exchange Authority (Directive No. 541/2013)",
+    "am": "ለኢትዮጵያ ምርት ገበያ ባለስልጣን ቦርድ የሚቀርቡ የይግባኝ ጉዳዮች የሚስተናገዱበት ሥነ-ሥርዓት (መመሪያ ቁጥር 541/2013)"
+  },
+  "document_number": "541/2013",
+  "date": "2012-07-20",
+  "date_ethiopian": "ሐምሌ 13፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-procedure-for-handling-appeals-submitted-to-the-board-of-the-ethiopian-commodity-exchange-authority-directive-no-541-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-procedure-for-handling-appeals-submitted-to-the-board-of-the-ethiopian-commodity-exchange-authority-directive-no-541-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/07/Directive-on-the-Procedure-for-Handling-Appeals-Submitted-to-the-Board-of-the-Ethiopian-Commodity-Exchange-Authority-Directive-No.-541-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Arbitration & Mediation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4466,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/07/Directive-on-the-Procedure-for-Handling-Appeals-Submitted-to-the-Board-of-the-Ethiopian-Commodity-Exchange-Authority-Directive-No.-541-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/5524-directive-on-the-procedure-for-handling-appeals-submitted-to/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 519770,
+    "sha256": "984339d43bf9d9f590a822d396aaededc5efd1bfc96be4b286d902e1e759b8de"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5524,
+    "path": "/directives/directive-on-the-procedure-for-handling-appeals-submitted-to-the-board-of-the-ethiopian-commodity-exchange-authority-directive-no-541-2013/",
+    "featured_media": 33762,
+    "modified": "2025-05-10T19:34:38"
+  },
+  "paths": {
+    "dir": "directives/2012/5524-directive-on-the-procedure-for-handling-appeals-submitted-to",
+    "pdf": "directives/2012/5524-directive-on-the-procedure-for-handling-appeals-submitted-to/source.pdf",
+    "metadata": "directives/2012/5524-directive-on-the-procedure-for-handling-appeals-submitted-to/metadata.json",
+    "text": "directives/2012/5524-directive-on-the-procedure-for-handling-appeals-submitted-to/text.txt",
+    "content": "directives/2012/5524-directive-on-the-procedure-for-handling-appeals-submitted-to/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:44.285Z",
+  "content": {
+    "file": "directives/2012/5524-directive-on-the-procedure-for-handling-appeals-submitted-to/content.txt",
+    "chars": 285
+  }
+}

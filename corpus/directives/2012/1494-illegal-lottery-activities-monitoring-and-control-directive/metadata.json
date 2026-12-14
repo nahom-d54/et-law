@@ -1,0 +1,66 @@
+{
+  "id": 1494,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Illegal Lottery Activities Monitoring and Control Directive No. 141/2013",
+    "am": "የህገወጥ ሎቶሪ ሥራዎች ከትትልና ቁጥጥር መመሪያ ቁጥር 141/2013"
+  },
+  "document_number": "141/2013",
+  "date": "2012-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/illegal-lottery-activities-monitoring-and-control-directive-no-141-2013/",
+    "canonical": "https://justice.gov.et/am/directives/illegal-lottery-activities-monitoring-and-control-directive-no-141-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/10/Illegal-Lottery-Activities-Monitoring-and-Control-Directive-No.-141-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Criminal Procedure",
+      "Gaming and Lottery Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4485,
+      32745,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/10/Illegal-Lottery-Activities-Monitoring-and-Control-Directive-No.-141-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1494-illegal-lottery-activities-monitoring-and-control-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 20610441,
+    "sha256": "865549fe98dada526faf2ee6266ddd025a18d621ddaa7fcc07e9d1c4b62764d4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1494,
+    "path": "/directives/illegal-lottery-activities-monitoring-and-control-directive-no-141-2013/",
+    "featured_media": 22988,
+    "modified": "2025-04-08T20:50:53"
+  },
+  "paths": {
+    "dir": "directives/2012/1494-illegal-lottery-activities-monitoring-and-control-directive",
+    "pdf": "directives/2012/1494-illegal-lottery-activities-monitoring-and-control-directive/source.pdf",
+    "metadata": "directives/2012/1494-illegal-lottery-activities-monitoring-and-control-directive/metadata.json",
+    "text": "directives/2012/1494-illegal-lottery-activities-monitoring-and-control-directive/text.txt",
+    "content": "directives/2012/1494-illegal-lottery-activities-monitoring-and-control-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:51.651Z",
+  "content": {
+    "file": "directives/2012/1494-illegal-lottery-activities-monitoring-and-control-directive/content.txt",
+    "chars": 431
+  }
+}

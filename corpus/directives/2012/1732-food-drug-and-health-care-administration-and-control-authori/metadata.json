@@ -1,0 +1,64 @@
+{
+  "id": 1732,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Food, Drug and Health Care Administration and Control Authority One-Time Drug Purchase Guideline (Directive No. 374/2013)",
+    "am": "የምግብ መድኃኒትና የጤና እንክብካቤ አስተዳደርና ቁጥጥር ባለስልጣን የአንድ ጊዜ የመድኃኒት ግዢ መመሪያ ቁጥር 374/2013"
+  },
+  "document_number": "374/2013",
+  "date": "2012-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/food-drug-and-health-care-administration-and-control-authority-one-time-drug-purchase-guideline-directive-no-374-2013/",
+    "canonical": "https://justice.gov.et/am/directives/food-drug-and-health-care-administration-and-control-authority-one-time-drug-purchase-guideline-directive-no-374-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/08/Food-Drug-and-Health-Care-Administration-and-Control-Authority-One-Time-Drug-Purchase-Guideline-Directive-No.-374-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/08/Food-Drug-and-Health-Care-Administration-and-Control-Authority-One-Time-Drug-Purchase-Guideline-Directive-No.-374-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/1732-food-drug-and-health-care-administration-and-control-authori/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 144984,
+    "sha256": "11ad67bd2bc94576ea745684d72d99b46642ad011823e5aa9001b9fe4d710cb7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1732,
+    "path": "/directives/food-drug-and-health-care-administration-and-control-authority-one-time-drug-purchase-guideline-directive-no-374-2013/",
+    "featured_media": 25311,
+    "modified": "2025-04-12T23:31:43"
+  },
+  "paths": {
+    "dir": "directives/2012/1732-food-drug-and-health-care-administration-and-control-authori",
+    "pdf": "directives/2012/1732-food-drug-and-health-care-administration-and-control-authori/source.pdf",
+    "metadata": "directives/2012/1732-food-drug-and-health-care-administration-and-control-authori/metadata.json",
+    "text": "directives/2012/1732-food-drug-and-health-care-administration-and-control-authori/text.txt",
+    "content": "directives/2012/1732-food-drug-and-health-care-administration-and-control-authori/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:44.788Z",
+  "content": {
+    "file": "directives/2012/1732-food-drug-and-health-care-administration-and-control-authori/content.txt",
+    "chars": 589
+  }
+}
