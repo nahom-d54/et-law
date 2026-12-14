@@ -1,0 +1,63 @@
+{
+  "id": 5966,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Financing Agreement for Financing the Water Supply, Sanitation and Hygiene Project Ratification Proclamation",
+    "am": "ለመጠጥ ዉሃ ሳኒቴሽንና ሃይጅን ፕሮጀክት ማስፈፀሚያ ከዓለም አቀፍ የልማት ማህበር የተገኘዉ ብድር ስምምነት ማፅደቂያ"
+  },
+  "document_number": "Proclamation No. 848/2014 · አዋጅ ቁጥር 848/2006",
+  "date": "2014-07-15",
+  "date_ethiopian": "ሐምሌ 8፥ 2006",
+  "ethiopian_year": 2006,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-financing-agreement-for-financing-the-water-supply-sanitation-and-hygiene-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-financing-agreement-for-financing-the-water-supply-sanitation-and-hygiene-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-848-2006.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "International Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4461,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-848-2006.pdf",
+    "source": "catalog",
+    "file": "law/2014/5966-international-development-association-financing-agreement-fo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1903241,
+    "sha256": "1ab7c344febe68a48c05e6a6c079944c1a0e58daf9465ceb9ff3c8e6031b3c6a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5966,
+    "path": "/law/international-development-association-financing-agreement-for-financing-the-water-supply-sanitation-and-hygiene-project-ratification-proclamation/",
+    "featured_media": 5969,
+    "modified": "2025-04-28T11:51:20"
+  },
+  "paths": {
+    "dir": "law/2014/5966-international-development-association-financing-agreement-fo",
+    "pdf": "law/2014/5966-international-development-association-financing-agreement-fo/source.pdf",
+    "metadata": "law/2014/5966-international-development-association-financing-agreement-fo/metadata.json",
+    "text": "law/2014/5966-international-development-association-financing-agreement-fo/text.txt",
+    "content": "law/2014/5966-international-development-association-financing-agreement-fo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:08:33.270Z",
+  "content": {
+    "file": "law/2014/5966-international-development-association-financing-agreement-fo/content.txt",
+    "chars": 863
+  }
+}

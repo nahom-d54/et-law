@@ -1,0 +1,61 @@
+{
+  "id": 6145,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Broadcasting Corporation Establishment Proclamation",
+    "am": "የኢትዮጵያ ብሮድካስቲንግ ኮርፖሬሽን ማቋቋሚያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 858/2014 · አዋጅ ቁጥር 858/2006",
+  "date": "2014-11-08",
+  "date_ethiopian": "ጥቅምት 29፥ 2006",
+  "ethiopian_year": 2006,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-broadcasting-corporation-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-broadcasting-corporation-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-858-2006.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Telecommunications & Media"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4469,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-858-2006.pdf",
+    "source": "catalog",
+    "file": "law/2014/6145-ethiopian-broadcasting-corporation-establishment-proclamatio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7397532,
+    "sha256": "37435e4584792cf883d88aacc2bc46de0641a3cbd0c73243d6db8ab1bead5d03"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6145,
+    "path": "/law/ethiopian-broadcasting-corporation-establishment-proclamation/",
+    "featured_media": 6146,
+    "modified": "2025-04-28T21:43:47"
+  },
+  "paths": {
+    "dir": "law/2014/6145-ethiopian-broadcasting-corporation-establishment-proclamatio",
+    "pdf": "law/2014/6145-ethiopian-broadcasting-corporation-establishment-proclamatio/source.pdf",
+    "metadata": "law/2014/6145-ethiopian-broadcasting-corporation-establishment-proclamatio/metadata.json",
+    "text": "law/2014/6145-ethiopian-broadcasting-corporation-establishment-proclamatio/text.txt",
+    "content": "law/2014/6145-ethiopian-broadcasting-corporation-establishment-proclamatio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:08:59.574Z",
+  "content": {
+    "file": "law/2014/6145-ethiopian-broadcasting-corporation-establishment-proclamatio/content.txt",
+    "chars": 1370
+  }
+}

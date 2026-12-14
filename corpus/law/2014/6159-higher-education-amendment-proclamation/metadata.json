@@ -1,0 +1,61 @@
+{
+  "id": 6159,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Higher Education (Amendment) Proclamation",
+    "am": "የከፍተኛ ትምህርት (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 861/2014 · አዋጅ ቁጥር 861/2006",
+  "date": "2014-08-08",
+  "date_ethiopian": "ነሐሴ 2፥ 2006",
+  "ethiopian_year": 2006,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/higher-education-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/higher-education-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-861-2006.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-861-2006.pdf",
+    "source": "catalog",
+    "file": "law/2014/6159-higher-education-amendment-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1340975,
+    "sha256": "27ed5b50ea2fa40013254baf4cb772efca217e22f321119c0d0722d251e6d8ff"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6159,
+    "path": "/law/higher-education-amendment-proclamation/",
+    "featured_media": 6163,
+    "modified": "2025-04-28T21:47:35"
+  },
+  "paths": {
+    "dir": "law/2014/6159-higher-education-amendment-proclamation",
+    "pdf": "law/2014/6159-higher-education-amendment-proclamation/source.pdf",
+    "metadata": "law/2014/6159-higher-education-amendment-proclamation/metadata.json",
+    "text": "law/2014/6159-higher-education-amendment-proclamation/text.txt",
+    "content": "law/2014/6159-higher-education-amendment-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:08:40.816Z",
+  "content": {
+    "file": "law/2014/6159-higher-education-amendment-proclamation/content.txt",
+    "chars": 378
+  }
+}

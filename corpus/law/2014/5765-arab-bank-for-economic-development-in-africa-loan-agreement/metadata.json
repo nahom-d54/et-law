@@ -1,0 +1,63 @@
+{
+  "id": 5765,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Arab Bank for Economic Development in Africa Loan Agreement for Financing the Arba Rakati-Gelemso Micheta Upgrading Road Project Ratification Proclamation",
+    "am": "ለአረባረከቲ- ገለምሶ ሚቻታ የመንገድ ሥራ ማሻሻያ ፕሮጀክት ማስፈፀሚያ ከአረብ ባንክ ለአፍሪካ ኢኮኖሚ ልማት የተገኘው ብድር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 828/2014 · አዋጅ ቁጥር 828/2006",
+  "date": "2014-02-17",
+  "date_ethiopian": "የካቲት 10፥ 2006",
+  "ethiopian_year": 2006,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/arab-bank-for-economic-development-in-africa-loan-agreement-for-financing-the-arba-rakati-gelemso-micheta-upgrading-road-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/arab-bank-for-economic-development-in-africa-loan-agreement-for-financing-the-arba-rakati-gelemso-micheta-upgrading-road-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-828-2006.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "International Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4461,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-828-2006.pdf",
+    "source": "catalog",
+    "file": "law/2014/5765-arab-bank-for-economic-development-in-africa-loan-agreement/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1630622,
+    "sha256": "2dcb049ec0460ad17a188503fc7efd80defe5cf07d2c2d74f229e638d838bd4b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5765,
+    "path": "/law/arab-bank-for-economic-development-in-africa-loan-agreement-for-financing-the-arba-rakati-gelemso-micheta-upgrading-road-project-ratification-proclamation/",
+    "featured_media": 5769,
+    "modified": "2025-04-28T11:29:27"
+  },
+  "paths": {
+    "dir": "law/2014/5765-arab-bank-for-economic-development-in-africa-loan-agreement",
+    "pdf": "law/2014/5765-arab-bank-for-economic-development-in-africa-loan-agreement/source.pdf",
+    "metadata": "law/2014/5765-arab-bank-for-economic-development-in-africa-loan-agreement/metadata.json",
+    "text": "law/2014/5765-arab-bank-for-economic-development-in-africa-loan-agreement/text.txt",
+    "content": "law/2014/5765-arab-bank-for-economic-development-in-africa-loan-agreement/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:08:20.507Z",
+  "content": {
+    "file": "law/2014/5765-arab-bank-for-economic-development-in-africa-loan-agreement/content.txt",
+    "chars": 807
+  }
+}
