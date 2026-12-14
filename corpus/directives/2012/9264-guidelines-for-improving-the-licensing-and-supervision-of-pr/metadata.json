@@ -1,0 +1,64 @@
+{
+  "id": 9264,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Improving the Licensing and Supervision of Promotional Competition Activities (Directive No. 815/2013)",
+    "am": "የፕሮሞሽን ውድድር ሥራዎች የፈቃድ አሰጣጥና ቁጥጥር መመሪያን ለማሻሻል የወጣ መመሪያ ቁጥር 815/2013"
+  },
+  "document_number": "815/2013",
+  "date": "2012-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-improving-the-licensing-and-supervision-of-promotional-competition-activities-directive-no-815-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-improving-the-licensing-and-supervision-of-promotional-competition-activities-directive-no-815-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/10/Guidelines-for-Improving-the-Licensing-and-Supervision-of-Promotional-Competition-Activities-Directive-No.-815-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Consumer Protection"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4451,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/10/Guidelines-for-Improving-the-Licensing-and-Supervision-of-Promotional-Competition-Activities-Directive-No.-815-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/9264-guidelines-for-improving-the-licensing-and-supervision-of-pr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4110316,
+    "sha256": "982dbfa5e2fc290918ab6ec842036ba0bc630b82c809a4e1c8a963d7f86088c9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9264,
+    "path": "/directives/guidelines-for-improving-the-licensing-and-supervision-of-promotional-competition-activities-directive-no-815-2013/",
+    "featured_media": 13844,
+    "modified": "2025-04-04T04:52:21"
+  },
+  "paths": {
+    "dir": "directives/2012/9264-guidelines-for-improving-the-licensing-and-supervision-of-pr",
+    "pdf": "directives/2012/9264-guidelines-for-improving-the-licensing-and-supervision-of-pr/source.pdf",
+    "metadata": "directives/2012/9264-guidelines-for-improving-the-licensing-and-supervision-of-pr/metadata.json",
+    "text": "directives/2012/9264-guidelines-for-improving-the-licensing-and-supervision-of-pr/text.txt",
+    "content": "directives/2012/9264-guidelines-for-improving-the-licensing-and-supervision-of-pr/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:52.154Z",
+  "content": {
+    "file": "directives/2012/9264-guidelines-for-improving-the-licensing-and-supervision-of-pr/content.txt",
+    "chars": 854
+  }
+}

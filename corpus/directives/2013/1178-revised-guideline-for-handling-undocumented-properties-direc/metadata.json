@@ -1,0 +1,64 @@
+{
+  "id": 1178,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Guideline for Handling Undocumented Properties (Directive No. 32/2013)",
+    "am": "ለሰነድ አልባ ይዞታዎች መስተንግዶ ተሻሻሎ የወጣ መመሪያ ቁጥር 32/2013"
+  },
+  "document_number": "32/2013",
+  "date": "2013-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-guideline-for-handling-undocumented-properties-directive-no-32-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-guideline-for-handling-undocumented-properties-directive-no-32-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/09/Revised-Guideline-for-Handling-Undocumented-Properties-Directive-No.-32-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Land Tenure & Ownership"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4474,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/09/Revised-Guideline-for-Handling-Undocumented-Properties-Directive-No.-32-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1178-revised-guideline-for-handling-undocumented-properties-direc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 21002506,
+    "sha256": "088e6c4bd63e91819ee0b1f13b1a244be9bba1dc57183a53f53f84e4287d4133"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1178,
+    "path": "/directives/revised-guideline-for-handling-undocumented-properties-directive-no-32-2013/",
+    "featured_media": 32889,
+    "modified": "2025-05-06T21:57:18"
+  },
+  "paths": {
+    "dir": "directives/2013/1178-revised-guideline-for-handling-undocumented-properties-direc",
+    "pdf": "directives/2013/1178-revised-guideline-for-handling-undocumented-properties-direc/source.pdf",
+    "metadata": "directives/2013/1178-revised-guideline-for-handling-undocumented-properties-direc/metadata.json",
+    "text": "directives/2013/1178-revised-guideline-for-handling-undocumented-properties-direc/text.txt",
+    "content": "directives/2013/1178-revised-guideline-for-handling-undocumented-properties-direc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:21.500Z",
+  "content": {
+    "file": "directives/2013/1178-revised-guideline-for-handling-undocumented-properties-direc/content.txt",
+    "chars": 1265
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 8882,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Sector Institutions Plan Performance Evaluation and Feedback Directive No. 707/2013",
+    "am": "የሴክተር ተቋማት ዕቅድ አፈጻጸም ምዘናና ግብረ-መልስ መመሪያ ቁጥር 707/2013"
+  },
+  "document_number": "707/2013",
+  "date": "2012-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/sector-institutions-plan-performance-evaluation-and-feedback-directive-no-707-2013/",
+    "canonical": "https://justice.gov.et/am/directives/sector-institutions-plan-performance-evaluation-and-feedback-directive-no-707-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/06/Sector-Institutions-Plan-Performance-Evaluation-and-Feedback-Directive-No.-707-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Planning",
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4551,
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/06/Sector-Institutions-Plan-Performance-Evaluation-and-Feedback-Directive-No.-707-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/8882-sector-institutions-plan-performance-evaluation-and-feedback/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 29031182,
+    "sha256": "6c1b2bfa5641d491708e50819dfecf0b8eb3923ef91c1f63b560b4057b605b14"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8882,
+    "path": "/directives/sector-institutions-plan-performance-evaluation-and-feedback-directive-no-707-2013/",
+    "featured_media": 33991,
+    "modified": "2025-05-11T18:39:51"
+  },
+  "paths": {
+    "dir": "directives/2012/8882-sector-institutions-plan-performance-evaluation-and-feedback",
+    "pdf": "directives/2012/8882-sector-institutions-plan-performance-evaluation-and-feedback/source.pdf",
+    "metadata": "directives/2012/8882-sector-institutions-plan-performance-evaluation-and-feedback/metadata.json",
+    "text": "directives/2012/8882-sector-institutions-plan-performance-evaluation-and-feedback/text.txt",
+    "content": "directives/2012/8882-sector-institutions-plan-performance-evaluation-and-feedback/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:36.945Z",
+  "content": {
+    "file": "directives/2012/8882-sector-institutions-plan-performance-evaluation-and-feedback/content.txt",
+    "chars": 756
+  }
+}

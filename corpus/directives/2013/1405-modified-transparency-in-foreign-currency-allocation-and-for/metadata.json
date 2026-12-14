@@ -1,0 +1,66 @@
+{
+  "id": 1405,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Modified Transparency in Foreign Currency Allocation and Foreign Exchange Management Directive No. 53/2020",
+    "am": "የተሻሻለው የውጭ ምንዛሬ ድልድል እና የውጭ ምንዛሬ አስተዳደር ግልጽነት (መመሪያ ቁጥር 53/2020)"
+  },
+  "document_number": "53/2020",
+  "date": "2013-09-05",
+  "date_ethiopian": "ነሐሴ 30፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/modified-transparency-in-foreign-currency-allocation-and-foreign-exchange-management-directives-no-53-2020/",
+    "canonical": "https://justice.gov.et/am/directives/modified-transparency-in-foreign-currency-allocation-and-foreign-exchange-management-directives-no-53-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/09/Modified-Transparency-in-Foreign-Currency-Allocation-and-Foreign-Exchange-Management-Directive-No.-53-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/09/Modified-Transparency-in-Foreign-Currency-Allocation-and-Foreign-Exchange-Management-Directive-No.-53-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1405-modified-transparency-in-foreign-currency-allocation-and-for/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1021678,
+    "sha256": "72847a4b0cc208a65827f6cf907ae44f99202efc6c861dd662313ef1daf4700c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1405,
+    "path": "/directives/modified-transparency-in-foreign-currency-allocation-and-foreign-exchange-management-directives-no-53-2020/",
+    "featured_media": 20128,
+    "modified": "2025-04-03T16:59:50"
+  },
+  "paths": {
+    "dir": "directives/2013/1405-modified-transparency-in-foreign-currency-allocation-and-for",
+    "pdf": "directives/2013/1405-modified-transparency-in-foreign-currency-allocation-and-for/source.pdf",
+    "metadata": "directives/2013/1405-modified-transparency-in-foreign-currency-allocation-and-for/metadata.json",
+    "text": "directives/2013/1405-modified-transparency-in-foreign-currency-allocation-and-for/text.txt",
+    "content": "directives/2013/1405-modified-transparency-in-foreign-currency-allocation-and-for/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:20.787Z",
+  "content": {
+    "file": "directives/2013/1405-modified-transparency-in-foreign-currency-allocation-and-for/content.txt",
+    "chars": 830
+  }
+}

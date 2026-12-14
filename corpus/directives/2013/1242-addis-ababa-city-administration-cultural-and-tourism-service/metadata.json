@@ -1,0 +1,64 @@
+{
+  "id": 1242,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration, Cultural and Tourism Service Providers Professional Qualification and Standards Guide (Directive No. 95/2014)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር የባህልና ቱሪዝም አገልግሎት ሰጪዎች የሙያ ብቃት አሰጣጥና መስፈርት መመሪያ ቁጥር 95/2014"
+  },
+  "document_number": "95/2014",
+  "date": "2013-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-cultural-and-tourism-service-providers-professional-qualification-and-standards-guide-directive-no-95-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-cultural-and-tourism-service-providers-professional-qualification-and-standards-guide-directive-no-95-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/09/Addis-Ababa-City-Administration-Cultural-and-Tourism-Service-Providers-Professional-Qualification-and-Standards-Guide-Directive-No.-95-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Tourism and Hospitality"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4554,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/09/Addis-Ababa-City-Administration-Cultural-and-Tourism-Service-Providers-Professional-Qualification-and-Standards-Guide-Directive-No.-95-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1242-addis-ababa-city-administration-cultural-and-tourism-service/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3750883,
+    "sha256": "c4f8ef5d4e3aee89203ef16fe95e625ddab1f6a9b987e4199d336679eced8b7a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1242,
+    "path": "/directives/addis-ababa-city-administration-cultural-and-tourism-service-providers-professional-qualification-and-standards-guide-directive-no-95-2014/",
+    "featured_media": 34707,
+    "modified": "2025-05-14T14:57:16"
+  },
+  "paths": {
+    "dir": "directives/2013/1242-addis-ababa-city-administration-cultural-and-tourism-service",
+    "pdf": "directives/2013/1242-addis-ababa-city-administration-cultural-and-tourism-service/source.pdf",
+    "metadata": "directives/2013/1242-addis-ababa-city-administration-cultural-and-tourism-service/metadata.json",
+    "text": "directives/2013/1242-addis-ababa-city-administration-cultural-and-tourism-service/text.txt",
+    "content": "directives/2013/1242-addis-ababa-city-administration-cultural-and-tourism-service/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:23.805Z",
+  "content": {
+    "file": "directives/2013/1242-addis-ababa-city-administration-cultural-and-tourism-service/content.txt",
+    "chars": 772
+  }
+}

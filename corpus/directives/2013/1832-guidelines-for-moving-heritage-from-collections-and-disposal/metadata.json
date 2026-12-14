@@ -1,0 +1,64 @@
+{
+  "id": 1832,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Moving Heritage from Collections and Disposal of Collections That Have Lost Their Heritage Value (Directive No. 474/2013)",
+    "am": "ቅርስን ከስብስብ ለማዛወርና የቅርስነት እሴት ያጡትን ስብስቦች የአወጋገድ መመሪያ ቁጥር 474/2013"
+  },
+  "document_number": "474/2013",
+  "date": "2013-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-moving-heritage-from-collections-and-disposal-of-collections-that-have-lost-their-heritage-value-directive-no-474-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-moving-heritage-from-collections-and-disposal-of-collections-that-have-lost-their-heritage-value-directive-no-474-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/10/Guidelines-for-Moving-Heritage-from-Collections-and-Disposal-of-Collections-That-Have-Lost-Their-Heritage-Value-Directive-No.-474-2013-1-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National & World Heritage Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5403,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/10/Guidelines-for-Moving-Heritage-from-Collections-and-Disposal-of-Collections-That-Have-Lost-Their-Heritage-Value-Directive-No.-474-2013-1-1.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1832-guidelines-for-moving-heritage-from-collections-and-disposal/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 180110,
+    "sha256": "27028d4d0e4d399a235885917b1d7aa954a7b692a6f4370a44fe99241af3a0e3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1832,
+    "path": "/directives/guidelines-for-moving-heritage-from-collections-and-disposal-of-collections-that-have-lost-their-heritage-value-directive-no-474-2013/",
+    "featured_media": 34553,
+    "modified": "2025-05-13T15:07:57"
+  },
+  "paths": {
+    "dir": "directives/2013/1832-guidelines-for-moving-heritage-from-collections-and-disposal",
+    "pdf": "directives/2013/1832-guidelines-for-moving-heritage-from-collections-and-disposal/source.pdf",
+    "metadata": "directives/2013/1832-guidelines-for-moving-heritage-from-collections-and-disposal/metadata.json",
+    "text": "directives/2013/1832-guidelines-for-moving-heritage-from-collections-and-disposal/text.txt",
+    "content": "directives/2013/1832-guidelines-for-moving-heritage-from-collections-and-disposal/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:29.445Z",
+  "content": {
+    "file": "directives/2013/1832-guidelines-for-moving-heritage-from-collections-and-disposal/content.txt",
+    "chars": 460
+  }
+}

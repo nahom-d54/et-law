@@ -1,0 +1,64 @@
+{
+  "id": 1743,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued by the Health Insurance Agency for the Implementation of Social Health Insurance (Directive No. 385/2013)",
+    "am": "የጤና መድህን ኤጀንሲ የማህበራዊ ጤና መድህንን ለመተግበር የወጣ መመሪያ ቁጥር 385/2013"
+  },
+  "document_number": "385/2013",
+  "date": "2013-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-by-the-health-insurance-agency-for-the-implementation-of-social-health-insurance-directive-no-385-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-by-the-health-insurance-agency-for-the-implementation-of-social-health-insurance-directive-no-385-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/10/Guidelines-Issued-by-the-Health-Insurance-Agency-for-the-Implementation-of-Social-Health-Insurance-Directive-No.-385-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/10/Guidelines-Issued-by-the-Health-Insurance-Agency-for-the-Implementation-of-Social-Health-Insurance-Directive-No.-385-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1743-guidelines-issued-by-the-health-insurance-agency-for-the-imp/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 453597,
+    "sha256": "c50767b622a2f6864a6410c56dfa0639724661fbe6bce6ce1f0c701a08533285"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1743,
+    "path": "/directives/guidelines-issued-by-the-health-insurance-agency-for-the-implementation-of-social-health-insurance-directive-no-385-2013/",
+    "featured_media": 25329,
+    "modified": "2025-04-13T00:47:59"
+  },
+  "paths": {
+    "dir": "directives/2013/1743-guidelines-issued-by-the-health-insurance-agency-for-the-imp",
+    "pdf": "directives/2013/1743-guidelines-issued-by-the-health-insurance-agency-for-the-imp/source.pdf",
+    "metadata": "directives/2013/1743-guidelines-issued-by-the-health-insurance-agency-for-the-imp/metadata.json",
+    "text": "directives/2013/1743-guidelines-issued-by-the-health-insurance-agency-for-the-imp/text.txt",
+    "content": "directives/2013/1743-guidelines-issued-by-the-health-insurance-agency-for-the-imp/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:29.343Z",
+  "content": {
+    "file": "directives/2013/1743-guidelines-issued-by-the-health-insurance-agency-for-the-imp/content.txt",
+    "chars": 124
+  }
+}

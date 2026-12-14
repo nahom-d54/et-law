@@ -1,0 +1,64 @@
+{
+  "id": 1578,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Subsidization of the Transportation Cost of Exported Horticulture Products (Directive No. 225/2013)",
+    "am": "ወደ ውጭ የሚላኩ የሆርቲካልቸር ምርቶች የትራንስፖርት ወጪ ድጐማ መመሪያ ቁጥር 225/2013"
+  },
+  "document_number": "225/2013",
+  "date": "2013-06-27",
+  "date_ethiopian": "ሰኔ 20፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/export-horticulture-products-transportation-cost-subsidy-directive-no-225-2013/",
+    "canonical": "https://justice.gov.et/am/directives/export-horticulture-products-transportation-cost-subsidy-directive-no-225-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/06/Subsidization-of-the-Transportation-Cost-of-Exported-Horticulture-Products-Directive-No.-225-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4318,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/06/Subsidization-of-the-Transportation-Cost-of-Exported-Horticulture-Products-Directive-No.-225-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1578-export-horticulture-products-transportation-cost-subsidy-dir/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 555862,
+    "sha256": "8503f38d010e312970c62fd8067268ba497e3fb94c48c51b1afb3e0e88a384ea"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1578,
+    "path": "/directives/export-horticulture-products-transportation-cost-subsidy-directive-no-225-2013/",
+    "featured_media": 23991,
+    "modified": "2025-04-10T16:11:09"
+  },
+  "paths": {
+    "dir": "directives/2013/1578-export-horticulture-products-transportation-cost-subsidy-dir",
+    "pdf": "directives/2013/1578-export-horticulture-products-transportation-cost-subsidy-dir/source.pdf",
+    "metadata": "directives/2013/1578-export-horticulture-products-transportation-cost-subsidy-dir/metadata.json",
+    "text": "directives/2013/1578-export-horticulture-products-transportation-cost-subsidy-dir/text.txt",
+    "content": "directives/2013/1578-export-horticulture-products-transportation-cost-subsidy-dir/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:17.627Z",
+  "content": {
+    "file": "directives/2013/1578-export-horticulture-products-transportation-cost-subsidy-dir/content.txt",
+    "chars": 678
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1575,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Information Network Security Agency Special Procurement Implementation Directive No. 222/2013",
+    "am": "የኢንፎርሜሽን መረብ ደህንነት ኤጀንሲ ግዥ ልዩ የአፈጻጸም መመሪያ ቁጥር 222/2013"
+  },
+  "document_number": "222/2013",
+  "date": "2013-03-19",
+  "date_ethiopian": "መጋቢት 10፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/insa-special-procurement-directive-no-222-2013/",
+    "canonical": "https://justice.gov.et/am/directives/insa-special-procurement-directive-no-222-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/03/Information-Network-Security-Agency-Special-Procurement-Implementation-Directive-No.-222-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communication Technology (ICT)",
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4762,
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/03/Information-Network-Security-Agency-Special-Procurement-Implementation-Directive-No.-222-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1575-insa-special-procurement-directive-no-222-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 683730,
+    "sha256": "4d9144535f19cfed910f131eca6d6d71dfaaa40b0d58c6dd89a29f94a2e12a01"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1575,
+    "path": "/directives/insa-special-procurement-directive-no-222-2013/",
+    "featured_media": 23985,
+    "modified": "2025-04-10T15:58:17"
+  },
+  "paths": {
+    "dir": "directives/2013/1575-insa-special-procurement-directive-no-222-2013",
+    "pdf": "directives/2013/1575-insa-special-procurement-directive-no-222-2013/source.pdf",
+    "metadata": "directives/2013/1575-insa-special-procurement-directive-no-222-2013/metadata.json",
+    "text": "directives/2013/1575-insa-special-procurement-directive-no-222-2013/text.txt",
+    "content": "directives/2013/1575-insa-special-procurement-directive-no-222-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:11.966Z",
+  "content": {
+    "file": "directives/2013/1575-insa-special-procurement-directive-no-222-2013/content.txt",
+    "chars": 624
+  }
+}

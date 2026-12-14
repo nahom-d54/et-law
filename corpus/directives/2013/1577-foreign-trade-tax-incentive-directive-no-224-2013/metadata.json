@@ -1,0 +1,66 @@
+{
+  "id": 1577,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation of the Foreign Trade Tax Incentive System Proclamation Directive No. 224/2013",
+    "am": "የውጪ ንግድ የቀረጥ ማበረታቻ ሥርዓት አዋጅ ማስፈፀሚያ መመሪያ ቁጥር 224/2013"
+  },
+  "document_number": "224/2013",
+  "date": "2013-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/foreign-trade-tax-incentive-directive-no-224-2013/",
+    "canonical": "https://justice.gov.et/am/directives/foreign-trade-tax-incentive-directive-no-224-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/06/Implementation-of-the-Foreign-Trade-Tax-Incentive-System-Proclamation-Directive-No.-224-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4491,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/06/Implementation-of-the-Foreign-Trade-Tax-Incentive-System-Proclamation-Directive-No.-224-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1577-foreign-trade-tax-incentive-directive-no-224-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 574909,
+    "sha256": "2d290114f56baa15df2ffc4875316dedbf7e42315569e778b2a46e907c7b08c2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1577,
+    "path": "/directives/foreign-trade-tax-incentive-directive-no-224-2013/",
+    "featured_media": 23989,
+    "modified": "2025-04-10T16:09:09"
+  },
+  "paths": {
+    "dir": "directives/2013/1577-foreign-trade-tax-incentive-directive-no-224-2013",
+    "pdf": "directives/2013/1577-foreign-trade-tax-incentive-directive-no-224-2013/source.pdf",
+    "metadata": "directives/2013/1577-foreign-trade-tax-incentive-directive-no-224-2013/metadata.json",
+    "text": "directives/2013/1577-foreign-trade-tax-incentive-directive-no-224-2013/text.txt",
+    "content": "directives/2013/1577-foreign-trade-tax-incentive-directive-no-224-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:17.425Z",
+  "content": {
+    "file": "directives/2013/1577-foreign-trade-tax-incentive-directive-no-224-2013/content.txt",
+    "chars": 174
+  }
+}

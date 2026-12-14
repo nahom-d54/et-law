@@ -1,0 +1,61 @@
+{
+  "id": 1576,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Use of Inputs Imported by Manufacturers Under the Second Category-A of the Customs Tariff Directive No. 223/2013",
+    "am": "በጉምሩክ ታሪፍ ሁለተኛ መደብ-ሀ መሠረት አምራቾች የሚያስገቧቸውን ግብአቶች አጠቃቀም ለመቆጣጠር የወጣ መመሪያ ቁጥር 223/2013"
+  },
+  "document_number": "223/2013",
+  "date": "2013-06-05",
+  "date_ethiopian": "ግንቦት 28፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/customs-tariff-directive-no-223-2013/",
+    "canonical": "https://justice.gov.et/am/directives/customs-tariff-directive-no-223-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/06/The-Use-of-Inputs-Imported-by-Manufacturers-Under-the-Second-Category-A-of-the-Customs-Tariff-Directive-No.-223-2013-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/06/The-Use-of-Inputs-Imported-by-Manufacturers-Under-the-Second-Category-A-of-the-Customs-Tariff-Directive-No.-223-2013-2.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1576-customs-tariff-directive-no-223-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 690099,
+    "sha256": "f2c36c403ae75ab2de13d7cbf628958f4afbceb45c42b733820df6033738614b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1576,
+    "path": "/directives/customs-tariff-directive-no-223-2013/",
+    "featured_media": 23986,
+    "modified": "2025-04-10T16:05:56"
+  },
+  "paths": {
+    "dir": "directives/2013/1576-customs-tariff-directive-no-223-2013",
+    "pdf": "directives/2013/1576-customs-tariff-directive-no-223-2013/source.pdf",
+    "metadata": "directives/2013/1576-customs-tariff-directive-no-223-2013/metadata.json",
+    "text": "directives/2013/1576-customs-tariff-directive-no-223-2013/text.txt",
+    "content": "directives/2013/1576-customs-tariff-directive-no-223-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:15.455Z",
+  "content": {
+    "file": "directives/2013/1576-customs-tariff-directive-no-223-2013/content.txt",
+    "chars": 97
+  }
+}

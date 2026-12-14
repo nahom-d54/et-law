@@ -1,0 +1,64 @@
+{
+  "id": 10791,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Transfer of Artifacts from Collections and the Removal of Collections That Have Lost Their Heritage Value (Directive No. 763/2013)",
+    "am": "ቅርስን ከስብስብ ለማዛወርና የቅርስነት እሴት ያጡትን ስብስቦች ለማስወገድ የተዘጋጀ መመሪያ ቁጥር 763/2013"
+  },
+  "document_number": "763/2013",
+  "date": "2013-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/transfer-of-artifacts-from-collections-and-the-removal-of-collections-that-have-lost-their-heritage-value-directive-no-763-2013/",
+    "canonical": "https://justice.gov.et/am/directives/transfer-of-artifacts-from-collections-and-the-removal-of-collections-that-have-lost-their-heritage-value-directive-no-763-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/07/Transfer-of-Artifacts-from-Collections-and-the-Removal-of-Collections-That-Have-Lost-Their-Heritage-Value-Directive-No.-763-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National & World Heritage Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5403,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/07/Transfer-of-Artifacts-from-Collections-and-the-Removal-of-Collections-That-Have-Lost-Their-Heritage-Value-Directive-No.-763-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/10791-transfer-of-artifacts-from-collections-and-the-removal-of-co/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 164795,
+    "sha256": "f118d9cfc71fc174452633bb072f9f697973617b50d07b70798c2fab3327490e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10791,
+    "path": "/directives/transfer-of-artifacts-from-collections-and-the-removal-of-collections-that-have-lost-their-heritage-value-directive-no-763-2013/",
+    "featured_media": 34057,
+    "modified": "2025-05-11T22:02:16"
+  },
+  "paths": {
+    "dir": "directives/2013/10791-transfer-of-artifacts-from-collections-and-the-removal-of-co",
+    "pdf": "directives/2013/10791-transfer-of-artifacts-from-collections-and-the-removal-of-co/source.pdf",
+    "metadata": "directives/2013/10791-transfer-of-artifacts-from-collections-and-the-removal-of-co/metadata.json",
+    "text": "directives/2013/10791-transfer-of-artifacts-from-collections-and-the-removal-of-co/text.txt",
+    "content": "directives/2013/10791-transfer-of-artifacts-from-collections-and-the-removal-of-co/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:20.574Z",
+  "content": {
+    "file": "directives/2013/10791-transfer-of-artifacts-from-collections-and-the-removal-of-co/content.txt",
+    "chars": 431
+  }
+}

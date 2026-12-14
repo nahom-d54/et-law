@@ -1,0 +1,66 @@
+{
+  "id": 1393,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Determining Work That Is Difficult for Female Workers or Harmful to Their Health or That Interferes with Childbirth (Directive No. 42/2013)",
+    "am": "ለሴት ሠራተኞች ከባድ ወይም ለጤናቸው ጐጂ የሆኑ ወይም የመውለድን ሁኔታ የሚያውኩ ስራዎችን ለመወሰን የወጣ መመሪያ ቁጥር 42/2013"
+  },
+  "document_number": "42/2013",
+  "date": "2013-05-03",
+  "date_ethiopian": "ሚያዝያ 25፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-determining-work-that-is-difficult-for-female-workers-or-harmful-to-their-health-or-that-interferes-with-childbirth-directive-no-42-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-determining-work-that-is-difficult-for-female-workers-or-harmful-to-their-health-or-that-interferes-with-childbirth-directive-no-42-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/05/Guidelines-for-Determining-Work-That-Is-Difficult-for-Female-Workers-or-Harmful-to-Their-Health-or-That-Interferes-with-Childbirth-Directive-No.-42-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights",
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/05/Guidelines-for-Determining-Work-That-Is-Difficult-for-Female-Workers-or-Harmful-to-Their-Health-or-That-Interferes-with-Childbirth-Directive-No.-42-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1393-guidelines-for-determining-work-that-is-difficult-for-female/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 456031,
+    "sha256": "ca5cb3b522f48e97688e6805b6789c35c1e687c924add904fee177f6356c404f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1393,
+    "path": "/directives/guidelines-for-determining-work-that-is-difficult-for-female-workers-or-harmful-to-their-health-or-that-interferes-with-childbirth-directive-no-42-2013/",
+    "featured_media": 13582,
+    "modified": "2025-04-03T03:56:27"
+  },
+  "paths": {
+    "dir": "directives/2013/1393-guidelines-for-determining-work-that-is-difficult-for-female",
+    "pdf": "directives/2013/1393-guidelines-for-determining-work-that-is-difficult-for-female/source.pdf",
+    "metadata": "directives/2013/1393-guidelines-for-determining-work-that-is-difficult-for-female/metadata.json",
+    "text": "directives/2013/1393-guidelines-for-determining-work-that-is-difficult-for-female/text.txt",
+    "content": "directives/2013/1393-guidelines-for-determining-work-that-is-difficult-for-female/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:15.136Z",
+  "content": {
+    "file": "directives/2013/1393-guidelines-for-determining-work-that-is-difficult-for-female/content.txt",
+    "chars": 552
+  }
+}

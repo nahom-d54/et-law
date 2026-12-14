@@ -1,0 +1,64 @@
+{
+  "id": 1843,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Heritage Research Licensing Guidelines (Directive No. 485/2013)",
+    "am": "የቅርስ ጥናትና ምርምር ፈቃድ አሰጣጥ መመሪያ ቁጥር 485/2013"
+  },
+  "document_number": "485/2013",
+  "date": "2013-12-10",
+  "date_ethiopian": "ታኅሣሥ 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/heritage-research-licensing-guidelines-directive-no-485-2013/",
+    "canonical": "https://justice.gov.et/am/directives/heritage-research-licensing-guidelines-directive-no-485-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/12/Heritage-Research-Licensing-Guidelines-Directive-No.-485-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National & World Heritage Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5403,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/12/Heritage-Research-Licensing-Guidelines-Directive-No.-485-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1843-heritage-research-licensing-guidelines-directive-no-485-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 446206,
+    "sha256": "9bd83f82b20e4e752a80ed1ff40c3df6dc9dc7ac6be87d0e97974f41db0d71e5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1843,
+    "path": "/directives/heritage-research-licensing-guidelines-directive-no-485-2013/",
+    "featured_media": 31699,
+    "modified": "2025-05-04T17:40:14"
+  },
+  "paths": {
+    "dir": "directives/2013/1843-heritage-research-licensing-guidelines-directive-no-485-2013",
+    "pdf": "directives/2013/1843-heritage-research-licensing-guidelines-directive-no-485-2013/source.pdf",
+    "metadata": "directives/2013/1843-heritage-research-licensing-guidelines-directive-no-485-2013/metadata.json",
+    "text": "directives/2013/1843-heritage-research-licensing-guidelines-directive-no-485-2013/text.txt",
+    "content": "directives/2013/1843-heritage-research-licensing-guidelines-directive-no-485-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:38.121Z",
+  "content": {
+    "file": "directives/2013/1843-heritage-research-licensing-guidelines-directive-no-485-2013/content.txt",
+    "chars": 538
+  }
+}

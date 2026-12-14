@@ -1,0 +1,64 @@
+{
+  "id": 10794,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Artifact Loans Directive No. 766/2013",
+    "am": "የቅርስ ውሰት መመሪያ ቁጥር 766/2013"
+  },
+  "document_number": "766/2013",
+  "date": "2013-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/artifact-loans-directive-no-766-2013/",
+    "canonical": "https://justice.gov.et/am/directives/artifact-loans-directive-no-766-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/07/Artifact-Loans-Directive-No.-766-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National & World Heritage Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5403,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/07/Artifact-Loans-Directive-No.-766-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/10794-artifact-loans-directive-no-766-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 309672,
+    "sha256": "e7f0e307c44c4835acdfaa856ed0d1f8f2444aa88e7ce2e21b0faa5640ca44bd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10794,
+    "path": "/directives/artifact-loans-directive-no-766-2013/",
+    "featured_media": 34063,
+    "modified": "2025-05-11T22:41:50"
+  },
+  "paths": {
+    "dir": "directives/2013/10794-artifact-loans-directive-no-766-2013",
+    "pdf": "directives/2013/10794-artifact-loans-directive-no-766-2013/source.pdf",
+    "metadata": "directives/2013/10794-artifact-loans-directive-no-766-2013/metadata.json",
+    "text": "directives/2013/10794-artifact-loans-directive-no-766-2013/text.txt",
+    "content": "directives/2013/10794-artifact-loans-directive-no-766-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:20.774Z",
+  "content": {
+    "file": "directives/2013/10794-artifact-loans-directive-no-766-2013/content.txt",
+    "chars": 438
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 8883,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Workplace HIV/AIDS Prevention and Control Directive No. 708/2013",
+    "am": "የሥራ ቦታ የኤች.አይ.ቪ/ኤድስ መከላከያና መቆጣጠሪያ መመሪያ ቁጥር 708/2013"
+  },
+  "document_number": "708/2013",
+  "date": "2012-07-04",
+  "date_ethiopian": "ሰኔ 27፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/workplace-hiv-aids-prevention-and-control-directive-no-708-2013/",
+    "canonical": "https://justice.gov.et/am/directives/workplace-hiv-aids-prevention-and-control-directive-no-708-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/07/Workplace-HIV-AIDS-Prevention-and-Control-Directive-No.-708-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Health & Crisis Management",
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4512,
+      4481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/07/Workplace-HIV-AIDS-Prevention-and-Control-Directive-No.-708-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/8883-workplace-hiv-aids-prevention-and-control-directive-no-708-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 53050625,
+    "sha256": "fec92b87cf292860d4ee191625583445543843d8ffff88c9c5d7a957232e6b64"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8883,
+    "path": "/directives/workplace-hiv-aids-prevention-and-control-directive-no-708-2013/",
+    "featured_media": 33992,
+    "modified": "2025-05-11T18:44:37"
+  },
+  "paths": {
+    "dir": "directives/2012/8883-workplace-hiv-aids-prevention-and-control-directive-no-708-2",
+    "pdf": "directives/2012/8883-workplace-hiv-aids-prevention-and-control-directive-no-708-2/source.pdf",
+    "metadata": "directives/2012/8883-workplace-hiv-aids-prevention-and-control-directive-no-708-2/metadata.json",
+    "text": "directives/2012/8883-workplace-hiv-aids-prevention-and-control-directive-no-708-2/text.txt",
+    "content": "directives/2012/8883-workplace-hiv-aids-prevention-and-control-directive-no-708-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:40.803Z",
+  "content": {
+    "file": "directives/2012/8883-workplace-hiv-aids-prevention-and-control-directive-no-708-2/content.txt",
+    "chars": 1312
+  }
+}

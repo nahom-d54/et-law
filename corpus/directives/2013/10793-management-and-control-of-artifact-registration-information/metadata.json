@@ -1,0 +1,64 @@
+{
+  "id": 10793,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Management and Control of Artifact Registration Information Directive No. 765/2013",
+    "am": "የቅርስ ምዝገባ መረጃ አያያዝና ቁጥጥር መመሪያ ቁጥር 765/2013"
+  },
+  "document_number": "765/2013",
+  "date": "2013-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/management-and-control-of-artifact-registration-information-directive-no-765-2013/",
+    "canonical": "https://justice.gov.et/am/directives/management-and-control-of-artifact-registration-information-directive-no-765-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/07/Management-and-Control-of-Artifact-Registration-Information-Directive-No.-765-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National & World Heritage Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5403,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/07/Management-and-Control-of-Artifact-Registration-Information-Directive-No.-765-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/10793-management-and-control-of-artifact-registration-information/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 196542,
+    "sha256": "e344a2bd8f91e213e061f505ad876a17805077bf122a87c065791870ad6b15cc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10793,
+    "path": "/directives/management-and-control-of-artifact-registration-information-directive-no-765-2013/",
+    "featured_media": 34062,
+    "modified": "2025-05-11T22:39:58"
+  },
+  "paths": {
+    "dir": "directives/2013/10793-management-and-control-of-artifact-registration-information",
+    "pdf": "directives/2013/10793-management-and-control-of-artifact-registration-information/source.pdf",
+    "metadata": "directives/2013/10793-management-and-control-of-artifact-registration-information/metadata.json",
+    "text": "directives/2013/10793-management-and-control-of-artifact-registration-information/text.txt",
+    "content": "directives/2013/10793-management-and-control-of-artifact-registration-information/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:20.673Z",
+  "content": {
+    "file": "directives/2013/10793-management-and-control-of-artifact-registration-information/content.txt",
+    "chars": 703
+  }
+}

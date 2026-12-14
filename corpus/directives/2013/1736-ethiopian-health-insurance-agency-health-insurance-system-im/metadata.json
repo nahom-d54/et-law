@@ -1,0 +1,66 @@
+{
+  "id": 1736,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Health Insurance Agency Health Insurance System Implementation Guide (Directive No. 378/2013)",
+    "am": "የኢትዮጵያ የጤና መድህን ኤጀንሲ የጤና መድህን ስርዓት አፈጻጸም መመሪያ ቁጥር 378/2013"
+  },
+  "document_number": "378/2013",
+  "date": "2013-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-health-insurance-agency-health-insurance-system-implementation-guide-directive-no-378-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-health-insurance-agency-health-insurance-system-implementation-guide-directive-no-378-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/10/Ethiopian-Health-Insurance-Agency-Health-Insurance-System-Implementation-Guide-Directive-No.-378-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/10/Ethiopian-Health-Insurance-Agency-Health-Insurance-System-Implementation-Guide-Directive-No.-378-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1736-ethiopian-health-insurance-agency-health-insurance-system-im/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 293642,
+    "sha256": "cfe5265e0b108df3d489663e6c6e60c04beb5c96b801cb6aa0f9bb7e60933eeb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1736,
+    "path": "/directives/ethiopian-health-insurance-agency-health-insurance-system-implementation-guide-directive-no-378-2013/",
+    "featured_media": 25319,
+    "modified": "2025-04-13T00:20:16"
+  },
+  "paths": {
+    "dir": "directives/2013/1736-ethiopian-health-insurance-agency-health-insurance-system-im",
+    "pdf": "directives/2013/1736-ethiopian-health-insurance-agency-health-insurance-system-im/source.pdf",
+    "metadata": "directives/2013/1736-ethiopian-health-insurance-agency-health-insurance-system-im/metadata.json",
+    "text": "directives/2013/1736-ethiopian-health-insurance-agency-health-insurance-system-im/text.txt",
+    "content": "directives/2013/1736-ethiopian-health-insurance-agency-health-insurance-system-im/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:28.027Z",
+  "content": {
+    "file": "directives/2013/1736-ethiopian-health-insurance-agency-health-insurance-system-im/content.txt",
+    "chars": 125
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1837,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Heritage Registration Information Management and Control Guide (Directive No. 479/2013)",
+    "am": "የቅርስ ምዝገባ መረጃ አያያዝና ቁጥጥር መመሪያ ቁጥር 479/2013"
+  },
+  "document_number": "479/2013",
+  "date": "2013-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/heritage-registration-information-management-and-control-guide-directive-no-479-2013/",
+    "canonical": "https://justice.gov.et/am/directives/heritage-registration-information-management-and-control-guide-directive-no-479-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/10/Heritage-Registration-Information-Management-and-Control-Guide-Directive-No.-479-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/10/Heritage-Registration-Information-Management-and-Control-Guide-Directive-No.-479-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1837-heritage-registration-information-management-and-control-gui/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 154628,
+    "sha256": "ca60d77f96daad1be89099e8a7c2b1f35713ab1f6993f51b65ccd47f77dcb006"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1837,
+    "path": "/directives/heritage-registration-information-management-and-control-guide-directive-no-479-2013/",
+    "featured_media": 31674,
+    "modified": "2025-05-04T17:07:14"
+  },
+  "paths": {
+    "dir": "directives/2013/1837-heritage-registration-information-management-and-control-gui",
+    "pdf": "directives/2013/1837-heritage-registration-information-management-and-control-gui/source.pdf",
+    "metadata": "directives/2013/1837-heritage-registration-information-management-and-control-gui/metadata.json",
+    "text": "directives/2013/1837-heritage-registration-information-management-and-control-gui/text.txt",
+    "content": "directives/2013/1837-heritage-registration-information-management-and-control-gui/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:29.940Z",
+  "content": {
+    "file": "directives/2013/1837-heritage-registration-information-management-and-control-gui/content.txt",
+    "chars": 492
+  }
+}

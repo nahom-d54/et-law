@@ -1,0 +1,64 @@
+{
+  "id": 8884,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Information and Communication Technology Asset Security and Usage Directive No. 709/2013",
+    "am": "የኢንፎርሜሽንና ኮሙኒኬሽን ቴክኖሎጂ ንብረት ደኅንነትና አጠቃቀም መመሪያ ቁጥር 709/2013"
+  },
+  "document_number": "709/2013",
+  "date": "2012-12-06",
+  "date_ethiopian": "ህዳር 27፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/information-and-communication-technology-asset-security-and-usage-directive-directive-no-709-2013/",
+    "canonical": "https://justice.gov.et/am/directives/information-and-communication-technology-asset-security-and-usage-directive-directive-no-709-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2012/12/Information-and-Communication-Technology-Asset-Security-and-Usage-Directive-No.-709-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4599,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2012/12/Information-and-Communication-Technology-Asset-Security-and-Usage-Directive-No.-709-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2012/8884-information-and-communication-technology-asset-security-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 10454128,
+    "sha256": "358115ccf356cd4020a981d86fba1bf14ad846aff21eed1198378b0bfedabd63"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8884,
+    "path": "/directives/information-and-communication-technology-asset-security-and-usage-directive-directive-no-709-2013/",
+    "featured_media": 33993,
+    "modified": "2025-05-11T18:46:49"
+  },
+  "paths": {
+    "dir": "directives/2012/8884-information-and-communication-technology-asset-security-and",
+    "pdf": "directives/2012/8884-information-and-communication-technology-asset-security-and/source.pdf",
+    "metadata": "directives/2012/8884-information-and-communication-technology-asset-security-and/metadata.json",
+    "text": "directives/2012/8884-information-and-communication-technology-asset-security-and/text.txt",
+    "content": "directives/2012/8884-information-and-communication-technology-asset-security-and/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:58.133Z",
+  "content": {
+    "file": "directives/2012/8884-information-and-communication-technology-asset-security-and/content.txt",
+    "chars": 253
+  }
+}

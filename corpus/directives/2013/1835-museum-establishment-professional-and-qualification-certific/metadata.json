@@ -1,0 +1,64 @@
+{
+  "id": 1835,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Museum Establishment Professional and Qualification Certification Guidelines (Directive No. 477/2013)",
+    "am": "የሙዚየም ማቋቋሚያ የሙያና የብቃት ማረጋገጫ አሰጣጥ መመሪያ  ቁጥር 477/2013"
+  },
+  "document_number": "477/2013",
+  "date": "2013-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/museum-establishment-professional-and-qualification-certification-guidelines-directive-no-477-2013/",
+    "canonical": "https://justice.gov.et/am/directives/museum-establishment-professional-and-qualification-certification-guidelines-directive-no-477-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Museum-Establishment-Professional-and-Qualification-Certification-Guidelines-Directive-No.-477-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Tourism"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4422,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Museum-Establishment-Professional-and-Qualification-Certification-Guidelines-Directive-No.-477-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1835-museum-establishment-professional-and-qualification-certific/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 422245,
+    "sha256": "fb67f6fed353c76ec45a6aa1b45ce43b34c64b6bfa31f31781ac55fda2bc55a5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1835,
+    "path": "/directives/museum-establishment-professional-and-qualification-certification-guidelines-directive-no-477-2013/",
+    "featured_media": 8089,
+    "modified": "2025-02-14T11:40:00"
+  },
+  "paths": {
+    "dir": "directives/2013/1835-museum-establishment-professional-and-qualification-certific",
+    "pdf": "directives/2013/1835-museum-establishment-professional-and-qualification-certific/source.pdf",
+    "metadata": "directives/2013/1835-museum-establishment-professional-and-qualification-certific/metadata.json",
+    "text": "directives/2013/1835-museum-establishment-professional-and-qualification-certific/text.txt",
+    "content": "directives/2013/1835-museum-establishment-professional-and-qualification-certific/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:29.494Z",
+  "content": {
+    "file": "directives/2013/1835-museum-establishment-professional-and-qualification-certific/content.txt",
+    "chars": 766
+  }
+}

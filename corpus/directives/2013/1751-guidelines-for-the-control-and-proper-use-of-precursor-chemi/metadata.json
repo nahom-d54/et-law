@@ -1,0 +1,66 @@
+{
+  "id": 1751,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Control and Proper Use of Precursor Chemicals (Directive No. 393/2013)",
+    "am": "ፕሪከርሰር ኬሚካሎችን ለመቆጣጠር እና በአግባቡ ጥቅም ላይ ለማዋል የወጣ መመሪያ 393/2013"
+  },
+  "document_number": "393/2013",
+  "date": "2013-11-10",
+  "date_ethiopian": "ህዳር 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-control-and-proper-use-of-precursor-chemicals-directive-no-393-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-control-and-proper-use-of-precursor-chemicals-directive-no-393-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/11/Guidelines-for-the-Control-and-Proper-Use-of-Precursor-Chemicals-Directive-No.-393-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environmental Protection & Sustainability",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4476,
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/11/Guidelines-for-the-Control-and-Proper-Use-of-Precursor-Chemicals-Directive-No.-393-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1751-guidelines-for-the-control-and-proper-use-of-precursor-chemi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 155028,
+    "sha256": "bd30908939b0942aa0f49ca6aa3d80926206bd6a3a72987cca9e86f99906d49e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1751,
+    "path": "/directives/guidelines-for-the-control-and-proper-use-of-precursor-chemicals-directive-no-393-2013/",
+    "featured_media": 13730,
+    "modified": "2025-04-03T05:37:29"
+  },
+  "paths": {
+    "dir": "directives/2013/1751-guidelines-for-the-control-and-proper-use-of-precursor-chemi",
+    "pdf": "directives/2013/1751-guidelines-for-the-control-and-proper-use-of-precursor-chemi/source.pdf",
+    "metadata": "directives/2013/1751-guidelines-for-the-control-and-proper-use-of-precursor-chemi/metadata.json",
+    "text": "directives/2013/1751-guidelines-for-the-control-and-proper-use-of-precursor-chemi/text.txt",
+    "content": "directives/2013/1751-guidelines-for-the-control-and-proper-use-of-precursor-chemi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:36.608Z",
+  "content": {
+    "file": "directives/2013/1751-guidelines-for-the-control-and-proper-use-of-precursor-chemi/content.txt",
+    "chars": 871
+  }
+}

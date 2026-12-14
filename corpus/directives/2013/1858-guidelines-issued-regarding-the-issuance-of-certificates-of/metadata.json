@@ -1,0 +1,66 @@
+{
+  "id": 1858,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued Regarding the Issuance of Certificates of Competency for Water-Related Contractors, Consultants, and Professionals (Directive No. 500/2013)",
+    "am": "የውሃ ነክ ሥራ ተቋራጮች፣ አማካሪዎች እና ባለሙያዎች ብቃት ማረጋገጫ የምስክር ወረቀት አሰጣጥን በሚመለከት የወጣ መመሪያ ቁጥር 500/2013"
+  },
+  "document_number": "500/2013",
+  "date": "2013-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-regarding-the-issuance-of-certificates-of-competency-for-water-related-contractors-consultants-and-professionals-directive-no-500-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-regarding-the-issuance-of-certificates-of-competency-for-water-related-contractors-consultants-and-professionals-directive-no-500-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/10/Guidelines-Issued-Regarding-the-Issuance-of-Certificates-of-Competency-for-Water-Related-Contractors-Consultants-and-Professionals-Directive-No.-500-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Quality Control & Standards",
+      "Water Resources & Sanitation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5398,
+      4772,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/10/Guidelines-Issued-Regarding-the-Issuance-of-Certificates-of-Competency-for-Water-Related-Contractors-Consultants-and-Professionals-Directive-No.-500-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1858-guidelines-issued-regarding-the-issuance-of-certificates-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4737338,
+    "sha256": "ec9f2a555285e526eb737f185f3b70c8eeb6b727e29e005f80554f24002b1119"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1858,
+    "path": "/directives/guidelines-issued-regarding-the-issuance-of-certificates-of-competency-for-water-related-contractors-consultants-and-professionals-directive-no-500-2013/",
+    "featured_media": 31761,
+    "modified": "2025-05-04T18:23:21"
+  },
+  "paths": {
+    "dir": "directives/2013/1858-guidelines-issued-regarding-the-issuance-of-certificates-of",
+    "pdf": "directives/2013/1858-guidelines-issued-regarding-the-issuance-of-certificates-of/source.pdf",
+    "metadata": "directives/2013/1858-guidelines-issued-regarding-the-issuance-of-certificates-of/metadata.json",
+    "text": "directives/2013/1858-guidelines-issued-regarding-the-issuance-of-certificates-of/text.txt",
+    "content": "directives/2013/1858-guidelines-issued-regarding-the-issuance-of-certificates-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:31.882Z",
+  "content": {
+    "file": "directives/2013/1858-guidelines-issued-regarding-the-issuance-of-certificates-of/content.txt",
+    "chars": 635
+  }
+}

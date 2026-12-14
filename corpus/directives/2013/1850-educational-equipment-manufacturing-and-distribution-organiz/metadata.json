@@ -1,0 +1,60 @@
+{
+  "id": 1850,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Educational Equipment Manufacturing and Distribution Organization Human Resource Management Manual (Directive No. 492/2013)",
+    "am": "የትምህርት መሣሪያዎች ማምረቻና ማከፋፈያ ድርጅት የሰው ሀብት ሥራ አመራር መመሪያ ቁጥር 492/2013"
+  },
+  "document_number": "492/2013",
+  "date": "2013-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/educational-equipment-manufacturing-and-distribution-organization-human-resource-management-manual-directive-no-492-2013/",
+    "canonical": "https://justice.gov.et/am/directives/educational-equipment-manufacturing-and-distribution-organization-human-resource-management-manual-directive-no-492-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/10/Educational-Equipment-Manufacturing-and-Distribution-Organization-Human-Resource-Management-Manual-Directive-No.-492-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/10/Educational-Equipment-Manufacturing-and-Distribution-Organization-Human-Resource-Management-Manual-Directive-No.-492-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1850-educational-equipment-manufacturing-and-distribution-organiz/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1856217,
+    "sha256": "7275c0f03db12fc50978c034903d94bcbb125bebc7219683e34cb275895c7272"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1850,
+    "path": "/directives/educational-equipment-manufacturing-and-distribution-organization-human-resource-management-manual-directive-no-492-2013/",
+    "featured_media": 31729,
+    "modified": "2025-05-04T18:04:16"
+  },
+  "paths": {
+    "dir": "directives/2013/1850-educational-equipment-manufacturing-and-distribution-organiz",
+    "pdf": "directives/2013/1850-educational-equipment-manufacturing-and-distribution-organiz/source.pdf",
+    "metadata": "directives/2013/1850-educational-equipment-manufacturing-and-distribution-organiz/metadata.json",
+    "text": "directives/2013/1850-educational-equipment-manufacturing-and-distribution-organiz/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:23:31.519Z"
+}

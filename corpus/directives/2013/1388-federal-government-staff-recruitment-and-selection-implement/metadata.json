@@ -1,0 +1,66 @@
+{
+  "id": 1388,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Government Staff Recruitment and Selection Implementation Guide (Directive No. 37/2013)",
+    "am": "የፌደራል መንግሥት ሠራተኞች የምልመላና መረጣ አፈጻጸም መመሪያ ቁጥር 37/2013"
+  },
+  "document_number": "37/2013",
+  "date": "2013-11-10",
+  "date_ethiopian": "ኅዳር 01፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-government-staff-recruitment-and-selection-implementation-guide-directive-no-37-2013/",
+    "canonical": "https://justice.gov.et/am/directives/federal-government-staff-recruitment-and-selection-implementation-guide-directive-no-37-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/11/Federal-Government-Staff-Recruitment-and-Selection-Implementation-Guide-Directive-No.-37-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/11/Federal-Government-Staff-Recruitment-and-Selection-Implementation-Guide-Directive-No.-37-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1388-federal-government-staff-recruitment-and-selection-implement/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 995365,
+    "sha256": "58d87defc4887f63e68172daf06915e26480b59f828f720054dee0f4de9a7d6a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1388,
+    "path": "/directives/federal-government-staff-recruitment-and-selection-implementation-guide-directive-no-37-2013/",
+    "featured_media": 13581,
+    "modified": "2025-04-03T03:55:59"
+  },
+  "paths": {
+    "dir": "directives/2013/1388-federal-government-staff-recruitment-and-selection-implement",
+    "pdf": "directives/2013/1388-federal-government-staff-recruitment-and-selection-implement/source.pdf",
+    "metadata": "directives/2013/1388-federal-government-staff-recruitment-and-selection-implement/metadata.json",
+    "text": "directives/2013/1388-federal-government-staff-recruitment-and-selection-implement/text.txt",
+    "content": "directives/2013/1388-federal-government-staff-recruitment-and-selection-implement/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:34.596Z",
+  "content": {
+    "file": "directives/2013/1388-federal-government-staff-recruitment-and-selection-implement/content.txt",
+    "chars": 1000
+  }
+}

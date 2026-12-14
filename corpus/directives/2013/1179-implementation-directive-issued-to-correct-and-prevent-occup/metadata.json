@@ -1,0 +1,66 @@
+{
+  "id": 1179,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation Directive Issued to Correct and Prevent Occupied Areas Without Permission from the Appropriate Body (Directive No. 33/2013)",
+    "am": "አግባብ ባለው አካል ሳይፈቀድ የተያዙ ቦታዎችን ለማስተካከልና ለመከላከል የወጣ የአፈጻጸም መመሪያ ቁጥር 33/2013"
+  },
+  "document_number": "33/2013",
+  "date": "2013-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-directive-issued-to-correct-and-prevent-occupied-areas-without-permission-from-the-appropriate-body-directive-no-33-2013/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-directive-issued-to-correct-and-prevent-occupied-areas-without-permission-from-the-appropriate-body-directive-no-33-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/09/Implementation-Directive-Issued-to-Correct-and-Prevent-Occupied-Areas-Without-Permission-from-the-Appropriate-Body-Directive-No.-33-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Land Tenure & Ownership",
+      "Rural & Urban Land Regulations"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4474,
+      4475,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/09/Implementation-Directive-Issued-to-Correct-and-Prevent-Occupied-Areas-Without-Permission-from-the-Appropriate-Body-Directive-No.-33-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1179-implementation-directive-issued-to-correct-and-prevent-occup/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 10589946,
+    "sha256": "b774e802b22999a5e896b9d81d6353578a2848148350909fb5a54b63fcb17328"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1179,
+    "path": "/directives/implementation-directive-issued-to-correct-and-prevent-occupied-areas-without-permission-from-the-appropriate-body-directive-no-33-2013/",
+    "featured_media": 32890,
+    "modified": "2025-05-06T21:57:39"
+  },
+  "paths": {
+    "dir": "directives/2013/1179-implementation-directive-issued-to-correct-and-prevent-occup",
+    "pdf": "directives/2013/1179-implementation-directive-issued-to-correct-and-prevent-occup/source.pdf",
+    "metadata": "directives/2013/1179-implementation-directive-issued-to-correct-and-prevent-occup/metadata.json",
+    "text": "directives/2013/1179-implementation-directive-issued-to-correct-and-prevent-occup/text.txt",
+    "content": "directives/2013/1179-implementation-directive-issued-to-correct-and-prevent-occup/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:23.733Z",
+  "content": {
+    "file": "directives/2013/1179-implementation-directive-issued-to-correct-and-prevent-occup/content.txt",
+    "chars": 179
+  }
+}

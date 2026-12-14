@@ -1,0 +1,66 @@
+{
+  "id": 1744,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Health Professionals Registration and Professional Licensing Management and Control Guide (Directive No. 386/2013)",
+    "am": "የጤና ባለሙያዎች ምዝገባና የሙያ ሥራ ፈቃድ አሰጣጥ አሰተዳደርና ቁጥጥር መመሪያ ቁጥር 386/2013"
+  },
+  "document_number": "386/2013",
+  "date": "2013-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/health-professionals-registration-and-professional-licensing-management-and-control-guide-directive-no-386-2013/",
+    "canonical": "https://justice.gov.et/am/directives/health-professionals-registration-and-professional-licensing-management-and-control-guide-directive-no-386-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/10/Health-Professionals-Registration-and-Professional-Licensing-Management-and-Control-Guide-Directive-No.-386-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Training",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4590,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/10/Health-Professionals-Registration-and-Professional-Licensing-Management-and-Control-Guide-Directive-No.-386-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1744-health-professionals-registration-and-professional-licensing/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1516953,
+    "sha256": "59d5846eab7ceadae619f47426ea666066024182ed24a3e3ae646a8f9fd2395d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1744,
+    "path": "/directives/health-professionals-registration-and-professional-licensing-management-and-control-guide-directive-no-386-2013/",
+    "featured_media": 25332,
+    "modified": "2025-04-13T00:55:39"
+  },
+  "paths": {
+    "dir": "directives/2013/1744-health-professionals-registration-and-professional-licensing",
+    "pdf": "directives/2013/1744-health-professionals-registration-and-professional-licensing/source.pdf",
+    "metadata": "directives/2013/1744-health-professionals-registration-and-professional-licensing/metadata.json",
+    "text": "directives/2013/1744-health-professionals-registration-and-professional-licensing/text.txt",
+    "content": "directives/2013/1744-health-professionals-registration-and-professional-licensing/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:29.423Z",
+  "content": {
+    "file": "directives/2013/1744-health-professionals-registration-and-professional-licensing/content.txt",
+    "chars": 405
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1728,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued for the Control and Proper Use of Narcotic Drugs and Psychotropic Substances (Directive No. 370/2013)",
+    "am": "የናርኮቲክ መድኃኒቶችንና የሣይኮትሮፒክ ንጥረ ነገሮችን ለመቆጣጠርና በአግባቡ ጥቅም ላይ ለማዋል የወጣ መመሪያ ቁጥር 370/2013"
+  },
+  "document_number": "370/2013",
+  "date": "2013-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-for-the-control-and-proper-use-of-narcotic-drugs-and-psychotropic-substances-directive-no-370-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-for-the-control-and-proper-use-of-narcotic-drugs-and-psychotropic-substances-directive-no-370-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/10/Directive-Issued-for-the-Control-and-Proper-Use-of-Narcotic-Drugs-and-Psychotropic-Substances-Directive-No.-370-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/10/Directive-Issued-for-the-Control-and-Proper-Use-of-Narcotic-Drugs-and-Psychotropic-Substances-Directive-No.-370-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1728-guidelines-issued-for-the-control-and-proper-use-of-narcotic/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 273304,
+    "sha256": "6c4a450db275143d29741e7af33a530d028fdf8398abc56787c9170b85be71db"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1728,
+    "path": "/directives/guidelines-issued-for-the-control-and-proper-use-of-narcotic-drugs-and-psychotropic-substances-directive-no-370-2013/",
+    "featured_media": 25303,
+    "modified": "2025-04-12T23:19:31"
+  },
+  "paths": {
+    "dir": "directives/2013/1728-guidelines-issued-for-the-control-and-proper-use-of-narcotic",
+    "pdf": "directives/2013/1728-guidelines-issued-for-the-control-and-proper-use-of-narcotic/source.pdf",
+    "metadata": "directives/2013/1728-guidelines-issued-for-the-control-and-proper-use-of-narcotic/metadata.json",
+    "text": "directives/2013/1728-guidelines-issued-for-the-control-and-proper-use-of-narcotic/text.txt",
+    "content": "directives/2013/1728-guidelines-issued-for-the-control-and-proper-use-of-narcotic/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:27.057Z",
+  "content": {
+    "file": "directives/2013/1728-guidelines-issued-for-the-control-and-proper-use-of-narcotic/content.txt",
+    "chars": 351
+  }
+}

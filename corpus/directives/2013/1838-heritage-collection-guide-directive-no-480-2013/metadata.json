@@ -1,0 +1,64 @@
+{
+  "id": 1838,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Heritage Collection Guide (Directive No. 480/2013)",
+    "am": "የቅርስ አሰባሰብ መመሪያ ቁጥር 480/2013"
+  },
+  "document_number": "480/2013",
+  "date": "2013-11-10",
+  "date_ethiopian": "ህዳር 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/heritage-collection-guide-directive-no-480-2013/",
+    "canonical": "https://justice.gov.et/am/directives/heritage-collection-guide-directive-no-480-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Heritage-Collection-Guide-Directive-No.-480-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National & World Heritage Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5403,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Heritage-Collection-Guide-Directive-No.-480-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1838-heritage-collection-guide-directive-no-480-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 155680,
+    "sha256": "a83aa0562d55cec4d1112eecc6aec231ec3c0ef7c8df59dad651833261fefc16"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1838,
+    "path": "/directives/heritage-collection-guide-directive-no-480-2013/",
+    "featured_media": 8125,
+    "modified": "2025-05-04T17:24:19"
+  },
+  "paths": {
+    "dir": "directives/2013/1838-heritage-collection-guide-directive-no-480-2013",
+    "pdf": "directives/2013/1838-heritage-collection-guide-directive-no-480-2013/source.pdf",
+    "metadata": "directives/2013/1838-heritage-collection-guide-directive-no-480-2013/metadata.json",
+    "text": "directives/2013/1838-heritage-collection-guide-directive-no-480-2013/text.txt",
+    "content": "directives/2013/1838-heritage-collection-guide-directive-no-480-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:37.210Z",
+  "content": {
+    "file": "directives/2013/1838-heritage-collection-guide-directive-no-480-2013/content.txt",
+    "chars": 603
+  }
+}

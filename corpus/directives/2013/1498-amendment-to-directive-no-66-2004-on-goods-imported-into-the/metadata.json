@@ -1,0 +1,64 @@
+{
+  "id": 1498,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to Directive No. 66-2004 on Goods Imported into the Country Without Foreign Currency Payment Directive No. 145/2013",
+    "am": "ያለውጭ ምንዛሪ ክፍያ ወደ ሀገር ውስጥ ስለሚገቡ ዕቃዎች የወጣውን መመሪያ ቁጥር 66/2004 ለማሻሻል የወጣ መመሪያ ቁጥር 145/2013"
+  },
+  "document_number": "145/2013",
+  "date": "2013-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-directive-no-66-2004-on-goods-imported-into-the-country-without-foreign-currency-payment-directive-no-145-2013/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-directive-no-66-2004-on-goods-imported-into-the-country-without-foreign-currency-payment-directive-no-145-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/10/Amendment-to-Directive-No.-66-2004-on-Goods-Imported-into-the-Country-Without-Foreign-Currency-Payment-Directive-No.-145-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/10/Amendment-to-Directive-No.-66-2004-on-Goods-Imported-into-the-Country-Without-Foreign-Currency-Payment-Directive-No.-145-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1498-amendment-to-directive-no-66-2004-on-goods-imported-into-the/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 469103,
+    "sha256": "4a92777edc9f08f221fd7020300473768b82367c198e675b2917695ba058a132"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1498,
+    "path": "/directives/amendment-to-directive-no-66-2004-on-goods-imported-into-the-country-without-foreign-currency-payment-directive-no-145-2013/",
+    "featured_media": 23003,
+    "modified": "2025-04-08T21:12:19"
+  },
+  "paths": {
+    "dir": "directives/2013/1498-amendment-to-directive-no-66-2004-on-goods-imported-into-the",
+    "pdf": "directives/2013/1498-amendment-to-directive-no-66-2004-on-goods-imported-into-the/source.pdf",
+    "metadata": "directives/2013/1498-amendment-to-directive-no-66-2004-on-goods-imported-into-the/metadata.json",
+    "text": "directives/2013/1498-amendment-to-directive-no-66-2004-on-goods-imported-into-the/text.txt",
+    "content": "directives/2013/1498-amendment-to-directive-no-66-2004-on-goods-imported-into-the/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:26.990Z",
+  "content": {
+    "file": "directives/2013/1498-amendment-to-directive-no-66-2004-on-goods-imported-into-the/content.txt",
+    "chars": 293
+  }
+}

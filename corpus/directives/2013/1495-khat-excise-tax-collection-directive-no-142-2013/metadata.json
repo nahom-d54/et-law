@@ -1,0 +1,64 @@
+{
+  "id": 1495,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Khat Excise Tax Collection Directive No. 142/2013",
+    "am": "የጫት ኤክሳይዝ ታክስ አሰባሰብ መመሪያ ቁጥር 142/2013"
+  },
+  "document_number": "142/2013",
+  "date": "2013-03-04",
+  "date_ethiopian": "መጋቢት 5፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/khat-excise-tax-collection-directive-no-142-2013/",
+    "canonical": "https://justice.gov.et/am/directives/khat-excise-tax-collection-directive-no-142-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/03/Khat-Excise-Tax-Collection-Directive-No.-142-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/03/Khat-Excise-Tax-Collection-Directive-No.-142-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1495-khat-excise-tax-collection-directive-no-142-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2302301,
+    "sha256": "b5e1b15a05607592d5506336b8722c3f8fbdb0d5b90787037ac8742386ed028a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1495,
+    "path": "/directives/khat-excise-tax-collection-directive-no-142-2013/",
+    "featured_media": 22987,
+    "modified": "2025-04-08T20:50:06"
+  },
+  "paths": {
+    "dir": "directives/2013/1495-khat-excise-tax-collection-directive-no-142-2013",
+    "pdf": "directives/2013/1495-khat-excise-tax-collection-directive-no-142-2013/source.pdf",
+    "metadata": "directives/2013/1495-khat-excise-tax-collection-directive-no-142-2013/metadata.json",
+    "text": "directives/2013/1495-khat-excise-tax-collection-directive-no-142-2013/text.txt",
+    "content": "directives/2013/1495-khat-excise-tax-collection-directive-no-142-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:07.128Z",
+  "content": {
+    "file": "directives/2013/1495-khat-excise-tax-collection-directive-no-142-2013/content.txt",
+    "chars": 124
+  }
+}

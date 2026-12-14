@@ -1,0 +1,64 @@
+{
+  "id": 1711,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Drug and Medical Equipment Promotion Directive No. 353/2013",
+    "am": "የመድኃኒትና የህክምና መሣሪያ ማስተዋወቅ መመሪያ ቁጥር 353/2013"
+  },
+  "document_number": "353/2013",
+  "date": "2013-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/drug-and-medical-equipment-promotion-directive-no-253-2013/",
+    "canonical": "https://justice.gov.et/am/directives/drug-and-medical-equipment-promotion-directive-no-253-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/06/Drug-and-Medical-Equipment-Promotion-Directive-No.-353-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/06/Drug-and-Medical-Equipment-Promotion-Directive-No.-353-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1711-drug-and-medical-equipment-promotion-directive-no-253-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7105490,
+    "sha256": "e7acff1ecc9d16e3130f5b58238277b512ce3c0107741f3ed6059451be301d50"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1711,
+    "path": "/directives/drug-and-medical-equipment-promotion-directive-no-253-2013/",
+    "featured_media": 23673,
+    "modified": "2025-04-10T02:03:11"
+  },
+  "paths": {
+    "dir": "directives/2013/1711-drug-and-medical-equipment-promotion-directive-no-253-2013",
+    "pdf": "directives/2013/1711-drug-and-medical-equipment-promotion-directive-no-253-2013/source.pdf",
+    "metadata": "directives/2013/1711-drug-and-medical-equipment-promotion-directive-no-253-2013/metadata.json",
+    "text": "directives/2013/1711-drug-and-medical-equipment-promotion-directive-no-253-2013/text.txt",
+    "content": "directives/2013/1711-drug-and-medical-equipment-promotion-directive-no-253-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:17.520Z",
+  "content": {
+    "file": "directives/2013/1711-drug-and-medical-equipment-promotion-directive-no-253-2013/content.txt",
+    "chars": 662
+  }
+}

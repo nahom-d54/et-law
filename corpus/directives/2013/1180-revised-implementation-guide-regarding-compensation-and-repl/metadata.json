@@ -1,0 +1,64 @@
+{
+  "id": 1180,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Implementation Guide Regarding Compensation and Replacement of Land for Public Benefit (Directive No. 34/2013)",
+    "am": "ለሕዝብ ጥቅም ሲባል በሚለቀቅ መሬት ላይ ለሰፈረ ንብረት ስለሚከፈል ካሳና ምትክ ቦታ አሰጣጥ የተሻሻለ የአፈፃፀም መመሪያ ቁጥር 34/2013"
+  },
+  "document_number": "34/2013",
+  "date": "2013-04-09",
+  "date_ethiopian": "ሚያዚያ 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-implementation-guide-regarding-compensation-and-replacement-of-land-for-public-benefit-directive-no-34-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-implementation-guide-regarding-compensation-and-replacement-of-land-for-public-benefit-directive-no-34-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/04/Revised-Implementation-Guide-Regarding-Compensation-and-Replacement-of-Land-for-Public-Benefit-Directive-No.-34-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Land Tenure & Ownership"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4474,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/04/Revised-Implementation-Guide-Regarding-Compensation-and-Replacement-of-Land-for-Public-Benefit-Directive-No.-34-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1180-revised-implementation-guide-regarding-compensation-and-repl/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1300709,
+    "sha256": "c6a294ea88415acdd1af96589598492477858661e03e53f1824f08dfd929897e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1180,
+    "path": "/directives/revised-implementation-guide-regarding-compensation-and-replacement-of-land-for-public-benefit-directive-no-34-2013/",
+    "featured_media": 32891,
+    "modified": "2025-05-06T22:00:59"
+  },
+  "paths": {
+    "dir": "directives/2013/1180-revised-implementation-guide-regarding-compensation-and-repl",
+    "pdf": "directives/2013/1180-revised-implementation-guide-regarding-compensation-and-repl/source.pdf",
+    "metadata": "directives/2013/1180-revised-implementation-guide-regarding-compensation-and-repl/metadata.json",
+    "text": "directives/2013/1180-revised-implementation-guide-regarding-compensation-and-repl/text.txt",
+    "content": "directives/2013/1180-revised-implementation-guide-regarding-compensation-and-repl/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:12.731Z",
+  "content": {
+    "file": "directives/2013/1180-revised-implementation-guide-regarding-compensation-and-repl/content.txt",
+    "chars": 867
+  }
+}

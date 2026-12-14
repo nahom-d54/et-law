@@ -1,0 +1,66 @@
+{
+  "id": 1608,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Defense Procurement Implementation (Directive No. 255/2013)",
+    "am": "የፌዴራል መከላከያ ግዥ አፈፃፀም መመሪያ ቁጥር 255/2013"
+  },
+  "document_number": "255/2013",
+  "date": "2013-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2004",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-defense-procurement-implementation-directive-no-255-2013/",
+    "canonical": "https://justice.gov.et/am/directives/federal-defense-procurement-implementation-directive-no-255-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/02/Federal-Defense-Procurement-Implementation-Directive-No.-2552013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National Security",
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4569,
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/02/Federal-Defense-Procurement-Implementation-Directive-No.-2552013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1608-federal-defense-procurement-implementation-directive-no-255/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1310699,
+    "sha256": "08c63411db471b4aab7ce8bec0d49a503e0a8c98700a9f4c3ac7540e8608c57f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1608,
+    "path": "/directives/federal-defense-procurement-implementation-directive-no-255-2013/",
+    "featured_media": 34521,
+    "modified": "2025-05-13T09:34:57"
+  },
+  "paths": {
+    "dir": "directives/2013/1608-federal-defense-procurement-implementation-directive-no-255",
+    "pdf": "directives/2013/1608-federal-defense-procurement-implementation-directive-no-255/source.pdf",
+    "metadata": "directives/2013/1608-federal-defense-procurement-implementation-directive-no-255/metadata.json",
+    "text": "directives/2013/1608-federal-defense-procurement-implementation-directive-no-255/text.txt",
+    "content": "directives/2013/1608-federal-defense-procurement-implementation-directive-no-255/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:59.500Z",
+  "content": {
+    "file": "directives/2013/1608-federal-defense-procurement-implementation-directive-no-255/content.txt",
+    "chars": 591
+  }
+}

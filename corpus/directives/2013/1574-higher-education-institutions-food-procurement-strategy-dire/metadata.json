@@ -1,0 +1,66 @@
+{
+  "id": 1574,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Food Procurement Strategy of Higher Education Institutions Directive No. 221/2013",
+    "am": "የከፍተኛ ትምህርት ተቋሞች የምግብ ግዥ አፈፃፀም መመሪያ ቁጥር 221/2013"
+  },
+  "document_number": "221/2013",
+  "date": "2013-03-19",
+  "date_ethiopian": "መጋቢት 10፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/higher-education-institutions-food-procurement-strategy-directive-no-221-2013/",
+    "canonical": "https://justice.gov.et/am/directives/higher-education-institutions-food-procurement-strategy-directive-no-221-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/03/Food-Procurement-Strategy-of-Higher-Education-Institutions-Directive-No.-221-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/03/Food-Procurement-Strategy-of-Higher-Education-Institutions-Directive-No.-221-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1574-higher-education-institutions-food-procurement-strategy-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 730076,
+    "sha256": "2b7ce011084e31a03b38010a2f6efdb012152f72d485a8fc0a84a52d5a755773"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1574,
+    "path": "/directives/higher-education-institutions-food-procurement-strategy-directive-no-221-2013/",
+    "featured_media": 23982,
+    "modified": "2025-04-10T14:35:47"
+  },
+  "paths": {
+    "dir": "directives/2013/1574-higher-education-institutions-food-procurement-strategy-dire",
+    "pdf": "directives/2013/1574-higher-education-institutions-food-procurement-strategy-dire/source.pdf",
+    "metadata": "directives/2013/1574-higher-education-institutions-food-procurement-strategy-dire/metadata.json",
+    "text": "directives/2013/1574-higher-education-institutions-food-procurement-strategy-dire/text.txt",
+    "content": "directives/2013/1574-higher-education-institutions-food-procurement-strategy-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:10.606Z",
+  "content": {
+    "file": "directives/2013/1574-higher-education-institutions-food-procurement-strategy-dire/content.txt",
+    "chars": 426
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1727,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Control the Prescription of Narcotic Drugs and Psychotropic Substances (Directive No. 369/2013)",
+    "am": "የናርኮቲክ መድኃኒቶችንና የሣይኮትሮፒክ ንጥረ ነገር ማዘዣ ወረቀት ለመቆጣጠር የወጣ መመሪያ ቁጥር 369/2013"
+  },
+  "document_number": "369/2013",
+  "date": "2013-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-control-the-prescription-of-narcotic-drugs-and-psychotropic-substances-directive-no-369-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-control-the-prescription-of-narcotic-drugs-and-psychotropic-substances-directive-no-369-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/11/Directive-Issued-to-Control-the-Prescription-of-Narcotic-Drugs-and-Psychotropic-Substances-Directive-No.-369-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/11/Directive-Issued-to-Control-the-Prescription-of-Narcotic-Drugs-and-Psychotropic-Substances-Directive-No.-369-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1727-guidelines-issued-to-control-the-prescription-of-narcotic-dr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 949295,
+    "sha256": "6a886421195df88fe6e17996003deef33ea4ac417346395ac9be946b46978cba"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1727,
+    "path": "/directives/guidelines-issued-to-control-the-prescription-of-narcotic-drugs-and-psychotropic-substances-directive-no-369-2013/",
+    "featured_media": 25300,
+    "modified": "2025-04-12T23:15:39"
+  },
+  "paths": {
+    "dir": "directives/2013/1727-guidelines-issued-to-control-the-prescription-of-narcotic-dr",
+    "pdf": "directives/2013/1727-guidelines-issued-to-control-the-prescription-of-narcotic-dr/source.pdf",
+    "metadata": "directives/2013/1727-guidelines-issued-to-control-the-prescription-of-narcotic-dr/metadata.json",
+    "text": "directives/2013/1727-guidelines-issued-to-control-the-prescription-of-narcotic-dr/text.txt",
+    "content": "directives/2013/1727-guidelines-issued-to-control-the-prescription-of-narcotic-dr/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:35.555Z",
+  "content": {
+    "file": "directives/2013/1727-guidelines-issued-to-control-the-prescription-of-narcotic-dr/content.txt",
+    "chars": 374
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 10788,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Heritage Care (Conservation) Laboratory Service Delivery Directive No. 761/2013",
+    "am": "የቅርስ እንክብካቤ (ኮንዘርቬሽን) ላቦራቶሪ አገልግሎት አሰጣጥ መመሪያ ቁጥር 761/2013"
+  },
+  "document_number": "761/2013",
+  "date": "2013-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/heritage-care-conservation-laboratory-service-delivery-directive-no-761-2013/",
+    "canonical": "https://justice.gov.et/am/directives/heritage-care-conservation-laboratory-service-delivery-directive-no-761-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/07/Heritage-Care-Conservation-Laboratory-Service-Delivery-Directive-No.-761-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National & World Heritage Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5403,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/07/Heritage-Care-Conservation-Laboratory-Service-Delivery-Directive-No.-761-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/10788-heritage-care-conservation-laboratory-service-delivery-direc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 306810,
+    "sha256": "b4e36f131ec4156726bf30fb3cbc040142484662fa031d9766dab5bf89955e5d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10788,
+    "path": "/directives/heritage-care-conservation-laboratory-service-delivery-directive-no-761-2013/",
+    "featured_media": 34051,
+    "modified": "2025-05-11T21:56:00"
+  },
+  "paths": {
+    "dir": "directives/2013/10788-heritage-care-conservation-laboratory-service-delivery-direc",
+    "pdf": "directives/2013/10788-heritage-care-conservation-laboratory-service-delivery-direc/source.pdf",
+    "metadata": "directives/2013/10788-heritage-care-conservation-laboratory-service-delivery-direc/metadata.json",
+    "text": "directives/2013/10788-heritage-care-conservation-laboratory-service-delivery-direc/text.txt",
+    "content": "directives/2013/10788-heritage-care-conservation-laboratory-service-delivery-direc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:17.793Z",
+  "content": {
+    "file": "directives/2013/10788-heritage-care-conservation-laboratory-service-delivery-direc/content.txt",
+    "chars": 588
+  }
+}

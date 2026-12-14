@@ -1,0 +1,64 @@
+{
+  "id": 1660,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Investment in Equities of Allied Activities (Directive No. 303/2020)",
+    "am": "በተያያዙ እንቅስቃሴዎች ውስጥ የአክሲዮን ኢንቨስትመንት (መመሪያ ቁጥር 303/2020)"
+  },
+  "document_number": "303/2020",
+  "date": "2013-10-01",
+  "date_ethiopian": "መስከረም 21፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/investment-in-equities-of-allied-activities-directive-no-303-2020/",
+    "canonical": "https://justice.gov.et/am/directives/investment-in-equities-of-allied-activities-directive-no-303-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/10/Investment-in-Equities-of-Allied-Activities-Directive-No.-303-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4491,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/10/Investment-in-Equities-of-Allied-Activities-Directive-No.-303-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1660-investment-in-equities-of-allied-activities-directive-no-303/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2111600,
+    "sha256": "a80318bd07654ea25bba29b7cdd6d68cb686d78422d2d2a773a3dc1388df1ce7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1660,
+    "path": "/directives/investment-in-equities-of-allied-activities-directive-no-303-2020/",
+    "featured_media": 25112,
+    "modified": "2025-04-12T11:00:59"
+  },
+  "paths": {
+    "dir": "directives/2013/1660-investment-in-equities-of-allied-activities-directive-no-303",
+    "pdf": "directives/2013/1660-investment-in-equities-of-allied-activities-directive-no-303/source.pdf",
+    "metadata": "directives/2013/1660-investment-in-equities-of-allied-activities-directive-no-303/metadata.json",
+    "text": "directives/2013/1660-investment-in-equities-of-allied-activities-directive-no-303/text.txt",
+    "content": "directives/2013/1660-investment-in-equities-of-allied-activities-directive-no-303/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:24.399Z",
+  "content": {
+    "file": "directives/2013/1660-investment-in-equities-of-allied-activities-directive-no-303/content.txt",
+    "chars": 316
+  }
+}

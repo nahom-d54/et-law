@@ -1,0 +1,66 @@
+{
+  "id": 1404,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment on the Operation of Foreign Exchange Bureau (Directive No. 52/2020)",
+    "am": "የውጭ ምንዛሬ ቢሮ መመሪያ ላይ የማሻሻያ መመሪያ ቁጥር 52/2020"
+  },
+  "document_number": "52/2020",
+  "date": "2013-10-04",
+  "date_ethiopian": "መስከረም 25፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-on-the-operation-of-foreign-exchange-bureau-directive-no-52-2020/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-on-the-operation-of-foreign-exchange-bureau-directive-no-52-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/10/Amendment-on-the-Operation-of-Foreign-Exchange-Bureau-Directive-No.-52-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/10/Amendment-on-the-Operation-of-Foreign-Exchange-Bureau-Directive-No.-52-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1404-amendment-on-the-operation-of-foreign-exchange-bureau-direct/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 483368,
+    "sha256": "5a048f275f8485360058264b6545f08ec866d7223de30ddd934115b91985a7cb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1404,
+    "path": "/directives/amendment-on-the-operation-of-foreign-exchange-bureau-directive-no-52-2020/",
+    "featured_media": 20126,
+    "modified": "2025-04-03T16:55:54"
+  },
+  "paths": {
+    "dir": "directives/2013/1404-amendment-on-the-operation-of-foreign-exchange-bureau-direct",
+    "pdf": "directives/2013/1404-amendment-on-the-operation-of-foreign-exchange-bureau-direct/source.pdf",
+    "metadata": "directives/2013/1404-amendment-on-the-operation-of-foreign-exchange-bureau-direct/metadata.json",
+    "text": "directives/2013/1404-amendment-on-the-operation-of-foreign-exchange-bureau-direct/text.txt",
+    "content": "directives/2013/1404-amendment-on-the-operation-of-foreign-exchange-bureau-direct/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:26.825Z",
+  "content": {
+    "file": "directives/2013/1404-amendment-on-the-operation-of-foreign-exchange-bureau-direct/content.txt",
+    "chars": 205
+  }
+}

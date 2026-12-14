@@ -1,0 +1,66 @@
+{
+  "id": 1497,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to Directive No. 46/99 on the Use of Sales Registration Equipment (Directive No. 144/2013)",
+    "am": "የሽያጭ መመዝገቢያ መሳሪያ አጠቃቀም መመሪያ ቁጥር 46/99ን ለማሻሻል የወጣ መመሪያ ቁጥር 144/2013"
+  },
+  "document_number": "144/2013",
+  "date": "2013-04-09",
+  "date_ethiopian": "ሚያዝያ 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-directive-no-46-99-on-the-use-of-sales-registration-equipment-directive-no-144-2013/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-directive-no-46-99-on-the-use-of-sales-registration-equipment-directive-no-144-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/04/Amendment-to-Directive-No.-46-99-on-the-Use-of-Sales-Registration-Equipment-Directive-No.-144-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Technology (FinTech)",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4567,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/04/Amendment-to-Directive-No.-46-99-on-the-Use-of-Sales-Registration-Equipment-Directive-No.-144-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1497-amendment-to-directive-no-46-99-on-the-use-of-sales-registra/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3636937,
+    "sha256": "8349ed5c058e5c69786bde47768525cdaa5218a82db090b6f0395c8417561286"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1497,
+    "path": "/directives/amendment-to-directive-no-46-99-on-the-use-of-sales-registration-equipment-directive-no-144-2013/",
+    "featured_media": 23000,
+    "modified": "2025-04-08T21:06:44"
+  },
+  "paths": {
+    "dir": "directives/2013/1497-amendment-to-directive-no-46-99-on-the-use-of-sales-registra",
+    "pdf": "directives/2013/1497-amendment-to-directive-no-46-99-on-the-use-of-sales-registra/source.pdf",
+    "metadata": "directives/2013/1497-amendment-to-directive-no-46-99-on-the-use-of-sales-registra/metadata.json",
+    "text": "directives/2013/1497-amendment-to-directive-no-46-99-on-the-use-of-sales-registra/text.txt",
+    "content": "directives/2013/1497-amendment-to-directive-no-46-99-on-the-use-of-sales-registra/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:14.572Z",
+  "content": {
+    "file": "directives/2013/1497-amendment-to-directive-no-46-99-on-the-use-of-sales-registra/content.txt",
+    "chars": 739
+  }
+}

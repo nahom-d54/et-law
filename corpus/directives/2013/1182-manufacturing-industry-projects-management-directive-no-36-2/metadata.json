@@ -1,0 +1,64 @@
+{
+  "id": 1182,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Manufacturing Industry Projects Management Directive No. 36/2013",
+    "am": "የማኑፋክቸሪንግ ኢንዱስትሪ ፕሮጀክቶች መስተንግዶ መመሪያ ቁጥር 36/2013"
+  },
+  "document_number": "36/2013",
+  "date": "2013-01-10",
+  "date_ethiopian": "ጥር 2፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/manufacturing-industry-projects-management-directive-no-36-2013/",
+    "canonical": "https://justice.gov.et/am/directives/manufacturing-industry-projects-management-directive-no-36-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/01/Manufacturing-Industry-Projects-Management-Directive-No.-36-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Industry & Manufacturing"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4773,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/01/Manufacturing-Industry-Projects-Management-Directive-No.-36-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1182-manufacturing-industry-projects-management-directive-no-36-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7721878,
+    "sha256": "56f6ea0f6dd4215cd40dd38863919bd93c9e13b75a349953a66e2e8e65e3c82f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1182,
+    "path": "/directives/manufacturing-industry-projects-management-directive-no-36-2013/",
+    "featured_media": 32900,
+    "modified": "2025-05-06T22:21:05"
+  },
+  "paths": {
+    "dir": "directives/2013/1182-manufacturing-industry-projects-management-directive-no-36-2",
+    "pdf": "directives/2013/1182-manufacturing-industry-projects-management-directive-no-36-2/source.pdf",
+    "metadata": "directives/2013/1182-manufacturing-industry-projects-management-directive-no-36-2/metadata.json",
+    "text": "directives/2013/1182-manufacturing-industry-projects-management-directive-no-36-2/text.txt",
+    "content": "directives/2013/1182-manufacturing-industry-projects-management-directive-no-36-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:59.023Z",
+  "content": {
+    "file": "directives/2013/1182-manufacturing-industry-projects-management-directive-no-36-2/content.txt",
+    "chars": 1155
+  }
+}

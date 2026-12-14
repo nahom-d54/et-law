@@ -1,0 +1,64 @@
+{
+  "id": 1580,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines on the Disposal of Used Toner Cartridges by Government Offices and the Conditions Under Which They Can Be Returned for Use by Government Offices (Directive No. 227/2013)",
+    "am": "በመንግሥት መ/ቤቶች ያገለገሉ የቶነር ካርትሬጆች አወጋገድ እና ተመልሰው በመንግሥት መቤቶች ጥቅም ላይ ሊውሉ የሚችሉበትን ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 227/2013"
+  },
+  "document_number": "227/2013",
+  "date": "2013-10-28",
+  "date_ethiopian": "ጥቅምት 18፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/disposal-of-toner-cartridges-directive-no-227-2013/",
+    "canonical": "https://justice.gov.et/am/directives/disposal-of-toner-cartridges-directive-no-227-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/10/Guidelines-on-the-Disposal-of-Used-Toner-Cartridges-by-Government-Offices-and-the-Conditions-Under-Which-They-Can-Be-Returned-for-Use-by-Government-Offices-Directive-No.-227-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/10/Guidelines-on-the-Disposal-of-Used-Toner-Cartridges-by-Government-Offices-and-the-Conditions-Under-Which-They-Can-Be-Returned-for-Use-by-Government-Offices-Directive-No.-227-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/1580-disposal-of-toner-cartridges-directive-no-227-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1368145,
+    "sha256": "b0b72dec5e582aab017128e717ccf1dcd297c9cb1511f2bb5bd0b73c74641298"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1580,
+    "path": "/directives/disposal-of-toner-cartridges-directive-no-227-2013/",
+    "featured_media": 23998,
+    "modified": "2025-04-10T16:20:51"
+  },
+  "paths": {
+    "dir": "directives/2013/1580-disposal-of-toner-cartridges-directive-no-227-2013",
+    "pdf": "directives/2013/1580-disposal-of-toner-cartridges-directive-no-227-2013/source.pdf",
+    "metadata": "directives/2013/1580-disposal-of-toner-cartridges-directive-no-227-2013/metadata.json",
+    "text": "directives/2013/1580-disposal-of-toner-cartridges-directive-no-227-2013/text.txt",
+    "content": "directives/2013/1580-disposal-of-toner-cartridges-directive-no-227-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:34.083Z",
+  "content": {
+    "file": "directives/2013/1580-disposal-of-toner-cartridges-directive-no-227-2013/content.txt",
+    "chars": 113
+  }
+}
