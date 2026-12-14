@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/cooperation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-kingdom-of-saudi-arabia-in-the-fields-of-agriculture-livestock-and-fisheries-ratification-proclamati/",
     "canonical": "https://justice.gov.et/am/law/cooperation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-kingdom-of-saudi-arabia-in-the-fields-of-agriculture-livestock-and-fisheries-ratification-proclamati/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/07/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-968-2008.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/07/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-968-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/4873-cooperation-agreement-between-the-government-of-the-federal/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 215315,
+    "sha256": "4ab8a7f00c8a7795d42574a177473010ef4c5d39d10a169352c2fbb18839bb59"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/2016/4873-cooperation-agreement-between-the-government-of-the-federal/text.txt",
     "content": "law/2016/4873-cooperation-agreement-between-the-government-of-the-federal/content.txt"
   },
-  "fetched_at": "2026-12-14T16:12:51.576Z",
+  "fetched_at": "2026-12-14T18:58:26.644Z",
   "content": {
     "file": "law/2016/4873-cooperation-agreement-between-the-government-of-the-federal/content.txt",
     "chars": 600
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

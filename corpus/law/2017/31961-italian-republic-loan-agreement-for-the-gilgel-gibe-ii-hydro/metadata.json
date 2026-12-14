@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/italian-republic-loan-agreement-for-the-gilgel-gibe-ii-hydroelectric-project-ratification-proclamation/",
     "canonical": "https://justice.gov.et/am/law/italian-republic-loan-agreement-for-the-gilgel-gibe-ii-hydroelectric-project-ratification-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-472-1998.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/05/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-472-1998.pdf",
+    "source": "catalog",
+    "file": "law/2017/31961-italian-republic-loan-agreement-for-the-gilgel-gibe-ii-hydro/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 178200,
+    "sha256": "033de1dd0ffc4c312b2ff3818d4ff005bbbb20842605dfbfefbecc3bb4b841e0"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/2017/31961-italian-republic-loan-agreement-for-the-gilgel-gibe-ii-hydro/text.txt",
     "content": "law/2017/31961-italian-republic-loan-agreement-for-the-gilgel-gibe-ii-hydro/content.txt"
   },
-  "fetched_at": "2026-12-14T16:13:55.829Z",
+  "fetched_at": "2026-12-14T18:58:34.577Z",
   "content": {
     "file": "law/2017/31961-italian-republic-loan-agreement-for-the-gilgel-gibe-ii-hydro/content.txt",
     "chars": 744
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

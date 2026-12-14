@@ -1,0 +1,63 @@
+{
+  "id": 43352,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Agreement Between the Government of the Federal Democratic Republic of Ethiopia and the Russian Federation on the Establishment of the Joint Ethiopian-Russian Biological Research Center Proclamation No 1421/2026",
+    "am": "በኢትዮጵያ ፌደራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በሩሲያ ፌዴሬሽን መካከል የጋራ የባዮሎጂ ምርምር ማዕከል ለማቋቋም የተፈረመውን ስምምነት ለማጽደቅ የወጣ አዋጅ ቁጥር 1421/2018"
+  },
+  "document_number": "1421/2026 · 1421/2018",
+  "date": "2026-09-23",
+  "date_ethiopian": "ሐምሌ 03÷2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-russian-federation-on-the-establishment-of-the-joint-ethiopian-russian-biological-r/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-russian-federation-on-the-establishment-of-the-joint-ethiopian-russian-biological-r/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/09/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1421-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Research and Development",
+      "Science & Technology"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4760,
+      4518,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/09/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1421-2018.pdf",
+    "source": "catalog",
+    "file": "law/2026/43352-a-proclamation-to-ratify-the-agreement-between-the-governmen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 378744,
+    "sha256": "88a750233e4ad2b653e4c415ada2195d32237e0ee4e0c1702b12f4aed4c54f10"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 43352,
+    "path": "/law/a-proclamation-to-ratify-the-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-russian-federation-on-the-establishment-of-the-joint-ethiopian-russian-biological-r/",
+    "featured_media": 44145,
+    "modified": "2026-11-17T13:57:23"
+  },
+  "paths": {
+    "dir": "law/2026/43352-a-proclamation-to-ratify-the-agreement-between-the-governmen",
+    "pdf": "law/2026/43352-a-proclamation-to-ratify-the-agreement-between-the-governmen/source.pdf",
+    "metadata": "law/2026/43352-a-proclamation-to-ratify-the-agreement-between-the-governmen/metadata.json",
+    "text": "law/2026/43352-a-proclamation-to-ratify-the-agreement-between-the-governmen/text.txt",
+    "content": "law/2026/43352-a-proclamation-to-ratify-the-agreement-between-the-governmen/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:00:48.105Z",
+  "content": {
+    "file": "law/2026/43352-a-proclamation-to-ratify-the-agreement-between-the-governmen/content.txt",
+    "chars": 675
+  }
+}

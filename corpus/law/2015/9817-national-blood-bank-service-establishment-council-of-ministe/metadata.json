@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/national-blood-bank-service-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-330-2015/",
     "canonical": "https://justice.gov.et/am/law/national-blood-bank-service-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-330-2015/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-330-2007.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -34,7 +34,14 @@
       4522
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-330-2007.pdf",
+    "source": "catalog",
+    "file": "law/2015/9817-national-blood-bank-service-establishment-council-of-ministe/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4068611,
+    "sha256": "6e184c7133d86c4cda20f799b29da6b811f0ce493a34bf85363bad142ffb0f75"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -50,10 +57,9 @@
     "text": "law/2015/9817-national-blood-bank-service-establishment-council-of-ministe/text.txt",
     "content": "law/2015/9817-national-blood-bank-service-establishment-council-of-ministe/content.txt"
   },
-  "fetched_at": "2026-12-14T16:09:55.512Z",
+  "fetched_at": "2026-12-14T18:58:16.096Z",
   "content": {
     "file": "law/2015/9817-national-blood-bank-service-establishment-council-of-ministe/content.txt",
     "chars": 262
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

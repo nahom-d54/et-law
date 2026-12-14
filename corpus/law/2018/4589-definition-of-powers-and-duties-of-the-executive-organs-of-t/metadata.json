@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation-proclamation-no-1084-2018/",
     "canonical": "https://justice.gov.et/am/law/definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation-proclamation-no-1084-2018/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1084-2010-1.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1084-2010-1.pdf",
+    "source": "catalog",
+    "file": "law/2018/4589-definition-of-powers-and-duties-of-the-executive-organs-of-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 238105,
+    "sha256": "5882481f5c2e8b38309930248f9f5dfcea767561ff18d82c970170dd6d9a3a8a"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2018/4589-definition-of-powers-and-duties-of-the-executive-organs-of-t/text.txt",
     "content": "law/2018/4589-definition-of-powers-and-duties-of-the-executive-organs-of-t/content.txt"
   },
-  "fetched_at": "2026-12-14T16:14:15.356Z",
+  "fetched_at": "2026-12-14T18:58:39.855Z",
   "content": {
     "file": "law/2018/4589-definition-of-powers-and-duties-of-the-executive-organs-of-t/content.txt",
     "chars": 340
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

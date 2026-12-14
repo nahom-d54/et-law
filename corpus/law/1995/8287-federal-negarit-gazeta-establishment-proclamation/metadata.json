@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/federal-negarit-gazeta-establishment-proclamation/",
     "canonical": "https://justice.gov.et/am/law/federal-negarit-gazeta-establishment-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-3-1987.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-3-1987.pdf",
+    "source": "catalog",
+    "file": "law/1995/8287-federal-negarit-gazeta-establishment-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 692863,
+    "sha256": "5fc6e173c4106a773d59227397680cd3a9774897119b1a2f8a45fd225b17b0f1"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/1995/8287-federal-negarit-gazeta-establishment-proclamation/text.txt",
     "content": "law/1995/8287-federal-negarit-gazeta-establishment-proclamation/content.txt"
   },
-  "fetched_at": "2026-12-14T15:51:37.093Z",
+  "fetched_at": "2026-12-14T18:57:50.474Z",
   "content": {
     "file": "law/1995/8287-federal-negarit-gazeta-establishment-proclamation/content.txt",
     "chars": 227
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

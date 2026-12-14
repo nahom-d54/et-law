@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/copyright-and-neighboring-rights-protection-amendment-proclamation/",
     "canonical": "https://justice.gov.et/am/law/copyright-and-neighboring-rights-protection-amendment-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-872-2007.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-872-2007.pdf",
+    "source": "catalog",
+    "file": "law/2015/4731-copyright-and-neighboring-rights-protection-amendment-procla/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 8099315,
+    "sha256": "fa6f97abd1ffc07214b5098f97900d62654c4bdf90686f0f797b967e191e1150"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/2015/4731-copyright-and-neighboring-rights-protection-amendment-procla/text.txt",
     "content": "law/2015/4731-copyright-and-neighboring-rights-protection-amendment-procla/content.txt"
   },
-  "fetched_at": "2026-12-14T16:09:55.519Z",
+  "fetched_at": "2026-12-14T18:58:16.220Z",
   "content": {
     "file": "law/2015/4731-copyright-and-neighboring-rights-protection-amendment-procla/content.txt",
     "chars": 501
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

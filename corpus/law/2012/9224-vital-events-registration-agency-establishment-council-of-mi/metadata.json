@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/vital-events-registration-agency-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-278-2012/",
     "canonical": "https://justice.gov.et/am/law/vital-events-registration-agency-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-278-2012/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-278-2005.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       4522
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-278-2005.pdf",
+    "source": "catalog",
+    "file": "law/2012/9224-vital-events-registration-agency-establishment-council-of-mi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5048499,
+    "sha256": "006da1006fec1abcf5904f0472f30adb97e4d1ad33aff95ad797128e0bdf00ce"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/2012/9224-vital-events-registration-agency-establishment-council-of-mi/text.txt",
     "content": "law/2012/9224-vital-events-registration-agency-establishment-council-of-mi/content.txt"
   },
-  "fetched_at": "2026-12-14T16:07:45.308Z",
+  "fetched_at": "2026-12-14T18:58:15.626Z",
   "content": {
     "file": "law/2012/9224-vital-events-registration-agency-establishment-council-of-mi/content.txt",
     "chars": 329
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/railway-transport-traffic-and-safety-control-regulation/",
     "canonical": "https://justice.gov.et/am/law/railway-transport-traffic-and-safety-control-regulation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-362-2008.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       4522
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-362-2008.pdf",
+    "source": "catalog",
+    "file": "law/2015/10063-railway-transport-traffic-and-safety-control-regulation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 893374,
+    "sha256": "ab3cbd56fdc32688dfe4ac32415ba07d986fe60228131d8045bd90de7858c9ad"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2015/10063-railway-transport-traffic-and-safety-control-regulation/text.txt",
     "content": "law/2015/10063-railway-transport-traffic-and-safety-control-regulation/content.txt"
   },
-  "fetched_at": "2026-12-14T16:11:40.805Z",
+  "fetched_at": "2026-12-14T18:58:21.450Z",
   "content": {
     "file": "law/2015/10063-railway-transport-traffic-and-safety-control-regulation/content.txt",
     "chars": 270
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

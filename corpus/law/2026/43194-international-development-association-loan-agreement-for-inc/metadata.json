@@ -1,0 +1,63 @@
+{
+  "id": 43194,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Loan Agreement for Inclusive Growth Development Policy Financing Ratification Proclamation No. 1429/2026",
+    "am": "ለዘላቂ እና ሁሉን አቀፍ የእድገት ልማት ፖሊሲ ማስፈጸሚያ የሚውል ብድር ከዓለም አቀፍ የልማት ማህበር ለማግኘት የተፈረመው የብድር ስምምነት ማጽደቂያ አዋጅ ቁጥር 1429/2018"
+  },
+  "document_number": "1429/2026 · 1429/2018",
+  "date": "2026-07-31",
+  "date_ethiopian": "ሐምሌ 24÷ 2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-loan-agreement-for-inclusive-growth-development-policy-financing-ratification-proclamation-no-1429-2026/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-loan-agreement-for-inclusive-growth-development-policy-financing-ratification-proclamation-no-1429-2026/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/08/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1429-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Banking & Finance",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4492,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/08/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1429-2018.pdf",
+    "source": "catalog",
+    "file": "law/2026/43194-international-development-association-loan-agreement-for-inc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 375091,
+    "sha256": "aebb6ad71e5be4d083962f681ff73fb37c19fbc8501457a2a0c322f3146413b8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 43194,
+    "path": "/law/international-development-association-loan-agreement-for-inclusive-growth-development-policy-financing-ratification-proclamation-no-1429-2026/",
+    "featured_media": 44199,
+    "modified": "2026-10-24T06:45:10"
+  },
+  "paths": {
+    "dir": "law/2026/43194-international-development-association-loan-agreement-for-inc",
+    "pdf": "law/2026/43194-international-development-association-loan-agreement-for-inc/source.pdf",
+    "metadata": "law/2026/43194-international-development-association-loan-agreement-for-inc/metadata.json",
+    "text": "law/2026/43194-international-development-association-loan-agreement-for-inc/text.txt",
+    "content": "law/2026/43194-international-development-association-loan-agreement-for-inc/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:00:39.272Z",
+  "content": {
+    "file": "law/2026/43194-international-development-association-loan-agreement-for-inc/content.txt",
+    "chars": 329
+  }
+}

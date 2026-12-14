@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/directives/the-repeal-of-article-15-sub-article-4-of-directive-no-148-2013-directive-no-166-2013/",
     "canonical": "https://justice.gov.et/am/directives/the-repeal-of-article-15-sub-article-4-of-directive-no-148-2013-directive-no-166-2013/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/01/The-Repeal-of-Article-15-Sub-Article-4-of-Directive-No.-148-2013-Directive-No.-166-2013.pdf"
   },
   "taxonomies": {
     "law_types": [],
@@ -33,7 +33,14 @@
       4168
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/01/The-Repeal-of-Article-15-Sub-Article-4-of-Directive-No.-148-2013-Directive-No.-166-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/8937-the-repeal-of-article-15-sub-article-4-of-directive-no-148-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 463310,
+    "sha256": "3ab955c8ab1d75668997a454d1116b9d2c204844ec15007a49c7c8512e44fa44"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -49,10 +56,9 @@
     "text": "directives/2017/8937-the-repeal-of-article-15-sub-article-4-of-directive-no-148-2/text.txt",
     "content": "directives/2017/8937-the-repeal-of-article-15-sub-article-4-of-directive-no-148-2/content.txt"
   },
-  "fetched_at": "2026-12-14T16:24:43.929Z",
+  "fetched_at": "2026-12-14T19:01:01.536Z",
   "content": {
     "file": "directives/2017/8937-the-repeal-of-article-15-sub-article-4-of-directive-no-148-2/content.txt",
     "chars": 946
-  },
-  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+  }
 }

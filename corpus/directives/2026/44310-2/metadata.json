@@ -59,10 +59,10 @@
     "text": "directives/2026/44310-2/text.txt",
     "content": "directives/2026/44310-2/content.txt"
   },
-  "fetched_at": "2026-12-14T16:41:03.447Z",
+  "fetched_at": "2026-12-14T19:01:01.720Z",
   "content": {
     "file": "directives/2026/44310-2/content.txt",
     "chars": 956
   },
-  "attachment_error": "catalog: not a PDF (content-type: application/vnd.openxmlformats-officedocument.wordprocessingml.document)"
+  "attachment_error": "catalog: not a PDF (content-type: application/vnd.openxmlformats-officedocument.wordprocessingml.document, 445548 bytes)"
 }

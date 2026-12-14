@@ -1,0 +1,67 @@
+{
+  "id": 42961,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Loan Agreement Between the Federal Democratic Republic of Ethiopia and European Investment Bank Proclamation No. 1415/2026",
+    "am": "በኢትዮጵያ ፌደራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በአውሮፓ ኢንቨስትመንት ባንክ ማህበር መካከል የተደረገውን የብድር ስምምነት ለማፅደቅ የወጣ አዋጅ ቁጥር 1415/2018"
+  },
+  "document_number": "1415/2026 · 1415/2018",
+  "date": "2026-06-19",
+  "date_ethiopian": "ግንቦት 25÷2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-european-investment-bank-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-european-investment-bank-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1415-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Community Development",
+      "Loan and Development Programs",
+      "Loans & Financing Agreements",
+      "Social Development Programs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4769,
+      26026,
+      4571,
+      4584,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1415-2018.pdf",
+    "source": "catalog",
+    "file": "law/2026/42961-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 413917,
+    "sha256": "d44fcf3504873ba4601ec90b9d419fce032e7afe569c62e3cddc2a1ce06800da"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42961,
+    "path": "/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-european-investment-bank-proclamation/",
+    "featured_media": 42963,
+    "modified": "2026-10-23T13:35:26"
+  },
+  "paths": {
+    "dir": "law/2026/42961-a-proclamation-to-ratify-the-loan-agreement-between-the-fede",
+    "pdf": "law/2026/42961-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/source.pdf",
+    "metadata": "law/2026/42961-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/metadata.json",
+    "text": "law/2026/42961-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/text.txt",
+    "content": "law/2026/42961-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:59.841Z",
+  "content": {
+    "file": "law/2026/42961-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/content.txt",
+    "chars": 552
+  }
+}

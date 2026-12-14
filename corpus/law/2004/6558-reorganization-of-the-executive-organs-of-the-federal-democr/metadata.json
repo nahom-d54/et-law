@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/reorganization-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation/",
     "canonical": "https://justice.gov.et/am/law/reorganization-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-amendment-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-380-1996.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-380-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/6558-reorganization-of-the-executive-organs-of-the-federal-democr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 594734,
+    "sha256": "62d1c2a6b1ce4bfd9811dcdd011e647cda4014f9b72bbb8f92529037559ba9c8"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2004/6558-reorganization-of-the-executive-organs-of-the-federal-democr/text.txt",
     "content": "law/2004/6558-reorganization-of-the-executive-organs-of-the-federal-democr/content.txt"
   },
-  "fetched_at": "2026-12-14T15:59:12.214Z",
+  "fetched_at": "2026-12-14T18:58:05.439Z",
   "content": {
     "file": "law/2004/6558-reorganization-of-the-executive-organs-of-the-federal-democr/content.txt",
     "chars": 317
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

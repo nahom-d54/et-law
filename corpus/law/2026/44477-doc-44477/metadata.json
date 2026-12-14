@@ -1,0 +1,63 @@
+{
+  "id": 44477,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "PROCLAMATION No. 1416/2026 COOPERATIVE SOCIETIES (AMENDMENT) PROCLAMATION",
+    "am": "የኅብረት ሥራ ማህበራት (ማሻሻያ) አዋጅ ቁጥር 1416/2018"
+  },
+  "document_number": "1416/2026 · 1416/2018",
+  "date": "2026-11-06",
+  "date_ethiopian": "ሐምሌ 28÷2018",
+  "ethiopian_year": 2018,
+  "status": "Ammended",
+  "urls": {
+    "page": "https://justice.gov.et/law/%e1%8b%a8%e1%8a%85%e1%89%a5%e1%88%a8%e1%89%b5-%e1%88%a5%e1%88%ab-%e1%88%9b%e1%88%85%e1%89%a0%e1%88%ab%e1%89%b5-%e1%88%9b%e1%88%bb%e1%88%bb%e1%8b%ab-%e1%8a%a0%e1%8b%8b%e1%8c%85-%e1%89%81%e1%8c%a5/",
+    "canonical": "https://justice.gov.et/am/law/%e1%8b%a8%e1%8a%85%e1%89%a5%e1%88%a8%e1%89%b5-%e1%88%a5%e1%88%ab-%e1%88%9b%e1%88%85%e1%89%a0%e1%88%ab%e1%89%b5-%e1%88%9b%e1%88%bb%e1%88%bb%e1%8b%ab-%e1%8a%a0%e1%8b%8b%e1%8c%85-%e1%89%81%e1%8c%a5/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1416-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Cooperatives",
+      "Financial Markets"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4188,
+      4581,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1416-2018.pdf",
+    "source": "catalog",
+    "file": "law/2026/44477-doc-44477/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 852347,
+    "sha256": "3a3e63d452ea9776a0eea168ec51cb77cc1587c2e637abef509e1bbc0ee9471b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44477,
+    "path": "/law/%e1%8b%a8%e1%8a%85%e1%89%a5%e1%88%a8%e1%89%b5-%e1%88%a5%e1%88%ab-%e1%88%9b%e1%88%85%e1%89%a0%e1%88%ab%e1%89%b5-%e1%88%9b%e1%88%bb%e1%88%bb%e1%8b%ab-%e1%8a%a0%e1%8b%8b%e1%8c%85-%e1%89%81%e1%8c%a5/",
+    "featured_media": null,
+    "modified": "2026-11-06T11:38:38"
+  },
+  "paths": {
+    "dir": "law/2026/44477-doc-44477",
+    "pdf": "law/2026/44477-doc-44477/source.pdf",
+    "metadata": "law/2026/44477-doc-44477/metadata.json",
+    "text": "law/2026/44477-doc-44477/text.txt",
+    "content": "law/2026/44477-doc-44477/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:00.465Z",
+  "content": {
+    "file": "law/2026/44477-doc-44477/content.txt",
+    "chars": 1010
+  }
+}

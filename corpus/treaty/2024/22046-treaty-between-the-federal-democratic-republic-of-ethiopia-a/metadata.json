@@ -1,0 +1,62 @@
+{
+  "id": 22046,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Treaty Between The Federal Democratic Republic of Ethiopia and The People's Republic of China on the Transfer of Sentenced Persons",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በቻይና ህዝብ ሪፐብሊክ መካከል የተፈረደባቸውን ሰዎች ለማስተላለፍ የተደረገ ስምምነት"
+  },
+  "document_number": null,
+  "date": "2024-09-05",
+  "date_ethiopian": "ነሐሴ 30፥ 2016 ዓ.ም",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/treaty-between-the-federal-democratic-republic-of-ethiopia-and-the-peoples-republic-of-china-on-the-transfer-of-sentenced-persons/",
+    "canonical": "https://justice.gov.et/am/treaty/treaty-between-the-federal-democratic-republic-of-ethiopia-and-the-peoples-republic-of-china-on-the-transfer-of-sentenced-persons/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-China-Transfer-of-Sentenced-Persons-Treaty.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Criminal Procedure",
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4485,
+      4575,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-China-Transfer-of-Sentenced-Persons-Treaty.pdf",
+    "source": "catalog",
+    "file": "treaty/2024/22046-treaty-between-the-federal-democratic-republic-of-ethiopia-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4539865,
+    "sha256": "2c3732541dba42ccc3c21889574dc25663c935a632ae62dd779a538e228cf3f5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22046,
+    "path": "/treaty/treaty-between-the-federal-democratic-republic-of-ethiopia-and-the-peoples-republic-of-china-on-the-transfer-of-sentenced-persons/",
+    "featured_media": 22047,
+    "modified": "2025-04-22T19:56:06"
+  },
+  "paths": {
+    "dir": "treaty/2024/22046-treaty-between-the-federal-democratic-republic-of-ethiopia-a",
+    "pdf": "treaty/2024/22046-treaty-between-the-federal-democratic-republic-of-ethiopia-a/source.pdf",
+    "metadata": "treaty/2024/22046-treaty-between-the-federal-democratic-republic-of-ethiopia-a/metadata.json",
+    "text": "treaty/2024/22046-treaty-between-the-federal-democratic-republic-of-ethiopia-a/text.txt",
+    "content": "treaty/2024/22046-treaty-between-the-federal-democratic-republic-of-ethiopia-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:15.332Z",
+  "content": {
+    "file": "treaty/2024/22046-treaty-between-the-federal-democratic-republic-of-ethiopia-a/content.txt",
+    "chars": 487
+  }
+}

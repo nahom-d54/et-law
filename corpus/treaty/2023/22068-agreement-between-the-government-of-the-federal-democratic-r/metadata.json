@@ -1,0 +1,60 @@
+{
+  "id": 22068,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Agreement Between The Government of the Federal Democratic Republic of Ethiopia and The Government of the Republic of South Africa on Extradition Preamble",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በደቡብ አፍሪካ ሪፐብሊክ መንግስት መካከል የተደረገ ስምምነት"
+  },
+  "document_number": null,
+  "date": "2023-07-31",
+  "date_ethiopian": "ሐምሌ 24፥ 2015 ዓ.ም",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-south-africa-on-extradition-preamble/",
+    "canonical": "https://justice.gov.et/am/treaty/agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-south-africa-on-extradition-preamble/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-S.Africa-Extradition-Treaty.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4575,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-S.Africa-Extradition-Treaty.pdf",
+    "source": "catalog",
+    "file": "treaty/2023/22068-agreement-between-the-government-of-the-federal-democratic-r/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6775822,
+    "sha256": "9e5f52141de32a542ace813bfeee6aae3ce15910429883087bd56033195aaa95"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22068,
+    "path": "/treaty/agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-south-africa-on-extradition-preamble/",
+    "featured_media": 22069,
+    "modified": "2025-04-22T19:55:41"
+  },
+  "paths": {
+    "dir": "treaty/2023/22068-agreement-between-the-government-of-the-federal-democratic-r",
+    "pdf": "treaty/2023/22068-agreement-between-the-government-of-the-federal-democratic-r/source.pdf",
+    "metadata": "treaty/2023/22068-agreement-between-the-government-of-the-federal-democratic-r/metadata.json",
+    "text": "treaty/2023/22068-agreement-between-the-government-of-the-federal-democratic-r/text.txt",
+    "content": "treaty/2023/22068-agreement-between-the-government-of-the-federal-democratic-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:12.496Z",
+  "content": {
+    "file": "treaty/2023/22068-agreement-between-the-government-of-the-federal-democratic-r/content.txt",
+    "chars": 440
+  }
+}

@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/directives/transfer-of-condominiums-and-commercial-properties-to-consumers-directive-no-66-2013/",
     "canonical": "https://justice.gov.et/am/directives/transfer-of-condominiums-and-commercial-properties-to-consumers-directive-no-66-2013/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/06/Transfer-of-Condominiums-and-Commercial-Properties-to-Consumers-Directive-No.-66-2013.pdf"
   },
   "taxonomies": {
     "law_types": [],
@@ -33,7 +33,14 @@
       4206
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/06/Transfer-of-Condominiums-and-Commercial-Properties-to-Consumers-Directive-No.-66-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/1212-transfer-of-condominiums-and-commercial-properties-to-consum/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 247277,
+    "sha256": "c749ac6a5de5a6b580ab609c55a88bef454bc6f0c71b5ad93e4eeb1bac36a1db"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -49,10 +56,9 @@
     "text": "directives/2019/1212-transfer-of-condominiums-and-commercial-properties-to-consum/text.txt",
     "content": "directives/2019/1212-transfer-of-condominiums-and-commercial-properties-to-consum/content.txt"
   },
-  "fetched_at": "2026-12-14T16:27:00.631Z",
+  "fetched_at": "2026-12-14T19:01:01.572Z",
   "content": {
     "file": "directives/2019/1212-transfer-of-condominiums-and-commercial-properties-to-consum/content.txt",
     "chars": 916
-  },
-  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+  }
 }

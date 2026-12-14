@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/air-transport-agreement-between-the-governments-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-ireland-ratification-proclamation/",
     "canonical": "https://justice.gov.et/am/law/air-transport-agreement-between-the-governments-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-ireland-ratification-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1020-2009.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1020-2009.pdf",
+    "source": "catalog",
+    "file": "law/2017/4312-air-transport-agreement-between-the-governments-of-the-feder/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 293787,
+    "sha256": "70566beed024997e6849fbfc0e711b94b7946bb76abec526f1c0521a0aed6c2e"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/2017/4312-air-transport-agreement-between-the-governments-of-the-feder/text.txt",
     "content": "law/2017/4312-air-transport-agreement-between-the-governments-of-the-feder/content.txt"
   },
-  "fetched_at": "2026-12-14T16:13:30.792Z",
+  "fetched_at": "2026-12-14T18:58:31.483Z",
   "content": {
     "file": "law/2017/4312-air-transport-agreement-between-the-governments-of-the-feder/content.txt",
     "chars": 536
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

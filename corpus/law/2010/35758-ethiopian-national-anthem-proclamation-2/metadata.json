@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/ethiopian-national-anthem-proclamation-2/",
     "canonical": "https://justice.gov.et/am/law/ethiopian-national-anthem-proclamation-2/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/06/673.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/06/673.pdf",
+    "source": "catalog",
+    "file": "law/2010/35758-ethiopian-national-anthem-proclamation-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 211770,
+    "sha256": "a6f233f2defcf9d0489f983434fe864df3d563dc5c48f887e2298856e8e1093a"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2010/35758-ethiopian-national-anthem-proclamation-2/text.txt",
     "content": "law/2010/35758-ethiopian-national-anthem-proclamation-2/content.txt"
   },
-  "fetched_at": "2026-12-14T16:04:49.881Z",
+  "fetched_at": "2026-12-14T18:58:11.299Z",
   "content": {
     "file": "law/2010/35758-ethiopian-national-anthem-proclamation-2/content.txt",
     "chars": 459
-  },
-  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+  }
 }

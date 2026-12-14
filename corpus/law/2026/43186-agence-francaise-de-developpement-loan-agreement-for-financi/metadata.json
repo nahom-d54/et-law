@@ -1,0 +1,63 @@
+{
+  "id": 43186,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Agence Francaise De Developpement Loan Agreement for Financing Renewable Integrated Sustainable Energy and Digitalization Project Ratification Proclamation No. 1408/2026",
+    "am": "ሇታዳሽ፣ የተቀናጀ፣ ዘላቂ ኃይል እና ዲጂታላይዜሽን ፕሮጀክት ማስፈፀሚያ የሚውል ብድር ከፈረንሳይ የልማት ኤጀንሲ ሇማግኘት የተፈረመው የብድር ስምምነት ማጽዯቂያ አዋጅ ቁጥር 1408/2018"
+  },
+  "document_number": "1408/2026 · 1408/2018",
+  "date": "2026-04-22",
+  "date_ethiopian": "ሚያዝያ 14÷ 2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agence-francaise-de-developpement-loan-agreement-for-financing-renewable-integrated-sustainable-energy-and-digitalization-project-ratification-proclamation-no-1408-2026/",
+    "canonical": "https://justice.gov.et/am/law/agence-francaise-de-developpement-loan-agreement-for-financing-renewable-integrated-sustainable-energy-and-digitalization-project-ratification-proclamation-no-1408-2026/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/08/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1408-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy & Mining",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4473,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/08/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1408-2018.pdf",
+    "source": "catalog",
+    "file": "law/2026/43186-agence-francaise-de-developpement-loan-agreement-for-financi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 471200,
+    "sha256": "c902a709594bb32126f34452eaf8472599772752b75748bf792f61d77cade684"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 43186,
+    "path": "/law/agence-francaise-de-developpement-loan-agreement-for-financing-renewable-integrated-sustainable-energy-and-digitalization-project-ratification-proclamation-no-1408-2026/",
+    "featured_media": 44175,
+    "modified": "2026-10-24T05:22:06"
+  },
+  "paths": {
+    "dir": "law/2026/43186-agence-francaise-de-developpement-loan-agreement-for-financi",
+    "pdf": "law/2026/43186-agence-francaise-de-developpement-loan-agreement-for-financi/source.pdf",
+    "metadata": "law/2026/43186-agence-francaise-de-developpement-loan-agreement-for-financi/metadata.json",
+    "text": "law/2026/43186-agence-francaise-de-developpement-loan-agreement-for-financi/text.txt",
+    "content": "law/2026/43186-agence-francaise-de-developpement-loan-agreement-for-financi/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:42.780Z",
+  "content": {
+    "file": "law/2026/43186-agence-francaise-de-developpement-loan-agreement-for-financi/content.txt",
+    "chars": 355
+  }
+}

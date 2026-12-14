@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/international-agreements-making-and-ratification-procedure-proclamation/",
     "canonical": "https://justice.gov.et/am/law/international-agreements-making-and-ratification-procedure-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1024-2009.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1024-2009.pdf",
+    "source": "catalog",
+    "file": "law/2017/4329-international-agreements-making-and-ratification-procedure-p/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 403529,
+    "sha256": "27dfe52eaee00d6b83d89e589fd3af99fc8a8cfae0f24c4a7a5f374071f77f47"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/2017/4329-international-agreements-making-and-ratification-procedure-p/text.txt",
     "content": "law/2017/4329-international-agreements-making-and-ratification-procedure-p/content.txt"
   },
-  "fetched_at": "2026-12-14T16:13:29.019Z",
+  "fetched_at": "2026-12-14T18:58:31.366Z",
   "content": {
     "file": "law/2017/4329-international-agreements-making-and-ratification-procedure-p/content.txt",
     "chars": 916
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

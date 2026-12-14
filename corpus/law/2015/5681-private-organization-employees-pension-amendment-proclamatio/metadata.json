@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/private-organization-employees-pension-amendment-proclamation/",
     "canonical": "https://justice.gov.et/am/law/private-organization-employees-pension-amendment-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-908-2007.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-908-2007.pdf",
+    "source": "catalog",
+    "file": "law/2015/5681-private-organization-employees-pension-amendment-proclamatio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4251083,
+    "sha256": "c587b7e1332b7eddb3640dfc605ad5c4cfee10dea4c7e4158d080b33887df931"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2015/5681-private-organization-employees-pension-amendment-proclamatio/text.txt",
     "content": "law/2015/5681-private-organization-employees-pension-amendment-proclamatio/content.txt"
   },
-  "fetched_at": "2026-12-14T16:11:21.065Z",
+  "fetched_at": "2026-12-14T18:58:19.423Z",
   "content": {
     "file": "law/2015/5681-private-organization-employees-pension-amendment-proclamatio/content.txt",
     "chars": 266
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

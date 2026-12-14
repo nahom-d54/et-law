@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/federal-government-budget-proclamation-4/",
     "canonical": "https://justice.gov.et/am/law/federal-government-budget-proclamation-4/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/1047.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/1047.pdf",
+    "source": "catalog",
+    "file": "law/2017/36075-federal-government-budget-proclamation-4/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1059513,
+    "sha256": "c4e9ad0eb25040e939c57fc0bb227e7fda9bb36a4f982567085108c359aae347"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/2017/36075-federal-government-budget-proclamation-4/text.txt",
     "content": "law/2017/36075-federal-government-budget-proclamation-4/content.txt"
   },
-  "fetched_at": "2026-12-14T16:13:52.604Z",
+  "fetched_at": "2026-12-14T18:58:34.564Z",
   "content": {
     "file": "law/2017/36075-federal-government-budget-proclamation-4/content.txt",
     "chars": 486
-  },
-  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+  }
 }

@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/prevention-and-suppression-of-trafficking-in-persons-and-smuggling-of-migrants-proclamation/",
     "canonical": "https://justice.gov.et/am/law/prevention-and-suppression-of-trafficking-in-persons-and-smuggling-of-migrants-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-909-2007.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-909-2007.pdf",
+    "source": "catalog",
+    "file": "law/2015/5688-prevention-and-suppression-of-trafficking-in-persons-and-smu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 510452,
+    "sha256": "d5db3a515bbf2fe643d5ffbfc2a5e3efdc7433c1803621e022b368b1909c6565"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2015/5688-prevention-and-suppression-of-trafficking-in-persons-and-smu/text.txt",
     "content": "law/2015/5688-prevention-and-suppression-of-trafficking-in-persons-and-smu/content.txt"
   },
-  "fetched_at": "2026-12-14T16:11:38.431Z",
+  "fetched_at": "2026-12-14T18:58:20.547Z",
   "content": {
     "file": "law/2015/5688-prevention-and-suppression-of-trafficking-in-persons-and-smu/content.txt",
     "chars": 1745
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

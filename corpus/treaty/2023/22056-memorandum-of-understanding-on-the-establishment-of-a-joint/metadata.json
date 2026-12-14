@@ -1,0 +1,60 @@
+{
+  "id": 22056,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Memorandum of Understanding on the Establishment of a Joint Investigation Team Between the Federal Democratic Republic of Ethiopia and the Republic of Djibouti",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በጅቡቲ ሪፐብሊክ መካከል የ የመግባቢያ ስምምነት"
+  },
+  "document_number": null,
+  "date": "2023-11-02",
+  "date_ethiopian": "ጥቅምት 22 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/memorandum-of-understanding-on-the-establishment-of-a-joint-investigation-team-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-djibouti/",
+    "canonical": "https://justice.gov.et/am/treaty/memorandum-of-understanding-on-the-establishment-of-a-joint-investigation-team-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-djibouti/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Djibouti-MoU-on-Establishing-JIT.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4575,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Djibouti-MoU-on-Establishing-JIT.pdf",
+    "source": "catalog",
+    "file": "treaty/2023/22056-memorandum-of-understanding-on-the-establishment-of-a-joint/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2151195,
+    "sha256": "f581db9ce0e0badd1091aef6c22d306e7e6962a4084ca1e400edfe9a9bbb59b2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22056,
+    "path": "/treaty/memorandum-of-understanding-on-the-establishment-of-a-joint-investigation-team-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-djibouti/",
+    "featured_media": 22058,
+    "modified": "2025-04-22T19:55:49"
+  },
+  "paths": {
+    "dir": "treaty/2023/22056-memorandum-of-understanding-on-the-establishment-of-a-joint",
+    "pdf": "treaty/2023/22056-memorandum-of-understanding-on-the-establishment-of-a-joint/source.pdf",
+    "metadata": "treaty/2023/22056-memorandum-of-understanding-on-the-establishment-of-a-joint/metadata.json",
+    "text": "treaty/2023/22056-memorandum-of-understanding-on-the-establishment-of-a-joint/text.txt",
+    "content": "treaty/2023/22056-memorandum-of-understanding-on-the-establishment-of-a-joint/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:13.089Z",
+  "content": {
+    "file": "treaty/2023/22056-memorandum-of-understanding-on-the-establishment-of-a-joint/content.txt",
+    "chars": 956
+  }
+}

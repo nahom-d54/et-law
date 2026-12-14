@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/a-proclamation-to-provide-for-social-health-insurance/",
     "canonical": "https://justice.gov.et/am/law/a-proclamation-to-provide-for-social-health-insurance/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/06/682-1.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/06/682-1.pdf",
+    "source": "catalog",
+    "file": "law/2010/35793-a-proclamation-to-provide-for-social-health-insurance/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 153333,
+    "sha256": "3aede4d44637b91c69c80104ba1b2bc0b14392cc72d2e9f5914f98d442edba87"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/2010/35793-a-proclamation-to-provide-for-social-health-insurance/text.txt",
     "content": "law/2010/35793-a-proclamation-to-provide-for-social-health-insurance/content.txt"
   },
-  "fetched_at": "2026-12-14T16:05:49.376Z",
+  "fetched_at": "2026-12-14T18:58:12.685Z",
   "content": {
     "file": "law/2010/35793-a-proclamation-to-provide-for-social-health-insurance/content.txt",
     "chars": 602
-  },
-  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+  }
 }

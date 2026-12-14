@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/constitution-and-constitutional-order-defence-from-threat-state-of-emergency-proclamation-no-2-2018-approval-proclamation/",
     "canonical": "https://justice.gov.et/am/law/constitution-and-constitutional-order-defence-from-threat-state-of-emergency-proclamation-no-2-2018-approval-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1083-2010.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1083-2010.pdf",
+    "source": "catalog",
+    "file": "law/2018/4590-constitution-and-constitutional-order-defence-from-threat-st/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 228463,
+    "sha256": "de060f4e35f5329faa5b02646990b8fe7cde8aefae0694c5873fbdd7916f2d5a"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2018/4590-constitution-and-constitutional-order-defence-from-threat-st/text.txt",
     "content": "law/2018/4590-constitution-and-constitutional-order-defence-from-threat-st/content.txt"
   },
-  "fetched_at": "2026-12-14T16:14:12.614Z",
+  "fetched_at": "2026-12-14T18:58:37.332Z",
   "content": {
     "file": "law/2018/4590-constitution-and-constitutional-order-defence-from-threat-st/content.txt",
     "chars": 702
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

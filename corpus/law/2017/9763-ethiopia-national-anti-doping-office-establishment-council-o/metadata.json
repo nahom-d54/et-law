@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/ethiopia-national-anti-doping-office-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-400-2017/",
     "canonical": "https://justice.gov.et/am/law/ethiopia-national-anti-doping-office-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-400-2017/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-400-2009.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -34,7 +34,14 @@
       4522
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-400-2009.pdf",
+    "source": "catalog",
+    "file": "law/2017/9763-ethiopia-national-anti-doping-office-establishment-council-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 412534,
+    "sha256": "5144cb3fc153d5bf1d92c7172d9a9e0098a3434ce14de6fb75f698bc60437ead"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -50,10 +57,9 @@
     "text": "law/2017/9763-ethiopia-national-anti-doping-office-establishment-council-o/text.txt",
     "content": "law/2017/9763-ethiopia-national-anti-doping-office-establishment-council-o/content.txt"
   },
-  "fetched_at": "2026-12-14T16:13:21.311Z",
+  "fetched_at": "2026-12-14T18:58:29.518Z",
   "content": {
     "file": "law/2017/9763-ethiopia-national-anti-doping-office-establishment-council-o/content.txt",
     "chars": 504
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

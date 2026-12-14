@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/a-proclamation-to-amend-the-definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
     "canonical": "https://justice.gov.et/am/law/a-proclamation-to-amend-the-definition-of-powers-and-duties-of-the-executive-organs-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/06/723.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/06/723.pdf",
+    "source": "catalog",
+    "file": "law/2010/35805-a-proclamation-to-amend-the-definition-of-powers-and-duties/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 147146,
+    "sha256": "b6daaebcfad923621b96a1aafdc9bec7247393f72e053a59928381f3237ba2ea"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/2010/35805-a-proclamation-to-amend-the-definition-of-powers-and-duties/text.txt",
     "content": "law/2010/35805-a-proclamation-to-amend-the-definition-of-powers-and-duties/content.txt"
   },
-  "fetched_at": "2026-12-14T16:06:07.957Z",
+  "fetched_at": "2026-12-14T18:58:13.735Z",
   "content": {
     "file": "law/2010/35805-a-proclamation-to-amend-the-definition-of-powers-and-duties/content.txt",
     "chars": 329
-  },
-  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+  }
 }

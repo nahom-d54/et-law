@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/2000-fiscal-year-budget-proclamation/",
     "canonical": "https://justice.gov.et/am/law/2000-fiscal-year-budget-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-552-1999.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-552-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/13118-2000-fiscal-year-budget-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6628254,
+    "sha256": "fe22ac6ad95fcbf5cb0ebb365751c7ab5827705a9f6af3ff6e2d95a0b29729c0"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/2007/13118-2000-fiscal-year-budget-proclamation/text.txt",
     "content": "law/2007/13118-2000-fiscal-year-budget-proclamation/content.txt"
   },
-  "fetched_at": "2026-12-14T16:03:14.192Z",
+  "fetched_at": "2026-12-14T18:58:09.033Z",
   "content": {
     "file": "law/2007/13118-2000-fiscal-year-budget-proclamation/content.txt",
     "chars": 488
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

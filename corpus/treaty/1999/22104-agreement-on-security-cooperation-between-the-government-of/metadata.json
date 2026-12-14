@@ -1,0 +1,62 @@
+{
+  "id": 22104,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Agreement on Security Cooperation Between The Government of the Federal Democratic Republic of Ethiopia and The Government of the Republic of Yemen",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በየመን ሪፐብሊክ መንግስት መካከል የተደረገ ስምምነት"
+  },
+  "document_number": null,
+  "date": "1999-10-20",
+  "date_ethiopian": "ጥቅምት 9፥ 1992 ዓ.ም",
+  "ethiopian_year": 1992,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/agreement-on-security-cooperation-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-yemen/",
+    "canonical": "https://justice.gov.et/am/treaty/agreement-on-security-cooperation-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-yemen/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Yemen-Security-Cooperation-Agreement.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Law",
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4587,
+      4575,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Yemen-Security-Cooperation-Agreement.pdf",
+    "source": "catalog",
+    "file": "treaty/1999/22104-agreement-on-security-cooperation-between-the-government-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5547654,
+    "sha256": "f295ac91540c3a120bb3a7e505b53b4f912ab72f5bdb4b42d5ba6bd110cfe93e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22104,
+    "path": "/treaty/agreement-on-security-cooperation-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-yemen/",
+    "featured_media": 22105,
+    "modified": "2025-04-22T19:45:25"
+  },
+  "paths": {
+    "dir": "treaty/1999/22104-agreement-on-security-cooperation-between-the-government-of",
+    "pdf": "treaty/1999/22104-agreement-on-security-cooperation-between-the-government-of/source.pdf",
+    "metadata": "treaty/1999/22104-agreement-on-security-cooperation-between-the-government-of/metadata.json",
+    "text": "treaty/1999/22104-agreement-on-security-cooperation-between-the-government-of/text.txt",
+    "content": "treaty/1999/22104-agreement-on-security-cooperation-between-the-government-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:05.166Z",
+  "content": {
+    "file": "treaty/1999/22104-agreement-on-security-cooperation-between-the-government-of/content.txt",
+    "chars": 505
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 22078,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Agreement on Extradition Between The United Arab Emirates and The Federal Democratic Republic of Ethiopia",
+    "am": "በተባበሩት አረብ ኤሚሬቶች እና በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መካከል የተደረገ ስምምነት"
+  },
+  "document_number": null,
+  "date": "2022-09-21",
+  "date_ethiopian": "መስከረም 11፥ 2015 ዓ.ም",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/agreement-on-extradition-between-the-united-arab-emirates-and-the-federal-democratic-republic-of-ethiopia/",
+    "canonical": "https://justice.gov.et/am/treaty/agreement-on-extradition-between-the-united-arab-emirates-and-the-federal-democratic-republic-of-ethiopia/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-UAE-Extradition-Treaty.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Law",
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4587,
+      4575,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-UAE-Extradition-Treaty.pdf",
+    "source": "catalog",
+    "file": "treaty/2022/22078-agreement-on-extradition-between-the-united-arab-emirates-an/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7384456,
+    "sha256": "93446593f67a12b69b205253220154cbf13f3823bd77d11024da600833e33640"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22078,
+    "path": "/treaty/agreement-on-extradition-between-the-united-arab-emirates-and-the-federal-democratic-republic-of-ethiopia/",
+    "featured_media": 22079,
+    "modified": "2025-04-22T19:55:21"
+  },
+  "paths": {
+    "dir": "treaty/2022/22078-agreement-on-extradition-between-the-united-arab-emirates-an",
+    "pdf": "treaty/2022/22078-agreement-on-extradition-between-the-united-arab-emirates-an/source.pdf",
+    "metadata": "treaty/2022/22078-agreement-on-extradition-between-the-united-arab-emirates-an/metadata.json",
+    "text": "treaty/2022/22078-agreement-on-extradition-between-the-united-arab-emirates-an/text.txt",
+    "content": "treaty/2022/22078-agreement-on-extradition-between-the-united-arab-emirates-an/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:12.295Z",
+  "content": {
+    "file": "treaty/2022/22078-agreement-on-extradition-between-the-united-arab-emirates-an/content.txt",
+    "chars": 365
+  }
+}

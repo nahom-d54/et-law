@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/ethiopian-water-resources-management-proclamation-proclamation-no-197-2000/",
     "canonical": "https://justice.gov.et/am/law/ethiopian-water-resources-management-proclamation-proclamation-no-197-2000/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-197-1992.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-197-1992.pdf",
+    "source": "catalog",
+    "file": "law/2000/8148-ethiopian-water-resources-management-proclamation-proclamati/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1409906,
+    "sha256": "d6802dba9ee592fec3bf59a218177705a71617045f98442f61d988040554850f"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2000/8148-ethiopian-water-resources-management-proclamation-proclamati/text.txt",
     "content": "law/2000/8148-ethiopian-water-resources-management-proclamation-proclamati/content.txt"
   },
-  "fetched_at": "2026-12-14T15:55:38.469Z",
+  "fetched_at": "2026-12-14T18:57:57.666Z",
   "content": {
     "file": "law/2000/8148-ethiopian-water-resources-management-proclamation-proclamati/content.txt",
     "chars": 415
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

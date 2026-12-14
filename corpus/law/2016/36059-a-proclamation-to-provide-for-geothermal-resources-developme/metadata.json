@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/a-proclamation-to-provide-for-geothermal-resources-development/",
     "canonical": "https://justice.gov.et/am/law/a-proclamation-to-provide-for-geothermal-resources-development/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/981.pdf"
   },
   "taxonomies": {
     "law_types": [],
@@ -27,7 +27,14 @@
       4502
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/981.pdf",
+    "source": "catalog",
+    "file": "law/2016/36059-a-proclamation-to-provide-for-geothermal-resources-developme/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 928914,
+    "sha256": "cf2aa3e592c5b3e4aa90610823c4714028942ff0b19d7bc0c767d0c7691bc34e"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -43,10 +50,9 @@
     "text": "law/2016/36059-a-proclamation-to-provide-for-geothermal-resources-developme/text.txt",
     "content": "law/2016/36059-a-proclamation-to-provide-for-geothermal-resources-developme/content.txt"
   },
-  "fetched_at": "2026-12-14T16:13:03.948Z",
+  "fetched_at": "2026-12-14T18:58:27.414Z",
   "content": {
     "file": "law/2016/36059-a-proclamation-to-provide-for-geothermal-resources-developme/content.txt",
     "chars": 850
-  },
-  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+  }
 }

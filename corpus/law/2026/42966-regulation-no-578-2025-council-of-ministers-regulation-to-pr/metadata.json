@@ -1,0 +1,65 @@
+{
+  "id": 42966,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Regulation No 578/2025 Council of Ministers Regulation to Provide Fee Payable for Services Provided by Ethiopian National Theater",
+    "am": "በኢትዮጵያ ብሔራዊ ቴአትር ለሚሰጡ አገልግሎቶች የሚከፈል የአገልግሎት ክፍያን ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ ቁጥር 578/2018"
+  },
+  "document_number": "578/2025 · 578/2018",
+  "date": "2026-06-19",
+  "date_ethiopian": "ሕዳር 25÷2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/regulation-no-578-2025-council-of-ministers-regulation-to-provide-fee-payable-for-services-provided-by-ethiopian-national-theater/",
+    "canonical": "https://justice.gov.et/am/law/regulation-no-578-2025-council-of-ministers-regulation-to-provide-fee-payable-for-services-provided-by-ethiopian-national-theater/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-578-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Cultural Affairs",
+      "Finance",
+      "Financial Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4565,
+      4259,
+      4883,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-578-2018.pdf",
+    "source": "catalog",
+    "file": "law/2026/42966-regulation-no-578-2025-council-of-ministers-regulation-to-pr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 505301,
+    "sha256": "10873103b1641597adc98aa61b674927b9d48276a67040fd7bd2590cb992bf97"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42966,
+    "path": "/law/regulation-no-578-2025-council-of-ministers-regulation-to-provide-fee-payable-for-services-provided-by-ethiopian-national-theater/",
+    "featured_media": 42968,
+    "modified": "2026-10-23T13:31:18"
+  },
+  "paths": {
+    "dir": "law/2026/42966-regulation-no-578-2025-council-of-ministers-regulation-to-pr",
+    "pdf": "law/2026/42966-regulation-no-578-2025-council-of-ministers-regulation-to-pr/source.pdf",
+    "metadata": "law/2026/42966-regulation-no-578-2025-council-of-ministers-regulation-to-pr/metadata.json",
+    "text": "law/2026/42966-regulation-no-578-2025-council-of-ministers-regulation-to-pr/text.txt",
+    "content": "law/2026/42966-regulation-no-578-2025-council-of-ministers-regulation-to-pr/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:00:00.262Z",
+  "content": {
+    "file": "law/2026/42966-regulation-no-578-2025-council-of-ministers-regulation-to-pr/content.txt",
+    "chars": 477
+  }
+}

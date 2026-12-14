@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/african-development-fund-loan-agreement-for-financing-part-of-the-1998-interest-payment-ratification-proclamation/",
     "canonical": "https://justice.gov.et/am/law/african-development-fund-loan-agreement-for-financing-part-of-the-1998-interest-payment-ratification-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-169-1991.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-169-1991.pdf",
+    "source": "catalog",
+    "file": "law/1999/8133-african-development-fund-loan-agreement-for-financing-part-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 118955,
+    "sha256": "bacd475205723d60f34893766f42fe7f332f0711f0c5a8a15e83186ad3a0e170"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/1999/8133-african-development-fund-loan-agreement-for-financing-part-o/text.txt",
     "content": "law/1999/8133-african-development-fund-loan-agreement-for-financing-part-o/content.txt"
   },
-  "fetched_at": "2026-12-14T15:54:30.606Z",
+  "fetched_at": "2026-12-14T18:57:57.275Z",
   "content": {
     "file": "law/1999/8133-african-development-fund-loan-agreement-for-financing-part-o/content.txt",
     "chars": 890
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

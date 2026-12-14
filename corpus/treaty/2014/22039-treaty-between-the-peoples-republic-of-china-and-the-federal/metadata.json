@@ -1,0 +1,62 @@
+{
+  "id": 22039,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Treaty Between The People's Republic of China and The Federal Democratic Republic of Ethiopia on Judicial Assistance in Civil and Commercial Matters",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በቻይና ህዝብ ሪፐብሊክ መካከል የተደረገ ስምምነት"
+  },
+  "document_number": null,
+  "date": "2014-05-04",
+  "date_ethiopian": "ሚያዚያ 26፥ 2006 ዓ.ም",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/treaty-between-the-peoples-republic-of-china-and-the-federal-democratic-republic-of-ethiopia-on-judicial-assistance-in-civil-and-commercial-matters/",
+    "canonical": "https://justice.gov.et/am/treaty/treaty-between-the-peoples-republic-of-china-and-the-federal-democratic-republic-of-ethiopia-on-judicial-assistance-in-civil-and-commercial-matters/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/05/Ethio-China-Judicial-Assistance-Treaty.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Courts & Judicial System",
+      "Judicial Administration",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4465,
+      4785,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/05/Ethio-China-Judicial-Assistance-Treaty.pdf",
+    "source": "catalog",
+    "file": "treaty/2014/22039-treaty-between-the-peoples-republic-of-china-and-the-federal/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4008538,
+    "sha256": "f35b76ed2e34f8413b9c0827ae21531673f4102f0758b17cf20d9dedf743b52f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22039,
+    "path": "/treaty/treaty-between-the-peoples-republic-of-china-and-the-federal-democratic-republic-of-ethiopia-on-judicial-assistance-in-civil-and-commercial-matters/",
+    "featured_media": 22040,
+    "modified": "2025-04-22T19:46:09"
+  },
+  "paths": {
+    "dir": "treaty/2014/22039-treaty-between-the-peoples-republic-of-china-and-the-federal",
+    "pdf": "treaty/2014/22039-treaty-between-the-peoples-republic-of-china-and-the-federal/source.pdf",
+    "metadata": "treaty/2014/22039-treaty-between-the-peoples-republic-of-china-and-the-federal/metadata.json",
+    "text": "treaty/2014/22039-treaty-between-the-peoples-republic-of-china-and-the-federal/text.txt",
+    "content": "treaty/2014/22039-treaty-between-the-peoples-republic-of-china-and-the-federal/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:07.086Z",
+  "content": {
+    "file": "treaty/2014/22039-treaty-between-the-peoples-republic-of-china-and-the-federal/content.txt",
+    "chars": 449
+  }
+}

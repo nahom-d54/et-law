@@ -1,0 +1,63 @@
+{
+  "id": 44489,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "FEDERAL SHARIA COURTS PROCLAMATION No. 1428/2026",
+    "am": "የፌደራል ሸሪዓ ፍርድ ቤቶች አዋጅ ቁጥር 1428/2018"
+  },
+  "document_number": "1428/2026 · 1428/2018",
+  "date": "2026-11-06",
+  "date_ethiopian": "ነሐሴ 04÷2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/%e1%8b%a8%e1%8d%8c%e1%8b%b0%e1%88%ab%e1%88%8d-%e1%88%b8%e1%88%aa%e1%8b%93-%e1%8d%8d%e1%88%ad%e1%8b%b5-%e1%89%a4%e1%89%b6%e1%89%bd-%e1%8a%a0%e1%8b%8b%e1%8c%85-%e1%89%81%e1%8c%a5%e1%88%ad-1428-2018/",
+    "canonical": "https://justice.gov.et/am/law/%e1%8b%a8%e1%8d%8c%e1%8b%b0%e1%88%ab%e1%88%8d-%e1%88%b8%e1%88%aa%e1%8b%93-%e1%8d%8d%e1%88%ad%e1%8b%b5-%e1%89%a4%e1%89%b6%e1%89%bd-%e1%8a%a0%e1%8b%8b%e1%8c%85-%e1%89%81%e1%8c%a5%e1%88%ad-1428-2018/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1428-2018-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Religion",
+      "Religious & Civil Society Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4379,
+      4504,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1428-2018-2.pdf",
+    "source": "catalog",
+    "file": "law/2026/44489-1428-2018/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1422905,
+    "sha256": "3d5dd543e422215b3b0127851145d436e7afb4532bf741b0feede2a540b2a3d3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44489,
+    "path": "/law/%e1%8b%a8%e1%8d%8c%e1%8b%b0%e1%88%ab%e1%88%8d-%e1%88%b8%e1%88%aa%e1%8b%93-%e1%8d%8d%e1%88%ad%e1%8b%b5-%e1%89%a4%e1%89%b6%e1%89%bd-%e1%8a%a0%e1%8b%8b%e1%8c%85-%e1%89%81%e1%8c%a5%e1%88%ad-1428-2018/",
+    "featured_media": null,
+    "modified": "2026-11-06T11:59:38"
+  },
+  "paths": {
+    "dir": "law/2026/44489-1428-2018",
+    "pdf": "law/2026/44489-1428-2018/source.pdf",
+    "metadata": "law/2026/44489-1428-2018/metadata.json",
+    "text": "law/2026/44489-1428-2018/text.txt",
+    "content": "law/2026/44489-1428-2018/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:00.765Z",
+  "content": {
+    "file": "law/2026/44489-1428-2018/content.txt",
+    "chars": 743
+  }
+}

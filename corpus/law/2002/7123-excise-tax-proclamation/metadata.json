@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/excise-tax-proclamation/",
     "canonical": "https://justice.gov.et/am/law/excise-tax-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-307-1995.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-307-1995.pdf",
+    "source": "catalog",
+    "file": "law/2002/7123-excise-tax-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1591057,
+    "sha256": "30e58d29ae1d9b3e8f90fdd21a37205045c82496b866a69e2d4e5779a1b53c95"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2002/7123-excise-tax-proclamation/text.txt",
     "content": "law/2002/7123-excise-tax-proclamation/content.txt"
   },
-  "fetched_at": "2026-12-14T15:58:09.351Z",
+  "fetched_at": "2026-12-14T18:58:00.652Z",
   "content": {
     "file": "law/2002/7123-excise-tax-proclamation/content.txt",
     "chars": 504
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

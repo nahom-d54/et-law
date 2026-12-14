@@ -1,0 +1,63 @@
+{
+  "id": 42915,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Regulation No 582/2025 Electronic Signature Regulation",
+    "am": "የኤላክትሮኒክስ ፊርማ ደንብ ቁጥር 582/2018"
+  },
+  "document_number": "REGULATION No 582/2025 · 582/2018",
+  "date": "2026-06-18",
+  "date_ethiopian": "ታህሳስ 15÷2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/regulation-no-582-2025-electronic-signature-regulation/",
+    "canonical": "https://justice.gov.et/am/law/regulation-no-582-2025-electronic-signature-regulation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-582-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Document Authenticity",
+      "Financial Technology (FinTech)"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      5481,
+      4567,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-582-2018.pdf",
+    "source": "catalog",
+    "file": "law/2026/42915-regulation-no-582-2025-electronic-signature-regulation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 944659,
+    "sha256": "4fff1dda55f993a74b77c307a3e9292593d15f875349b6a141b29eb846e0c280"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42915,
+    "path": "/law/regulation-no-582-2025-electronic-signature-regulation/",
+    "featured_media": 42917,
+    "modified": "2026-10-23T19:12:27"
+  },
+  "paths": {
+    "dir": "law/2026/42915-regulation-no-582-2025-electronic-signature-regulation",
+    "pdf": "law/2026/42915-regulation-no-582-2025-electronic-signature-regulation/source.pdf",
+    "metadata": "law/2026/42915-regulation-no-582-2025-electronic-signature-regulation/metadata.json",
+    "text": "law/2026/42915-regulation-no-582-2025-electronic-signature-regulation/text.txt",
+    "content": "law/2026/42915-regulation-no-582-2025-electronic-signature-regulation/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:53.477Z",
+  "content": {
+    "file": "law/2026/42915-regulation-no-582-2025-electronic-signature-regulation/content.txt",
+    "chars": 310
+  }
+}

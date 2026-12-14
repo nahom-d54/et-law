@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/federal-prisons-commission-establishment-amendment-proclamation/",
     "canonical": "https://justice.gov.et/am/law/federal-prisons-commission-establishment-amendment-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-945-2008.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-945-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/5352-federal-prisons-commission-establishment-amendment-proclamat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 207165,
+    "sha256": "88963872332d86b5cdb9b6e299a0ce556d1e15d575212facd56c0ed180de8017"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/2016/5352-federal-prisons-commission-establishment-amendment-proclamat/text.txt",
     "content": "law/2016/5352-federal-prisons-commission-establishment-amendment-proclamat/content.txt"
   },
-  "fetched_at": "2026-12-14T16:12:27.437Z",
+  "fetched_at": "2026-12-14T18:58:26.034Z",
   "content": {
     "file": "law/2016/5352-federal-prisons-commission-establishment-amendment-proclamat/content.txt",
     "chars": 255
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/ethiopian-grain-trade-enterprise-re-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-58-2000/",
     "canonical": "https://justice.gov.et/am/law/ethiopian-grain-trade-enterprise-re-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-58-2000/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-58-1992.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -40,7 +40,14 @@
       4522
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-58-1992.pdf",
+    "source": "catalog",
+    "file": "law/1999/8656-ethiopian-grain-trade-enterprise-re-establishment-council-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 155781,
+    "sha256": "b533285509964a8a2ad9efcccbb2fabfcafae8914a462602219c1d33a6e2ec5d"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -56,10 +63,9 @@
     "text": "law/1999/8656-ethiopian-grain-trade-enterprise-re-establishment-council-of/text.txt",
     "content": "law/1999/8656-ethiopian-grain-trade-enterprise-re-establishment-council-of/content.txt"
   },
-  "fetched_at": "2026-12-14T15:54:48.169Z",
+  "fetched_at": "2026-12-14T18:57:57.384Z",
   "content": {
     "file": "law/1999/8656-ethiopian-grain-trade-enterprise-re-establishment-council-of/content.txt",
     "chars": 286
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

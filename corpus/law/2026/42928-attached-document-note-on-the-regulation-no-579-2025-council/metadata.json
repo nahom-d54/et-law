@@ -1,0 +1,65 @@
+{
+  "id": 42928,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Attached document Note on the REGULATION No 579/2025 COUNCIL OF MINISTERS REGULATION TO PROVIDE FOR FEES PAYABLE FOR SERVICES PROVIDED BY THE ENVIRONMENT PROTECTION AUTHORITY",
+    "am": "የአካባቢ ጥበቃ ባለሥልጣን ለሚሰጣቸው አገልግሎቶች የሚከፈል የአገልግሎት ክፍያን ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ 579/2018 አባሪ"
+  },
+  "document_number": "REGULATION No 579/2025 · 579/2018",
+  "date": "2026-06-18",
+  "date_ethiopian": "ታህሳስ 10÷2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/attached-document-note-on-the-regulation-no-579-2025-council-of-ministers-regulation-to-provide-for-fees-payable-for/",
+    "canonical": "https://justice.gov.et/am/law/attached-document-note-on-the-regulation-no-579-2025-council-of-ministers-regulation-to-provide-for-fees-payable-for/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-579-2018-%E1%8A%A5%E1%8A%95%E1%8C%8D%E1%88%8A%E1%8B%98%E1%8A%9B-%E1%8A%A0%E1%89%A3%E1%88%AA.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Environment",
+      "Environmental Law & Regulations",
+      "Environmental Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4202,
+      4580,
+      4957,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-579-2018-%E1%8A%A5%E1%8A%95%E1%8C%8D%E1%88%8A%E1%8B%98%E1%8A%9B-%E1%8A%A0%E1%89%A3%E1%88%AA.pdf",
+    "source": "catalog",
+    "file": "law/2026/42928-attached-document-note-on-the-regulation-no-579-2025-council/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 448543,
+    "sha256": "1e27670312f06c0ad18e6df74298e0d5247e1ac628e96bbb2f0f891e616a0310"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42928,
+    "path": "/law/attached-document-note-on-the-regulation-no-579-2025-council-of-ministers-regulation-to-provide-for-fees-payable-for/",
+    "featured_media": 42930,
+    "modified": "2026-10-23T19:25:00"
+  },
+  "paths": {
+    "dir": "law/2026/42928-attached-document-note-on-the-regulation-no-579-2025-council",
+    "pdf": "law/2026/42928-attached-document-note-on-the-regulation-no-579-2025-council/source.pdf",
+    "metadata": "law/2026/42928-attached-document-note-on-the-regulation-no-579-2025-council/metadata.json",
+    "text": "law/2026/42928-attached-document-note-on-the-regulation-no-579-2025-council/text.txt",
+    "content": "law/2026/42928-attached-document-note-on-the-regulation-no-579-2025-council/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:56.185Z",
+  "content": {
+    "file": "law/2026/42928-attached-document-note-on-the-regulation-no-579-2025-council/content.txt",
+    "chars": 491
+  }
+}

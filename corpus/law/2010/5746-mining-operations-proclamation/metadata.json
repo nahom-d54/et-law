@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/mining-operations-proclamation/",
     "canonical": "https://justice.gov.et/am/law/mining-operations-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-678-2002.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -36,7 +36,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-678-2002.pdf",
+    "source": "catalog",
+    "file": "law/2010/5746-mining-operations-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 630205,
+    "sha256": "449ac0e4a490cf75b0564187475d131bcbf1cec2d65995992f32af1c39ddee9c"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -52,10 +59,9 @@
     "text": "law/2010/5746-mining-operations-proclamation/text.txt",
     "content": "law/2010/5746-mining-operations-proclamation/content.txt"
   },
-  "fetched_at": "2026-12-14T16:05:33.328Z",
+  "fetched_at": "2026-12-14T18:58:12.392Z",
   "content": {
     "file": "law/2010/5746-mining-operations-proclamation/content.txt",
     "chars": 896
-  },
-  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+  }
 }

@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/proclamation-to-amend-carriage-of-goods-by-land-proclamation/",
     "canonical": "https://justice.gov.et/am/law/proclamation-to-amend-carriage-of-goods-by-land-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-547-1999.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-547-1999.pdf",
+    "source": "catalog",
+    "file": "law/2007/13060-proclamation-to-amend-carriage-of-goods-by-land-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1774417,
+    "sha256": "06dfc9c83bebe5269a273c0b5b29b8504028bcfc6639cd7711071e2442e02224"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2007/13060-proclamation-to-amend-carriage-of-goods-by-land-proclamation/text.txt",
     "content": "law/2007/13060-proclamation-to-amend-carriage-of-goods-by-land-proclamation/content.txt"
   },
-  "fetched_at": "2026-12-14T16:03:16.297Z",
+  "fetched_at": "2026-12-14T18:58:09.364Z",
   "content": {
     "file": "law/2007/13060-proclamation-to-amend-carriage-of-goods-by-land-proclamation/content.txt",
     "chars": 976
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

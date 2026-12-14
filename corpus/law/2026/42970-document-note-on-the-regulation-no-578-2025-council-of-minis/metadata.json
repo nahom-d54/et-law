@@ -1,0 +1,65 @@
+{
+  "id": 42970,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Attached Document Note on the REGULATION No 578/2025 COUNCIL OF MINISTERS REGULATION TO PROVIDE FEE PAYABLE FOR SERVICES PROVIDED BY ETHIOPIAN NATIONAL THEATER",
+    "am": "በኢትዮጵያ ብሔራዊ ቴአትር ለሚሰጡ አገልግሎቶች የሚከፈል የአገልግሎት ክፍያን ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ ቁጥር 578/2018 አባሪ"
+  },
+  "document_number": "578/2025 · 578/2018",
+  "date": "2026-06-20",
+  "date_ethiopian": "ሕዳር 25÷2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/document-note-on-the-regulation-no-578-2025-council-of-ministers-regulation-to-provide-fee-payable-for-services-provided-by-ethiopian-national-theater/",
+    "canonical": "https://justice.gov.et/am/law/document-note-on-the-regulation-no-578-2025-council-of-ministers-regulation-to-provide-fee-payable-for-services-provided-by-ethiopian-national-theater/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-578-2018-%E1%8A%A0%E1%89%A3%E1%88%AA-English.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Finance",
+      "Financial Management",
+      "Financial Services"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4259,
+      4883,
+      4579,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-578-2018-%E1%8A%A0%E1%89%A3%E1%88%AA-English.pdf",
+    "source": "catalog",
+    "file": "law/2026/42970-document-note-on-the-regulation-no-578-2025-council-of-minis/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 456793,
+    "sha256": "eebfb82693f048f17f6d20dea212982e02b8cc12ac502d5f8b767f3623322f09"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42970,
+    "path": "/law/document-note-on-the-regulation-no-578-2025-council-of-ministers-regulation-to-provide-fee-payable-for-services-provided-by-ethiopian-national-theater/",
+    "featured_media": 42972,
+    "modified": "2026-10-23T19:25:25"
+  },
+  "paths": {
+    "dir": "law/2026/42970-document-note-on-the-regulation-no-578-2025-council-of-minis",
+    "pdf": "law/2026/42970-document-note-on-the-regulation-no-578-2025-council-of-minis/source.pdf",
+    "metadata": "law/2026/42970-document-note-on-the-regulation-no-578-2025-council-of-minis/metadata.json",
+    "text": "law/2026/42970-document-note-on-the-regulation-no-578-2025-council-of-minis/text.txt",
+    "content": "law/2026/42970-document-note-on-the-regulation-no-578-2025-council-of-minis/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:00:00.378Z",
+  "content": {
+    "file": "law/2026/42970-document-note-on-the-regulation-no-578-2025-council-of-minis/content.txt",
+    "chars": 477
+  }
+}

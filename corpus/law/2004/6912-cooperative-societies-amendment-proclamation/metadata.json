@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/cooperative-societies-amendment-proclamation/",
     "canonical": "https://justice.gov.et/am/law/cooperative-societies-amendment-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-402-1996.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-402-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/6912-cooperative-societies-amendment-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 304286,
+    "sha256": "39b02e3b456f509ddb6f8844d0112848b47e458700c5be50e810a4113f742b4a"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2004/6912-cooperative-societies-amendment-proclamation/text.txt",
     "content": "law/2004/6912-cooperative-societies-amendment-proclamation/content.txt"
   },
-  "fetched_at": "2026-12-14T15:59:42.368Z",
+  "fetched_at": "2026-12-14T18:58:06.598Z",
   "content": {
     "file": "law/2004/6912-cooperative-societies-amendment-proclamation/content.txt",
     "chars": 241
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

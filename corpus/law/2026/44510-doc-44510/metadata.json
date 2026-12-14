@@ -1,0 +1,63 @@
+{
+  "id": 44510,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "REGULATION No 595/2026 COUNCIL OF MINISTERS REGULATION TO PROVIDE FEES PAYABLE FOR SERVICES PROVIDED BY ETHIOPIAN ARCHIVES AND LIBRARY SERVICE",
+    "am": "የኢትዮጵያ ቤተመዛግብትና ቤተመጻሕፍት አገልግሎት ለሚሰጣቸው የተለያዩ አገልግሎቶች የሚያስከፍለው የአገልግሎት ዋጋ ተመን ደንብ ቁጥር 595/2019"
+  },
+  "document_number": "595/2026 · 595/2019",
+  "date": "2026-11-06",
+  "date_ethiopian": "ጥቅምት 03÷2019",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/%e1%8b%a8%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%89%a4%e1%89%b0%e1%88%98%e1%8b%9b%e1%8c%8d%e1%89%a5%e1%89%b5%e1%8a%93-%e1%89%a4%e1%89%b0%e1%88%98%e1%8c%bb%e1%88%95%e1%8d%8d%e1%89%b5/",
+    "canonical": "https://justice.gov.et/am/law/%e1%8b%a8%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%89%a4%e1%89%b0%e1%88%98%e1%8b%9b%e1%8c%8d%e1%89%a5%e1%89%b5%e1%8a%93-%e1%89%a4%e1%89%b0%e1%88%98%e1%8c%bb%e1%88%95%e1%8d%8d%e1%89%b5/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-595-2019-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Culture & Arts",
+      "Financial Markets",
+      "Social & Welfare"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4887,
+      4581,
+      4576,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-595-2019-1.pdf",
+    "source": "catalog",
+    "file": "law/2026/44510-doc-44510/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 545567,
+    "sha256": "ea9f6f0258b54fa87b11eab3216bff2e0b89467781e45bab0a735217eed7fdbd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44510,
+    "path": "/law/%e1%8b%a8%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%89%a4%e1%89%b0%e1%88%98%e1%8b%9b%e1%8c%8d%e1%89%a5%e1%89%b5%e1%8a%93-%e1%89%a4%e1%89%b0%e1%88%98%e1%8c%bb%e1%88%95%e1%8d%8d%e1%89%b5/",
+    "featured_media": null,
+    "modified": "2026-11-06T15:39:28"
+  },
+  "paths": {
+    "dir": "law/2026/44510-doc-44510",
+    "pdf": "law/2026/44510-doc-44510/source.pdf",
+    "metadata": "law/2026/44510-doc-44510/metadata.json",
+    "text": "law/2026/44510-doc-44510/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T19:01:01.105Z"
+}

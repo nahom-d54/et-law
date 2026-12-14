@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/proclamation-to-repeal-acceptance-and-approval-of-proclamation-no-1083-2018-of-state-of-emergency-proclamation/",
     "canonical": "https://justice.gov.et/am/law/proclamation-to-repeal-acceptance-and-approval-of-proclamation-no-1083-2018-of-state-of-emergency-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1088-2010.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1088-2010.pdf",
+    "source": "catalog",
+    "file": "law/2018/4711-proclamation-to-repeal-acceptance-and-approval-of-proclamati/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 282604,
+    "sha256": "9364acf0ba7da75b1dea02844ed1c9f0be1fa3f130039f55e761b577e488c20a"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2018/4711-proclamation-to-repeal-acceptance-and-approval-of-proclamati/text.txt",
     "content": "law/2018/4711-proclamation-to-repeal-acceptance-and-approval-of-proclamati/content.txt"
   },
-  "fetched_at": "2026-12-14T16:14:18.386Z",
+  "fetched_at": "2026-12-14T18:58:39.885Z",
   "content": {
     "file": "law/2018/4711-proclamation-to-repeal-acceptance-and-approval-of-proclamati/content.txt",
     "chars": 766
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/ethiopian-revenues-and-customs-authority-employees-administration-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-408-2017/",
     "canonical": "https://justice.gov.et/am/law/ethiopian-revenues-and-customs-authority-employees-administration-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-408-2017/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-408-2009.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -36,7 +36,14 @@
       4522
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-408-2009.pdf",
+    "source": "catalog",
+    "file": "law/2017/9862-ethiopian-revenues-and-customs-authority-employees-administr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 283071,
+    "sha256": "903e10dad546b32d8c3a17fb3607acc5dbbcc0987876092a29cf5e193ecd0f74"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -52,10 +59,9 @@
     "text": "law/2017/9862-ethiopian-revenues-and-customs-authority-employees-administr/text.txt",
     "content": "law/2017/9862-ethiopian-revenues-and-customs-authority-employees-administr/content.txt"
   },
-  "fetched_at": "2026-12-14T16:13:50.746Z",
+  "fetched_at": "2026-12-14T18:58:33.809Z",
   "content": {
     "file": "law/2017/9862-ethiopian-revenues-and-customs-authority-employees-administr/content.txt",
     "chars": 328
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/council-of-ministers-regulations-on-the-financial-administration-of-the-federal-government-council-of-ministers-regulations-no-17-1997/",
     "canonical": "https://justice.gov.et/am/law/council-of-ministers-regulations-on-the-financial-administration-of-the-federal-government-council-of-ministers-regulations-no-17-1997/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-17-1989.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -40,7 +40,14 @@
       4522
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-17-1989.pdf",
+    "source": "catalog",
+    "file": "law/1997/8816-council-of-ministers-regulations-on-the-financial-administra/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2687354,
+    "sha256": "6d9318a027839c8abdef69af9fba362d1daa0277379134456db1c4d1744fd737"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -56,10 +63,9 @@
     "text": "law/1997/8816-council-of-ministers-regulations-on-the-financial-administra/text.txt",
     "content": "law/1997/8816-council-of-ministers-regulations-on-the-financial-administra/content.txt"
   },
-  "fetched_at": "2026-12-14T15:52:47.964Z",
+  "fetched_at": "2026-12-14T18:57:53.442Z",
   "content": {
     "file": "law/1997/8816-council-of-ministers-regulations-on-the-financial-administra/content.txt",
     "chars": 317
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

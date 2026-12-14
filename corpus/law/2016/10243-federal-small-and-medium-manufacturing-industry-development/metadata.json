@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/federal-small-and-medium-manufacturing-industry-development-agency-establishment-regulation-regulation-no-373-2016/",
     "canonical": "https://justice.gov.et/am/law/federal-small-and-medium-manufacturing-industry-development-agency-establishment-regulation-regulation-no-373-2016/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-373-2008.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       4522
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-373-2008.pdf",
+    "source": "catalog",
+    "file": "law/2016/10243-federal-small-and-medium-manufacturing-industry-development/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 364463,
+    "sha256": "e7ddf1dd5ca19187b04a5df4acfabe7bd524c7a2df897007af862f0d7fe9083f"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2016/10243-federal-small-and-medium-manufacturing-industry-development/text.txt",
     "content": "law/2016/10243-federal-small-and-medium-manufacturing-industry-development/content.txt"
   },
-  "fetched_at": "2026-12-14T16:12:14.718Z",
+  "fetched_at": "2026-12-14T18:58:23.649Z",
   "content": {
     "file": "law/2016/10243-federal-small-and-medium-manufacturing-industry-development/content.txt",
     "chars": 219
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

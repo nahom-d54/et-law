@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/government-of-the-kingdom-of-saudi-arabia-air-transport-services-agreement-ratification-proclamation/",
     "canonical": "https://justice.gov.et/am/law/government-of-the-kingdom-of-saudi-arabia-air-transport-services-agreement-ratification-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-393-1996.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-393-1996.pdf",
+    "source": "catalog",
+    "file": "law/2004/6725-government-of-the-kingdom-of-saudi-arabia-air-transport-serv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 122851,
+    "sha256": "d32529fe7f661f50d6041796122dbd9c219f370c3e1cd705d7f9f7eae92fb89b"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/2004/6725-government-of-the-kingdom-of-saudi-arabia-air-transport-serv/text.txt",
     "content": "law/2004/6725-government-of-the-kingdom-of-saudi-arabia-air-transport-serv/content.txt"
   },
-  "fetched_at": "2026-12-14T15:59:24.234Z",
+  "fetched_at": "2026-12-14T18:58:06.219Z",
   "content": {
     "file": "law/2004/6725-government-of-the-kingdom-of-saudi-arabia-air-transport-serv/content.txt",
     "chars": 852
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

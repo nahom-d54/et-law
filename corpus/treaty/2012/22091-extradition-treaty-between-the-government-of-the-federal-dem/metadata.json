@@ -1,0 +1,62 @@
+{
+  "id": 22091,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Extradition Treaty Between The Government of the Federal Democratic Republic of Ethiopia and The Government of the Republic of The Sudan",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በሱዳን ሪፐብሊክ መንግስት መካከል የተደረገ ስምምነት"
+  },
+  "document_number": null,
+  "date": "2012-05-16",
+  "date_ethiopian": "ግንቦት 8፥ 2004 ዓ.ም",
+  "ethiopian_year": 2004,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/extradition-treaty-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-the-sudan-%e1%89%a0%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5/",
+    "canonical": "https://justice.gov.et/am/treaty/extradition-treaty-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-the-sudan-%e1%89%a0%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Sudan-Extradition-Treaty-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Law",
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4587,
+      4575,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Sudan-Extradition-Treaty-1.pdf",
+    "source": "catalog",
+    "file": "treaty/2012/22091-extradition-treaty-between-the-government-of-the-federal-dem/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6522992,
+    "sha256": "278c9830bb141b560d6c40b6e8228e5669c7d7a47cf6d3b458ef23b7890aea71"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22091,
+    "path": "/treaty/extradition-treaty-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-the-sudan-%e1%89%a0%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5/",
+    "featured_media": 22778,
+    "modified": "2025-04-22T19:45:38"
+  },
+  "paths": {
+    "dir": "treaty/2012/22091-extradition-treaty-between-the-government-of-the-federal-dem",
+    "pdf": "treaty/2012/22091-extradition-treaty-between-the-government-of-the-federal-dem/source.pdf",
+    "metadata": "treaty/2012/22091-extradition-treaty-between-the-government-of-the-federal-dem/metadata.json",
+    "text": "treaty/2012/22091-extradition-treaty-between-the-government-of-the-federal-dem/text.txt",
+    "content": "treaty/2012/22091-extradition-treaty-between-the-government-of-the-federal-dem/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:05.208Z",
+  "content": {
+    "file": "treaty/2012/22091-extradition-treaty-between-the-government-of-the-federal-dem/content.txt",
+    "chars": 695
+  }
+}

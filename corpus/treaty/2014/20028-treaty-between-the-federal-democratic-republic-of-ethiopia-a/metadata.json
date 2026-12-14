@@ -1,0 +1,60 @@
+{
+  "id": 20028,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Treaty Between the Federal Democratic Republic of Ethiopia and the People’s Republic of China on Extradition",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በቻይና ህዝብ ሪፐብሊክ መካከል የተደረገ ስምምነት"
+  },
+  "document_number": null,
+  "date": "2014-05-04",
+  "date_ethiopian": "ሚያዚያ 26፥ 2006 ዓ.ም",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/treaty-between-the-federal-democratic-republic-of-ethiopia-and-the-peoples-republic-of-china-on-extradition/",
+    "canonical": "https://justice.gov.et/am/treaty/treaty-between-the-federal-democratic-republic-of-ethiopia-and-the-peoples-republic-of-china-on-extradition/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-China-Extradition-Treaty.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Criminal Procedure",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4485,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-China-Extradition-Treaty.pdf",
+    "source": "catalog",
+    "file": "treaty/2014/20028-treaty-between-the-federal-democratic-republic-of-ethiopia-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6419320,
+    "sha256": "2c647e1d2531b786968ea81460ce80eafed47599af17f635373c610a227ec53c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 20028,
+    "path": "/treaty/treaty-between-the-federal-democratic-republic-of-ethiopia-and-the-peoples-republic-of-china-on-extradition/",
+    "featured_media": 20029,
+    "modified": "2025-04-22T19:53:08"
+  },
+  "paths": {
+    "dir": "treaty/2014/20028-treaty-between-the-federal-democratic-republic-of-ethiopia-a",
+    "pdf": "treaty/2014/20028-treaty-between-the-federal-democratic-republic-of-ethiopia-a/source.pdf",
+    "metadata": "treaty/2014/20028-treaty-between-the-federal-democratic-republic-of-ethiopia-a/metadata.json",
+    "text": "treaty/2014/20028-treaty-between-the-federal-democratic-republic-of-ethiopia-a/text.txt",
+    "content": "treaty/2014/20028-treaty-between-the-federal-democratic-republic-of-ethiopia-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:06.851Z",
+  "content": {
+    "file": "treaty/2014/20028-treaty-between-the-federal-democratic-republic-of-ethiopia-a/content.txt",
+    "chars": 391
+  }
+}

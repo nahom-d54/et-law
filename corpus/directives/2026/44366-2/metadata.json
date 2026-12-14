@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%88%ad-%e1%8b%a8%e1%88%98%e1%8a%95%e1%8c%8d%e1%88%b5%e1%89%b5-2/",
     "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8a%a0%e1%8b%b2%e1%88%b5-%e1%8a%a0%e1%89%a0%e1%89%a3-%e1%8a%a8%e1%89%b0%e1%88%9b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%88%ad-%e1%8b%a8%e1%88%98%e1%8a%95%e1%8c%8d%e1%88%b5%e1%89%b5-2/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/197_The_Addis_Ababa_City_Administration_Public_Procurement_Implementation.pdf"
   },
   "taxonomies": {
     "law_types": [],
@@ -39,7 +39,14 @@
       4206
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/197_The_Addis_Ababa_City_Administration_Public_Procurement_Implementation.pdf",
+    "source": "catalog",
+    "file": "directives/2026/44366-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 837775,
+    "sha256": "8e9c5553a89aa125ac4cece8d878e24af58f5b9d0f96bb389ad54e1e3ecd799b"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -55,10 +62,9 @@
     "text": "directives/2026/44366-2/text.txt",
     "content": "directives/2026/44366-2/content.txt"
   },
-  "fetched_at": "2026-12-14T16:41:04.655Z",
+  "fetched_at": "2026-12-14T19:01:05.079Z",
   "content": {
     "file": "directives/2026/44366-2/content.txt",
     "chars": 1035
-  },
-  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+  }
 }

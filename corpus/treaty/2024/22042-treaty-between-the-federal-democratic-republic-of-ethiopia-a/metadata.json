@@ -1,0 +1,62 @@
+{
+  "id": 22042,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Treaty Between The Federal Democratic Republic of Ethiopia and The People's Republic of China on Mutual Legal Assistance in Criminal Matters",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በቻይና ህዝቦች ሪፐብሊክ መካከል በወንጀል ጉዳዮች ላይ የህግ ድጋፍን በተመለከተ የተደረገ ስምምነት"
+  },
+  "document_number": null,
+  "date": "2024-09-05",
+  "date_ethiopian": "ነሐሴ 30፥ 201",
+  "ethiopian_year": null,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/treaty-between-the-federal-democratic-republic-of-ethiopia-and-the-peoples-republic-of-china-on-mutual-legal-assistance-in-criminal-matters/",
+    "canonical": "https://justice.gov.et/am/treaty/treaty-between-the-federal-democratic-republic-of-ethiopia-and-the-peoples-republic-of-china-on-mutual-legal-assistance-in-criminal-matters/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-China-Mutual-Legal-Assistance-in-Civil-Matters-Treaty.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Criminal & Procedure",
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4454,
+      4575,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-China-Mutual-Legal-Assistance-in-Civil-Matters-Treaty.pdf",
+    "source": "catalog",
+    "file": "treaty/2024/22042-treaty-between-the-federal-democratic-republic-of-ethiopia-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 11565623,
+    "sha256": "94cc6040a788cd6b2a7f2fc2ef4c890f59977dfdedb927c813ad2785ac1a9e9d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22042,
+    "path": "/treaty/treaty-between-the-federal-democratic-republic-of-ethiopia-and-the-peoples-republic-of-china-on-mutual-legal-assistance-in-criminal-matters/",
+    "featured_media": 22044,
+    "modified": "2025-04-22T19:55:58"
+  },
+  "paths": {
+    "dir": "treaty/2024/22042-treaty-between-the-federal-democratic-republic-of-ethiopia-a",
+    "pdf": "treaty/2024/22042-treaty-between-the-federal-democratic-republic-of-ethiopia-a/source.pdf",
+    "metadata": "treaty/2024/22042-treaty-between-the-federal-democratic-republic-of-ethiopia-a/metadata.json",
+    "text": "treaty/2024/22042-treaty-between-the-federal-democratic-republic-of-ethiopia-a/text.txt",
+    "content": "treaty/2024/22042-treaty-between-the-federal-democratic-republic-of-ethiopia-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:13.752Z",
+  "content": {
+    "file": "treaty/2024/22042-treaty-between-the-federal-democratic-republic-of-ethiopia-a/content.txt",
+    "chars": 430
+  }
+}

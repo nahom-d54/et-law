@@ -1,0 +1,62 @@
+{
+  "id": 22063,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Treaty on Mutual Legal Assistance in Criminal Matters Between The Government of the Federal Democratic Republic of Ethiopia and The Government of the Republic of Rwanda",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በሩዋንዳ ሪፐብሊክ መንግስት መካከል በወንጀል ጉዳዮች ላይ የጋራ የህግ ድጋፍን በተመለከተ የተደረገ ስምምነት"
+  },
+  "document_number": null,
+  "date": "2017-04-28",
+  "date_ethiopian": "ሚያዚያ 20፥ 2009 ዓ.ም",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/treaty-on-mutual-legal-assistance-in-criminal-matters-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-rwanda/",
+    "canonical": "https://justice.gov.et/am/treaty/treaty-on-mutual-legal-assistance-in-criminal-matters-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-rwanda/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Rwanda-Mutual-Legal-Assistance-in-Civil-Matters-Treaty.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Law",
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4587,
+      4575,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Rwanda-Mutual-Legal-Assistance-in-Civil-Matters-Treaty.pdf",
+    "source": "catalog",
+    "file": "treaty/2017/22063-treaty-on-mutual-legal-assistance-in-criminal-matters-betwee/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3057932,
+    "sha256": "b8adbd667068932b1f3827f23d03b55415b0e91a11aa7d91196c0a68f4692efa"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22063,
+    "path": "/treaty/treaty-on-mutual-legal-assistance-in-criminal-matters-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-rwanda/",
+    "featured_media": 22064,
+    "modified": "2025-04-22T19:54:09"
+  },
+  "paths": {
+    "dir": "treaty/2017/22063-treaty-on-mutual-legal-assistance-in-criminal-matters-betwee",
+    "pdf": "treaty/2017/22063-treaty-on-mutual-legal-assistance-in-criminal-matters-betwee/source.pdf",
+    "metadata": "treaty/2017/22063-treaty-on-mutual-legal-assistance-in-criminal-matters-betwee/metadata.json",
+    "text": "treaty/2017/22063-treaty-on-mutual-legal-assistance-in-criminal-matters-betwee/text.txt",
+    "content": "treaty/2017/22063-treaty-on-mutual-legal-assistance-in-criminal-matters-betwee/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:09.254Z",
+  "content": {
+    "file": "treaty/2017/22063-treaty-on-mutual-legal-assistance-in-criminal-matters-betwee/content.txt",
+    "chars": 609
+  }
+}

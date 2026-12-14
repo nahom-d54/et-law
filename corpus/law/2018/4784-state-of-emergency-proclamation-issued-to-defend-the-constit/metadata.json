@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/state-of-emergency-proclamation-issued-to-defend-the-constitution-and-constitutional-order-from-threat-council-of-ministers-proclamation-proclamation-no-2-2018/",
     "canonical": "https://justice.gov.et/am/law/state-of-emergency-proclamation-issued-to-defend-the-constitution-and-constitutional-order-from-threat-council-of-ministers-proclamation-proclamation-no-2-2018/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Proc.-2-Council-of-Minis.-State-Emergency.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Proc.-2-Council-of-Minis.-State-Emergency.pdf",
+    "source": "catalog",
+    "file": "law/2018/4784-state-of-emergency-proclamation-issued-to-defend-the-constit/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 215943,
+    "sha256": "59beb8209714d670402b408682473c7fbe7718e4023ab91acd313156c6d57b30"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2018/4784-state-of-emergency-proclamation-issued-to-defend-the-constit/text.txt",
     "content": "law/2018/4784-state-of-emergency-proclamation-issued-to-defend-the-constit/content.txt"
   },
-  "fetched_at": "2026-12-14T16:14:12.998Z",
+  "fetched_at": "2026-12-14T18:58:37.706Z",
   "content": {
     "file": "law/2018/4784-state-of-emergency-proclamation-issued-to-defend-the-constit/content.txt",
     "chars": 1499
-  },
-  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+  }
 }

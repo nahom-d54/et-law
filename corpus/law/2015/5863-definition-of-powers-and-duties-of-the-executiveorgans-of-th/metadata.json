@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/definition-of-powers-and-duties-of-the-executiveorgans-of-the-federal-democratic-republic-ofethiopia-proclamation/",
     "canonical": "https://justice.gov.et/am/law/definition-of-powers-and-duties-of-the-executiveorgans-of-the-federal-democratic-republic-ofethiopia-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-916-2008.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-916-2008.pdf",
+    "source": "catalog",
+    "file": "law/2015/5863-definition-of-powers-and-duties-of-the-executiveorgans-of-th/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 869110,
+    "sha256": "3a211e140aedfc2c5591ed5a48e94aecdf177b8993070159f3e35cf30a5e9d1d"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2015/5863-definition-of-powers-and-duties-of-the-executiveorgans-of-th/text.txt",
     "content": "law/2015/5863-definition-of-powers-and-duties-of-the-executiveorgans-of-th/content.txt"
   },
-  "fetched_at": "2026-12-14T16:11:49.853Z",
+  "fetched_at": "2026-12-14T18:58:22.193Z",
   "content": {
     "file": "law/2015/5863-definition-of-powers-and-duties-of-the-executiveorgans-of-th/content.txt",
     "chars": 311
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

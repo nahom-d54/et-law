@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/ethiopian-foreign-relations-services-training-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-409-2017/",
     "canonical": "https://justice.gov.et/am/law/ethiopian-foreign-relations-services-training-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-409-2017/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/08/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-409-2009.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -36,7 +36,14 @@
       4522
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/08/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-409-2009.pdf",
+    "source": "catalog",
+    "file": "law/2017/9909-ethiopian-foreign-relations-services-training-institute-esta/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 275607,
+    "sha256": "60351d469e228c102c6ce1ac9ea2dfa16fd9c8ba999519a8271036400ce53dd1"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -52,10 +59,9 @@
     "text": "law/2017/9909-ethiopian-foreign-relations-services-training-institute-esta/text.txt",
     "content": "law/2017/9909-ethiopian-foreign-relations-services-training-institute-esta/content.txt"
   },
-  "fetched_at": "2026-12-14T16:13:50.942Z",
+  "fetched_at": "2026-12-14T18:58:33.865Z",
   "content": {
     "file": "law/2017/9909-ethiopian-foreign-relations-services-training-institute-esta/content.txt",
     "chars": 286
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

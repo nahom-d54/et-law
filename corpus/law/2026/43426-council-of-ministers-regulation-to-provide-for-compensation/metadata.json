@@ -1,0 +1,60 @@
+{
+  "id": 43426,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Regulation No 590/2026 Council of Ministers Regulation to Provide for Compensation Commitments to Investors",
+    "am": "ለባለሃብቶች ካሳ ለመክፈል ግዴታ የሚገባበትን ሁኔታ ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ ቁጥር 590/2018"
+  },
+  "document_number": "590/2026 · 590/2018",
+  "date": "2026-09-25",
+  "date_ethiopian": "ግንቦት 10÷2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/council-of-ministers-regulation-to-provide-for-compensation-commitments-to-investors/",
+    "canonical": "https://justice.gov.et/am/law/council-of-ministers-regulation-to-provide-for-compensation-commitments-to-investors/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/09/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-590-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Commercial & Business",
+      "Investment & Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4884
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/09/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-590-2018.pdf",
+    "source": "catalog",
+    "file": "law/2026/43426-council-of-ministers-regulation-to-provide-for-compensation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 705183,
+    "sha256": "83c8ea850b756a40c58ecc9dc114c041af20cf7aa1b30ac1d24f22df0a0f8c09"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 43426,
+    "path": "/law/council-of-ministers-regulation-to-provide-for-compensation-commitments-to-investors/",
+    "featured_media": 44231,
+    "modified": "2026-10-24T08:54:28"
+  },
+  "paths": {
+    "dir": "law/2026/43426-council-of-ministers-regulation-to-provide-for-compensation",
+    "pdf": "law/2026/43426-council-of-ministers-regulation-to-provide-for-compensation/source.pdf",
+    "metadata": "law/2026/43426-council-of-ministers-regulation-to-provide-for-compensation/metadata.json",
+    "text": "law/2026/43426-council-of-ministers-regulation-to-provide-for-compensation/text.txt",
+    "content": "law/2026/43426-council-of-ministers-regulation-to-provide-for-compensation/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:00:55.076Z",
+  "content": {
+    "file": "law/2026/43426-council-of-ministers-regulation-to-provide-for-compensation/content.txt",
+    "chars": 497
+  }
+}

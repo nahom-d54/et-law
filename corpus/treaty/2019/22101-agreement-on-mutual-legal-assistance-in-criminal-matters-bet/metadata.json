@@ -1,0 +1,62 @@
+{
+  "id": 22101,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Agreement on Mutual Legal Assistance in Criminal Matters Between The Federal Democratic Republic of Ethiopia and The Republic of Uganda",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በኡጋንዳ ሪፐብሊክ መካከል ባሉ የወንጀል ጉዳዮች የጋራ የህግ ድጋፍ ላይ የተደረገ ስምምነት"
+  },
+  "document_number": null,
+  "date": "2019-08-16",
+  "date_ethiopian": "ነሐሴ 10፥ 2011 ዓ.ም",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/agreement-on-mutual-legal-assistance-in-criminal-matters-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-uganda/",
+    "canonical": "https://justice.gov.et/am/treaty/agreement-on-mutual-legal-assistance-in-criminal-matters-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-uganda/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Ugnada-Mutual-Legal-Assistance-in-Civil-Matters-Treaty.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Law",
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4587,
+      4575,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Ugnada-Mutual-Legal-Assistance-in-Civil-Matters-Treaty.pdf",
+    "source": "catalog",
+    "file": "treaty/2019/22101-agreement-on-mutual-legal-assistance-in-criminal-matters-bet/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 8738104,
+    "sha256": "ea397fb9628267441ae9c0df09fe98f3aac9d2eafaa715ee5cdda170c74ddfac"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22101,
+    "path": "/treaty/agreement-on-mutual-legal-assistance-in-criminal-matters-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-uganda/",
+    "featured_media": 22102,
+    "modified": "2025-04-22T19:54:41"
+  },
+  "paths": {
+    "dir": "treaty/2019/22101-agreement-on-mutual-legal-assistance-in-criminal-matters-bet",
+    "pdf": "treaty/2019/22101-agreement-on-mutual-legal-assistance-in-criminal-matters-bet/source.pdf",
+    "metadata": "treaty/2019/22101-agreement-on-mutual-legal-assistance-in-criminal-matters-bet/metadata.json",
+    "text": "treaty/2019/22101-agreement-on-mutual-legal-assistance-in-criminal-matters-bet/text.txt",
+    "content": "treaty/2019/22101-agreement-on-mutual-legal-assistance-in-criminal-matters-bet/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:10.212Z",
+  "content": {
+    "file": "treaty/2019/22101-agreement-on-mutual-legal-assistance-in-criminal-matters-bet/content.txt",
+    "chars": 623
+  }
+}

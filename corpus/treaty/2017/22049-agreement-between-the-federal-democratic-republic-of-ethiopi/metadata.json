@@ -1,0 +1,62 @@
+{
+  "id": 22049,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Agreement Between The Federal Democratic Republic of Ethiopia and The Republic of Djibouti on Extradition",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በጅቡቲ ሪፐብሊክ መካከል የተደረገ ስምምነት"
+  },
+  "document_number": null,
+  "date": "2017-03-17",
+  "date_ethiopian": "ግንቦት 9፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-djibouti-on-extradition/",
+    "canonical": "https://justice.gov.et/am/treaty/agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-djibouti-on-extradition/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Djibouti-Extradition-Treaty-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Criminal & Procedure",
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4454,
+      4575,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Djibouti-Extradition-Treaty-1.pdf",
+    "source": "catalog",
+    "file": "treaty/2017/22049-agreement-between-the-federal-democratic-republic-of-ethiopi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4645799,
+    "sha256": "99845ad04357b2dc1d03dc19a74880481e20ae7f061176d7d3d1e2dde6cc9fb0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22049,
+    "path": "/treaty/agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-djibouti-on-extradition/",
+    "featured_media": 22051,
+    "modified": "2025-04-22T19:53:20"
+  },
+  "paths": {
+    "dir": "treaty/2017/22049-agreement-between-the-federal-democratic-republic-of-ethiopi",
+    "pdf": "treaty/2017/22049-agreement-between-the-federal-democratic-republic-of-ethiopi/source.pdf",
+    "metadata": "treaty/2017/22049-agreement-between-the-federal-democratic-republic-of-ethiopi/metadata.json",
+    "text": "treaty/2017/22049-agreement-between-the-federal-democratic-republic-of-ethiopi/text.txt",
+    "content": "treaty/2017/22049-agreement-between-the-federal-democratic-republic-of-ethiopi/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:08.750Z",
+  "content": {
+    "file": "treaty/2017/22049-agreement-between-the-federal-democratic-republic-of-ethiopi/content.txt",
+    "chars": 396
+  }
+}

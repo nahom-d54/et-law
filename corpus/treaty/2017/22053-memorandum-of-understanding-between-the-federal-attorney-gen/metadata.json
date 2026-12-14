@@ -1,0 +1,60 @@
+{
+  "id": 22053,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Memorandum of Understanding Between The Federal Attorney General of the Federal Democratic Republic of Ethiopia and The Ministry of Justice, Penitentiary Affairs in Charge of Human Rights of the Republic of Djibouti on Cooperation in the Field of Justice and Legal Training",
+    "am": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ ፌዴራል ጠቅላይ አቃቤ ህግ እና የጅቡቲ ሪፐብሊክ በፍትህ ሚኒስቴር መካከል በፍትህ እና በህግ ስልጠና ዘርፍ ትብብርን አስመልክቶ የተደረገ የመግባቢያ ሰነድ"
+  },
+  "document_number": null,
+  "date": "2017-03-17",
+  "date_ethiopian": "መጋቢት 8፥ 2009 ዓ.ም",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/memorandum-of-understanding-between-the-federal-attorney-general-of-the-federal-democratic-republic-of-ethiopia-and-the-ministry-of-justice-penitentiary-affairs-in-charge-of-human-rights-of-the-repub/",
+    "canonical": "https://justice.gov.et/am/treaty/memorandum-of-understanding-between-the-federal-attorney-general-of-the-federal-democratic-republic-of-ethiopia-and-the-ministry-of-justice-penitentiary-affairs-in-charge-of-human-rights-of-the-repub/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Djibouti-MoU-on-Cooperation-in-the-Field-of-Justice.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4575,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Djibouti-MoU-on-Cooperation-in-the-Field-of-Justice.pdf",
+    "source": "catalog",
+    "file": "treaty/2017/22053-memorandum-of-understanding-between-the-federal-attorney-gen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2158263,
+    "sha256": "307136e6e577f71bc694f67280b9bc3102654ad7ba9bae1b7bedd3f9dda0e84d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22053,
+    "path": "/treaty/memorandum-of-understanding-between-the-federal-attorney-general-of-the-federal-democratic-republic-of-ethiopia-and-the-ministry-of-justice-penitentiary-affairs-in-charge-of-human-rights-of-the-repub/",
+    "featured_media": 22054,
+    "modified": "2025-04-22T19:53:50"
+  },
+  "paths": {
+    "dir": "treaty/2017/22053-memorandum-of-understanding-between-the-federal-attorney-gen",
+    "pdf": "treaty/2017/22053-memorandum-of-understanding-between-the-federal-attorney-gen/source.pdf",
+    "metadata": "treaty/2017/22053-memorandum-of-understanding-between-the-federal-attorney-gen/metadata.json",
+    "text": "treaty/2017/22053-memorandum-of-understanding-between-the-federal-attorney-gen/text.txt",
+    "content": "treaty/2017/22053-memorandum-of-understanding-between-the-federal-attorney-gen/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:08.852Z",
+  "content": {
+    "file": "treaty/2017/22053-memorandum-of-understanding-between-the-federal-attorney-gen/content.txt",
+    "chars": 619
+  }
+}

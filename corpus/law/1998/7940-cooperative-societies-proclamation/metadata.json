@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/cooperative-societies-proclamation/",
     "canonical": "https://justice.gov.et/am/law/cooperative-societies-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-147-1991.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-147-1991.pdf",
+    "source": "catalog",
+    "file": "law/1998/7940-cooperative-societies-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1496378,
+    "sha256": "9612ff2a5b6db18d5f4ed00f56c33d27c8bf0cd6648b58cad921361c6ff709e9"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/1998/7940-cooperative-societies-proclamation/text.txt",
     "content": "law/1998/7940-cooperative-societies-proclamation/content.txt"
   },
-  "fetched_at": "2026-12-14T15:54:11.891Z",
+  "fetched_at": "2026-12-14T18:57:54.250Z",
   "content": {
     "file": "law/1998/7940-cooperative-societies-proclamation/content.txt",
     "chars": 721
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

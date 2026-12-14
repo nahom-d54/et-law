@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/ethiopian-geospatial-information-agency-re-establishment-proclamation/",
     "canonical": "https://justice.gov.et/am/law/ethiopian-geospatial-information-agency-re-establishment-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1079-2010.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1079-2010.pdf",
+    "source": "catalog",
+    "file": "law/2018/4693-ethiopian-geospatial-information-agency-re-establishment-pro/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 317541,
+    "sha256": "2461af1b728e8dc84296ea833f6dfe4a9ab952d1ccd0524b857e08c6d6307c31"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/2018/4693-ethiopian-geospatial-information-agency-re-establishment-pro/text.txt",
     "content": "law/2018/4693-ethiopian-geospatial-information-agency-re-establishment-pro/content.txt"
   },
-  "fetched_at": "2026-12-14T16:14:12.477Z",
+  "fetched_at": "2026-12-14T18:58:37.148Z",
   "content": {
     "file": "law/2018/4693-ethiopian-geospatial-information-agency-re-establishment-pro/content.txt",
     "chars": 965
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

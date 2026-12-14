@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/declaration-of-the-establishment-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
     "canonical": "https://justice.gov.et/am/law/declaration-of-the-establishment-of-the-federal-democratic-republic-of-ethiopia-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-2-1987.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-2-1987.pdf",
+    "source": "catalog",
+    "file": "law/1995/8280-declaration-of-the-establishment-of-the-federal-democratic-r/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 826597,
+    "sha256": "ea415d9634e1b92fb47f85fb70ff726ff46c32fa74aef5e7c21fcb7426feb112"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/1995/8280-declaration-of-the-establishment-of-the-federal-democratic-r/text.txt",
     "content": "law/1995/8280-declaration-of-the-establishment-of-the-federal-democratic-r/content.txt"
   },
-  "fetched_at": "2026-12-14T15:51:37.093Z",
+  "fetched_at": "2026-12-14T18:57:50.474Z",
   "content": {
     "file": "law/1995/8280-declaration-of-the-establishment-of-the-federal-democratic-r/content.txt",
     "chars": 559
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

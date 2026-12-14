@@ -1,0 +1,62 @@
+{
+  "id": 22036,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Treaty on Transfer of Sentenced Persons Between the Federal Democratic Republic of Ethiopia and the Federative Republic of Brazil",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በብራዚል ፌደሬሽን ሪፐብሊክ መካከል የተፈረደባቸውን ሰዎች ለማስተላለፍ የተደረገ ስምምነት"
+  },
+  "document_number": null,
+  "date": "2021-10-11",
+  "date_ethiopian": "ጥቅምት1፥ 2017 ዓ.ም",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/treaty-on-transfer-of-sentenced-persons-between-the-federal-democratic-republic-of-ethiopia-and-the-federative-republic-of-brazil/",
+    "canonical": "https://justice.gov.et/am/treaty/treaty-on-transfer-of-sentenced-persons-between-the-federal-democratic-republic-of-ethiopia-and-the-federative-republic-of-brazil/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/10/Ethio-Brazil-Transfer-of-Sentenced-Persons-Treaty.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Law",
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4587,
+      4575,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/10/Ethio-Brazil-Transfer-of-Sentenced-Persons-Treaty.pdf",
+    "source": "catalog",
+    "file": "treaty/2021/22036-treaty-on-transfer-of-sentenced-persons-between-the-federal/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3364473,
+    "sha256": "dd5f39c398b605a7d845bf6fa0a8dbb6608ba5394d6506bdb5f6fb97bb953239"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22036,
+    "path": "/treaty/treaty-on-transfer-of-sentenced-persons-between-the-federal-democratic-republic-of-ethiopia-and-the-federative-republic-of-brazil/",
+    "featured_media": 22037,
+    "modified": "2025-04-22T19:54:50"
+  },
+  "paths": {
+    "dir": "treaty/2021/22036-treaty-on-transfer-of-sentenced-persons-between-the-federal",
+    "pdf": "treaty/2021/22036-treaty-on-transfer-of-sentenced-persons-between-the-federal/source.pdf",
+    "metadata": "treaty/2021/22036-treaty-on-transfer-of-sentenced-persons-between-the-federal/metadata.json",
+    "text": "treaty/2021/22036-treaty-on-transfer-of-sentenced-persons-between-the-federal/text.txt",
+    "content": "treaty/2021/22036-treaty-on-transfer-of-sentenced-persons-between-the-federal/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:10.410Z",
+  "content": {
+    "file": "treaty/2021/22036-treaty-on-transfer-of-sentenced-persons-between-the-federal/content.txt",
+    "chars": 892
+  }
+}

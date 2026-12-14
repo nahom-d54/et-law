@@ -1,0 +1,61 @@
+{
+  "id": 43202,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Definition of Organization, Powers and Duties of Petroleum and Energy Authority Council of Ministers (Amendment) Regulation No. 591/2026",
+    "am": "የነዳጅና ኢነርጂ ባለሥልጣን አደረጃጀት፤ ስልጣንና ተግባር (ማሻሻያ) የሚኒስትሮች ምክር ቤት ደንብ ቁጥር 591/2018"
+  },
+  "document_number": "591/2026 · 591/2018",
+  "date": "2026-07-07",
+  "date_ethiopian": "ሰኔ 30÷ 2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/definition-of-organization-powers-and-duties-of-petroleum-and-energy-authority-council-of-ministers-amendment-regulation-no-591-2026/",
+    "canonical": "https://justice.gov.et/am/law/definition-of-organization-powers-and-duties-of-petroleum-and-energy-authority-council-of-ministers-amendment-regulation-no-591-2026/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/08/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-591-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Energy & Mining"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4473,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/08/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-591-2018.pdf",
+    "source": "catalog",
+    "file": "law/2026/43202-definition-of-organization-powers-and-duties-of-petroleum-an/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 555756,
+    "sha256": "c7fab854c7c94254e0a95618be79a536278fb95bd01e055d8f385842ffcda339"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 43202,
+    "path": "/law/definition-of-organization-powers-and-duties-of-petroleum-and-energy-authority-council-of-ministers-amendment-regulation-no-591-2026/",
+    "featured_media": 43160,
+    "modified": "2026-07-07T09:00:00"
+  },
+  "paths": {
+    "dir": "law/2026/43202-definition-of-organization-powers-and-duties-of-petroleum-an",
+    "pdf": "law/2026/43202-definition-of-organization-powers-and-duties-of-petroleum-an/source.pdf",
+    "metadata": "law/2026/43202-definition-of-organization-powers-and-duties-of-petroleum-an/metadata.json",
+    "text": "law/2026/43202-definition-of-organization-powers-and-duties-of-petroleum-an/text.txt",
+    "content": "law/2026/43202-definition-of-organization-powers-and-duties-of-petroleum-an/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:00:11.060Z",
+  "content": {
+    "file": "law/2026/43202-definition-of-organization-powers-and-duties-of-petroleum-an/content.txt",
+    "chars": 444
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 22060,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Agreement Between The Federal Democratic Republic of Ethiopia and The Republic of Djibouti on Mutual Legal Assistance in Criminal Matters",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በጅቡቲ ሪፐብሊክ መካከል በወንጀል ጉዳዮች የጋራ የህግ ድጋፍ ላይ የተደረገ ስምምነት"
+  },
+  "document_number": null,
+  "date": "2017-03-17",
+  "date_ethiopian": "መጋቢት 8፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-djibouti-on-mutual-legal-assistance-in-criminal-matters-%e1%89%a0%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5/",
+    "canonical": "https://justice.gov.et/am/treaty/agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-djibouti-on-mutual-legal-assistance-in-criminal-matters-%e1%89%a0%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Djibouti-Mutual-Legal-Assistance-in-Civil-Matters-Treaty-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Criminal & Procedure",
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4454,
+      4575,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Djibouti-Mutual-Legal-Assistance-in-Civil-Matters-Treaty-1.pdf",
+    "source": "catalog",
+    "file": "treaty/2017/22060-agreement-between-the-federal-democratic-republic-of-ethiopi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4859947,
+    "sha256": "1dcd99adc3619f8da78fbac5cb6259f229d1dbe63b9d07a031f8456f6c85bb4a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22060,
+    "path": "/treaty/agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-djibouti-on-mutual-legal-assistance-in-criminal-matters-%e1%89%a0%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5/",
+    "featured_media": 22061,
+    "modified": "2025-04-22T19:54:00"
+  },
+  "paths": {
+    "dir": "treaty/2017/22060-agreement-between-the-federal-democratic-republic-of-ethiopi",
+    "pdf": "treaty/2017/22060-agreement-between-the-federal-democratic-republic-of-ethiopi/source.pdf",
+    "metadata": "treaty/2017/22060-agreement-between-the-federal-democratic-republic-of-ethiopi/metadata.json",
+    "text": "treaty/2017/22060-agreement-between-the-federal-democratic-republic-of-ethiopi/text.txt",
+    "content": "treaty/2017/22060-agreement-between-the-federal-democratic-republic-of-ethiopi/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:09.104Z",
+  "content": {
+    "file": "treaty/2017/22060-agreement-between-the-federal-democratic-republic-of-ethiopi/content.txt",
+    "chars": 612
+  }
+}

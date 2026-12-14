@@ -1,0 +1,63 @@
+{
+  "id": 42907,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Regulation No 584/2026 the Council of Ministers Regulation to Determine the Organization, Power and Duty of Ethiopian Competency and Management Institute",
+    "am": "የኢትዮጵያ የብቃትና ሥራ አመራር ኢንስቲትዩት አደረጃጀት፣ሥልጣን እና ተግባር ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ ቁጥር 584/2018"
+  },
+  "document_number": "REGULATION No 584/2026 · 584/2018",
+  "date": "2026-06-18",
+  "date_ethiopian": "የካቲት 02÷2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/regulation-no-584-2026-the-council-of-ministers-regulation-to-determine-the-organization-power-and-duty-of-ethiopian/",
+    "canonical": "https://justice.gov.et/am/law/regulation-no-584-2026-the-council-of-ministers-regulation-to-determine-the-organization-power-and-duty-of-ethiopian/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-584-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Public Service & Governance",
+      "Public Service Employment"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4443,
+      4566,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/06/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-584-2018.pdf",
+    "source": "catalog",
+    "file": "law/2026/42907-regulation-no-584-2026-the-council-of-ministers-regulation-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 944800,
+    "sha256": "d7a78bad7ca64ff1c8c0a3f418047b5249b6dba6498665587f6f62a19015d700"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 42907,
+    "path": "/law/regulation-no-584-2026-the-council-of-ministers-regulation-to-determine-the-organization-power-and-duty-of-ethiopian/",
+    "featured_media": 42909,
+    "modified": "2026-10-23T19:12:19"
+  },
+  "paths": {
+    "dir": "law/2026/42907-regulation-no-584-2026-the-council-of-ministers-regulation-t",
+    "pdf": "law/2026/42907-regulation-no-584-2026-the-council-of-ministers-regulation-t/source.pdf",
+    "metadata": "law/2026/42907-regulation-no-584-2026-the-council-of-ministers-regulation-t/metadata.json",
+    "text": "law/2026/42907-regulation-no-584-2026-the-council-of-ministers-regulation-t/text.txt",
+    "content": "law/2026/42907-regulation-no-584-2026-the-council-of-ministers-regulation-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T18:59:52.456Z",
+  "content": {
+    "file": "law/2026/42907-regulation-no-584-2026-the-council-of-ministers-regulation-t/content.txt",
+    "chars": 407
+  }
+}

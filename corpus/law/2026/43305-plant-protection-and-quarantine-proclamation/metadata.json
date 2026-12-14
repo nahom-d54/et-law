@@ -1,0 +1,67 @@
+{
+  "id": 43305,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Plant Protection and Quarantine Proclamation No 1400/2026",
+    "am": "የዕፅዋት ጥበቃና ኳራንቲን አዋጅ ቁጥር 1400/2018"
+  },
+  "document_number": "1400/2026 · 1400/2018",
+  "date": "2026-09-23",
+  "date_ethiopian": "ሚያዝያ 29÷2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/plant-protection-and-quarantine-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/plant-protection-and-quarantine-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/09/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1400-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Agriculture",
+      "Biodiversity & Conservation",
+      "Environmental Law & Regulations",
+      "Land & Environment"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4217,
+      4600,
+      4580,
+      4456,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/09/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1400-2018.pdf",
+    "source": "catalog",
+    "file": "law/2026/43305-plant-protection-and-quarantine-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1139076,
+    "sha256": "745c049aca6134f276e9883ef334a8d3ba864d67e176e57a3b5ebd765829428c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 43305,
+    "path": "/law/plant-protection-and-quarantine-proclamation/",
+    "featured_media": 44159,
+    "modified": "2026-11-17T13:57:40"
+  },
+  "paths": {
+    "dir": "law/2026/43305-plant-protection-and-quarantine-proclamation",
+    "pdf": "law/2026/43305-plant-protection-and-quarantine-proclamation/source.pdf",
+    "metadata": "law/2026/43305-plant-protection-and-quarantine-proclamation/metadata.json",
+    "text": "law/2026/43305-plant-protection-and-quarantine-proclamation/text.txt",
+    "content": "law/2026/43305-plant-protection-and-quarantine-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:00:44.192Z",
+  "content": {
+    "file": "law/2026/43305-plant-protection-and-quarantine-proclamation/content.txt",
+    "chars": 853
+  }
+}

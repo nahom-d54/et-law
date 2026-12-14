@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/federal-government-revenues-board-establishment-proclamation/",
     "canonical": "https://justice.gov.et/am/law/federal-government-revenues-board-establishment-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-5-1987.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-5-1987.pdf",
+    "source": "catalog",
+    "file": "law/1995/8300-federal-government-revenues-board-establishment-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1065404,
+    "sha256": "360aac755b3e89011e1be4efd70213b1cf20b36dcc33b342210a1e1ca3f09f9f"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/1995/8300-federal-government-revenues-board-establishment-proclamation/text.txt",
     "content": "law/1995/8300-federal-government-revenues-board-establishment-proclamation/content.txt"
   },
-  "fetched_at": "2026-12-14T15:51:38.670Z",
+  "fetched_at": "2026-12-14T18:57:50.476Z",
   "content": {
     "file": "law/1995/8300-federal-government-revenues-board-establishment-proclamation/content.txt",
     "chars": 228
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

@@ -1,0 +1,79 @@
+{
+  "id": 44506,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "CARBON MARKET PROCLAMATION No. 1436/2026",
+    "am": "የካርበን ገበያ አዋጅ ቁጥር 1436/2018"
+  },
+  "document_number": "1436/2026 · 1436/2018",
+  "date": "2026-11-06",
+  "date_ethiopian": "ነሐሴ 28÷2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/%e1%8b%a8%e1%8a%ab%e1%88%ad%e1%89%a0%e1%8a%95-%e1%8c%88%e1%89%a0%e1%8b%ab-%e1%8a%a0%e1%8b%8b%e1%8c%85-%e1%89%81%e1%8c%a5%e1%88%ad-1436-2018carbon-market-proclamation-no-1436-2026/",
+    "canonical": "https://justice.gov.et/am/law/%e1%8b%a8%e1%8a%ab%e1%88%ad%e1%89%a0%e1%8a%95-%e1%8c%88%e1%89%a0%e1%8b%ab-%e1%8a%a0%e1%8b%8b%e1%8c%85-%e1%89%81%e1%8c%a5%e1%88%ad-1436-2018carbon-market-proclamation-no-1436-2026/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1436-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Environment",
+      "Environment & Natural Resources",
+      "Environment & Rural Development",
+      "Environmental Law & Regulations",
+      "Environmental Management",
+      "Environmental Protection & Sustainability",
+      "International & Regional",
+      "Land & Environment",
+      "Renewable and Environmental Technologies",
+      "Science & Technology"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4202,
+      4500,
+      4511,
+      4580,
+      4957,
+      4476,
+      4459,
+      4456,
+      4766,
+      4518,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1436-2018.pdf",
+    "source": "catalog",
+    "file": "law/2026/44506-1436-2018carbon-market-proclamation-no-1436-2026/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1475794,
+    "sha256": "1e8478c89b23d7e5bc32e6edfad9fb18b910a0272ec83d46ef75a7482bf66c8f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44506,
+    "path": "/law/%e1%8b%a8%e1%8a%ab%e1%88%ad%e1%89%a0%e1%8a%95-%e1%8c%88%e1%89%a0%e1%8b%ab-%e1%8a%a0%e1%8b%8b%e1%8c%85-%e1%89%81%e1%8c%a5%e1%88%ad-1436-2018carbon-market-proclamation-no-1436-2026/",
+    "featured_media": null,
+    "modified": "2026-11-06T14:55:58"
+  },
+  "paths": {
+    "dir": "law/2026/44506-1436-2018carbon-market-proclamation-no-1436-2026",
+    "pdf": "law/2026/44506-1436-2018carbon-market-proclamation-no-1436-2026/source.pdf",
+    "metadata": "law/2026/44506-1436-2018carbon-market-proclamation-no-1436-2026/metadata.json",
+    "text": "law/2026/44506-1436-2018carbon-market-proclamation-no-1436-2026/text.txt",
+    "content": "law/2026/44506-1436-2018carbon-market-proclamation-no-1436-2026/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:01.012Z",
+  "content": {
+    "file": "law/2026/44506-1436-2018carbon-market-proclamation-no-1436-2026/content.txt",
+    "chars": 686
+  }
+}

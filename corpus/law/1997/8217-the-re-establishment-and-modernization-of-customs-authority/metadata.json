@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/the-re-establishment-and-modernization-of-customs-authority-proclamation/",
     "canonical": "https://justice.gov.et/am/law/the-re-establishment-and-modernization-of-customs-authority-proclamation/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-60-1989.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-60-1989.pdf",
+    "source": "catalog",
+    "file": "law/1997/8217-the-re-establishment-and-modernization-of-customs-authority/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2991509,
+    "sha256": "dd5846dd0bff3da5fd47266adfdadc63af9d53df738348334b5a035cf32377b3"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/1997/8217-the-re-establishment-and-modernization-of-customs-authority/text.txt",
     "content": "law/1997/8217-the-re-establishment-and-modernization-of-customs-authority/content.txt"
   },
-  "fetched_at": "2026-12-14T15:52:27.946Z",
+  "fetched_at": "2026-12-14T18:57:52.287Z",
   "content": {
     "file": "law/1997/8217-the-re-establishment-and-modernization-of-customs-authority/content.txt",
     "chars": 972
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

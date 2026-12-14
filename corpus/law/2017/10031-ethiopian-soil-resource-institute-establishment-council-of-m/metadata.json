@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/ethiopian-soil-resource-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-418-2017/",
     "canonical": "https://justice.gov.et/am/law/ethiopian-soil-resource-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-418-2017/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-418-2010.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -38,7 +38,14 @@
       4522
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-418-2010.pdf",
+    "source": "catalog",
+    "file": "law/2017/10031-ethiopian-soil-resource-institute-establishment-council-of-m/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 336783,
+    "sha256": "9719aa1fffb2ef30cd6416ed1528dd7aba99f4b1da1a163091aceb7f45b5baa0"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -54,10 +61,9 @@
     "text": "law/2017/10031-ethiopian-soil-resource-institute-establishment-council-of-m/text.txt",
     "content": "law/2017/10031-ethiopian-soil-resource-institute-establishment-council-of-m/content.txt"
   },
-  "fetched_at": "2026-12-14T16:13:57.554Z",
+  "fetched_at": "2026-12-14T18:58:36.538Z",
   "content": {
     "file": "law/2017/10031-ethiopian-soil-resource-institute-establishment-council-of-m/content.txt",
     "chars": 1688
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

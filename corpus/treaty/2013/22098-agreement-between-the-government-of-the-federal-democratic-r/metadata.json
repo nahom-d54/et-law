@@ -1,0 +1,62 @@
+{
+  "id": 22098,
+  "type": "treaty",
+  "type_label": "Treaty",
+  "titles": {
+    "en": "Agreement Between The Government of the Federal Democratic Republic of Ethiopia and The Government of the Republic of The Sudan on Mutual Legal Assistance in Criminal Matters",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በሱዳን ሪፐብሊክ መንግስት መካከል በወንጀል ጉዳዮች የጋራ የህግ ድጋፍ ላይ የተደረገ ስምምነት"
+  },
+  "document_number": null,
+  "date": "2013-12-04",
+  "date_ethiopian": "ህዳር 25፥ 2006 ዓ.ም",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/treaty/agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-the-sudan-on-mutual-legal-assistance-in-criminal-matters/",
+    "canonical": "https://justice.gov.et/am/treaty/agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-the-sudan-on-mutual-legal-assistance-in-criminal-matters/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Sudan-Mutual-Legal-Assistance-in-Civil-Matters-Treaty.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Law",
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4587,
+      4575,
+      4460
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/Ethio-Sudan-Mutual-Legal-Assistance-in-Civil-Matters-Treaty.pdf",
+    "source": "catalog",
+    "file": "treaty/2013/22098-agreement-between-the-government-of-the-federal-democratic-r/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7033443,
+    "sha256": "d74f85ead7bc0ba8a7efc5d0bc660b95219a9d8cfa7bb747397eb1684518cba8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22098,
+    "path": "/treaty/agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-the-sudan-on-mutual-legal-assistance-in-criminal-matters/",
+    "featured_media": 22099,
+    "modified": "2025-04-22T19:46:00"
+  },
+  "paths": {
+    "dir": "treaty/2013/22098-agreement-between-the-government-of-the-federal-democratic-r",
+    "pdf": "treaty/2013/22098-agreement-between-the-government-of-the-federal-democratic-r/source.pdf",
+    "metadata": "treaty/2013/22098-agreement-between-the-government-of-the-federal-democratic-r/metadata.json",
+    "text": "treaty/2013/22098-agreement-between-the-government-of-the-federal-democratic-r/text.txt",
+    "content": "treaty/2013/22098-agreement-between-the-government-of-the-federal-democratic-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:06.763Z",
+  "content": {
+    "file": "treaty/2013/22098-agreement-between-the-government-of-the-federal-democratic-r/content.txt",
+    "chars": 655
+  }
+}

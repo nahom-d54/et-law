@@ -1,0 +1,67 @@
+{
+  "id": 44481,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A PROCLAMATION TO RATIFY THE LOAN AGREEMENT BETWEEN THE FEDERAL DEMOCRATIC REPUBLIC OF ETHIOPIA AND INTERNATIONAL DEVELOPMENT ASSOCIATIONPROCLAMATION No. 1424/2026",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በዓለም አቀፍ የልማት ማህበር መካከል የተደረገውን የብድር ስምምነት ለማፅደቅ የወጣ አዋጅ ቁጥር 1424/2018"
+  },
+  "document_number": "1424/2026 · 1424/2018",
+  "date": "2026-11-06",
+  "date_ethiopian": "ሐምሌ 28÷2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/%e1%89%a0%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%8d%8c%e1%8b%b4%e1%88%ab%e1%88%8b%e1%8b%8a-%e1%8b%b2%e1%88%9e%e1%8a%ad%e1%88%ab%e1%88%b2%e1%8b%ab%e1%8b%8a-%e1%88%aa%e1%8d%90%e1%89%a5-2/",
+    "canonical": "https://justice.gov.et/am/law/%e1%89%a0%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%8d%8c%e1%8b%b4%e1%88%ab%e1%88%8b%e1%8b%8a-%e1%8b%b2%e1%88%9e%e1%8a%ad%e1%88%ab%e1%88%b2%e1%8b%ab%e1%8b%8a-%e1%88%aa%e1%8d%90%e1%89%a5-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/11/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1424-2018-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Financial Management",
+      "International & Regional",
+      "Loan and Development Programs",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4883,
+      4459,
+      26026,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/11/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1424-2018-1.pdf",
+    "source": "catalog",
+    "file": "law/2026/44481-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 500065,
+    "sha256": "cf63433048771a59ccc1d9fccc02d6b7a018f278ecce0ac2af8c9efcf62e4fdf"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 44481,
+    "path": "/law/%e1%89%a0%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%8d%8c%e1%8b%b4%e1%88%ab%e1%88%8b%e1%8b%8a-%e1%8b%b2%e1%88%9e%e1%8a%ad%e1%88%ab%e1%88%b2%e1%8b%ab%e1%8b%8a-%e1%88%aa%e1%8d%90%e1%89%a5-2/",
+    "featured_media": null,
+    "modified": "2026-11-06T11:44:14"
+  },
+  "paths": {
+    "dir": "law/2026/44481-2",
+    "pdf": "law/2026/44481-2/source.pdf",
+    "metadata": "law/2026/44481-2/metadata.json",
+    "text": "law/2026/44481-2/text.txt",
+    "content": "law/2026/44481-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:01:00.565Z",
+  "content": {
+    "file": "law/2026/44481-2/content.txt",
+    "chars": 600
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 43334,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Bilateral Air Service Agreement Between the Government of the Federal Democratic Republic of Ethiopia and the Government of the Republic of Sierra Leone Proclamation No 1417/2026",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግሥትና እና በሴራሊዮን ሪፐብሊክ መንግሥት መካከል የተፈረመዉን የሁለትዮሽ የአየር አገልግሎት ስምምነት ለማጽደቂያ የወጣ አዋጅ ቁጥር 1417/2018"
+  },
+  "document_number": "1417/2026 · 1417/2018",
+  "date": "2026-09-23",
+  "date_ethiopian": "ሐምሌ 03÷2018",
+  "ethiopian_year": 2018,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-bilateral-air-service-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-sierra-leone-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-bilateral-air-service-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-sierra-leone-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/09/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1417-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Transport & Aviation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4472,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/09/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1417-2018.pdf",
+    "source": "catalog",
+    "file": "law/2026/43334-a-proclamation-to-ratify-the-bilateral-air-service-agreement/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 437596,
+    "sha256": "226f14d58678bf07443792428393761c1f7c62b5ce365021c47c9dee3f899922"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 43334,
+    "path": "/law/a-proclamation-to-ratify-the-bilateral-air-service-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-sierra-leone-proclamation/",
+    "featured_media": 44150,
+    "modified": "2026-11-17T13:57:33"
+  },
+  "paths": {
+    "dir": "law/2026/43334-a-proclamation-to-ratify-the-bilateral-air-service-agreement",
+    "pdf": "law/2026/43334-a-proclamation-to-ratify-the-bilateral-air-service-agreement/source.pdf",
+    "metadata": "law/2026/43334-a-proclamation-to-ratify-the-bilateral-air-service-agreement/metadata.json",
+    "text": "law/2026/43334-a-proclamation-to-ratify-the-bilateral-air-service-agreement/text.txt",
+    "content": "law/2026/43334-a-proclamation-to-ratify-the-bilateral-air-service-agreement/content.txt"
+  },
+  "fetched_at": "2026-12-14T19:00:45.218Z",
+  "content": {
+    "file": "law/2026/43334-a-proclamation-to-ratify-the-bilateral-air-service-agreement/content.txt",
+    "chars": 522
+  }
+}

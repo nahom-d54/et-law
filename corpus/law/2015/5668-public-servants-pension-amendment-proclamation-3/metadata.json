@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/public-servants-pension-amendment-proclamation-3/",
     "canonical": "https://justice.gov.et/am/law/public-servants-pension-amendment-proclamation-3/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-907-2007.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -32,7 +32,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-907-2007.pdf",
+    "source": "catalog",
+    "file": "law/2015/5668-public-servants-pension-amendment-proclamation-3/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4522039,
+    "sha256": "3fc85a85b8c655aa0093114382dc99497baf5fbf9f5bb1d28de8d01e69058a48"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -48,10 +55,9 @@
     "text": "law/2015/5668-public-servants-pension-amendment-proclamation-3/text.txt",
     "content": "law/2015/5668-public-servants-pension-amendment-proclamation-3/content.txt"
   },
-  "fetched_at": "2026-12-14T16:11:20.733Z",
+  "fetched_at": "2026-12-14T18:58:19.045Z",
   "content": {
     "file": "law/2015/5668-public-servants-pension-amendment-proclamation-3/content.txt",
     "chars": 251
-  },
-  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+  }
 }

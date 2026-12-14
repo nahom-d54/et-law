@@ -14,7 +14,7 @@
   "urls": {
     "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-3/",
     "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-international-development-association-3/",
-    "pdf": null
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/725.pdf"
   },
   "taxonomies": {
     "law_types": [
@@ -30,7 +30,14 @@
       17
     ]
   },
-  "attachment": null,
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/725.pdf",
+    "source": "catalog",
+    "file": "law/2011/35986-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 164620,
+    "sha256": "cde0b94d0216292655f2ce3b3905323d0c4d3ccdc8d76f0efc3e7d6753c552a5"
+  },
   "text": null,
   "source": {
     "catalog": "source.json",
@@ -46,10 +53,9 @@
     "text": "law/2011/35986-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/text.txt",
     "content": "law/2011/35986-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/content.txt"
   },
-  "fetched_at": "2026-12-14T16:07:08.932Z",
+  "fetched_at": "2026-12-14T18:58:14.573Z",
   "content": {
     "file": "law/2011/35986-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/content.txt",
     "chars": 849
-  },
-  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+  }
 }
