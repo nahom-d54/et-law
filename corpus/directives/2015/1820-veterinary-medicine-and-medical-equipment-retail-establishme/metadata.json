@@ -1,0 +1,66 @@
+{
+  "id": 1820,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Veterinary Medicine and Medical Equipment Retail Establishment Qualification Certificate Issuance (Directive No. 462/2013)",
+    "am": "የእንስሳት መድኃኒትና የህክምና መገልገያ መሣሪያዎች ችርቻሮ ንግድ ተቋም የብቃት ማረጋገጫ ምስክር ወረቀት አሰጣጥ መመሪያ ቁጥር 462/2013"
+  },
+  "document_number": "462/2013",
+  "date": "2015-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/veterinary-medicine-and-medical-equipment-retail-establishment-qualification-certificate-issuance-directive-no-462-2013/",
+    "canonical": "https://justice.gov.et/am/directives/veterinary-medicine-and-medical-equipment-retail-establishment-qualification-certificate-issuance-directive-no-462-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/02/Veterinary-Medicine-and-Medical-Equipment-Retail-Establishment-Qualification-Certificate-Issuance-Directive-No.-4622013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Animal Welfare",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4573,
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/02/Veterinary-Medicine-and-Medical-Equipment-Retail-Establishment-Qualification-Certificate-Issuance-Directive-No.-4622013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2015/1820-veterinary-medicine-and-medical-equipment-retail-establishme/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 514526,
+    "sha256": "c6934c420392e5c86e49f00b1db82a64e037f7a559b5072883c744741a8befd2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1820,
+    "path": "/directives/veterinary-medicine-and-medical-equipment-retail-establishment-qualification-certificate-issuance-directive-no-462-2013/",
+    "featured_media": 32711,
+    "modified": "2025-05-06T10:49:18"
+  },
+  "paths": {
+    "dir": "directives/2015/1820-veterinary-medicine-and-medical-equipment-retail-establishme",
+    "pdf": "directives/2015/1820-veterinary-medicine-and-medical-equipment-retail-establishme/source.pdf",
+    "metadata": "directives/2015/1820-veterinary-medicine-and-medical-equipment-retail-establishme/metadata.json",
+    "text": "directives/2015/1820-veterinary-medicine-and-medical-equipment-retail-establishme/text.txt",
+    "content": "directives/2015/1820-veterinary-medicine-and-medical-equipment-retail-establishme/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:06.157Z",
+  "content": {
+    "file": "directives/2015/1820-veterinary-medicine-and-medical-equipment-retail-establishme/content.txt",
+    "chars": 853
+  }
+}

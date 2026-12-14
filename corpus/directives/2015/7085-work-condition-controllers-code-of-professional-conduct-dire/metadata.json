@@ -1,0 +1,68 @@
+{
+  "id": 7085,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Work Condition Controllers' Code of Professional Conduct Directive No. 649/2013",
+    "am": "የስራ ሁኔታ ተቆጣጣሪዎች የሙያ ሥነ-ምግባር መመሪያ ቁጥር 649/2013"
+  },
+  "document_number": "649/2013",
+  "date": "2015-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/work-condition-controllers-code-of-professional-conduct-directive-no-649-2013/",
+    "canonical": "https://justice.gov.et/am/directives/work-condition-controllers-code-of-professional-conduct-directive-no-649-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/06/Work-Condition-Controllers-Code-of-Professional-Conduct-Directive-No.-649-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights",
+      "Infrastructure & Construction",
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4771,
+      4481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/06/Work-Condition-Controllers-Code-of-Professional-Conduct-Directive-No.-649-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/7085-work-condition-controllers-code-of-professional-conduct-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1473398,
+    "sha256": "f6f0bd47bc862055040ad3bd3c2b28d6f2730c8df34036d656ff42117883737e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7085,
+    "path": "/directives/work-condition-controllers-code-of-professional-conduct-directive-no-649-2013/",
+    "featured_media": 33964,
+    "modified": "2025-05-11T15:51:49"
+  },
+  "paths": {
+    "dir": "directives/2015/7085-work-condition-controllers-code-of-professional-conduct-dire",
+    "pdf": "directives/2015/7085-work-condition-controllers-code-of-professional-conduct-dire/source.pdf",
+    "metadata": "directives/2015/7085-work-condition-controllers-code-of-professional-conduct-dire/metadata.json",
+    "text": "directives/2015/7085-work-condition-controllers-code-of-professional-conduct-dire/text.txt",
+    "content": "directives/2015/7085-work-condition-controllers-code-of-professional-conduct-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:13.184Z",
+  "content": {
+    "file": "directives/2015/7085-work-condition-controllers-code-of-professional-conduct-dire/content.txt",
+    "chars": 2342
+  }
+}

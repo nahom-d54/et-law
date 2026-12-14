@@ -1,0 +1,66 @@
+{
+  "id": 8599,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation Of Demurrage Charges For Cargo Transport Vehicles, Prepared By The Ministry of Transport Directive No. 687/2013",
+    "am": "በትራንስፖርት ሚኒስቴር የተዘጋጀ የጭነት ማመላለሻ ተሽከርካሪዎች የዲመሬጅ ክፍያ የአፈፃፀም መመሪያ ቁጥር 687/2013"
+  },
+  "document_number": "687/2013",
+  "date": "2015-04-23",
+  "date_ethiopian": "ሚያዚያ 15፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-of-demurrage-charges-for-cargo-transport-vehicles-prepared-by-the-ministry-of-transport-directive-no-687-2013/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-of-demurrage-charges-for-cargo-transport-vehicles-prepared-by-the-ministry-of-transport-directive-no-687-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/04/Implementation-of-Demurrage-Charges-for-Cargo-Transport-Vehicles-Prepared-by-the-Ministry-of-Transport-Directive-No.-687-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/04/Implementation-of-Demurrage-Charges-for-Cargo-Transport-Vehicles-Prepared-by-the-Ministry-of-Transport-Directive-No.-687-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/8599-implementation-of-demurrage-charges-for-cargo-transport-vehi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 13771631,
+    "sha256": "75ebeb9f3521217b2e6c4c58a020d2781b83727963bcb3da17293f322e60abe7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8599,
+    "path": "/directives/implementation-of-demurrage-charges-for-cargo-transport-vehicles-prepared-by-the-ministry-of-transport-directive-no-687-2013/",
+    "featured_media": 11680,
+    "modified": "2025-04-04T07:09:21"
+  },
+  "paths": {
+    "dir": "directives/2015/8599-implementation-of-demurrage-charges-for-cargo-transport-vehi",
+    "pdf": "directives/2015/8599-implementation-of-demurrage-charges-for-cargo-transport-vehi/source.pdf",
+    "metadata": "directives/2015/8599-implementation-of-demurrage-charges-for-cargo-transport-vehi/metadata.json",
+    "text": "directives/2015/8599-implementation-of-demurrage-charges-for-cargo-transport-vehi/text.txt",
+    "content": "directives/2015/8599-implementation-of-demurrage-charges-for-cargo-transport-vehi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:11.621Z",
+  "content": {
+    "file": "directives/2015/8599-implementation-of-demurrage-charges-for-cargo-transport-vehi/content.txt",
+    "chars": 608
+  }
+}

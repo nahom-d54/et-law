@@ -1,0 +1,64 @@
+{
+  "id": 1505,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Mandatory Tariff Information Delivery Directive No. 152/2013",
+    "am": "የአስገዳጅ ታሪፍ መረጃ አሰጣጥ መመሪያ ቁጥር 152/2013"
+  },
+  "document_number": "152/2013",
+  "date": "2016-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/mandatory-tariff-information-delivery-directive-no-152-2013/",
+    "canonical": "https://justice.gov.et/am/directives/mandatory-tariff-information-delivery-directive-no-152-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/09/Mandatory-Tariff-Information-Delivery-Directive-No.-152-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/09/Mandatory-Tariff-Information-Delivery-Directive-No.-152-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1505-mandatory-tariff-information-delivery-directive-no-152-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 12513851,
+    "sha256": "cacfcc3ec20e6881c0a3d53b339b5bea80257fdae0a3b6df76af1f800fce1300"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1505,
+    "path": "/directives/mandatory-tariff-information-delivery-directive-no-152-2013/",
+    "featured_media": 23414,
+    "modified": "2025-04-09T23:52:32"
+  },
+  "paths": {
+    "dir": "directives/2016/1505-mandatory-tariff-information-delivery-directive-no-152-2013",
+    "pdf": "directives/2016/1505-mandatory-tariff-information-delivery-directive-no-152-2013/source.pdf",
+    "metadata": "directives/2016/1505-mandatory-tariff-information-delivery-directive-no-152-2013/metadata.json",
+    "text": "directives/2016/1505-mandatory-tariff-information-delivery-directive-no-152-2013/text.txt",
+    "content": "directives/2016/1505-mandatory-tariff-information-delivery-directive-no-152-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:37.179Z",
+  "content": {
+    "file": "directives/2016/1505-mandatory-tariff-information-delivery-directive-no-152-2013/content.txt",
+    "chars": 653
+  }
+}

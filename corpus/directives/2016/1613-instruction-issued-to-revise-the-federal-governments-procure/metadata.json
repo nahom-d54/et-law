@@ -1,0 +1,60 @@
+{
+  "id": 1613,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Instruction Issued to Revise the Federal Governments Procurement Execution (Directive No. 260/2013)",
+    "am": "የፌዴራል መንግሥት የግዥ አፈፃፀም መመሪያን እንደገና ለማሻሻል የወጣ መመሪያ ቁጥር 260/2013"
+  },
+  "document_number": "260/2013",
+  "date": "2016-12-13",
+  "date_ethiopian": "ታኅሣሥ 4፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/instruction-issued-to-revise-the-federal-governments-procurement-execution-guideline-no-260-2013/",
+    "canonical": "https://justice.gov.et/am/directives/instruction-issued-to-revise-the-federal-governments-procurement-execution-guideline-no-260-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/12/Instruction-Issued-to-Revise-the-Federal-Governments-Procurement-Execution-Directive-No.-260-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/12/Instruction-Issued-to-Revise-the-Federal-Governments-Procurement-Execution-Directive-No.-260-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1613-instruction-issued-to-revise-the-federal-governments-procure/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 775393,
+    "sha256": "44a1f3454ecca9cdd10d80f36d5019c910c51256bc33538599f46eb15a182151"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1613,
+    "path": "/directives/instruction-issued-to-revise-the-federal-governments-procurement-execution-guideline-no-260-2013/",
+    "featured_media": 24649,
+    "modified": "2025-04-11T21:49:06"
+  },
+  "paths": {
+    "dir": "directives/2016/1613-instruction-issued-to-revise-the-federal-governments-procure",
+    "pdf": "directives/2016/1613-instruction-issued-to-revise-the-federal-governments-procure/source.pdf",
+    "metadata": "directives/2016/1613-instruction-issued-to-revise-the-federal-governments-procure/metadata.json",
+    "text": "directives/2016/1613-instruction-issued-to-revise-the-federal-governments-procure/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:24:42.879Z"
+}

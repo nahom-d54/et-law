@@ -1,0 +1,66 @@
+{
+  "id": 1870,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Performance Directive on the Transfer of Government Development Organizations to Private Ownership Through Negotiated Sale (Directive No. 512/2013)",
+    "am": "የመንግስት የልማት ድርጅቶችን በድርድር ሽያጭ ወደ ግል ይዞታ ስለማዛወር የአፈጻጸም መመሪያ ቁጥር 512/2013"
+  },
+  "document_number": "512/2013",
+  "date": "2016-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/performance-directive-on-the-transfer-of-government-development-organizations-to-private-ownership-through-512-2013/",
+    "canonical": "https://justice.gov.et/am/directives/performance-directive-on-the-transfer-of-government-development-organizations-to-private-ownership-through-512-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/08/512-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/08/512-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1870-performance-directive-on-the-transfer-of-government-developm/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 199710,
+    "sha256": "eaa72016f9def8a3b5b57021458a46bfba8553bfd7d572e1f41c0d4e0a738034"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1870,
+    "path": "/directives/performance-directive-on-the-transfer-of-government-development-organizations-to-private-ownership-through-512-2013/",
+    "featured_media": 33368,
+    "modified": "2025-05-08T08:57:18"
+  },
+  "paths": {
+    "dir": "directives/2016/1870-performance-directive-on-the-transfer-of-government-developm",
+    "pdf": "directives/2016/1870-performance-directive-on-the-transfer-of-government-developm/source.pdf",
+    "metadata": "directives/2016/1870-performance-directive-on-the-transfer-of-government-developm/metadata.json",
+    "text": "directives/2016/1870-performance-directive-on-the-transfer-of-government-developm/text.txt",
+    "content": "directives/2016/1870-performance-directive-on-the-transfer-of-government-developm/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:36.522Z",
+  "content": {
+    "file": "directives/2016/1870-performance-directive-on-the-transfer-of-government-developm/content.txt",
+    "chars": 434
+  }
+}

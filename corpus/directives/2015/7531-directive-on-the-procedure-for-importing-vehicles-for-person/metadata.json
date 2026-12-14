@@ -1,0 +1,66 @@
+{
+  "id": 7531,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Procedure for Importing Vehicles for Persons with Mobility Disabilities (Directive No. 670/2013)",
+    "am": "የመንቀሳቀስ ችግር ላለባቸው ተሽከርካሪን ከውጭ ወደ ሀገር ውስጥ ለማስገባት የወጣ የአሰራር መመሪያ ቁጥር 670/2013"
+  },
+  "document_number": "670/2013",
+  "date": "2015-10-21",
+  "date_ethiopian": "ጥቅምት 10፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-procedure-for-importing-vehicles-for-persons-with-mobility-disabilities-directive-no-670-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-procedure-for-importing-vehicles-for-persons-with-mobility-disabilities-directive-no-670-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/10/Directive-on-the-Procedure-for-Importing-Vehicles-for-Persons-with-Mobility-Disabilities-Directive-No.-670-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations",
+      "Social Inclusion & Equity"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      27386,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/10/Directive-on-the-Procedure-for-Importing-Vehicles-for-Persons-with-Mobility-Disabilities-Directive-No.-670-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/7531-directive-on-the-procedure-for-importing-vehicles-for-person/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4375248,
+    "sha256": "8cd49503b6dd1e7c41827420312e457c8bf5c3d7eec4086294477c90e56b0096"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7531,
+    "path": "/directives/directive-on-the-procedure-for-importing-vehicles-for-persons-with-mobility-disabilities-directive-no-670-2013/",
+    "featured_media": 13787,
+    "modified": "2025-04-18T12:13:11"
+  },
+  "paths": {
+    "dir": "directives/2015/7531-directive-on-the-procedure-for-importing-vehicles-for-person",
+    "pdf": "directives/2015/7531-directive-on-the-procedure-for-importing-vehicles-for-person/source.pdf",
+    "metadata": "directives/2015/7531-directive-on-the-procedure-for-importing-vehicles-for-person/metadata.json",
+    "text": "directives/2015/7531-directive-on-the-procedure-for-importing-vehicles-for-person/text.txt",
+    "content": "directives/2015/7531-directive-on-the-procedure-for-importing-vehicles-for-person/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:19.635Z",
+  "content": {
+    "file": "directives/2015/7531-directive-on-the-procedure-for-importing-vehicles-for-person/content.txt",
+    "chars": 302
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1585,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Information Network Security Agency Special Procurement Guidelines (Directive No. 232/2013)",
+    "am": "የኢንፎርሜሽን መረብ ደህንነት ኤጀንሲ ልዩ የግዥ አፈፃፀም መመሪያ ቁጥር 232/2013"
+  },
+  "document_number": "232/2013",
+  "date": "2016-01-13",
+  "date_ethiopian": "ጥር 4፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/information-network-security-agency-special-procurement-directive-no-232-2013/",
+    "canonical": "https://justice.gov.et/am/directives/information-network-security-agency-special-procurement-directive-no-232-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/01/Information-Network-Security-Agency-Special-Procurement-Guidelines-Directive-No.-232-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communication Technology (ICT)",
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4762,
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/01/Information-Network-Security-Agency-Special-Procurement-Guidelines-Directive-No.-232-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1585-information-network-security-agency-special-procurement-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 520250,
+    "sha256": "b11c16485f5e2f77dc09375b92552e92e8783f84727791ab62436da291e63ca3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1585,
+    "path": "/directives/information-network-security-agency-special-procurement-directive-no-232-2013/",
+    "featured_media": 24011,
+    "modified": "2025-04-10T16:40:51"
+  },
+  "paths": {
+    "dir": "directives/2016/1585-information-network-security-agency-special-procurement-dire",
+    "pdf": "directives/2016/1585-information-network-security-agency-special-procurement-dire/source.pdf",
+    "metadata": "directives/2016/1585-information-network-security-agency-special-procurement-dire/metadata.json",
+    "text": "directives/2016/1585-information-network-security-agency-special-procurement-dire/text.txt",
+    "content": "directives/2016/1585-information-network-security-agency-special-procurement-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:22.073Z",
+  "content": {
+    "file": "directives/2016/1585-information-network-security-agency-special-procurement-dire/content.txt",
+    "chars": 328
+  }
+}

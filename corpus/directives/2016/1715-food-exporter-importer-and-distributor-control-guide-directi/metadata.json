@@ -1,0 +1,64 @@
+{
+  "id": 1715,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Food Exporter, Importer and Distributor Control Guide (Directive No. 357/2013)",
+    "am": "የምግብ ላኪ፣ አስመጪና አከፋፋይ ቁጥጥር (መመሪያ ቁጥር 357/2013)"
+  },
+  "document_number": "357/2013",
+  "date": "2016-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/food-exporter-importer-and-distributor-control-guide-directive-no-357-2013/",
+    "canonical": "https://justice.gov.et/am/directives/food-exporter-importer-and-distributor-control-guide-directive-no-357-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/07/Food-Exporter-Importer-and-Distributor-Control-Guide-Directive-No.-357-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Food & Nutrition"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4774,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/07/Food-Exporter-Importer-and-Distributor-Control-Guide-Directive-No.-357-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1715-food-exporter-importer-and-distributor-control-guide-directi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3288747,
+    "sha256": "94cf8b2c5e7993c1f930b400d44380b87159b9467ebb91ad50012e7d06c4b7c3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1715,
+    "path": "/directives/food-exporter-importer-and-distributor-control-guide-directive-no-357-2013/",
+    "featured_media": 23684,
+    "modified": "2025-04-10T02:16:29"
+  },
+  "paths": {
+    "dir": "directives/2016/1715-food-exporter-importer-and-distributor-control-guide-directi",
+    "pdf": "directives/2016/1715-food-exporter-importer-and-distributor-control-guide-directi/source.pdf",
+    "metadata": "directives/2016/1715-food-exporter-importer-and-distributor-control-guide-directi/metadata.json",
+    "text": "directives/2016/1715-food-exporter-importer-and-distributor-control-guide-directi/text.txt",
+    "content": "directives/2016/1715-food-exporter-importer-and-distributor-control-guide-directi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:31.960Z",
+  "content": {
+    "file": "directives/2016/1715-food-exporter-importer-and-distributor-control-guide-directi/content.txt",
+    "chars": 523
+  }
+}

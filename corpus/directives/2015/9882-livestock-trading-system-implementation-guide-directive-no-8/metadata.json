@@ -1,0 +1,64 @@
+{
+  "id": 9882,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Livestock Trading System Implementation Guide (Directive No. 869/2014)",
+    "am": "የቁም እንስሳት ግብይት ሥርዓት አፈጻጸም መመሪያ ቁጥር 869/2014"
+  },
+  "document_number": "869/2014",
+  "date": "2015-03-09",
+  "date_ethiopian": "የካቲት 30፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/livestock-trading-system-implementation-guide-directive-no-869-2014/",
+    "canonical": "https://justice.gov.et/am/directives/livestock-trading-system-implementation-guide-directive-no-869-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/03/Livestock-Trading-System-Implementation-Guide-Directive-No.-869-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/03/Livestock-Trading-System-Implementation-Guide-Directive-No.-869-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2015/9882-livestock-trading-system-implementation-guide-directive-no-8/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2991406,
+    "sha256": "bd5b70d86dd781a1eaaedf77e924df125081dd26f2fe4098c539de27c60af44c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9882,
+    "path": "/directives/livestock-trading-system-implementation-guide-directive-no-869-2014/",
+    "featured_media": 31861,
+    "modified": "2025-05-04T23:02:28"
+  },
+  "paths": {
+    "dir": "directives/2015/9882-livestock-trading-system-implementation-guide-directive-no-8",
+    "pdf": "directives/2015/9882-livestock-trading-system-implementation-guide-directive-no-8/source.pdf",
+    "metadata": "directives/2015/9882-livestock-trading-system-implementation-guide-directive-no-8/metadata.json",
+    "text": "directives/2015/9882-livestock-trading-system-implementation-guide-directive-no-8/text.txt",
+    "content": "directives/2015/9882-livestock-trading-system-implementation-guide-directive-no-8/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:07.500Z",
+  "content": {
+    "file": "directives/2015/9882-livestock-trading-system-implementation-guide-directive-no-8/content.txt",
+    "chars": 134
+  }
+}

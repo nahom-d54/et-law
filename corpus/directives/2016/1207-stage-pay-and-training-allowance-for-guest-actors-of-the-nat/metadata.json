@@ -1,0 +1,64 @@
+{
+  "id": 1207,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Stage Pay and Training Allowance for Guest Actors of the National Theater of Ethiopia (Directive No. 61/2013)",
+    "am": "የኢትዮጵያ ብሔራዊ ቴአትር የተጋባዥ ተዋንያን የመድረክ ክፍያና የልምምድ አበል (መመሪያ ቁጥር 61/2013)"
+  },
+  "document_number": "61/2013",
+  "date": "2016-08-07",
+  "date_ethiopian": "ነሀሴ 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/stage-pay-and-training-allowance-for-guest-actors-of-the-national-theater-of-ethiopia-directive-no-61-2013/",
+    "canonical": "https://justice.gov.et/am/directives/stage-pay-and-training-allowance-for-guest-actors-of-the-national-theater-of-ethiopia-directive-no-61-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/08/Stage-Pay-and-Training-Allowance-for-Guest-Actors-of-the-National-Theater-of-Ethiopia-Directive-No.-61-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/08/Stage-Pay-and-Training-Allowance-for-Guest-Actors-of-the-National-Theater-of-Ethiopia-Directive-No.-61-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1207-stage-pay-and-training-allowance-for-guest-actors-of-the-nat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 308531,
+    "sha256": "4189fbee69b6df46642b8ed053aeeedc9aa796802d73c84363c4823600df87f2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1207,
+    "path": "/directives/stage-pay-and-training-allowance-for-guest-actors-of-the-national-theater-of-ethiopia-directive-no-61-2013/",
+    "featured_media": 33288,
+    "modified": "2025-05-07T21:11:19"
+  },
+  "paths": {
+    "dir": "directives/2016/1207-stage-pay-and-training-allowance-for-guest-actors-of-the-nat",
+    "pdf": "directives/2016/1207-stage-pay-and-training-allowance-for-guest-actors-of-the-nat/source.pdf",
+    "metadata": "directives/2016/1207-stage-pay-and-training-allowance-for-guest-actors-of-the-nat/metadata.json",
+    "text": "directives/2016/1207-stage-pay-and-training-allowance-for-guest-actors-of-the-nat/text.txt",
+    "content": "directives/2016/1207-stage-pay-and-training-allowance-for-guest-actors-of-the-nat/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:34.984Z",
+  "content": {
+    "file": "directives/2016/1207-stage-pay-and-training-allowance-for-guest-actors-of-the-nat/content.txt",
+    "chars": 653
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1767,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Kaizen Institute Job Classification, Salary Scale and Benefits Study Guide (Directive No. 409/2013)",
+    "am": "የኢትዮጵያ ከይዘን ኢንስቲትዩት የሥራ ምደባ፣ የደመወዝ ስኬልና ጥቅማ ጥቅም ጥናት (መመሪያ ቁጥር 409/2013)"
+  },
+  "document_number": "409/2013",
+  "date": "2015-12-11",
+  "date_ethiopian": "ታህሳስ 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-kaizen-institute-job-classification-salary-scale-and-benefits-study-guide-directive-no-409-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-kaizen-institute-job-classification-salary-scale-and-benefits-study-guide-directive-no-409-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/12/Ethiopian-Kaizen-Institute-Job-Classification-Salary-Scale-and-Benefits-Study-Guide-Directive-No.-409-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/12/Ethiopian-Kaizen-Institute-Job-Classification-Salary-Scale-and-Benefits-Study-Guide-Directive-No.-409-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/1767-ethiopian-kaizen-institute-job-classification-salary-scale-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1180298,
+    "sha256": "6162e84a157731c90c4343e4ccb783ad7964614ed2b5f119cc9bcb8e3aecbefd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1767,
+    "path": "/directives/ethiopian-kaizen-institute-job-classification-salary-scale-and-benefits-study-guide-directive-no-409-2013/",
+    "featured_media": 25359,
+    "modified": "2025-04-13T11:12:07"
+  },
+  "paths": {
+    "dir": "directives/2015/1767-ethiopian-kaizen-institute-job-classification-salary-scale-a",
+    "pdf": "directives/2015/1767-ethiopian-kaizen-institute-job-classification-salary-scale-a/source.pdf",
+    "metadata": "directives/2015/1767-ethiopian-kaizen-institute-job-classification-salary-scale-a/metadata.json",
+    "text": "directives/2015/1767-ethiopian-kaizen-institute-job-classification-salary-scale-a/text.txt",
+    "content": "directives/2015/1767-ethiopian-kaizen-institute-job-classification-salary-scale-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:20.638Z",
+  "content": {
+    "file": "directives/2015/1767-ethiopian-kaizen-institute-job-classification-salary-scale-a/content.txt",
+    "chars": 2768
+  }
+}

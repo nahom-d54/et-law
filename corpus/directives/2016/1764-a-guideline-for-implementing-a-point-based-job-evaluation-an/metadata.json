@@ -1,0 +1,64 @@
+{
+  "id": 1764,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Guideline for Implementing a Point-Based Job Evaluation and Grading Study (Directive 406/2013)",
+    "am": "የነጥብ የሥራ ምዘናና ደረጃ አወሳሰን ጥናትን ለመተግበር የተዘጋጀ የድልድል አፈጻጸም መመሪያ ቁጥር 406/2013"
+  },
+  "document_number": "406/2013",
+  "date": "2016-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-guideline-for-implementing-a-point-based-job-evaluation-and-grading-study-directive-406-2013/",
+    "canonical": "https://justice.gov.et/am/directives/a-guideline-for-implementing-a-point-based-job-evaluation-and-grading-study-directive-406-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/05/A-Guideline-for-Implementing-a-Point-Based-Job-Evaluation-and-Grading-Study-Directive-406-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/05/A-Guideline-for-Implementing-a-Point-Based-Job-Evaluation-and-Grading-Study-Directive-406-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1764-a-guideline-for-implementing-a-point-based-job-evaluation-an/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 277389,
+    "sha256": "f933307ede0be4f3a7a5a1432e439ecf9498bffec325849a0009fb9df9ebdb61"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1764,
+    "path": "/directives/a-guideline-for-implementing-a-point-based-job-evaluation-and-grading-study-directive-406-2013/",
+    "featured_media": 25355,
+    "modified": "2025-04-13T10:53:48"
+  },
+  "paths": {
+    "dir": "directives/2016/1764-a-guideline-for-implementing-a-point-based-job-evaluation-an",
+    "pdf": "directives/2016/1764-a-guideline-for-implementing-a-point-based-job-evaluation-an/source.pdf",
+    "metadata": "directives/2016/1764-a-guideline-for-implementing-a-point-based-job-evaluation-an/metadata.json",
+    "text": "directives/2016/1764-a-guideline-for-implementing-a-point-based-job-evaluation-an/text.txt",
+    "content": "directives/2016/1764-a-guideline-for-implementing-a-point-based-job-evaluation-an/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:29.606Z",
+  "content": {
+    "file": "directives/2016/1764-a-guideline-for-implementing-a-point-based-job-evaluation-an/content.txt",
+    "chars": 1372
+  }
+}

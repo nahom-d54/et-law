@@ -1,0 +1,66 @@
+{
+  "id": 1873,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Privatization Payment Collection for Development Organizations and Share Companies (Directive No. 515/2013)",
+    "am": "የልማት ድርጅቶችና አክስዮን ማህበራት የፕራቬታዜሽን ክፍያ አሰባሰብ መመሪያ ቁጥር 515/2013"
+  },
+  "document_number": "515/2013",
+  "date": "2016-09-06",
+  "date_ethiopian": "ጳጉሜ 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/privatization-payment-collection-for-development-organizations-and-share-companies-directive-no-515-2013/",
+    "canonical": "https://justice.gov.et/am/directives/privatization-payment-collection-for-development-organizations-and-share-companies-directive-no-515-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/09/515-%E1%8B%A8%E1%88%8D%E1%88%9B%E1%89%B5-%E1%8B%B5%E1%88%AD%E1%8C%85%E1%89%B6%E1%89%BD%E1%8A%93-%E1%8A%A0%E1%8A%AD%E1%88%B5%E1%8B%AE%E1%8A%95-%E1%88%9B%E1%88%85%E1%89%A0%E1%88%AB%E1%89%B5-%E1%8B%A8%E1%8D%95%E1%88%AB%E1%89%AC%E1%89%B3%E1%8B%9C%E1%88%BD%E1%8A%95-%E1%8A%AD%E1%8D%8D%E1%8B%AB-%E1%8A%A0%E1%88%B0%E1%89%A3%E1%88%B0%E1%89%A5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-5152013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/09/515-%E1%8B%A8%E1%88%8D%E1%88%9B%E1%89%B5-%E1%8B%B5%E1%88%AD%E1%8C%85%E1%89%B6%E1%89%BD%E1%8A%93-%E1%8A%A0%E1%8A%AD%E1%88%B5%E1%8B%AE%E1%8A%95-%E1%88%9B%E1%88%85%E1%89%A0%E1%88%AB%E1%89%B5-%E1%8B%A8%E1%8D%95%E1%88%AB%E1%89%AC%E1%89%B3%E1%8B%9C%E1%88%BD%E1%8A%95-%E1%8A%AD%E1%8D%8D%E1%8B%AB-%E1%8A%A0%E1%88%B0%E1%89%A3%E1%88%B0%E1%89%A5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-5152013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1873-privatization-payment-collection-for-development-organizatio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 279691,
+    "sha256": "d2ab03d44a427cd98dd91690d2241adb60e06b377d938ae8025ee3821e1eab84"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1873,
+    "path": "/directives/privatization-payment-collection-for-development-organizations-and-share-companies-directive-no-515-2013/",
+    "featured_media": 33371,
+    "modified": "2025-05-08T09:02:58"
+  },
+  "paths": {
+    "dir": "directives/2016/1873-privatization-payment-collection-for-development-organizatio",
+    "pdf": "directives/2016/1873-privatization-payment-collection-for-development-organizatio/source.pdf",
+    "metadata": "directives/2016/1873-privatization-payment-collection-for-development-organizatio/metadata.json",
+    "text": "directives/2016/1873-privatization-payment-collection-for-development-organizatio/text.txt",
+    "content": "directives/2016/1873-privatization-payment-collection-for-development-organizatio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:37.135Z",
+  "content": {
+    "file": "directives/2016/1873-privatization-payment-collection-for-development-organizatio/content.txt",
+    "chars": 935
+  }
+}

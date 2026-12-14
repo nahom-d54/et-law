@@ -1,0 +1,66 @@
+{
+  "id": 4910,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Guidelines for Distribution of Basic Commercial Goods to the Community (Directive No. 552/2013)",
+    "am": "የመሰረታዊ የንግድ ዕቃዎች ለህበረተሰቡ ለማሰራጨት ተሻሽሎ የወጣ መመሪያ ቁጥር 552/2013"
+  },
+  "document_number": "552/2013",
+  "date": "2016-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-guidelines-for-distribution-of-basic-commercial-goods-to-the-community-directive-number-552-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-guidelines-for-distribution-of-basic-commercial-goods-to-the-community-directive-number-552-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/05/Revised-Guidelines-for-Distribution-of-Basic-Commercial-Goods-to-the-Community-Directive-No.-552-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Social Development Programs",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4584,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/05/Revised-Guidelines-for-Distribution-of-Basic-Commercial-Goods-to-the-Community-Directive-No.-552-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/4910-revised-guidelines-for-distribution-of-basic-commercial-good/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 25634663,
+    "sha256": "ec3c7984b50e63fc03ff7b2b850e15b22b6d949a68a8761167a9ed8ed55244e0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4910,
+    "path": "/directives/revised-guidelines-for-distribution-of-basic-commercial-goods-to-the-community-directive-number-552-2013/",
+    "featured_media": 33978,
+    "modified": "2025-05-11T18:02:22"
+  },
+  "paths": {
+    "dir": "directives/2016/4910-revised-guidelines-for-distribution-of-basic-commercial-good",
+    "pdf": "directives/2016/4910-revised-guidelines-for-distribution-of-basic-commercial-good/source.pdf",
+    "metadata": "directives/2016/4910-revised-guidelines-for-distribution-of-basic-commercial-good/metadata.json",
+    "text": "directives/2016/4910-revised-guidelines-for-distribution-of-basic-commercial-good/text.txt",
+    "content": "directives/2016/4910-revised-guidelines-for-distribution-of-basic-commercial-good/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:30.749Z",
+  "content": {
+    "file": "directives/2016/4910-revised-guidelines-for-distribution-of-basic-commercial-good/content.txt",
+    "chars": 920
+  }
+}

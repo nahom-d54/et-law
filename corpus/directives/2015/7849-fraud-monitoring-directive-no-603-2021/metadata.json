@@ -1,0 +1,66 @@
+{
+  "id": 7849,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Fraud Monitoring Directive No. 603/2021",
+    "am": "የማጭበርበር ቁጥጥር መመሪያ ቁጥር 603/2021"
+  },
+  "document_number": "603/2021",
+  "date": "2015-01-01",
+  "date_ethiopian": "ታህሳስ 23፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/fraud-monitoring-directive-no-603-2021/",
+    "canonical": "https://justice.gov.et/am/directives/fraud-monitoring-directive-no-603-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/01/Fraud-Monitoring-Directive-No.-603-2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Criminal Procedure"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4485,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/01/Fraud-Monitoring-Directive-No.-603-2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2015/7849-fraud-monitoring-directive-no-603-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 437685,
+    "sha256": "85fbaf64fa9b90465af009f3e79ff52a995a28a54aee4ee10fd16f6c9c01c521"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7849,
+    "path": "/directives/fraud-monitoring-directive-no-603-2021/",
+    "featured_media": 33841,
+    "modified": "2025-05-10T23:53:11"
+  },
+  "paths": {
+    "dir": "directives/2015/7849-fraud-monitoring-directive-no-603-2021",
+    "pdf": "directives/2015/7849-fraud-monitoring-directive-no-603-2021/source.pdf",
+    "metadata": "directives/2015/7849-fraud-monitoring-directive-no-603-2021/metadata.json",
+    "text": "directives/2015/7849-fraud-monitoring-directive-no-603-2021/text.txt",
+    "content": "directives/2015/7849-fraud-monitoring-directive-no-603-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:04.856Z",
+  "content": {
+    "file": "directives/2015/7849-fraud-monitoring-directive-no-603-2021/content.txt",
+    "chars": 551
+  }
+}

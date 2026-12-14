@@ -1,0 +1,66 @@
+{
+  "id": 5430,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Quantity Limitation of Various Agricultural Products and Factory Outputs That Airline Passengers Can Carry Out of Ethiopia (Directive No. 525/2013)",
+    "am": "የአየር መንገድ ተጓዦች ከኢትዮጵያ ይዘው መውጣት የሚችሉት የተለያዩ የግብርና ምርቶችና የፋብሪካ ውጤቶች መጠን አወሳሰን (መመሪያ ቁጥር 525/2013)"
+  },
+  "document_number": "525/2013",
+  "date": "2015-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/quantity-limitation-of-various-agricultural-products-and-factory-outputs-that-airline-passengers-can-carry-out-of-ethiopia-directive-no-525-2013/",
+    "canonical": "https://justice.gov.et/am/directives/quantity-limitation-of-various-agricultural-products-and-factory-outputs-that-airline-passengers-can-carry-out-of-ethiopia-directive-no-525-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/06/Quantity-Limitation-of-Various-Agricultural-Products-and-Factory-Outputs-That-Airline-Passengers-Can-Carry-Out-of-Ethiopia-Directive-No.-525-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export Regulations",
+      "Transport & Aviation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4604,
+      4472,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/06/Quantity-Limitation-of-Various-Agricultural-Products-and-Factory-Outputs-That-Airline-Passengers-Can-Carry-Out-of-Ethiopia-Directive-No.-525-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/5430-quantity-limitation-of-various-agricultural-products-and-fac/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 55673496,
+    "sha256": "3cf1ccf1bb208c24c036731afb50199597f7c3e5bf61774e44420b08ae0e123e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5430,
+    "path": "/directives/quantity-limitation-of-various-agricultural-products-and-factory-outputs-that-airline-passengers-can-carry-out-of-ethiopia-directive-no-525-2013/",
+    "featured_media": 33758,
+    "modified": "2025-05-10T19:14:25"
+  },
+  "paths": {
+    "dir": "directives/2015/5430-quantity-limitation-of-various-agricultural-products-and-fac",
+    "pdf": "directives/2015/5430-quantity-limitation-of-various-agricultural-products-and-fac/source.pdf",
+    "metadata": "directives/2015/5430-quantity-limitation-of-various-agricultural-products-and-fac/metadata.json",
+    "text": "directives/2015/5430-quantity-limitation-of-various-agricultural-products-and-fac/text.txt",
+    "content": "directives/2015/5430-quantity-limitation-of-various-agricultural-products-and-fac/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:12.934Z",
+  "content": {
+    "file": "directives/2015/5430-quantity-limitation-of-various-agricultural-products-and-fac/content.txt",
+    "chars": 584
+  }
+}

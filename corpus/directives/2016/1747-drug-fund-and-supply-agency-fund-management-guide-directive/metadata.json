@@ -1,0 +1,64 @@
+{
+  "id": 1747,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Drug Fund and Supply Agency Fund Management Guide (Directive No. 389/2013)",
+    "am": "የመድኃኒት ፈንድና አቅርቦት ኤጀንሲ የፈንድ አስተዳደር መመሪያ ቁጥር 389/2013"
+  },
+  "document_number": "389/2013",
+  "date": "2016-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/drug-fund-and-supply-agency-fund-management-guide-directive-no-389-2013/",
+    "canonical": "https://justice.gov.et/am/directives/drug-fund-and-supply-agency-fund-management-guide-directive-no-389-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/11/Drug-Fund-and-Supply-Agency-Fund-Management-Guide-Directive-No.-389-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Finance & Budgeting"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4510,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/11/Drug-Fund-and-Supply-Agency-Fund-Management-Guide-Directive-No.-389-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1747-drug-fund-and-supply-agency-fund-management-guide-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 8733129,
+    "sha256": "8e93853cc17f0a0641a929782c872b9b43e3b4b197c230abc9f55f7dd9317380"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1747,
+    "path": "/directives/drug-fund-and-supply-agency-fund-management-guide-directive-no-389-2013/",
+    "featured_media": 25335,
+    "modified": "2025-04-13T01:02:37"
+  },
+  "paths": {
+    "dir": "directives/2016/1747-drug-fund-and-supply-agency-fund-management-guide-directive",
+    "pdf": "directives/2016/1747-drug-fund-and-supply-agency-fund-management-guide-directive/source.pdf",
+    "metadata": "directives/2016/1747-drug-fund-and-supply-agency-fund-management-guide-directive/metadata.json",
+    "text": "directives/2016/1747-drug-fund-and-supply-agency-fund-management-guide-directive/text.txt",
+    "content": "directives/2016/1747-drug-fund-and-supply-agency-fund-management-guide-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:40.458Z",
+  "content": {
+    "file": "directives/2016/1747-drug-fund-and-supply-agency-fund-management-guide-directive/content.txt",
+    "chars": 901
+  }
+}

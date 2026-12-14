@@ -1,0 +1,66 @@
+{
+  "id": 6279,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for Determining and Implementing National Standard Input Product Blending (Directive No. 547/2013)",
+    "am": "አገር አቀፍ የስታንዳርድ ግብዓት ምርት ጥመርታ ለመወሰንና ለማስፈጸም የወጣ (መመሪያ ቁጥር 547/2013)"
+  },
+  "document_number": "547/2013",
+  "date": "2015-03-23",
+  "date_ethiopian": "መጋቢት 14፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-determining-and-implementing-national-standard-input-product-blending-directive-no-547-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-determining-and-implementing-national-standard-input-product-blending-directive-no-547-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/03/Directive-for-Determining-and-Implementing-National-Standard-Input-Product-Blending-Directive-No.-5472013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Commercial & Business",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4453,
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/03/Directive-for-Determining-and-Implementing-National-Standard-Input-Product-Blending-Directive-No.-5472013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/6279-directive-for-determining-and-implementing-national-standard/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 339575,
+    "sha256": "8576f41e58a49733d22180046002970e2ba872c396dc8d6a688b0c4699d6cdd0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6279,
+    "path": "/directives/directive-for-determining-and-implementing-national-standard-input-product-blending-directive-no-547-2013/",
+    "featured_media": 33972,
+    "modified": "2025-05-11T17:49:27"
+  },
+  "paths": {
+    "dir": "directives/2015/6279-directive-for-determining-and-implementing-national-standard",
+    "pdf": "directives/2015/6279-directive-for-determining-and-implementing-national-standard/source.pdf",
+    "metadata": "directives/2015/6279-directive-for-determining-and-implementing-national-standard/metadata.json",
+    "text": "directives/2015/6279-directive-for-determining-and-implementing-national-standard/text.txt",
+    "content": "directives/2015/6279-directive-for-determining-and-implementing-national-standard/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:09.133Z",
+  "content": {
+    "file": "directives/2015/6279-directive-for-determining-and-implementing-national-standard/content.txt",
+    "chars": 572
+  }
+}

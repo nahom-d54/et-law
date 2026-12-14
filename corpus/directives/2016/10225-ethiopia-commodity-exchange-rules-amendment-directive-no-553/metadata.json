@@ -1,0 +1,64 @@
+{
+  "id": 10225,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopia Commodity Exchange Rules Amendment (Directive No. 553/2021)",
+    "am": "የኢትዮጵያ ምርት ገበያ ደንብ ማሻሻያ (መመሪያ ቁጥር 553/2021)"
+  },
+  "document_number": "553/2021",
+  "date": "2016-07-22",
+  "date_ethiopian": "ሃምሌ 15፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopia-commodity-exchange-rules-amendment-directive-no-553-2021-2/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopia-commodity-exchange-rules-amendment-directive-no-553-2021-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Ethiopia-Commodity-Exchange-Rules-Amendment-Directive-No.-553-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4491,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Ethiopia-Commodity-Exchange-Rules-Amendment-Directive-No.-553-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2016/10225-ethiopia-commodity-exchange-rules-amendment-directive-no-553/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 237693,
+    "sha256": "580f16478e89e9df4a5b0f06221cb835fef003d2c710d16114f1f3a8a3c2ae1c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10225,
+    "path": "/directives/ethiopia-commodity-exchange-rules-amendment-directive-no-553-2021-2/",
+    "featured_media": 10228,
+    "modified": "2025-02-18T19:24:51"
+  },
+  "paths": {
+    "dir": "directives/2016/10225-ethiopia-commodity-exchange-rules-amendment-directive-no-553",
+    "pdf": "directives/2016/10225-ethiopia-commodity-exchange-rules-amendment-directive-no-553/source.pdf",
+    "metadata": "directives/2016/10225-ethiopia-commodity-exchange-rules-amendment-directive-no-553/metadata.json",
+    "text": "directives/2016/10225-ethiopia-commodity-exchange-rules-amendment-directive-no-553/text.txt",
+    "content": "directives/2016/10225-ethiopia-commodity-exchange-rules-amendment-directive-no-553/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:34.984Z",
+  "content": {
+    "file": "directives/2016/10225-ethiopia-commodity-exchange-rules-amendment-directive-no-553/content.txt",
+    "chars": 600
+  }
+}

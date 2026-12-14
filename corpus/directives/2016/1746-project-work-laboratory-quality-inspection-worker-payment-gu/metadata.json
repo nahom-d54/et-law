@@ -1,0 +1,64 @@
+{
+  "id": 1746,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Project Work Laboratory Quality Inspection Worker Payment Guide (Directive No. 388/2013)",
+    "am": "በፕሮጀክት ስራ የላቦራቶሪ የጥራት ምርመራ የሰራተኛ የክፍያ መመሪያ ቁጥር 388/2013"
+  },
+  "document_number": "388/2013",
+  "date": "2016-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/project-work-laboratory-quality-inspection-worker-payment-guide-directive-no-388-2013/",
+    "canonical": "https://justice.gov.et/am/directives/project-work-laboratory-quality-inspection-worker-payment-guide-directive-no-388-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/09/Project-Work-Laboratory-Quality-Inspection-Worker-Payment-Guide-Directive-No.-388-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/09/Project-Work-Laboratory-Quality-Inspection-Worker-Payment-Guide-Directive-No.-388-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1746-project-work-laboratory-quality-inspection-worker-payment-gu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 267809,
+    "sha256": "1e36637f0b7f30eaf11ae785f65b458eed1929d958abb8150e76eff9d82a213e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1746,
+    "path": "/directives/project-work-laboratory-quality-inspection-worker-payment-guide-directive-no-388-2013/",
+    "featured_media": 25333,
+    "modified": "2025-04-13T00:58:14"
+  },
+  "paths": {
+    "dir": "directives/2016/1746-project-work-laboratory-quality-inspection-worker-payment-gu",
+    "pdf": "directives/2016/1746-project-work-laboratory-quality-inspection-worker-payment-gu/source.pdf",
+    "metadata": "directives/2016/1746-project-work-laboratory-quality-inspection-worker-payment-gu/metadata.json",
+    "text": "directives/2016/1746-project-work-laboratory-quality-inspection-worker-payment-gu/text.txt",
+    "content": "directives/2016/1746-project-work-laboratory-quality-inspection-worker-payment-gu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:38.222Z",
+  "content": {
+    "file": "directives/2016/1746-project-work-laboratory-quality-inspection-worker-payment-gu/content.txt",
+    "chars": 703
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": 1611,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to the Federal Procurement Process (Directive No. 258/2013)",
+    "am": "የፌዴራል መንግስት የግዥ አፈፃፀም መመሪያን እንደገና ለማሻሻል የወጣ መመሪያ ቁጥር 258/2013"
+  },
+  "document_number": "258/2013",
+  "date": "2016-01-21",
+  "date_ethiopian": "ጥር 12፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/final-amendment-to-the-federal-procurement-process-directive-no-258-2013/",
+    "canonical": "https://justice.gov.et/am/directives/final-amendment-to-the-federal-procurement-process-directive-no-258-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/01/Amendment-to-the-Federal-Procurement-Process-Directive-No.-258-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/01/Amendment-to-the-Federal-Procurement-Process-Directive-No.-258-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1611-final-amendment-to-the-federal-procurement-process-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 773133,
+    "sha256": "f937bb51e10bb061156ca2368a39f97d57ea38b657ee34e956a8b244d4b2059c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1611,
+    "path": "/directives/final-amendment-to-the-federal-procurement-process-directive-no-258-2013/",
+    "featured_media": 24643,
+    "modified": "2025-04-11T21:36:40"
+  },
+  "paths": {
+    "dir": "directives/2016/1611-final-amendment-to-the-federal-procurement-process-directive",
+    "pdf": "directives/2016/1611-final-amendment-to-the-federal-procurement-process-directive/source.pdf",
+    "metadata": "directives/2016/1611-final-amendment-to-the-federal-procurement-process-directive/metadata.json",
+    "text": "directives/2016/1611-final-amendment-to-the-federal-procurement-process-directive/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:24:22.482Z"
+}

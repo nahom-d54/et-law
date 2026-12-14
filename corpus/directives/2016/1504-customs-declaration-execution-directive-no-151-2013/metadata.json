@@ -1,0 +1,64 @@
+{
+  "id": 1504,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Customs Declaration Execution Directive No. 151/2013",
+    "am": "የጉምሩክ ዲክላራሲዮን አፈፃፀም ለመወሰን የወጣ መመሪያ ቁጥር 151/2013"
+  },
+  "document_number": "151/2013",
+  "date": "2016-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/customs-declaration-execution-directive-no-151-2013/",
+    "canonical": "https://justice.gov.et/am/directives/customs-declaration-execution-directive-no-151-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/05/Customs-Declaration-Execution-Directive-No.-151-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4602,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/05/Customs-Declaration-Execution-Directive-No.-151-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1504-customs-declaration-execution-directive-no-151-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 26023384,
+    "sha256": "bd5d79ee32a13a8d1d468523708f93479b9476d117b19952e233f93ecde7edb9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1504,
+    "path": "/directives/customs-declaration-execution-directive-no-151-2013/",
+    "featured_media": 23412,
+    "modified": "2025-04-09T23:49:10"
+  },
+  "paths": {
+    "dir": "directives/2016/1504-customs-declaration-execution-directive-no-151-2013",
+    "pdf": "directives/2016/1504-customs-declaration-execution-directive-no-151-2013/source.pdf",
+    "metadata": "directives/2016/1504-customs-declaration-execution-directive-no-151-2013/metadata.json",
+    "text": "directives/2016/1504-customs-declaration-execution-directive-no-151-2013/text.txt",
+    "content": "directives/2016/1504-customs-declaration-execution-directive-no-151-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:28.398Z",
+  "content": {
+    "file": "directives/2016/1504-customs-declaration-execution-directive-no-151-2013/content.txt",
+    "chars": 311
+  }
+}

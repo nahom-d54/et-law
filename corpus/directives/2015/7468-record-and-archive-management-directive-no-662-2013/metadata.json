@@ -1,0 +1,66 @@
+{
+  "id": 7468,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Record and Archive Management Directive No. 662/2013",
+    "am": "የሪከርድና ማህደር ሥራ አመራር መመሪያ ቁጥር 662/2013"
+  },
+  "document_number": "662/2013",
+  "date": "2015-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/record-and-archive-management-directive-no-662-2013/",
+    "canonical": "https://justice.gov.et/am/directives/record-and-archive-management-directive-no-662-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/08/Record-and-Archive-Management-Directive-No.-662-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communication Technology (ICT)",
+      "Transport & Aviation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4762,
+      4472,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/08/Record-and-Archive-Management-Directive-No.-662-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/7468-record-and-archive-management-directive-no-662-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 919571,
+    "sha256": "60c3f766025ae3cfd8cea061636bf821729a3625f85a0c7f1c5afcae50dd80ec"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7468,
+    "path": "/directives/record-and-archive-management-directive-no-662-2013/",
+    "featured_media": 34587,
+    "modified": "2025-05-14T07:43:41"
+  },
+  "paths": {
+    "dir": "directives/2015/7468-record-and-archive-management-directive-no-662-2013",
+    "pdf": "directives/2015/7468-record-and-archive-management-directive-no-662-2013/source.pdf",
+    "metadata": "directives/2015/7468-record-and-archive-management-directive-no-662-2013/metadata.json",
+    "text": "directives/2015/7468-record-and-archive-management-directive-no-662-2013/text.txt",
+    "content": "directives/2015/7468-record-and-archive-management-directive-no-662-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:16.561Z",
+  "content": {
+    "file": "directives/2015/7468-record-and-archive-management-directive-no-662-2013/content.txt",
+    "chars": 1100
+  }
+}

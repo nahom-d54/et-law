@@ -1,0 +1,66 @@
+{
+  "id": 1503,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Disposal and Management of Sales Registration Devices (Directive No. 150/2013)",
+    "am": "የሽያጭ መመዝገቢያ መሳሪያ አወጋገድና አስተዳደር ስርዓት ለመወሰን የወጣ መመሪያ ቁጥር 150/2013"
+  },
+  "document_number": "150/2013",
+  "date": "2016-05-09",
+  "date_ethiopian": "ግንቦት 1፥  2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/disposal-and-management-of-sales-registration-devices-directive-no-150-2013/",
+    "canonical": "https://justice.gov.et/am/directives/disposal-and-management-of-sales-registration-devices-directive-no-150-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/05/Disposal-and-Management-of-Sales-Registration-Devices-Directive-No.-150-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Technology (FinTech)",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4567,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/05/Disposal-and-Management-of-Sales-Registration-Devices-Directive-No.-150-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1503-disposal-and-management-of-sales-registration-devices-direct/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 11691876,
+    "sha256": "ea29614fa19a65bb402b904ed3a0c86fdf5e4696e1a9cc71f4ef7cfaf6378e95"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1503,
+    "path": "/directives/disposal-and-management-of-sales-registration-devices-directive-no-150-2013/",
+    "featured_media": 23007,
+    "modified": "2025-04-08T21:35:42"
+  },
+  "paths": {
+    "dir": "directives/2016/1503-disposal-and-management-of-sales-registration-devices-direct",
+    "pdf": "directives/2016/1503-disposal-and-management-of-sales-registration-devices-direct/source.pdf",
+    "metadata": "directives/2016/1503-disposal-and-management-of-sales-registration-devices-direct/metadata.json",
+    "text": "directives/2016/1503-disposal-and-management-of-sales-registration-devices-direct/text.txt",
+    "content": "directives/2016/1503-disposal-and-management-of-sales-registration-devices-direct/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:28.398Z",
+  "content": {
+    "file": "directives/2016/1503-disposal-and-management-of-sales-registration-devices-direct/content.txt",
+    "chars": 420
+  }
+}

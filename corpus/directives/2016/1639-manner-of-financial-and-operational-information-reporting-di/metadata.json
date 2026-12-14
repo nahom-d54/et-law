@@ -1,0 +1,64 @@
+{
+  "id": 1639,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Manner of Financial and Operational Information Reporting (Directive No. 286/202)",
+    "am": "የፋይናንሻል እና ኦፕሬሽናል መረጃ ሪፖርት የማስተላለፍ መንገድ (መመሪያ ቁጥር 286/2020)"
+  },
+  "document_number": "286/2020",
+  "date": "2016-02-01",
+  "date_ethiopian": "ጥር 23፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/manner-of-financial-and-operational-information-reporting-directive-no-286-2020/",
+    "canonical": "https://justice.gov.et/am/directives/manner-of-financial-and-operational-information-reporting-directive-no-286-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/02/286-Manner-of-Financial-and-Operational-Information-Reporting-Directive-No.-2862020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4883,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/02/286-Manner-of-Financial-and-Operational-Information-Reporting-Directive-No.-2862020.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1639-manner-of-financial-and-operational-information-reporting-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 382522,
+    "sha256": "4cd89ab43ebe704d28950c7d1d6b87206cb840ffeb626301f1f15b35e6623049"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1639,
+    "path": "/directives/manner-of-financial-and-operational-information-reporting-directive-no-286-2020/",
+    "featured_media": 25047,
+    "modified": "2025-04-12T01:21:32"
+  },
+  "paths": {
+    "dir": "directives/2016/1639-manner-of-financial-and-operational-information-reporting-di",
+    "pdf": "directives/2016/1639-manner-of-financial-and-operational-information-reporting-di/source.pdf",
+    "metadata": "directives/2016/1639-manner-of-financial-and-operational-information-reporting-di/metadata.json",
+    "text": "directives/2016/1639-manner-of-financial-and-operational-information-reporting-di/text.txt",
+    "content": "directives/2016/1639-manner-of-financial-and-operational-information-reporting-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:22.522Z",
+  "content": {
+    "file": "directives/2016/1639-manner-of-financial-and-operational-information-reporting-di/content.txt",
+    "chars": 712
+  }
+}

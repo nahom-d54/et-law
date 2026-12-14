@@ -1,0 +1,64 @@
+{
+  "id": 6286,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for the Organization, Support, and Monitoring of Sectoral, Professional Associations, and Sectoral Association Councils (Directive No. 548/2013)",
+    "am": "የዘርፍ፣ የሙያ ማኅበራት እና የዘርፍ ማኅበራት ምክር ቤት አደረጃጀት፣ ድጋፍ አሰጣጥና ክትትል መመሪያ ቁጥር 548/2013"
+  },
+  "document_number": "548/2013",
+  "date": "2015-04-13",
+  "date_ethiopian": "ሚያዚያ 15፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-the-organization-support-and-monitoring-of-sectoral-professional-associations-and-sectoral-association-councils-directive-no-548-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-the-organization-support-and-monitoring-of-sectoral-professional-associations-and-sectoral-association-councils-directive-no-548-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/04/Directive-for-the-Organization-Support-and-Monitoring-of-Sectoral-Professional-Associations-and-Sectoral-Association-Councils-Directive-No.-548-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/04/Directive-for-the-Organization-Support-and-Monitoring-of-Sectoral-Professional-Associations-and-Sectoral-Association-Councils-Directive-No.-548-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/6286-directive-for-the-organization-support-and-monitoring-of-sec/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 710791,
+    "sha256": "a33da27b1ea789da54ae0fce8f1d16e0cdd75eeeb0c3d4a9857efdfcecc241c2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6286,
+    "path": "/directives/directive-for-the-organization-support-and-monitoring-of-sectoral-professional-associations-and-sectoral-association-councils-directive-no-548-2013/",
+    "featured_media": 33975,
+    "modified": "2025-05-11T17:56:22"
+  },
+  "paths": {
+    "dir": "directives/2015/6286-directive-for-the-organization-support-and-monitoring-of-sec",
+    "pdf": "directives/2015/6286-directive-for-the-organization-support-and-monitoring-of-sec/source.pdf",
+    "metadata": "directives/2015/6286-directive-for-the-organization-support-and-monitoring-of-sec/metadata.json",
+    "text": "directives/2015/6286-directive-for-the-organization-support-and-monitoring-of-sec/text.txt",
+    "content": "directives/2015/6286-directive-for-the-organization-support-and-monitoring-of-sec/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:10.153Z",
+  "content": {
+    "file": "directives/2015/6286-directive-for-the-organization-support-and-monitoring-of-sec/content.txt",
+    "chars": 588
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 9395,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Extending a Researcher's Service Beyond Retirement Age (Directive No. 818/2013)",
+    "am": "የተመራማሪ ከመጦሪያ ዕድሜ በኋላ የአገልግሎት ጊዜ ማራዘሚያ መመሪያ ቁጥር 818/2013"
+  },
+  "document_number": "818/2013",
+  "date": "2015-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-extending-a-researchers-service-beyond-retirement-age-directive-no-818-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-extending-a-researchers-service-beyond-retirement-age-directive-no-818-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/07/Guidelines-for-Extending-a-Researchers-Service-Beyond-Retirement-Age-Directive-No.-818-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/07/Guidelines-for-Extending-a-Researchers-Service-Beyond-Retirement-Age-Directive-No.-818-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/9395-guidelines-for-extending-a-researchers-service-beyond-retire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 171082,
+    "sha256": "a479a1f7937b8b9b38585a6248de6caa7f2256599d054eaea5895b652c0e4e7f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9395,
+    "path": "/directives/guidelines-for-extending-a-researchers-service-beyond-retirement-age-directive-no-818-2013/",
+    "featured_media": 33936,
+    "modified": "2025-05-11T14:37:54"
+  },
+  "paths": {
+    "dir": "directives/2015/9395-guidelines-for-extending-a-researchers-service-beyond-retire",
+    "pdf": "directives/2015/9395-guidelines-for-extending-a-researchers-service-beyond-retire/source.pdf",
+    "metadata": "directives/2015/9395-guidelines-for-extending-a-researchers-service-beyond-retire/metadata.json",
+    "text": "directives/2015/9395-guidelines-for-extending-a-researchers-service-beyond-retire/text.txt",
+    "content": "directives/2015/9395-guidelines-for-extending-a-researchers-service-beyond-retire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:14.727Z",
+  "content": {
+    "file": "directives/2015/9395-guidelines-for-extending-a-researchers-service-beyond-retire/content.txt",
+    "chars": 249
+  }
+}

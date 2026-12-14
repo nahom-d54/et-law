@@ -1,0 +1,66 @@
+{
+  "id": 1717,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Food Promotion Control Directive No. 359/2013",
+    "am": "የምግብ ማስተዋወቅ ቁጥጥር መመሪያ ቁጥር 359/2013"
+  },
+  "document_number": "359/2013",
+  "date": "2015-12-11",
+  "date_ethiopian": "ታህሳስ 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/food-promotion-control-directive-no-359-2013/",
+    "canonical": "https://justice.gov.et/am/directives/food-promotion-control-directive-no-359-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/12/Food-Promotion-Control-Directive-No.-359-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Food & Nutrition",
+      "Health & Safety"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4774,
+      4572,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/12/Food-Promotion-Control-Directive-No.-359-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/1717-food-promotion-control-directive-no-359-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1511982,
+    "sha256": "5b0658e7758b71a26b011c0aa7e0058644422673ccf68dcf977593f94a30d433"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1717,
+    "path": "/directives/food-promotion-control-directive-no-359-2013/",
+    "featured_media": 23688,
+    "modified": "2025-04-10T02:21:49"
+  },
+  "paths": {
+    "dir": "directives/2015/1717-food-promotion-control-directive-no-359-2013",
+    "pdf": "directives/2015/1717-food-promotion-control-directive-no-359-2013/source.pdf",
+    "metadata": "directives/2015/1717-food-promotion-control-directive-no-359-2013/metadata.json",
+    "text": "directives/2015/1717-food-promotion-control-directive-no-359-2013/text.txt",
+    "content": "directives/2015/1717-food-promotion-control-directive-no-359-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:19.798Z",
+  "content": {
+    "file": "directives/2015/1717-food-promotion-control-directive-no-359-2013/content.txt",
+    "chars": 346
+  }
+}

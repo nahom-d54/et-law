@@ -1,0 +1,66 @@
+{
+  "id": 1586,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Loan Granting Guidelines for Members of the House of Representatives (Directive No. 233/2013)",
+    "am": "የሕዝብ ተወካዮች ምክር ቤት አባላት ብድር አሰጣጥ መመሪያ ቁጥር 233/2013"
+  },
+  "document_number": "233/2013",
+  "date": "2016-03-24",
+  "date_ethiopian": "መጋቢት 15፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/loan-granting-guidelines-for-house-of-representative-members-directive-no-233-2013/",
+    "canonical": "https://justice.gov.et/am/directives/loan-granting-guidelines-for-house-of-representative-members-directive-no-233-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/03/Loan-Granting-Guidelines-for-Members-of-the-House-of-Representatives-Directive-No.-233-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Credit and Borrowing"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      33442,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/03/Loan-Granting-Guidelines-for-Members-of-the-House-of-Representatives-Directive-No.-233-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1586-loan-granting-guidelines-for-house-of-representative-members/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 372551,
+    "sha256": "82fd5a4bc5790e64c920bbf0ecc825de8317a2407fe648029c6b6497d652c552"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1586,
+    "path": "/directives/loan-granting-guidelines-for-house-of-representative-members-directive-no-233-2013/",
+    "featured_media": 24015,
+    "modified": "2025-04-10T16:46:50"
+  },
+  "paths": {
+    "dir": "directives/2016/1586-loan-granting-guidelines-for-house-of-representative-members",
+    "pdf": "directives/2016/1586-loan-granting-guidelines-for-house-of-representative-members/source.pdf",
+    "metadata": "directives/2016/1586-loan-granting-guidelines-for-house-of-representative-members/metadata.json",
+    "text": "directives/2016/1586-loan-granting-guidelines-for-house-of-representative-members/text.txt",
+    "content": "directives/2016/1586-loan-granting-guidelines-for-house-of-representative-members/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:23.490Z",
+  "content": {
+    "file": "directives/2016/1586-loan-granting-guidelines-for-house-of-representative-members/content.txt",
+    "chars": 222
+  }
+}

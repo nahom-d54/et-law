@@ -1,0 +1,66 @@
+{
+  "id": 8595,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Procedure for Issuing Driver Competency Verification Licenses Directive No. 683/2013",
+    "am": "የአሽከርካሪ ብቃት ማረጋገጫ ፈቃድ አሰራር መመሪያ ቁጥር 683/2013"
+  },
+  "document_number": "683/2013",
+  "date": "2015-03-20",
+  "date_ethiopian": "መጋቢት 11፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-procedure-for-issuing-driver-competency-verification-licenses-directive-no-683-2013/",
+    "canonical": "https://justice.gov.et/am/directives/the-procedure-for-issuing-driver-competency-verification-licenses-directive-no-683-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/03/The-Procedure-for-Issuing-Driver-Competency-Verification-Licenses-Directive-No.-683-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public and Private Transportation",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37520,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/03/The-Procedure-for-Issuing-Driver-Competency-Verification-Licenses-Directive-No.-683-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/8595-the-procedure-for-issuing-driver-competency-verification-lic/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 57720330,
+    "sha256": "7889fa9e752c5689dc752ba57d127a3f7d01e57466e1f26a92e24eb9a71ef92e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8595,
+    "path": "/directives/the-procedure-for-issuing-driver-competency-verification-licenses-directive-no-683-2013/",
+    "featured_media": 34650,
+    "modified": "2025-05-14T11:03:15"
+  },
+  "paths": {
+    "dir": "directives/2015/8595-the-procedure-for-issuing-driver-competency-verification-lic",
+    "pdf": "directives/2015/8595-the-procedure-for-issuing-driver-competency-verification-lic/source.pdf",
+    "metadata": "directives/2015/8595-the-procedure-for-issuing-driver-competency-verification-lic/metadata.json",
+    "text": "directives/2015/8595-the-procedure-for-issuing-driver-competency-verification-lic/text.txt",
+    "content": "directives/2015/8595-the-procedure-for-issuing-driver-competency-verification-lic/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:08.629Z",
+  "content": {
+    "file": "directives/2015/8595-the-procedure-for-issuing-driver-competency-verification-lic/content.txt",
+    "chars": 344
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1726,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Tobacco Control Guideline (Directive No. 368/2013)",
+    "am": "የትምባሆ ቁጥጥር መመሪያ ቁጥር 368/2013"
+  },
+  "document_number": "368/2013",
+  "date": "2015-04-22",
+  "date_ethiopian": "መጋቢት 14፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/tobacco-control-guideline-directive-no-368-2013/",
+    "canonical": "https://justice.gov.et/am/directives/tobacco-control-guideline-directive-no-368-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/04/Tobacco-Control-Guideline-Directive-No.-368-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Safety"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4572,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/04/Tobacco-Control-Guideline-Directive-No.-368-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/1726-tobacco-control-guideline-directive-no-368-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 722601,
+    "sha256": "4c49f4b38023f0ccb5c0cab88932b9367f02b57f047517aa09e988d36d4e95d2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1726,
+    "path": "/directives/tobacco-control-guideline-directive-no-368-2013/",
+    "featured_media": 25297,
+    "modified": "2025-04-12T22:54:50"
+  },
+  "paths": {
+    "dir": "directives/2015/1726-tobacco-control-guideline-directive-no-368-2013",
+    "pdf": "directives/2015/1726-tobacco-control-guideline-directive-no-368-2013/source.pdf",
+    "metadata": "directives/2015/1726-tobacco-control-guideline-directive-no-368-2013/metadata.json",
+    "text": "directives/2015/1726-tobacco-control-guideline-directive-no-368-2013/text.txt",
+    "content": "directives/2015/1726-tobacco-control-guideline-directive-no-368-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:10.840Z",
+  "content": {
+    "file": "directives/2015/1726-tobacco-control-guideline-directive-no-368-2013/content.txt",
+    "chars": 1555
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1588,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Administration of Internal Auditors of the Federal Government (Directive No. 235/2013)",
+    "am": "የፌዴራል መንግሥት የውስጥ ኦዲተሮች አስተዳደር መመሪያ ቁጥር 235/2013"
+  },
+  "document_number": "235/2013",
+  "date": "2016-10-25",
+  "date_ethiopian": "ጥቅምት 15፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/administration-of-internal-auditors-of-the-federal-government-directive-no-235-2013/",
+    "canonical": "https://justice.gov.et/am/directives/administration-of-internal-auditors-of-the-federal-government-directive-no-235-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/10/Administration-of-Internal-Auditors-of-the-Federal-Government-Directive-No.-235-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4883,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/10/Administration-of-Internal-Auditors-of-the-Federal-Government-Directive-No.-235-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1588-administration-of-internal-auditors-of-the-federal-governmen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 631472,
+    "sha256": "a725137bf778abff60ba654ed1558903a2363195645ea615a8bf87791b2cc6b5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1588,
+    "path": "/directives/administration-of-internal-auditors-of-the-federal-government-directive-no-235-2013/",
+    "featured_media": 24023,
+    "modified": "2025-04-10T17:00:38"
+  },
+  "paths": {
+    "dir": "directives/2016/1588-administration-of-internal-auditors-of-the-federal-governmen",
+    "pdf": "directives/2016/1588-administration-of-internal-auditors-of-the-federal-governmen/source.pdf",
+    "metadata": "directives/2016/1588-administration-of-internal-auditors-of-the-federal-governmen/metadata.json",
+    "text": "directives/2016/1588-administration-of-internal-auditors-of-the-federal-governmen/text.txt",
+    "content": "directives/2016/1588-administration-of-internal-auditors-of-the-federal-governmen/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:40.405Z",
+  "content": {
+    "file": "directives/2016/1588-administration-of-internal-auditors-of-the-federal-governmen/content.txt",
+    "chars": 117
+  }
+}

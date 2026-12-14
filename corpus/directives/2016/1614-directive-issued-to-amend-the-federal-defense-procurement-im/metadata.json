@@ -1,0 +1,66 @@
+{
+  "id": 1614,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Amend the Federal Defense Procurement Implementation (Directive No. 261/2013)",
+    "am": "የፌዴራል መከላከያ የግዥ አፈፃፀም መመሪያን ለማሻሻል የወጣ መመሪያ ቁጥር 261/2013"
+  },
+  "document_number": "261/2013",
+  "date": "2016-12-13",
+  "date_ethiopian": "ታኅሣሥ 4፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-amend-the-federal-defense-procurement-implementation/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-amend-the-federal-defense-procurement-implementation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/12/Directive-Issued-to-Amend-the-Federal-Defense-Procurement-Implementation-Directive-No.-261-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National Security",
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4569,
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/12/Directive-Issued-to-Amend-the-Federal-Defense-Procurement-Implementation-Directive-No.-261-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1614-directive-issued-to-amend-the-federal-defense-procurement-im/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 536425,
+    "sha256": "8c6adf0488c7c96a1d39d915141677ac9921799d530b382ba8acd4623b987f0c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1614,
+    "path": "/directives/directive-issued-to-amend-the-federal-defense-procurement-implementation/",
+    "featured_media": 24652,
+    "modified": "2025-04-11T21:55:00"
+  },
+  "paths": {
+    "dir": "directives/2016/1614-directive-issued-to-amend-the-federal-defense-procurement-im",
+    "pdf": "directives/2016/1614-directive-issued-to-amend-the-federal-defense-procurement-im/source.pdf",
+    "metadata": "directives/2016/1614-directive-issued-to-amend-the-federal-defense-procurement-im/metadata.json",
+    "text": "directives/2016/1614-directive-issued-to-amend-the-federal-defense-procurement-im/text.txt",
+    "content": "directives/2016/1614-directive-issued-to-amend-the-federal-defense-procurement-im/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:43.043Z",
+  "content": {
+    "file": "directives/2016/1614-directive-issued-to-amend-the-federal-defense-procurement-im/content.txt",
+    "chars": 69
+  }
+}

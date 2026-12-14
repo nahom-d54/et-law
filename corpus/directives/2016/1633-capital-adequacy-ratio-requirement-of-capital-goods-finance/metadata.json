@@ -1,0 +1,66 @@
+{
+  "id": 1633,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Capital Adequacy Ratio Requirement of Capital Goods Finance Business (Directive No. 280/2020)",
+    "am": "የካፒታል እቃዎች ፋይናንስ ንግድ የካፒታል ብቃት ሬሾ መስፈርት (መመሪያ ቁጥር 280/2020)"
+  },
+  "document_number": "280/2020",
+  "date": "2016-04-01",
+  "date_ethiopian": "መጋቢት 23፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/capital-adequacy-ratio-requirement-of-capital-goods-finance-business-directives-no-280-2020/",
+    "canonical": "https://justice.gov.et/am/directives/capital-adequacy-ratio-requirement-of-capital-goods-finance-business-directives-no-280-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/04/Capital-Adequacy-Ratio-Requirement-of-Capital-Goods-Finance-Business-Directive-No.-280-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4491,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/04/Capital-Adequacy-Ratio-Requirement-of-Capital-Goods-Finance-Business-Directive-No.-280-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1633-capital-adequacy-ratio-requirement-of-capital-goods-finance/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1572455,
+    "sha256": "68a009e4aac6955e08b88fbccf0bcd65d69f19380fb971ed2ffb404b2a4253ea"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1633,
+    "path": "/directives/capital-adequacy-ratio-requirement-of-capital-goods-finance-business-directives-no-280-2020/",
+    "featured_media": 24931,
+    "modified": "2025-04-12T00:33:40"
+  },
+  "paths": {
+    "dir": "directives/2016/1633-capital-adequacy-ratio-requirement-of-capital-goods-finance",
+    "pdf": "directives/2016/1633-capital-adequacy-ratio-requirement-of-capital-goods-finance/source.pdf",
+    "metadata": "directives/2016/1633-capital-adequacy-ratio-requirement-of-capital-goods-finance/metadata.json",
+    "text": "directives/2016/1633-capital-adequacy-ratio-requirement-of-capital-goods-finance/text.txt",
+    "content": "directives/2016/1633-capital-adequacy-ratio-requirement-of-capital-goods-finance/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:24.560Z",
+  "content": {
+    "file": "directives/2016/1633-capital-adequacy-ratio-requirement-of-capital-goods-finance/content.txt",
+    "chars": 592
+  }
+}

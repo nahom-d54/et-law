@@ -1,0 +1,66 @@
+{
+  "id": 1645,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Control of Advertisement for Animal Medicine and Medical Equipment (Directive No. 290/2013)",
+    "am": "የእንስሳት መድኃኒትና የህክምና መገልገያ መሣሪያ የንግድ ማስታወቂያ ቁጥጥር መመሪያ ቁጥር 290/2013"
+  },
+  "document_number": "290/2013",
+  "date": "2016-01-10",
+  "date_ethiopian": "ጥር 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/control-of-advertisement-for-animal-medicine-and-medical-equipment-directive-no-290-2013/",
+    "canonical": "https://justice.gov.et/am/directives/control-of-advertisement-for-animal-medicine-and-medical-equipment-directive-no-290-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/01/Control-of-Advertisement-for-Animal-Medicine-and-Medical-Equipment-Directive-No.-290-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/01/Control-of-Advertisement-for-Animal-Medicine-and-Medical-Equipment-Directive-No.-290-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1645-control-of-advertisement-for-animal-medicine-and-medical-equ/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 692267,
+    "sha256": "ca524c3481d2448dd64884b9b3da1d1b2b946e0c1fbb51a53eda288789ff3c03"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1645,
+    "path": "/directives/control-of-advertisement-for-animal-medicine-and-medical-equipment-directive-no-290-2013/",
+    "featured_media": 25066,
+    "modified": "2025-04-12T08:51:23"
+  },
+  "paths": {
+    "dir": "directives/2016/1645-control-of-advertisement-for-animal-medicine-and-medical-equ",
+    "pdf": "directives/2016/1645-control-of-advertisement-for-animal-medicine-and-medical-equ/source.pdf",
+    "metadata": "directives/2016/1645-control-of-advertisement-for-animal-medicine-and-medical-equ/metadata.json",
+    "text": "directives/2016/1645-control-of-advertisement-for-animal-medicine-and-medical-equ/text.txt",
+    "content": "directives/2016/1645-control-of-advertisement-for-animal-medicine-and-medical-equ/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:21.495Z",
+  "content": {
+    "file": "directives/2016/1645-control-of-advertisement-for-animal-medicine-and-medical-equ/content.txt",
+    "chars": 881
+  }
+}

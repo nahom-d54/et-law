@@ -1,0 +1,66 @@
+{
+  "id": 9867,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Geothermal Drilling Operations (Directive No. 837/2013)",
+    "am": "የጂኦተርማል ጉድጓድ ቁፋሮ አሰራር (መመሪያ ቁጥር 837/2013)"
+  },
+  "document_number": "837/2013",
+  "date": "2015-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/geothermal-drilling-operations-directive-no-837-2013/",
+    "canonical": "https://justice.gov.et/am/directives/geothermal-drilling-operations-directive-no-837-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/07/837-Geothermal-Drilling-Operations-Directive-1-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Renewable Resources"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4502,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/07/837-Geothermal-Drilling-Operations-Directive-1-1.pdf",
+    "source": "catalog",
+    "file": "directives/2015/9867-geothermal-drilling-operations-directive-no-837-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1426388,
+    "sha256": "4e546ea06b0d6e7a77e86045a133edc0952863199e214aed0287ac87205b3ea3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9867,
+    "path": "/directives/geothermal-drilling-operations-directive-no-837-2013/",
+    "featured_media": 33907,
+    "modified": "2025-05-11T12:36:06"
+  },
+  "paths": {
+    "dir": "directives/2015/9867-geothermal-drilling-operations-directive-no-837-2013",
+    "pdf": "directives/2015/9867-geothermal-drilling-operations-directive-no-837-2013/source.pdf",
+    "metadata": "directives/2015/9867-geothermal-drilling-operations-directive-no-837-2013/metadata.json",
+    "text": "directives/2015/9867-geothermal-drilling-operations-directive-no-837-2013/text.txt",
+    "content": "directives/2015/9867-geothermal-drilling-operations-directive-no-837-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:14.780Z",
+  "content": {
+    "file": "directives/2015/9867-geothermal-drilling-operations-directive-no-837-2013/content.txt",
+    "chars": 1402
+  }
+}

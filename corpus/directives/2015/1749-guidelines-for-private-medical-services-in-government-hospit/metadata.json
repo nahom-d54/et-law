@@ -1,0 +1,64 @@
+{
+  "id": 1749,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Private Medical Services in Government Hospitals (Directive No. 391/2013)",
+    "am": "በመንግስት ሆስፒታሎች የግል ህክምና አገልግሎት የአሰራር መመሪያ ቁጥር 391/2013"
+  },
+  "document_number": "391/2013",
+  "date": "2015-04-22",
+  "date_ethiopian": "መጋቢት 14፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-private-medical-services-in-government-hospitals-directive-no-391-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-private-medical-services-in-government-hospitals-directive-no-391-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/04/Guidelines-for-Private-Medical-Services-in-Government-Hospitals-Directive-No.-391-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/04/Guidelines-for-Private-Medical-Services-in-Government-Hospitals-Directive-No.-391-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/1749-guidelines-for-private-medical-services-in-government-hospit/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1310572,
+    "sha256": "db7280097159e98b260214dbd5965f3fb47b30ec75151bd7e7a17f1ea126037d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1749,
+    "path": "/directives/guidelines-for-private-medical-services-in-government-hospitals-directive-no-391-2013/",
+    "featured_media": 25338,
+    "modified": "2025-04-13T01:06:43"
+  },
+  "paths": {
+    "dir": "directives/2015/1749-guidelines-for-private-medical-services-in-government-hospit",
+    "pdf": "directives/2015/1749-guidelines-for-private-medical-services-in-government-hospit/source.pdf",
+    "metadata": "directives/2015/1749-guidelines-for-private-medical-services-in-government-hospit/metadata.json",
+    "text": "directives/2015/1749-guidelines-for-private-medical-services-in-government-hospit/text.txt",
+    "content": "directives/2015/1749-guidelines-for-private-medical-services-in-government-hospit/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:11.033Z",
+  "content": {
+    "file": "directives/2015/1749-guidelines-for-private-medical-services-in-government-hospit/content.txt",
+    "chars": 873
+  }
+}

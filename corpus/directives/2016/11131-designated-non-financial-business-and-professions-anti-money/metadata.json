@@ -1,0 +1,66 @@
+{
+  "id": 11131,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Designated Non-Financial Businesses and Professions' Anti-Money Laundering and Countering the Financing of Terrorism Compliance Directive No. 779/2021",
+    "am": "የተሰየሙ የገንዘብ ነክ ያልሆኑ ንግዶች እና ሙያዎች የፀረ-ገንዘብ ማጭበርበር እና የሽብርተኝነት ተገዢነት ፋይናንስን መከላከል መመሪያ ቁጥር 779/2021"
+  },
+  "document_number": "779/2021",
+  "date": "2016-04-27",
+  "date_ethiopian": "ሚያዝያ 19፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/designated-non-financial-business-and-professions-anti-money-laundering-and-countering-the-financing-of-terrorism-compliance-directive-no-779-2021/",
+    "canonical": "https://justice.gov.et/am/directives/designated-non-financial-business-and-professions-anti-money-laundering-and-countering-the-financing-of-terrorism-compliance-directive-no-779-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/04/779-Designated-Non-Financial-Business-And-Professions-Anti-Money-Laundering-And-Countering-The-Financing-Of-Terrorism-Compliance-Directive-No.-779.2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management",
+      "Human Trafficking & Organized Crime"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4883,
+      4488,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/04/779-Designated-Non-Financial-Business-And-Professions-Anti-Money-Laundering-And-Countering-The-Financing-Of-Terrorism-Compliance-Directive-No.-779.2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2016/11131-designated-non-financial-business-and-professions-anti-money/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 33572786,
+    "sha256": "375439fd08b908203b4d6953a77280d0b99b9a55ab9d290ad1a22fb3a3385974"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11131,
+    "path": "/directives/designated-non-financial-business-and-professions-anti-money-laundering-and-countering-the-financing-of-terrorism-compliance-directive-no-779-2021/",
+    "featured_media": 34092,
+    "modified": "2025-05-11T23:36:30"
+  },
+  "paths": {
+    "dir": "directives/2016/11131-designated-non-financial-business-and-professions-anti-money",
+    "pdf": "directives/2016/11131-designated-non-financial-business-and-professions-anti-money/source.pdf",
+    "metadata": "directives/2016/11131-designated-non-financial-business-and-professions-anti-money/metadata.json",
+    "text": "directives/2016/11131-designated-non-financial-business-and-professions-anti-money/text.txt",
+    "content": "directives/2016/11131-designated-non-financial-business-and-professions-anti-money/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:28.177Z",
+  "content": {
+    "file": "directives/2016/11131-designated-non-financial-business-and-professions-anti-money/content.txt",
+    "chars": 239
+  }
+}

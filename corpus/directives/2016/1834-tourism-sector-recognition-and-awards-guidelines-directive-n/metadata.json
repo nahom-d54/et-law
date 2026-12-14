@@ -1,0 +1,64 @@
+{
+  "id": 1834,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Tourism Sector Recognition and Awards Guidelines (Directive No. 476/2013)",
+    "am": "የቱሪዝም ዘርፍ የዕውቅና እና የሽልማት አሰጣጥ መመሪያ ቁጥር 476/2013"
+  },
+  "document_number": "476/2013",
+  "date": "2016-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/tourism-sector-recognition-and-awards-guidelines-directive-no-476-2013/",
+    "canonical": "https://justice.gov.et/am/directives/tourism-sector-recognition-and-awards-guidelines-directive-no-476-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/06/Tourism-Sector-Recognition-and-Awards-Guidelines-Directive-No.-476-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National & World Heritage Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5403,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/06/Tourism-Sector-Recognition-and-Awards-Guidelines-Directive-No.-476-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1834-tourism-sector-recognition-and-awards-guidelines-directive-n/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 345369,
+    "sha256": "b3b65df5ef77706fe353616680e562c9c9feccfdd87bab3c7e36db1fe3502140"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1834,
+    "path": "/directives/tourism-sector-recognition-and-awards-guidelines-directive-no-476-2013/",
+    "featured_media": 31676,
+    "modified": "2025-05-04T17:08:23"
+  },
+  "paths": {
+    "dir": "directives/2016/1834-tourism-sector-recognition-and-awards-guidelines-directive-n",
+    "pdf": "directives/2016/1834-tourism-sector-recognition-and-awards-guidelines-directive-n/source.pdf",
+    "metadata": "directives/2016/1834-tourism-sector-recognition-and-awards-guidelines-directive-n/metadata.json",
+    "text": "directives/2016/1834-tourism-sector-recognition-and-awards-guidelines-directive-n/text.txt",
+    "content": "directives/2016/1834-tourism-sector-recognition-and-awards-guidelines-directive-n/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:31.210Z",
+  "content": {
+    "file": "directives/2016/1834-tourism-sector-recognition-and-awards-guidelines-directive-n/content.txt",
+    "chars": 1002
+  }
+}

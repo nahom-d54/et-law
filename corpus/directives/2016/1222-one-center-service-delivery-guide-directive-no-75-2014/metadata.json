@@ -1,0 +1,64 @@
+{
+  "id": 1222,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "One Center Service Delivery Guide (Directive No. 75/2014)",
+    "am": "የአንድ ማዕከል አገልግሎት አሰጣጥ መመሪያ ቁጥር 75/2014"
+  },
+  "document_number": "75/2014",
+  "date": "2016-03-28",
+  "date_ethiopian": "መጋቢት 19፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/one-center-service-delivery-guide-directive-no-75-2014/",
+    "canonical": "https://justice.gov.et/am/directives/one-center-service-delivery-guide-directive-no-75-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2016/03/One-Center-Service-Delivery-Guide-Directive-No.-75-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2016/03/One-Center-Service-Delivery-Guide-Directive-No.-75-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2016/1222-one-center-service-delivery-guide-directive-no-75-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 573961,
+    "sha256": "9d86edaf9aaa64a5ac8e38b4d10de2298d59463130b58310202e4e8550402599"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1222,
+    "path": "/directives/one-center-service-delivery-guide-directive-no-75-2014/",
+    "featured_media": 33302,
+    "modified": "2025-05-07T21:36:29"
+  },
+  "paths": {
+    "dir": "directives/2016/1222-one-center-service-delivery-guide-directive-no-75-2014",
+    "pdf": "directives/2016/1222-one-center-service-delivery-guide-directive-no-75-2014/source.pdf",
+    "metadata": "directives/2016/1222-one-center-service-delivery-guide-directive-no-75-2014/metadata.json",
+    "text": "directives/2016/1222-one-center-service-delivery-guide-directive-no-75-2014/text.txt",
+    "content": "directives/2016/1222-one-center-service-delivery-guide-directive-no-75-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:24.253Z",
+  "content": {
+    "file": "directives/2016/1222-one-center-service-delivery-guide-directive-no-75-2014/content.txt",
+    "chars": 850
+  }
+}
