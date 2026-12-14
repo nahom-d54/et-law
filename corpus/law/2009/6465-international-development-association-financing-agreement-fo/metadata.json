@@ -1,0 +1,63 @@
+{
+  "id": 6465,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Financing Agreement for the Basic Services Program Phase II Ratification Proclamation",
+    "am": "ለመሰረታዊ አገልግሎቶች አሰጣጥና ድጋፍ ምዕራፍ ሁለት ኘሮግራም ማስፈፅሚያ የሚውል ገንዘብ ለማግኘት ከዓለም ዓቀፍ የልማት ማህበር ጋር የተፈረመው የፋይናንስ ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 631/2009 · አዋጅ ቁጥር 631/2001",
+  "date": "2009-05-25",
+  "date_ethiopian": "ግንቦት 17፥ 2001",
+  "ethiopian_year": 2001,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-financing-agreement-for-the-basic-services-program-phase-ii-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-financing-agreement-for-the-basic-services-program-phase-ii-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-631-2001.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Banking & Finance",
+      "Commercial & Business"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4492,
+      4453,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-631-2001.pdf",
+    "source": "catalog",
+    "file": "law/2009/6465-international-development-association-financing-agreement-fo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 120431,
+    "sha256": "1e223d792849d06b7ad27e1ff537dbe765e9388af54c45e6502f334be1fc6e5d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6465,
+    "path": "/law/international-development-association-financing-agreement-for-the-basic-services-program-phase-ii-ratification-proclamation/",
+    "featured_media": 6466,
+    "modified": "2025-04-27T20:05:42"
+  },
+  "paths": {
+    "dir": "law/2009/6465-international-development-association-financing-agreement-fo",
+    "pdf": "law/2009/6465-international-development-association-financing-agreement-fo/source.pdf",
+    "metadata": "law/2009/6465-international-development-association-financing-agreement-fo/metadata.json",
+    "text": "law/2009/6465-international-development-association-financing-agreement-fo/text.txt",
+    "content": "law/2009/6465-international-development-association-financing-agreement-fo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:22.950Z",
+  "content": {
+    "file": "law/2009/6465-international-development-association-financing-agreement-fo/content.txt",
+    "chars": 850
+  }
+}

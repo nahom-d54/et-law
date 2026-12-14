@@ -1,0 +1,69 @@
+{
+  "id": 9147,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Council of Ministers Regulation to Provide for the Functioning of Ethics Laison Units",
+    "am": "የሥነ-ምግባር መከታተያ ክፍሎች አሠራር ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 144/2008 · ደንብ ቁጥር 144/2000",
+  "date": "2008-02-01",
+  "date_ethiopian": "ጥር 23፥ 2000",
+  "ethiopian_year": 2000,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/council-of-ministers-regulation-to-provide-for-the-functioning-of-ethics-laison-units-council-of-ministers-regulation-no-144-2008/",
+    "canonical": "https://justice.gov.et/am/law/council-of-ministers-regulation-to-provide-for-the-functioning-of-ethics-laison-units-council-of-ministers-regulation-no-144-2008/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-144-2000.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Anti-Corruption & Bribery",
+      "Constitutional & Administrative",
+      "Criminal & Procedure",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4486,
+      4439,
+      4454,
+      4443,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-144-2000.pdf",
+    "source": "catalog",
+    "file": "law/2008/9147-council-of-ministers-regulation-to-provide-for-the-functioni/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 9793031,
+    "sha256": "91ccf99f68834792ed11601b9df3febc3f0b1d24a3ccc1434aab52aa67dd88ac"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9147,
+    "path": "/law/council-of-ministers-regulation-to-provide-for-the-functioning-of-ethics-laison-units-council-of-ministers-regulation-no-144-2008/",
+    "featured_media": 9149,
+    "modified": "2025-04-16T04:05:20"
+  },
+  "paths": {
+    "dir": "law/2008/9147-council-of-ministers-regulation-to-provide-for-the-functioni",
+    "pdf": "law/2008/9147-council-of-ministers-regulation-to-provide-for-the-functioni/source.pdf",
+    "metadata": "law/2008/9147-council-of-ministers-regulation-to-provide-for-the-functioni/metadata.json",
+    "text": "law/2008/9147-council-of-ministers-regulation-to-provide-for-the-functioni/text.txt",
+    "content": "law/2008/9147-council-of-ministers-regulation-to-provide-for-the-functioni/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:26.954Z",
+  "content": {
+    "file": "law/2008/9147-council-of-ministers-regulation-to-provide-for-the-functioni/content.txt",
+    "chars": 333
+  }
+}

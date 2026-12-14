@@ -1,0 +1,63 @@
+{
+  "id": 6056,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Federal Government of Ethiopia Financial Administration Proclamation",
+    "am": "የኢትዮጵያ ፌዴራል መንግስት የፋይናንስ አስተዳደር አዋጅ"
+  },
+  "document_number": "Proclamation No. 648/2009 · አዋጅ ቁጥር 648/2001",
+  "date": "2009-08-06",
+  "date_ethiopian": "ሐምሌ 30፥ 2001",
+  "ethiopian_year": 2001,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-federal-government-of-ethiopia-financial-administration-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-federal-government-of-ethiopia-financial-administration-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-648-2001.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4443,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-648-2001.pdf",
+    "source": "catalog",
+    "file": "law/2009/6056-the-federal-government-of-ethiopia-financial-administration/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 444964,
+    "sha256": "d4f5f4cf708cfc82cfa623d43d8e415f789712973b978421b8a5f8638d65bfe8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6056,
+    "path": "/law/the-federal-government-of-ethiopia-financial-administration-proclamation/",
+    "featured_media": 6057,
+    "modified": "2025-04-27T21:21:24"
+  },
+  "paths": {
+    "dir": "law/2009/6056-the-federal-government-of-ethiopia-financial-administration",
+    "pdf": "law/2009/6056-the-federal-government-of-ethiopia-financial-administration/source.pdf",
+    "metadata": "law/2009/6056-the-federal-government-of-ethiopia-financial-administration/metadata.json",
+    "text": "law/2009/6056-the-federal-government-of-ethiopia-financial-administration/text.txt",
+    "content": "law/2009/6056-the-federal-government-of-ethiopia-financial-administration/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:28.538Z",
+  "content": {
+    "file": "law/2009/6056-the-federal-government-of-ethiopia-financial-administration/content.txt",
+    "chars": 762
+  }
+}

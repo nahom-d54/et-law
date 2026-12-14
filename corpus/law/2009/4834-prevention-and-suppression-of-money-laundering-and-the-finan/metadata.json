@@ -1,0 +1,63 @@
+{
+  "id": 4834,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Prevention and Suppression of Money Laundering and the Financing of Terrorism Proclamation",
+    "am": "በወንጀል ድርጊት የተገኘ ገንዘብ ወይም ንብረት ሕጋዊ አስመስሎ ማቅረብንና ሽብርተኝነትን በገንዘብ መርዳትን ለመከላከልና ለመቆጣጠር የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 657/2009 · አዋጅ ቁጥር 657/2001",
+  "date": "2009-12-16",
+  "date_ethiopian": "ታሀሳሰ 1፥ 2001",
+  "ethiopian_year": 2009,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/prevention-and-suppression-of-money-laundering-and-the-financing-of-terrorism-proclamation-proclamation-no-657-2009/",
+    "canonical": "https://justice.gov.et/am/law/prevention-and-suppression-of-money-laundering-and-the-financing-of-terrorism-proclamation-proclamation-no-657-2009/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-657-2002.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Anti-Corruption & Bribery",
+      "Criminal & Procedure"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4486,
+      4454,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-657-2002.pdf",
+    "source": "catalog",
+    "file": "law/2009/4834-prevention-and-suppression-of-money-laundering-and-the-finan/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 664172,
+    "sha256": "4b78045bb48b4c1a2827710d4f43e640c43f1d5974059ffa1abdb6183027056c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4834,
+    "path": "/law/prevention-and-suppression-of-money-laundering-and-the-financing-of-terrorism-proclamation-proclamation-no-657-2009/",
+    "featured_media": 4921,
+    "modified": "2025-04-27T21:35:59"
+  },
+  "paths": {
+    "dir": "law/2009/4834-prevention-and-suppression-of-money-laundering-and-the-finan",
+    "pdf": "law/2009/4834-prevention-and-suppression-of-money-laundering-and-the-finan/source.pdf",
+    "metadata": "law/2009/4834-prevention-and-suppression-of-money-laundering-and-the-finan/metadata.json",
+    "text": "law/2009/4834-prevention-and-suppression-of-money-laundering-and-the-finan/text.txt",
+    "content": "law/2009/4834-prevention-and-suppression-of-money-laundering-and-the-finan/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:35.074Z",
+  "content": {
+    "file": "law/2009/4834-prevention-and-suppression-of-money-laundering-and-the-finan/content.txt",
+    "chars": 687
+  }
+}

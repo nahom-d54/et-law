@@ -1,0 +1,63 @@
+{
+  "id": 6549,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Additional Protocol to the OAU General Convention on Privileges and Immunities Ratification Proclamation",
+    "am": "የአፍሪካ አንድነት ድርጅት ልዩ ጥቅማጥቅሞችና መብቶች ጠቅላላ ኮንቬንሽን ተጨማሪ ኘሮቶኮል ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 618/2008 · አዋጅ ቁጥር 618/2001",
+  "date": "2009-01-09",
+  "date_ethiopian": "ጥር 1፥ 2001",
+  "ethiopian_year": 2001,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/additional-protocol-to-the-oau-general-convention-on-privileges-and-immunities-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/additional-protocol-to-the-oau-general-convention-on-privileges-and-immunities-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-618-2001.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-618-2001.pdf",
+    "source": "catalog",
+    "file": "law/2009/6549-additional-protocol-to-the-oau-general-convention-on-privile/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 95492,
+    "sha256": "cebab7e6283c6e584c71adc50b44d4549f70692800c60964e7faff8a53f3a061"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6549,
+    "path": "/law/additional-protocol-to-the-oau-general-convention-on-privileges-and-immunities-ratification-proclamation/",
+    "featured_media": 6551,
+    "modified": "2025-04-27T19:34:45"
+  },
+  "paths": {
+    "dir": "law/2009/6549-additional-protocol-to-the-oau-general-convention-on-privile",
+    "pdf": "law/2009/6549-additional-protocol-to-the-oau-general-convention-on-privile/source.pdf",
+    "metadata": "law/2009/6549-additional-protocol-to-the-oau-general-convention-on-privile/metadata.json",
+    "text": "law/2009/6549-additional-protocol-to-the-oau-general-convention-on-privile/text.txt",
+    "content": "law/2009/6549-additional-protocol-to-the-oau-general-convention-on-privile/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:12.202Z",
+  "content": {
+    "file": "law/2009/6549-additional-protocol-to-the-oau-general-convention-on-privile/content.txt",
+    "chars": 610
+  }
+}

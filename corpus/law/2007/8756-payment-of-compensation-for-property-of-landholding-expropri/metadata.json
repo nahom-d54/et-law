@@ -1,0 +1,71 @@
+{
+  "id": 8756,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Payment of Compensation for Property of Landholding Expropriated for Public Purposes Council of Ministers Regulation",
+    "am": "ለሕዝብ ጥቅም ሲባል በሚለቀቅ መሬት ላይ ለሠፈረ ንብረት ስለሚከፈል ካሣ የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No 135/2007 · ደንብ ቁጥር 135/1999",
+  "date": "2007-05-18",
+  "date_ethiopian": "ግንባት 10፥ 1999",
+  "ethiopian_year": 1999,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/payment-of-compensation-for-property-of-landholding-expropriated-for-public-purposes-council-of-ministers-regulation-council-of-ministers-regulation-no-135-2007/",
+    "canonical": "https://justice.gov.et/am/law/payment-of-compensation-for-property-of-landholding-expropriated-for-public-purposes-council-of-ministers-regulation-council-of-ministers-regulation-no-135-2007/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-135-1999-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Civil & Obligations",
+      "Constitutional & Administrative",
+      "Land & Environment",
+      "Land Tenure & Ownership",
+      "Property & Ownership",
+      "Public Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4446,
+      4439,
+      4456,
+      4474,
+      4449,
+      4582,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-135-1999-1.pdf",
+    "source": "catalog",
+    "file": "law/2007/8756-payment-of-compensation-for-property-of-landholding-expropri/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7677113,
+    "sha256": "c31001d3ec3cd977d1cdbb45a978ad9b7514dfe73c03d6ba9fe1e94eb619f812"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8756,
+    "path": "/law/payment-of-compensation-for-property-of-landholding-expropriated-for-public-purposes-council-of-ministers-regulation-council-of-ministers-regulation-no-135-2007/",
+    "featured_media": 8762,
+    "modified": "2025-04-12T05:22:23"
+  },
+  "paths": {
+    "dir": "law/2007/8756-payment-of-compensation-for-property-of-landholding-expropri",
+    "pdf": "law/2007/8756-payment-of-compensation-for-property-of-landholding-expropri/source.pdf",
+    "metadata": "law/2007/8756-payment-of-compensation-for-property-of-landholding-expropri/metadata.json",
+    "text": "law/2007/8756-payment-of-compensation-for-property-of-landholding-expropri/text.txt",
+    "content": "law/2007/8756-payment-of-compensation-for-property-of-landholding-expropri/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:02:41.993Z",
+  "content": {
+    "file": "law/2007/8756-payment-of-compensation-for-property-of-landholding-expropri/content.txt",
+    "chars": 456
+  }
+}

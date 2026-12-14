@@ -1,0 +1,63 @@
+{
+  "id": 6172,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Agreement Between the Federal Democratic Republic of Ethiopia and the Republic of South Africa on the Promotion and Protection of Investment Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክና በደቡብ አፍሪካ ሪፖብሊክ መንግስት መካከል ኢንቨስትመንትን ለማስፋፋትና ዋስትና ለመስጠት የተደረገውን ስምምነት ለማፅደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 643/2009 · አዋጅ ቁጥር 643/2001",
+  "date": "2009-07-10",
+  "date_ethiopian": "ሐምሌ 3፥ 2001",
+  "ethiopian_year": 2001,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-south-africa-on-the-promotion-and-protection-of-investment-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-south-africa-on-the-promotion-and-protection-of-investment-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-643-2001.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4491,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-643-2001.pdf",
+    "source": "catalog",
+    "file": "law/2009/6172-the-agreement-between-the-federal-democratic-republic-of-eth/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 100915,
+    "sha256": "1169eed8f93c947fae1ce51ae9951aed9934a86fdf4c89b3ffd2bcb543caa5ec"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6172,
+    "path": "/law/the-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-south-africa-on-the-promotion-and-protection-of-investment-ratification-proclamation/",
+    "featured_media": 6173,
+    "modified": "2025-04-27T20:28:48"
+  },
+  "paths": {
+    "dir": "law/2009/6172-the-agreement-between-the-federal-democratic-republic-of-eth",
+    "pdf": "law/2009/6172-the-agreement-between-the-federal-democratic-republic-of-eth/source.pdf",
+    "metadata": "law/2009/6172-the-agreement-between-the-federal-democratic-republic-of-eth/metadata.json",
+    "text": "law/2009/6172-the-agreement-between-the-federal-democratic-republic-of-eth/text.txt",
+    "content": "law/2009/6172-the-agreement-between-the-federal-democratic-republic-of-eth/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:26.818Z",
+  "content": {
+    "file": "law/2009/6172-the-agreement-between-the-federal-democratic-republic-of-eth/content.txt",
+    "chars": 691
+  }
+}

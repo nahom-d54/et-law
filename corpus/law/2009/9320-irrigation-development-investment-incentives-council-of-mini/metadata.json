@@ -1,0 +1,77 @@
+{
+  "id": 9320,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Irrigation Development Investment Incentives Council of Ministers Regulation",
+    "am": "የመስኖ ልማት ኢንቨስትመንት ማበረታቻ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No.162/2009 · ደንብ ቁጥር 162/2001",
+  "date": "2009-02-13",
+  "date_ethiopian": "የካቲት 6፥ 2001",
+  "ethiopian_year": 2001,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/irrigation-development-investment-incentives-council-of-ministers-regulation-council-of-ministers-regulation-no-162-2009/",
+    "canonical": "https://justice.gov.et/am/law/irrigation-development-investment-incentives-council-of-ministers-regulation-council-of-ministers-regulation-no-162-2009/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-162-2001.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Economic Policy",
+      "Environmental Management",
+      "Finance",
+      "Finance & Investment",
+      "Investment & Finance",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4557,
+      4453,
+      4439,
+      4597,
+      4957,
+      4259,
+      4516,
+      4884,
+      4491,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-162-2001.pdf",
+    "source": "catalog",
+    "file": "law/2009/9320-irrigation-development-investment-incentives-council-of-mini/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2712351,
+    "sha256": "dd61b5ef268eb9a70e84bfa5b7a7c0480112091b80d827001992b61008b1ffa9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9320,
+    "path": "/law/irrigation-development-investment-incentives-council-of-ministers-regulation-council-of-ministers-regulation-no-162-2009/",
+    "featured_media": 9323,
+    "modified": "2025-04-16T04:11:48"
+  },
+  "paths": {
+    "dir": "law/2009/9320-irrigation-development-investment-incentives-council-of-mini",
+    "pdf": "law/2009/9320-irrigation-development-investment-incentives-council-of-mini/source.pdf",
+    "metadata": "law/2009/9320-irrigation-development-investment-incentives-council-of-mini/metadata.json",
+    "text": "law/2009/9320-irrigation-development-investment-incentives-council-of-mini/text.txt",
+    "content": "law/2009/9320-irrigation-development-investment-incentives-council-of-mini/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:17.095Z",
+  "content": {
+    "file": "law/2009/9320-irrigation-development-investment-incentives-council-of-mini/content.txt",
+    "chars": 270
+  }
+}

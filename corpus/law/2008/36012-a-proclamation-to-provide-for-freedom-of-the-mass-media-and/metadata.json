@@ -1,0 +1,61 @@
+{
+  "id": 36012,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Provide for Freedom of the Mass Media and Access to Information",
+    "am": "የመገናኛ ብዙሃን እና የመረጃ ነፃነትን ለመደንገግ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 590/2000 · አዋጅ ቁጥር 590/2000",
+  "date": "2008-12-04",
+  "date_ethiopian": "ኅዳር 15÷ 2000",
+  "ethiopian_year": 2000,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-provide-for-freedom-of-the-mass-media-and-access-to-information/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-provide-for-freedom-of-the-mass-media-and-access-to-information/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/590.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Media & Entertainment"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4888,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/590.pdf",
+    "source": "catalog",
+    "file": "law/2008/36012-a-proclamation-to-provide-for-freedom-of-the-mass-media-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 673561,
+    "sha256": "ae051b49fb1459a46b3d8f6bed53f06607846eb096108fb3262f4d8fd55e17fa"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36012,
+    "path": "/law/a-proclamation-to-provide-for-freedom-of-the-mass-media-and-access-to-information/",
+    "featured_media": 36014,
+    "modified": "2026-11-17T14:33:13"
+  },
+  "paths": {
+    "dir": "law/2008/36012-a-proclamation-to-provide-for-freedom-of-the-mass-media-and",
+    "pdf": "law/2008/36012-a-proclamation-to-provide-for-freedom-of-the-mass-media-and/source.pdf",
+    "metadata": "law/2008/36012-a-proclamation-to-provide-for-freedom-of-the-mass-media-and/metadata.json",
+    "text": "law/2008/36012-a-proclamation-to-provide-for-freedom-of-the-mass-media-and/text.txt",
+    "content": "law/2008/36012-a-proclamation-to-provide-for-freedom-of-the-mass-media-and/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:00.890Z",
+  "content": {
+    "file": "law/2008/36012-a-proclamation-to-provide-for-freedom-of-the-mass-media-and/content.txt",
+    "chars": 2508
+  }
+}

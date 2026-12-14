@@ -1,0 +1,61 @@
+{
+  "id": 9175,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Council of Ministers Regulation to Establish Abbay Basin High Council and Authority",
+    "am": "የዓባይ ተፋሰስ ከፍተኛ ምክር ቤት እና ባለስልጣንን ለማቋቋም የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 151/2008 · ደንብ ቁጥር 151/2000",
+  "date": "2008-05-12",
+  "date_ethiopian": "ግንቦት 4፥ 2000",
+  "ethiopian_year": 2000,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/council-of-ministers-regulation-to-establish-abbay-basin-high-council-and-authority-council-of-ministers-regulation-no-151-2008/",
+    "canonical": "https://justice.gov.et/am/law/council-of-ministers-regulation-to-establish-abbay-basin-high-council-and-authority-council-of-ministers-regulation-no-151-2008/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-151-2000.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Administrative Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-151-2000.pdf",
+    "source": "catalog",
+    "file": "law/2008/9175-council-of-ministers-regulation-to-establish-abbay-basin-hig/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2461263,
+    "sha256": "bba20a09ea5cd4f6b71338d177825d0df7b22cb5da5186ce3d585fa62f149f82"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9175,
+    "path": "/law/council-of-ministers-regulation-to-establish-abbay-basin-high-council-and-authority-council-of-ministers-regulation-no-151-2008/",
+    "featured_media": 9177,
+    "modified": "2026-10-23T19:21:36"
+  },
+  "paths": {
+    "dir": "law/2008/9175-council-of-ministers-regulation-to-establish-abbay-basin-hig",
+    "pdf": "law/2008/9175-council-of-ministers-regulation-to-establish-abbay-basin-hig/source.pdf",
+    "metadata": "law/2008/9175-council-of-ministers-regulation-to-establish-abbay-basin-hig/metadata.json",
+    "text": "law/2008/9175-council-of-ministers-regulation-to-establish-abbay-basin-hig/text.txt",
+    "content": "law/2008/9175-council-of-ministers-regulation-to-establish-abbay-basin-hig/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:35.320Z",
+  "content": {
+    "file": "law/2008/9175-council-of-ministers-regulation-to-establish-abbay-basin-hig/content.txt",
+    "chars": 293
+  }
+}

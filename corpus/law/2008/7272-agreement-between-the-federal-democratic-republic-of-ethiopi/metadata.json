@@ -1,0 +1,57 @@
+{
+  "id": 7272,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Agreement Between the Federal Democratic Republic of Ethiopia and the Republic of India on the Promotion and Protection of Investment Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌደራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግሥትና በህንድ ሪፐብሊክ መንግሥት መካከል ኢንቨስትመንትን ለማስፋፋትና ዋስትና ለመስጠት የተደረገውን ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 599/2008 · አዋጅ ቁጥር 599/2000",
+  "date": "2008-08-11",
+  "date_ethiopian": "ነሐሴ 5፥ 2000",
+  "ethiopian_year": 2000,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-india-on-the-promotion-and-protection-of-investment-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-india-on-the-promotion-and-protection-of-investment-ratification-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4491,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7272,
+    "path": "/law/agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-republic-of-india-on-the-promotion-and-protection-of-investment-ratification-proclamation/",
+    "featured_media": 7276,
+    "modified": "2025-04-27T18:55:32"
+  },
+  "paths": {
+    "dir": "law/2008/7272-agreement-between-the-federal-democratic-republic-of-ethiopi",
+    "pdf": "law/2008/7272-agreement-between-the-federal-democratic-republic-of-ethiopi/source.pdf",
+    "metadata": "law/2008/7272-agreement-between-the-federal-democratic-republic-of-ethiopi/metadata.json",
+    "text": "law/2008/7272-agreement-between-the-federal-democratic-republic-of-ethiopi/text.txt",
+    "content": "law/2008/7272-agreement-between-the-federal-democratic-republic-of-ethiopi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:50.397Z",
+  "content": {
+    "file": "law/2008/7272-agreement-between-the-federal-democratic-republic-of-ethiopi/content.txt",
+    "chars": 712
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

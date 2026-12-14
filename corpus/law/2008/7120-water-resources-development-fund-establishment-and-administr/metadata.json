@@ -1,0 +1,61 @@
+{
+  "id": 7120,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Water Resources Development Fund Establishment and Administration (Amendment) Proclamation",
+    "am": "የውሃ ልማት ፈንድን ለማቋቋምና አስተዳደሩን ለመወሰን የወጣ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 581/2008 · አዋጅ ቁጥር 581/2000",
+  "date": "2008-05-27",
+  "date_ethiopian": "ግንቦት 19፥ 2000",
+  "ethiopian_year": 2000,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/water-resources-development-fund-establishment-and-administration-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/water-resources-development-fund-establishment-and-administration-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-581-2000.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Water & Natural Resources Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4478,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-581-2000.pdf",
+    "source": "catalog",
+    "file": "law/2008/7120-water-resources-development-fund-establishment-and-administr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 122493,
+    "sha256": "ca7cf3360e9c17e525cfc8fefaad412534974a05c45d9847a2386ac837af1894"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7120,
+    "path": "/law/water-resources-development-fund-establishment-and-administration-amendment-proclamation/",
+    "featured_media": 7124,
+    "modified": "2025-05-05T17:46:35"
+  },
+  "paths": {
+    "dir": "law/2008/7120-water-resources-development-fund-establishment-and-administr",
+    "pdf": "law/2008/7120-water-resources-development-fund-establishment-and-administr/source.pdf",
+    "metadata": "law/2008/7120-water-resources-development-fund-establishment-and-administr/metadata.json",
+    "text": "law/2008/7120-water-resources-development-fund-establishment-and-administr/text.txt",
+    "content": "law/2008/7120-water-resources-development-fund-establishment-and-administr/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:40.136Z",
+  "content": {
+    "file": "law/2008/7120-water-resources-development-fund-establishment-and-administr/content.txt",
+    "chars": 283
+  }
+}

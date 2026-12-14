@@ -1,0 +1,71 @@
+{
+  "id": 9150,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Council of Ministers Regulation to Provide for the Establishment of Ethiopian Scientific Equipment Center",
+    "am": "የኢትዮጰያ የሳይንስ መሣሪያች ማዕከል ለማቋቋም የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 145/2008 · ደንብ ቁጥር 145/2000",
+  "date": "2008-02-01",
+  "date_ethiopian": "ጥር 23፥ 2000",
+  "ethiopian_year": 2000,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/council-of-ministers-regulation-to-provide-for-the-establishment-of-ethiopian-scientific-equipment-center-council-of-ministers-regulation-no-145-2008/",
+    "canonical": "https://justice.gov.et/am/law/council-of-ministers-regulation-to-provide-for-the-establishment-of-ethiopian-scientific-equipment-center-council-of-ministers-regulation-no-145-2008/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-145-2000.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Research and Development",
+      "Science & Technology",
+      "Technology & Innovation",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4439,
+      4760,
+      4518,
+      4886,
+      4561,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-145-2000.pdf",
+    "source": "catalog",
+    "file": "law/2008/9150-council-of-ministers-regulation-to-provide-for-the-establish/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5040753,
+    "sha256": "54f77f508623dc09e5620dfb13768c35d3b2159ac3c6eabbeab7ce16363c7077"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9150,
+    "path": "/law/council-of-ministers-regulation-to-provide-for-the-establishment-of-ethiopian-scientific-equipment-center-council-of-ministers-regulation-no-145-2008/",
+    "featured_media": 9151,
+    "modified": "2025-04-16T09:50:14"
+  },
+  "paths": {
+    "dir": "law/2008/9150-council-of-ministers-regulation-to-provide-for-the-establish",
+    "pdf": "law/2008/9150-council-of-ministers-regulation-to-provide-for-the-establish/source.pdf",
+    "metadata": "law/2008/9150-council-of-ministers-regulation-to-provide-for-the-establish/metadata.json",
+    "text": "law/2008/9150-council-of-ministers-regulation-to-provide-for-the-establish/text.txt",
+    "content": "law/2008/9150-council-of-ministers-regulation-to-provide-for-the-establish/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:27.489Z",
+  "content": {
+    "file": "law/2008/9150-council-of-ministers-regulation-to-provide-for-the-establish/content.txt",
+    "chars": 212
+  }
+}

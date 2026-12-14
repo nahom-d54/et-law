@@ -1,0 +1,63 @@
+{
+  "id": 7041,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Period of Limitation for Submission of Restitution Claims and the Repossession of Public Properties Taken Through Unlawful Restitutions Proclamation",
+    "am": "ከአዋጅ ውጭ የተወሰዱ ንብረቶችን የማስመለሻ አቤቱታዎች የመቀበያ ጊዜ ገደብ መወሰኛና አለአግባብ የተወሰዱ የመንግሥት ንብረቶችን እንደገና ማስመለሻ አዋጅ"
+  },
+  "document_number": "Proclamation No. 572/2008 · አዋጅ ቁጥር 572/2000",
+  "date": "2008-04-22",
+  "date_ethiopian": "ሚያዚያ 14፥ 2000",
+  "ethiopian_year": 2000,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/period-of-limitation-for-submission-of-restitution-claims-and-the-repossession-of-public-properties-taken-through-unlawful-restitutions-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/period-of-limitation-for-submission-of-restitution-claims-and-the-repossession-of-public-properties-taken-through-unlawful-restitutions-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-572-2000.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Legal & Judicial",
+      "Property & Ownership"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4784,
+      4449,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-572-2000.pdf",
+    "source": "catalog",
+    "file": "law/2008/7041-period-of-limitation-for-submission-of-restitution-claims-an/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 124091,
+    "sha256": "523e95d875b596445b370af8c8f3bdbf8d6836c3916b69cfc8c3b12cab8e544d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7041,
+    "path": "/law/period-of-limitation-for-submission-of-restitution-claims-and-the-repossession-of-public-properties-taken-through-unlawful-restitutions-proclamation/",
+    "featured_media": 7045,
+    "modified": "2025-05-05T17:40:04"
+  },
+  "paths": {
+    "dir": "law/2008/7041-period-of-limitation-for-submission-of-restitution-claims-an",
+    "pdf": "law/2008/7041-period-of-limitation-for-submission-of-restitution-claims-an/source.pdf",
+    "metadata": "law/2008/7041-period-of-limitation-for-submission-of-restitution-claims-an/metadata.json",
+    "text": "law/2008/7041-period-of-limitation-for-submission-of-restitution-claims-an/text.txt",
+    "content": "law/2008/7041-period-of-limitation-for-submission-of-restitution-claims-an/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:33.175Z",
+  "content": {
+    "file": "law/2008/7041-period-of-limitation-for-submission-of-restitution-claims-an/content.txt",
+    "chars": 556
+  }
+}

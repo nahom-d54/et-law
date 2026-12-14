@@ -1,0 +1,73 @@
+{
+  "id": 9344,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Work Permit Fees (as Amended) Council of Ministers Regulation",
+    "am": "የሥራ ፈቃድ አገልግሎት ዋጋ (ማሻሻያ) የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 166/2009 · ደንብ ቁጥር 166/2001",
+  "date": "2009-05-22",
+  "date_ethiopian": "ግንቦት 14፥ 2001",
+  "ethiopian_year": 2001,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/work-permit-fees-as-amended-council-of-ministers-regulation-council-of-ministers-regulation-no-166-2009/",
+    "canonical": "https://justice.gov.et/am/law/work-permit-fees-as-amended-council-of-ministers-regulation-council-of-ministers-regulation-no-166-2009/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-166-2001.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Employment Contracts & Rights",
+      "Labor & Employment",
+      "Public Finance",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4768,
+      4453,
+      4439,
+      4480,
+      4455,
+      4582,
+      4490,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-166-2001.pdf",
+    "source": "catalog",
+    "file": "law/2009/9344-work-permit-fees-as-amended-council-of-ministers-regulation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1294901,
+    "sha256": "458d212618b303a1a02e68d22151972968d12041e8ff1b8bf8b7be28d50088ad"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9344,
+    "path": "/law/work-permit-fees-as-amended-council-of-ministers-regulation-council-of-ministers-regulation-no-166-2009/",
+    "featured_media": 9349,
+    "modified": "2025-04-16T09:52:43"
+  },
+  "paths": {
+    "dir": "law/2009/9344-work-permit-fees-as-amended-council-of-ministers-regulation",
+    "pdf": "law/2009/9344-work-permit-fees-as-amended-council-of-ministers-regulation/source.pdf",
+    "metadata": "law/2009/9344-work-permit-fees-as-amended-council-of-ministers-regulation/metadata.json",
+    "text": "law/2009/9344-work-permit-fees-as-amended-council-of-ministers-regulation/text.txt",
+    "content": "law/2009/9344-work-permit-fees-as-amended-council-of-ministers-regulation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:22.626Z",
+  "content": {
+    "file": "law/2009/9344-work-permit-fees-as-amended-council-of-ministers-regulation/content.txt",
+    "chars": 318
+  }
+}

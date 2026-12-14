@@ -1,0 +1,71 @@
+{
+  "id": 9317,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Coffee Quality Control and Transaction Council of Ministers Regulation",
+    "am": "የቡና ጥራት ቁጥጥርና ግብይት የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 161/2009 · ደንብ ቁጥር 161/2001",
+  "date": "2009-02-04",
+  "date_ethiopian": "ጥር 27፥ 2001",
+  "ethiopian_year": 2001,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/coffee-quality-control-and-transaction-council-of-ministers-regulation-council-of-ministers-regulation-no-161-2009/",
+    "canonical": "https://justice.gov.et/am/law/coffee-quality-control-and-transaction-council-of-ministers-regulation-council-of-ministers-regulation-no-161-2009/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-161-2001.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Commercial & Business",
+      "Constitutional & Administrative",
+      "Economic Policy",
+      "Investment & Trade Regulations",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4557,
+      4453,
+      4439,
+      4597,
+      4491,
+      4561,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-161-2001.pdf",
+    "source": "catalog",
+    "file": "law/2009/9317-coffee-quality-control-and-transaction-council-of-ministers/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 11098927,
+    "sha256": "0d0a0a42e601a09ef34fcbf382bb3ad13f81626ccdf27939b80c4415215dba4f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9317,
+    "path": "/law/coffee-quality-control-and-transaction-council-of-ministers-regulation-council-of-ministers-regulation-no-161-2009/",
+    "featured_media": 9319,
+    "modified": "2025-04-16T04:11:15"
+  },
+  "paths": {
+    "dir": "law/2009/9317-coffee-quality-control-and-transaction-council-of-ministers",
+    "pdf": "law/2009/9317-coffee-quality-control-and-transaction-council-of-ministers/source.pdf",
+    "metadata": "law/2009/9317-coffee-quality-control-and-transaction-council-of-ministers/metadata.json",
+    "text": "law/2009/9317-coffee-quality-control-and-transaction-council-of-ministers/text.txt",
+    "content": "law/2009/9317-coffee-quality-control-and-transaction-council-of-ministers/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:16.028Z",
+  "content": {
+    "file": "law/2009/9317-coffee-quality-control-and-transaction-council-of-ministers/content.txt",
+    "chars": 298
+  }
+}

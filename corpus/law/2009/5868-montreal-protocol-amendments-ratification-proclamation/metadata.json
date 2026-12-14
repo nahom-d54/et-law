@@ -1,0 +1,63 @@
+{
+  "id": 5868,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Montreal Protocol Amendments Ratification Proclamation",
+    "am": "የሞንትሪያል ኘሮቶኮል ላይ የተደረጉ ማሻሻያዎች ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 656/2009 · አዋጅ ቁጥር 656/2001",
+  "date": "2009-09-03",
+  "date_ethiopian": "ነሐሴ 28፥ 2001",
+  "ethiopian_year": 2001,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/montreal-protocol-amendments-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/montreal-protocol-amendments-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-656-2001.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Environmental Protection & Sustainability",
+      "Land & Environment"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4476,
+      4456,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-656-2001.pdf",
+    "source": "catalog",
+    "file": "law/2009/5868-montreal-protocol-amendments-ratification-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 107211,
+    "sha256": "9e7bc1c62f812564752bfa9908b5865a8fe88a94e5405ed10f282f40d14ed76e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5868,
+    "path": "/law/montreal-protocol-amendments-ratification-proclamation/",
+    "featured_media": 6032,
+    "modified": "2025-04-27T21:34:13"
+  },
+  "paths": {
+    "dir": "law/2009/5868-montreal-protocol-amendments-ratification-proclamation",
+    "pdf": "law/2009/5868-montreal-protocol-amendments-ratification-proclamation/source.pdf",
+    "metadata": "law/2009/5868-montreal-protocol-amendments-ratification-proclamation/metadata.json",
+    "text": "law/2009/5868-montreal-protocol-amendments-ratification-proclamation/text.txt",
+    "content": "law/2009/5868-montreal-protocol-amendments-ratification-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:30.635Z",
+  "content": {
+    "file": "law/2009/5868-montreal-protocol-amendments-ratification-proclamation/content.txt",
+    "chars": 539
+  }
+}

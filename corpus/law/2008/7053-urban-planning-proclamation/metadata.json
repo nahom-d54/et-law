@@ -1,0 +1,61 @@
+{
+  "id": 7053,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Urban Planning Proclamation",
+    "am": "የከተማ ፕላን አዋጅ"
+  },
+  "document_number": "Proclamation No. 574/2008 · አዋጅ ቁጥር 574/2000",
+  "date": "2008-05-16",
+  "date_ethiopian": "ግንቦት 8፥ 2000",
+  "ethiopian_year": 2000,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/urban-planning-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/urban-planning-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-574-2000.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Construction & Urban Planning"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4551,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-574-2000.pdf",
+    "source": "catalog",
+    "file": "law/2008/7053-urban-planning-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 250955,
+    "sha256": "94427affec0eaec8e6ae326e60209be88347e8cd9c7360ce24db6d5fca9b35b0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7053,
+    "path": "/law/urban-planning-proclamation/",
+    "featured_media": 7073,
+    "modified": "2025-05-05T17:41:56"
+  },
+  "paths": {
+    "dir": "law/2008/7053-urban-planning-proclamation",
+    "pdf": "law/2008/7053-urban-planning-proclamation/source.pdf",
+    "metadata": "law/2008/7053-urban-planning-proclamation/metadata.json",
+    "text": "law/2008/7053-urban-planning-proclamation/text.txt",
+    "content": "law/2008/7053-urban-planning-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:35.328Z",
+  "content": {
+    "file": "law/2008/7053-urban-planning-proclamation/content.txt",
+    "chars": 1259
+  }
+}

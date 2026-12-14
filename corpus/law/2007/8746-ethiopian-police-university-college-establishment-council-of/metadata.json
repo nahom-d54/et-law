@@ -1,0 +1,67 @@
+{
+  "id": 8746,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Police University College Establishment Council of Ministers Regulation",
+    "am": "የኢትዮጵያ ፖሊስ ዩኒቨርሲቲ ኮሌጅን ለማቋቋም የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulations No.132/2007 · ደንብ ቁጥር 132/1999",
+  "date": "2007-03-02",
+  "date_ethiopian": "የካቲት 23፥ 1999",
+  "ethiopian_year": 1999,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-police-university-college-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-132-2007/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-police-university-college-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-132-2007/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-132-1999-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Training",
+      "Law Enforcement & Policing",
+      "Social & Welfare",
+      "University Registration & Administration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4590,
+      4608,
+      4576,
+      4775,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-132-1999-1.pdf",
+    "source": "catalog",
+    "file": "law/2007/8746-ethiopian-police-university-college-establishment-council-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 11549002,
+    "sha256": "746601a94f51ede59e956720bbd96b647546c16db8ff3836c5101a823bcd7f31"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8746,
+    "path": "/law/ethiopian-police-university-college-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-132-2007/",
+    "featured_media": 8747,
+    "modified": "2026-10-23T19:18:53"
+  },
+  "paths": {
+    "dir": "law/2007/8746-ethiopian-police-university-college-establishment-council-of",
+    "pdf": "law/2007/8746-ethiopian-police-university-college-establishment-council-of/source.pdf",
+    "metadata": "law/2007/8746-ethiopian-police-university-college-establishment-council-of/metadata.json",
+    "text": "law/2007/8746-ethiopian-police-university-college-establishment-council-of/text.txt",
+    "content": "law/2007/8746-ethiopian-police-university-college-establishment-council-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:02:33.546Z",
+  "content": {
+    "file": "law/2007/8746-ethiopian-police-university-college-establishment-council-of/content.txt",
+    "chars": 280
+  }
+}

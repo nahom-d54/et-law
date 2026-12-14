@@ -1,0 +1,61 @@
+{
+  "id": 7196,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Define the Liability of the Dry Port to the Consignee",
+    "am": "ደረቅ ወደብ ለባለዕቃው ስለሚኖረው ኃላፊነት ለመወሰን የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 588/2008 · አዋጅ ቁጥር 588/2000",
+  "date": "2008-07-14",
+  "date_ethiopian": "ሐምሌ 7፥ 2000",
+  "ethiopian_year": 2000,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-define-the-liability-of-the-dry-port-to-the-consignee/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-define-the-liability-of-the-dry-port-to-the-consignee/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-588-2000.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4598,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-588-2000.pdf",
+    "source": "catalog",
+    "file": "law/2008/7196-a-proclamation-to-define-the-liability-of-the-dry-port-to-th/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 134117,
+    "sha256": "5228106586d783278dc362233383e939682a265bddd1771d8399905499757c7a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7196,
+    "path": "/law/a-proclamation-to-define-the-liability-of-the-dry-port-to-the-consignee/",
+    "featured_media": 7200,
+    "modified": "2025-05-05T17:57:38"
+  },
+  "paths": {
+    "dir": "law/2008/7196-a-proclamation-to-define-the-liability-of-the-dry-port-to-th",
+    "pdf": "law/2008/7196-a-proclamation-to-define-the-liability-of-the-dry-port-to-th/source.pdf",
+    "metadata": "law/2008/7196-a-proclamation-to-define-the-liability-of-the-dry-port-to-th/metadata.json",
+    "text": "law/2008/7196-a-proclamation-to-define-the-liability-of-the-dry-port-to-th/text.txt",
+    "content": "law/2008/7196-a-proclamation-to-define-the-liability-of-the-dry-port-to-th/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:43.717Z",
+  "content": {
+    "file": "law/2008/7196-a-proclamation-to-define-the-liability-of-the-dry-port-to-th/content.txt",
+    "chars": 407
+  }
+}

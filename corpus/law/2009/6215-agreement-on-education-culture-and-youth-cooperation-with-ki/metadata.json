@@ -1,0 +1,61 @@
+{
+  "id": 6215,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Agreement on Education, Culture, and Youth Cooperation with Kingdom of Spain Ratification Proclamation",
+    "am": "ከስፔን ንጉሰ-ነገስት መንግስት ጋር የተደረገው የትምህርት  የባህልና የወጣቶች ትብብር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 638/2009 · አዋጅ ቁጥር 638/2001",
+  "date": "2009-06-30",
+  "date_ethiopian": "ሰኔ 23፥ 2001",
+  "ethiopian_year": 2001,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agreement-on-education-culture-and-youth-cooperation-with-kingdom-of-spain-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/agreement-on-education-culture-and-youth-cooperation-with-kingdom-of-spain-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-638-2001.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-638-2001.pdf",
+    "source": "catalog",
+    "file": "law/2009/6215-agreement-on-education-culture-and-youth-cooperation-with-ki/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 103466,
+    "sha256": "67798b40fb2b99de962974b6a93b0d5dc233a608239e8ed2996e90bbed8920eb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6215,
+    "path": "/law/agreement-on-education-culture-and-youth-cooperation-with-kingdom-of-spain-ratification-proclamation/",
+    "featured_media": 6219,
+    "modified": "2025-04-27T20:20:04"
+  },
+  "paths": {
+    "dir": "law/2009/6215-agreement-on-education-culture-and-youth-cooperation-with-ki",
+    "pdf": "law/2009/6215-agreement-on-education-culture-and-youth-cooperation-with-ki/source.pdf",
+    "metadata": "law/2009/6215-agreement-on-education-culture-and-youth-cooperation-with-ki/metadata.json",
+    "text": "law/2009/6215-agreement-on-education-culture-and-youth-cooperation-with-ki/text.txt",
+    "content": "law/2009/6215-agreement-on-education-culture-and-youth-cooperation-with-ki/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:23.399Z",
+  "content": {
+    "file": "law/2009/6215-agreement-on-education-culture-and-youth-cooperation-with-ki/content.txt",
+    "chars": 541
+  }
+}

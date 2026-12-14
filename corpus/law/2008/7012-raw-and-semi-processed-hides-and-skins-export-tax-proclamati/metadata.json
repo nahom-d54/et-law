@@ -1,0 +1,61 @@
+{
+  "id": 7012,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Raw and Semi-Processed Hides and Skins Export Tax Proclamation",
+    "am": "ለውጭ ገበያ በሚቀርብ ጥሬ እና በከፊል በተዘጋጀ ቆዳና ሌጦ ላይ ታክስ ለማስከፈል የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 567/2008 · አዋጅ ቁጥር 567/2000",
+  "date": "2008-02-19",
+  "date_ethiopian": "የካቲት 11፥ 2000",
+  "ethiopian_year": 2000,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/raw-and-semi-processed-hides-and-skins-export-tax-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/raw-and-semi-processed-hides-and-skins-export-tax-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-567-2000.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Export Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4604,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-567-2000.pdf",
+    "source": "catalog",
+    "file": "law/2008/7012-raw-and-semi-processed-hides-and-skins-export-tax-proclamati/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 122963,
+    "sha256": "dbd8f737f2c0cb909907cde5480363d9303989d6ba8ce8436bd5958cadf63a91"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7012,
+    "path": "/law/raw-and-semi-processed-hides-and-skins-export-tax-proclamation/",
+    "featured_media": 7017,
+    "modified": "2025-05-05T17:34:47"
+  },
+  "paths": {
+    "dir": "law/2008/7012-raw-and-semi-processed-hides-and-skins-export-tax-proclamati",
+    "pdf": "law/2008/7012-raw-and-semi-processed-hides-and-skins-export-tax-proclamati/source.pdf",
+    "metadata": "law/2008/7012-raw-and-semi-processed-hides-and-skins-export-tax-proclamati/metadata.json",
+    "text": "law/2008/7012-raw-and-semi-processed-hides-and-skins-export-tax-proclamati/text.txt",
+    "content": "law/2008/7012-raw-and-semi-processed-hides-and-skins-export-tax-proclamati/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:03:30.133Z",
+  "content": {
+    "file": "law/2008/7012-raw-and-semi-processed-hides-and-skins-export-tax-proclamati/content.txt",
+    "chars": 471
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 6460,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Public Servants’ Pensions (As Amended) Proclamation",
+    "am": "የመንግስት ሰራተኞች ጡረታ (እንደተሸሻለ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 633/2009 · አዋጅ ቁጥር 633/2001",
+  "date": "2009-06-30",
+  "date_ethiopian": "ሰኔ 23፥ 2001",
+  "ethiopian_year": 2001,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/public-servants-pensions-as-amended-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/public-servants-pensions-as-amended-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-633-2001.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Labor & Employment",
+      "Social Security & Pensions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4455,
+      4483,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-633-2001.pdf",
+    "source": "catalog",
+    "file": "law/2009/6460-public-servants-pensions-as-amended-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 95823,
+    "sha256": "dd8ed2eafc5d18bc706c859dc82851364eebab08db4539b8bccb7456c5cf462a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6460,
+    "path": "/law/public-servants-pensions-as-amended-proclamation/",
+    "featured_media": 6461,
+    "modified": "2025-04-27T20:07:54"
+  },
+  "paths": {
+    "dir": "law/2009/6460-public-servants-pensions-as-amended-proclamation",
+    "pdf": "law/2009/6460-public-servants-pensions-as-amended-proclamation/source.pdf",
+    "metadata": "law/2009/6460-public-servants-pensions-as-amended-proclamation/metadata.json",
+    "text": "law/2009/6460-public-servants-pensions-as-amended-proclamation/text.txt",
+    "content": "law/2009/6460-public-servants-pensions-as-amended-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:25.420Z",
+  "content": {
+    "file": "law/2009/6460-public-servants-pensions-as-amended-proclamation/content.txt",
+    "chars": 252
+  }
+}

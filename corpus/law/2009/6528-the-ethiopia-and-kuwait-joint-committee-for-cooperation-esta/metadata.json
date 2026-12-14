@@ -1,0 +1,63 @@
+{
+  "id": 6528,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Ethiopia and Kuwait Joint Committee for Cooperation Establishment Ratification Proclamation",
+    "am": "በኢትዮጵያ እና በኩዩት መንግስታት መካከል የተፈረመውን የጋራ የትብብር ኮሜቴ ማቋቋሚያ ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 619/2008 · አዋጅ ቁጥር 619/2001",
+  "date": "2009-01-09",
+  "date_ethiopian": "ጥር 1፥ 2001",
+  "ethiopian_year": 2001,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-ethiopia-and-kuwait-joint-committee-for-cooperation-establishment-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-ethiopia-and-kuwait-joint-committee-for-cooperation-establishment-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-619-2001.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-619-2001.pdf",
+    "source": "catalog",
+    "file": "law/2009/6528-the-ethiopia-and-kuwait-joint-committee-for-cooperation-esta/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 92485,
+    "sha256": "b267c7be7e04f4c33739816ff09131d8509facc9b8c6eca939bc2f60703259a5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6528,
+    "path": "/law/the-ethiopia-and-kuwait-joint-committee-for-cooperation-establishment-ratification-proclamation/",
+    "featured_media": 6547,
+    "modified": "2025-04-27T19:36:40"
+  },
+  "paths": {
+    "dir": "law/2009/6528-the-ethiopia-and-kuwait-joint-committee-for-cooperation-esta",
+    "pdf": "law/2009/6528-the-ethiopia-and-kuwait-joint-committee-for-cooperation-esta/source.pdf",
+    "metadata": "law/2009/6528-the-ethiopia-and-kuwait-joint-committee-for-cooperation-esta/metadata.json",
+    "text": "law/2009/6528-the-ethiopia-and-kuwait-joint-committee-for-cooperation-esta/text.txt",
+    "content": "law/2009/6528-the-ethiopia-and-kuwait-joint-committee-for-cooperation-esta/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:04:11.859Z",
+  "content": {
+    "file": "law/2009/6528-the-ethiopia-and-kuwait-joint-committee-for-cooperation-esta/content.txt",
+    "chars": 583
+  }
+}
