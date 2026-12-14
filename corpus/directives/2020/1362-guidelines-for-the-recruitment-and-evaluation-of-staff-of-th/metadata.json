@@ -1,0 +1,66 @@
+{
+  "id": 1362,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Recruitment and Evaluation of Staff of the Agency for Refugees and Returnees (Directive No. 11/2012)",
+    "am": "የስደተኞችና ከስደት ተመላሾች ኤጀንሲ የሠራተኞች ቅጥር እና ምዘና አፈፃፀም መመሪያ ቁጥር 11/2012"
+  },
+  "document_number": "11/2012",
+  "date": "2020-07-28",
+  "date_ethiopian": "ሐምሌ 21፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-recruitment-and-evaluation-of-staff-of-the-agency-for-refugees-and-returnees-directive-no-11-2012/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-recruitment-and-evaluation-of-staff-of-the-agency-for-refugees-and-returnees-directive-no-11-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-the-Recruitment-and-Evaluation-of-Staff-of-the-Agency-for-Refugees-and-Returnees-Directive-No.-11-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4455,
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-the-Recruitment-and-Evaluation-of-Staff-of-the-Agency-for-Refugees-and-Returnees-Directive-No.-11-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1362-guidelines-for-the-recruitment-and-evaluation-of-staff-of-th/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1298570,
+    "sha256": "318cf912dc82ea4d0e685e9e6fed942e54c8337c387b459b20cd9af5d16d7c23"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1362,
+    "path": "/directives/guidelines-for-the-recruitment-and-evaluation-of-staff-of-the-agency-for-refugees-and-returnees-directive-no-11-2012/",
+    "featured_media": 3947,
+    "modified": "2025-04-03T14:25:06"
+  },
+  "paths": {
+    "dir": "directives/2020/1362-guidelines-for-the-recruitment-and-evaluation-of-staff-of-th",
+    "pdf": "directives/2020/1362-guidelines-for-the-recruitment-and-evaluation-of-staff-of-th/source.pdf",
+    "metadata": "directives/2020/1362-guidelines-for-the-recruitment-and-evaluation-of-staff-of-th/metadata.json",
+    "text": "directives/2020/1362-guidelines-for-the-recruitment-and-evaluation-of-staff-of-th/text.txt",
+    "content": "directives/2020/1362-guidelines-for-the-recruitment-and-evaluation-of-staff-of-th/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:40.990Z",
+  "content": {
+    "file": "directives/2020/1362-guidelines-for-the-recruitment-and-evaluation-of-staff-of-th/content.txt",
+    "chars": 328
+  }
+}

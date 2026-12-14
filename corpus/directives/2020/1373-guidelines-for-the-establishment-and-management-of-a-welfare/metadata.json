@@ -1,0 +1,66 @@
+{
+  "id": 1373,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Establishment and Management of a Welfare Committee (Directive No. 22/2012)",
+    "am": "የበጎ አድራጐት ኮሚቴን ለማቋቋምና ለማስተዳደር የወጣ መመሪያ ቁጥር 22/2012"
+  },
+  "document_number": "22/2012",
+  "date": "2020-07-16",
+  "date_ethiopian": "ሐምሌ 9፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-establishment-and-management-of-a-welfare-committee-directive-no-22-2012/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-establishment-and-management-of-a-welfare-committee-directive-no-22-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-for-the-Establishment-and-Management-of-a-Welfare-Committee-Directive-No.-22-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Civil Society",
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5049,
+      4493,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-for-the-Establishment-and-Management-of-a-Welfare-Committee-Directive-No.-22-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1373-guidelines-for-the-establishment-and-management-of-a-welfare/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1083636,
+    "sha256": "193e2c9900b2fddf4c515c27479f2b7d1bc5461237d27bc52186e16a830a7b30"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1373,
+    "path": "/directives/guidelines-for-the-establishment-and-management-of-a-welfare-committee-directive-no-22-2012/",
+    "featured_media": 4460,
+    "modified": "2025-04-03T14:37:20"
+  },
+  "paths": {
+    "dir": "directives/2020/1373-guidelines-for-the-establishment-and-management-of-a-welfare",
+    "pdf": "directives/2020/1373-guidelines-for-the-establishment-and-management-of-a-welfare/source.pdf",
+    "metadata": "directives/2020/1373-guidelines-for-the-establishment-and-management-of-a-welfare/metadata.json",
+    "text": "directives/2020/1373-guidelines-for-the-establishment-and-management-of-a-welfare/text.txt",
+    "content": "directives/2020/1373-guidelines-for-the-establishment-and-management-of-a-welfare/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:35.663Z",
+  "content": {
+    "file": "directives/2020/1373-guidelines-for-the-establishment-and-management-of-a-welfare/content.txt",
+    "chars": 887
+  }
+}

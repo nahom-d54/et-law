@@ -1,0 +1,64 @@
+{
+  "id": 9479,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Director's Selection Guide (Directive No. 823/2013)",
+    "am": "የዳይሬክተሮች ምደባ መመሪያ ቁጥር 823/2013"
+  },
+  "document_number": "823/2013",
+  "date": "2019-08-27",
+  "date_ethiopian": "ነሐሴ 21፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directors-selection-guide-directive-no-823-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directors-selection-guide-directive-no-823-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2019/08/Directors-Selection-Guide-Directive-No.-823-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2019/08/Directors-Selection-Guide-Directive-No.-823-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2019/9479-directors-selection-guide-directive-no-823-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 355477,
+    "sha256": "d86a5b3f46c9f5bb1872291cd9d983296bd02a20c574c4771e2256e570a26e2b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9479,
+    "path": "/directives/directors-selection-guide-directive-no-823-2013/",
+    "featured_media": 33929,
+    "modified": "2025-05-11T14:27:35"
+  },
+  "paths": {
+    "dir": "directives/2019/9479-directors-selection-guide-directive-no-823-2013",
+    "pdf": "directives/2019/9479-directors-selection-guide-directive-no-823-2013/source.pdf",
+    "metadata": "directives/2019/9479-directors-selection-guide-directive-no-823-2013/metadata.json",
+    "text": "directives/2019/9479-directors-selection-guide-directive-no-823-2013/text.txt",
+    "content": "directives/2019/9479-directors-selection-guide-directive-no-823-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:27:35.804Z",
+  "content": {
+    "file": "directives/2019/9479-directors-selection-guide-directive-no-823-2013/content.txt",
+    "chars": 694
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1441,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Instruction Issued to Determine the Insurance Coverage of Workers Employed Abroad (Directive No. 89/2013)",
+    "am": "በውጭ አገር ለሥራ የሚሰማሩ ዜጐችን የመድን ሽፋን ለመወሰን የወጣ መመሪያ ቁጥር 89/2013"
+  },
+  "document_number": "89/2013",
+  "date": "2020-11-27",
+  "date_ethiopian": "ኅዳር 18፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/instruction-issued-to-determine-the-insurance-coverage-of-workers-employed-abroad-guide-no-89-2013/",
+    "canonical": "https://justice.gov.et/am/directives/instruction-issued-to-determine-the-insurance-coverage-of-workers-employed-abroad-guide-no-89-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Instruction-Issued-to-Determine-the-Insurance-Coverage-of-Workers-Employed-Abroad-Directive-No.-89-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights",
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4452,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Instruction-Issued-to-Determine-the-Insurance-Coverage-of-Workers-Employed-Abroad-Directive-No.-89-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1441-instruction-issued-to-determine-the-insurance-coverage-of-wo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3028978,
+    "sha256": "a3aa7dedeec97b986b8d7eb8fa439be1bf384cc43191cc89419e6a6ce700e558"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1441,
+    "path": "/directives/instruction-issued-to-determine-the-insurance-coverage-of-workers-employed-abroad-guide-no-89-2013/",
+    "featured_media": 13631,
+    "modified": "2025-04-03T04:16:50"
+  },
+  "paths": {
+    "dir": "directives/2020/1441-instruction-issued-to-determine-the-insurance-coverage-of-wo",
+    "pdf": "directives/2020/1441-instruction-issued-to-determine-the-insurance-coverage-of-wo/source.pdf",
+    "metadata": "directives/2020/1441-instruction-issued-to-determine-the-insurance-coverage-of-wo/metadata.json",
+    "text": "directives/2020/1441-instruction-issued-to-determine-the-insurance-coverage-of-wo/text.txt",
+    "content": "directives/2020/1441-instruction-issued-to-determine-the-insurance-coverage-of-wo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:39.466Z",
+  "content": {
+    "file": "directives/2020/1441-instruction-issued-to-determine-the-insurance-coverage-of-wo/content.txt",
+    "chars": 518
+  }
+}

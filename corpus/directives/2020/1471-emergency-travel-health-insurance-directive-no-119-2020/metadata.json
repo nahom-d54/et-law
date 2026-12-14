@@ -1,0 +1,66 @@
+{
+  "id": 1471,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Emergency Travel Health Insurance (Directive No. 119/2020)",
+    "am": "የአስቸኳይ ጊዜ ጉዞ የጤና መድህን (መመሪያ ቁ.119/2020)"
+  },
+  "document_number": "119/2020",
+  "date": "2020-12-28",
+  "date_ethiopian": "ታህሳስ 19 ÷ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/emergency-travel-health-insurance-directive-no-119-2020/",
+    "canonical": "https://justice.gov.et/am/directives/emergency-travel-health-insurance-directive-no-119-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Emergency-Travel-Health-Insurance-Directive-No.-119-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health",
+      "Insurance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4219,
+      4292,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Emergency-Travel-Health-Insurance-Directive-No.-119-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1471-emergency-travel-health-insurance-directive-no-119-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 162783,
+    "sha256": "20a6e053d229d2e17c1ce682249207606ba42a707f04d88c8e11728f58b6c1a7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1471,
+    "path": "/directives/emergency-travel-health-insurance-directive-no-119-2020/",
+    "featured_media": 21950,
+    "modified": "2025-04-05T04:01:06"
+  },
+  "paths": {
+    "dir": "directives/2020/1471-emergency-travel-health-insurance-directive-no-119-2020",
+    "pdf": "directives/2020/1471-emergency-travel-health-insurance-directive-no-119-2020/source.pdf",
+    "metadata": "directives/2020/1471-emergency-travel-health-insurance-directive-no-119-2020/metadata.json",
+    "text": "directives/2020/1471-emergency-travel-health-insurance-directive-no-119-2020/text.txt",
+    "content": "directives/2020/1471-emergency-travel-health-insurance-directive-no-119-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:12.330Z",
+  "content": {
+    "file": "directives/2020/1471-emergency-travel-health-insurance-directive-no-119-2020/content.txt",
+    "chars": 528
+  }
+}

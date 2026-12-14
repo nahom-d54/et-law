@@ -1,0 +1,64 @@
+{
+  "id": 1472,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation Guidelines for Making Receipts Printed on Point-of-Sale Devices Eligible for a Prize Draw (Directive No. 120/2013)",
+    "am": "በሽያጭ መመዝገቢያ መሣሪያ የሚታተሙ ደረሰኞች ሽልማት የሚያስገኝ ዕጣ እንዲኖራቸው ለማድረግ የወጣ የአፈፃፀም መመሪያ ቁጥር 120/2013"
+  },
+  "document_number": "120/2013",
+  "date": "2020-11-26",
+  "date_ethiopian": "ኅዳር 17፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-guidelines-for-making-receipts-printed-on-point-of-sale-devices-eligible-for-a-prize-draw-directive-no-120-2013/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-guidelines-for-making-receipts-printed-on-point-of-sale-devices-eligible-for-a-prize-draw-directive-no-120-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Implementation-Guidelines-for-Making-Receipts-Printed-on-Point-of-Sale-Devices-Eligible-for-a-Prize-Draw-Directive-No.-120-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Implementation-Guidelines-for-Making-Receipts-Printed-on-Point-of-Sale-Devices-Eligible-for-a-Prize-Draw-Directive-No.-120-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1472-implementation-guidelines-for-making-receipts-printed-on-poi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 231194,
+    "sha256": "c218712f59598d27173bc5ca92392905b9fcfd495bd33e20ab95d60b5f1cbcd9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1472,
+    "path": "/directives/implementation-guidelines-for-making-receipts-printed-on-point-of-sale-devices-eligible-for-a-prize-draw-directive-no-120-2013/",
+    "featured_media": 21954,
+    "modified": "2025-04-05T04:08:33"
+  },
+  "paths": {
+    "dir": "directives/2020/1472-implementation-guidelines-for-making-receipts-printed-on-poi",
+    "pdf": "directives/2020/1472-implementation-guidelines-for-making-receipts-printed-on-poi/source.pdf",
+    "metadata": "directives/2020/1472-implementation-guidelines-for-making-receipts-printed-on-poi/metadata.json",
+    "text": "directives/2020/1472-implementation-guidelines-for-making-receipts-printed-on-poi/text.txt",
+    "content": "directives/2020/1472-implementation-guidelines-for-making-receipts-printed-on-poi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:37.118Z",
+  "content": {
+    "file": "directives/2020/1472-implementation-guidelines-for-making-receipts-printed-on-poi/content.txt",
+    "chars": 450
+  }
+}

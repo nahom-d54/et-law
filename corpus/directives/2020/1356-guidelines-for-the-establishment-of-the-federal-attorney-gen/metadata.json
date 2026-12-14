@@ -1,0 +1,64 @@
+{
+  "id": 1356,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Establishment of the Federal Attorney General's Advisory Council on Legal and Justice Affairs (Directive No. 5/2012)",
+    "am": "የፌዴራል ጠቅላይ ዐቃቤ ሕግ የሕግና ፍትሕ ጉዳዮች አማካሪ ጉባኤ ማቋቋሚያ መመሪያ ቁጥር 5/2012"
+  },
+  "document_number": "5/2012",
+  "date": "2020-07-23",
+  "date_ethiopian": "ሐምሌ 16፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-establishment-of-the-federal-attorney-generals-advisory-council-on-legal-and-justice-affairs-directive-no-5-2012/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-establishment-of-the-federal-attorney-generals-advisory-council-on-legal-and-justice-affairs-directive-no-5-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-the-Establishment-of-the-Federal-Attorney-Generals-Advisory-Council-on-Legal-and-Justice-Affairs-Directive-No.-5-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Courts & Judicial System"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4465,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-the-Establishment-of-the-Federal-Attorney-Generals-Advisory-Council-on-Legal-and-Justice-Affairs-Directive-No.-5-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1356-guidelines-for-the-establishment-of-the-federal-attorney-gen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 982021,
+    "sha256": "423bd763d0c5ea5671e131d9dc523ae3ec46c18b85e55159158b798e6e0232ae"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1356,
+    "path": "/directives/guidelines-for-the-establishment-of-the-federal-attorney-generals-advisory-council-on-legal-and-justice-affairs-directive-no-5-2012/",
+    "featured_media": 4000,
+    "modified": "2025-04-03T14:21:29"
+  },
+  "paths": {
+    "dir": "directives/2020/1356-guidelines-for-the-establishment-of-the-federal-attorney-gen",
+    "pdf": "directives/2020/1356-guidelines-for-the-establishment-of-the-federal-attorney-gen/source.pdf",
+    "metadata": "directives/2020/1356-guidelines-for-the-establishment-of-the-federal-attorney-gen/metadata.json",
+    "text": "directives/2020/1356-guidelines-for-the-establishment-of-the-federal-attorney-gen/text.txt",
+    "content": "directives/2020/1356-guidelines-for-the-establishment-of-the-federal-attorney-gen/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:38.085Z",
+  "content": {
+    "file": "directives/2020/1356-guidelines-for-the-establishment-of-the-federal-attorney-gen/content.txt",
+    "chars": 461
+  }
+}

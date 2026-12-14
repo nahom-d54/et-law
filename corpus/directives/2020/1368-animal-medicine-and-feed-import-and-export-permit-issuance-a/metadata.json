@@ -1,0 +1,68 @@
+{
+  "id": 1368,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Animal Medicine and Feed Import and Export Permit Issuance and Control Guide (Directive No. 17/2012)",
+    "am": "የእንስሳት መድኃኒትና መኖ የመግቢያ እና መውጫ ፈቃድ አሰጣጥ እና ቁጥጥር መመሪያ ቁጥር 17/2012"
+  },
+  "document_number": "17/2012",
+  "date": "2020-08-13",
+  "date_ethiopian": "ነሀሴ 7፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/animal-medicine-and-feed-import-and-export-permit-issuance-and-control-guide-directive-no-17-2012/",
+    "canonical": "https://justice.gov.et/am/directives/animal-medicine-and-feed-import-and-export-permit-issuance-and-control-guide-directive-no-17-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Animal-Medicine-and-Feed-Import-and-Export-Permit-Issuance-and-Control-Guide-Directive-No.-17-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Animal Welfare",
+      "Export & Import Regulations",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4573,
+      4602,
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Animal-Medicine-and-Feed-Import-and-Export-Permit-Issuance-and-Control-Guide-Directive-No.-17-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1368-animal-medicine-and-feed-import-and-export-permit-issuance-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1503830,
+    "sha256": "978281e2c629e9b046c86f3ef80c8eecdabc58dfabc16528ff81973a47a064c9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1368,
+    "path": "/directives/animal-medicine-and-feed-import-and-export-permit-issuance-and-control-guide-directive-no-17-2012/",
+    "featured_media": 4432,
+    "modified": "2025-04-03T14:30:26"
+  },
+  "paths": {
+    "dir": "directives/2020/1368-animal-medicine-and-feed-import-and-export-permit-issuance-a",
+    "pdf": "directives/2020/1368-animal-medicine-and-feed-import-and-export-permit-issuance-a/source.pdf",
+    "metadata": "directives/2020/1368-animal-medicine-and-feed-import-and-export-permit-issuance-a/metadata.json",
+    "text": "directives/2020/1368-animal-medicine-and-feed-import-and-export-permit-issuance-a/text.txt",
+    "content": "directives/2020/1368-animal-medicine-and-feed-import-and-export-permit-issuance-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:56.268Z",
+  "content": {
+    "file": "directives/2020/1368-animal-medicine-and-feed-import-and-export-permit-issuance-a/content.txt",
+    "chars": 909
+  }
+}

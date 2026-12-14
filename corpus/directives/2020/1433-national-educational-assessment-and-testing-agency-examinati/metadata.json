@@ -1,0 +1,64 @@
+{
+  "id": 1433,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "National Examination Administration Guidelines (Directive No. 81/2013)",
+    "am": "ሀገር አቀፍ የፈተና አስተዳደር መመሪያ 81/2013"
+  },
+  "document_number": "81/2013",
+  "date": "2020-11-10",
+  "date_ethiopian": "መስከረም 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/national-educational-assessment-and-testing-agency-examination-administration-guidelines-guide-no-81-2013/",
+    "canonical": "https://justice.gov.et/am/directives/national-educational-assessment-and-testing-agency-examination-administration-guidelines-guide-no-81-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/National-Examination-Administration-Guidelines-Directive-No.-81-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/National-Examination-Administration-Guidelines-Directive-No.-81-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1433-national-educational-assessment-and-testing-agency-examinati/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 747487,
+    "sha256": "11a7c5e117ed8b349c25d5796eb7d98ed3fad8d412c0da51da23488d4eb4542d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1433,
+    "path": "/directives/national-educational-assessment-and-testing-agency-examination-administration-guidelines-guide-no-81-2013/",
+    "featured_media": 20239,
+    "modified": "2025-04-03T18:23:41"
+  },
+  "paths": {
+    "dir": "directives/2020/1433-national-educational-assessment-and-testing-agency-examinati",
+    "pdf": "directives/2020/1433-national-educational-assessment-and-testing-agency-examinati/source.pdf",
+    "metadata": "directives/2020/1433-national-educational-assessment-and-testing-agency-examinati/metadata.json",
+    "text": "directives/2020/1433-national-educational-assessment-and-testing-agency-examinati/text.txt",
+    "content": "directives/2020/1433-national-educational-assessment-and-testing-agency-examinati/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:28.249Z",
+  "content": {
+    "file": "directives/2020/1433-national-educational-assessment-and-testing-agency-examinati/content.txt",
+    "chars": 533
+  }
+}

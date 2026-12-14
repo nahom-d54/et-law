@@ -1,0 +1,64 @@
+{
+  "id": 1246,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Guide to Mediation and Arbitration (Directive No. 99/2014)",
+    "am": "የዕርቅ እና የሽምግልና ዳኝነት ለማየት የሚያስችል መመሪያ ቁጥር 99/2014"
+  },
+  "document_number": "99/2014",
+  "date": "2020-03-28",
+  "date_ethiopian": "መጋቢት 19፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-guide-to-mediation-and-arbitration-directive-no-99-2014/",
+    "canonical": "https://justice.gov.et/am/directives/a-guide-to-mediation-and-arbitration-directive-no-99-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/099-%E1%88%BD%E1%88%9D%E1%8C%8D%E1%88%8D%E1%8A%931.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Arbitration & Mediation"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4466,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/099-%E1%88%BD%E1%88%9D%E1%8C%8D%E1%88%8D%E1%8A%931.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1246-a-guide-to-mediation-and-arbitration-directive-no-99-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 743679,
+    "sha256": "4b3d325c64d0fe4c39a9ec592035c96a60aaf9a07eaa598079002e599228155c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1246,
+    "path": "/directives/a-guide-to-mediation-and-arbitration-directive-no-99-2014/",
+    "featured_media": 11449,
+    "modified": "2025-04-29T00:03:48"
+  },
+  "paths": {
+    "dir": "directives/2020/1246-a-guide-to-mediation-and-arbitration-directive-no-99-2014",
+    "pdf": "directives/2020/1246-a-guide-to-mediation-and-arbitration-directive-no-99-2014/source.pdf",
+    "metadata": "directives/2020/1246-a-guide-to-mediation-and-arbitration-directive-no-99-2014/metadata.json",
+    "text": "directives/2020/1246-a-guide-to-mediation-and-arbitration-directive-no-99-2014/text.txt",
+    "content": "directives/2020/1246-a-guide-to-mediation-and-arbitration-directive-no-99-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:19.237Z",
+  "content": {
+    "file": "directives/2020/1246-a-guide-to-mediation-and-arbitration-directive-no-99-2014/content.txt",
+    "chars": 894
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1466,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Statutory Deposit (Directive No. 114/2020)",
+    "am": "ህጋዊ ተቀማጭ ገንዘብ (መመሪያ ቁጥር 114/2020)"
+  },
+  "document_number": "114/2020",
+  "date": "2020-12-07",
+  "date_ethiopian": "ኅዳር 28፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/statutory-deposit-directive-no-114-2020/",
+    "canonical": "https://justice.gov.et/am/directives/statutory-deposit-directive-no-114-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Statutory-Deposit-Directive-No.-114-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Statutory-Deposit-Directive-No.-114-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1466-statutory-deposit-directive-no-114-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 147737,
+    "sha256": "efb5cb3396d336ee3c1e04c495cbaf72692cb982a7938104e222f73237b3dd33"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1466,
+    "path": "/directives/statutory-deposit-directive-no-114-2020/",
+    "featured_media": 13678,
+    "modified": "2025-04-03T04:22:22"
+  },
+  "paths": {
+    "dir": "directives/2020/1466-statutory-deposit-directive-no-114-2020",
+    "pdf": "directives/2020/1466-statutory-deposit-directive-no-114-2020/source.pdf",
+    "metadata": "directives/2020/1466-statutory-deposit-directive-no-114-2020/metadata.json",
+    "text": "directives/2020/1466-statutory-deposit-directive-no-114-2020/text.txt",
+    "content": "directives/2020/1466-statutory-deposit-directive-no-114-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:53.100Z",
+  "content": {
+    "file": "directives/2020/1466-statutory-deposit-directive-no-114-2020/content.txt",
+    "chars": 603
+  }
+}

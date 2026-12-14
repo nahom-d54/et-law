@@ -1,0 +1,64 @@
+{
+  "id": 1434,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ministry of Education National Education Inspection Implementation (Guide No. 82/2013)",
+    "am": "የትምህርት ሚኒስቴር ሀገር አቀፍ የአጠ/ትም/ኢንስፔክሽን አፈፃፀም (መመሪያ ቁጥር 82/2013)"
+  },
+  "document_number": "82/2013",
+  "date": "2020-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ministry-of-education-national-education-inspection-implementation-guide-no-82-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ministry-of-education-national-education-inspection-implementation-guide-no-82-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Ministry-of-Education-National-Education-Inspection-Implementation-Guide-Directive-No.-82-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Ministry-of-Education-National-Education-Inspection-Implementation-Guide-Directive-No.-82-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1434-ministry-of-education-national-education-inspection-implemen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 451464,
+    "sha256": "f77777617d2facc2795449f4896fdd95b4bf65c3cb96a7a202e8759d89b84b60"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1434,
+    "path": "/directives/ministry-of-education-national-education-inspection-implementation-guide-no-82-2013/",
+    "featured_media": 20267,
+    "modified": "2025-04-03T18:26:58"
+  },
+  "paths": {
+    "dir": "directives/2020/1434-ministry-of-education-national-education-inspection-implemen",
+    "pdf": "directives/2020/1434-ministry-of-education-national-education-inspection-implemen/source.pdf",
+    "metadata": "directives/2020/1434-ministry-of-education-national-education-inspection-implemen/metadata.json",
+    "text": "directives/2020/1434-ministry-of-education-national-education-inspection-implemen/text.txt",
+    "content": "directives/2020/1434-ministry-of-education-national-education-inspection-implemen/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:28.682Z",
+  "content": {
+    "file": "directives/2020/1434-ministry-of-education-national-education-inspection-implemen/content.txt",
+    "chars": 2175
+  }
+}

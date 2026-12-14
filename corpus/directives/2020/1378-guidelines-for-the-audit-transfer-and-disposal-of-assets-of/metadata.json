@@ -1,0 +1,66 @@
+{
+  "id": 1378,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Audit, Transfer, and Disposal of Assets of Charitable Organizations and Associations (Directive No. 27/2012)",
+    "am": "የበጐ አድራጐት ድርጅቶችና ማህበራት ንብረቶችን ለማጣራት ለማስተላለፍ እና ለማስወገድ የወጣ መመሪያ ቁጥር 27/2012)"
+  },
+  "document_number": "27/2012",
+  "date": "2020-08-13",
+  "date_ethiopian": "ነሀሴ 7፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-audit-transfer-and-disposal-of-assets-of-charitable-organizations-and-associations-directive-no-27-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-audit-transfer-and-disposal-of-assets-of-charitable-organizations-and-associations-directive-no-27-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-for-the-Audit-Transfer-and-Disposal-of-Assets-of-Charitable-Organizations-and-Associations-Directive-No.-27-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Civil Society",
+      "Property & Ownership"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5049,
+      4449,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-for-the-Audit-Transfer-and-Disposal-of-Assets-of-Charitable-Organizations-and-Associations-Directive-No.-27-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1378-guidelines-for-the-audit-transfer-and-disposal-of-assets-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 454641,
+    "sha256": "20bafeaf3090e9092acad2615d98a0da8a68402be9981c7ac89831f2dd0cf11c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1378,
+    "path": "/directives/guidelines-for-the-audit-transfer-and-disposal-of-assets-of-charitable-organizations-and-associations-directive-no-27-2013/",
+    "featured_media": 20092,
+    "modified": "2025-04-03T14:46:00"
+  },
+  "paths": {
+    "dir": "directives/2020/1378-guidelines-for-the-audit-transfer-and-disposal-of-assets-of",
+    "pdf": "directives/2020/1378-guidelines-for-the-audit-transfer-and-disposal-of-assets-of/source.pdf",
+    "metadata": "directives/2020/1378-guidelines-for-the-audit-transfer-and-disposal-of-assets-of/metadata.json",
+    "text": "directives/2020/1378-guidelines-for-the-audit-transfer-and-disposal-of-assets-of/text.txt",
+    "content": "directives/2020/1378-guidelines-for-the-audit-transfer-and-disposal-of-assets-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:00.300Z",
+  "content": {
+    "file": "directives/2020/1378-guidelines-for-the-audit-transfer-and-disposal-of-assets-of/content.txt",
+    "chars": 845
+  }
+}

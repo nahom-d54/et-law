@@ -1,0 +1,64 @@
+{
+  "id": 1531,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Operation of the Tax Complaint Investigation Office (Directive No. 178/2013)",
+    "am": "የታክስ ቅሬታ አጣሪ ጽ/ቤትን አሠራር ለመወሰን የወጣ መመሪያ ቁጥር 178/2013"
+  },
+  "document_number": "178/2013",
+  "date": "2020-02-09",
+  "date_ethiopian": "የካቲት 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-operation-of-the-tax-complaint-investigation-office-directive-no-178-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-operation-of-the-tax-complaint-investigation-office-directive-no-178-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/02/Guidelines-Issued-to-Determine-the-Operation-of-the-Tax-Complaint-Investigation-Office-Directive-No.-178-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Accounting & Taxation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4890,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/02/Guidelines-Issued-to-Determine-the-Operation-of-the-Tax-Complaint-Investigation-Office-Directive-No.-178-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1531-guidelines-issued-to-determine-the-operation-of-the-tax-comp/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 10907548,
+    "sha256": "260e7cbacb88b2bb59123187bf7df9fbb5ac20c408b0f7d82645c3579d2061f5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1531,
+    "path": "/directives/guidelines-issued-to-determine-the-operation-of-the-tax-complaint-investigation-office-directive-no-178-2013/",
+    "featured_media": 23865,
+    "modified": "2025-04-10T10:37:51"
+  },
+  "paths": {
+    "dir": "directives/2020/1531-guidelines-issued-to-determine-the-operation-of-the-tax-comp",
+    "pdf": "directives/2020/1531-guidelines-issued-to-determine-the-operation-of-the-tax-comp/source.pdf",
+    "metadata": "directives/2020/1531-guidelines-issued-to-determine-the-operation-of-the-tax-comp/metadata.json",
+    "text": "directives/2020/1531-guidelines-issued-to-determine-the-operation-of-the-tax-comp/text.txt",
+    "content": "directives/2020/1531-guidelines-issued-to-determine-the-operation-of-the-tax-comp/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:11.994Z",
+  "content": {
+    "file": "directives/2020/1531-guidelines-issued-to-determine-the-operation-of-the-tax-comp/content.txt",
+    "chars": 507
+  }
+}

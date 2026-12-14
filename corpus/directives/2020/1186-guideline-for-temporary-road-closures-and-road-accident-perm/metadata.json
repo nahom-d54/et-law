@@ -1,0 +1,66 @@
+{
+  "id": 1186,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guideline for Temporary Road Closures and Road Accident Permit Management and Control (Directive No. 40/2013)",
+    "am": "መንገድን በጊዜያዊነት ዘግቶ ለመጠቀም እና የመንገድ ላይ ኩነት ፈቃድ አስተዳደርና ቁጥጥር መመሪያ ቁጥር 40/2013"
+  },
+  "document_number": "40/2013",
+  "date": "2020-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guideline-for-temporary-road-closures-and-road-accident-permit-management-and-control-directive-no-40-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guideline-for-temporary-road-closures-and-road-accident-permit-management-and-control-directive-no-40-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/01/Guideline-for-Temporary-Road-Closures-and-Road-Accident-Permit-Management-and-Control-Directive-No.-40-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Safety & Security",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4556,
+      4553,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/01/Guideline-for-Temporary-Road-Closures-and-Road-Accident-Permit-Management-and-Control-Directive-No.-40-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1186-guideline-for-temporary-road-closures-and-road-accident-perm/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4956339,
+    "sha256": "8e0dade8cbfd9caafa2175762c71f5c2f32a310071166921be4673f602095e70"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1186,
+    "path": "/directives/guideline-for-temporary-road-closures-and-road-accident-permit-management-and-control-directive-no-40-2013/",
+    "featured_media": 32918,
+    "modified": "2025-05-06T22:39:22"
+  },
+  "paths": {
+    "dir": "directives/2020/1186-guideline-for-temporary-road-closures-and-road-accident-perm",
+    "pdf": "directives/2020/1186-guideline-for-temporary-road-closures-and-road-accident-perm/source.pdf",
+    "metadata": "directives/2020/1186-guideline-for-temporary-road-closures-and-road-accident-perm/metadata.json",
+    "text": "directives/2020/1186-guideline-for-temporary-road-closures-and-road-accident-perm/text.txt",
+    "content": "directives/2020/1186-guideline-for-temporary-road-closures-and-road-accident-perm/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:32.803Z",
+  "content": {
+    "file": "directives/2020/1186-guideline-for-temporary-road-closures-and-road-accident-perm/content.txt",
+    "chars": 882
+  }
+}

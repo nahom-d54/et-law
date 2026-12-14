@@ -1,0 +1,66 @@
+{
+  "id": 1361,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Asset Management, Use and Disposal Directive No. 10/2012",
+    "am": "የተሻሻለው የንብረት አስተዳደር፣ አጠቃቀም እና አወጋገድ መመሪያ ቁጥር 10/2012"
+  },
+  "document_number": "10/2012",
+  "date": "2020-07-28",
+  "date_ethiopian": "ሐምሌ 21፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-asset-management-use-and-disposal-directive-no-10-2012/",
+    "canonical": "https://justice.gov.et/am/directives/revised-asset-management-use-and-disposal-directive-no-10-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/07/Revised-Asset-Management-Use-and-Disposal-Directive-No.-10-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Property & Ownership",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4449,
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/07/Revised-Asset-Management-Use-and-Disposal-Directive-No.-10-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1361-revised-asset-management-use-and-disposal-directive-no-10-20/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1661673,
+    "sha256": "ac949eca5695acd3697616ee5199a3569e24cf17f0def5fb617c2769c89fb116"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1361,
+    "path": "/directives/revised-asset-management-use-and-disposal-directive-no-10-2012/",
+    "featured_media": 3968,
+    "modified": "2025-04-03T14:24:24"
+  },
+  "paths": {
+    "dir": "directives/2020/1361-revised-asset-management-use-and-disposal-directive-no-10-20",
+    "pdf": "directives/2020/1361-revised-asset-management-use-and-disposal-directive-no-10-20/source.pdf",
+    "metadata": "directives/2020/1361-revised-asset-management-use-and-disposal-directive-no-10-20/metadata.json",
+    "text": "directives/2020/1361-revised-asset-management-use-and-disposal-directive-no-10-20/text.txt",
+    "content": "directives/2020/1361-revised-asset-management-use-and-disposal-directive-no-10-20/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:40.805Z",
+  "content": {
+    "file": "directives/2020/1361-revised-asset-management-use-and-disposal-directive-no-10-20/content.txt",
+    "chars": 494
+  }
+}

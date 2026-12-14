@@ -1,0 +1,66 @@
+{
+  "id": 1372,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Audit and Performance Reporting of Charitable Organizations and Associations or Charitable Committees (Directive No. 21/2012)",
+    "am": "የበጎ አድራጎት ድርጅትና ማህበር ወይም የበጐ አድራጐት ኮሚቴ የኦዲትና የሥራ ክንውን ሪፖርት አቀራረብን ለመወሰን የወጣ መመሪያ ቁጥር 21/2012"
+  },
+  "document_number": "21/2012",
+  "date": "2020-08-13",
+  "date_ethiopian": "ነሀሴ 7፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-audit-and-performance-reporting-of-charitable-organizations-and-associations-or-charitable-committees-directive-no-21-2012/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-audit-and-performance-reporting-of-charitable-organizations-and-associations-or-charitable-committees-directive-no-21-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-Issued-to-Determine-the-Audit-and-Performance-Reporting-of-Charitable-Organizations-and-Associations-or-Charitable-Committees-Directive-No.-21-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4439,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-Issued-to-Determine-the-Audit-and-Performance-Reporting-of-Charitable-Organizations-and-Associations-or-Charitable-Committees-Directive-No.-21-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1372-guidelines-issued-to-determine-the-audit-and-performance-rep/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1822617,
+    "sha256": "2313d6a6ed5dc204275e93c4c233f12d088854a0893d24e597bcdae197961ed0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1372,
+    "path": "/directives/guidelines-issued-to-determine-the-audit-and-performance-reporting-of-charitable-organizations-and-associations-or-charitable-committees-directive-no-21-2012/",
+    "featured_media": 4449,
+    "modified": "2025-04-03T03:51:48"
+  },
+  "paths": {
+    "dir": "directives/2020/1372-guidelines-issued-to-determine-the-audit-and-performance-rep",
+    "pdf": "directives/2020/1372-guidelines-issued-to-determine-the-audit-and-performance-rep/source.pdf",
+    "metadata": "directives/2020/1372-guidelines-issued-to-determine-the-audit-and-performance-rep/metadata.json",
+    "text": "directives/2020/1372-guidelines-issued-to-determine-the-audit-and-performance-rep/text.txt",
+    "content": "directives/2020/1372-guidelines-issued-to-determine-the-audit-and-performance-rep/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:57.910Z",
+  "content": {
+    "file": "directives/2020/1372-guidelines-issued-to-determine-the-audit-and-performance-rep/content.txt",
+    "chars": 888
+  }
+}

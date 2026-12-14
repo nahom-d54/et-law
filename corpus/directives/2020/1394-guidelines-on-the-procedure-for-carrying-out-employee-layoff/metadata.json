@@ -1,0 +1,64 @@
+{
+  "id": 1394,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines on the Procedure for Carrying Out Employee Layoffs (Directive No. 43/2013)",
+    "am": "የሠራተኛ ቅነሳ ስለሚፈፀምበት ሥነ ሥርዓት የወጣ መመሪያ ቁጥር 43/2013"
+  },
+  "document_number": "43/2013",
+  "date": "2020-11-19",
+  "date_ethiopian": "ጥቅምት 30፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-on-the-procedure-for-carrying-out-employee-layoffs-directive-no-43-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-on-the-procedure-for-carrying-out-employee-layoffs-directive-no-43-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Guidelines-on-the-Procedure-for-Carrying-Out-Employee-Layoffs-Directive-No.-43-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Guidelines-on-the-Procedure-for-Carrying-Out-Employee-Layoffs-Directive-No.-43-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1394-guidelines-on-the-procedure-for-carrying-out-employee-layoff/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 258226,
+    "sha256": "a9af728a56cfd85042c9ba1649fb866dbb567fac77ece0a4c1c4d490a09eb4a2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1394,
+    "path": "/directives/guidelines-on-the-procedure-for-carrying-out-employee-layoffs-directive-no-43-2013/",
+    "featured_media": 13586,
+    "modified": "2025-04-03T03:56:30"
+  },
+  "paths": {
+    "dir": "directives/2020/1394-guidelines-on-the-procedure-for-carrying-out-employee-layoff",
+    "pdf": "directives/2020/1394-guidelines-on-the-procedure-for-carrying-out-employee-layoff/source.pdf",
+    "metadata": "directives/2020/1394-guidelines-on-the-procedure-for-carrying-out-employee-layoff/metadata.json",
+    "text": "directives/2020/1394-guidelines-on-the-procedure-for-carrying-out-employee-layoff/text.txt",
+    "content": "directives/2020/1394-guidelines-on-the-procedure-for-carrying-out-employee-layoff/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:34.634Z",
+  "content": {
+    "file": "directives/2020/1394-guidelines-on-the-procedure-for-carrying-out-employee-layoff/content.txt",
+    "chars": 98
+  }
+}

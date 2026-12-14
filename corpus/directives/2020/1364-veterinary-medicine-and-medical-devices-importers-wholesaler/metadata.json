@@ -1,0 +1,68 @@
+{
+  "id": 1364,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Veterinary Medicine and Medical Devices Importers, Wholesalers, and Exporters Certificate of Competence and Supervision Guidelines (Directive 13/2012)",
+    "am": "የእንስሳት መድኃኒትና የሕክምና መሳሪያዎች አስመጪ፣ ጅምላ አከፋፋይና ላኪ ድርጅቶች የብቃት ማረጋገጫ ምስክር ወረቀት አሠጣጥና ቁጥጥር መመሪያ ቁጥር 13/2012"
+  },
+  "document_number": "13/2012",
+  "date": "2020-08-13",
+  "date_ethiopian": "ነሀሴ 7፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/veterinary-medicine-and-medical-devices-importers-wholesalers-and-exporters-certificate-of-competence-and-supervision-guidelines-directive-13-2012/",
+    "canonical": "https://justice.gov.et/am/directives/veterinary-medicine-and-medical-devices-importers-wholesalers-and-exporters-certificate-of-competence-and-supervision-guidelines-directive-13-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Veterinary-Medicine-and-Medical-Devices-Importers-Wholesalers-and-Exporters-Certificate-of-Competence-and-Supervision-Guidelines-Directive-13-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Animal Welfare",
+      "Health & Pharmaceuticals",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4573,
+      4470,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Veterinary-Medicine-and-Medical-Devices-Importers-Wholesalers-and-Exporters-Certificate-of-Competence-and-Supervision-Guidelines-Directive-13-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1364-veterinary-medicine-and-medical-devices-importers-wholesaler/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2078562,
+    "sha256": "8a2406132d3053f76e22728b2655e3e264ef0ec0d85f61826ee6bbbf3c7587bf"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1364,
+    "path": "/directives/veterinary-medicine-and-medical-devices-importers-wholesalers-and-exporters-certificate-of-competence-and-supervision-guidelines-directive-13-2012/",
+    "featured_media": 3928,
+    "modified": "2025-04-03T14:27:31"
+  },
+  "paths": {
+    "dir": "directives/2020/1364-veterinary-medicine-and-medical-devices-importers-wholesaler",
+    "pdf": "directives/2020/1364-veterinary-medicine-and-medical-devices-importers-wholesaler/source.pdf",
+    "metadata": "directives/2020/1364-veterinary-medicine-and-medical-devices-importers-wholesaler/metadata.json",
+    "text": "directives/2020/1364-veterinary-medicine-and-medical-devices-importers-wholesaler/text.txt",
+    "content": "directives/2020/1364-veterinary-medicine-and-medical-devices-importers-wholesaler/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:53.554Z",
+  "content": {
+    "file": "directives/2020/1364-veterinary-medicine-and-medical-devices-importers-wholesaler/content.txt",
+    "chars": 885
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1369,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation Guide for the Provision, Distribution, and Transfer of Agricultural Input Loans (Directive No. 18/2012)",
+    "am": "የግብርና ግብዓት ብድር አቅርቦት ስርጭት እና አመላለስ የአፈጻፀም መመሪያ ቁጥር 18/2012"
+  },
+  "document_number": "18/2012",
+  "date": "2020-07-28",
+  "date_ethiopian": "ሐምሌ 21፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-guide-for-the-provision-distribution-and-transfer-of-agricultural-input-loans-directive-no-18-2012/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-guide-for-the-provision-distribution-and-transfer-of-agricultural-input-loans-directive-no-18-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/07/Implementation-Guide-for-the-Provision-Distribution-and-Transfer-of-Agricultural-Input-Loans-Directive-No.-18-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Loan and Development Programs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      26026,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/07/Implementation-Guide-for-the-Provision-Distribution-and-Transfer-of-Agricultural-Input-Loans-Directive-No.-18-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1369-implementation-guide-for-the-provision-distribution-and-tran/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2038686,
+    "sha256": "f8a04227df22b5847e0d062567befa626e2b593403608a7ec63e1c4ffb7bbd48"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1369,
+    "path": "/directives/implementation-guide-for-the-provision-distribution-and-transfer-of-agricultural-input-loans-directive-no-18-2012/",
+    "featured_media": 4437,
+    "modified": "2025-04-03T14:33:54"
+  },
+  "paths": {
+    "dir": "directives/2020/1369-implementation-guide-for-the-provision-distribution-and-tran",
+    "pdf": "directives/2020/1369-implementation-guide-for-the-provision-distribution-and-tran/source.pdf",
+    "metadata": "directives/2020/1369-implementation-guide-for-the-provision-distribution-and-tran/metadata.json",
+    "text": "directives/2020/1369-implementation-guide-for-the-provision-distribution-and-tran/text.txt",
+    "content": "directives/2020/1369-implementation-guide-for-the-provision-distribution-and-tran/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:41.175Z",
+  "content": {
+    "file": "directives/2020/1369-implementation-guide-for-the-provision-distribution-and-tran/content.txt",
+    "chars": 1394
+  }
+}

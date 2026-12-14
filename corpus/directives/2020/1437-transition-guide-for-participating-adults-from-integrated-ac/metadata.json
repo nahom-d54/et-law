@@ -1,0 +1,66 @@
+{
+  "id": 1437,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Transition Guide for Participating Adults from Integrated Activity-Based Adult Education to Other Education and Training Programs (Directive No. 85/2013)",
+    "am": "ከተቀናጀ ተግባር ተኮር የጎልማሶች ትምህርት ወደ ሌሎች የትምህርትና ሥልጠና ፕሮግራሞች የሚደረግ የተሳታፊ ጎልማሶች የሽግግር መመሪያ ቁጥር 85/2013"
+  },
+  "document_number": "85/2013",
+  "date": "2020-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/transition-guide-for-participating-adults-from-integrated-activity-based-adult-education-to-other-education-and-training-programs-guide-no-85-2013/",
+    "canonical": "https://justice.gov.et/am/directives/transition-guide-for-participating-adults-from-integrated-activity-based-adult-education-to-other-education-and-training-programs-guide-no-85-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Transition-Guide-for-Participating-Adults-from-Integrated-Activity-Based-Adult-Education-to-Other-Education-and-Training-Programs-Directive-No.-85-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Community Development",
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4769,
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Transition-Guide-for-Participating-Adults-from-Integrated-Activity-Based-Adult-Education-to-Other-Education-and-Training-Programs-Directive-No.-85-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1437-transition-guide-for-participating-adults-from-integrated-ac/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4304204,
+    "sha256": "2966fbc8591c40cd84a31472e0a6d0aea8072bc6c1bf172149a1a1eb30f9ba77"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1437,
+    "path": "/directives/transition-guide-for-participating-adults-from-integrated-activity-based-adult-education-to-other-education-and-training-programs-guide-no-85-2013/",
+    "featured_media": 11469,
+    "modified": "2025-04-03T18:36:31"
+  },
+  "paths": {
+    "dir": "directives/2020/1437-transition-guide-for-participating-adults-from-integrated-ac",
+    "pdf": "directives/2020/1437-transition-guide-for-participating-adults-from-integrated-ac/source.pdf",
+    "metadata": "directives/2020/1437-transition-guide-for-participating-adults-from-integrated-ac/metadata.json",
+    "text": "directives/2020/1437-transition-guide-for-participating-adults-from-integrated-ac/text.txt",
+    "content": "directives/2020/1437-transition-guide-for-participating-adults-from-integrated-ac/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:30.403Z",
+  "content": {
+    "file": "directives/2020/1437-transition-guide-for-participating-adults-from-integrated-ac/content.txt",
+    "chars": 1621
+  }
+}

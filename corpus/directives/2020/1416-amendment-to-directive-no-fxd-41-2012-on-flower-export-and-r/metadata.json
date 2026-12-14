@@ -1,0 +1,66 @@
+{
+  "id": 1416,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to Directive No. FXD 41/2012 on Flower Export and Repatriations of the Export Proceeds (Directive No. 64/2020)",
+    "am": "የአበባ ወደ ውጭ መላክ እና የኤክስፖርት ገቢን በተመለከተ የመመሪያ ቁጥር FXD 41/2012 ለማሻሻል የወጣ (መመሪያ ቁጥር 64/2020)"
+  },
+  "document_number": "64/2020",
+  "date": "2020-09-01",
+  "date_ethiopian": "ነሐሴ 26፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-directive-no-fxd-41-2012-on-flower-export-and-repatriations-of-the-export-proceeds-directive-no-64-2020/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-directive-no-fxd-41-2012-on-flower-export-and-repatriations-of-the-export-proceeds-directive-no-64-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/09/Amendment-to-Directive-No.-FXD-41-2012-on-Flower-Export-and-Repatriations-of-the-Export-Proceeds-Directive-No.-64-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export Regulations",
+      "International Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4604,
+      4461,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/09/Amendment-to-Directive-No.-FXD-41-2012-on-Flower-Export-and-Repatriations-of-the-Export-Proceeds-Directive-No.-64-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1416-amendment-to-directive-no-fxd-41-2012-on-flower-export-and-r/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 339258,
+    "sha256": "d6696cdd411d9206f13914923a1baf1f7d1c9b801c936d9780b82d05b4401605"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1416,
+    "path": "/directives/amendment-to-directive-no-fxd-41-2012-on-flower-export-and-repatriations-of-the-export-proceeds-directive-no-64-2020/",
+    "featured_media": 13604,
+    "modified": "2025-04-03T04:06:02"
+  },
+  "paths": {
+    "dir": "directives/2020/1416-amendment-to-directive-no-fxd-41-2012-on-flower-export-and-r",
+    "pdf": "directives/2020/1416-amendment-to-directive-no-fxd-41-2012-on-flower-export-and-r/source.pdf",
+    "metadata": "directives/2020/1416-amendment-to-directive-no-fxd-41-2012-on-flower-export-and-r/metadata.json",
+    "text": "directives/2020/1416-amendment-to-directive-no-fxd-41-2012-on-flower-export-and-r/text.txt",
+    "content": "directives/2020/1416-amendment-to-directive-no-fxd-41-2012-on-flower-export-and-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:04.284Z",
+  "content": {
+    "file": "directives/2020/1416-amendment-to-directive-no-fxd-41-2012-on-flower-export-and-r/content.txt",
+    "chars": 767
+  }
+}

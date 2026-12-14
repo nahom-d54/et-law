@@ -1,0 +1,66 @@
+{
+  "id": 1445,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Opening of Branches (Directive No. 93/2020)",
+    "am": "የቅርንጫፎች መክፈቻ መመሪያ ቁጥር 93/2020"
+  },
+  "document_number": "93/2020",
+  "date": "2020-12-28",
+  "date_ethiopian": "ታህሳስ 19÷ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/opening-of-branches-opening-of-branches-directive-no-93-2020-no-93-2020/",
+    "canonical": "https://justice.gov.et/am/directives/opening-of-branches-opening-of-branches-directive-no-93-2020-no-93-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Opening-of-Branches-Directive-No.-93-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4492,
+      4493,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Opening-of-Branches-Directive-No.-93-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1445-opening-of-branches-opening-of-branches-directive-no-93-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 53490,
+    "sha256": "624d58f6229df01ce9c791e86e8dbbbdd1c758717e3ec0fb77abbfec3ef5a332"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1445,
+    "path": "/directives/opening-of-branches-opening-of-branches-directive-no-93-2020-no-93-2020/",
+    "featured_media": 13639,
+    "modified": "2025-04-03T04:17:02"
+  },
+  "paths": {
+    "dir": "directives/2020/1445-opening-of-branches-opening-of-branches-directive-no-93-2020",
+    "pdf": "directives/2020/1445-opening-of-branches-opening-of-branches-directive-no-93-2020/source.pdf",
+    "metadata": "directives/2020/1445-opening-of-branches-opening-of-branches-directive-no-93-2020/metadata.json",
+    "text": "directives/2020/1445-opening-of-branches-opening-of-branches-directive-no-93-2020/text.txt",
+    "content": "directives/2020/1445-opening-of-branches-opening-of-branches-directive-no-93-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:11.630Z",
+  "content": {
+    "file": "directives/2020/1445-opening-of-branches-opening-of-branches-directive-no-93-2020/content.txt",
+    "chars": 265
+  }
+}

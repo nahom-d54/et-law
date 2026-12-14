@@ -1,0 +1,68 @@
+{
+  "id": 1380,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Conditions for Issuing Letters of Support for Work Permits for Foreign Nationals Working in the Construction Sector (Directive No. 29/2012)",
+    "am": "በኮንስትራክሽን ዘርፍ ለሚሰማሩ ለውጭ አገር ዜጎች ሥራ ፈቃድ ለማውጣት የድጋፍ ደብዳቤ የሚሰጥበትን ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 29/2012"
+  },
+  "document_number": "29/2012",
+  "date": "2020-05-09",
+  "date_ethiopian": "ግንቦት  1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-conditions-for-issuing-letters-of-support-for-work-permits-for-foreign-nationals-working-in-the-construction-sector-directive-no-29-2012/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-conditions-for-issuing-letters-of-support-for-work-permits-for-foreign-nationals-working-in-the-construction-sector-directive-no-29-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/05/Guidelines-Issued-to-Determine-the-Conditions-for-Issuing-Letters-of-Support-for-Work-Permits-for-Foreign-Nationals-Working-in-the-Construction-Sector-Directive-No.-29-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4768,
+      4455,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/05/Guidelines-Issued-to-Determine-the-Conditions-for-Issuing-Letters-of-Support-for-Work-Permits-for-Foreign-Nationals-Working-in-the-Construction-Sector-Directive-No.-29-2012.pdf",
+    "source": "featured_media",
+    "file": "directives/2020/1380-guidelines-issued-to-determine-the-conditions-for-issuing-le/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 400475,
+    "sha256": "171a04c45e67a1076c4b157ce784ddf4fbce1e221ad416e35370087a86e74bbf"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1380,
+    "path": "/directives/guidelines-issued-to-determine-the-conditions-for-issuing-letters-of-support-for-work-permits-for-foreign-nationals-working-in-the-construction-sector-directive-no-29-2012/",
+    "featured_media": 20097,
+    "modified": "2025-04-03T14:51:39"
+  },
+  "paths": {
+    "dir": "directives/2020/1380-guidelines-issued-to-determine-the-conditions-for-issuing-le",
+    "pdf": "directives/2020/1380-guidelines-issued-to-determine-the-conditions-for-issuing-le/source.pdf",
+    "metadata": "directives/2020/1380-guidelines-issued-to-determine-the-conditions-for-issuing-le/metadata.json",
+    "text": "directives/2020/1380-guidelines-issued-to-determine-the-conditions-for-issuing-le/text.txt",
+    "content": "directives/2020/1380-guidelines-issued-to-determine-the-conditions-for-issuing-le/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:26.300Z",
+  "content": {
+    "file": "directives/2020/1380-guidelines-issued-to-determine-the-conditions-for-issuing-le/content.txt",
+    "chars": 2049
+  }
+}

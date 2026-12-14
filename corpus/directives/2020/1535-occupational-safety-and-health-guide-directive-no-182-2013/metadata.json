@@ -1,0 +1,64 @@
+{
+  "id": 1535,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Occupational Safety and Health Guide (Directive No. 182/2013)",
+    "am": "የሙያ ደህንነት እና ጤንነት መመሪያ ቁጥር 182/2013"
+  },
+  "document_number": "182/2013",
+  "date": "2020-11-29",
+  "date_ethiopian": "ታህሳስ 20፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/occupational-safety-and-health-guide-directive-no-182-2013/",
+    "canonical": "https://justice.gov.et/am/directives/occupational-safety-and-health-guide-directive-no-182-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Occupational-Safety-and-Health-Guide-Directive-No.-182-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Occupational-Safety-and-Health-Guide-Directive-No.-182-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1535-occupational-safety-and-health-guide-directive-no-182-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 58433739,
+    "sha256": "209b3fcb1c6ed73e89a948d5c9a423b6bd98ba688621ed40fdc353277311ac06"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1535,
+    "path": "/directives/occupational-safety-and-health-guide-directive-no-182-2013/",
+    "featured_media": 23879,
+    "modified": "2025-04-10T10:58:42"
+  },
+  "paths": {
+    "dir": "directives/2020/1535-occupational-safety-and-health-guide-directive-no-182-2013",
+    "pdf": "directives/2020/1535-occupational-safety-and-health-guide-directive-no-182-2013/source.pdf",
+    "metadata": "directives/2020/1535-occupational-safety-and-health-guide-directive-no-182-2013/metadata.json",
+    "text": "directives/2020/1535-occupational-safety-and-health-guide-directive-no-182-2013/text.txt",
+    "content": "directives/2020/1535-occupational-safety-and-health-guide-directive-no-182-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:39.540Z",
+  "content": {
+    "file": "directives/2020/1535-occupational-safety-and-health-guide-directive-no-182-2013/content.txt",
+    "chars": 146
+  }
+}

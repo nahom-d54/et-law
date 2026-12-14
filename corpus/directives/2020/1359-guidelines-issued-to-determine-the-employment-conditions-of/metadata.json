@@ -1,0 +1,66 @@
+{
+  "id": 1359,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Employment Conditions of Migrants (Directive No. 8/2012)",
+    "am": "ስደተኞች በስራ የሚሰማሩበትን ሁኔታ ለመወሰን የወጣ የአሠራር መመሪያ ቁጥር 08/2012"
+  },
+  "document_number": "8/2012",
+  "date": "2020-07-29",
+  "date_ethiopian": "ሐምሌ 22፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-employment-conditions-of-migrants-directive-no-8-2012/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-employment-conditions-of-migrants-directive-no-8-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-Issued-to-Determine-the-Employment-Conditions-of-Migrants-Directive-No.-8-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International & Regional",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4459,
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-Issued-to-Determine-the-Employment-Conditions-of-Migrants-Directive-No.-8-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1359-guidelines-issued-to-determine-the-employment-conditions-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 953059,
+    "sha256": "c923ff3df667e3376b3f2f1d519a2cb473b4065b487c30493579be1e4ca5fd2d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1359,
+    "path": "/directives/guidelines-issued-to-determine-the-employment-conditions-of-migrants-directive-no-8-2012/",
+    "featured_media": 3980,
+    "modified": "2025-04-03T03:50:39"
+  },
+  "paths": {
+    "dir": "directives/2020/1359-guidelines-issued-to-determine-the-employment-conditions-of",
+    "pdf": "directives/2020/1359-guidelines-issued-to-determine-the-employment-conditions-of/source.pdf",
+    "metadata": "directives/2020/1359-guidelines-issued-to-determine-the-employment-conditions-of/metadata.json",
+    "text": "directives/2020/1359-guidelines-issued-to-determine-the-employment-conditions-of/text.txt",
+    "content": "directives/2020/1359-guidelines-issued-to-determine-the-employment-conditions-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:43.998Z",
+  "content": {
+    "file": "directives/2020/1359-guidelines-issued-to-determine-the-employment-conditions-of/content.txt",
+    "chars": 923
+  }
+}

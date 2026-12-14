@@ -1,0 +1,64 @@
+{
+  "id": 1101,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Management and Service Provision of Toilets and Sanitation Houses (Directive No. 14/2012)",
+    "am": "የመፀዳጃና ንፅህና መጠበቂያ ቤቶች አስተዳደርና አገልግሎት አሰጣጥ መመሪያ ቁጥር 14/2012"
+  },
+  "document_number": "14/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/management-and-service-provision-of-toilets-and-sanitation-houses-directive-no-14-2012/",
+    "canonical": "https://justice.gov.et/am/directives/management-and-service-provision-of-toilets-and-sanitation-houses-directive-no-14-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Management-and-Service-Provision-of-Toilets-and-Sanitation-Houses-Directive-No.-14-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environmental Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4957,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Management-and-Service-Provision-of-Toilets-and-Sanitation-Houses-Directive-No.-14-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1101-management-and-service-provision-of-toilets-and-sanitation-h/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 554319,
+    "sha256": "ef2390cc820ca7f6b4c43f9f2fd338b0727824231b7d2809ea03fd701f5d37ff"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1101,
+    "path": "/directives/management-and-service-provision-of-toilets-and-sanitation-houses-directive-no-14-2012/",
+    "featured_media": 32855,
+    "modified": "2025-05-06T20:48:48"
+  },
+  "paths": {
+    "dir": "directives/2020/1101-management-and-service-provision-of-toilets-and-sanitation-h",
+    "pdf": "directives/2020/1101-management-and-service-provision-of-toilets-and-sanitation-h/source.pdf",
+    "metadata": "directives/2020/1101-management-and-service-provision-of-toilets-and-sanitation-h/metadata.json",
+    "text": "directives/2020/1101-management-and-service-provision-of-toilets-and-sanitation-h/text.txt",
+    "content": "directives/2020/1101-management-and-service-provision-of-toilets-and-sanitation-h/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:49.316Z",
+  "content": {
+    "file": "directives/2020/1101-management-and-service-provision-of-toilets-and-sanitation-h/content.txt",
+    "chars": 405
+  }
+}

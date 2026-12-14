@@ -1,0 +1,64 @@
+{
+  "id": 1534,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "List of Prohibited Jobs for Young Workers (Directive No. 181/2013)",
+    "am": "ለወጣት ሠራተኞች የተከለከሉ ስራዎች ዝርዝር (መመሪያ ቁጥር 181/2013)"
+  },
+  "document_number": "181/2013",
+  "date": "2020-12-03",
+  "date_ethiopian": "ኅዳር 24፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/list-of-prohibited-jobs-for-young-workers-directive-no-181-2013/",
+    "canonical": "https://justice.gov.et/am/directives/list-of-prohibited-jobs-for-young-workers-directive-no-181-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/List-of-Prohibited-Jobs-for-Young-Workers-Directive-No.-181-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/List-of-Prohibited-Jobs-for-Young-Workers-Directive-No.-181-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1534-list-of-prohibited-jobs-for-young-workers-directive-no-181-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 655366,
+    "sha256": "48dc924cbeb69a93c8affd9e7b6d88709960192ce241cb44ddfa71575ed8bfd1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1534,
+    "path": "/directives/list-of-prohibited-jobs-for-young-workers-directive-no-181-2013/",
+    "featured_media": 23876,
+    "modified": "2025-04-10T10:51:39"
+  },
+  "paths": {
+    "dir": "directives/2020/1534-list-of-prohibited-jobs-for-young-workers-directive-no-181-2",
+    "pdf": "directives/2020/1534-list-of-prohibited-jobs-for-young-workers-directive-no-181-2/source.pdf",
+    "metadata": "directives/2020/1534-list-of-prohibited-jobs-for-young-workers-directive-no-181-2/metadata.json",
+    "text": "directives/2020/1534-list-of-prohibited-jobs-for-young-workers-directive-no-181-2/text.txt",
+    "content": "directives/2020/1534-list-of-prohibited-jobs-for-young-workers-directive-no-181-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:40.426Z",
+  "content": {
+    "file": "directives/2020/1534-list-of-prohibited-jobs-for-young-workers-directive-no-181-2/content.txt",
+    "chars": 685
+  }
+}

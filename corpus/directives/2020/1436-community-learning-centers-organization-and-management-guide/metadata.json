@@ -1,0 +1,66 @@
+{
+  "id": 1436,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Community Learning Centers Organization and Management (Directive No. 84/2013)",
+    "am": "የማኅበረሰብ መማማሪያ ማዕከላት አደረጃጀትና አመራር መመሪያ ቁጥር 84/2013"
+  },
+  "document_number": "84/2013",
+  "date": "2020-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/community-learning-centers-organization-and-management-guide-no-84-2013/",
+    "canonical": "https://justice.gov.et/am/directives/community-learning-centers-organization-and-management-guide-no-84-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Community-Learning-Centers-Organization-and-Management-Directive-No.-84-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Community Development",
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4769,
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Community-Learning-Centers-Organization-and-Management-Directive-No.-84-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1436-community-learning-centers-organization-and-management-guide/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 956999,
+    "sha256": "6bdacf5cd86534f4d9029fd36fb224eb2512f26e4c30803e2b8ee96b481b5f18"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1436,
+    "path": "/directives/community-learning-centers-organization-and-management-guide-no-84-2013/",
+    "featured_media": 20289,
+    "modified": "2025-04-03T18:33:12"
+  },
+  "paths": {
+    "dir": "directives/2020/1436-community-learning-centers-organization-and-management-guide",
+    "pdf": "directives/2020/1436-community-learning-centers-organization-and-management-guide/source.pdf",
+    "metadata": "directives/2020/1436-community-learning-centers-organization-and-management-guide/metadata.json",
+    "text": "directives/2020/1436-community-learning-centers-organization-and-management-guide/text.txt",
+    "content": "directives/2020/1436-community-learning-centers-organization-and-management-guide/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:30.074Z",
+  "content": {
+    "file": "directives/2020/1436-community-learning-centers-organization-and-management-guide/content.txt",
+    "chars": 1272
+  }
+}

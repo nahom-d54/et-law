@@ -1,0 +1,66 @@
+{
+  "id": 1376,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Establishing a Sustainable Charitable Organization, a Trust Charitable Organization, and a Charitable Institution (Directive No. 25/2012)",
+    "am": "የዘለቄታ በጎ አድራጎት ድርጅትን፣ የአደራ በጎ አድራጎት ድርጅትና የበጎ አድራጎት ተቋምን ለማቋቋም የወጣ መመሪያ ቁጥር 25/2012"
+  },
+  "document_number": "25/2012",
+  "date": "2020-08-13",
+  "date_ethiopian": "ነሀሴ 7፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-establishing-a-sustainable-charitable-organization-a-trust-charitable-organization-and-a-charitable-institution-directive-no-25-2012/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-establishing-a-sustainable-charitable-organization-a-trust-charitable-organization-and-a-charitable-institution-directive-no-25-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-for-Establishing-a-Sustainable-Charitable-Organization-a-Trust-Charitable-Organization-and-a-Charitable-Institution-Directive-No.-25-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Civil Society",
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5049,
+      4493,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-for-Establishing-a-Sustainable-Charitable-Organization-a-Trust-Charitable-Organization-and-a-Charitable-Institution-Directive-No.-25-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1376-guidelines-for-establishing-a-sustainable-charitable-organiz/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 161135,
+    "sha256": "831e27932754a95be773e6156c587e898064207c804aaebf4e8fa4e33c25348c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1376,
+    "path": "/directives/guidelines-for-establishing-a-sustainable-charitable-organization-a-trust-charitable-organization-and-a-charitable-institution-directive-no-25-2012/",
+    "featured_media": 13569,
+    "modified": "2025-04-03T14:40:59"
+  },
+  "paths": {
+    "dir": "directives/2020/1376-guidelines-for-establishing-a-sustainable-charitable-organiz",
+    "pdf": "directives/2020/1376-guidelines-for-establishing-a-sustainable-charitable-organiz/source.pdf",
+    "metadata": "directives/2020/1376-guidelines-for-establishing-a-sustainable-charitable-organiz/metadata.json",
+    "text": "directives/2020/1376-guidelines-for-establishing-a-sustainable-charitable-organiz/text.txt",
+    "content": "directives/2020/1376-guidelines-for-establishing-a-sustainable-charitable-organiz/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:59.054Z",
+  "content": {
+    "file": "directives/2020/1376-guidelines-for-establishing-a-sustainable-charitable-organiz/content.txt",
+    "chars": 718
+  }
+}

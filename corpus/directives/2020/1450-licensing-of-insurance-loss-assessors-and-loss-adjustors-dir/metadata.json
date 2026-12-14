@@ -1,0 +1,64 @@
+{
+  "id": 1450,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing of Insurance Loss Assessors and Loss Adjustors (Directive No. 98/2020)",
+    "am": "የኢንሹራንስ ኪሳራ ገምጋሚዎች እና ኪሳራ ማስተካከያዎች ፈቃድ አሰጣጥ መመሪያ ቁጥር 98/2020"
+  },
+  "document_number": "98/2020",
+  "date": "2020-12-07",
+  "date_ethiopian": "ኅዳር 28፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-of-insurance-loss-assessors-and-loss-adjustors-directive-no-98-2020/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-of-insurance-loss-assessors-and-loss-adjustors-directive-no-98-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Licensing-of-Insurance-Loss-Assessors-and-Loss-Adjustors-Directive-No.-98-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Licensing-of-Insurance-Loss-Assessors-and-Loss-Adjustors-Directive-No.-98-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1450-licensing-of-insurance-loss-assessors-and-loss-adjustors-dir/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 56783,
+    "sha256": "844032cbc081477ea14fa6a39aeae33582cf79436f8e80dafd1a8fce24580201"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1450,
+    "path": "/directives/licensing-of-insurance-loss-assessors-and-loss-adjustors-directive-no-98-2020/",
+    "featured_media": 13649,
+    "modified": "2025-04-03T04:17:21"
+  },
+  "paths": {
+    "dir": "directives/2020/1450-licensing-of-insurance-loss-assessors-and-loss-adjustors-dir",
+    "pdf": "directives/2020/1450-licensing-of-insurance-loss-assessors-and-loss-adjustors-dir/source.pdf",
+    "metadata": "directives/2020/1450-licensing-of-insurance-loss-assessors-and-loss-adjustors-dir/metadata.json",
+    "text": "directives/2020/1450-licensing-of-insurance-loss-assessors-and-loss-adjustors-dir/text.txt",
+    "content": "directives/2020/1450-licensing-of-insurance-loss-assessors-and-loss-adjustors-dir/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:49.099Z",
+  "content": {
+    "file": "directives/2020/1450-licensing-of-insurance-loss-assessors-and-loss-adjustors-dir/content.txt",
+    "chars": 262
+  }
+}

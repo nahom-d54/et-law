@@ -1,0 +1,64 @@
+{
+  "id": 1099,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Customer File Management and Use Directive No. 12/2012",
+    "am": "የደንበኞች ፋይል አያያዝና አጠቃቀም መመሪያ ቁጥር 12/2012"
+  },
+  "document_number": "11/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/customer-file-management-and-use-directive-no-12-2012/",
+    "canonical": "https://justice.gov.et/am/directives/customer-file-management-and-use-directive-no-12-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Customer-File-Management-and-Use-Directive-No.-12-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4599,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Customer-File-Management-and-Use-Directive-No.-12-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1099-customer-file-management-and-use-directive-no-12-2012/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 379366,
+    "sha256": "b188cab2e7136f234e5d705130048f3be0663bdead9e310bee93fcfe0997d652"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1099,
+    "path": "/directives/customer-file-management-and-use-directive-no-12-2012/",
+    "featured_media": 32849,
+    "modified": "2025-05-06T20:49:36"
+  },
+  "paths": {
+    "dir": "directives/2020/1099-customer-file-management-and-use-directive-no-12-2012",
+    "pdf": "directives/2020/1099-customer-file-management-and-use-directive-no-12-2012/source.pdf",
+    "metadata": "directives/2020/1099-customer-file-management-and-use-directive-no-12-2012/metadata.json",
+    "text": "directives/2020/1099-customer-file-management-and-use-directive-no-12-2012/text.txt",
+    "content": "directives/2020/1099-customer-file-management-and-use-directive-no-12-2012/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:48.286Z",
+  "content": {
+    "file": "directives/2020/1099-customer-file-management-and-use-directive-no-12-2012/content.txt",
+    "chars": 997
+  }
+}

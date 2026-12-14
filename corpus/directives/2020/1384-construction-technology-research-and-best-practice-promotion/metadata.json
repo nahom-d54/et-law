@@ -1,0 +1,66 @@
+{
+  "id": 1384,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Construction Technology, Research and Best Practice Promotion Guide (Directive No. 33/2020)",
+    "am": "የኮንስትራክሽን ቴክኖሎጂ ምርምርና ምርጥ ተሞክሮ ማበረታቻ መመሪያ ቁጥር 33/2013"
+  },
+  "document_number": "33/2013",
+  "date": "2020-11-09",
+  "date_ethiopian": "ጥቅምት 30፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/construction-technology-research-and-best-practice-promotion-guide-directive-no-33-2013/",
+    "canonical": "https://justice.gov.et/am/directives/construction-technology-research-and-best-practice-promotion-guide-directive-no-33-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Construction-Technology-Research-and-Best-Practice-Promotion-Guide-Directive-No.-33-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Planning",
+      "Technology & Innovation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4551,
+      4886,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Construction-Technology-Research-and-Best-Practice-Promotion-Guide-Directive-No.-33-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1384-construction-technology-research-and-best-practice-promotion/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 919026,
+    "sha256": "c18901e909332b51cd411b6630a3b28b99a3978ffff66b76bdf4f3a089010fee"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1384,
+    "path": "/directives/construction-technology-research-and-best-practice-promotion-guide-directive-no-33-2013/",
+    "featured_media": 13579,
+    "modified": "2025-04-03T03:55:43"
+  },
+  "paths": {
+    "dir": "directives/2020/1384-construction-technology-research-and-best-practice-promotion",
+    "pdf": "directives/2020/1384-construction-technology-research-and-best-practice-promotion/source.pdf",
+    "metadata": "directives/2020/1384-construction-technology-research-and-best-practice-promotion/metadata.json",
+    "text": "directives/2020/1384-construction-technology-research-and-best-practice-promotion/text.txt",
+    "content": "directives/2020/1384-construction-technology-research-and-best-practice-promotion/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:23.077Z",
+  "content": {
+    "file": "directives/2020/1384-construction-technology-research-and-best-practice-promotion/content.txt",
+    "chars": 3023
+  }
+}

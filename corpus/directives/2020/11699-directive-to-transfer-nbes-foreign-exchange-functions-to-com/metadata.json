@@ -1,0 +1,66 @@
+{
+  "id": 11699,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive To Transfer NBE's Foreign Exchange Functions to Commercial Banks (Directive No. 50/2020)",
+    "am": "ለንግድ ባንኮች የወጣ የብሔራዊ ባንክ የውጭ ምንዛሬ ዝውውር መመሪያ ቁጥር 50/2020"
+  },
+  "document_number": "50/2020",
+  "date": "2020-11-26",
+  "date_ethiopian": "ኅዳር 17፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-to-transfer-nbes-foreign-exchange-functions-to-commercial-banks-directive-no-50-2020/",
+    "canonical": "https://justice.gov.et/am/directives/directive-to-transfer-nbes-foreign-exchange-functions-to-commercial-banks-directive-no-50-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Directive-to-Transfer-NBEs-Foreign-Exchange-Functions-to-Commercial-Banks-Directive-No.-50-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Directive-to-Transfer-NBEs-Foreign-Exchange-Functions-to-Commercial-Banks-Directive-No.-50-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/11699-directive-to-transfer-nbes-foreign-exchange-functions-to-com/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 50384,
+    "sha256": "5daa55840cf4f82dd1fbac76a3ca3be210b7697475c79e64c0bc0d730d9ab874"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11699,
+    "path": "/directives/directive-to-transfer-nbes-foreign-exchange-functions-to-commercial-banks-directive-no-50-2020/",
+    "featured_media": 13590,
+    "modified": "2025-04-03T04:04:56"
+  },
+  "paths": {
+    "dir": "directives/2020/11699-directive-to-transfer-nbes-foreign-exchange-functions-to-com",
+    "pdf": "directives/2020/11699-directive-to-transfer-nbes-foreign-exchange-functions-to-com/source.pdf",
+    "metadata": "directives/2020/11699-directive-to-transfer-nbes-foreign-exchange-functions-to-com/metadata.json",
+    "text": "directives/2020/11699-directive-to-transfer-nbes-foreign-exchange-functions-to-com/text.txt",
+    "content": "directives/2020/11699-directive-to-transfer-nbes-foreign-exchange-functions-to-com/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:37.968Z",
+  "content": {
+    "file": "directives/2020/11699-directive-to-transfer-nbes-foreign-exchange-functions-to-com/content.txt",
+    "chars": 204
+  }
+}

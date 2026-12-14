@@ -1,0 +1,64 @@
+{
+  "id": 1435,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Teachers' and School Leaders' Vocational Licensing and Renewal Implementation Directive No. 83/2013",
+    "am": "የመምህራንና የትምህርት ቤት አመራሮች የሙያ ፈቃድ አሰጣጥ እና እድሣት አፈጻጸም መመሪያ ቁጥር 83/2013"
+  },
+  "document_number": "83/2013",
+  "date": "2020-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/teachers-and-school-leaders-vocational-licensing-and-renewal-implementation-guide-no-83-2013/",
+    "canonical": "https://justice.gov.et/am/directives/teachers-and-school-leaders-vocational-licensing-and-renewal-implementation-guide-no-83-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Teachers-and-School-Leaders-Vocational-Licensing-and-Renewal-Implementation-Directive-No.-83-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Teachers-and-School-Leaders-Vocational-Licensing-and-Renewal-Implementation-Directive-No.-83-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1435-teachers-and-school-leaders-vocational-licensing-and-renewal/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 271677,
+    "sha256": "1e21836ffa9a63467aa9cb99acd2ec4265a2b209f860c833e1c6bda8e5036608"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1435,
+    "path": "/directives/teachers-and-school-leaders-vocational-licensing-and-renewal-implementation-guide-no-83-2013/",
+    "featured_media": 20270,
+    "modified": "2025-04-03T18:30:28"
+  },
+  "paths": {
+    "dir": "directives/2020/1435-teachers-and-school-leaders-vocational-licensing-and-renewal",
+    "pdf": "directives/2020/1435-teachers-and-school-leaders-vocational-licensing-and-renewal/source.pdf",
+    "metadata": "directives/2020/1435-teachers-and-school-leaders-vocational-licensing-and-renewal/metadata.json",
+    "text": "directives/2020/1435-teachers-and-school-leaders-vocational-licensing-and-renewal/text.txt",
+    "content": "directives/2020/1435-teachers-and-school-leaders-vocational-licensing-and-renewal/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:29.466Z",
+  "content": {
+    "file": "directives/2020/1435-teachers-and-school-leaders-vocational-licensing-and-renewal/content.txt",
+    "chars": 502
+  }
+}

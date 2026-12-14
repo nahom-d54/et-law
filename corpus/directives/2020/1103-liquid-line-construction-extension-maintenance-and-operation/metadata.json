@@ -1,0 +1,64 @@
+{
+  "id": 1103,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Sewage Line Construction, Extension, Maintenance and Operation Directive No. 16/2012",
+    "am": "የፍሳሽ መስመር ዝርጋታ፣ ቅጥያ፣ ጥገና እና ኦኘሬሽን ሥራዎች አፈፃፀም መመሪያ ቁጥር 16/2012"
+  },
+  "document_number": "16/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/liquid-line-construction-extension-maintenance-and-operation-directive-number-16-2012/",
+    "canonical": "https://justice.gov.et/am/directives/liquid-line-construction-extension-maintenance-and-operation-directive-number-16-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Sewage-Line-Construction-Extension-Maintenance-and-Operation-Directive-No.-16-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environmental Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4957,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Sewage-Line-Construction-Extension-Maintenance-and-Operation-Directive-No.-16-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1103-liquid-line-construction-extension-maintenance-and-operation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 451242,
+    "sha256": "1c1929dc2ef32faa075aca9be4622549e59c3b80ec35c01a3bf5ba600457406f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1103,
+    "path": "/directives/liquid-line-construction-extension-maintenance-and-operation-directive-number-16-2012/",
+    "featured_media": 32861,
+    "modified": "2025-05-06T20:53:04"
+  },
+  "paths": {
+    "dir": "directives/2020/1103-liquid-line-construction-extension-maintenance-and-operation",
+    "pdf": "directives/2020/1103-liquid-line-construction-extension-maintenance-and-operation/source.pdf",
+    "metadata": "directives/2020/1103-liquid-line-construction-extension-maintenance-and-operation/metadata.json",
+    "text": "directives/2020/1103-liquid-line-construction-extension-maintenance-and-operation/text.txt",
+    "content": "directives/2020/1103-liquid-line-construction-extension-maintenance-and-operation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:50.146Z",
+  "content": {
+    "file": "directives/2020/1103-liquid-line-construction-extension-maintenance-and-operation/content.txt",
+    "chars": 781
+  }
+}

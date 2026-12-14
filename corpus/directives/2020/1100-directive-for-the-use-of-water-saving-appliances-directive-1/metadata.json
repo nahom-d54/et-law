@@ -1,0 +1,66 @@
+{
+  "id": 1100,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for the Use of Water-Saving Appliances (Directive 13/2012)",
+    "am": "የውሃ ቆጣቢ እቃዎች አጠቃቀም መመሪያ ቁጥር 13/2012"
+  },
+  "document_number": "13/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-the-use-of-water-saving-appliances-directive-13-2012/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-the-use-of-water-saving-appliances-directive-13-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Directive-for-the-Use-of-Water-Saving-Appliances-Directive-13-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environmental Protection & Sustainability",
+      "Water & Natural Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4476,
+      4478,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Directive-for-the-Use-of-Water-Saving-Appliances-Directive-13-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1100-directive-for-the-use-of-water-saving-appliances-directive-1/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 367837,
+    "sha256": "c6b6930b25fe09cf461cb6d9feebfa4ffaa99051d6f6cb78aac2280f624ab6f7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1100,
+    "path": "/directives/directive-for-the-use-of-water-saving-appliances-directive-13-2012/",
+    "featured_media": 32853,
+    "modified": "2025-05-06T20:49:10"
+  },
+  "paths": {
+    "dir": "directives/2020/1100-directive-for-the-use-of-water-saving-appliances-directive-1",
+    "pdf": "directives/2020/1100-directive-for-the-use-of-water-saving-appliances-directive-1/source.pdf",
+    "metadata": "directives/2020/1100-directive-for-the-use-of-water-saving-appliances-directive-1/metadata.json",
+    "text": "directives/2020/1100-directive-for-the-use-of-water-saving-appliances-directive-1/text.txt",
+    "content": "directives/2020/1100-directive-for-the-use-of-water-saving-appliances-directive-1/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:48.342Z",
+  "content": {
+    "file": "directives/2020/1100-directive-for-the-use-of-water-saving-appliances-directive-1/content.txt",
+    "chars": 720
+  }
+}

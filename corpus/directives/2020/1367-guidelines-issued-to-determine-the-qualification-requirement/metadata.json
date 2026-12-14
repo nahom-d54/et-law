@@ -1,0 +1,68 @@
+{
+  "id": 1367,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Qualification Requirements for Registration and Work Permits for Animal Feed and Feed Raw Material Manufacturers, Importers, Wholesalers, Exporters, and Retailers (Directive No. 16/2012)",
+    "am": "የእንስሳት መኖ እና የመኖ ጥሬ ዕቃዎች አምራች፣ አስመጪ፣ ጅምላ አከፋፋይ፣ ላኪ እና ችርቻሮ ንግድ ድርጅቶች የምዝገባና የሥራ ፈቃድ የብቃት ማረጋገጫ መስፈርቶችን ለመወሰን የወጣ መመሪያ ቁጥር 16/2012"
+  },
+  "document_number": "16/2012",
+  "date": "2020-08-13",
+  "date_ethiopian": "ነሀሴ 7፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-qualification-requirements-for-registration-and-work-permits-for-animal-feed-and-feed-raw-material-manufacturers-importers-wholesalers-exporters-and-retailers-direct/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-qualification-requirements-for-registration-and-work-permits-for-animal-feed-and-feed-raw-material-manufacturers-importers-wholesalers-exporters-and-retailers-direct/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-Issued-to-Determine-the-Qualification-Requirements-for-Registration-and-Work-Permits-for-Animal-Feed-and-Feed-Raw-Material-Manufacturers-Importers-Wholesalers.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Animal Welfare",
+      "Health & Pharmaceuticals",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4573,
+      4470,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-Issued-to-Determine-the-Qualification-Requirements-for-Registration-and-Work-Permits-for-Animal-Feed-and-Feed-Raw-Material-Manufacturers-Importers-Wholesalers.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1367-guidelines-issued-to-determine-the-qualification-requirement/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2613925,
+    "sha256": "34e335271e819379bae8372eaba90277ec116ed8563f8f685d23d1c786bb2c59"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1367,
+    "path": "/directives/guidelines-issued-to-determine-the-qualification-requirements-for-registration-and-work-permits-for-animal-feed-and-feed-raw-material-manufacturers-importers-wholesalers-exporters-and-retailers-direct/",
+    "featured_media": 4431,
+    "modified": "2025-04-03T14:29:30"
+  },
+  "paths": {
+    "dir": "directives/2020/1367-guidelines-issued-to-determine-the-qualification-requirement",
+    "pdf": "directives/2020/1367-guidelines-issued-to-determine-the-qualification-requirement/source.pdf",
+    "metadata": "directives/2020/1367-guidelines-issued-to-determine-the-qualification-requirement/metadata.json",
+    "text": "directives/2020/1367-guidelines-issued-to-determine-the-qualification-requirement/text.txt",
+    "content": "directives/2020/1367-guidelines-issued-to-determine-the-qualification-requirement/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:55.389Z",
+  "content": {
+    "file": "directives/2020/1367-guidelines-issued-to-determine-the-qualification-requirement/content.txt",
+    "chars": 998
+  }
+}

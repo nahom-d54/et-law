@@ -1,0 +1,66 @@
+{
+  "id": 1389,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Board of Investment Guidelines to Determine the Types and Quantities of Capital Goods That Can Be Imported Duty-Free for Tourism Service Providers (Directive No. 38/2013)",
+    "am": "ለቱሪስት አገልግሎት ሰጪ ድርጅቶች ከጉምሩክ ቀረጥ ነፃ ሆነው እንዲገቡ የሚፈቀዱ የካፒታል ዕቃዎችን ዓይነትና ብዛት ለመወሰን የወጣ የኢንቨስትመንት ቦርድ መመሪያ ቁጥር 38/2013"
+  },
+  "document_number": "38/2013",
+  "date": "2020-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/board-of-investment-guidelines-to-determine-the-types-and-quantities-of-capital-goods-that-can-be-imported-duty-free-for-tourism-service-providers-directive-no-38-2013/",
+    "canonical": "https://justice.gov.et/am/directives/board-of-investment-guidelines-to-determine-the-types-and-quantities-of-capital-goods-that-can-be-imported-duty-free-for-tourism-service-providers-directive-no-38-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Board-of-Investment-Guidelines-to-Determine-the-Types-and-Quantities-of-Capital-Goods-That-Can-Be-Imported-Duty-Free-for-Tourism-Service-Providers-Directive-No.-38-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations",
+      "Tourism and Hospitality"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4554,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Board-of-Investment-Guidelines-to-Determine-the-Types-and-Quantities-of-Capital-Goods-That-Can-Be-Imported-Duty-Free-for-Tourism-Service-Providers-Directive-No.-38-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1389-board-of-investment-guidelines-to-determine-the-types-and-qu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 390680,
+    "sha256": "8feee208a37b9d3daa60d088d8b37c07245674818399eb3ee64b3d46c893f7db"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1389,
+    "path": "/directives/board-of-investment-guidelines-to-determine-the-types-and-quantities-of-capital-goods-that-can-be-imported-duty-free-for-tourism-service-providers-directive-no-38-2013/",
+    "featured_media": 11735,
+    "modified": "2025-04-03T03:56:05"
+  },
+  "paths": {
+    "dir": "directives/2020/1389-board-of-investment-guidelines-to-determine-the-types-and-qu",
+    "pdf": "directives/2020/1389-board-of-investment-guidelines-to-determine-the-types-and-qu/source.pdf",
+    "metadata": "directives/2020/1389-board-of-investment-guidelines-to-determine-the-types-and-qu/metadata.json",
+    "text": "directives/2020/1389-board-of-investment-guidelines-to-determine-the-types-and-qu/text.txt",
+    "content": "directives/2020/1389-board-of-investment-guidelines-to-determine-the-types-and-qu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:27.204Z",
+  "content": {
+    "file": "directives/2020/1389-board-of-investment-guidelines-to-determine-the-types-and-qu/content.txt",
+    "chars": 508
+  }
+}

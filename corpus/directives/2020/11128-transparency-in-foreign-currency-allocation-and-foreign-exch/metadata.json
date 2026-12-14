@@ -1,0 +1,66 @@
+{
+  "id": 11128,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Transparency in Foreign Currency Allocation and Foreign Exchange Management (Directive No. 53/2020 as Amended) (Directive No. 776/2021)",
+    "am": "የውጭ ምንዛሪ ድልድል ግልጽነት እና የውጭ ምንዛሪ አስተዳደር (መመሪያ ቁጥር 53/2020 እንደተሻሻለው) (መመሪያ ቁጥር 776/2021)"
+  },
+  "document_number": "776/2021",
+  "date": "2020-09-12",
+  "date_ethiopian": "መስከረም 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/transparency-in-foreign-currency-allocation-and-foreign-exchange-management-directive-no-53-2020-as-amended-directive-no-776-2021/",
+    "canonical": "https://justice.gov.et/am/directives/transparency-in-foreign-currency-allocation-and-foreign-exchange-management-directive-no-53-2020-as-amended-directive-no-776-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/09/776-Transparency-In-Foreign-Currency-Allocation-And-Foreign-Exchange-Management-Directive-No.-53.2020-As-Amended-Directive-No.-776.2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/09/776-Transparency-In-Foreign-Currency-Allocation-And-Foreign-Exchange-Management-Directive-No.-53.2020-As-Amended-Directive-No.-776.2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/11128-transparency-in-foreign-currency-allocation-and-foreign-exch/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 365146,
+    "sha256": "00ca74a96f01358e8e2316518a97d5a816cac7ce7a8ec38820247a31c756f73d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11128,
+    "path": "/directives/transparency-in-foreign-currency-allocation-and-foreign-exchange-management-directive-no-53-2020-as-amended-directive-no-776-2021/",
+    "featured_media": 34089,
+    "modified": "2025-05-11T23:23:33"
+  },
+  "paths": {
+    "dir": "directives/2020/11128-transparency-in-foreign-currency-allocation-and-foreign-exch",
+    "pdf": "directives/2020/11128-transparency-in-foreign-currency-allocation-and-foreign-exch/source.pdf",
+    "metadata": "directives/2020/11128-transparency-in-foreign-currency-allocation-and-foreign-exch/metadata.json",
+    "text": "directives/2020/11128-transparency-in-foreign-currency-allocation-and-foreign-exch/text.txt",
+    "content": "directives/2020/11128-transparency-in-foreign-currency-allocation-and-foreign-exch/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:09.233Z",
+  "content": {
+    "file": "directives/2020/11128-transparency-in-foreign-currency-allocation-and-foreign-exch/content.txt",
+    "chars": 831
+  }
+}

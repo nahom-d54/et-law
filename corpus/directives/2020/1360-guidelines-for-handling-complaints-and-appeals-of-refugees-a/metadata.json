@@ -1,0 +1,64 @@
+{
+  "id": 1360,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Handling Complaints and Appeals of Refugees and Returnees (Directive No. 9/2012)",
+    "am": "የስደተኞችና ከስደት ተመላሾች ቅሬታና አቤቱታ ማስተናገጃ መመሪያ ቁጥር 9/2012"
+  },
+  "document_number": "9/2012",
+  "date": "2020-07-28",
+  "date_ethiopian": "ሐምሌ 21፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-handling-complaints-and-appeals-of-refugees-and-returnees-directive-no-9-2012/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-handling-complaints-and-appeals-of-refugees-and-returnees-directive-no-9-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-Handling-Complaints-and-Appeals-of-Refugees-and-Returnees-Directive-No.-9-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-Handling-Complaints-and-Appeals-of-Refugees-and-Returnees-Directive-No.-9-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1360-guidelines-for-handling-complaints-and-appeals-of-refugees-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1021306,
+    "sha256": "7bc22d465fcbf57805a32f9200d7c8edda965e8d66055f8c9623725e17d2de65"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1360,
+    "path": "/directives/guidelines-for-handling-complaints-and-appeals-of-refugees-and-returnees-directive-no-9-2012/",
+    "featured_media": 3974,
+    "modified": "2025-04-03T14:24:01"
+  },
+  "paths": {
+    "dir": "directives/2020/1360-guidelines-for-handling-complaints-and-appeals-of-refugees-a",
+    "pdf": "directives/2020/1360-guidelines-for-handling-complaints-and-appeals-of-refugees-a/source.pdf",
+    "metadata": "directives/2020/1360-guidelines-for-handling-complaints-and-appeals-of-refugees-a/metadata.json",
+    "text": "directives/2020/1360-guidelines-for-handling-complaints-and-appeals-of-refugees-a/text.txt",
+    "content": "directives/2020/1360-guidelines-for-handling-complaints-and-appeals-of-refugees-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:38.746Z",
+  "content": {
+    "file": "directives/2020/1360-guidelines-for-handling-complaints-and-appeals-of-refugees-a/content.txt",
+    "chars": 897
+  }
+}

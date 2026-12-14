@@ -1,0 +1,64 @@
+{
+  "id": 1444,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Operationalization of Movable Collateral Registry (Directive No. 92/2020)",
+    "am": "ተንቀሳቃሽ የመያዣ መዝገብ ቤት ሥራ ላይ ማዋል (መመሪያ ቁጥር 92/2020)"
+  },
+  "document_number": "92/2020",
+  "date": "2020-12-07",
+  "date_ethiopian": "ኅዳር 28፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/operattionalization-of-movable-collateral-registry-directive-no-92-2020/",
+    "canonical": "https://justice.gov.et/am/directives/operattionalization-of-movable-collateral-registry-directive-no-92-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Operationalization-of-Movable-Collateral-Registry-Directive-No.-92-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Operationalization-of-Movable-Collateral-Registry-Directive-No.-92-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1444-operattionalization-of-movable-collateral-registry-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 724320,
+    "sha256": "e1e0421237bcebd6f5828d59c5e89a9fb0662ffd27949272c3d588f2f3b65159"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1444,
+    "path": "/directives/operattionalization-of-movable-collateral-registry-directive-no-92-2020/",
+    "featured_media": 13635,
+    "modified": "2025-04-03T04:17:00"
+  },
+  "paths": {
+    "dir": "directives/2020/1444-operattionalization-of-movable-collateral-registry-directive",
+    "pdf": "directives/2020/1444-operattionalization-of-movable-collateral-registry-directive/source.pdf",
+    "metadata": "directives/2020/1444-operattionalization-of-movable-collateral-registry-directive/metadata.json",
+    "text": "directives/2020/1444-operattionalization-of-movable-collateral-registry-directive/text.txt",
+    "content": "directives/2020/1444-operattionalization-of-movable-collateral-registry-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:46.546Z",
+  "content": {
+    "file": "directives/2020/1444-operattionalization-of-movable-collateral-registry-directive/content.txt",
+    "chars": 905
+  }
+}

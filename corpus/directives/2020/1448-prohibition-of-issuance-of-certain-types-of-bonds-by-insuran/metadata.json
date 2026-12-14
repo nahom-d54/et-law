@@ -1,0 +1,64 @@
+{
+  "id": 1448,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Prohibition of Issuance of Certain Types of Bonds by Insurance Companies (Directive No. 96/2020)",
+    "am": "በኢንሹራንስ ኩባንያዎች የተወሰኑ የቦንድ ዓይነቶችን መስጠትና መከልከል (መመሪያ ቁጥር 96/2020)"
+  },
+  "document_number": "96/2020",
+  "date": "2020-12-28",
+  "date_ethiopian": "ታህሳስ 19 ÷ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/prohibition-of-issuance-of-certain-types-of-bonds-by-insurance-companies-directive-no-96-2020/",
+    "canonical": "https://justice.gov.et/am/directives/prohibition-of-issuance-of-certain-types-of-bonds-by-insurance-companies-directive-no-96-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Prohibition-of-Issuance-of-Certain-Types-of-Bonds-by-Insurance-Companies-Directive-No.-96-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Prohibition-of-Issuance-of-Certain-Types-of-Bonds-by-Insurance-Companies-Directive-No.-96-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1448-prohibition-of-issuance-of-certain-types-of-bonds-by-insuran/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 177445,
+    "sha256": "2b28cccf6906f2983410f6bdcebb8ed855912d754026c8d2e8e9daa838147d09"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1448,
+    "path": "/directives/prohibition-of-issuance-of-certain-types-of-bonds-by-insurance-companies-directive-no-96-2020/",
+    "featured_media": 13645,
+    "modified": "2025-04-03T04:17:13"
+  },
+  "paths": {
+    "dir": "directives/2020/1448-prohibition-of-issuance-of-certain-types-of-bonds-by-insuran",
+    "pdf": "directives/2020/1448-prohibition-of-issuance-of-certain-types-of-bonds-by-insuran/source.pdf",
+    "metadata": "directives/2020/1448-prohibition-of-issuance-of-certain-types-of-bonds-by-insuran/metadata.json",
+    "text": "directives/2020/1448-prohibition-of-issuance-of-certain-types-of-bonds-by-insuran/text.txt",
+    "content": "directives/2020/1448-prohibition-of-issuance-of-certain-types-of-bonds-by-insuran/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:12.290Z",
+  "content": {
+    "file": "directives/2020/1448-prohibition-of-issuance-of-certain-types-of-bonds-by-insuran/content.txt",
+    "chars": 883
+  }
+}

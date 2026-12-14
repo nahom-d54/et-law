@@ -1,0 +1,64 @@
+{
+  "id": 1381,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Prevention and Control of the COVID Pandemic (Directive No. 30/2013)",
+    "am": "የኮቪድ ወረርሽኝን ለመከላከልና ለመቆጣጣር የወጣ መመሪያ ቁጥር 30/2013"
+  },
+  "document_number": "30/2013",
+  "date": "2020-10-06",
+  "date_ethiopian": "መስከረም 26 ፥ 20133",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-prevention-and-control-of-the-covid-pandemic-directive-no-30-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-prevention-and-control-of-the-covid-pandemic-directive-no-30-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-the-Prevention-and-Control-of-the-COVID-Pandemic-Directive-No.-30-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Health & Crisis Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4512,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-the-Prevention-and-Control-of-the-COVID-Pandemic-Directive-No.-30-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1381-guidelines-for-the-prevention-and-control-of-the-covid-pande/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1625269,
+    "sha256": "6153e0c375bf498cf8a20bb5a728da40cd862d7fac200efa3f0b4ff9ff5bbd4e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1381,
+    "path": "/directives/guidelines-for-the-prevention-and-control-of-the-covid-pandemic-directive-no-30-2013/",
+    "featured_media": 3095,
+    "modified": "2025-04-03T14:54:57"
+  },
+  "paths": {
+    "dir": "directives/2020/1381-guidelines-for-the-prevention-and-control-of-the-covid-pande",
+    "pdf": "directives/2020/1381-guidelines-for-the-prevention-and-control-of-the-covid-pande/source.pdf",
+    "metadata": "directives/2020/1381-guidelines-for-the-prevention-and-control-of-the-covid-pande/metadata.json",
+    "text": "directives/2020/1381-guidelines-for-the-prevention-and-control-of-the-covid-pande/text.txt",
+    "content": "directives/2020/1381-guidelines-for-the-prevention-and-control-of-the-covid-pande/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:14.833Z",
+  "content": {
+    "file": "directives/2020/1381-guidelines-for-the-prevention-and-control-of-the-covid-pande/content.txt",
+    "chars": 347
+  }
+}

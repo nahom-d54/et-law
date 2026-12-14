@@ -1,0 +1,64 @@
+{
+  "id": 1217,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa Land Development Management Bureau's Project Management Guideline (Directive No.70/2014)",
+    "am": "የአዲስ አበባ መሬት ልማት ማኔጅመንት ቢሮ ሀገራዊ ፋይዳ ያላቸው ፕሮጀክት መስተንግዶ መመሪያ ቁጥር 70/2014"
+  },
+  "document_number": "70/2014",
+  "date": "2020-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-land-development-management-bureaus-project-management-guideline-directive-no-70-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-land-development-management-bureaus-project-management-guideline-directive-no-70-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/06/Addis-Ababa-Land-Development-Management-Bureaus-Project-Management-Guideline-Directive-No.70-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Planning"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4551,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/06/Addis-Ababa-Land-Development-Management-Bureaus-Project-Management-Guideline-Directive-No.70-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1217-addis-ababa-land-development-management-bureaus-project-mana/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3254459,
+    "sha256": "c19703387c5b210cc4b1ef4ae9199bd2035de8d8e69fdf073ec0c6511c19f70c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1217,
+    "path": "/directives/addis-ababa-land-development-management-bureaus-project-management-guideline-directive-no-70-2014/",
+    "featured_media": 13865,
+    "modified": "2025-04-28T23:23:45"
+  },
+  "paths": {
+    "dir": "directives/2020/1217-addis-ababa-land-development-management-bureaus-project-mana",
+    "pdf": "directives/2020/1217-addis-ababa-land-development-management-bureaus-project-mana/source.pdf",
+    "metadata": "directives/2020/1217-addis-ababa-land-development-management-bureaus-project-mana/metadata.json",
+    "text": "directives/2020/1217-addis-ababa-land-development-management-bureaus-project-mana/text.txt",
+    "content": "directives/2020/1217-addis-ababa-land-development-management-bureaus-project-mana/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:31.827Z",
+  "content": {
+    "file": "directives/2020/1217-addis-ababa-land-development-management-bureaus-project-mana/content.txt",
+    "chars": 909
+  }
+}

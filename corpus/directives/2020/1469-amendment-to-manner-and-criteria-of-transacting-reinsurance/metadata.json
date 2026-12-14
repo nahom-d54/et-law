@@ -1,0 +1,64 @@
+{
+  "id": 1469,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to Manner and Criteria of Transacting Reinsurance (Directive No. 117/2020)",
+    "am": "የዳግም ኢንሹራንስ የግብይት አሰራር እና መስፈርት ማሻሻያ (መመሪያ ቁጥር 117/2020)"
+  },
+  "document_number": "117/2020",
+  "date": "2020-12-07",
+  "date_ethiopian": "ኅዳር 28፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-manner-and-criteria-of-transacting-reinsurance-directive-no-117-2020/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-manner-and-criteria-of-transacting-reinsurance-directive-no-117-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Amendment-to-Manner-and-Criteria-of-Transacting-Reinsurance-Directive-No.-117-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Amendment-to-Manner-and-Criteria-of-Transacting-Reinsurance-Directive-No.-117-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1469-amendment-to-manner-and-criteria-of-transacting-reinsurance/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 523479,
+    "sha256": "b31ff80f72e8e37bef6aa463d8674588829b51a5c3788ddb15e93cbd8069bed4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1469,
+    "path": "/directives/amendment-to-manner-and-criteria-of-transacting-reinsurance-directive-no-117-2020/",
+    "featured_media": 21945,
+    "modified": "2025-04-05T03:56:54"
+  },
+  "paths": {
+    "dir": "directives/2020/1469-amendment-to-manner-and-criteria-of-transacting-reinsurance",
+    "pdf": "directives/2020/1469-amendment-to-manner-and-criteria-of-transacting-reinsurance/source.pdf",
+    "metadata": "directives/2020/1469-amendment-to-manner-and-criteria-of-transacting-reinsurance/metadata.json",
+    "text": "directives/2020/1469-amendment-to-manner-and-criteria-of-transacting-reinsurance/text.txt",
+    "content": "directives/2020/1469-amendment-to-manner-and-criteria-of-transacting-reinsurance/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:53.749Z",
+  "content": {
+    "file": "directives/2020/1469-amendment-to-manner-and-criteria-of-transacting-reinsurance/content.txt",
+    "chars": 1272
+  }
+}

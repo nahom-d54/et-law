@@ -1,0 +1,64 @@
+{
+  "id": 1089,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Procurement Procedure Directive No. 6/2012",
+    "am": "የግዥ ሂደት ማሳለጫ አሰራር መመሪያ ቁጥር 6/2012"
+  },
+  "document_number": "6/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/procurement-procedure-directive-no-6-2012/",
+    "canonical": "https://justice.gov.et/am/directives/procurement-procedure-directive-no-6-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Procurement-Procedure-Directive-No.-6-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4555,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Procurement-Procedure-Directive-No.-6-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1089-procurement-procedure-directive-no-6-2012/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 764383,
+    "sha256": "4f88f0df7ff5d798d9cbcc795610a0a6d6e972462c450d93fd2a2660f9a228e5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1089,
+    "path": "/directives/procurement-procedure-directive-no-6-2012/",
+    "featured_media": 10724,
+    "modified": "2025-04-24T14:23:19"
+  },
+  "paths": {
+    "dir": "directives/2020/1089-procurement-procedure-directive-no-6-2012",
+    "pdf": "directives/2020/1089-procurement-procedure-directive-no-6-2012/source.pdf",
+    "metadata": "directives/2020/1089-procurement-procedure-directive-no-6-2012/metadata.json",
+    "text": "directives/2020/1089-procurement-procedure-directive-no-6-2012/text.txt",
+    "content": "directives/2020/1089-procurement-procedure-directive-no-6-2012/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:45.458Z",
+  "content": {
+    "file": "directives/2020/1089-procurement-procedure-directive-no-6-2012/content.txt",
+    "chars": 600
+  }
+}

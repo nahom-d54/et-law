@@ -1,0 +1,64 @@
+{
+  "id": 1193,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued by Addis Ababa City Administration to Determine the Procedure for Locking Vehicle Tires (Directive No. 47/2013)",
+    "am": "በአዲስ አበባ ከተማ አስተዳደር የተሸከርካሪ ጎማ የመቆለፍ አሠራርን ለመወሰን የወጣ መመሪያ ቁጥር 47/2013"
+  },
+  "document_number": "47/2013",
+  "date": "2020-03-31",
+  "date_ethiopian": "መጋቢት 22፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-by-addis-ababa-city-administration-to-determine-the-procedure-for-locking-vehicle-tires-directive-no-47-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-by-addis-ababa-city-administration-to-determine-the-procedure-for-locking-vehicle-tires-directive-no-47-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/03/Directive-Issued-by-Addis-Ababa-City-Administration-to-Determine-the-Procedure-for-Locking-Vehicle-Tires-Directive-No.-47-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4553,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/03/Directive-Issued-by-Addis-Ababa-City-Administration-to-Determine-the-Procedure-for-Locking-Vehicle-Tires-Directive-No.-47-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1193-directive-issued-by-addis-ababa-city-administration-to-deter/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 792210,
+    "sha256": "17d276cc273b65731be64cf4ddaf44c2494d8eb459cbe54fbc1226c0ec0fa1dc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1193,
+    "path": "/directives/directive-issued-by-addis-ababa-city-administration-to-determine-the-procedure-for-locking-vehicle-tires-directive-no-47-2013/",
+    "featured_media": 32954,
+    "modified": "2025-05-06T23:43:35"
+  },
+  "paths": {
+    "dir": "directives/2020/1193-directive-issued-by-addis-ababa-city-administration-to-deter",
+    "pdf": "directives/2020/1193-directive-issued-by-addis-ababa-city-administration-to-deter/source.pdf",
+    "metadata": "directives/2020/1193-directive-issued-by-addis-ababa-city-administration-to-deter/metadata.json",
+    "text": "directives/2020/1193-directive-issued-by-addis-ababa-city-administration-to-deter/text.txt",
+    "content": "directives/2020/1193-directive-issued-by-addis-ababa-city-administration-to-deter/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:19.814Z",
+  "content": {
+    "file": "directives/2020/1193-directive-issued-by-addis-ababa-city-administration-to-deter/content.txt",
+    "chars": 1112
+  }
+}

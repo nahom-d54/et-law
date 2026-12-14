@@ -1,0 +1,64 @@
+{
+  "id": 1529,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on Disposal of Customs Goods (Directive No. 176/2013)",
+    "am": "የጉምሩክ ዕቃ አወጋገድ መመሪያ ቁጥር 176/2013"
+  },
+  "document_number": "176/2013",
+  "date": "2020-02-09",
+  "date_ethiopian": "የካቲት 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-disposal-of-customs-goods-directive-no-176-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-disposal-of-customs-goods-directive-no-176-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/02/Directive-on-Disposal-of-Goods-Directive-No.-176-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/02/Directive-on-Disposal-of-Goods-Directive-No.-176-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1529-directive-on-disposal-of-customs-goods-directive-no-176-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 14388298,
+    "sha256": "90a584e6bd58a9369956c7496ba511a60727f26a17de36aac87e416d515662c9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1529,
+    "path": "/directives/directive-on-disposal-of-customs-goods-directive-no-176-2013/",
+    "featured_media": 23860,
+    "modified": "2025-04-10T10:28:44"
+  },
+  "paths": {
+    "dir": "directives/2020/1529-directive-on-disposal-of-customs-goods-directive-no-176-2013",
+    "pdf": "directives/2020/1529-directive-on-disposal-of-customs-goods-directive-no-176-2013/source.pdf",
+    "metadata": "directives/2020/1529-directive-on-disposal-of-customs-goods-directive-no-176-2013/metadata.json",
+    "text": "directives/2020/1529-directive-on-disposal-of-customs-goods-directive-no-176-2013/text.txt",
+    "content": "directives/2020/1529-directive-on-disposal-of-customs-goods-directive-no-176-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:11.038Z",
+  "content": {
+    "file": "directives/2020/1529-directive-on-disposal-of-customs-goods-directive-no-176-2013/content.txt",
+    "chars": 274
+  }
+}

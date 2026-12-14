@@ -1,0 +1,66 @@
+{
+  "id": 1458,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing and Supervision of Insurance Business, Licensing of Insurance Broker (Directive No. 106/2020)",
+    "am": "የኢንሹራንስ ንግድ ፍቃድ እና ክትትል የኢንሹራንስ ብሮከር ፍቃድ አሰጣጥ መመሪያ ቁጥር 106/2020"
+  },
+  "document_number": "106/2020",
+  "date": "2020-12-06",
+  "date_ethiopian": "ኅዳር 27፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-and-supervision-of-insurance-business-licensing-of-insurance-broker-directive-no-106-2020/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-and-supervision-of-insurance-business-licensing-of-insurance-broker-directive-no-106-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Licensing-and-Supervision-of-Insurance-Business-Licensing-of-Insurance-Broker-Directive-No.-106-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4493,
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Licensing-and-Supervision-of-Insurance-Business-Licensing-of-Insurance-Broker-Directive-No.-106-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1458-licensing-and-supervision-of-insurance-business-licensing-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 220300,
+    "sha256": "0b3782b5447c703d8944fbe17e0bf4d68dfb0aa30a4994fc64388648c8ca2e52"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1458,
+    "path": "/directives/licensing-and-supervision-of-insurance-business-licensing-of-insurance-broker-directive-no-106-2020/",
+    "featured_media": 13663,
+    "modified": "2025-04-03T04:21:19"
+  },
+  "paths": {
+    "dir": "directives/2020/1458-licensing-and-supervision-of-insurance-business-licensing-of",
+    "pdf": "directives/2020/1458-licensing-and-supervision-of-insurance-business-licensing-of/source.pdf",
+    "metadata": "directives/2020/1458-licensing-and-supervision-of-insurance-business-licensing-of/metadata.json",
+    "text": "directives/2020/1458-licensing-and-supervision-of-insurance-business-licensing-of/text.txt",
+    "content": "directives/2020/1458-licensing-and-supervision-of-insurance-business-licensing-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:42.443Z",
+  "content": {
+    "file": "directives/2020/1458-licensing-and-supervision-of-insurance-business-licensing-of/content.txt",
+    "chars": 295
+  }
+}

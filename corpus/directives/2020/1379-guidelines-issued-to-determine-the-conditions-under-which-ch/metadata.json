@@ -1,0 +1,66 @@
+{
+  "id": 1379,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Conditions Under Which Charitable Organizations and Associations Collect Public Donations (Directive No. 28/2012)",
+    "am": "የበጐ አድራጐት ድርጅቶችና ማህበራት ሕዝባዊ መዋጮ የሚያሰባስቡበትን ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 28/2012"
+  },
+  "document_number": "28/2012",
+  "date": "2020-08-13",
+  "date_ethiopian": "ነሀሴ 7፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-conditions-under-which-charitable-organizations-and-associations-collect-public-donations-directive-no-28-2012/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-conditions-under-which-charitable-organizations-and-associations-collect-public-donations-directive-no-28-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-Issued-to-Determine-the-Conditions-Under-Which-Charitable-Organizations-and-Associations-Collect-Public-Donations-Directive-No.-28-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Civil Society",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5049,
+      4883,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-Issued-to-Determine-the-Conditions-Under-Which-Charitable-Organizations-and-Associations-Collect-Public-Donations-Directive-No.-28-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1379-guidelines-issued-to-determine-the-conditions-under-which-ch/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 372468,
+    "sha256": "0142c6b787dbe4ce53522f0ba97f0a2995e3162bfbd23a4ce30d5552e27db116"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1379,
+    "path": "/directives/guidelines-issued-to-determine-the-conditions-under-which-charitable-organizations-and-associations-collect-public-donations-directive-no-28-2012/",
+    "featured_media": 20095,
+    "modified": "2025-04-03T14:48:36"
+  },
+  "paths": {
+    "dir": "directives/2020/1379-guidelines-issued-to-determine-the-conditions-under-which-ch",
+    "pdf": "directives/2020/1379-guidelines-issued-to-determine-the-conditions-under-which-ch/source.pdf",
+    "metadata": "directives/2020/1379-guidelines-issued-to-determine-the-conditions-under-which-ch/metadata.json",
+    "text": "directives/2020/1379-guidelines-issued-to-determine-the-conditions-under-which-ch/text.txt",
+    "content": "directives/2020/1379-guidelines-issued-to-determine-the-conditions-under-which-ch/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:00.405Z",
+  "content": {
+    "file": "directives/2020/1379-guidelines-issued-to-determine-the-conditions-under-which-ch/content.txt",
+    "chars": 507
+  }
+}

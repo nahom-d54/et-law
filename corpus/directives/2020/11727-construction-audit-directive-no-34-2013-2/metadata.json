@@ -1,0 +1,64 @@
+{
+  "id": 11727,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Construction Audit Directive No. 34/2013",
+    "am": "የኮንስትራክሽን ኦዲት መመሪያ ቁጥር 34/2013"
+  },
+  "document_number": "34/2013",
+  "date": "2020-11-09",
+  "date_ethiopian": "ጥቅምት 30፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/construction-audit-directive-no-34-2013-2/",
+    "canonical": "https://justice.gov.et/am/directives/construction-audit-directive-no-34-2013-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Construction-Audit-Directive-No.-34-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4430,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Construction-Audit-Directive-No.-34-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/11727-construction-audit-directive-no-34-2013-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1367916,
+    "sha256": "25900843b38eacf52265775fb211307d68609ca21847174b44fcffc7f32933e6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11727,
+    "path": "/directives/construction-audit-directive-no-34-2013-2/",
+    "featured_media": 11729,
+    "modified": "2025-02-25T16:40:34"
+  },
+  "paths": {
+    "dir": "directives/2020/11727-construction-audit-directive-no-34-2013-2",
+    "pdf": "directives/2020/11727-construction-audit-directive-no-34-2013-2/source.pdf",
+    "metadata": "directives/2020/11727-construction-audit-directive-no-34-2013-2/metadata.json",
+    "text": "directives/2020/11727-construction-audit-directive-no-34-2013-2/text.txt",
+    "content": "directives/2020/11727-construction-audit-directive-no-34-2013-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:24.803Z",
+  "content": {
+    "file": "directives/2020/11727-construction-audit-directive-no-34-2013-2/content.txt",
+    "chars": 1170
+  }
+}

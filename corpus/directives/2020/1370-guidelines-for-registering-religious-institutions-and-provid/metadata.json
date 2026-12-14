@@ -1,0 +1,66 @@
+{
+  "id": 1370,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Registering Religious Institutions and Providing Related Services (Directive No. 19/2012)",
+    "am": "የሐይማኖት ተቋማትን ለመመዝገብ እና ተዛማጅ አገልግሎት ለመስጠት የወጣ  መመሪያ ቁጥር 19/2012"
+  },
+  "document_number": "19/2012",
+  "date": "2020-08-13",
+  "date_ethiopian": "ሐምሌ 22፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-registering-religious-institutions-and-providing-related-services-directive-no-19-2012/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-registering-religious-institutions-and-providing-related-services-directive-no-19-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-for-Registering-Religious-Institutions-and-Providing-Related-Services-Directive-No.-19-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4439,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-for-Registering-Religious-Institutions-and-Providing-Related-Services-Directive-No.-19-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1370-guidelines-for-registering-religious-institutions-and-provid/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1015081,
+    "sha256": "0ce7fbb756c9c09c0aa37d4dcf183bddcea7607284e3fc7a544ff931acdc6f48"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1370,
+    "path": "/directives/guidelines-for-registering-religious-institutions-and-providing-related-services-directive-no-19-2012/",
+    "featured_media": 4442,
+    "modified": "2025-04-03T03:51:44"
+  },
+  "paths": {
+    "dir": "directives/2020/1370-guidelines-for-registering-religious-institutions-and-provid",
+    "pdf": "directives/2020/1370-guidelines-for-registering-religious-institutions-and-provid/source.pdf",
+    "metadata": "directives/2020/1370-guidelines-for-registering-religious-institutions-and-provid/metadata.json",
+    "text": "directives/2020/1370-guidelines-for-registering-religious-institutions-and-provid/text.txt",
+    "content": "directives/2020/1370-guidelines-for-registering-religious-institutions-and-provid/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:56.276Z",
+  "content": {
+    "file": "directives/2020/1370-guidelines-for-registering-religious-institutions-and-provid/content.txt",
+    "chars": 883
+  }
+}

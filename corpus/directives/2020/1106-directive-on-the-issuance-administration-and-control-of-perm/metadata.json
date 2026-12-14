@@ -1,0 +1,66 @@
+{
+  "id": 1106,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Issuance, Administration, and Control of Permits for Private Waste Transport Vehicle Owners/Operators (Directive No. 18/2012)",
+    "am": "ግል ፍሳሽ በተሸከርካሪ አንሺዎች/ባለንብረቶች ፍቃድ አሰጣጥና አስተዳደር ቁጥጥር መመሪያ ቁጥር 18/2012"
+  },
+  "document_number": "18/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-issuance-administration-and-control-of-permits-for-private-waste-transport-vehicle-owners-operators-directive-no-18-2012/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-issuance-administration-and-control-of-permits-for-private-waste-transport-vehicle-owners-operators-directive-no-18-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Directive-on-the-Issuance-Administration-and-Control-of-Permits-for-Private-Waste-Transport-Vehicle-Owners-Operators-Directive-No.-18-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environmental Management",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4957,
+      37616,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Directive-on-the-Issuance-Administration-and-Control-of-Permits-for-Private-Waste-Transport-Vehicle-Owners-Operators-Directive-No.-18-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1106-directive-on-the-issuance-administration-and-control-of-perm/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 411461,
+    "sha256": "287182a457b432c3695d40713067b93d8d27995efd3c15e5f745b9ffebe21ee6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1106,
+    "path": "/directives/directive-on-the-issuance-administration-and-control-of-permits-for-private-waste-transport-vehicle-owners-operators-directive-no-18-2012/",
+    "featured_media": 32865,
+    "modified": "2025-05-06T20:55:50"
+  },
+  "paths": {
+    "dir": "directives/2020/1106-directive-on-the-issuance-administration-and-control-of-perm",
+    "pdf": "directives/2020/1106-directive-on-the-issuance-administration-and-control-of-perm/source.pdf",
+    "metadata": "directives/2020/1106-directive-on-the-issuance-administration-and-control-of-perm/metadata.json",
+    "text": "directives/2020/1106-directive-on-the-issuance-administration-and-control-of-perm/text.txt",
+    "content": "directives/2020/1106-directive-on-the-issuance-administration-and-control-of-perm/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:51.008Z",
+  "content": {
+    "file": "directives/2020/1106-directive-on-the-issuance-administration-and-control-of-perm/content.txt",
+    "chars": 875
+  }
+}

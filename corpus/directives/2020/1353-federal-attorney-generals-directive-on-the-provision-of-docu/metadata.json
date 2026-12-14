@@ -1,0 +1,64 @@
+{
+  "id": 1353,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Attorney General's Directive on the Provision of Document Verification and Registration Services Outside of Regular Workplaces (Directive No. 2/2012)",
+    "am": "የሰነዶች ማረጋገጥ እና ምዝገባ አገልግሎት ከመደበኛ የስራ ቦታ ውጭ የሚሰጥበት ሁኔታ ለመደንገግ የወጣ የፌደራል ጠቅላይ ዓቃቤ ህግ መመሪያ ቁጥር 2/2012"
+  },
+  "document_number": "2/2012",
+  "date": "2020-07-23",
+  "date_ethiopian": "ሐምሌ 16፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-attorney-generals-directive-on-the-provision-of-document-verification-and-registration-services-outside-of-regular-workplaces-directive-no-2-2012/",
+    "canonical": "https://justice.gov.et/am/directives/federal-attorney-generals-directive-on-the-provision-of-document-verification-and-registration-services-outside-of-regular-workplaces-directive-no-2-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/07/Federal-Attorney-Generals-Directive-on-the-Provision-of-Document-Verification-and-Registration-Services-Outside-of-Regular-Workplaces-Directive-No.-2-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Document Authenticity"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/07/Federal-Attorney-Generals-Directive-on-the-Provision-of-Document-Verification-and-Registration-Services-Outside-of-Regular-Workplaces-Directive-No.-2-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1353-federal-attorney-generals-directive-on-the-provision-of-docu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1055242,
+    "sha256": "187db7e52056ee31f5e981e45f5b7c0135a71ec8e6a585fb12a27dfde3383d96"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1353,
+    "path": "/directives/federal-attorney-generals-directive-on-the-provision-of-document-verification-and-registration-services-outside-of-regular-workplaces-directive-no-2-2012/",
+    "featured_media": 4025,
+    "modified": "2025-04-03T14:03:28"
+  },
+  "paths": {
+    "dir": "directives/2020/1353-federal-attorney-generals-directive-on-the-provision-of-docu",
+    "pdf": "directives/2020/1353-federal-attorney-generals-directive-on-the-provision-of-docu/source.pdf",
+    "metadata": "directives/2020/1353-federal-attorney-generals-directive-on-the-provision-of-docu/metadata.json",
+    "text": "directives/2020/1353-federal-attorney-generals-directive-on-the-provision-of-docu/text.txt",
+    "content": "directives/2020/1353-federal-attorney-generals-directive-on-the-provision-of-docu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:35.848Z",
+  "content": {
+    "file": "directives/2020/1353-federal-attorney-generals-directive-on-the-provision-of-docu/content.txt",
+    "chars": 404
+  }
+}

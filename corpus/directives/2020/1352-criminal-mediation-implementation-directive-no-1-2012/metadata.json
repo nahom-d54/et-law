@@ -1,0 +1,64 @@
+{
+  "id": 1352,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Criminal Mediation Implementation Directive No. 1/2012",
+    "am": "በወንጀል ጉዳዮች የእርቅ አፈፃፀም መመሪያ ቁጥር 1/2012"
+  },
+  "document_number": "1/2012",
+  "date": "2020-07-23",
+  "date_ethiopian": "ሐምሌ 16፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/criminal-mediation-implementation-directive-no-1-2012/",
+    "canonical": "https://justice.gov.et/am/directives/criminal-mediation-implementation-directive-no-1-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Criminal-Mediation-Implementation-Directive-No.-1-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Criminal Procedure"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4485,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Criminal-Mediation-Implementation-Directive-No.-1-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1352-criminal-mediation-implementation-directive-no-1-2012/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 608399,
+    "sha256": "dad11f605f669e046931015868c08b7ecdc443a3d9aa0425a86432f11edf2936"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1352,
+    "path": "/directives/criminal-mediation-implementation-directive-no-1-2012/",
+    "featured_media": 4032,
+    "modified": "2025-04-03T14:02:28"
+  },
+  "paths": {
+    "dir": "directives/2020/1352-criminal-mediation-implementation-directive-no-1-2012",
+    "pdf": "directives/2020/1352-criminal-mediation-implementation-directive-no-1-2012/source.pdf",
+    "metadata": "directives/2020/1352-criminal-mediation-implementation-directive-no-1-2012/metadata.json",
+    "text": "directives/2020/1352-criminal-mediation-implementation-directive-no-1-2012/text.txt",
+    "content": "directives/2020/1352-criminal-mediation-implementation-directive-no-1-2012/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:35.789Z",
+  "content": {
+    "file": "directives/2020/1352-criminal-mediation-implementation-directive-no-1-2012/content.txt",
+    "chars": 446
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1382,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Managing Teaching and Learning in Education and Training Institutions During the COVID Pandemic (Directive No. 31/2013)",
+    "am": "በኮቪድ ወረርሽኝ ወቅት በትምህርትና ሥልጠና ተቋማት የመማር ማስተማር ስራን ለመምራት የወጣ መመሪያ ቁጥር 31/2013"
+  },
+  "document_number": "31/2013",
+  "date": "2020-10-09",
+  "date_ethiopian": "መስከረም 29፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-managing-teaching-and-learning-in-education-and-training-institutions-during-the-covid-19-pandemic-31-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-managing-teaching-and-learning-in-education-and-training-institutions-during-the-covid-19-pandemic-31-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/10/Guidelines-for-Managing-Teaching-and-Learning-in-Education-and-Training-Institutions-During-the-COVID-Pandemic-Directive-No.-31-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education",
+      "Public Health & Crisis Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4205,
+      4512,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/10/Guidelines-for-Managing-Teaching-and-Learning-in-Education-and-Training-Institutions-During-the-COVID-Pandemic-Directive-No.-31-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1382-guidelines-for-managing-teaching-and-learning-in-education-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1330623,
+    "sha256": "a0b464630aae2fe689eb457ef2742706838778e4d36a64886ceda7b8237fe12c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1382,
+    "path": "/directives/guidelines-for-managing-teaching-and-learning-in-education-and-training-institutions-during-the-covid-19-pandemic-31-2013/",
+    "featured_media": 20098,
+    "modified": "2025-04-03T15:16:06"
+  },
+  "paths": {
+    "dir": "directives/2020/1382-guidelines-for-managing-teaching-and-learning-in-education-a",
+    "pdf": "directives/2020/1382-guidelines-for-managing-teaching-and-learning-in-education-a/source.pdf",
+    "metadata": "directives/2020/1382-guidelines-for-managing-teaching-and-learning-in-education-a/metadata.json",
+    "text": "directives/2020/1382-guidelines-for-managing-teaching-and-learning-in-education-a/text.txt",
+    "content": "directives/2020/1382-guidelines-for-managing-teaching-and-learning-in-education-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:16.323Z",
+  "content": {
+    "file": "directives/2020/1382-guidelines-for-managing-teaching-and-learning-in-education-a/content.txt",
+    "chars": 539
+  }
+}

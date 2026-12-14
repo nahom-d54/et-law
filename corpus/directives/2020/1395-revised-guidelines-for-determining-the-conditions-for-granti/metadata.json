@@ -1,0 +1,64 @@
+{
+  "id": 1395,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Guidelines for Determining the Conditions for Granting Work Permits to Foreign Citizens (Directive No. 44/2013)",
+    "am": "ለውጭ አገር ዜጎች የሥራ ፈቃድ የሚሰጥበትን ሁኔታ ለመወሰን ተሻሽሎ የወጣ መመሪያ ቁጥር 44/2013"
+  },
+  "document_number": "44/2013",
+  "date": "2020-11-09",
+  "date_ethiopian": "ጥቅምት 30፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-guidelines-for-determining-the-conditions-for-granting-work-permits-to-foreign-citizens-guideline-no-44-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-guidelines-for-determining-the-conditions-for-granting-work-permits-to-foreign-citizens-guideline-no-44-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Revised-Guidelines-for-Determining-the-Conditions-for-Granting-Work-Permits-to-Foreign-Citizens-Directive-No.-44-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor and Social Affairs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4357,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Revised-Guidelines-for-Determining-the-Conditions-for-Granting-Work-Permits-to-Foreign-Citizens-Directive-No.-44-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1395-revised-guidelines-for-determining-the-conditions-for-granti/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1806635,
+    "sha256": "f4fd3fbb962f5ac97a1110608f3251f04bf559d464f91216f037505725459801"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1395,
+    "path": "/directives/revised-guidelines-for-determining-the-conditions-for-granting-work-permits-to-foreign-citizens-guideline-no-44-2013/",
+    "featured_media": 20108,
+    "modified": "2025-04-03T15:57:52"
+  },
+  "paths": {
+    "dir": "directives/2020/1395-revised-guidelines-for-determining-the-conditions-for-granti",
+    "pdf": "directives/2020/1395-revised-guidelines-for-determining-the-conditions-for-granti/source.pdf",
+    "metadata": "directives/2020/1395-revised-guidelines-for-determining-the-conditions-for-granti/metadata.json",
+    "text": "directives/2020/1395-revised-guidelines-for-determining-the-conditions-for-granti/text.txt",
+    "content": "directives/2020/1395-revised-guidelines-for-determining-the-conditions-for-granti/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:24.322Z",
+  "content": {
+    "file": "directives/2020/1395-revised-guidelines-for-determining-the-conditions-for-granti/content.txt",
+    "chars": 431
+  }
+}

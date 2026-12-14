@@ -1,0 +1,66 @@
+{
+  "id": 1439,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Special Needs Inclusive Education Strategy Implementation Guide (Directive No. 87/2013)",
+    "am": "የልዩ ፍላጎት አካቶ ትምህርት ስትራቴጂ የአፈጻጸም መመሪያ ቁጥር 87/2013"
+  },
+  "document_number": "87/2013",
+  "date": "2020-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/special-needs-inclusive-education-strategy-implementation-guide-no-87-2013/",
+    "canonical": "https://justice.gov.et/am/directives/special-needs-inclusive-education-strategy-implementation-guide-no-87-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Special-Needs-Inclusive-Education-Strategy-Implementation-Guide-Directive-No.-87-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Social Inclusion & Equity"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      27386,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Special-Needs-Inclusive-Education-Strategy-Implementation-Guide-Directive-No.-87-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1439-special-needs-inclusive-education-strategy-implementation-gu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 696251,
+    "sha256": "819f918ed4551713b9ab28800247395cf6c0a27e489e51f5ff848b605b01dfe2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1439,
+    "path": "/directives/special-needs-inclusive-education-strategy-implementation-guide-no-87-2013/",
+    "featured_media": 20307,
+    "modified": "2025-04-03T18:46:06"
+  },
+  "paths": {
+    "dir": "directives/2020/1439-special-needs-inclusive-education-strategy-implementation-gu",
+    "pdf": "directives/2020/1439-special-needs-inclusive-education-strategy-implementation-gu/source.pdf",
+    "metadata": "directives/2020/1439-special-needs-inclusive-education-strategy-implementation-gu/metadata.json",
+    "text": "directives/2020/1439-special-needs-inclusive-education-strategy-implementation-gu/text.txt",
+    "content": "directives/2020/1439-special-needs-inclusive-education-strategy-implementation-gu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:31.746Z",
+  "content": {
+    "file": "directives/2020/1439-special-needs-inclusive-education-strategy-implementation-gu/content.txt",
+    "chars": 1970
+  }
+}

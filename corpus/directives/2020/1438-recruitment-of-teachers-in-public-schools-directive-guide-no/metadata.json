@@ -1,0 +1,66 @@
+{
+  "id": 1438,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Recruitment of Teachers in Public Schools (Directive No. 86/2013)",
+    "am": "በመንግሥት ት/ቤቶች የመምህራንን ቅጥር በሚመለከት የወጣ መመሪያ ቁጥር 86/2013"
+  },
+  "document_number": "86/2013",
+  "date": "2020-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/recruitment-of-teachers-in-public-schools-directive-guide-no-86-2013/",
+    "canonical": "https://justice.gov.et/am/directives/recruitment-of-teachers-in-public-schools-directive-guide-no-86-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Recruitment-of-Teachers-in-Public-Schools-Directive-No.-86-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Recruitment-of-Teachers-in-Public-Schools-Directive-No.-86-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1438-recruitment-of-teachers-in-public-schools-directive-guide-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 132826,
+    "sha256": "6f5cbb16bbf06b7662d572dfce188f1a32010760d9672681773ba30af89c851c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1438,
+    "path": "/directives/recruitment-of-teachers-in-public-schools-directive-guide-no-86-2013/",
+    "featured_media": 20305,
+    "modified": "2025-04-03T18:40:04"
+  },
+  "paths": {
+    "dir": "directives/2020/1438-recruitment-of-teachers-in-public-schools-directive-guide-no",
+    "pdf": "directives/2020/1438-recruitment-of-teachers-in-public-schools-directive-guide-no/source.pdf",
+    "metadata": "directives/2020/1438-recruitment-of-teachers-in-public-schools-directive-guide-no/metadata.json",
+    "text": "directives/2020/1438-recruitment-of-teachers-in-public-schools-directive-guide-no/text.txt",
+    "content": "directives/2020/1438-recruitment-of-teachers-in-public-schools-directive-guide-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:31.564Z",
+  "content": {
+    "file": "directives/2020/1438-recruitment-of-teachers-in-public-schools-directive-guide-no/content.txt",
+    "chars": 1562
+  }
+}

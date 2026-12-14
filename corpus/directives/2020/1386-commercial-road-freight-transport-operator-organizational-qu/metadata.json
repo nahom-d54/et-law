@@ -1,0 +1,64 @@
+{
+  "id": 1386,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Commercial Road Freight Transport Operator Organizational Qualification Certification and Performance Directive No. 35/2013",
+    "am": "የንግድ የመንገድ የጭነት ትራንስፖርት ኦፕሬተር የአደረጃጀት ብቃት ማረጋገጫና የአፈፃፀም መመሪያ ቁጥር 35/2013"
+  },
+  "document_number": "35/2013",
+  "date": "2020-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/commercial-road-freight-transport-operator-organizational-qualification-certification-and-performance-directive-no-35-2013/",
+    "canonical": "https://justice.gov.et/am/directives/commercial-road-freight-transport-operator-organizational-qualification-certification-and-performance-directive-no-35-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Commercial-Road-Freight-Transport-Operator-Organizational-Qualification-Certification-and-Performance-Directive-No.-35-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Quality Control & Standards",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      5398,
+      4553,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Commercial-Road-Freight-Transport-Operator-Organizational-Qualification-Certification-and-Performance-Directive-No.-35-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1386-commercial-road-freight-transport-operator-organizational-qu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2551439,
+    "sha256": "231224fefc1eb5f059cb0e027d95da31d61edd90559f030be52141e4498024f1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1386,
+    "path": "/directives/commercial-road-freight-transport-operator-organizational-qualification-certification-and-performance-directive-no-35-2013/",
+    "featured_media": 2963,
+    "modified": "2025-04-03T15:31:57"
+  },
+  "paths": {
+    "dir": "directives/2020/1386-commercial-road-freight-transport-operator-organizational-qu",
+    "pdf": "directives/2020/1386-commercial-road-freight-transport-operator-organizational-qu/source.pdf",
+    "metadata": "directives/2020/1386-commercial-road-freight-transport-operator-organizational-qu/metadata.json",
+    "text": "directives/2020/1386-commercial-road-freight-transport-operator-organizational-qu/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:29:27.069Z"
+}

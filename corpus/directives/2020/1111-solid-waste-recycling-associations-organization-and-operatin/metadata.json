@@ -1,0 +1,66 @@
+{
+  "id": 1111,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Solid Waste Recycling Associations Organization and Operating Directive No. 22/2013",
+    "am": "የደረቅ ቆሻሻ መልሶ መጠቀምና ኡደት ማህበራት አደረጃጀትና የአሰራር መመሪያ ቁጥር 22/2013"
+  },
+  "document_number": "22/2013",
+  "date": "2020-01-22",
+  "date_ethiopian": "ጥር 13፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/solid-waste-recycling-associations-organization-and-operating-directive-no-22-2013/",
+    "canonical": "https://justice.gov.et/am/directives/solid-waste-recycling-associations-organization-and-operating-directive-no-22-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/01/Solid-Waste-Recycling-Associations-Organization-and-Operating-Directive-No.-22-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Environmental Protection & Sustainability"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4476,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/01/Solid-Waste-Recycling-Associations-Organization-and-Operating-Directive-No.-22-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1111-solid-waste-recycling-associations-organization-and-operatin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 571851,
+    "sha256": "ae83c33fe1cf726370666f70535144f8cea19fb9e749a79f8696a897f427b626"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1111,
+    "path": "/directives/solid-waste-recycling-associations-organization-and-operating-directive-no-22-2013/",
+    "featured_media": 32872,
+    "modified": "2025-05-06T21:12:26"
+  },
+  "paths": {
+    "dir": "directives/2020/1111-solid-waste-recycling-associations-organization-and-operatin",
+    "pdf": "directives/2020/1111-solid-waste-recycling-associations-organization-and-operatin/source.pdf",
+    "metadata": "directives/2020/1111-solid-waste-recycling-associations-organization-and-operatin/metadata.json",
+    "text": "directives/2020/1111-solid-waste-recycling-associations-organization-and-operatin/text.txt",
+    "content": "directives/2020/1111-solid-waste-recycling-associations-organization-and-operatin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:09.569Z",
+  "content": {
+    "file": "directives/2020/1111-solid-waste-recycling-associations-organization-and-operatin/content.txt",
+    "chars": 954
+  }
+}

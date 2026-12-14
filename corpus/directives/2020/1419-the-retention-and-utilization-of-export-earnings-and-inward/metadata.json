@@ -1,0 +1,66 @@
+{
+  "id": 1419,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Retention and Utilization of Export Earnings and Inward Remittances (Directive No. 67/2020)",
+    "am": "ወደ ውጭ የሚላኩ ገንዘብ እና ወደ ሀገር ውስጥ የሚገባውን ገንዘብ ማቆየት እና አጠቃቀም መመሪያ ቁጥር 67/2020"
+  },
+  "document_number": "67/2020",
+  "date": "2020-09-05",
+  "date_ethiopian": "ነሐሴ 29፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-retention-and-utilization-of-export-earnings-and-inward-remittances-directives-no-67-2020/",
+    "canonical": "https://justice.gov.et/am/directives/the-retention-and-utilization-of-export-earnings-and-inward-remittances-directives-no-67-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/09/The-Retention-and-Utilization-of-Export-Earnings-and-Inward-Remittances-Directive-No.-67-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Foreign Exchange Regulations",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4607,
+      4491,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/09/The-Retention-and-Utilization-of-Export-Earnings-and-Inward-Remittances-Directive-No.-67-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1419-the-retention-and-utilization-of-export-earnings-and-inward/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 281604,
+    "sha256": "81e985f6c964b875db7a4bc25a65c289bf07e39557082b8cb2ce65cf2f9bf76d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1419,
+    "path": "/directives/the-retention-and-utilization-of-export-earnings-and-inward-remittances-directives-no-67-2020/",
+    "featured_media": 13612,
+    "modified": "2025-04-03T04:06:11"
+  },
+  "paths": {
+    "dir": "directives/2020/1419-the-retention-and-utilization-of-export-earnings-and-inward",
+    "pdf": "directives/2020/1419-the-retention-and-utilization-of-export-earnings-and-inward/source.pdf",
+    "metadata": "directives/2020/1419-the-retention-and-utilization-of-export-earnings-and-inward/metadata.json",
+    "text": "directives/2020/1419-the-retention-and-utilization-of-export-earnings-and-inward/text.txt",
+    "content": "directives/2020/1419-the-retention-and-utilization-of-export-earnings-and-inward/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:07.894Z",
+  "content": {
+    "file": "directives/2020/1419-the-retention-and-utilization-of-export-earnings-and-inward/content.txt",
+    "chars": 368
+  }
+}

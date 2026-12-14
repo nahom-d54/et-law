@@ -1,0 +1,66 @@
+{
+  "id": 1457,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Requirements for Persons with Significant Influence in an Insurer (Directives No. 105/2020)",
+    "am": "የኢንሹራንስ ኩባንያዎች ላይ ትልቅ ተጽዕኖ ለሚኖራቸው ሰዎች የሚያስፈልጉት መስፈርቶች (መመሪያ ቁጥር 105/2020)"
+  },
+  "document_number": "105/2020",
+  "date": "2020-12-06",
+  "date_ethiopian": "ኅዳር 27፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/requirements-for-persons-with-significant-influence-in-an-insurer-directives-no-105-2020/",
+    "canonical": "https://justice.gov.et/am/directives/requirements-for-persons-with-significant-influence-in-an-insurer-directives-no-105-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Licensing-of-Insurance-Agent-Directive-No.-104-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4770,
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Licensing-of-Insurance-Agent-Directive-No.-104-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1457-requirements-for-persons-with-significant-influence-in-an-in/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 172431,
+    "sha256": "4a99eb9f130966e22e2ccb8eaf2350e3a6f34920f7d0b84d5163b0ff34d37d54"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1457,
+    "path": "/directives/requirements-for-persons-with-significant-influence-in-an-insurer-directives-no-105-2020/",
+    "featured_media": 13661,
+    "modified": "2025-04-03T04:17:42"
+  },
+  "paths": {
+    "dir": "directives/2020/1457-requirements-for-persons-with-significant-influence-in-an-in",
+    "pdf": "directives/2020/1457-requirements-for-persons-with-significant-influence-in-an-in/source.pdf",
+    "metadata": "directives/2020/1457-requirements-for-persons-with-significant-influence-in-an-in/metadata.json",
+    "text": "directives/2020/1457-requirements-for-persons-with-significant-influence-in-an-in/text.txt",
+    "content": "directives/2020/1457-requirements-for-persons-with-significant-influence-in-an-in/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:42.378Z",
+  "content": {
+    "file": "directives/2020/1457-requirements-for-persons-with-significant-influence-in-an-in/content.txt",
+    "chars": 790
+  }
+}

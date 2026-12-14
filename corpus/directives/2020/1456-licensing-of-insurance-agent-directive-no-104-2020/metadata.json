@@ -1,0 +1,64 @@
+{
+  "id": 1456,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing of Insurance Agent (Directive No. 104/2020)",
+    "am": "የኢንሹራንስ ወኪል ፈቃድ አሰጣጥ መመሪያ ቁጥር 104/2020"
+  },
+  "document_number": "104/2020",
+  "date": "2020-12-07",
+  "date_ethiopian": "ኅዳር 28፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-of-insurance-agent-directive-no-104-2020/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-of-insurance-agent-directive-no-104-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Licensing-of-Insurance-Agent-Directive-No.-104-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Licensing-of-Insurance-Agent-Directive-No.-104-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1456-licensing-of-insurance-agent-directive-no-104-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 172431,
+    "sha256": "4a99eb9f130966e22e2ccb8eaf2350e3a6f34920f7d0b84d5163b0ff34d37d54"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1456,
+    "path": "/directives/licensing-of-insurance-agent-directive-no-104-2020/",
+    "featured_media": 13659,
+    "modified": "2025-04-03T04:17:37"
+  },
+  "paths": {
+    "dir": "directives/2020/1456-licensing-of-insurance-agent-directive-no-104-2020",
+    "pdf": "directives/2020/1456-licensing-of-insurance-agent-directive-no-104-2020/source.pdf",
+    "metadata": "directives/2020/1456-licensing-of-insurance-agent-directive-no-104-2020/metadata.json",
+    "text": "directives/2020/1456-licensing-of-insurance-agent-directive-no-104-2020/text.txt",
+    "content": "directives/2020/1456-licensing-of-insurance-agent-directive-no-104-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:50.256Z",
+  "content": {
+    "file": "directives/2020/1456-licensing-of-insurance-agent-directive-no-104-2020/content.txt",
+    "chars": 280
+  }
+}

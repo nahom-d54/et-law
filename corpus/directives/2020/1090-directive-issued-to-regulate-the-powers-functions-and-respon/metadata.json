@@ -1,0 +1,64 @@
+{
+  "id": 1090,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Regulate the Powers, Functions and Responsibilities of Branch Offices (Directive No. 4/2012 )",
+    "am": "የቅርንጫፍ ጽ/ቤቶች ስልጣን፣ ተግባር እና ኃላፊነት ለመደንገግ የወጣ መመሪያ ቁጥር 4/2012"
+  },
+  "document_number": "4/2012",
+  "date": "2020-10-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-regulate-the-powers-functions-and-responsibilities-of-branch-offices-directive-no-4-2012/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-regulate-the-powers-functions-and-responsibilities-of-branch-offices-directive-no-4-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/10/Directive-Issued-to-Regulate-the-Powers-Functions-and-Responsibilities-of-Branch-Offices-Directive-No.-4-2012-.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/10/Directive-Issued-to-Regulate-the-Powers-Functions-and-Responsibilities-of-Branch-Offices-Directive-No.-4-2012-.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1090-directive-issued-to-regulate-the-powers-functions-and-respon/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 406197,
+    "sha256": "7f6ab5891b30a8e22223c9a63d2e65d6907023a68125ed33ec1a8349d4301397"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1090,
+    "path": "/directives/directive-issued-to-regulate-the-powers-functions-and-responsibilities-of-branch-offices-directive-no-4-2012/",
+    "featured_media": 32828,
+    "modified": "2025-05-06T20:24:29"
+  },
+  "paths": {
+    "dir": "directives/2020/1090-directive-issued-to-regulate-the-powers-functions-and-respon",
+    "pdf": "directives/2020/1090-directive-issued-to-regulate-the-powers-functions-and-respon/source.pdf",
+    "metadata": "directives/2020/1090-directive-issued-to-regulate-the-powers-functions-and-respon/metadata.json",
+    "text": "directives/2020/1090-directive-issued-to-regulate-the-powers-functions-and-respon/text.txt",
+    "content": "directives/2020/1090-directive-issued-to-regulate-the-powers-functions-and-respon/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:17.697Z",
+  "content": {
+    "file": "directives/2020/1090-directive-issued-to-regulate-the-powers-functions-and-respon/content.txt",
+    "chars": 297
+  }
+}

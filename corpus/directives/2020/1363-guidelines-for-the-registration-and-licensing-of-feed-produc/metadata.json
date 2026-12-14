@@ -1,0 +1,64 @@
+{
+  "id": 1363,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Registration and licensing of Feed Producers, Importers, Wholesalers and Exporters (Directive 12/2012)",
+    "am": "የመኖ አምራች አስመጪ ጅምላ አከፋፋይና ላኪ ድርጅቶች የምዝገባና የሥራ ፈቃድ  መስጫ አሠራር መመሪያ ቁጥር 12/2012"
+  },
+  "document_number": "12/2012",
+  "date": "2020-08-13",
+  "date_ethiopian": "ነሀሴ 7፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-registration-and-licensing-of-feed-producers-importers-wholesalers-and-exporters-directive-12-2012/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-registration-and-licensing-of-feed-producers-importers-wholesalers-and-exporters-directive-12-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-the-Registration-and-licensing-of-Feed-Producers-Importers-Wholesalers-and-Exporters-Directive-12-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-the-Registration-and-licensing-of-Feed-Producers-Importers-Wholesalers-and-Exporters-Directive-12-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1363-guidelines-for-the-registration-and-licensing-of-feed-produc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2411556,
+    "sha256": "b71817f4b848b35869acfc68d927bda1248bd6ab625cf19bfef24d23774e4e52"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1363,
+    "path": "/directives/guidelines-for-the-registration-and-licensing-of-feed-producers-importers-wholesalers-and-exporters-directive-12-2012/",
+    "featured_media": 3937,
+    "modified": "2025-04-03T03:50:53"
+  },
+  "paths": {
+    "dir": "directives/2020/1363-guidelines-for-the-registration-and-licensing-of-feed-produc",
+    "pdf": "directives/2020/1363-guidelines-for-the-registration-and-licensing-of-feed-produc/source.pdf",
+    "metadata": "directives/2020/1363-guidelines-for-the-registration-and-licensing-of-feed-produc/metadata.json",
+    "text": "directives/2020/1363-guidelines-for-the-registration-and-licensing-of-feed-produc/text.txt",
+    "content": "directives/2020/1363-guidelines-for-the-registration-and-licensing-of-feed-produc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:53.306Z",
+  "content": {
+    "file": "directives/2020/1363-guidelines-for-the-registration-and-licensing-of-feed-produc/content.txt",
+    "chars": 805
+  }
+}

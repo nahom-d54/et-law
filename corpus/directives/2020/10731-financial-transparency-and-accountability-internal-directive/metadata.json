@@ -1,0 +1,64 @@
+{
+  "id": 10731,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Financial Transparency and Accountability Internal Directive No. 758/2013",
+    "am": "የፋይናንስ ግልጽነትና ተጠያቂነት የውስጥ መመሪያ ቁጥር 758/2013"
+  },
+  "document_number": "758/2013",
+  "date": "2020-03-18",
+  "date_ethiopian": "መጋቢት 9፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/financial-transparency-and-accountability-internal-directive-no-758-2013/",
+    "canonical": "https://justice.gov.et/am/directives/financial-transparency-and-accountability-internal-directive-no-758-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/03/Financial-Transparency-and-Accountability-Internal-Directive-No.-758-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4582,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/03/Financial-Transparency-and-Accountability-Internal-Directive-No.-758-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/10731-financial-transparency-and-accountability-internal-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4146976,
+    "sha256": "92fdbf0e62b817ab3c400e94359e96831edc733d03d717763ce6f94a6d34f88c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10731,
+    "path": "/directives/financial-transparency-and-accountability-internal-directive-no-758-2013/",
+    "featured_media": 34047,
+    "modified": "2025-05-11T21:50:11"
+  },
+  "paths": {
+    "dir": "directives/2020/10731-financial-transparency-and-accountability-internal-directive",
+    "pdf": "directives/2020/10731-financial-transparency-and-accountability-internal-directive/source.pdf",
+    "metadata": "directives/2020/10731-financial-transparency-and-accountability-internal-directive/metadata.json",
+    "text": "directives/2020/10731-financial-transparency-and-accountability-internal-directive/text.txt",
+    "content": "directives/2020/10731-financial-transparency-and-accountability-internal-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:18.936Z",
+  "content": {
+    "file": "directives/2020/10731-financial-transparency-and-accountability-internal-directive/content.txt",
+    "chars": 240
+  }
+}

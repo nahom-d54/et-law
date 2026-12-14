@@ -1,0 +1,66 @@
+{
+  "id": 1102,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Sewage Treatment Plant Management and Reuse Directive No. 15/2012",
+    "am": "የፍሳሽ ማጣሪያ ጣቢያ አስተዳደር እና መልሶ መጠቀም መመሪያ ቁጥር 15/2012"
+  },
+  "document_number": "15/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/sewage-treatment-plant-management-and-reuse-directive-no-15-2012/",
+    "canonical": "https://justice.gov.et/am/directives/sewage-treatment-plant-management-and-reuse-directive-no-15-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Sewage-Treatment-Plant-Management-and-Reuse-Directive-No.-15-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Environmental Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4957,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Sewage-Treatment-Plant-Management-and-Reuse-Directive-No.-15-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1102-sewage-treatment-plant-management-and-reuse-directive-no-15/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 437988,
+    "sha256": "50494a71b08c793d51fd7b876b95ab79407be77aab6812aa7ced704f5dcc45e2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1102,
+    "path": "/directives/sewage-treatment-plant-management-and-reuse-directive-no-15-2012/",
+    "featured_media": 32856,
+    "modified": "2025-05-06T20:49:02"
+  },
+  "paths": {
+    "dir": "directives/2020/1102-sewage-treatment-plant-management-and-reuse-directive-no-15",
+    "pdf": "directives/2020/1102-sewage-treatment-plant-management-and-reuse-directive-no-15/source.pdf",
+    "metadata": "directives/2020/1102-sewage-treatment-plant-management-and-reuse-directive-no-15/metadata.json",
+    "text": "directives/2020/1102-sewage-treatment-plant-management-and-reuse-directive-no-15/text.txt",
+    "content": "directives/2020/1102-sewage-treatment-plant-management-and-reuse-directive-no-15/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:49.791Z",
+  "content": {
+    "file": "directives/2020/1102-sewage-treatment-plant-management-and-reuse-directive-no-15/content.txt",
+    "chars": 484
+  }
+}

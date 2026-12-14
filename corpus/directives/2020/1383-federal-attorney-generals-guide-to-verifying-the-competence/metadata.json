@@ -1,0 +1,66 @@
+{
+  "id": 1383,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Attorney General's Guide to Verifying the Competence and Authority of Document Signers (Directive No. 33/2013)",
+    "am": "የሰነድ ፈራሚዎችን ችሎታና ስልጣን ለማረጋገጥ የወጣ የፌዴራል ጠቅላይ ዐቃቤ ህግ መመሪያ ቁጥር 32/2013"
+  },
+  "document_number": "32/2013",
+  "date": "2020-11-26",
+  "date_ethiopian": "ኅዳር 17፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-attorney-generals-guide-to-verifying-the-competence-and-authority-of-document-signers-directive-no-33-2013/",
+    "canonical": "https://justice.gov.et/am/directives/federal-attorney-generals-guide-to-verifying-the-competence-and-authority-of-document-signers-directive-no-33-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Federal-Attorney-General-s-Guide-to-Verifying-the-Competence-and-Authority-of-Document-Signers-Directive-No.-332013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Courts & Judicial System",
+      "Document Authenticity"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4465,
+      5481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Federal-Attorney-General-s-Guide-to-Verifying-the-Competence-and-Authority-of-Document-Signers-Directive-No.-332013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1383-federal-attorney-generals-guide-to-verifying-the-competence/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 14636142,
+    "sha256": "dbe424190ba5a1bf24e8df7dfe0cec96209cb85f56a13436dd273f87ba090bc0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1383,
+    "path": "/directives/federal-attorney-generals-guide-to-verifying-the-competence-and-authority-of-document-signers-directive-no-33-2013/",
+    "featured_media": 3035,
+    "modified": "2025-04-03T15:26:25"
+  },
+  "paths": {
+    "dir": "directives/2020/1383-federal-attorney-generals-guide-to-verifying-the-competence",
+    "pdf": "directives/2020/1383-federal-attorney-generals-guide-to-verifying-the-competence/source.pdf",
+    "metadata": "directives/2020/1383-federal-attorney-generals-guide-to-verifying-the-competence/metadata.json",
+    "text": "directives/2020/1383-federal-attorney-generals-guide-to-verifying-the-competence/text.txt",
+    "content": "directives/2020/1383-federal-attorney-generals-guide-to-verifying-the-competence/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:37.103Z",
+  "content": {
+    "file": "directives/2020/1383-federal-attorney-generals-guide-to-verifying-the-competence/content.txt",
+    "chars": 335
+  }
+}

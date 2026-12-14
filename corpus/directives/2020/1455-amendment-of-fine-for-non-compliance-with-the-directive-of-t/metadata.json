@@ -1,0 +1,66 @@
+{
+  "id": 1455,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment of Fine for Non-Compliance with the Directive of the National Bank of Ethiopia (Directive No. 103/2020)",
+    "am": "የኢትዮጵያ ብሔራዊ ባንክ መመሪያን አለማክበር የገንዘብ መቀጮ ማሻሻያ (መመሪያ ቁጥር 103/2020)"
+  },
+  "document_number": "103/2020",
+  "date": "2020-12-07",
+  "date_ethiopian": "ኅዳር 28፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-of-fine-for-non-compliance-with-the-directive-of-the-national-bank-of-ethiopia-directive-no-103-2020/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-of-fine-for-non-compliance-with-the-directive-of-the-national-bank-of-ethiopia-directive-no-103-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Amendment-of-Fine-for-Non-Compliance-with-the-Directive-of-the-National-Bank-of-Ethiopia-Directive-No.-103-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Criminal Procedure"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4485,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Amendment-of-Fine-for-Non-Compliance-with-the-Directive-of-the-National-Bank-of-Ethiopia-Directive-No.-103-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1455-amendment-of-fine-for-non-compliance-with-the-directive-of-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 56010,
+    "sha256": "f6fc2c6919c5755735264c5a639d80cfd19dec0339583e7e6e67b82b5f70be85"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1455,
+    "path": "/directives/amendment-of-fine-for-non-compliance-with-the-directive-of-the-national-bank-of-ethiopia-directive-no-103-2020/",
+    "featured_media": 13658,
+    "modified": "2025-04-03T04:17:33"
+  },
+  "paths": {
+    "dir": "directives/2020/1455-amendment-of-fine-for-non-compliance-with-the-directive-of-t",
+    "pdf": "directives/2020/1455-amendment-of-fine-for-non-compliance-with-the-directive-of-t/source.pdf",
+    "metadata": "directives/2020/1455-amendment-of-fine-for-non-compliance-with-the-directive-of-t/metadata.json",
+    "text": "directives/2020/1455-amendment-of-fine-for-non-compliance-with-the-directive-of-t/text.txt",
+    "content": "directives/2020/1455-amendment-of-fine-for-non-compliance-with-the-directive-of-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:50.108Z",
+  "content": {
+    "file": "directives/2020/1455-amendment-of-fine-for-non-compliance-with-the-directive-of-t/content.txt",
+    "chars": 269
+  }
+}

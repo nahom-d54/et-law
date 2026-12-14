@@ -1,0 +1,66 @@
+{
+  "id": 1371,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Determining the Objectives and Administrative Costs of Charitable Organizations and Associations (Directive No. 20/2012)",
+    "am": "የበጎ አድራጎት ድርጅቶችና ማህበራትን የዓላማ ማስፈፀሚያና አስተዳደራዊ ወጪዎችን ለመወሰን የወጣ መመሪያ ቁጥር 20/2012"
+  },
+  "document_number": "20/2012",
+  "date": "2020-08-13",
+  "date_ethiopian": "ነሀሴ 7፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-determining-the-objectives-and-administrative-costs-of-charitable-organizations-and-associations-directive-no-20-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-determining-the-objectives-and-administrative-costs-of-charitable-organizations-and-associations-directive-no-20-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-Determining-the-Objectives-and-Administrative-Costs-of-Charitable-Organizations-and-Associations-Directive-No.-20-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Civil Society",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5049,
+      4883,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-for-Determining-the-Objectives-and-Administrative-Costs-of-Charitable-Organizations-and-Associations-Directive-No.-20-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1371-guidelines-for-determining-the-objectives-and-administrative/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1062038,
+    "sha256": "e2c9432305a66dc6d1611065958e79e32e91feffe26a5a64b38cbc3477e788af"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1371,
+    "path": "/directives/guidelines-for-determining-the-objectives-and-administrative-costs-of-charitable-organizations-and-associations-directive-no-20-2013/",
+    "featured_media": 4446,
+    "modified": "2025-04-03T14:36:43"
+  },
+  "paths": {
+    "dir": "directives/2020/1371-guidelines-for-determining-the-objectives-and-administrative",
+    "pdf": "directives/2020/1371-guidelines-for-determining-the-objectives-and-administrative/source.pdf",
+    "metadata": "directives/2020/1371-guidelines-for-determining-the-objectives-and-administrative/metadata.json",
+    "text": "directives/2020/1371-guidelines-for-determining-the-objectives-and-administrative/text.txt",
+    "content": "directives/2020/1371-guidelines-for-determining-the-objectives-and-administrative/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:56.898Z",
+  "content": {
+    "file": "directives/2020/1371-guidelines-for-determining-the-objectives-and-administrative/content.txt",
+    "chars": 608
+  }
+}

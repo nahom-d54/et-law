@@ -1,0 +1,66 @@
+{
+  "id": 1397,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Electricity Service Compensation Negotiation and Payment Directive No. 46/2013",
+    "am": "የኢትዮጵያ ኤሌክትሪክ አገልግሎት የካሣ ድርድር እና አከፋፈል መመሪያ ቁጥር 46/2013"
+  },
+  "document_number": "46/2013",
+  "date": "2020-11-11",
+  "date_ethiopian": "ኅዳር 2፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-electricity-service-compensation-negotiation-and-payment-directive-no-46-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-electricity-service-compensation-negotiation-and-payment-directive-no-46-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Ethiopian-Electricity-Service-Compensation-Negotiation-and-Payment-Directive-No.-46-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Energy & Utilities"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4517,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Ethiopian-Electricity-Service-Compensation-Negotiation-and-Payment-Directive-No.-46-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1397-ethiopian-electricity-service-compensation-negotiation-and-p/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 591973,
+    "sha256": "2c1d4ff86e3194fd7656f6279892f846d9effcb09de56585676cfb13c288b855"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1397,
+    "path": "/directives/ethiopian-electricity-service-compensation-negotiation-and-payment-directive-no-46-2013/",
+    "featured_media": 20115,
+    "modified": "2025-04-03T16:07:17"
+  },
+  "paths": {
+    "dir": "directives/2020/1397-ethiopian-electricity-service-compensation-negotiation-and-p",
+    "pdf": "directives/2020/1397-ethiopian-electricity-service-compensation-negotiation-and-p/source.pdf",
+    "metadata": "directives/2020/1397-ethiopian-electricity-service-compensation-negotiation-and-p/metadata.json",
+    "text": "directives/2020/1397-ethiopian-electricity-service-compensation-negotiation-and-p/text.txt",
+    "content": "directives/2020/1397-ethiopian-electricity-service-compensation-negotiation-and-p/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:34.404Z",
+  "content": {
+    "file": "directives/2020/1397-ethiopian-electricity-service-compensation-negotiation-and-p/content.txt",
+    "chars": 78
+  }
+}

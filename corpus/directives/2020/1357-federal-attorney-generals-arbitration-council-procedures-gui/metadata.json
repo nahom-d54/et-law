@@ -1,0 +1,64 @@
+{
+  "id": 1357,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Attorney General's Arbitration Council Procedures Guidelines (Directive No. 6/2012)",
+    "am": "የፌደራል ጠቅላይ አቃቤ ህግ የግልግል ዳኝነት ጉባዔ አሰራር መመሪያ ቁጥር 6/2012"
+  },
+  "document_number": "6/2012",
+  "date": "2020-07-23",
+  "date_ethiopian": "ሐምሌ 16፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-attorney-generals-arbitration-council-procedures-guidelines-directive-no-6-2012/",
+    "canonical": "https://justice.gov.et/am/directives/federal-attorney-generals-arbitration-council-procedures-guidelines-directive-no-6-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Federal-Attorney-Generals-Arbitration-Council-Procedures-Guidelines-Directive-No.-6-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Arbitration & Mediation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4466,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Federal-Attorney-Generals-Arbitration-Council-Procedures-Guidelines-Directive-No.-6-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1357-federal-attorney-generals-arbitration-council-procedures-gui/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 666136,
+    "sha256": "8f1447ba9fbe17a3e864e13f5f00a4344828cb18b5dda45e91f7fe45717c7062"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1357,
+    "path": "/directives/federal-attorney-generals-arbitration-council-procedures-guidelines-directive-no-6-2012/",
+    "featured_media": 3993,
+    "modified": "2025-04-03T14:21:59"
+  },
+  "paths": {
+    "dir": "directives/2020/1357-federal-attorney-generals-arbitration-council-procedures-gui",
+    "pdf": "directives/2020/1357-federal-attorney-generals-arbitration-council-procedures-gui/source.pdf",
+    "metadata": "directives/2020/1357-federal-attorney-generals-arbitration-council-procedures-gui/metadata.json",
+    "text": "directives/2020/1357-federal-attorney-generals-arbitration-council-procedures-gui/text.txt",
+    "content": "directives/2020/1357-federal-attorney-generals-arbitration-council-procedures-gui/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:38.332Z",
+  "content": {
+    "file": "directives/2020/1357-federal-attorney-generals-arbitration-council-procedures-gui/content.txt",
+    "chars": 847
+  }
+}

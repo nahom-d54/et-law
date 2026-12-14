@@ -1,0 +1,66 @@
+{
+  "id": 1098,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Customer Water Service Delivery Directive No. 11/2012",
+    "am": "የደንበኞች የውሃ አገልግሎት አሰጣጥ መመሪያ ቁጥር 11/2012"
+  },
+  "document_number": "11/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/customer-water-service-delivery-directive-no-11-2012/",
+    "canonical": "https://justice.gov.et/am/directives/customer-water-service-delivery-directive-no-11-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Customer-Water-Service-Delivery-Directive-No.-11-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Water & Natural Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4478,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Customer-Water-Service-Delivery-Directive-No.-11-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1098-customer-water-service-delivery-directive-no-11-2012/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 616449,
+    "sha256": "d7f611c6ff52e6d57f52fb80f6b18c00347cb1238ee2ce6818baa93938f650a6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1098,
+    "path": "/directives/customer-water-service-delivery-directive-no-11-2012/",
+    "featured_media": 32847,
+    "modified": "2025-05-06T20:49:24"
+  },
+  "paths": {
+    "dir": "directives/2020/1098-customer-water-service-delivery-directive-no-11-2012",
+    "pdf": "directives/2020/1098-customer-water-service-delivery-directive-no-11-2012/source.pdf",
+    "metadata": "directives/2020/1098-customer-water-service-delivery-directive-no-11-2012/metadata.json",
+    "text": "directives/2020/1098-customer-water-service-delivery-directive-no-11-2012/text.txt",
+    "content": "directives/2020/1098-customer-water-service-delivery-directive-no-11-2012/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:47.393Z",
+  "content": {
+    "file": "directives/2020/1098-customer-water-service-delivery-directive-no-11-2012/content.txt",
+    "chars": 888
+  }
+}

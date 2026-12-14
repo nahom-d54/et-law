@@ -1,0 +1,66 @@
+{
+  "id": 1104,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Provision of Waste Transportation Services by Vehicles (Directive No. 17/2012)",
+    "am": "የፍሳሽ በተሸከርካሪ ማንሳት አገልግሎት አሰጣጥ መመሪያ ቁጥር 17/2012"
+  },
+  "document_number": "17/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-provision-of-waste-transportation-services-by-vehicles-directive-no-17-2012/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-provision-of-waste-transportation-services-by-vehicles-directive-no-17-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Directive-on-the-Provision-of-Waste-Transportation-Services-by-Vehicles-Directive-No.-17-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environmental Management",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4957,
+      37616,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Directive-on-the-Provision-of-Waste-Transportation-Services-by-Vehicles-Directive-No.-17-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1104-directive-on-the-provision-of-waste-transportation-services/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 680540,
+    "sha256": "c7a43e762717c351dbcd61ec00759fba14f48e0b1141bf8c074e5c29ea5551a5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1104,
+    "path": "/directives/directive-on-the-provision-of-waste-transportation-services-by-vehicles-directive-no-17-2012/",
+    "featured_media": 32862,
+    "modified": "2025-05-06T20:55:21"
+  },
+  "paths": {
+    "dir": "directives/2020/1104-directive-on-the-provision-of-waste-transportation-services",
+    "pdf": "directives/2020/1104-directive-on-the-provision-of-waste-transportation-services/source.pdf",
+    "metadata": "directives/2020/1104-directive-on-the-provision-of-waste-transportation-services/metadata.json",
+    "text": "directives/2020/1104-directive-on-the-provision-of-waste-transportation-services/text.txt",
+    "content": "directives/2020/1104-directive-on-the-provision-of-waste-transportation-services/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:50.805Z",
+  "content": {
+    "file": "directives/2020/1104-directive-on-the-provision-of-waste-transportation-services/content.txt",
+    "chars": 420
+  }
+}

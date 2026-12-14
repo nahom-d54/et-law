@@ -1,0 +1,64 @@
+{
+  "id": 1530,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Customs Transit Implementation Directive No. 177/2013",
+    "am": "የጉምሩክ ትራንዚት አፈፃፀም መመሪያ ቁጥር 177/2013"
+  },
+  "document_number": "177/2013",
+  "date": "2020-02-09",
+  "date_ethiopian": "የካቲት 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/customs-transit-implementation-directive-directive-no-177-2013/",
+    "canonical": "https://justice.gov.et/am/directives/customs-transit-implementation-directive-directive-no-177-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/02/Customs-Transit-Implementation-Directive-No.-177-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/02/Customs-Transit-Implementation-Directive-No.-177-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1530-customs-transit-implementation-directive-directive-no-177-20/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 17917509,
+    "sha256": "5e7f1cae8c12bba80886bd95b2ed48a0bf19b5dfc7a72f961fb0755772c6a2dc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1530,
+    "path": "/directives/customs-transit-implementation-directive-directive-no-177-2013/",
+    "featured_media": 23864,
+    "modified": "2025-04-10T10:38:14"
+  },
+  "paths": {
+    "dir": "directives/2020/1530-customs-transit-implementation-directive-directive-no-177-20",
+    "pdf": "directives/2020/1530-customs-transit-implementation-directive-directive-no-177-20/source.pdf",
+    "metadata": "directives/2020/1530-customs-transit-implementation-directive-directive-no-177-20/metadata.json",
+    "text": "directives/2020/1530-customs-transit-implementation-directive-directive-no-177-20/text.txt",
+    "content": "directives/2020/1530-customs-transit-implementation-directive-directive-no-177-20/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:11.565Z",
+  "content": {
+    "file": "directives/2020/1530-customs-transit-implementation-directive-directive-no-177-20/content.txt",
+    "chars": 336
+  }
+}

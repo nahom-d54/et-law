@@ -1,0 +1,66 @@
+{
+  "id": 1087,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Customer Rights, Responsibilities and Liability Guidelines for Water and Sewage Services (Directive No. 5/2012 )",
+    "am": "በውሃና ፍሳሽ አገልግሎት ዙሪያ የደንበኞች መብት፣ ኃላፊነትና ተጠያቂነት መመሪያ ቁጥር 5/2012"
+  },
+  "document_number": "5/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/customer-rights-responsibilities-and-liability-guidelines-for-water-and-sewage-services-directive-no-5-2012/",
+    "canonical": "https://justice.gov.et/am/directives/customer-rights-responsibilities-and-liability-guidelines-for-water-and-sewage-services-directive-no-5-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Customer-Rights-Responsibilities-and-Liability-Guidelines-for-Water-and-Sewage-Services-Directive-No.-5-2012-.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Water & Natural Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4478,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Customer-Rights-Responsibilities-and-Liability-Guidelines-for-Water-and-Sewage-Services-Directive-No.-5-2012-.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1087-customer-rights-responsibilities-and-liability-guidelines-fo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 523400,
+    "sha256": "213c440cc2c57e629d2c94945fb21dc5cc276e84d3766c29eac36887f8a4d4cb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1087,
+    "path": "/directives/customer-rights-responsibilities-and-liability-guidelines-for-water-and-sewage-services-directive-no-5-2012/",
+    "featured_media": 32829,
+    "modified": "2025-05-06T20:25:21"
+  },
+  "paths": {
+    "dir": "directives/2020/1087-customer-rights-responsibilities-and-liability-guidelines-fo",
+    "pdf": "directives/2020/1087-customer-rights-responsibilities-and-liability-guidelines-fo/source.pdf",
+    "metadata": "directives/2020/1087-customer-rights-responsibilities-and-liability-guidelines-fo/metadata.json",
+    "text": "directives/2020/1087-customer-rights-responsibilities-and-liability-guidelines-fo/text.txt",
+    "content": "directives/2020/1087-customer-rights-responsibilities-and-liability-guidelines-fo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:45.301Z",
+  "content": {
+    "file": "directives/2020/1087-customer-rights-responsibilities-and-liability-guidelines-fo/content.txt",
+    "chars": 513
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1447,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Investigation Fee to be Paid by Insurance Auxiliaries & Actuaries (Directive No. 95/2020)",
+    "am": "በኢንሹራንስ ረዳቶች እና አክቲቪስቶች የሚከፈለው የምርመራ ክፍያ መመሪያ ቁጥር 95/2020"
+  },
+  "document_number": "95/2020",
+  "date": "2020-12-07",
+  "date_ethiopian": "ኅዳር 28፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/investigation-fee-to-be-paid-by-insurance-auxiliaries-actuaries-directive-no-95-2020/",
+    "canonical": "https://justice.gov.et/am/directives/investigation-fee-to-be-paid-by-insurance-auxiliaries-actuaries-directive-no-95-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Investigation-Fee-to-be-Paid-by-Insurance-Auxiliaries-Actuaries-Directive-No.-95-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Investigation-Fee-to-be-Paid-by-Insurance-Auxiliaries-Actuaries-Directive-No.-95-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1447-investigation-fee-to-be-paid-by-insurance-auxiliaries-actuar/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 53551,
+    "sha256": "abda9984b434f4fd114b0e10fb26d7b9646698a9459e7b76d9ff94c8e78aba32"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1447,
+    "path": "/directives/investigation-fee-to-be-paid-by-insurance-auxiliaries-actuaries-directive-no-95-2020/",
+    "featured_media": 13643,
+    "modified": "2025-04-03T04:17:10"
+  },
+  "paths": {
+    "dir": "directives/2020/1447-investigation-fee-to-be-paid-by-insurance-auxiliaries-actuar",
+    "pdf": "directives/2020/1447-investigation-fee-to-be-paid-by-insurance-auxiliaries-actuar/source.pdf",
+    "metadata": "directives/2020/1447-investigation-fee-to-be-paid-by-insurance-auxiliaries-actuar/metadata.json",
+    "text": "directives/2020/1447-investigation-fee-to-be-paid-by-insurance-auxiliaries-actuar/text.txt",
+    "content": "directives/2020/1447-investigation-fee-to-be-paid-by-insurance-auxiliaries-actuar/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:47.759Z",
+  "content": {
+    "file": "directives/2020/1447-investigation-fee-to-be-paid-by-insurance-auxiliaries-actuar/content.txt",
+    "chars": 266
+  }
+}

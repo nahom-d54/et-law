@@ -1,0 +1,64 @@
+{
+  "id": 1470,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Reinsurance Company Establishment (Directive No. 118/2020)",
+    "am": "የዳግም ኢንሹራንስ ኩባንያ ማቋቋሚያ (መመሪያ ቁጥር 118/2020)"
+  },
+  "document_number": "118/2020",
+  "date": "2020-12-06",
+  "date_ethiopian": "ኅዳር 27፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/reinsurance-company-establishment-directive-no-118-2020/",
+    "canonical": "https://justice.gov.et/am/directives/reinsurance-company-establishment-directive-no-118-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Reinsurance-Company-Establishment-Directive-No.-118-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Reinsurance-Company-Establishment-Directive-No.-118-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1470-reinsurance-company-establishment-directive-no-118-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 508959,
+    "sha256": "3011b302bcda3d38df37421113ceae4b646fdf56c9c0950eed7318de329f512a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1470,
+    "path": "/directives/reinsurance-company-establishment-directive-no-118-2020/",
+    "featured_media": 21948,
+    "modified": "2025-04-05T03:58:53"
+  },
+  "paths": {
+    "dir": "directives/2020/1470-reinsurance-company-establishment-directive-no-118-2020",
+    "pdf": "directives/2020/1470-reinsurance-company-establishment-directive-no-118-2020/source.pdf",
+    "metadata": "directives/2020/1470-reinsurance-company-establishment-directive-no-118-2020/metadata.json",
+    "text": "directives/2020/1470-reinsurance-company-establishment-directive-no-118-2020/text.txt",
+    "content": "directives/2020/1470-reinsurance-company-establishment-directive-no-118-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:45.069Z",
+  "content": {
+    "file": "directives/2020/1470-reinsurance-company-establishment-directive-no-118-2020/content.txt",
+    "chars": 876
+  }
+}

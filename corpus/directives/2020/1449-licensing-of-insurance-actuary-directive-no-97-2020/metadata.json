@@ -1,0 +1,64 @@
+{
+  "id": 1449,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing of Insurance Actuary (Directive No. 97/2020)",
+    "am": "ትክክለኛ የኢንሹራንስ ፈቃድ አሰጣጥ (መመሪያ ቁጥር 97/2020)"
+  },
+  "document_number": "97/2020",
+  "date": "2020-12-07",
+  "date_ethiopian": "ኅዳር 28፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-of-insurance-actuary-directive-no-97-2020/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-of-insurance-actuary-directive-no-97-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Licensing-of-Insurance-Actuary-Directive-No.-97-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Licensing-of-Insurance-Actuary-Directive-No.-97-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1449-licensing-of-insurance-actuary-directive-no-97-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 55703,
+    "sha256": "4ac1bfc8809923c424f94189d7f1d8cce71822eea525138b9953d3266fe6f03e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1449,
+    "path": "/directives/licensing-of-insurance-actuary-directive-no-97-2020/",
+    "featured_media": 13647,
+    "modified": "2025-04-03T04:17:18"
+  },
+  "paths": {
+    "dir": "directives/2020/1449-licensing-of-insurance-actuary-directive-no-97-2020",
+    "pdf": "directives/2020/1449-licensing-of-insurance-actuary-directive-no-97-2020/source.pdf",
+    "metadata": "directives/2020/1449-licensing-of-insurance-actuary-directive-no-97-2020/metadata.json",
+    "text": "directives/2020/1449-licensing-of-insurance-actuary-directive-no-97-2020/text.txt",
+    "content": "directives/2020/1449-licensing-of-insurance-actuary-directive-no-97-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:47.839Z",
+  "content": {
+    "file": "directives/2020/1449-licensing-of-insurance-actuary-directive-no-97-2020/content.txt",
+    "chars": 261
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1465,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Manner of Equity Investment by Foreign Nationals of Ethiopian Origin or Organizations in an Insurance Company (Directive No. 113/2020)",
+    "am": "በኢንሹራንስ ኩባንያ ውስጥ የውጭ አገር ዜጎች ወይም ተወላጅ የሆኑ የውጭ አገር ዜጎች ኢንቬስትመንት አካሄድ (መመሪያ ቁጥር 113/2020)"
+  },
+  "document_number": "113/2020",
+  "date": "2020-12-07",
+  "date_ethiopian": "ኅዳር 27፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/manner-of-equity-investment-by-foreign-nationals-of-ethiopian-origin-or-organizations-in-an-insurance-company-directive-no-113-2020/",
+    "canonical": "https://justice.gov.et/am/directives/manner-of-equity-investment-by-foreign-nationals-of-ethiopian-origin-or-organizations-in-an-insurance-company-directive-no-113-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Manner-of-Equity-Investment-by-Foreign-Nationals-of-Ethiopian-Origin-or-Organizations-in-an-Insurance-Company-Directive-No.-113-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Manner-of-Equity-Investment-by-Foreign-Nationals-of-Ethiopian-Origin-or-Organizations-in-an-Insurance-Company-Directive-No.-113-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1465-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 747011,
+    "sha256": "893b60664649854acbe1caf036aef1f887a85cf05133b8158bfcde459caceef8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1465,
+    "path": "/directives/manner-of-equity-investment-by-foreign-nationals-of-ethiopian-origin-or-organizations-in-an-insurance-company-directive-no-113-2020/",
+    "featured_media": 21937,
+    "modified": "2025-04-05T03:46:49"
+  },
+  "paths": {
+    "dir": "directives/2020/1465-manner-of-equity-investment-by-foreign-nationals-of-ethiopia",
+    "pdf": "directives/2020/1465-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/source.pdf",
+    "metadata": "directives/2020/1465-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/metadata.json",
+    "text": "directives/2020/1465-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/text.txt",
+    "content": "directives/2020/1465-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:52.818Z",
+  "content": {
+    "file": "directives/2020/1465-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/content.txt",
+    "chars": 635
+  }
+}

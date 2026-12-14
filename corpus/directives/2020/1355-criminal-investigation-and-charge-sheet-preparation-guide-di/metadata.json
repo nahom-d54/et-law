@@ -1,0 +1,64 @@
+{
+  "id": 1355,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Criminal Investigation and Charge Sheet Preparation Guide (Directive No. 4/2012)",
+    "am": "የወንጀል ምርመራ እና የክስ መዝገብ አወሳሰን መመሪያ ቁጥር 4/2012"
+  },
+  "document_number": "4/2012",
+  "date": "2020-02-09",
+  "date_ethiopian": "የካቲት 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/criminal-investigation-and-charge-sheet-preparation-guide-directive-no-4-2012/",
+    "canonical": "https://justice.gov.et/am/directives/criminal-investigation-and-charge-sheet-preparation-guide-directive-no-4-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Criminal-Investigation-and-Charge-Sheet-Preparation-Guide-Directive-No.-4-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Courts & Judicial System"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4465,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Criminal-Investigation-and-Charge-Sheet-Preparation-Guide-Directive-No.-4-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1355-criminal-investigation-and-charge-sheet-preparation-guide-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 861790,
+    "sha256": "5d6ca27827a1cac1b16bd424a68bfce9784a240a25e31205b6f1aa3652f20064"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1355,
+    "path": "/directives/criminal-investigation-and-charge-sheet-preparation-guide-directive-no-4-2012/",
+    "featured_media": 4006,
+    "modified": "2025-04-03T14:20:51"
+  },
+  "paths": {
+    "dir": "directives/2020/1355-criminal-investigation-and-charge-sheet-preparation-guide-di",
+    "pdf": "directives/2020/1355-criminal-investigation-and-charge-sheet-preparation-guide-di/source.pdf",
+    "metadata": "directives/2020/1355-criminal-investigation-and-charge-sheet-preparation-guide-di/metadata.json",
+    "text": "directives/2020/1355-criminal-investigation-and-charge-sheet-preparation-guide-di/text.txt",
+    "content": "directives/2020/1355-criminal-investigation-and-charge-sheet-preparation-guide-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:10.548Z",
+  "content": {
+    "file": "directives/2020/1355-criminal-investigation-and-charge-sheet-preparation-guide-di/content.txt",
+    "chars": 566
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1451,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Sanctions Against Failure to Maintain Renewed Business License and Professional Indemnity Insurance Policy (Directive No. 99/2020)",
+    "am": "የታደሰ የንግድ ፈቃድ እና የባለሙያ ካሳ መድን ፖሊሲን አለመጠበቅ ላይ የሚጣሉ ቅጣቶች መመሪያ ቁጥር 99/2020"
+  },
+  "document_number": "99/2020",
+  "date": "2020-12-29",
+  "date_ethiopian": "ታህሳስ 20÷ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/sanctions-against-failure-to-maintain-renewed-business-license-and-professional-indemnity-insurance-policy-directive-no-99-2020/",
+    "canonical": "https://justice.gov.et/am/directives/sanctions-against-failure-to-maintain-renewed-business-license-and-professional-indemnity-insurance-policy-directive-no-99-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Sanctions-Against-Failure-to-Maintain-Renewed-Business-License-and-Professional-Indemnity-Insurance-Policy-Directive-No.-99-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Sanctions-Against-Failure-to-Maintain-Renewed-Business-License-and-Professional-Indemnity-Insurance-Policy-Directive-No.-99-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1451-sanctions-against-failure-to-maintain-renewed-business-licen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 165886,
+    "sha256": "f223d541e0300178737ecce75034434b045972e7b51b07fa7de9cc6407ef1ee3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1451,
+    "path": "/directives/sanctions-against-failure-to-maintain-renewed-business-license-and-professional-indemnity-insurance-policy-directive-no-99-2020/",
+    "featured_media": 13652,
+    "modified": "2025-04-03T04:17:24"
+  },
+  "paths": {
+    "dir": "directives/2020/1451-sanctions-against-failure-to-maintain-renewed-business-licen",
+    "pdf": "directives/2020/1451-sanctions-against-failure-to-maintain-renewed-business-licen/source.pdf",
+    "metadata": "directives/2020/1451-sanctions-against-failure-to-maintain-renewed-business-licen/metadata.json",
+    "text": "directives/2020/1451-sanctions-against-failure-to-maintain-renewed-business-licen/text.txt",
+    "content": "directives/2020/1451-sanctions-against-failure-to-maintain-renewed-business-licen/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:12.793Z",
+  "content": {
+    "file": "directives/2020/1451-sanctions-against-failure-to-maintain-renewed-business-licen/content.txt",
+    "chars": 297
+  }
+}

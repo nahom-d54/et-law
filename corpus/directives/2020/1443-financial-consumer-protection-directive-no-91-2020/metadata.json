@@ -1,0 +1,66 @@
+{
+  "id": 1443,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Financial Consumer Protection Directive No. 91/2020",
+    "am": "የፋይናንስ ሸማቾች ጥበቃ መመሪያ ቁጥር 91/2020"
+  },
+  "document_number": "91/2020",
+  "date": "2020-12-07",
+  "date_ethiopian": "ኅዳር 28፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/financial-consumer-protection-directive-no-91-2020/",
+    "canonical": "https://justice.gov.et/am/directives/financial-consumer-protection-directive-no-91-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Financial-Consumer-Protection-Directive-No.-91-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4561,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Financial-Consumer-Protection-Directive-No.-91-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1443-financial-consumer-protection-directive-no-91-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 950929,
+    "sha256": "27673a6d2507443b6195f3f5a773c4529a0bff8c39da912883c39b5307ec7e1b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1443,
+    "path": "/directives/financial-consumer-protection-directive-no-91-2020/",
+    "featured_media": 13637,
+    "modified": "2025-04-03T04:16:58"
+  },
+  "paths": {
+    "dir": "directives/2020/1443-financial-consumer-protection-directive-no-91-2020",
+    "pdf": "directives/2020/1443-financial-consumer-protection-directive-no-91-2020/source.pdf",
+    "metadata": "directives/2020/1443-financial-consumer-protection-directive-no-91-2020/metadata.json",
+    "text": "directives/2020/1443-financial-consumer-protection-directive-no-91-2020/text.txt",
+    "content": "directives/2020/1443-financial-consumer-protection-directive-no-91-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:45.921Z",
+  "content": {
+    "file": "directives/2020/1443-financial-consumer-protection-directive-no-91-2020/content.txt",
+    "chars": 1317
+  }
+}

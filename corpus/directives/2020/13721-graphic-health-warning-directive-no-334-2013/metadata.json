@@ -1,0 +1,62 @@
+{
+  "id": 13721,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Graphic Health Warning (Directive No. 334/2013)",
+    "am": "ምስላዊ የጤና ማስጠንቀቂያ (መመሪያ ቁጥር 334/2013)"
+  },
+  "document_number": "334/2013",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታህሳስ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/graphic-health-warning-directive-no-334-2013/",
+    "canonical": "https://justice.gov.et/am/directives/graphic-health-warning-directive-no-334-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Graphic-Health-Warning-Directive-No.-334-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4470,
+      4561,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Graphic-Health-Warning-Directive-No.-334-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/13721-graphic-health-warning-directive-no-334-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 858092,
+    "sha256": "2d1af75d89be1687e93deacdbe10d65d9307f6cfd146907b42f5a06138f43712"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13721,
+    "path": "/directives/graphic-health-warning-directive-no-334-2013/",
+    "featured_media": 13722,
+    "modified": "2025-04-03T05:22:30"
+  },
+  "paths": {
+    "dir": "directives/2020/13721-graphic-health-warning-directive-no-334-2013",
+    "pdf": "directives/2020/13721-graphic-health-warning-directive-no-334-2013/source.pdf",
+    "metadata": "directives/2020/13721-graphic-health-warning-directive-no-334-2013/metadata.json",
+    "text": "directives/2020/13721-graphic-health-warning-directive-no-334-2013/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:30:45.630Z"
+}

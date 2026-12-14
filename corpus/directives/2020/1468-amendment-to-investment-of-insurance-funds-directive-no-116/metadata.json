@@ -1,0 +1,64 @@
+{
+  "id": 1468,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to Investment of Insurance Funds (Directive No. 116/2020)",
+    "am": "የኢንሹራንስ ፈንድ ኢንቨስትመንት ማሻሻያ (መመሪያ ቁጥር 116/2020)"
+  },
+  "document_number": "116/2020",
+  "date": "2020-12-06",
+  "date_ethiopian": "ኅዳር 27፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-investment-of-insurance-funds-directive-no-116-2020/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-investment-of-insurance-funds-directive-no-116-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Amendment-to-Investment-of-Insurance-Funds-Directive-No.-116-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Amendment-to-Investment-of-Insurance-Funds-Directive-No.-116-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1468-amendment-to-investment-of-insurance-funds-directive-no-116/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 557350,
+    "sha256": "14282922d99ae21b1ee749d4b8f02cbded61657ad74f21a25eeeb544b4209f85"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1468,
+    "path": "/directives/amendment-to-investment-of-insurance-funds-directive-no-116-2020/",
+    "featured_media": 21942,
+    "modified": "2025-04-05T03:52:54"
+  },
+  "paths": {
+    "dir": "directives/2020/1468-amendment-to-investment-of-insurance-funds-directive-no-116",
+    "pdf": "directives/2020/1468-amendment-to-investment-of-insurance-funds-directive-no-116/source.pdf",
+    "metadata": "directives/2020/1468-amendment-to-investment-of-insurance-funds-directive-no-116/metadata.json",
+    "text": "directives/2020/1468-amendment-to-investment-of-insurance-funds-directive-no-116/text.txt",
+    "content": "directives/2020/1468-amendment-to-investment-of-insurance-funds-directive-no-116/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:44.479Z",
+  "content": {
+    "file": "directives/2020/1468-amendment-to-investment-of-insurance-funds-directive-no-116/content.txt",
+    "chars": 791
+  }
+}

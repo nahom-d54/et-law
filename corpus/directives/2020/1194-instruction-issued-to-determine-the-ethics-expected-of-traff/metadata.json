@@ -1,0 +1,64 @@
+{
+  "id": 1194,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Instruction Issued to Determine the Ethics Expected of Traffic Control Personnel During Traffic Control (Directive No. 48/2013)",
+    "am": "የትራፊክ ቁጥጥር ሠራተኞች በትራፊክ ቁጥጥር ወቅት የሚጠበቅ ሥነ-ምግባርን  ለመወሰን የወጣ መመሪያ ቁጥር 48/2013"
+  },
+  "document_number": "48/2013",
+  "date": "2020-04-04",
+  "date_ethiopian": "መጋቢት 26፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/instruction-issued-to-determine-the-ethics-expected-of-traffic-control-personnel-during-traffic-control-directive-no-48-2013/",
+    "canonical": "https://justice.gov.et/am/directives/instruction-issued-to-determine-the-ethics-expected-of-traffic-control-personnel-during-traffic-control-directive-no-48-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/04/Instruction-Issued-to-Determine-the-Ethics-Expected-of-Traffic-Control-Personnel-During-Traffic-Control-Directive-No.-48-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/04/Instruction-Issued-to-Determine-the-Ethics-Expected-of-Traffic-Control-Personnel-During-Traffic-Control-Directive-No.-48-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1194-instruction-issued-to-determine-the-ethics-expected-of-traff/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 549097,
+    "sha256": "a192be8b7e01179084dac5c88ef6c5b56af7ae8b6ff89e557e6f50fc52a0a94e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1194,
+    "path": "/directives/instruction-issued-to-determine-the-ethics-expected-of-traffic-control-personnel-during-traffic-control-directive-no-48-2013/",
+    "featured_media": 32955,
+    "modified": "2025-05-06T23:44:30"
+  },
+  "paths": {
+    "dir": "directives/2020/1194-instruction-issued-to-determine-the-ethics-expected-of-traff",
+    "pdf": "directives/2020/1194-instruction-issued-to-determine-the-ethics-expected-of-traff/source.pdf",
+    "metadata": "directives/2020/1194-instruction-issued-to-determine-the-ethics-expected-of-traff/metadata.json",
+    "text": "directives/2020/1194-instruction-issued-to-determine-the-ethics-expected-of-traff/text.txt",
+    "content": "directives/2020/1194-instruction-issued-to-determine-the-ethics-expected-of-traff/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:21.768Z",
+  "content": {
+    "file": "directives/2020/1194-instruction-issued-to-determine-the-ethics-expected-of-traff/content.txt",
+    "chars": 645
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1094,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Water Meter Reading Work Directive No. 9/2012",
+    "am": "የውሃ ቆጣሪ ንባብ ሥራ የአሠራር መመሪያ ቁጥር 9/2012"
+  },
+  "document_number": "9/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/water-meter-reading-work-directive-no-9-2012/",
+    "canonical": "https://justice.gov.et/am/directives/water-meter-reading-work-directive-no-9-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Water-Meter-Reading-Work-Directive-No.-9-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Water & Natural Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4478,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Water-Meter-Reading-Work-Directive-No.-9-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1094-water-meter-reading-work-directive-no-9-2012/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 907152,
+    "sha256": "8e60b7edda2ba3ed930e1bc4b75a8e41f52bd19731c928375b2114a6cd6ea5f6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1094,
+    "path": "/directives/water-meter-reading-work-directive-no-9-2012/",
+    "featured_media": 32840,
+    "modified": "2025-05-06T20:36:25"
+  },
+  "paths": {
+    "dir": "directives/2020/1094-water-meter-reading-work-directive-no-9-2012",
+    "pdf": "directives/2020/1094-water-meter-reading-work-directive-no-9-2012/source.pdf",
+    "metadata": "directives/2020/1094-water-meter-reading-work-directive-no-9-2012/metadata.json",
+    "text": "directives/2020/1094-water-meter-reading-work-directive-no-9-2012/text.txt",
+    "content": "directives/2020/1094-water-meter-reading-work-directive-no-9-2012/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:46.841Z",
+  "content": {
+    "file": "directives/2020/1094-water-meter-reading-work-directive-no-9-2012/content.txt",
+    "chars": 1092
+  }
+}

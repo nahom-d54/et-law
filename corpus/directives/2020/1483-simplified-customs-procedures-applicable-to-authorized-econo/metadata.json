@@ -1,0 +1,64 @@
+{
+  "id": 1483,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Simplified Customs Procedures Applicable to Authorized Economic Operators (Directive No. 130/2020)",
+    "am": "ለተፈቀደለት የኢኮኖሚ ኦፕሬተሮች መመሪያ ተግባራዊ የሚሆኑ ቀላል የጉምሩክ ሂደቶች (መመሪያ ቁጥር 130/2020)"
+  },
+  "document_number": "130/2020",
+  "date": "2020-11-30",
+  "date_ethiopian": "ኅዳር 21፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/simplified-customs-procedures-applicable-to-authorized-economic-operators-directive-no-130-2020/",
+    "canonical": "https://justice.gov.et/am/directives/simplified-customs-procedures-applicable-to-authorized-economic-operators-directive-no-130-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Simplified-Customs-Procedures-Applicable-to-Authorized-Economic-Operators-Directive-No.-130-2020-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Simplified-Customs-Procedures-Applicable-to-Authorized-Economic-Operators-Directive-No.-130-2020-2.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1483-simplified-customs-procedures-applicable-to-authorized-econo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2620865,
+    "sha256": "7ca62f3c9417b647df0fa6d8a1fbb600836d37f71ad1739dcd3d0f9bf00c5bf4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1483,
+    "path": "/directives/simplified-customs-procedures-applicable-to-authorized-economic-operators-directive-no-130-2020/",
+    "featured_media": 21998,
+    "modified": "2025-04-05T05:19:32"
+  },
+  "paths": {
+    "dir": "directives/2020/1483-simplified-customs-procedures-applicable-to-authorized-econo",
+    "pdf": "directives/2020/1483-simplified-customs-procedures-applicable-to-authorized-econo/source.pdf",
+    "metadata": "directives/2020/1483-simplified-customs-procedures-applicable-to-authorized-econo/metadata.json",
+    "text": "directives/2020/1483-simplified-customs-procedures-applicable-to-authorized-econo/text.txt",
+    "content": "directives/2020/1483-simplified-customs-procedures-applicable-to-authorized-econo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:40.073Z",
+  "content": {
+    "file": "directives/2020/1483-simplified-customs-procedures-applicable-to-authorized-econo/content.txt",
+    "chars": 976
+  }
+}

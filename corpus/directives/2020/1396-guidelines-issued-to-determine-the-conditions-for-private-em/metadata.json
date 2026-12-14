@@ -1,0 +1,66 @@
+{
+  "id": 1396,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Conditions for Private Employment Agencies to Provide Employment Services in the Country (Directive No. 45/2013)",
+    "am": "የግል ሥራና ሠራተኛ አገናኝ ኤጀንሲዎች በአገር ውስጥ የሥራ ስምሪት አገልግሎት ስለሚሰጥበት ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 45/2013"
+  },
+  "document_number": "45/2013",
+  "date": "2020-11-09",
+  "date_ethiopian": "ጥቅምት 30፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-conditions-for-private-employment-agencies-to-provide-employment-services-in-the-country-directive-no-45-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-conditions-for-private-employment-agencies-to-provide-employment-services-in-the-country-directive-no-45-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Guidelines-Issued-to-Determine-the-Conditions-for-Private-Employment-Agencies-to-Provide-Employment-Services-in-the-Country-Directive-No.-45-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4455,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Guidelines-Issued-to-Determine-the-Conditions-for-Private-Employment-Agencies-to-Provide-Employment-Services-in-the-Country-Directive-No.-45-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1396-guidelines-issued-to-determine-the-conditions-for-private-em/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3855680,
+    "sha256": "17dcf6920cee79715afb6a55f9839acd977d820a95fbfc72d4baa2c57c882d2d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1396,
+    "path": "/directives/guidelines-issued-to-determine-the-conditions-for-private-employment-agencies-to-provide-employment-services-in-the-country-directive-no-45-2013/",
+    "featured_media": 20116,
+    "modified": "2025-04-03T16:15:42"
+  },
+  "paths": {
+    "dir": "directives/2020/1396-guidelines-issued-to-determine-the-conditions-for-private-em",
+    "pdf": "directives/2020/1396-guidelines-issued-to-determine-the-conditions-for-private-em/source.pdf",
+    "metadata": "directives/2020/1396-guidelines-issued-to-determine-the-conditions-for-private-em/metadata.json",
+    "text": "directives/2020/1396-guidelines-issued-to-determine-the-conditions-for-private-em/text.txt",
+    "content": "directives/2020/1396-guidelines-issued-to-determine-the-conditions-for-private-em/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:24.495Z",
+  "content": {
+    "file": "directives/2020/1396-guidelines-issued-to-determine-the-conditions-for-private-em/content.txt",
+    "chars": 683
+  }
+}

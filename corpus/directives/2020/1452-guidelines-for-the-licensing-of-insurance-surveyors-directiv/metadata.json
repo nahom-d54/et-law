@@ -1,0 +1,64 @@
+{
+  "id": 1452,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Licensing of Insurance Surveyors (Directive No. 100/2020)",
+    "am": "የኢንሹራንስ ቀያሾች ፈቃድ አሰጣጥ መመሪያ ቁጥር 100/2020"
+  },
+  "document_number": "100/2020",
+  "date": "2020-12-07",
+  "date_ethiopian": "ኅዳር 28፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-licensing-of-insurance-surveyors-directive-no-100-2020/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-licensing-of-insurance-surveyors-directive-no-100-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-for-the-Licensing-of-Insurance-Surveyors-Directive-No.-100-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-for-the-Licensing-of-Insurance-Surveyors-Directive-No.-100-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1452-guidelines-for-the-licensing-of-insurance-surveyors-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 61855,
+    "sha256": "bb46c30fb44225aea3cd2d7998eacccd1ab57ae6e5cf8d13f0cecd1434abcf6c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1452,
+    "path": "/directives/guidelines-for-the-licensing-of-insurance-surveyors-directive-no-100-2020/",
+    "featured_media": 13651,
+    "modified": "2025-04-03T04:17:26"
+  },
+  "paths": {
+    "dir": "directives/2020/1452-guidelines-for-the-licensing-of-insurance-surveyors-directiv",
+    "pdf": "directives/2020/1452-guidelines-for-the-licensing-of-insurance-surveyors-directiv/source.pdf",
+    "metadata": "directives/2020/1452-guidelines-for-the-licensing-of-insurance-surveyors-directiv/metadata.json",
+    "text": "directives/2020/1452-guidelines-for-the-licensing-of-insurance-surveyors-directiv/text.txt",
+    "content": "directives/2020/1452-guidelines-for-the-licensing-of-insurance-surveyors-directiv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:49.142Z",
+  "content": {
+    "file": "directives/2020/1452-guidelines-for-the-licensing-of-insurance-surveyors-directiv/content.txt",
+    "chars": 276
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1358,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Conditions Under Which Refugees Can Move and Live Outside Refugee Camps (Directive No. 8/2012)",
+    "am": "ስደተኞች ከስደተኛ መጠለያ ጣቢያ ውጭ የሚንቀሳቀሱበትና የሚኖሩበትን ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 08/2012"
+  },
+  "document_number": "7/2012",
+  "date": "2020-07-28",
+  "date_ethiopian": "ሐምሌ 21፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-conditions-under-which-refugees-can-move-and-live-outside-refugee-camps-directive-no-8-2012/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-conditions-under-which-refugees-can-move-and-live-outside-refugee-camps-directive-no-8-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-Issued-to-Determine-the-Conditions-Under-Which-Refugees-Can-Move-and-Live-Outside-Refugee-Camps-Directive-No.-7-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Guidelines-Issued-to-Determine-the-Conditions-Under-Which-Refugees-Can-Move-and-Live-Outside-Refugee-Camps-Directive-No.-7-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1358-guidelines-issued-to-determine-the-conditions-under-which-re/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1429891,
+    "sha256": "da11ab9e2832fd2ac36d5ebc353cf273c7e2e2eedbcff52f37787cb246593386"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1358,
+    "path": "/directives/guidelines-issued-to-determine-the-conditions-under-which-refugees-can-move-and-live-outside-refugee-camps-directive-no-8-2012/",
+    "featured_media": 3987,
+    "modified": "2025-04-03T14:22:53"
+  },
+  "paths": {
+    "dir": "directives/2020/1358-guidelines-issued-to-determine-the-conditions-under-which-re",
+    "pdf": "directives/2020/1358-guidelines-issued-to-determine-the-conditions-under-which-re/source.pdf",
+    "metadata": "directives/2020/1358-guidelines-issued-to-determine-the-conditions-under-which-re/metadata.json",
+    "text": "directives/2020/1358-guidelines-issued-to-determine-the-conditions-under-which-re/text.txt",
+    "content": "directives/2020/1358-guidelines-issued-to-determine-the-conditions-under-which-re/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:38.528Z",
+  "content": {
+    "file": "directives/2020/1358-guidelines-issued-to-determine-the-conditions-under-which-re/content.txt",
+    "chars": 1171
+  }
+}

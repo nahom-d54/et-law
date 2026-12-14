@@ -1,0 +1,66 @@
+{
+  "id": 10810,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Revise the Operational and Control Directive No. 543/2013 of Product Market Warehouse Agents (Directive No. 774/2013)",
+    "am": "የምርት ገበያ የመጋዘን ወኪሎች የአሠራርና የቁጥጥር መመሪያ ቁጥር 543/2013ን እንደገና ለማሻሻል የወጣ መመሪያ ቁጥር 774/2013"
+  },
+  "document_number": "774/2013",
+  "date": "2020-10-16",
+  "date_ethiopian": "ጥቅምት 6፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issued-to-revise-the-operational-and-control-directive-no-543-2013-of-product-market-warehouse-agents-directive-no-774-2013/",
+    "canonical": "https://justice.gov.et/am/directives/issued-to-revise-the-operational-and-control-directive-no-543-2013-of-product-market-warehouse-agents-directive-no-774-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/10/Directive-Issued-to-Revise-the-Operational-and-Control-Directive-No.-543-2013-of-Product-Market-Warehouse-Agents-Directive-No.-774-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Licensing & Permits",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37616,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/10/Directive-Issued-to-Revise-the-Operational-and-Control-Directive-No.-543-2013-of-Product-Market-Warehouse-Agents-Directive-No.-774-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/10810-issued-to-revise-the-operational-and-control-directive-no-54/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 217178,
+    "sha256": "997bbe8802dc6c7e5289f1e08ec1b7091eefc60e52d073c6ba4e8e51894d7ebb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10810,
+    "path": "/directives/issued-to-revise-the-operational-and-control-directive-no-543-2013-of-product-market-warehouse-agents-directive-no-774-2013/",
+    "featured_media": 34084,
+    "modified": "2025-05-11T23:12:43"
+  },
+  "paths": {
+    "dir": "directives/2020/10810-issued-to-revise-the-operational-and-control-directive-no-54",
+    "pdf": "directives/2020/10810-issued-to-revise-the-operational-and-control-directive-no-54/source.pdf",
+    "metadata": "directives/2020/10810-issued-to-revise-the-operational-and-control-directive-no-54/metadata.json",
+    "text": "directives/2020/10810-issued-to-revise-the-operational-and-control-directive-no-54/text.txt",
+    "content": "directives/2020/10810-issued-to-revise-the-operational-and-control-directive-no-54/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:20.995Z",
+  "content": {
+    "file": "directives/2020/10810-issued-to-revise-the-operational-and-control-directive-no-54/content.txt",
+    "chars": 194
+  }
+}

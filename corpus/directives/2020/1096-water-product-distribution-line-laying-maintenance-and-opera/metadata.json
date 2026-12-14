@@ -1,0 +1,66 @@
+{
+  "id": 1096,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Water Product Distribution, Line Laying, Maintenance and Operations Department Directive  No. 10/2012",
+    "am": "የውሃ ምርት ሥርጭት፣ መስመር ዝርጋታ፣ ጥገናና ኦፕሬሽን ሥራዎች መመሪያ ቁጥር 10/2012"
+  },
+  "document_number": "10/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/water-product-distribution-line-laying-maintenance-and-operations-department-directive-no-10-2012/",
+    "canonical": "https://justice.gov.et/am/directives/water-product-distribution-line-laying-maintenance-and-operations-department-directive-no-10-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Water-Product-Distribution-Line-Laying-Maintenance-and-Operations-Department-Directive-No.-10-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Water & Natural Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4478,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Water-Product-Distribution-Line-Laying-Maintenance-and-Operations-Department-Directive-No.-10-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1096-water-product-distribution-line-laying-maintenance-and-opera/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 519624,
+    "sha256": "36e95fcd8804e05d9f0490a8fb6c50140e4731b3e6683900790a428a185d2e17"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1096,
+    "path": "/directives/water-product-distribution-line-laying-maintenance-and-operations-department-directive-no-10-2012/",
+    "featured_media": 32842,
+    "modified": "2025-05-06T20:36:36"
+  },
+  "paths": {
+    "dir": "directives/2020/1096-water-product-distribution-line-laying-maintenance-and-opera",
+    "pdf": "directives/2020/1096-water-product-distribution-line-laying-maintenance-and-opera/source.pdf",
+    "metadata": "directives/2020/1096-water-product-distribution-line-laying-maintenance-and-opera/metadata.json",
+    "text": "directives/2020/1096-water-product-distribution-line-laying-maintenance-and-opera/text.txt",
+    "content": "directives/2020/1096-water-product-distribution-line-laying-maintenance-and-opera/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:47.120Z",
+  "content": {
+    "file": "directives/2020/1096-water-product-distribution-line-laying-maintenance-and-opera/content.txt",
+    "chars": 672
+  }
+}

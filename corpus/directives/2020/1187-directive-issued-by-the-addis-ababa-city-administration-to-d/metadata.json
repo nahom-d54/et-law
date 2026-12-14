@@ -1,0 +1,64 @@
+{
+  "id": 1187,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued by the Addis Ababa City Administration to Determine the Procedure for Removing a Vehicle from the Road (Directive No. 41/2013)",
+    "am": "በአዲስ አበባ ከተማ አስተዳደር ተሽከርካሪ ከመንገድ ሊነሳ የሚችልበት አሠራርን ለመወሰን የወጣ መመሪያ ቁጥር 41/2013"
+  },
+  "document_number": "41/2013",
+  "date": "2020-03-30",
+  "date_ethiopian": "መጋቢት 21፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-by-the-addis-ababa-city-administration-to-determine-the-procedure-for-removing-a-vehicle-from-the-road-directive-no-41-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-by-the-addis-ababa-city-administration-to-determine-the-procedure-for-removing-a-vehicle-from-the-road-directive-no-41-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/03/Directive-Issued-by-the-Addis-Ababa-City-Administration-to-Determine-the-Procedure-for-Removing-a-Vehicle-from-the-Road-Directive-No.-41-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4553,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/03/Directive-Issued-by-the-Addis-Ababa-City-Administration-to-Determine-the-Procedure-for-Removing-a-Vehicle-from-the-Road-Directive-No.-41-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1187-directive-issued-by-the-addis-ababa-city-administration-to-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 854840,
+    "sha256": "d5f6a13d1d4ce63ba00f086f6c8789829faa7adb70b99832793cd67e9a321863"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1187,
+    "path": "/directives/directive-issued-by-the-addis-ababa-city-administration-to-determine-the-procedure-for-removing-a-vehicle-from-the-road-directive-no-41-2013/",
+    "featured_media": 32926,
+    "modified": "2025-05-06T22:55:05"
+  },
+  "paths": {
+    "dir": "directives/2020/1187-directive-issued-by-the-addis-ababa-city-administration-to-d",
+    "pdf": "directives/2020/1187-directive-issued-by-the-addis-ababa-city-administration-to-d/source.pdf",
+    "metadata": "directives/2020/1187-directive-issued-by-the-addis-ababa-city-administration-to-d/metadata.json",
+    "text": "directives/2020/1187-directive-issued-by-the-addis-ababa-city-administration-to-d/text.txt",
+    "content": "directives/2020/1187-directive-issued-by-the-addis-ababa-city-administration-to-d/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:19.240Z",
+  "content": {
+    "file": "directives/2020/1187-directive-issued-by-the-addis-ababa-city-administration-to-d/content.txt",
+    "chars": 397
+  }
+}

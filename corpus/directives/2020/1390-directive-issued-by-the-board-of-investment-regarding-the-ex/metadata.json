@@ -1,0 +1,64 @@
+{
+  "id": 1390,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued by the Board of Investment Regarding the Exemption of Import Duties on Vehicles Used for Investment Projects (Directive No. 39/2013)",
+    "am": "ለኢንቨስትመንት ፕሮጀክቶች የሚውሉ ተሽከርካሪዎች ከጉምሩክ ቀረጥ ነፃ ሆነው እንዲገቡ ስለሚፈቀድበት ሁኔታ በኢንቨስትመንት ቦርድ የወጣ መመሪያ ቁጥር 39/2013"
+  },
+  "document_number": "39/2013",
+  "date": "2020-11-10",
+  "date_ethiopian": "ኅዳር 01፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-by-the-board-of-investment-regarding-the-exemption-of-import-duties-on-vehicles-used-for-investment-projects/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-by-the-board-of-investment-regarding-the-exemption-of-import-duties-on-vehicles-used-for-investment-projects/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Directive-Issued-by-the-Board-of-Investment-Regarding-the-Exemption-of-Import-Duties-on-Vehicles-Used-for-Investment-Projects-Directive-No.-39-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Directive-Issued-by-the-Board-of-Investment-Regarding-the-Exemption-of-Import-Duties-on-Vehicles-Used-for-Investment-Projects-Directive-No.-39-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1390-directive-issued-by-the-board-of-investment-regarding-the-ex/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 597769,
+    "sha256": "c5554b948f711345a5be81a50104d951f16beca3bb5fdde78b7730457a6d1a96"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1390,
+    "path": "/directives/directive-issued-by-the-board-of-investment-regarding-the-exemption-of-import-duties-on-vehicles-used-for-investment-projects/",
+    "featured_media": 11737,
+    "modified": "2025-04-03T03:56:15"
+  },
+  "paths": {
+    "dir": "directives/2020/1390-directive-issued-by-the-board-of-investment-regarding-the-ex",
+    "pdf": "directives/2020/1390-directive-issued-by-the-board-of-investment-regarding-the-ex/source.pdf",
+    "metadata": "directives/2020/1390-directive-issued-by-the-board-of-investment-regarding-the-ex/metadata.json",
+    "text": "directives/2020/1390-directive-issued-by-the-board-of-investment-regarding-the-ex/text.txt",
+    "content": "directives/2020/1390-directive-issued-by-the-board-of-investment-regarding-the-ex/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:27.346Z",
+  "content": {
+    "file": "directives/2020/1390-directive-issued-by-the-board-of-investment-regarding-the-ex/content.txt",
+    "chars": 424
+  }
+}

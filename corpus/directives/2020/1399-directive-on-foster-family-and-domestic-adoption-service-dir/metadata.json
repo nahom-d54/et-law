@@ -1,0 +1,64 @@
+{
+  "id": 1399,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on Foster Family and Domestic Adoption Service (Directive No. 48/2020)",
+    "am": "የማደጎ ቤተሰብ እና የቤት ውስጥ ጉዲፈቻ አገልግሎት መመሪያ ቁጥር 48/2020"
+  },
+  "document_number": "48/2020",
+  "date": "2020-11-24",
+  "date_ethiopian": "ኅዳር 15፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-foster-family-and-domestic-adoption-service-directive-no-48-2020/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-foster-family-and-domestic-adoption-service-directive-no-48-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Directive-on-Foster-Family-and-Domestic-Adoption-Service-Directive-No.-48-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Family Matters (Marriage, Divorce, Inheritance, Adoption)"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4450,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Directive-on-Foster-Family-and-Domestic-Adoption-Service-Directive-No.-48-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1399-directive-on-foster-family-and-domestic-adoption-service-dir/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 944960,
+    "sha256": "bac03bb61262ccdb1594cf43a6000849e052d816944ed86f4f63360de520861e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1399,
+    "path": "/directives/directive-on-foster-family-and-domestic-adoption-service-directive-no-48-2020/",
+    "featured_media": 13588,
+    "modified": "2025-04-03T04:01:56"
+  },
+  "paths": {
+    "dir": "directives/2020/1399-directive-on-foster-family-and-domestic-adoption-service-dir",
+    "pdf": "directives/2020/1399-directive-on-foster-family-and-domestic-adoption-service-dir/source.pdf",
+    "metadata": "directives/2020/1399-directive-on-foster-family-and-domestic-adoption-service-dir/metadata.json",
+    "text": "directives/2020/1399-directive-on-foster-family-and-domestic-adoption-service-dir/text.txt",
+    "content": "directives/2020/1399-directive-on-foster-family-and-domestic-adoption-service-dir/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:37.093Z",
+  "content": {
+    "file": "directives/2020/1399-directive-on-foster-family-and-domestic-adoption-service-dir/content.txt",
+    "chars": 1245
+  }
+}

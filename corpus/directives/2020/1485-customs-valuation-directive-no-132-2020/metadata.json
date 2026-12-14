@@ -1,0 +1,64 @@
+{
+  "id": 1485,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Customs Valuation Directive No. 132/2020",
+    "am": "የጉምሩክ ዋጋ መመሪያ ቁጥር 132/2020"
+  },
+  "document_number": "132/2020",
+  "date": "2020-11-30",
+  "date_ethiopian": "ኅዳር 21፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/customs-valuation-directive-no-132-2020/",
+    "canonical": "https://justice.gov.et/am/directives/customs-valuation-directive-no-132-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Customs-Valuation-Directive-No.-132-2020-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Tariffs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4605,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Customs-Valuation-Directive-No.-132-2020-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1485-customs-valuation-directive-no-132-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4291605,
+    "sha256": "f53e265b0cd5377e090c060f9644276269168f732b1690d8bff036d1c469cc82"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1485,
+    "path": "/directives/customs-valuation-directive-no-132-2020/",
+    "featured_media": 11560,
+    "modified": "2025-04-08T00:32:21"
+  },
+  "paths": {
+    "dir": "directives/2020/1485-customs-valuation-directive-no-132-2020",
+    "pdf": "directives/2020/1485-customs-valuation-directive-no-132-2020/source.pdf",
+    "metadata": "directives/2020/1485-customs-valuation-directive-no-132-2020/metadata.json",
+    "text": "directives/2020/1485-customs-valuation-directive-no-132-2020/text.txt",
+    "content": "directives/2020/1485-customs-valuation-directive-no-132-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:40.080Z",
+  "content": {
+    "file": "directives/2020/1485-customs-valuation-directive-no-132-2020/content.txt",
+    "chars": 630
+  }
+}

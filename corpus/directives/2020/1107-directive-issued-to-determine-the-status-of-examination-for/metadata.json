@@ -1,0 +1,66 @@
+{
+  "id": 1107,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Determine the Status of Examination for Positions Filled Promotion Permanent Employment, Contract Employment And Transfer (Directive No. 19/2012)",
+    "am": "በደረጃ እድገት፣ በቋሚ ቅጥር፣ በኮንትራት ቅጥር እና በዝውውር ለሚሟላ የስራ መደቦች የፈተና አሰጣጥ ሁኔታን ለመወሰን የወጣ መመሪያ ቁጥር 19/2012"
+  },
+  "document_number": "18/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-determine-the-status-of-examination-for-positions-filled-promotion-permanent-employment-contract-employment-and-transfer-directive-no-19-2012/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-determine-the-status-of-examination-for-positions-filled-promotion-permanent-employment-contract-employment-and-transfer-directive-no-19-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/09/Directive-Issued-to-Determine-the-Status-of-Examination-for-Positions-Filled-Promotion-Permanent-Employment-Contract-Employment-And-Transfer-Directive-No.-19-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      5398,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/09/Directive-Issued-to-Determine-the-Status-of-Examination-for-Positions-Filled-Promotion-Permanent-Employment-Contract-Employment-And-Transfer-Directive-No.-19-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1107-directive-issued-to-determine-the-status-of-examination-for/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 560080,
+    "sha256": "eb04667947b5edc3789ef8ca1bc81be068f609307f2b1113c5716b2fc4ec3399"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1107,
+    "path": "/directives/directive-issued-to-determine-the-status-of-examination-for-positions-filled-promotion-permanent-employment-contract-employment-and-transfer-directive-no-19-2012/",
+    "featured_media": 10769,
+    "modified": "2025-04-24T14:32:45"
+  },
+  "paths": {
+    "dir": "directives/2020/1107-directive-issued-to-determine-the-status-of-examination-for",
+    "pdf": "directives/2020/1107-directive-issued-to-determine-the-status-of-examination-for/source.pdf",
+    "metadata": "directives/2020/1107-directive-issued-to-determine-the-status-of-examination-for/metadata.json",
+    "text": "directives/2020/1107-directive-issued-to-determine-the-status-of-examination-for/text.txt",
+    "content": "directives/2020/1107-directive-issued-to-determine-the-status-of-examination-for/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:51.518Z",
+  "content": {
+    "file": "directives/2020/1107-directive-issued-to-determine-the-status-of-examination-for/content.txt",
+    "chars": 843
+  }
+}

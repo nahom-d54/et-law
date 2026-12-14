@@ -1,0 +1,64 @@
+{
+  "id": 1192,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Procedure Issued to Determine the Enforcement of Traffic Fines (Directive No. 46/2013)",
+    "am": "የትራፊክ ቅጣት አፈፃፀምን ለመወሰን የወጣ የአሰራር መመሪያ ቁጥር 46/2013"
+  },
+  "document_number": "46/2013",
+  "date": "2020-04-02",
+  "date_ethiopian": "መጋቢት 24፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/procedure-issued-to-determine-the-enforcement-of-traffic-fines-directive-no-46-2013/",
+    "canonical": "https://justice.gov.et/am/directives/procedure-issued-to-determine-the-enforcement-of-traffic-fines-directive-no-46-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/04/Procedure-Issued-to-Determine-the-Enforcement-of-Traffic-Fines-Directive-No.-46-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4553,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/04/Procedure-Issued-to-Determine-the-Enforcement-of-Traffic-Fines-Directive-No.-46-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1192-procedure-issued-to-determine-the-enforcement-of-traffic-fin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 645598,
+    "sha256": "1a2131bd1cd0f90c3add348ae8501e353b1dc95fd1c14b1b8316937045670ab2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1192,
+    "path": "/directives/procedure-issued-to-determine-the-enforcement-of-traffic-fines-directive-no-46-2013/",
+    "featured_media": 32953,
+    "modified": "2025-05-06T23:43:43"
+  },
+  "paths": {
+    "dir": "directives/2020/1192-procedure-issued-to-determine-the-enforcement-of-traffic-fin",
+    "pdf": "directives/2020/1192-procedure-issued-to-determine-the-enforcement-of-traffic-fin/source.pdf",
+    "metadata": "directives/2020/1192-procedure-issued-to-determine-the-enforcement-of-traffic-fin/metadata.json",
+    "text": "directives/2020/1192-procedure-issued-to-determine-the-enforcement-of-traffic-fin/text.txt",
+    "content": "directives/2020/1192-procedure-issued-to-determine-the-enforcement-of-traffic-fin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:21.725Z",
+  "content": {
+    "file": "directives/2020/1192-procedure-issued-to-determine-the-enforcement-of-traffic-fin/content.txt",
+    "chars": 1191
+  }
+}

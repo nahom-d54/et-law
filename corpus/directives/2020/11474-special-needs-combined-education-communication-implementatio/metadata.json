@@ -1,0 +1,64 @@
+{
+  "id": 11474,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Special Needs/Combined Education Communication Implementation Directive No. 88/2013",
+    "am": "የልዩ ፍላጎት/አካቶ ትምህርት የኮሚዩኒኬሽን ሥራዎች አፈፃፀም መመሪያ ቁጥር 88/2013"
+  },
+  "document_number": "88/2013",
+  "date": "2020-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/special-needs-combined-education-communication-implementation-directive-no-88-2013/",
+    "canonical": "https://justice.gov.et/am/directives/special-needs-combined-education-communication-implementation-directive-no-88-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Special-Needs-Combined-Education-Communication-Implementation-Directive-No.-88-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Special-Needs-Combined-Education-Communication-Implementation-Directive-No.-88-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/11474-special-needs-combined-education-communication-implementatio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 782994,
+    "sha256": "cde4c41d1586f4d1c04c86650066b5c084491b4de7eb49e8587954ab33547057"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11474,
+    "path": "/directives/special-needs-combined-education-communication-implementation-directive-no-88-2013/",
+    "featured_media": 13629,
+    "modified": "2025-04-03T04:16:46"
+  },
+  "paths": {
+    "dir": "directives/2020/11474-special-needs-combined-education-communication-implementatio",
+    "pdf": "directives/2020/11474-special-needs-combined-education-communication-implementatio/source.pdf",
+    "metadata": "directives/2020/11474-special-needs-combined-education-communication-implementatio/metadata.json",
+    "text": "directives/2020/11474-special-needs-combined-education-communication-implementatio/text.txt",
+    "content": "directives/2020/11474-special-needs-combined-education-communication-implementatio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:34.343Z",
+  "content": {
+    "file": "directives/2020/11474-special-needs-combined-education-communication-implementatio/content.txt",
+    "chars": 1357
+  }
+}
