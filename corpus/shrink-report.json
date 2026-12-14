@@ -1,0 +1,24 @@
+{
+  "limit_mb": 95.0,
+  "generated_at": "2026-12-14T19:45:13Z",
+  "ghostscript": "/usr/bin/gs",
+  "processed": 1,
+  "succeeded": 1,
+  "failed": 0,
+  "saved_bytes": 91564605,
+  "items": [
+    {
+      "id": 36223,
+      "type": "law",
+      "title_en": "A Proclamation Issued to Provide for the Marketing System of Petroleum",
+      "result": "shrunk",
+      "method": "ghostscript:/printer",
+      "original_bytes": 112665165,
+      "bytes": 21100560,
+      "parts": 1,
+      "files": [
+        "law/2025/36223-a-proclamation-issued-to-provide-for-the-marketing-system-of/source.pdf"
+      ]
+    }
+  ]
+}

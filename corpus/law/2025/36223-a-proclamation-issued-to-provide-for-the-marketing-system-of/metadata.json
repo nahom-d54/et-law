@@ -35,8 +35,17 @@
     "source": "catalog",
     "file": "law/2025/36223-a-proclamation-issued-to-provide-for-the-marketing-system-of/source.pdf",
     "mime": "application/pdf",
-    "bytes": 112665165,
-    "sha256": "100c8055c28606cc1ab4ab9fb681d9801e0918133b842034baf516900a899f05"
+    "bytes": 21100560,
+    "sha256": "15dda0642cf44649f35a0669d32acbf9e825a04f8441443505355103392e1ca8",
+    "shrink": {
+      "method": "ghostscript:/printer",
+      "original_bytes": 112665165,
+      "bytes": 21100560,
+      "saved_bytes": 91564605,
+      "limit_bytes": 99614720,
+      "parts": 1,
+      "processed_at": "2026-12-14T19:45:13Z"
+    }
   },
   "text": null,
   "source": {
@@ -53,7 +62,7 @@
     "text": "law/2025/36223-a-proclamation-issued-to-provide-for-the-marketing-system-of/text.txt",
     "content": "law/2025/36223-a-proclamation-issued-to-provide-for-the-marketing-system-of/content.txt"
   },
-  "fetched_at": "2026-12-14T18:58:43.964Z",
+  "fetched_at": "2026-12-14T19:44:47.096Z",
   "content": {
     "file": "law/2025/36223-a-proclamation-issued-to-provide-for-the-marketing-system-of/content.txt",
     "chars": 1000
