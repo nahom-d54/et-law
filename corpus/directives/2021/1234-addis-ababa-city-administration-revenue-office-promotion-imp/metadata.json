@@ -1,0 +1,66 @@
+{
+  "id": 1234,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Revenue Office Promotion Implementation Guide (Directive No. 87/2014)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር ገቢዎች ቢሮ የደረጃ ዕድገት አፈጻጸም መመሪያ ቁጥር 87/2014"
+  },
+  "document_number": "87/2014",
+  "date": "2021-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-revenue-office-promotion-implementation-guide-directive-no-87-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-revenue-office-promotion-implementation-guide-directive-no-87-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Office-Promotion-Implementation-Guide-Directive-No.-87-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4443,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Office-Promotion-Implementation-Guide-Directive-No.-87-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1234-addis-ababa-city-administration-revenue-office-promotion-imp/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1039309,
+    "sha256": "bec69a17e05013f2db96a6a2bc95ea6d0be195436470b5b6ff293416b431e447"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1234,
+    "path": "/directives/addis-ababa-city-administration-revenue-office-promotion-implementation-guide-directive-no-87-2014/",
+    "featured_media": 34696,
+    "modified": "2025-05-14T14:08:21"
+  },
+  "paths": {
+    "dir": "directives/2021/1234-addis-ababa-city-administration-revenue-office-promotion-imp",
+    "pdf": "directives/2021/1234-addis-ababa-city-administration-revenue-office-promotion-imp/source.pdf",
+    "metadata": "directives/2021/1234-addis-ababa-city-administration-revenue-office-promotion-imp/metadata.json",
+    "text": "directives/2021/1234-addis-ababa-city-administration-revenue-office-promotion-imp/text.txt",
+    "content": "directives/2021/1234-addis-ababa-city-administration-revenue-office-promotion-imp/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:17.122Z",
+  "content": {
+    "file": "directives/2021/1234-addis-ababa-city-administration-revenue-office-promotion-imp/content.txt",
+    "chars": 557
+  }
+}

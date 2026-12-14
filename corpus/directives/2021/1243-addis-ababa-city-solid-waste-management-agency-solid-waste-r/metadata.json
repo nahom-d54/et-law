@@ -1,0 +1,64 @@
+{
+  "id": 1243,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Solid Waste Management Agency Solid Waste Reuse and Recycling Implementation (Directive No. 96/2014)",
+    "am": "የአዲስ አበባ ከተማ አስተዳዳር የደረቅ ቆሻሻ አስተዳዳር ኤጀንሲ የደረቅ ቆሻሻ መልሶ መጠቀምና ኡደት ማድረግ ስራዎች ማበረታቻ አፈጻጸም መመሪያ ቁጥር 96/2014"
+  },
+  "document_number": "96/2014",
+  "date": "2021-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-solid-waste-management-agency-solid-waste-reuse-and-recycling-implementation-directive-no-96-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-solid-waste-management-agency-solid-waste-reuse-and-recycling-implementation-directive-no-96-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/096-%E1%8B%A8%E1%8A%A0%E1%8B%B2%E1%88%B5-%E1%8A%A0%E1%89%A0%E1%89%A3-%E1%8A%A8%E1%89%B0%E1%88%9B-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B3%E1%88%AD-%E1%8B%A8%E1%8B%B0%E1%88%A8%E1%89%85-%E1%89%86%E1%88%BB%E1%88%BB-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B3%E1%88%AD-%E1%8A%A4%E1%8C%80%E1%8A%95%E1%88%B2-%E1%8B%A8%E1%8B%B0%E1%88%A8%E1%89%85-%E1%89%86%E1%88%BB%E1%88%BB-%E1%88%98%E1%88%8D%E1%88%B6-%E1%88%98%E1%8C%A0%E1%89%80%E1%88%9D%E1%8A%93-%E1%8A%A1%E1%8B%B0%E1%89%B5-%E1%88%9B%E1%8B%B5%E1%88%A8%E1%8C%8D-%E1%88%B5%E1%88%AB%E1%8B%8E%E1%89%BD-%E1%88%9B%E1%89%A0%E1%88%A8%E1%89%B3%E1%89%BB-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environmental Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4957,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/096-%E1%8B%A8%E1%8A%A0%E1%8B%B2%E1%88%B5-%E1%8A%A0%E1%89%A0%E1%89%A3-%E1%8A%A8%E1%89%B0%E1%88%9B-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B3%E1%88%AD-%E1%8B%A8%E1%8B%B0%E1%88%A8%E1%89%85-%E1%89%86%E1%88%BB%E1%88%BB-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B3%E1%88%AD-%E1%8A%A4%E1%8C%80%E1%8A%95%E1%88%B2-%E1%8B%A8%E1%8B%B0%E1%88%A8%E1%89%85-%E1%89%86%E1%88%BB%E1%88%BB-%E1%88%98%E1%88%8D%E1%88%B6-%E1%88%98%E1%8C%A0%E1%89%80%E1%88%9D%E1%8A%93-%E1%8A%A1%E1%8B%B0%E1%89%B5-%E1%88%9B%E1%8B%B5%E1%88%A8%E1%8C%8D-%E1%88%B5%E1%88%AB%E1%8B%8E%E1%89%BD-%E1%88%9B%E1%89%A0%E1%88%A8%E1%89%B3%E1%89%BB-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1243-addis-ababa-city-solid-waste-management-agency-solid-waste-r/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1429249,
+    "sha256": "934832addcddfd3746818fc17ae0a99be6357a5273dce2cf912c35d8b97ba3d0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1243,
+    "path": "/directives/addis-ababa-city-solid-waste-management-agency-solid-waste-reuse-and-recycling-implementation-directive-no-96-2014/",
+    "featured_media": 11437,
+    "modified": "2025-04-29T00:02:19"
+  },
+  "paths": {
+    "dir": "directives/2021/1243-addis-ababa-city-solid-waste-management-agency-solid-waste-r",
+    "pdf": "directives/2021/1243-addis-ababa-city-solid-waste-management-agency-solid-waste-r/source.pdf",
+    "metadata": "directives/2021/1243-addis-ababa-city-solid-waste-management-agency-solid-waste-r/metadata.json",
+    "text": "directives/2021/1243-addis-ababa-city-solid-waste-management-agency-solid-waste-r/text.txt",
+    "content": "directives/2021/1243-addis-ababa-city-solid-waste-management-agency-solid-waste-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:12.894Z",
+  "content": {
+    "file": "directives/2021/1243-addis-ababa-city-solid-waste-management-agency-solid-waste-r/content.txt",
+    "chars": 294
+  }
+}

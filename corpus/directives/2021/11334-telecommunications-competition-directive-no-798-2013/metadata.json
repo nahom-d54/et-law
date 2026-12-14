@@ -1,0 +1,64 @@
+{
+  "id": 11334,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Telecommunications Competition Directive No. 798/2013",
+    "am": "የቴሌኮሙኒኬሽን ውድድር መመሪያ ቁጥር 798/2013"
+  },
+  "document_number": "798/2013",
+  "date": "2021-11-08",
+  "date_ethiopian": "ጥቅምት 29፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/telecommunications-competition-directive-no-798-2013/",
+    "canonical": "https://justice.gov.et/am/directives/telecommunications-competition-directive-no-798-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/11/Telecommunications-Competition-Directive-No.-798-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4599,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/11/Telecommunications-Competition-Directive-No.-798-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11334-telecommunications-competition-directive-no-798-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1174736,
+    "sha256": "edaca4ee2bd37f171992f8480665c75d36db2525113938aabf1b03bcafae19ae"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11334,
+    "path": "/directives/telecommunications-competition-directive-no-798-2013/",
+    "featured_media": 34497,
+    "modified": "2025-05-13T07:51:39"
+  },
+  "paths": {
+    "dir": "directives/2021/11334-telecommunications-competition-directive-no-798-2013",
+    "pdf": "directives/2021/11334-telecommunications-competition-directive-no-798-2013/source.pdf",
+    "metadata": "directives/2021/11334-telecommunications-competition-directive-no-798-2013/metadata.json",
+    "text": "directives/2021/11334-telecommunications-competition-directive-no-798-2013/text.txt",
+    "content": "directives/2021/11334-telecommunications-competition-directive-no-798-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:09.060Z",
+  "content": {
+    "file": "directives/2021/11334-telecommunications-competition-directive-no-798-2013/content.txt",
+    "chars": 487
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1797,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Guidelines for the Implementation of Various Benefits (Directive No. 439/2013)",
+    "am": "የተሻሻለ የልዩ ልዩ ጥቅማ-ጥቅም አሰጣጥ አፈፃፀም መመሪያ ቁጥር 439/2013"
+  },
+  "document_number": "439/2013",
+  "date": "2021-01-23",
+  "date_ethiopian": "ጥር 15፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-guidelines-for-the-implementation-of-various-benefits-directive-no-439-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-guidelines-for-the-implementation-of-various-benefits-directive-no-439-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/01/Revised-Guidelines-for-the-Implementation-of-Various-Benefits-Directive-No.-4392013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/01/Revised-Guidelines-for-the-Implementation-of-Various-Benefits-Directive-No.-4392013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1797-revised-guidelines-for-the-implementation-of-various-benefit/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 397690,
+    "sha256": "cbcc7e6d6f84c7f28866fae2bfbea9da9ff715a0f3a216bba1785fa489914bba"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1797,
+    "path": "/directives/revised-guidelines-for-the-implementation-of-various-benefits-directive-no-439-2013/",
+    "featured_media": 32116,
+    "modified": "2025-05-05T12:28:21"
+  },
+  "paths": {
+    "dir": "directives/2021/1797-revised-guidelines-for-the-implementation-of-various-benefit",
+    "pdf": "directives/2021/1797-revised-guidelines-for-the-implementation-of-various-benefit/source.pdf",
+    "metadata": "directives/2021/1797-revised-guidelines-for-the-implementation-of-various-benefit/metadata.json",
+    "text": "directives/2021/1797-revised-guidelines-for-the-implementation-of-various-benefit/text.txt",
+    "content": "directives/2021/1797-revised-guidelines-for-the-implementation-of-various-benefit/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:24.833Z",
+  "content": {
+    "file": "directives/2021/1797-revised-guidelines-for-the-implementation-of-various-benefit/content.txt",
+    "chars": 173
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1721,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Staff Cafeteria Service Implementation Guide (Directive No. 363/2013)",
+    "am": "የሠራተኞች የካፍቴሪያ አገልግሎት አፈፃፀም መመሪያ ቁጥር 363/2013"
+  },
+  "document_number": "363/2013",
+  "date": "2020-01-20",
+  "date_ethiopian": "ጥር 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/staff-cafeteria-service-implementation-guide-directive-no-363-2013/",
+    "canonical": "https://justice.gov.et/am/directives/staff-cafeteria-service-implementation-guide-directive-no-363-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/01/Staff-Cafeteria-Service-Implementation-Guide-Directive-No.-363-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/01/Staff-Cafeteria-Service-Implementation-Guide-Directive-No.-363-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1721-staff-cafeteria-service-implementation-guide-directive-no-36/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1158076,
+    "sha256": "c9a5c4dbe3eb28aae1de20558eb6e7510257c1f0c72543fd2feefe2fc668b539"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1721,
+    "path": "/directives/staff-cafeteria-service-implementation-guide-directive-no-363-2013/",
+    "featured_media": 25282,
+    "modified": "2025-04-12T22:15:00"
+  },
+  "paths": {
+    "dir": "directives/2020/1721-staff-cafeteria-service-implementation-guide-directive-no-36",
+    "pdf": "directives/2020/1721-staff-cafeteria-service-implementation-guide-directive-no-36/source.pdf",
+    "metadata": "directives/2020/1721-staff-cafeteria-service-implementation-guide-directive-no-36/metadata.json",
+    "text": "directives/2020/1721-staff-cafeteria-service-implementation-guide-directive-no-36/text.txt",
+    "content": "directives/2020/1721-staff-cafeteria-service-implementation-guide-directive-no-36/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:09.393Z",
+  "content": {
+    "file": "directives/2020/1721-staff-cafeteria-service-implementation-guide-directive-no-36/content.txt",
+    "chars": 518
+  }
+}

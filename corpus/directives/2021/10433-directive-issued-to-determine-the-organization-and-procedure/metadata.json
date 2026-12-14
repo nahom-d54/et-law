@@ -1,0 +1,66 @@
+{
+  "id": 10433,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Determine the Organization and Procedure of the Members and Working Groups of the National Coalition for Migration (Directive No. 563/2013)",
+    "am": "የፍልሰት ብሔራዊ የትብብር ጥምረት አባላትንና የሥራ ቡድኖችን አደረጃጀት እና አሰራር ለመወሰን የወጣ መመሪያ ቁጥር 563/2013"
+  },
+  "document_number": "563/2013",
+  "date": "2021-01-14",
+  "date_ethiopian": "ጥር 6፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-determine-the-organization-and-procedure-of-the-members-and-working-groups-of-the-national-coalition-for-migration-directive-no-563-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-determine-the-organization-and-procedure-of-the-members-and-working-groups-of-the-national-coalition-for-migration-directive-no-563-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/01/Directive-Issued-to-Determine-the-Organization-and-Procedure-of-the-Members-and-Working-Groups-of-the-National-Coalition-for-Migration-Directive-No.-563-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4455,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/01/Directive-Issued-to-Determine-the-Organization-and-Procedure-of-the-Members-and-Working-Groups-of-the-National-Coalition-for-Migration-Directive-No.-563-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10433-directive-issued-to-determine-the-organization-and-procedure/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 193880,
+    "sha256": "ded49acfebd103cc9d1efa1931a068286aa719ed9467ddd83c1fe98162bfc935"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10433,
+    "path": "/directives/directive-issued-to-determine-the-organization-and-procedure-of-the-members-and-working-groups-of-the-national-coalition-for-migration-directive-no-563-2013/",
+    "featured_media": 13758,
+    "modified": "2025-04-17T22:51:45"
+  },
+  "paths": {
+    "dir": "directives/2021/10433-directive-issued-to-determine-the-organization-and-procedure",
+    "pdf": "directives/2021/10433-directive-issued-to-determine-the-organization-and-procedure/source.pdf",
+    "metadata": "directives/2021/10433-directive-issued-to-determine-the-organization-and-procedure/metadata.json",
+    "text": "directives/2021/10433-directive-issued-to-determine-the-organization-and-procedure/text.txt",
+    "content": "directives/2021/10433-directive-issued-to-determine-the-organization-and-procedure/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:22.371Z",
+  "content": {
+    "file": "directives/2021/10433-directive-issued-to-determine-the-organization-and-procedure/content.txt",
+    "chars": 553
+  }
+}

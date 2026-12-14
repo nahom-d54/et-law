@@ -1,0 +1,66 @@
+{
+  "id": 10033,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Modified International Remittance Service (Directive No. 841/2021)",
+    "am": "የተሻሻለው ዓለም አቀፍ የገንዘብ መላኪያ አገልግሎት የወጣ መመሪያ ቁጥር 841/2021"
+  },
+  "document_number": "841/2021",
+  "date": "2021-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/modified-international-remittance-service-directive-no-841-2021/",
+    "canonical": "https://justice.gov.et/am/directives/modified-international-remittance-service-directive-no-841-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/10/Modified-International-Remittance-Service-Directive-No.-841-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Technology (FinTech)",
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4567,
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/10/Modified-International-Remittance-Service-Directive-No.-841-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10033-modified-international-remittance-service-directive-no-841-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 392358,
+    "sha256": "0bd66cc638ae991b31d1a70f4a795ae4fb1f00391beba99d05a85a73dc364caa"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10033,
+    "path": "/directives/modified-international-remittance-service-directive-no-841-2021/",
+    "featured_media": 13556,
+    "modified": "2025-04-04T04:43:08"
+  },
+  "paths": {
+    "dir": "directives/2021/10033-modified-international-remittance-service-directive-no-841-2",
+    "pdf": "directives/2021/10033-modified-international-remittance-service-directive-no-841-2/source.pdf",
+    "metadata": "directives/2021/10033-modified-international-remittance-service-directive-no-841-2/metadata.json",
+    "text": "directives/2021/10033-modified-international-remittance-service-directive-no-841-2/text.txt",
+    "content": "directives/2021/10033-modified-international-remittance-service-directive-no-841-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:47.711Z",
+  "content": {
+    "file": "directives/2021/10033-modified-international-remittance-service-directive-no-841-2/content.txt",
+    "chars": 808
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 11780,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Multi-Modal Transport Operators Commercial Licensing and Competency Certification (Directive No. 802/2021)",
+    "am": "የመልቲሞዳል ትራንስፖርት አከናዋኝ የንግድ ሥራ ፈቃድ ለመስጠት እና ብቃትን ለሚጋገጥ የተዘጋጀ መመሪያ ቁጥር 802/2013"
+  },
+  "document_number": "802/2013",
+  "date": "2021-06-15",
+  "date_ethiopian": "ሰኔ 8፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/multi-modal-transport-operators-commercial-licensing-and-competency-certification-directive-no-802-2013/",
+    "canonical": "https://justice.gov.et/am/directives/multi-modal-transport-operators-commercial-licensing-and-competency-certification-directive-no-802-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/06/Multi-modal-Transport-Operators-Commercial-Licensing-and-Competency-Certification-Directive-No.-802-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/06/Multi-modal-Transport-Operators-Commercial-Licensing-and-Competency-Certification-Directive-No.-802-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11780-multi-modal-transport-operators-commercial-licensing-and-com/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1408360,
+    "sha256": "6dd7b52c5e1779d8706975c216757c9ef9a3d8c1e5709473527175c21b0d1849"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11780,
+    "path": "/directives/multi-modal-transport-operators-commercial-licensing-and-competency-certification-directive-no-802-2013/",
+    "featured_media": 13808,
+    "modified": "2025-04-04T04:51:06"
+  },
+  "paths": {
+    "dir": "directives/2021/11780-multi-modal-transport-operators-commercial-licensing-and-com",
+    "pdf": "directives/2021/11780-multi-modal-transport-operators-commercial-licensing-and-com/source.pdf",
+    "metadata": "directives/2021/11780-multi-modal-transport-operators-commercial-licensing-and-com/metadata.json",
+    "text": "directives/2021/11780-multi-modal-transport-operators-commercial-licensing-and-com/text.txt",
+    "content": "directives/2021/11780-multi-modal-transport-operators-commercial-licensing-and-com/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:21.714Z",
+  "content": {
+    "file": "directives/2021/11780-multi-modal-transport-operators-commercial-licensing-and-com/content.txt",
+    "chars": 1896
+  }
+}

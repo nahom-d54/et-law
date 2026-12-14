@@ -1,0 +1,66 @@
+{
+  "id": 1707,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Pharmaceutical Retail Trade Organizations Certification and Supervision Model Directive No. 349/2013",
+    "am": "የመድኃኒት ችርቻሮ ንግድ ድርጅቶች የብቃት ማረጋገጫ አሰጣጥ እና ቁጥጥር ሞዴል መመሪያ ቁጥር 349/2013"
+  },
+  "document_number": "349/2013",
+  "date": "2020-12-23",
+  "date_ethiopian": "ታህሳስ 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/pharmaceutical-retail-trade-organizations-certification-and-supervision-model-directive-no-349-2013/",
+    "canonical": "https://justice.gov.et/am/directives/pharmaceutical-retail-trade-organizations-certification-and-supervision-model-directive-no-349-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Pharmaceutical-Retail-Trade-Organizations-Certification-and-Supervision-Model-Directive-No.-349-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Pharmaceutical-Retail-Trade-Organizations-Certification-and-Supervision-Model-Directive-No.-349-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1707-pharmaceutical-retail-trade-organizations-certification-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 311846,
+    "sha256": "88e170920b889e975b381c1dac580dd4e44b60b7aba9e49cf1f078fd2673d5c7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1707,
+    "path": "/directives/pharmaceutical-retail-trade-organizations-certification-and-supervision-model-directive-no-349-2013/",
+    "featured_media": 25181,
+    "modified": "2025-04-12T14:07:05"
+  },
+  "paths": {
+    "dir": "directives/2020/1707-pharmaceutical-retail-trade-organizations-certification-and",
+    "pdf": "directives/2020/1707-pharmaceutical-retail-trade-organizations-certification-and/source.pdf",
+    "metadata": "directives/2020/1707-pharmaceutical-retail-trade-organizations-certification-and/metadata.json",
+    "text": "directives/2020/1707-pharmaceutical-retail-trade-organizations-certification-and/text.txt",
+    "content": "directives/2020/1707-pharmaceutical-retail-trade-organizations-certification-and/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:57.548Z",
+  "content": {
+    "file": "directives/2020/1707-pharmaceutical-retail-trade-organizations-certification-and/content.txt",
+    "chars": 1068
+  }
+}

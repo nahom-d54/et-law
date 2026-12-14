@@ -1,0 +1,64 @@
+{
+  "id": 1225,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Job Creation and Enterprises Sector Associations Council Instruction (Directive No. 78/2014)",
+    "am": "የሥራ ዕድል ፈጠራና ኢንተርፕራይዞች የዘርፍ ማህበራት ምክር ቤት መመሪያ ቁጥር 78/2014"
+  },
+  "document_number": "78/2014",
+  "date": "2021-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/job-creation-and-enterprises-sector-associations-council-instruction-directive-no-78-2014/",
+    "canonical": "https://justice.gov.et/am/directives/job-creation-and-enterprises-sector-associations-council-instruction-directive-no-78-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/10/Job-Creation-and-Enterprises-Sector-Associations-Council-Instruction-Directive-No.-78-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Entrepreneurship & Small Business Development"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4586,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/10/Job-Creation-and-Enterprises-Sector-Associations-Council-Instruction-Directive-No.-78-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1225-job-creation-and-enterprises-sector-associations-council-ins/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 835368,
+    "sha256": "9f5125bf2d3b084125a81e4c66cc40f862e7fd1d3bf5ec860751e0ba2e693c93"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1225,
+    "path": "/directives/job-creation-and-enterprises-sector-associations-council-instruction-directive-no-78-2014/",
+    "featured_media": 13867,
+    "modified": "2025-04-28T23:42:04"
+  },
+  "paths": {
+    "dir": "directives/2021/1225-job-creation-and-enterprises-sector-associations-council-ins",
+    "pdf": "directives/2021/1225-job-creation-and-enterprises-sector-associations-council-ins/source.pdf",
+    "metadata": "directives/2021/1225-job-creation-and-enterprises-sector-associations-council-ins/metadata.json",
+    "text": "directives/2021/1225-job-creation-and-enterprises-sector-associations-council-ins/text.txt",
+    "content": "directives/2021/1225-job-creation-and-enterprises-sector-associations-council-ins/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:45.053Z",
+  "content": {
+    "file": "directives/2021/1225-job-creation-and-enterprises-sector-associations-council-ins/content.txt",
+    "chars": 1076
+  }
+}

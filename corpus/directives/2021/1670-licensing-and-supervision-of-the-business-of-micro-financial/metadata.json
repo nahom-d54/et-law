@@ -1,0 +1,66 @@
+{
+  "id": 1670,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing and Supervision of the Business of Micro-Financial Institutions Use of Agents (Directive No. 312/2020)",
+    "am": "የአነስተኛ ፋይናንስ ተቋማት የወኪሎች አጠቃቀም ፈቃድ እና ቁጥጥር (መመሪያ ቁጥር 312/2020)"
+  },
+  "document_number": "312/2020",
+  "date": "2021-02-02",
+  "date_ethiopian": "ጥር 25፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-and-supervision-of-the-business-of-micro-financial-institutions-use-of-agents-directive-no-312-2020/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-and-supervision-of-the-business-of-micro-financial-institutions-use-of-agents-directive-no-312-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Licensing-and-Supervision-of-the-Business-of-Micro-Financial-Institutions-Use-of-Agents-Directive-No.-3122020-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Financial Services"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4493,
+      4579,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Licensing-and-Supervision-of-the-Business-of-Micro-Financial-Institutions-Use-of-Agents-Directive-No.-3122020-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1670-licensing-and-supervision-of-the-business-of-micro-financial/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 15342771,
+    "sha256": "0b15b3775d5aad4a415a959af53755b925955f9b4fa2e6886f7fbd73d4086769"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1670,
+    "path": "/directives/licensing-and-supervision-of-the-business-of-micro-financial-institutions-use-of-agents-directive-no-312-2020/",
+    "featured_media": 34524,
+    "modified": "2025-05-13T09:53:17"
+  },
+  "paths": {
+    "dir": "directives/2021/1670-licensing-and-supervision-of-the-business-of-micro-financial",
+    "pdf": "directives/2021/1670-licensing-and-supervision-of-the-business-of-micro-financial/source.pdf",
+    "metadata": "directives/2021/1670-licensing-and-supervision-of-the-business-of-micro-financial/metadata.json",
+    "text": "directives/2021/1670-licensing-and-supervision-of-the-business-of-micro-financial/text.txt",
+    "content": "directives/2021/1670-licensing-and-supervision-of-the-business-of-micro-financial/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:27.903Z",
+  "content": {
+    "file": "directives/2021/1670-licensing-and-supervision-of-the-business-of-micro-financial/content.txt",
+    "chars": 1416
+  }
+}

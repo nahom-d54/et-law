@@ -1,0 +1,66 @@
+{
+  "id": 11323,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Telecommunications Lawful Tariffs Directive No. 797/2021",
+    "am": "የቴሌኮሙኒኬሽን ህጋዊ ታሪፍ መመሪያ ቁጥር 797/2021"
+  },
+  "document_number": "797/2021",
+  "date": "2021-11-08",
+  "date_ethiopian": "ጥቅምት 29፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/telecommunications-lawful-tariffs-directive-no-797-2021/",
+    "canonical": "https://justice.gov.et/am/directives/telecommunications-lawful-tariffs-directive-no-797-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/11/797-Telecommunications-Lawful-Tariffs-Directive-No.-797.2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4599,
+      4490,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/11/797-Telecommunications-Lawful-Tariffs-Directive-No.-797.2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11323-telecommunications-lawful-tariffs-directive-no-797-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 435883,
+    "sha256": "f9b64b446f5efac31f8d43b338b3a85b5ec479a2bd36c0f7801c981f409d2ef0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11323,
+    "path": "/directives/telecommunications-lawful-tariffs-directive-no-797-2021/",
+    "featured_media": 34495,
+    "modified": "2025-05-13T07:50:08"
+  },
+  "paths": {
+    "dir": "directives/2021/11323-telecommunications-lawful-tariffs-directive-no-797-2021",
+    "pdf": "directives/2021/11323-telecommunications-lawful-tariffs-directive-no-797-2021/source.pdf",
+    "metadata": "directives/2021/11323-telecommunications-lawful-tariffs-directive-no-797-2021/metadata.json",
+    "text": "directives/2021/11323-telecommunications-lawful-tariffs-directive-no-797-2021/text.txt",
+    "content": "directives/2021/11323-telecommunications-lawful-tariffs-directive-no-797-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:07.678Z",
+  "content": {
+    "file": "directives/2021/11323-telecommunications-lawful-tariffs-directive-no-797-2021/content.txt",
+    "chars": 712
+  }
+}

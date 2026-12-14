@@ -1,0 +1,64 @@
+{
+  "id": 10066,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Wildlife Film Shooting (Directive No. 845/2014)",
+    "am": "የዱር እንስሳት ፊልም ቀረፃ (መመሪያ ቁጥር 845/2014)"
+  },
+  "document_number": "845/2014",
+  "date": "2021-10-11",
+  "date_ethiopian": "ሰኔ 1፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/wildlife-film-shooting-directive-no-845-2014/",
+    "canonical": "https://justice.gov.et/am/directives/wildlife-film-shooting-directive-no-845-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/845-%E1%8B%A8%E1%8B%B1%E1%88%AD-%E1%8A%A5%E1%8A%95%E1%88%B5%E1%88%B3%E1%89%B5-%E1%8D%8A%E1%88%8D%E1%88%9D-%E1%89%80%E1%88%A8%E1%8D%83-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-845.201411.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Forestry & Wildlife Conservation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4477,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/845-%E1%8B%A8%E1%8B%B1%E1%88%AD-%E1%8A%A5%E1%8A%95%E1%88%B5%E1%88%B3%E1%89%B5-%E1%8D%8A%E1%88%8D%E1%88%9D-%E1%89%80%E1%88%A8%E1%8D%83-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-845.201411.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10066-wildlife-film-shooting-directive-no-845-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 979654,
+    "sha256": "2614810b0af169d4ce346136f867e5be67c2d1671de83c9ed6ada9444b80c2d7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10066,
+    "path": "/directives/wildlife-film-shooting-directive-no-845-2014/",
+    "featured_media": 33903,
+    "modified": "2025-05-11T12:26:25"
+  },
+  "paths": {
+    "dir": "directives/2021/10066-wildlife-film-shooting-directive-no-845-2014",
+    "pdf": "directives/2021/10066-wildlife-film-shooting-directive-no-845-2014/source.pdf",
+    "metadata": "directives/2021/10066-wildlife-film-shooting-directive-no-845-2014/metadata.json",
+    "text": "directives/2021/10066-wildlife-film-shooting-directive-no-845-2014/text.txt",
+    "content": "directives/2021/10066-wildlife-film-shooting-directive-no-845-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:49.370Z",
+  "content": {
+    "file": "directives/2021/10066-wildlife-film-shooting-directive-no-845-2014/content.txt",
+    "chars": 582
+  }
+}

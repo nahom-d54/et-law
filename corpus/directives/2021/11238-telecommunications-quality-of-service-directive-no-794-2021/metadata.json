@@ -1,0 +1,66 @@
+{
+  "id": 11238,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Telecommunications Quality of Service Directive No. 794/2021",
+    "am": "የቴሌኮሙኒኬሽን የአገልግሎት ጥራት መመሪያ ቁጥር 794/2021"
+  },
+  "document_number": "794/2021",
+  "date": "2021-11-08",
+  "date_ethiopian": "ጥቅምት 29፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/telecommunications-quality-of-service-directive-no-794-2021/",
+    "canonical": "https://justice.gov.et/am/directives/telecommunications-quality-of-service-directive-no-794-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/11/794-Telecommunications-Quality-Of-Service-Directive-No.-794.2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Quality Control & Standards",
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      5398,
+      4469,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/11/794-Telecommunications-Quality-Of-Service-Directive-No.-794.2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11238-telecommunications-quality-of-service-directive-no-794-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 810699,
+    "sha256": "d4b476d6200553c59af2c276bad943e871fce5ae77745a354eacd0e1ef1fdadd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11238,
+    "path": "/directives/telecommunications-quality-of-service-directive-no-794-2021/",
+    "featured_media": 34476,
+    "modified": "2025-05-13T07:31:25"
+  },
+  "paths": {
+    "dir": "directives/2021/11238-telecommunications-quality-of-service-directive-no-794-2021",
+    "pdf": "directives/2021/11238-telecommunications-quality-of-service-directive-no-794-2021/source.pdf",
+    "metadata": "directives/2021/11238-telecommunications-quality-of-service-directive-no-794-2021/metadata.json",
+    "text": "directives/2021/11238-telecommunications-quality-of-service-directive-no-794-2021/text.txt",
+    "content": "directives/2021/11238-telecommunications-quality-of-service-directive-no-794-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:59.992Z",
+  "content": {
+    "file": "directives/2021/11238-telecommunications-quality-of-service-directive-no-794-2021/content.txt",
+    "chars": 944
+  }
+}

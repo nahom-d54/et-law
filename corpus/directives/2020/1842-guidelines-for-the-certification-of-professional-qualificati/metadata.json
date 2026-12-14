@@ -1,0 +1,60 @@
+{
+  "id": 1842,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Certification of Professional Qualifications in Heritage Conservation and Care (Directive No. 484/2013)",
+    "am": "የቅርስ ጥበቃና እንክብካቤ የሙያ ዘርፎች የብቃት ማረጋገጫ አሰጣጥ መመሪያ ቁጥር 484/2013"
+  },
+  "document_number": "484/2013",
+  "date": "2020-12-24",
+  "date_ethiopian": "ጥር 15፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-certification-of-professional-qualifications-in-heritage-conservation-and-care-directive-no-4848-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-certification-of-professional-qualifications-in-heritage-conservation-and-care-directive-no-4848-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-for-the-Certification-of-Professional-Qualifications-in-Heritage-Conservation-and-Care-Directive-No.-484-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National & World Heritage Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5403,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-for-the-Certification-of-Professional-Qualifications-in-Heritage-Conservation-and-Care-Directive-No.-484-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1842-guidelines-for-the-certification-of-professional-qualificati/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 558192,
+    "sha256": "3656092672372897979c0657a53c64b0ffef6f3f4ac6d6fc72e15f5f6a18383d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1842,
+    "path": "/directives/guidelines-for-the-certification-of-professional-qualifications-in-heritage-conservation-and-care-directive-no-4848-2013/",
+    "featured_media": 31698,
+    "modified": "2025-05-04T17:38:24"
+  },
+  "paths": {
+    "dir": "directives/2020/1842-guidelines-for-the-certification-of-professional-qualificati",
+    "pdf": "directives/2020/1842-guidelines-for-the-certification-of-professional-qualificati/source.pdf",
+    "metadata": "directives/2020/1842-guidelines-for-the-certification-of-professional-qualificati/metadata.json",
+    "text": "directives/2020/1842-guidelines-for-the-certification-of-professional-qualificati/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:31:05.633Z"
+}

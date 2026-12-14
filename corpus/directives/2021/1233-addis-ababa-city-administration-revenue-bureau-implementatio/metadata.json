@@ -1,0 +1,64 @@
+{
+  "id": 1233,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Revenue Bureau Implementation Guidelines for Miscellaneous Allowances and Hospitality Expenses (Directive No. 86/2014)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር ገቢዎች ቢሮ የልዩ ልዩ አበሎችና የመስተንግዶ ወጪ አፈፃፀም መመሪያ ቁጥር 86/2014"
+  },
+  "document_number": "86/2014",
+  "date": "2021-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-revenue-bureau-implementation-guidelines-for-miscellaneous-allowances-and-hospitality-expenses-directive-no-86-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-revenue-bureau-implementation-guidelines-for-miscellaneous-allowances-and-hospitality-expenses-directive-no-86-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Bureau-Implementation-Guidelines-for-Miscellaneous-Allowances-and-Hospitality-Expenses-Directive-No.-86-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4883,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Bureau-Implementation-Guidelines-for-Miscellaneous-Allowances-and-Hospitality-Expenses-Directive-No.-86-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1233-addis-ababa-city-administration-revenue-bureau-implementatio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 745634,
+    "sha256": "d996b16285b3189fba82d8f173c3aa3544179a61a1eac0774341893fdda312c7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1233,
+    "path": "/directives/addis-ababa-city-administration-revenue-bureau-implementation-guidelines-for-miscellaneous-allowances-and-hospitality-expenses-directive-no-86-2014/",
+    "featured_media": 34695,
+    "modified": "2025-05-14T14:08:20"
+  },
+  "paths": {
+    "dir": "directives/2021/1233-addis-ababa-city-administration-revenue-bureau-implementatio",
+    "pdf": "directives/2021/1233-addis-ababa-city-administration-revenue-bureau-implementatio/source.pdf",
+    "metadata": "directives/2021/1233-addis-ababa-city-administration-revenue-bureau-implementatio/metadata.json",
+    "text": "directives/2021/1233-addis-ababa-city-administration-revenue-bureau-implementatio/text.txt",
+    "content": "directives/2021/1233-addis-ababa-city-administration-revenue-bureau-implementatio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:16.869Z",
+  "content": {
+    "file": "directives/2021/1233-addis-ababa-city-administration-revenue-bureau-implementatio/content.txt",
+    "chars": 459
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 11138,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for Amendment of Retention and Utilization of Export Earnings and Inward Remittances (Directive No. 785/2021)",
+    "am": "ወደ ውጭ የሚላኩ ገቢዎችን ማቆየት እና ጥቅም ላይ ማዋልን ለማሻሻል መመሪያ እና ወደ ውስጥ የሚላክ ገንዘብ መመሪያ ቁጥር 785/2021"
+  },
+  "document_number": "785/2021",
+  "date": "2021-03-09",
+  "date_ethiopian": "የካቲት 30፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-amendment-of-retention-and-utilization-of-export-earnings-and-inward-remittances-directive-no-785-2021/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-amendment-of-retention-and-utilization-of-export-earnings-and-inward-remittances-directive-no-785-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/03/785-Directive-For-Amendment-Of-Retention-And-Utilization-Of-Export-Earnings-And-Inward-Remittances-Directive-No.-785.2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/03/785-Directive-For-Amendment-Of-Retention-And-Utilization-Of-Export-Earnings-And-Inward-Remittances-Directive-No.-785.2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11138-directive-for-amendment-of-retention-and-utilization-of-expo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 330108,
+    "sha256": "51428bac53f22b9388e4b38ca6ec79550852bf1213286f383b6bb3eebf2ee022"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11138,
+    "path": "/directives/directive-for-amendment-of-retention-and-utilization-of-export-earnings-and-inward-remittances-directive-no-785-2021/",
+    "featured_media": 11183,
+    "modified": "2025-05-11T23:41:44"
+  },
+  "paths": {
+    "dir": "directives/2021/11138-directive-for-amendment-of-retention-and-utilization-of-expo",
+    "pdf": "directives/2021/11138-directive-for-amendment-of-retention-and-utilization-of-expo/source.pdf",
+    "metadata": "directives/2021/11138-directive-for-amendment-of-retention-and-utilization-of-expo/metadata.json",
+    "text": "directives/2021/11138-directive-for-amendment-of-retention-and-utilization-of-expo/text.txt",
+    "content": "directives/2021/11138-directive-for-amendment-of-retention-and-utilization-of-expo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:08.546Z",
+  "content": {
+    "file": "directives/2021/11138-directive-for-amendment-of-retention-and-utilization-of-expo/content.txt",
+    "chars": 351
+  }
+}

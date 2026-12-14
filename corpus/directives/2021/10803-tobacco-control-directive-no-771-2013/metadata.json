@@ -1,0 +1,66 @@
+{
+  "id": 10803,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Tobacco Control Directive No. 771/2013",
+    "am": "የትምባሆ ቁጥጥር መመሪያ ቁጥር 771/2013"
+  },
+  "document_number": "771/2013",
+  "date": "2021-04-13",
+  "date_ethiopian": "ሚያዝያ 5፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/tobacco-control-directive-no-771-2013/",
+    "canonical": "https://justice.gov.et/am/directives/tobacco-control-directive-no-771-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/04/Tobacco-Control-Directive-No.-771-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Public Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4438,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/04/Tobacco-Control-Directive-No.-771-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10803-tobacco-control-directive-no-771-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 410547,
+    "sha256": "552c169f60139dd515baab8c6d3039bbdcacf4ca01eb6a14836b8f42d4ff2400"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10803,
+    "path": "/directives/tobacco-control-directive-no-771-2013/",
+    "featured_media": 34075,
+    "modified": "2025-05-11T22:59:44"
+  },
+  "paths": {
+    "dir": "directives/2021/10803-tobacco-control-directive-no-771-2013",
+    "pdf": "directives/2021/10803-tobacco-control-directive-no-771-2013/source.pdf",
+    "metadata": "directives/2021/10803-tobacco-control-directive-no-771-2013/metadata.json",
+    "text": "directives/2021/10803-tobacco-control-directive-no-771-2013/text.txt",
+    "content": "directives/2021/10803-tobacco-control-directive-no-771-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:11.012Z",
+  "content": {
+    "file": "directives/2021/10803-tobacco-control-directive-no-771-2013/content.txt",
+    "chars": 617
+  }
+}

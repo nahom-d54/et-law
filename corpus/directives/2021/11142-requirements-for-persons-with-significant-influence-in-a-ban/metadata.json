@@ -1,0 +1,66 @@
+{
+  "id": 11142,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Requirements for Persons With Significant Influence in a Bank (2nd Replacement) (Directive No. 789/2021)",
+    "am": "በባንክ ውስጥ ጉልህ ተጽዕኖ ላላቸው ሰዎች የሚያስፈልጋቸው መስፈርቶች (2ኛ መተካት) (መመሪያ ቁጥር 789/2021)"
+  },
+  "document_number": "789/2021",
+  "date": "2021-06-15",
+  "date_ethiopian": "ሰኔ 8፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/requirements-for-persons-with-significant-influence-in-a-bank-2nd-replacement-directive-no-789-2021/",
+    "canonical": "https://justice.gov.et/am/directives/requirements-for-persons-with-significant-influence-in-a-bank-2nd-replacement-directive-no-789-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/06/789-Requirements-For-Persons-With-Significant-Influence-In-A-Bank-2nd-Replacement-Directive-No.-789.2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4552,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/06/789-Requirements-For-Persons-With-Significant-Influence-In-A-Bank-2nd-Replacement-Directive-No.-789.2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11142-requirements-for-persons-with-significant-influence-in-a-ban/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1042043,
+    "sha256": "a0980104d8f18a152c472e9c41c05e9b15e05790e4c3bc73426e81c1fe5721e2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11142,
+    "path": "/directives/requirements-for-persons-with-significant-influence-in-a-bank-2nd-replacement-directive-no-789-2021/",
+    "featured_media": 11200,
+    "modified": "2025-05-11T23:47:49"
+  },
+  "paths": {
+    "dir": "directives/2021/11142-requirements-for-persons-with-significant-influence-in-a-ban",
+    "pdf": "directives/2021/11142-requirements-for-persons-with-significant-influence-in-a-ban/source.pdf",
+    "metadata": "directives/2021/11142-requirements-for-persons-with-significant-influence-in-a-ban/metadata.json",
+    "text": "directives/2021/11142-requirements-for-persons-with-significant-influence-in-a-ban/text.txt",
+    "content": "directives/2021/11142-requirements-for-persons-with-significant-influence-in-a-ban/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:20.765Z",
+  "content": {
+    "file": "directives/2021/11142-requirements-for-persons-with-significant-influence-in-a-ban/content.txt",
+    "chars": 842
+  }
+}

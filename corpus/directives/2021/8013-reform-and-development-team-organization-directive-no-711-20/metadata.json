@@ -1,0 +1,66 @@
+{
+  "id": 8013,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Reform and Development Team Organization Directive No. 711/2013",
+    "am": "የለውጥና የልማት ቡድን አደረጃጀት መመሪያ ቁጥር 711/2013"
+  },
+  "document_number": "711/2013",
+  "date": "2021-02-16",
+  "date_ethiopian": "የካቲት 9፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/reform-and-development-team-organization-directive-no-711-2013/",
+    "canonical": "https://justice.gov.et/am/directives/reform-and-development-team-organization-directive-no-711-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Reform-and-Development-Team-Organization-Directive-No.-7112013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Reform-and-Development-Team-Organization-Directive-No.-7112013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/8013-reform-and-development-team-organization-directive-no-711-20/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 36421894,
+    "sha256": "008416d4c94d50c68338e4cd505df55c18f7b21c6c0dc2dfe8124245dd37e395"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8013,
+    "path": "/directives/reform-and-development-team-organization-directive-no-711-2013/",
+    "featured_media": 33995,
+    "modified": "2025-05-11T18:54:42"
+  },
+  "paths": {
+    "dir": "directives/2021/8013-reform-and-development-team-organization-directive-no-711-20",
+    "pdf": "directives/2021/8013-reform-and-development-team-organization-directive-no-711-20/source.pdf",
+    "metadata": "directives/2021/8013-reform-and-development-team-organization-directive-no-711-20/metadata.json",
+    "text": "directives/2021/8013-reform-and-development-team-organization-directive-no-711-20/text.txt",
+    "content": "directives/2021/8013-reform-and-development-team-organization-directive-no-711-20/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:31.810Z",
+  "content": {
+    "file": "directives/2021/8013-reform-and-development-team-organization-directive-no-711-20/content.txt",
+    "chars": 1184
+  }
+}

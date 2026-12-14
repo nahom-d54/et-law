@@ -1,0 +1,66 @@
+{
+  "id": 1719,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Food Salt Control Guide (Directive No. 361/2013)",
+    "am": "የምግብ ጨው ቁጥጥር መመሪያ ቁጥር 361/2013"
+  },
+  "document_number": "361/2013",
+  "date": "2020-02-20",
+  "date_ethiopian": "የካቲት 14፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/food-salt-control-guide-directive-no-361-2013/",
+    "canonical": "https://justice.gov.et/am/directives/food-salt-control-guide-directive-no-361-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/02/Food-Salt-Control-Guide-Directive-No.-361-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Food & Nutrition",
+      "Health & Safety"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4774,
+      4572,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/02/Food-Salt-Control-Guide-Directive-No.-361-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1719-food-salt-control-guide-directive-no-361-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 534663,
+    "sha256": "8a7370b401b978d506a1f6d7486fe880a6fdc32ec15de2d3cf903da34b175aa7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1719,
+    "path": "/directives/food-salt-control-guide-directive-no-361-2013/",
+    "featured_media": 23694,
+    "modified": "2025-04-10T02:27:28"
+  },
+  "paths": {
+    "dir": "directives/2020/1719-food-salt-control-guide-directive-no-361-2013",
+    "pdf": "directives/2020/1719-food-salt-control-guide-directive-no-361-2013/source.pdf",
+    "metadata": "directives/2020/1719-food-salt-control-guide-directive-no-361-2013/metadata.json",
+    "text": "directives/2020/1719-food-salt-control-guide-directive-no-361-2013/text.txt",
+    "content": "directives/2020/1719-food-salt-control-guide-directive-no-361-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:13.397Z",
+  "content": {
+    "file": "directives/2020/1719-food-salt-control-guide-directive-no-361-2013/content.txt",
+    "chars": 349
+  }
+}

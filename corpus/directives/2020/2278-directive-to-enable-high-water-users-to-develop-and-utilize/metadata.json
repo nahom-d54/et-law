@@ -1,0 +1,64 @@
+{
+  "id": 2278,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive to Enable High Water Users to Develop and Utilize Their Own Alternative Water Sources (Directive No. 8/2012)",
+    "am": "ከፍተኛ የውሃ ተጠቃሚ ደንበኞች የራሳቸውን አማራጭ የውሃ መገኛዎችን አጎልብተው እንዲጠቀሙ የሚያስችል መመሪያ ቁጥር 8/2012"
+  },
+  "document_number": "8/2012",
+  "date": "2020-10-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-to-enable-high-water-users-to-develop-and-utilize-their-own-alternative-water-sources-directive-no-8-2012/",
+    "canonical": "https://justice.gov.et/am/directives/directive-to-enable-high-water-users-to-develop-and-utilize-their-own-alternative-water-sources-directive-no-8-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/10/Directive-to-Enable-High-Water-Users-to-Develop-and-Utilize-Their-Own-Alternative-Water-Sources-Directive-No.-8-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Water & Natural Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4478,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/10/Directive-to-Enable-High-Water-Users-to-Develop-and-Utilize-Their-Own-Alternative-Water-Sources-Directive-No.-8-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/2278-directive-to-enable-high-water-users-to-develop-and-utilize/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 375053,
+    "sha256": "1c124c4442ea9ba433c54360b540c39eaa144c7d097720071dc71f03fe879c34"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 2278,
+    "path": "/directives/directive-to-enable-high-water-users-to-develop-and-utilize-their-own-alternative-water-sources-directive-no-8-2012/",
+    "featured_media": 32839,
+    "modified": "2025-05-06T20:33:17"
+  },
+  "paths": {
+    "dir": "directives/2020/2278-directive-to-enable-high-water-users-to-develop-and-utilize",
+    "pdf": "directives/2020/2278-directive-to-enable-high-water-users-to-develop-and-utilize/source.pdf",
+    "metadata": "directives/2020/2278-directive-to-enable-high-water-users-to-develop-and-utilize/metadata.json",
+    "text": "directives/2020/2278-directive-to-enable-high-water-users-to-develop-and-utilize/text.txt",
+    "content": "directives/2020/2278-directive-to-enable-high-water-users-to-develop-and-utilize/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:18.190Z",
+  "content": {
+    "file": "directives/2020/2278-directive-to-enable-high-water-users-to-develop-and-utilize/content.txt",
+    "chars": 750
+  }
+}

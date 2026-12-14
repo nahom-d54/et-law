@@ -1,0 +1,64 @@
+{
+  "id": 11237,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Telecommunications Infrastructure Sharing And Collocation Directive No. 793/2013 Explanation",
+    "am": "የቴሌኮሙኒኬሽን መሠረተ ልማት መጋራት እና ኮሌክሽን መመሪያ ቁጥር 793/2013 ማብራሪያ"
+  },
+  "document_number": "793/2013",
+  "date": "2021-11-08",
+  "date_ethiopian": "ጥቅምት 29፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/telecommunications-infrastructure-sharing-and-collocation-directive-no-793-2013-explanation/",
+    "canonical": "https://justice.gov.et/am/directives/telecommunications-infrastructure-sharing-and-collocation-directive-no-793-2013-explanation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/11/Telecommunications-Infrastructure-Sharing-And-Collocation-Directive-No.-793-2013-Explanation.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4469,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/11/Telecommunications-Infrastructure-Sharing-And-Collocation-Directive-No.-793-2013-Explanation.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11237-telecommunications-infrastructure-sharing-and-collocation-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1144364,
+    "sha256": "afbed1fb4ebeb4155f82631997ab86140e4693314ff400c168c4f3f5a2a4138f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11237,
+    "path": "/directives/telecommunications-infrastructure-sharing-and-collocation-directive-no-793-2013-explanation/",
+    "featured_media": 34467,
+    "modified": "2025-05-13T07:23:12"
+  },
+  "paths": {
+    "dir": "directives/2021/11237-telecommunications-infrastructure-sharing-and-collocation-di",
+    "pdf": "directives/2021/11237-telecommunications-infrastructure-sharing-and-collocation-di/source.pdf",
+    "metadata": "directives/2021/11237-telecommunications-infrastructure-sharing-and-collocation-di/metadata.json",
+    "text": "directives/2021/11237-telecommunications-infrastructure-sharing-and-collocation-di/text.txt",
+    "content": "directives/2021/11237-telecommunications-infrastructure-sharing-and-collocation-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:59.732Z",
+  "content": {
+    "file": "directives/2021/11237-telecommunications-infrastructure-sharing-and-collocation-di/content.txt",
+    "chars": 533
+  }
+}

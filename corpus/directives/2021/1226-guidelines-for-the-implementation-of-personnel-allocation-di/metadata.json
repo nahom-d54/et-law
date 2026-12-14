@@ -1,0 +1,64 @@
+{
+  "id": 1226,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Implementation of Personnel Allocation (Directive No. 79/2014)",
+    "am": "የሠራተኞች ድልድል አፈፃፀም መመሪያ ቁጥር 79/2014"
+  },
+  "document_number": "79/2014",
+  "date": "2021-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-implementation-of-personnel-allocation-directive-no-79-2014/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-implementation-of-personnel-allocation-directive-no-79-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/10/Guidelines-for-the-Implementation-of-Personnel-Allocation-Directive-No.-79-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/10/Guidelines-for-the-Implementation-of-Personnel-Allocation-Directive-No.-79-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1226-guidelines-for-the-implementation-of-personnel-allocation-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 649071,
+    "sha256": "f75c2e057dcdb4f97dcf7f279d92c30b58c721f69a06c8524ad3bd4c4d030e37"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1226,
+    "path": "/directives/guidelines-for-the-implementation-of-personnel-allocation-directive-no-79-2014/",
+    "featured_media": 13868,
+    "modified": "2025-04-28T23:42:17"
+  },
+  "paths": {
+    "dir": "directives/2021/1226-guidelines-for-the-implementation-of-personnel-allocation-di",
+    "pdf": "directives/2021/1226-guidelines-for-the-implementation-of-personnel-allocation-di/source.pdf",
+    "metadata": "directives/2021/1226-guidelines-for-the-implementation-of-personnel-allocation-di/metadata.json",
+    "text": "directives/2021/1226-guidelines-for-the-implementation-of-personnel-allocation-di/text.txt",
+    "content": "directives/2021/1226-guidelines-for-the-implementation-of-personnel-allocation-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:45.775Z",
+  "content": {
+    "file": "directives/2021/1226-guidelines-for-the-implementation-of-personnel-allocation-di/content.txt",
+    "chars": 557
+  }
+}

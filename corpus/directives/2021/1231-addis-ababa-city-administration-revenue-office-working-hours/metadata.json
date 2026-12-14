@@ -1,0 +1,64 @@
+{
+  "id": 1231,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Revenue Office Working Hours and Various Permits (Directive No. 84/2014)",
+    "am": "የአዲስ አበባ ከተማ ከተማ አስተዳደር ገቢዎች ቢሮ የስራ ሰዓትና ልዩ ልዩ ፈቃዶች መመሪያ ቁጥር 84/2014"
+  },
+  "document_number": "84/2014",
+  "date": "2021-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-revenue-office-working-hours-and-various-permits-directive-no-84-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-revenue-office-working-hours-and-various-permits-directive-no-84-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Office-Working-Hours-and-Various-Permits-Directive-No.-84-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Office-Working-Hours-and-Various-Permits-Directive-No.-84-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1231-addis-ababa-city-administration-revenue-office-working-hours/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 300741,
+    "sha256": "77968a5d9b39dd11ef88007bbbd4bacc0e55175f21ffb011ca21a36bb526f437"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1231,
+    "path": "/directives/addis-ababa-city-administration-revenue-office-working-hours-and-various-permits-directive-no-84-2014/",
+    "featured_media": 33336,
+    "modified": "2025-05-07T23:28:59"
+  },
+  "paths": {
+    "dir": "directives/2021/1231-addis-ababa-city-administration-revenue-office-working-hours",
+    "pdf": "directives/2021/1231-addis-ababa-city-administration-revenue-office-working-hours/source.pdf",
+    "metadata": "directives/2021/1231-addis-ababa-city-administration-revenue-office-working-hours/metadata.json",
+    "text": "directives/2021/1231-addis-ababa-city-administration-revenue-office-working-hours/text.txt",
+    "content": "directives/2021/1231-addis-ababa-city-administration-revenue-office-working-hours/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:14.764Z",
+  "content": {
+    "file": "directives/2021/1231-addis-ababa-city-administration-revenue-office-working-hours/content.txt",
+    "chars": 460
+  }
+}

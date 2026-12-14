@@ -1,0 +1,66 @@
+{
+  "id": 1551,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing and Supervision of Banking Business Legal Reserve (Directive No. 198/2021)",
+    "am": "የባንክ ንግድ ህጋዊ መጠባበቂያ ፈቃድ እና ቁጥጥር (መመሪያ ቁጥር 198/2021)"
+  },
+  "document_number": "198/2021",
+  "date": "2021-12-02",
+  "date_ethiopian": "ኅዳር 23፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-and-supervision-of-banking-business-legal-reserve-directive-no-198-2021/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-and-supervision-of-banking-business-legal-reserve-directive-no-198-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/12/Licensing-and-Supervision-of-Banking-Business-Legal-Reserve-Directive-No.-198-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4770,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/12/Licensing-and-Supervision-of-Banking-Business-Legal-Reserve-Directive-No.-198-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1551-licensing-and-supervision-of-banking-business-legal-reserve/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 166505,
+    "sha256": "14f90d4dae86ed2f5ee381af0dbf57d44a79ce411ede32f2da3344351ab5ac56"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1551,
+    "path": "/directives/licensing-and-supervision-of-banking-business-legal-reserve-directive-no-198-2021/",
+    "featured_media": 23927,
+    "modified": "2025-04-10T12:03:52"
+  },
+  "paths": {
+    "dir": "directives/2021/1551-licensing-and-supervision-of-banking-business-legal-reserve",
+    "pdf": "directives/2021/1551-licensing-and-supervision-of-banking-business-legal-reserve/source.pdf",
+    "metadata": "directives/2021/1551-licensing-and-supervision-of-banking-business-legal-reserve/metadata.json",
+    "text": "directives/2021/1551-licensing-and-supervision-of-banking-business-legal-reserve/text.txt",
+    "content": "directives/2021/1551-licensing-and-supervision-of-banking-business-legal-reserve/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:15.296Z",
+  "content": {
+    "file": "directives/2021/1551-licensing-and-supervision-of-banking-business-legal-reserve/content.txt",
+    "chars": 266
+  }
+}

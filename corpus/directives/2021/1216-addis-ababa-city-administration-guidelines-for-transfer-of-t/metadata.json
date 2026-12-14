@@ -1,0 +1,66 @@
+{
+  "id": 1216,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Guidelines for Transfer of Teachers, Principals, Vice Principals and Supervisors (Directive No. 69/2013)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር የመምህራን፣ ርዕሳነ መምህራን፣ ምክትል ርዕሳነ መምህራንና ሱፐርቫይዘሮች ዝውውር አፈጻጸም የወጣ መመሪያ ቁጥር 69/2013"
+  },
+  "document_number": "69/2013",
+  "date": "2021-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-guidelines-for-transfer-of-teachers-principals-vice-principals-and-supervisors-directive-no-69-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-guidelines-for-transfer-of-teachers-principals-vice-principals-and-supervisors-directive-no-69-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/Addis-Ababa-City-Administration-Guidelines-for-Transfer-of-Teachers-Principals-Vice-Principals-and-Supervisors-Directive-No.-69-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/Addis-Ababa-City-Administration-Guidelines-for-Transfer-of-Teachers-Principals-Vice-Principals-and-Supervisors-Directive-No.-69-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1216-addis-ababa-city-administration-guidelines-for-transfer-of-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 293459,
+    "sha256": "09520b386ae9f479d66cb65e191a9415a764ced2811958b69f0e7f2dae490e69"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1216,
+    "path": "/directives/addis-ababa-city-administration-guidelines-for-transfer-of-teachers-principals-vice-principals-and-supervisors-directive-no-69-2013/",
+    "featured_media": 13866,
+    "modified": "2025-04-28T23:23:17"
+  },
+  "paths": {
+    "dir": "directives/2021/1216-addis-ababa-city-administration-guidelines-for-transfer-of-t",
+    "pdf": "directives/2021/1216-addis-ababa-city-administration-guidelines-for-transfer-of-t/source.pdf",
+    "metadata": "directives/2021/1216-addis-ababa-city-administration-guidelines-for-transfer-of-t/metadata.json",
+    "text": "directives/2021/1216-addis-ababa-city-administration-guidelines-for-transfer-of-t/text.txt",
+    "content": "directives/2021/1216-addis-ababa-city-administration-guidelines-for-transfer-of-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:29.937Z",
+  "content": {
+    "file": "directives/2021/1216-addis-ababa-city-administration-guidelines-for-transfer-of-t/content.txt",
+    "chars": 790
+  }
+}

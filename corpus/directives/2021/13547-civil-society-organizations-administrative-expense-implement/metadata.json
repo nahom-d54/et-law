@@ -1,0 +1,60 @@
+{
+  "id": 13547,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Civil Society Organizations’ Administrative Expense Implementation Directive No. 847/2014",
+    "am": "የሲቪል ማኅበረሰብ ድርጅቶች የአስተዳደር ወጪ አፈጻጸም መመሪያ ቁጥር 847/2014"
+  },
+  "document_number": "847/2014",
+  "date": "2021-11-06",
+  "date_ethiopian": "ጥቅምት 26፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/civil-society-organizations-administrative-expense-implementation-directive-no-847-2014-2/",
+    "canonical": "https://justice.gov.et/am/directives/civil-society-organizations-administrative-expense-implementation-directive-no-847-2014-2/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4770,
+      4883,
+      4413,
+      4206
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13547,
+    "path": "/directives/civil-society-organizations-administrative-expense-implementation-directive-no-847-2014-2/",
+    "featured_media": null,
+    "modified": "2025-04-04T04:28:35"
+  },
+  "paths": {
+    "dir": "directives/2021/13547-civil-society-organizations-administrative-expense-implement",
+    "pdf": "directives/2021/13547-civil-society-organizations-administrative-expense-implement/source.pdf",
+    "metadata": "directives/2021/13547-civil-society-organizations-administrative-expense-implement/metadata.json",
+    "text": "directives/2021/13547-civil-society-organizations-administrative-expense-implement/text.txt",
+    "content": "directives/2021/13547-civil-society-organizations-administrative-expense-implement/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:55.412Z",
+  "content": {
+    "file": "directives/2021/13547-civil-society-organizations-administrative-expense-implement/content.txt",
+    "chars": 2417
+  },
+  "attachment_error": "no PDF available"
+}

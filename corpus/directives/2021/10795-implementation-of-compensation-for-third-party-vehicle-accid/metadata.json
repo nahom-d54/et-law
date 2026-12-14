@@ -1,0 +1,66 @@
+{
+  "id": 10795,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Insurance Fund Management Agency Vehicle Accident Third Party Insurance Insurance Contract and Compensation Implementation (Directive No. 767/2013) (Amendment)",
+    "am": "የመድን ፈንድ አስተዳደር ኤጀንሲ የተሽከርካሪ አደጋ የሶስተኛ ወገን መድን የመድን ውልና የካሣ አፈፃፀም መመሪያ ቁጥር 767/2013 (ማሻሻያ)"
+  },
+  "document_number": "767/2013",
+  "date": "2021-03-16",
+  "date_ethiopian": "መጋቢት 7፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-of-compensation-for-third-party-vehicle-accident-insurance-fraud-by-the-mining-fund-administration-agency-directive-no-767-2013-amendment/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-of-compensation-for-third-party-vehicle-accident-insurance-fraud-by-the-mining-fund-administration-agency-directive-no-767-2013-amendment/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/03/Insurance-Fund-Management-Agency-Vehicle-Accident-Third-Party-Insurance-Insurance-Contract-and-Compensation-Implementation-Directive-No.-767-2013-Amendment.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations",
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4452,
+      37520,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/03/Insurance-Fund-Management-Agency-Vehicle-Accident-Third-Party-Insurance-Insurance-Contract-and-Compensation-Implementation-Directive-No.-767-2013-Amendment.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10795-implementation-of-compensation-for-third-party-vehicle-accid/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 833442,
+    "sha256": "5ff41fc7008a56b8e9b771db52701ed33032671d39bbc2acc819aeb5f9a0700c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10795,
+    "path": "/directives/implementation-of-compensation-for-third-party-vehicle-accident-insurance-fraud-by-the-mining-fund-administration-agency-directive-no-767-2013-amendment/",
+    "featured_media": 34065,
+    "modified": "2025-05-11T22:43:39"
+  },
+  "paths": {
+    "dir": "directives/2021/10795-implementation-of-compensation-for-third-party-vehicle-accid",
+    "pdf": "directives/2021/10795-implementation-of-compensation-for-third-party-vehicle-accid/source.pdf",
+    "metadata": "directives/2021/10795-implementation-of-compensation-for-third-party-vehicle-accid/metadata.json",
+    "text": "directives/2021/10795-implementation-of-compensation-for-third-party-vehicle-accid/text.txt",
+    "content": "directives/2021/10795-implementation-of-compensation-for-third-party-vehicle-accid/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:10.158Z",
+  "content": {
+    "file": "directives/2021/10795-implementation-of-compensation-for-third-party-vehicle-accid/content.txt",
+    "chars": 207
+  }
+}

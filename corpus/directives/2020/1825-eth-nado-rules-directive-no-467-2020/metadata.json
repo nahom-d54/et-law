@@ -1,0 +1,64 @@
+{
+  "id": 1825,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "ETH-NADO Rules (Directive No. 467/2020)",
+    "am": "ETH-NADO ደንቦች (መመሪያ ቁጥር 467/2020)"
+  },
+  "document_number": "467/2020",
+  "date": "2020-10-01",
+  "date_ethiopian": "መስከረም 21፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/eth-nado-rules-directive-no-467-2020/",
+    "canonical": "https://justice.gov.et/am/directives/eth-nado-rules-directive-no-467-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/10/ETH-NADO-Rules-Directive-No.-4652020-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/10/ETH-NADO-Rules-Directive-No.-4652020-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1825-eth-nado-rules-directive-no-467-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 878155,
+    "sha256": "ff464b21635ba617c0bcdfd4944e8a69d9dffd09a3a92fda220816756e819090"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1825,
+    "path": "/directives/eth-nado-rules-directive-no-467-2020/",
+    "featured_media": 32720,
+    "modified": "2025-05-06T11:02:04"
+  },
+  "paths": {
+    "dir": "directives/2020/1825-eth-nado-rules-directive-no-467-2020",
+    "pdf": "directives/2020/1825-eth-nado-rules-directive-no-467-2020/source.pdf",
+    "metadata": "directives/2020/1825-eth-nado-rules-directive-no-467-2020/metadata.json",
+    "text": "directives/2020/1825-eth-nado-rules-directive-no-467-2020/text.txt",
+    "content": "directives/2020/1825-eth-nado-rules-directive-no-467-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:14.547Z",
+  "content": {
+    "file": "directives/2020/1825-eth-nado-rules-directive-no-467-2020/content.txt",
+    "chars": 1986
+  }
+}

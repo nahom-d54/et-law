@@ -1,0 +1,64 @@
+{
+  "id": 1543,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Cheque Account Operation Directive No. 190/2021",
+    "am": "የቼክ ሂሳብ አሰራር መመሪያ ቁጥር 190/2021"
+  },
+  "document_number": "190/2021",
+  "date": "2021-12-01",
+  "date_ethiopian": "ኅዳር 22፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/cheque-account-operation-directives-no-190-2021/",
+    "canonical": "https://justice.gov.et/am/directives/cheque-account-operation-directives-no-190-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/12/Cheque-Account-Operation-Directives-No.-190-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/12/Cheque-Account-Operation-Directives-No.-190-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1543-cheque-account-operation-directives-no-190-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1209109,
+    "sha256": "a995741ba1520e98cb9be901d6a3fdd9d44bed06b0a1b3c56d5444a26e1b08ce"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1543,
+    "path": "/directives/cheque-account-operation-directives-no-190-2021/",
+    "featured_media": 23906,
+    "modified": "2025-04-10T11:46:31"
+  },
+  "paths": {
+    "dir": "directives/2021/1543-cheque-account-operation-directives-no-190-2021",
+    "pdf": "directives/2021/1543-cheque-account-operation-directives-no-190-2021/source.pdf",
+    "metadata": "directives/2021/1543-cheque-account-operation-directives-no-190-2021/metadata.json",
+    "text": "directives/2021/1543-cheque-account-operation-directives-no-190-2021/text.txt",
+    "content": "directives/2021/1543-cheque-account-operation-directives-no-190-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:11.334Z",
+  "content": {
+    "file": "directives/2021/1543-cheque-account-operation-directives-no-190-2021/content.txt",
+    "chars": 767
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1108,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Primary and Secondary School Principals and Deputy Principals Allocation Implementation Directive No. 20/2013",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር የመጀመሪያ ደረጃና ሁለተኛ ደረጃ ት/ቤት ዋና ር/መምህራንና ም/ር/መምህራን የድልድል አፈጻጸም መመሪያ ቁጥር 20/2013"
+  },
+  "document_number": "20/2013",
+  "date": "2021-08-26",
+  "date_ethiopian": "ነሐሴ 20፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-primary-and-secondary-school-principals-and-deputy-principals-allocation-implementation-directive-no-20-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-primary-and-secondary-school-principals-and-deputy-principals-allocation-implementation-directive-no-20-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/Addis-Ababa-City-Administration-Primary-and-Secondary-School-Principals-and-Deputy-Principals-Allocation-Implementation-Directive-No.-20-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4552,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/Addis-Ababa-City-Administration-Primary-and-Secondary-School-Principals-and-Deputy-Principals-Allocation-Implementation-Directive-No.-20-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1108-addis-ababa-city-administration-primary-and-secondary-school/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 473273,
+    "sha256": "155663898b1ab25377c2e3077439cb63a567439924029edc2102901304984bbc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1108,
+    "path": "/directives/addis-ababa-city-administration-primary-and-secondary-school-principals-and-deputy-principals-allocation-implementation-directive-no-20-2013/",
+    "featured_media": 32869,
+    "modified": "2025-05-06T21:00:46"
+  },
+  "paths": {
+    "dir": "directives/2021/1108-addis-ababa-city-administration-primary-and-secondary-school",
+    "pdf": "directives/2021/1108-addis-ababa-city-administration-primary-and-secondary-school/source.pdf",
+    "metadata": "directives/2021/1108-addis-ababa-city-administration-primary-and-secondary-school/metadata.json",
+    "text": "directives/2021/1108-addis-ababa-city-administration-primary-and-secondary-school/text.txt",
+    "content": "directives/2021/1108-addis-ababa-city-administration-primary-and-secondary-school/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:33.320Z",
+  "content": {
+    "file": "directives/2021/1108-addis-ababa-city-administration-primary-and-secondary-school/content.txt",
+    "chars": 670
+  }
+}

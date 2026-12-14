@@ -1,0 +1,66 @@
+{
+  "id": 6759,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Education and Training for Employees of the Ethiopian Intellectual Property Office (Directive No. 646/2013)",
+    "am": "የኢትዮጵያ አእምሮአዊ ንብረት ጽሕፈት ቤት ሠራተኞች የትምህርትና ስልጠና (መመሪያ ቁጥር 646/2013)"
+  },
+  "document_number": "646/2013",
+  "date": "2020-07-28",
+  "date_ethiopian": "ሐምሌ 21፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/education-and-training-for-employees-of-the-ethiopian-intellectual-property-office-directive-no-646-2013/",
+    "canonical": "https://justice.gov.et/am/directives/education-and-training-for-employees-of-the-ethiopian-intellectual-property-office-directive-no-646-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/07/Education-and-Training-for-Employees-of-the-Ethiopian-Intellectual-Property-Office-Directive-No.-646-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Education & Training"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4590,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/07/Education-and-Training-for-Employees-of-the-Ethiopian-Intellectual-Property-Office-Directive-No.-646-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/6759-education-and-training-for-employees-of-the-ethiopian-intell/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1291522,
+    "sha256": "221340b63e35b2c1a932ffa73b8a07f532e28c96cff7f621cafa83ced43fae1e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6759,
+    "path": "/directives/education-and-training-for-employees-of-the-ethiopian-intellectual-property-office-directive-no-646-2013/",
+    "featured_media": 33958,
+    "modified": "2025-05-11T15:33:16"
+  },
+  "paths": {
+    "dir": "directives/2020/6759-education-and-training-for-employees-of-the-ethiopian-intell",
+    "pdf": "directives/2020/6759-education-and-training-for-employees-of-the-ethiopian-intell/source.pdf",
+    "metadata": "directives/2020/6759-education-and-training-for-employees-of-the-ethiopian-intell/metadata.json",
+    "text": "directives/2020/6759-education-and-training-for-employees-of-the-ethiopian-intell/text.txt",
+    "content": "directives/2020/6759-education-and-training-for-employees-of-the-ethiopian-intell/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:41.990Z",
+  "content": {
+    "file": "directives/2020/6759-education-and-training-for-employees-of-the-ethiopian-intell/content.txt",
+    "chars": 157
+  }
+}

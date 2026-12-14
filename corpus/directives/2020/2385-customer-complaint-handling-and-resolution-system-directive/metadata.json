@@ -1,0 +1,66 @@
+{
+  "id": 2385,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Customer Complaint Handling and Resolution System Directive No. 2/2012",
+    "am": "የተገልጋዮች ቅሬታ አቀራረብ አያያዝ እና አፈታት ሥርዓት መመሪያ ቁጥር 2/2012"
+  },
+  "document_number": "2/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/customer-complaint-handling-and-resolution-system-directive-no-2-2012/",
+    "canonical": "https://justice.gov.et/am/directives/customer-complaint-handling-and-resolution-system-directive-no-2-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Customer-Complaint-Handling-and-Resolution-System-Directive-No.-2-2012-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Arbitration & Mediation",
+      "Consumer Protection"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4466,
+      4451,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Customer-Complaint-Handling-and-Resolution-System-Directive-No.-2-2012-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/2385-customer-complaint-handling-and-resolution-system-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1071701,
+    "sha256": "d64aaff5dfcf1158757dcdb6f7935ee596114fef2ce832515868d66422f15b48"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 2385,
+    "path": "/directives/customer-complaint-handling-and-resolution-system-directive-no-2-2012/",
+    "featured_media": 32821,
+    "modified": "2025-05-06T20:18:04"
+  },
+  "paths": {
+    "dir": "directives/2020/2385-customer-complaint-handling-and-resolution-system-directive",
+    "pdf": "directives/2020/2385-customer-complaint-handling-and-resolution-system-directive/source.pdf",
+    "metadata": "directives/2020/2385-customer-complaint-handling-and-resolution-system-directive/metadata.json",
+    "text": "directives/2020/2385-customer-complaint-handling-and-resolution-system-directive/text.txt",
+    "content": "directives/2020/2385-customer-complaint-handling-and-resolution-system-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:52.419Z",
+  "content": {
+    "file": "directives/2020/2385-customer-complaint-handling-and-resolution-system-directive/content.txt",
+    "chars": 466
+  }
+}

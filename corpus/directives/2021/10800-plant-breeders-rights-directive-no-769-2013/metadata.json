@@ -1,0 +1,66 @@
+{
+  "id": 10800,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Plant Breeder's Rights Directive No. 769/2013",
+    "am": "የዕጽዋት አዳቃይ መብት መመሪያ ቁጥር 769/2013"
+  },
+  "document_number": "769/2013",
+  "date": "2021-02-26",
+  "date_ethiopian": "የካቲት 19፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/plant-breeders-rights-directive-no-769-2013/",
+    "canonical": "https://justice.gov.et/am/directives/plant-breeders-rights-directive-no-769-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Plant-Breeders-Rights-Directive-No.-769-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Research and Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      4760,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Plant-Breeders-Rights-Directive-No.-769-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10800-plant-breeders-rights-directive-no-769-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 548587,
+    "sha256": "234fda62ee1a8822e341fb77a39ce7c6cfe6bf5fe8c99bff468af86649449d91"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10800,
+    "path": "/directives/plant-breeders-rights-directive-no-769-2013/",
+    "featured_media": 34069,
+    "modified": "2025-05-11T22:49:18"
+  },
+  "paths": {
+    "dir": "directives/2021/10800-plant-breeders-rights-directive-no-769-2013",
+    "pdf": "directives/2021/10800-plant-breeders-rights-directive-no-769-2013/source.pdf",
+    "metadata": "directives/2021/10800-plant-breeders-rights-directive-no-769-2013/metadata.json",
+    "text": "directives/2021/10800-plant-breeders-rights-directive-no-769-2013/text.txt",
+    "content": "directives/2021/10800-plant-breeders-rights-directive-no-769-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:06.596Z",
+  "content": {
+    "file": "directives/2021/10800-plant-breeders-rights-directive-no-769-2013/content.txt",
+    "chars": 81
+  }
+}

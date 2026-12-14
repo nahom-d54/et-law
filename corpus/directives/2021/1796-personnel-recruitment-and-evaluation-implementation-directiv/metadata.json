@@ -1,0 +1,64 @@
+{
+  "id": 1796,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Personnel Recruitment and Evaluation Implementation (Directive No. 438/2013)",
+    "am": "የሠራተኞች ቅጥር እና ምዘና አፈፃፀም መመሪያ ቁጥር 438/2013"
+  },
+  "document_number": "438/2013",
+  "date": "2021-01-23",
+  "date_ethiopian": "ጥር 15፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/personnel-recruitment-and-evaluation-implementation-directive-no-438-2013/",
+    "canonical": "https://justice.gov.et/am/directives/personnel-recruitment-and-evaluation-implementation-directive-no-438-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/01/Personnel-Recruitment-and-Evaluation-Implementation-Directive-No.-4382013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/01/Personnel-Recruitment-and-Evaluation-Implementation-Directive-No.-4382013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1796-personnel-recruitment-and-evaluation-implementation-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 657030,
+    "sha256": "85ac7cad2a3211eb07e99d135a1aa3d023623ffccc5b592ed84204e7c780630c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1796,
+    "path": "/directives/personnel-recruitment-and-evaluation-implementation-directive-no-438-2013/",
+    "featured_media": 32113,
+    "modified": "2025-05-05T12:24:51"
+  },
+  "paths": {
+    "dir": "directives/2021/1796-personnel-recruitment-and-evaluation-implementation-directiv",
+    "pdf": "directives/2021/1796-personnel-recruitment-and-evaluation-implementation-directiv/source.pdf",
+    "metadata": "directives/2021/1796-personnel-recruitment-and-evaluation-implementation-directiv/metadata.json",
+    "text": "directives/2021/1796-personnel-recruitment-and-evaluation-implementation-directiv/text.txt",
+    "content": "directives/2021/1796-personnel-recruitment-and-evaluation-implementation-directiv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:24.050Z",
+  "content": {
+    "file": "directives/2021/1796-personnel-recruitment-and-evaluation-implementation-directiv/content.txt",
+    "chars": 326
+  }
+}

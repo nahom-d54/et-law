@@ -1,0 +1,66 @@
+{
+  "id": 7316,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Construction Certification and Registration Regulation Directive No. 648/2021",
+    "am": "የግንባታ ብቃት ማረጋገጫ እና ምዝገባ መመሪያ ቁጥር 648/2021"
+  },
+  "document_number": "648/2021",
+  "date": "2021-01-05",
+  "date_ethiopian": "ታኅሣሥ 27፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/construction-certification-and-registration-regulation-directive-no-648-2021/",
+    "canonical": "https://justice.gov.et/am/directives/construction-certification-and-registration-regulation-directive-no-648-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/01/Copy-of-Ministry-of-Urban-Development-and-Construction.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Infrastructure & Construction",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4771,
+      5398,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/01/Copy-of-Ministry-of-Urban-Development-and-Construction.pdf",
+    "source": "catalog",
+    "file": "directives/2021/7316-construction-certification-and-registration-regulation-direc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 60909,
+    "sha256": "c59814e8498c132978399057dbab177580e97b1105b2340d5865585dc5dbf5bb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7316,
+    "path": "/directives/construction-certification-and-registration-regulation-directive-no-648-2021/",
+    "featured_media": 33962,
+    "modified": "2025-05-11T15:49:37"
+  },
+  "paths": {
+    "dir": "directives/2021/7316-construction-certification-and-registration-regulation-direc",
+    "pdf": "directives/2021/7316-construction-certification-and-registration-regulation-direc/source.pdf",
+    "metadata": "directives/2021/7316-construction-certification-and-registration-regulation-direc/metadata.json",
+    "text": "directives/2021/7316-construction-certification-and-registration-regulation-direc/text.txt",
+    "content": "directives/2021/7316-construction-certification-and-registration-regulation-direc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:20.969Z",
+  "content": {
+    "file": "directives/2021/7316-construction-certification-and-registration-regulation-direc/content.txt",
+    "chars": 728
+  }
+}

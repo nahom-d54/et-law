@@ -1,0 +1,64 @@
+{
+  "id": 1853,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Educational Equipment Manufacturing and Distribution Organization Asset Disposal Guidelines (Directive No. 495/2013)",
+    "am": "የትምህርት መሣሪያዎች ማምረቻና ማከፋፈያ ድርጅት የንብረት አወጋገድ መመሪያ ቁጥር 495/2013"
+  },
+  "document_number": "495/2013",
+  "date": "2020-12-24",
+  "date_ethiopian": "ጥር 15፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/educational-equipment-manufacturing-and-distribution-organization-asset-disposal-guidelines-directive-no-495-2013/",
+    "canonical": "https://justice.gov.et/am/directives/educational-equipment-manufacturing-and-distribution-organization-asset-disposal-guidelines-directive-no-495-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Educational-Equipment-Manufacturing-and-Distribution-Organization-Asset-Disposal-Guidelines-Directive-No.-495-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Educational-Equipment-Manufacturing-and-Distribution-Organization-Asset-Disposal-Guidelines-Directive-No.-495-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1853-educational-equipment-manufacturing-and-distribution-organiz/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 922059,
+    "sha256": "113c42ea9da56efe608fffb143db878c790929da58073a1a9d1e5f44de396d10"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1853,
+    "path": "/directives/educational-equipment-manufacturing-and-distribution-organization-asset-disposal-guidelines-directive-no-495-2013/",
+    "featured_media": 31744,
+    "modified": "2025-05-04T18:11:39"
+  },
+  "paths": {
+    "dir": "directives/2020/1853-educational-equipment-manufacturing-and-distribution-organiz",
+    "pdf": "directives/2020/1853-educational-equipment-manufacturing-and-distribution-organiz/source.pdf",
+    "metadata": "directives/2020/1853-educational-equipment-manufacturing-and-distribution-organiz/metadata.json",
+    "text": "directives/2020/1853-educational-equipment-manufacturing-and-distribution-organiz/text.txt",
+    "content": "directives/2020/1853-educational-equipment-manufacturing-and-distribution-organiz/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:07.211Z",
+  "content": {
+    "file": "directives/2020/1853-educational-equipment-manufacturing-and-distribution-organiz/content.txt",
+    "chars": 750
+  }
+}

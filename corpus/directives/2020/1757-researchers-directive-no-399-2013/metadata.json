@@ -1,0 +1,60 @@
+{
+  "id": 1757,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Researchers (Directive No. 399/2013)",
+    "am": "ተመራማሪዎች (መመሪያ ቁጥር 399/2013)"
+  },
+  "document_number": "399/2013",
+  "date": "2020-12-23",
+  "date_ethiopian": "ታህሳስ 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/researchers-directive-no-399-2013/",
+    "canonical": "https://justice.gov.et/am/directives/researchers-directive-no-399-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Researchers-Directive-No.-399-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Researchers-Directive-No.-399-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1757-researchers-directive-no-399-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 348899,
+    "sha256": "070cd9504021283eab0252f3621102162140c3ac16b62298854c5465af7e5af3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1757,
+    "path": "/directives/researchers-directive-no-399-2013/",
+    "featured_media": 25341,
+    "modified": "2025-04-13T10:14:05"
+  },
+  "paths": {
+    "dir": "directives/2020/1757-researchers-directive-no-399-2013",
+    "pdf": "directives/2020/1757-researchers-directive-no-399-2013/source.pdf",
+    "metadata": "directives/2020/1757-researchers-directive-no-399-2013/metadata.json",
+    "text": "directives/2020/1757-researchers-directive-no-399-2013/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:31:01.905Z"
+}

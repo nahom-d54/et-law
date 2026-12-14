@@ -1,0 +1,64 @@
+{
+  "id": 11130,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing and Supervision of Banking Business Minimum Capital Requirement for Banks (Amended) (Directive No. 778/2021)",
+    "am": "የባንክ ሥራ ፈቃድ እና ቁጥጥር ለባንኮች አነስተኛ የካፒታል መስፈርት (የተሻሻለ) መመሪያ ቁጥር 778/2021"
+  },
+  "document_number": "778/2021",
+  "date": "2021-04-12",
+  "date_ethiopian": "ሚያዝያ 4፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-and-supervision-of-banking-business-minimum-capital-requirement-for-banks-amended-directive-no-778-2021/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-and-supervision-of-banking-business-minimum-capital-requirement-for-banks-amended-directive-no-778-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/04/778-Licensing-And-Supervision-Of-Banking-Business-Minimum-Capital-Requirement-For-Banks-Amended-Directive-No.-778.2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/04/778-Licensing-And-Supervision-Of-Banking-Business-Minimum-Capital-Requirement-For-Banks-Amended-Directive-No.-778.2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11130-licensing-and-supervision-of-banking-business-minimum-capita/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 219148,
+    "sha256": "e1e75877585aef28be5ccbf4efe5b284ec671f61429a7597b3d8084658a935c9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11130,
+    "path": "/directives/licensing-and-supervision-of-banking-business-minimum-capital-requirement-for-banks-amended-directive-no-778-2021/",
+    "featured_media": 34091,
+    "modified": "2025-05-11T23:31:37"
+  },
+  "paths": {
+    "dir": "directives/2021/11130-licensing-and-supervision-of-banking-business-minimum-capita",
+    "pdf": "directives/2021/11130-licensing-and-supervision-of-banking-business-minimum-capita/source.pdf",
+    "metadata": "directives/2021/11130-licensing-and-supervision-of-banking-business-minimum-capita/metadata.json",
+    "text": "directives/2021/11130-licensing-and-supervision-of-banking-business-minimum-capita/text.txt",
+    "content": "directives/2021/11130-licensing-and-supervision-of-banking-business-minimum-capita/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:10.902Z",
+  "content": {
+    "file": "directives/2021/11130-licensing-and-supervision-of-banking-business-minimum-capita/content.txt",
+    "chars": 746
+  }
+}

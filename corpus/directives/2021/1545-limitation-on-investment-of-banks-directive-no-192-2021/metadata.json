@@ -1,0 +1,66 @@
+{
+  "id": 1545,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Limitation on Investment of Banks (Directive No. 192/2021)",
+    "am": "የባንክ ኢንቨስትመንት ላይ ያለ ገደብ (መመሪያ ቁጥር 192/2021)"
+  },
+  "document_number": "192/2021",
+  "date": "2021-12-02",
+  "date_ethiopian": "ኅዳር 23፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/limitation-on-investment-of-banks-directive-no-192-2021/",
+    "canonical": "https://justice.gov.et/am/directives/limitation-on-investment-of-banks-directive-no-192-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/12/Limitation-on-Investment-of-Banks-Directive-No.-192-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4491,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/12/Limitation-on-Investment-of-Banks-Directive-No.-192-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1545-limitation-on-investment-of-banks-directive-no-192-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 724536,
+    "sha256": "554f6b9c2eef0cd20f59c45ac845a4879363742bf561424c68df97511946e6e0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1545,
+    "path": "/directives/limitation-on-investment-of-banks-directive-no-192-2021/",
+    "featured_media": 23912,
+    "modified": "2025-04-10T11:50:26"
+  },
+  "paths": {
+    "dir": "directives/2021/1545-limitation-on-investment-of-banks-directive-no-192-2021",
+    "pdf": "directives/2021/1545-limitation-on-investment-of-banks-directive-no-192-2021/source.pdf",
+    "metadata": "directives/2021/1545-limitation-on-investment-of-banks-directive-no-192-2021/metadata.json",
+    "text": "directives/2021/1545-limitation-on-investment-of-banks-directive-no-192-2021/text.txt",
+    "content": "directives/2021/1545-limitation-on-investment-of-banks-directive-no-192-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:12.545Z",
+  "content": {
+    "file": "directives/2021/1545-limitation-on-investment-of-banks-directive-no-192-2021/content.txt",
+    "chars": 544
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 11816,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanation Issued to Determine the Conditions for Establishing an Occupational Safety and Health Committee",
+    "am": "የሙያ ደኀንነትና ጤንነት ኮሚቴ ስለሚቋቋምበት ሁኔታ ለመወሰን የወጣ ማብራሪያ"
+  },
+  "document_number": "834/2014",
+  "date": "2021-08-26",
+  "date_ethiopian": "ነሐሴ 20፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/explanation-issued-to-determine-the-conditions-for-establishing-an-occupational-safety-and-health-committee/",
+    "canonical": "https://justice.gov.et/am/directives/explanation-issued-to-determine-the-conditions-for-establishing-an-occupational-safety-and-health-committee/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/Explanation-Issued-to-Determine-the-Conditions-for-Establishing-an-Occupational-Safety-and-Health-Committee.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/Explanation-Issued-to-Determine-the-Conditions-for-Establishing-an-Occupational-Safety-and-Health-Committee.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11816-explanation-issued-to-determine-the-conditions-for-establish/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 216256,
+    "sha256": "24097c230c4f65dc16e43a19b47cde913ee6edcb6d0d06e92f576eff725660b4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11816,
+    "path": "/directives/explanation-issued-to-determine-the-conditions-for-establishing-an-occupational-safety-and-health-committee/",
+    "featured_media": 13854,
+    "modified": "2025-04-04T04:42:16"
+  },
+  "paths": {
+    "dir": "directives/2021/11816-explanation-issued-to-determine-the-conditions-for-establish",
+    "pdf": "directives/2021/11816-explanation-issued-to-determine-the-conditions-for-establish/source.pdf",
+    "metadata": "directives/2021/11816-explanation-issued-to-determine-the-conditions-for-establish/metadata.json",
+    "text": "directives/2021/11816-explanation-issued-to-determine-the-conditions-for-establish/text.txt",
+    "content": "directives/2021/11816-explanation-issued-to-determine-the-conditions-for-establish/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:38.650Z",
+  "content": {
+    "file": "directives/2021/11816-explanation-issued-to-determine-the-conditions-for-establish/content.txt",
+    "chars": 802
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 10425,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Draft Directive of the National Referral System for Migration Victims (Directive No. 562/2013)",
+    "am": "የፍልሰት ተጎጅዎች ብሔራዊ የቅብብሎሽ ሥርዓት ረቂቅ መመሪያ  ቁጥር 562/2013"
+  },
+  "document_number": "562/2013",
+  "date": "2021-01-09",
+  "date_ethiopian": "ጥር 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/draft-directive-of-the-national-referral-system-for-migration-victims-directive-no-562-2013/",
+    "canonical": "https://justice.gov.et/am/directives/draft-directive-of-the-national-referral-system-for-migration-victims-directive-no-562-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/01/Draft-Directive-of-the-National-Referral-System-for-Migration-Victims-Directive-No.-562-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/01/Draft-Directive-of-the-National-Referral-System-for-Migration-Victims-Directive-No.-562-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10425-draft-directive-of-the-national-referral-system-for-migratio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 296437,
+    "sha256": "d4f16e95f24416167a02412e48ec6ad7c9bc61e3923bd608925bdab1bf965688"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10425,
+    "path": "/directives/draft-directive-of-the-national-referral-system-for-migration-victims-directive-no-562-2013/",
+    "featured_media": 13755,
+    "modified": "2025-04-03T18:25:18"
+  },
+  "paths": {
+    "dir": "directives/2021/10425-draft-directive-of-the-national-referral-system-for-migratio",
+    "pdf": "directives/2021/10425-draft-directive-of-the-national-referral-system-for-migratio/source.pdf",
+    "metadata": "directives/2021/10425-draft-directive-of-the-national-referral-system-for-migratio/metadata.json",
+    "text": "directives/2021/10425-draft-directive-of-the-national-referral-system-for-migratio/text.txt",
+    "content": "directives/2021/10425-draft-directive-of-the-national-referral-system-for-migratio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:21.239Z",
+  "content": {
+    "file": "directives/2021/10425-draft-directive-of-the-national-referral-system-for-migratio/content.txt",
+    "chars": 618
+  }
+}

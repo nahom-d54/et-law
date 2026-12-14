@@ -1,0 +1,68 @@
+{
+  "id": 10801,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Health Professionals’ Registration and Licensing Directive No. 770/2021",
+    "am": "የጤና ባለሙያዎች ምዝገባና የሙያ ስራ ፈቃድ አሰጣጥ፣ አስተዳደርና ቁጥጥር መመሪያ ቁጥር 770/2013"
+  },
+  "document_number": "770/2013",
+  "date": "2021-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/health-professionals-registration-and-licensing-directive-no-770-2021/",
+    "canonical": "https://justice.gov.et/am/directives/health-professionals-registration-and-licensing-directive-no-770-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/03/Health-Professionals-Registration-and-Licensing-Directive-No.-770-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4470,
+      37616,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/03/Health-Professionals-Registration-and-Licensing-Directive-No.-770-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10801-health-professionals-registration-and-licensing-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 839342,
+    "sha256": "804aa3fb3326b176e0f5dcba088b05057cbbacb5adcf764331db7351d98e69f9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10801,
+    "path": "/directives/health-professionals-registration-and-licensing-directive-no-770-2021/",
+    "featured_media": 34074,
+    "modified": "2025-05-11T22:58:07"
+  },
+  "paths": {
+    "dir": "directives/2021/10801-health-professionals-registration-and-licensing-directive-no",
+    "pdf": "directives/2021/10801-health-professionals-registration-and-licensing-directive-no/source.pdf",
+    "metadata": "directives/2021/10801-health-professionals-registration-and-licensing-directive-no/metadata.json",
+    "text": "directives/2021/10801-health-professionals-registration-and-licensing-directive-no/text.txt",
+    "content": "directives/2021/10801-health-professionals-registration-and-licensing-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:08.768Z",
+  "content": {
+    "file": "directives/2021/10801-health-professionals-registration-and-licensing-directive-no/content.txt",
+    "chars": 1398
+  }
+}

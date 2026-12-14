@@ -1,0 +1,64 @@
+{
+  "id": 1759,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Implementation of Daily Allowance for Government Employees (Directive No. 401/2013)",
+    "am": "የመንግስት ሠራተኞች የቀን ውሎ አበል ፈጻጸም መመሪያ ቁጥር 401/2013"
+  },
+  "document_number": "401/2013",
+  "date": "2020-02-25",
+  "date_ethiopian": "የካቲት 17፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-implementation-of-daily-allowance-for-government-employees-directive-no-401-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-implementation-of-daily-allowance-for-government-employees-directive-no-401-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/02/Guidelines-for-the-Implementation-of-Daily-Allowance-for-Government-Employees-Directive-No.-401-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/02/Guidelines-for-the-Implementation-of-Daily-Allowance-for-Government-Employees-Directive-No.-401-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1759-guidelines-for-the-implementation-of-daily-allowance-for-gov/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6254824,
+    "sha256": "b0e11d4817e9143b8993422391398be81ba4eb130cd780120d6920b24372b5b6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1759,
+    "path": "/directives/guidelines-for-the-implementation-of-daily-allowance-for-government-employees-directive-no-401-2013/",
+    "featured_media": 25346,
+    "modified": "2025-04-13T10:35:20"
+  },
+  "paths": {
+    "dir": "directives/2020/1759-guidelines-for-the-implementation-of-daily-allowance-for-gov",
+    "pdf": "directives/2020/1759-guidelines-for-the-implementation-of-daily-allowance-for-gov/source.pdf",
+    "metadata": "directives/2020/1759-guidelines-for-the-implementation-of-daily-allowance-for-gov/metadata.json",
+    "text": "directives/2020/1759-guidelines-for-the-implementation-of-daily-allowance-for-gov/text.txt",
+    "content": "directives/2020/1759-guidelines-for-the-implementation-of-daily-allowance-for-gov/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:15.249Z",
+  "content": {
+    "file": "directives/2020/1759-guidelines-for-the-implementation-of-daily-allowance-for-gov/content.txt",
+    "chars": 754
+  }
+}

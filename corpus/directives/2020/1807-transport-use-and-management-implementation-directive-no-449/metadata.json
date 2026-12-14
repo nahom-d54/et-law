@@ -1,0 +1,64 @@
+{
+  "id": 1807,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Transport Use and Management Implementation (Directive No. 449/2013)",
+    "am": "የትራንስፖርት አጠቃቀም እና አስተዳደር አፈፃፀም መመሪያ ቁጥር 449/2013"
+  },
+  "document_number": "449/2013",
+  "date": "2020-01-17",
+  "date_ethiopian": "ጥር 8፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/transport-use-and-management-implementation-directive-no-449-2013/",
+    "canonical": "https://justice.gov.et/am/directives/transport-use-and-management-implementation-directive-no-449-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/01/Transport-Use-and-Management-Implementation-Directive-No.-449-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/01/Transport-Use-and-Management-Implementation-Directive-No.-449-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1807-transport-use-and-management-implementation-directive-no-449/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1013814,
+    "sha256": "8cf6d822ca0bf55e86b6ca6b9dcbc467b217e77d723ccfc72efe428194164ed9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1807,
+    "path": "/directives/transport-use-and-management-implementation-directive-no-449-2013/",
+    "featured_media": 32153,
+    "modified": "2025-05-05T13:01:39"
+  },
+  "paths": {
+    "dir": "directives/2020/1807-transport-use-and-management-implementation-directive-no-449",
+    "pdf": "directives/2020/1807-transport-use-and-management-implementation-directive-no-449/source.pdf",
+    "metadata": "directives/2020/1807-transport-use-and-management-implementation-directive-no-449/metadata.json",
+    "text": "directives/2020/1807-transport-use-and-management-implementation-directive-no-449/text.txt",
+    "content": "directives/2020/1807-transport-use-and-management-implementation-directive-no-449/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:09.234Z",
+  "content": {
+    "file": "directives/2020/1807-transport-use-and-management-implementation-directive-no-449/content.txt",
+    "chars": 849
+  }
+}

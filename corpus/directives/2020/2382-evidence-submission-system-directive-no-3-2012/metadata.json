@@ -1,0 +1,66 @@
+{
+  "id": 2382,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Evidence Submission System Directive No. 3/2012",
+    "am": "የማስረጃ አቀራረብ ሥርዓት መመሪያ ቁጥር 3/2012"
+  },
+  "document_number": "3/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/evidence-submission-system-directive-no-3-2012/",
+    "canonical": "https://justice.gov.et/am/directives/evidence-submission-system-directive-no-3-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Evidence-Submission-System-Directive-No.-3-2012.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Arbitration & Mediation",
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4466,
+      4770,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Evidence-Submission-System-Directive-No.-3-2012.pdf",
+    "source": "catalog",
+    "file": "directives/2020/2382-evidence-submission-system-directive-no-3-2012/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1060906,
+    "sha256": "896c38c0275927b9c2cd4c8996bc558d712761f77aa56a3542b325b72fe23852"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 2382,
+    "path": "/directives/evidence-submission-system-directive-no-3-2012/",
+    "featured_media": 32823,
+    "modified": "2025-05-06T20:24:03"
+  },
+  "paths": {
+    "dir": "directives/2020/2382-evidence-submission-system-directive-no-3-2012",
+    "pdf": "directives/2020/2382-evidence-submission-system-directive-no-3-2012/source.pdf",
+    "metadata": "directives/2020/2382-evidence-submission-system-directive-no-3-2012/metadata.json",
+    "text": "directives/2020/2382-evidence-submission-system-directive-no-3-2012/text.txt",
+    "content": "directives/2020/2382-evidence-submission-system-directive-no-3-2012/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:52.104Z",
+  "content": {
+    "file": "directives/2020/2382-evidence-submission-system-directive-no-3-2012/content.txt",
+    "chars": 415
+  }
+}

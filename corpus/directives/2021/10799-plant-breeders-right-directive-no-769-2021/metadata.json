@@ -1,0 +1,66 @@
+{
+  "id": 10799,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Plant Breeder`s Right Directive No. 769/2021",
+    "am": "የዕጽዋት አዳቃይ መብት መመሪያ ቁጥር 769/2021"
+  },
+  "document_number": "769/2021",
+  "date": "2021-02-27",
+  "date_ethiopian": "የካቲት 20፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/plant-breeders-right-directive-no-769-2021/",
+    "canonical": "https://justice.gov.et/am/directives/plant-breeders-right-directive-no-769-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/769-Plant-Breeders-Right-Directive-No.-769.2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Research and Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4557,
+      4760,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/769-Plant-Breeders-Right-Directive-No.-769.2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10799-plant-breeders-right-directive-no-769-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 505577,
+    "sha256": "faf7a406da68f908fe18e19442e188e46835f3e34b307c7963888ed9352ef818"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10799,
+    "path": "/directives/plant-breeders-right-directive-no-769-2021/",
+    "featured_media": 34070,
+    "modified": "2025-05-11T22:51:27"
+  },
+  "paths": {
+    "dir": "directives/2021/10799-plant-breeders-right-directive-no-769-2021",
+    "pdf": "directives/2021/10799-plant-breeders-right-directive-no-769-2021/source.pdf",
+    "metadata": "directives/2021/10799-plant-breeders-right-directive-no-769-2021/metadata.json",
+    "text": "directives/2021/10799-plant-breeders-right-directive-no-769-2021/text.txt",
+    "content": "directives/2021/10799-plant-breeders-right-directive-no-769-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:06.972Z",
+  "content": {
+    "file": "directives/2021/10799-plant-breeders-right-directive-no-769-2021/content.txt",
+    "chars": 144
+  }
+}

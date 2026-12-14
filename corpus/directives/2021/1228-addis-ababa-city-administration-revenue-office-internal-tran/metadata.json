@@ -1,0 +1,64 @@
+{
+  "id": 1228,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Revenue Office Internal Transfer Implementation (Directive No. 81/2014)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር ገቢዎች ቢሮ የሠራተኞች ዝውውር አፈፃፀም መመሪያ ቁጥር 81/2014"
+  },
+  "document_number": "81/2014",
+  "date": "2021-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-revenue-office-internal-transfer-implementation-directive-no-81-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-revenue-office-internal-transfer-implementation-directive-no-81-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Office-Internal-Transfer-Implementation-Directive-No.-81-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Office-Internal-Transfer-Implementation-Directive-No.-81-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1228-addis-ababa-city-administration-revenue-office-internal-tran/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 589569,
+    "sha256": "1e6bd491161542dfbb89f0235efd3fa9ff7b84122f2d8464a33888d976eaa7bd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1228,
+    "path": "/directives/addis-ababa-city-administration-revenue-office-internal-transfer-implementation-directive-no-81-2014/",
+    "featured_media": 33325,
+    "modified": "2025-05-07T23:28:40"
+  },
+  "paths": {
+    "dir": "directives/2021/1228-addis-ababa-city-administration-revenue-office-internal-tran",
+    "pdf": "directives/2021/1228-addis-ababa-city-administration-revenue-office-internal-tran/source.pdf",
+    "metadata": "directives/2021/1228-addis-ababa-city-administration-revenue-office-internal-tran/metadata.json",
+    "text": "directives/2021/1228-addis-ababa-city-administration-revenue-office-internal-tran/text.txt",
+    "content": "directives/2021/1228-addis-ababa-city-administration-revenue-office-internal-tran/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:14.635Z",
+  "content": {
+    "file": "directives/2021/1228-addis-ababa-city-administration-revenue-office-internal-tran/content.txt",
+    "chars": 728
+  }
+}

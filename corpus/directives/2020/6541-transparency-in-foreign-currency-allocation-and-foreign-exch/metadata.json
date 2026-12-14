@@ -1,0 +1,64 @@
+{
+  "id": 6541,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Transparency in Foreign Currency Allocation and Foreign Exchange Management (As Amended) (Directive No. 633/2021)",
+    "am": "ግልጽነት በውጭ ምንዛሪ ድልድል እና በውጭ ምንዛሬ አስተዳደር መመሪያ (እንደተሻሻለው) (መመሪያ ቁጥር 633/2021)"
+  },
+  "document_number": "633/2021",
+  "date": "2020-09-01",
+  "date_ethiopian": "ነሐሴ 26፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/transparency-in-foreign-currency-allocation-and-foreign-exchange-management-as-amended-directive-no-633-2021/",
+    "canonical": "https://justice.gov.et/am/directives/transparency-in-foreign-currency-allocation-and-foreign-exchange-management-as-amended-directive-no-633-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/09/Transparency-in-Foreign-Currency-Allocation-and-Foreign-Exchange-Management-As-Amended-Directive-No.-633-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/09/Transparency-in-Foreign-Currency-Allocation-and-Foreign-Exchange-Management-As-Amended-Directive-No.-633-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2020/6541-transparency-in-foreign-currency-allocation-and-foreign-exch/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1027225,
+    "sha256": "af3da66810ec127ee7275404b33181f354a3dcd540840200d723528a9cf436fc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6541,
+    "path": "/directives/transparency-in-foreign-currency-allocation-and-foreign-exchange-management-as-amended-directive-no-633-2021/",
+    "featured_media": 13765,
+    "modified": "2025-04-04T05:32:18"
+  },
+  "paths": {
+    "dir": "directives/2020/6541-transparency-in-foreign-currency-allocation-and-foreign-exch",
+    "pdf": "directives/2020/6541-transparency-in-foreign-currency-allocation-and-foreign-exch/source.pdf",
+    "metadata": "directives/2020/6541-transparency-in-foreign-currency-allocation-and-foreign-exch/metadata.json",
+    "text": "directives/2020/6541-transparency-in-foreign-currency-allocation-and-foreign-exch/text.txt",
+    "content": "directives/2020/6541-transparency-in-foreign-currency-allocation-and-foreign-exch/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:04.721Z",
+  "content": {
+    "file": "directives/2020/6541-transparency-in-foreign-currency-allocation-and-foreign-exch/content.txt",
+    "chars": 831
+  }
+}

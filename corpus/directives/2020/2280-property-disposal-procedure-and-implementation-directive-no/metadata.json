@@ -1,0 +1,64 @@
+{
+  "id": 2280,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Property Disposal Procedure and Implementation Directive No. 7/2012",
+    "am": "የንብረት አወጋገድ አሰራርና አፈፃፀም መመሪያ ቁጥር 7/2012"
+  },
+  "document_number": "7/2012",
+  "date": "2020-10-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/property-disposal-procedure-and-implementation-directive-no-7-2012-2/",
+    "canonical": "https://justice.gov.et/am/directives/property-disposal-procedure-and-implementation-directive-no-7-2012-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/10/Property-Disposal-Procedure-and-Implementation-Directive-No.-7-2012-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4555,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/10/Property-Disposal-Procedure-and-Implementation-Directive-No.-7-2012-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/2280-property-disposal-procedure-and-implementation-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 707873,
+    "sha256": "ad47e3a418ea95750f3f295ce33f37d688ae832a54ec8c1a4dc501b76a38ed4d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 2280,
+    "path": "/directives/property-disposal-procedure-and-implementation-directive-no-7-2012-2/",
+    "featured_media": 32838,
+    "modified": "2025-05-06T20:33:06"
+  },
+  "paths": {
+    "dir": "directives/2020/2280-property-disposal-procedure-and-implementation-directive-no",
+    "pdf": "directives/2020/2280-property-disposal-procedure-and-implementation-directive-no/source.pdf",
+    "metadata": "directives/2020/2280-property-disposal-procedure-and-implementation-directive-no/metadata.json",
+    "text": "directives/2020/2280-property-disposal-procedure-and-implementation-directive-no/text.txt",
+    "content": "directives/2020/2280-property-disposal-procedure-and-implementation-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:18.276Z",
+  "content": {
+    "file": "directives/2020/2280-property-disposal-procedure-and-implementation-directive-no/content.txt",
+    "chars": 484
+  }
+}

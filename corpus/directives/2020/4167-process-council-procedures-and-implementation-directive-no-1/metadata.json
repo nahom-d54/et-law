@@ -1,0 +1,66 @@
+{
+  "id": 4167,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Process Council Procedures and Implementation Directive No. 1/2012",
+    "am": "የፕሮሰስ ካውንስል የአሰራርና አፈፀፃም መመሪያ ቁጥር 1/2012"
+  },
+  "document_number": "1/2012",
+  "date": "2020-08-10",
+  "date_ethiopian": "ነሐሴ 4፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/process-council-procedures-and-implementation-directive-no-1-2012/",
+    "canonical": "https://justice.gov.et/am/directives/process-council-procedures-and-implementation-directive-no-1-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Process-Council-Procedures-and-Implementation-Directive-No.-1-2012-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Arbitration & Mediation",
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4466,
+      4770,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Process-Council-Procedures-and-Implementation-Directive-No.-1-2012-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/4167-process-council-procedures-and-implementation-directive-no-1/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 568099,
+    "sha256": "410123aeec03137f177cc4a2794dde09b654f446551cd7ce97c2d53c27fd9184"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4167,
+    "path": "/directives/process-council-procedures-and-implementation-directive-no-1-2012/",
+    "featured_media": 32820,
+    "modified": "2025-05-06T20:23:25"
+  },
+  "paths": {
+    "dir": "directives/2020/4167-process-council-procedures-and-implementation-directive-no-1",
+    "pdf": "directives/2020/4167-process-council-procedures-and-implementation-directive-no-1/source.pdf",
+    "metadata": "directives/2020/4167-process-council-procedures-and-implementation-directive-no-1/metadata.json",
+    "text": "directives/2020/4167-process-council-procedures-and-implementation-directive-no-1/text.txt",
+    "content": "directives/2020/4167-process-council-procedures-and-implementation-directive-no-1/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:53.063Z",
+  "content": {
+    "file": "directives/2020/4167-process-council-procedures-and-implementation-directive-no-1/content.txt",
+    "chars": 593
+  }
+}

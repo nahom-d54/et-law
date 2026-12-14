@@ -1,0 +1,66 @@
+{
+  "id": 1849,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Internal Guidelines for Implementing Financial Transparency and Accountability (Directive No. 491/2013)",
+    "am": "የፋይናንስ ግልጽነትና ተጠያቂነት አፈፃፀም የውስጥ መመሪያ ቁጥር 491/2013"
+  },
+  "document_number": "491/2013",
+  "date": "2020-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/internal-guidelines-for-implementing-financial-transparency-and-accountability-directive-no-491-2013/",
+    "canonical": "https://justice.gov.et/am/directives/internal-guidelines-for-implementing-financial-transparency-and-accountability-directive-no-491-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/05/Internal-Guidelines-for-Implementing-Financial-Transparency-and-Accountability-Directive-No.-491-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Transparency & Accountability"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      5479,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/05/Internal-Guidelines-for-Implementing-Financial-Transparency-and-Accountability-Directive-No.-491-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1849-internal-guidelines-for-implementing-financial-transparency/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7720108,
+    "sha256": "8ce0cb2623c53813ad02c34a869e07b109492ad7d315f1f2faeed77707ed7563"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1849,
+    "path": "/directives/internal-guidelines-for-implementing-financial-transparency-and-accountability-directive-no-491-2013/",
+    "featured_media": 31715,
+    "modified": "2025-05-04T17:56:07"
+  },
+  "paths": {
+    "dir": "directives/2020/1849-internal-guidelines-for-implementing-financial-transparency",
+    "pdf": "directives/2020/1849-internal-guidelines-for-implementing-financial-transparency/source.pdf",
+    "metadata": "directives/2020/1849-internal-guidelines-for-implementing-financial-transparency/metadata.json",
+    "text": "directives/2020/1849-internal-guidelines-for-implementing-financial-transparency/text.txt",
+    "content": "directives/2020/1849-internal-guidelines-for-implementing-financial-transparency/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:27.547Z",
+  "content": {
+    "file": "directives/2020/1849-internal-guidelines-for-implementing-financial-transparency/content.txt",
+    "chars": 154
+  }
+}

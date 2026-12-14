@@ -1,0 +1,68 @@
+{
+  "id": 1548,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Monitoring the Nationality of Shareholders of a Bank (Directive No. 195/2021)",
+    "am": "የባንክ ባለአክሲዮኖችን ዜግነት መከታተል (መመሪያ ቁጥር 195/2021)"
+  },
+  "document_number": "195/2021",
+  "date": "2021-12-02",
+  "date_ethiopian": "ኅዳር 23፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/monitoring-the-nationality-of-shareholders-of-a-bank-directive-no-195-2021/",
+    "canonical": "https://justice.gov.et/am/directives/monitoring-the-nationality-of-shareholders-of-a-bank-directive-no-195-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/12/Monitoring-the-Nationality-of-Shareholders-of-a-Bank-Directive-No.-195-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Citizenship & Immigration",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4768,
+      4491,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/12/Monitoring-the-Nationality-of-Shareholders-of-a-Bank-Directive-No.-195-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1548-monitoring-the-nationality-of-shareholders-of-a-bank-directi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 485084,
+    "sha256": "314b67ef287cc1ecf43568c4d35fdcce0f3b5177bc14123f91b5b30551c72773"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1548,
+    "path": "/directives/monitoring-the-nationality-of-shareholders-of-a-bank-directive-no-195-2021/",
+    "featured_media": 23917,
+    "modified": "2025-04-10T11:55:11"
+  },
+  "paths": {
+    "dir": "directives/2021/1548-monitoring-the-nationality-of-shareholders-of-a-bank-directi",
+    "pdf": "directives/2021/1548-monitoring-the-nationality-of-shareholders-of-a-bank-directi/source.pdf",
+    "metadata": "directives/2021/1548-monitoring-the-nationality-of-shareholders-of-a-bank-directi/metadata.json",
+    "text": "directives/2021/1548-monitoring-the-nationality-of-shareholders-of-a-bank-directi/text.txt",
+    "content": "directives/2021/1548-monitoring-the-nationality-of-shareholders-of-a-bank-directi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:14.056Z",
+  "content": {
+    "file": "directives/2021/1548-monitoring-the-nationality-of-shareholders-of-a-bank-directi/content.txt",
+    "chars": 522
+  }
+}

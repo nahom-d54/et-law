@@ -1,0 +1,66 @@
+{
+  "id": 10802,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Tobacco Control Directive No. 771/2021",
+    "am": "የትምባሆ ቁጥጥር መመሪያ ቁጥር 771/2021"
+  },
+  "document_number": "771/2021",
+  "date": "2021-04-13",
+  "date_ethiopian": "ሚያዝያ 5፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/tobacco-control-directive-no-771-2021/",
+    "canonical": "https://justice.gov.et/am/directives/tobacco-control-directive-no-771-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/04/771-Tobacco-Control-Directive-No.-771.2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Public Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4470,
+      4438,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/04/771-Tobacco-Control-Directive-No.-771.2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10802-tobacco-control-directive-no-771-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 276532,
+    "sha256": "443ebd6d2414b6364f5b0e72c91005a0d08ff005ac8c9227206a8c04f2bf5d1d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10802,
+    "path": "/directives/tobacco-control-directive-no-771-2021/",
+    "featured_media": 34076,
+    "modified": "2025-05-11T23:01:18"
+  },
+  "paths": {
+    "dir": "directives/2021/10802-tobacco-control-directive-no-771-2021",
+    "pdf": "directives/2021/10802-tobacco-control-directive-no-771-2021/source.pdf",
+    "metadata": "directives/2021/10802-tobacco-control-directive-no-771-2021/metadata.json",
+    "text": "directives/2021/10802-tobacco-control-directive-no-771-2021/text.txt",
+    "content": "directives/2021/10802-tobacco-control-directive-no-771-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:10.998Z",
+  "content": {
+    "file": "directives/2021/10802-tobacco-control-directive-no-771-2021/content.txt",
+    "chars": 1108
+  }
+}

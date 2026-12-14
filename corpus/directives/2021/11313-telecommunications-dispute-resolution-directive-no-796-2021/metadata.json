@@ -1,0 +1,66 @@
+{
+  "id": 11313,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Telecommunications Dispute Resolution Directive No. 796/2021",
+    "am": "የቴሌኮሙኒኬሽን ሙግት መፍቻ መመሪያ ቁጥር 796/2021"
+  },
+  "document_number": "796/2021",
+  "date": "2021-11-08",
+  "date_ethiopian": "ጥቅምት 29፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/telecommunications-dispute-resolution-directive-no-796-2021/",
+    "canonical": "https://justice.gov.et/am/directives/telecommunications-dispute-resolution-directive-no-796-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/11/796-Telecommunications-Dispute-Resolution-Directive-No.-796.2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Dispute Resolution & Judiciary",
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4458,
+      4469,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/11/796-Telecommunications-Dispute-Resolution-Directive-No.-796.2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11313-telecommunications-dispute-resolution-directive-no-796-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 275005,
+    "sha256": "1e564e1330e9f33f84ef04be79fec5131b0d2b0f18ed31cb67f3cde96e45f06b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11313,
+    "path": "/directives/telecommunications-dispute-resolution-directive-no-796-2021/",
+    "featured_media": 34490,
+    "modified": "2025-05-13T07:44:40"
+  },
+  "paths": {
+    "dir": "directives/2021/11313-telecommunications-dispute-resolution-directive-no-796-2021",
+    "pdf": "directives/2021/11313-telecommunications-dispute-resolution-directive-no-796-2021/source.pdf",
+    "metadata": "directives/2021/11313-telecommunications-dispute-resolution-directive-no-796-2021/metadata.json",
+    "text": "directives/2021/11313-telecommunications-dispute-resolution-directive-no-796-2021/text.txt",
+    "content": "directives/2021/11313-telecommunications-dispute-resolution-directive-no-796-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:05.623Z",
+  "content": {
+    "file": "directives/2021/11313-telecommunications-dispute-resolution-directive-no-796-2021/content.txt",
+    "chars": 632
+  }
+}

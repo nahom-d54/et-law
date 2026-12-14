@@ -1,0 +1,68 @@
+{
+  "id": 10805,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive Regulating The Issuance Of Work Permit To Expats Employed In Investments And The Implementation Of Knowledge And Skill Transfer From Expats To Ethiopians Directive No. 772/2021",
+    "am": "ኢንቨስትመንቶች ውስጥ ለሚሰሩ የውጭ አገር ሰራተኞች የስራ ፈቃድ የሚሰጥበት እና ከውጭ አገር ሰራተኞች ወደ ኢትዮጵያውያን የሚሸጋገር እውቀት እና ክህሎት አፈፃፀምን ለመምራት የወጣ መመሪያ ቁጥር 772/2013"
+  },
+  "document_number": "772/2013",
+  "date": "2021-01-01",
+  "date_ethiopian": "ታህሳስ 23፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-regulating-the-issuance-of-work-permit-to-expats-employed-in-investments-and-the-implementation-of-knowledge-and-skill-transfer-from-expats-to-ethiopians-directive-no-772-2021/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-regulating-the-issuance-of-work-permit-to-expats-employed-in-investments-and-the-implementation-of-knowledge-and-skill-transfer-from-expats-to-ethiopians-directive-no-772-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/01/A-Directive-Regulating-The-Issuance-Of-Work-Permit-To-Expats-Employed-In-Investments-And-The-Implementation-Of-Knowledge-And-Skill-Transfer-From-Expats-To-Ethiopians-Directive-No.-772-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4768,
+      4455,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/01/A-Directive-Regulating-The-Issuance-Of-Work-Permit-To-Expats-Employed-In-Investments-And-The-Implementation-Of-Knowledge-And-Skill-Transfer-From-Expats-To-Ethiopians-Directive-No.-772-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10805-a-directive-regulating-the-issuance-of-work-permit-to-expats/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 922992,
+    "sha256": "f30ded026ca961b8931d1cbbfe34af28afcf4ec8e33a3ad7307ab9d3b4539c0d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10805,
+    "path": "/directives/a-directive-regulating-the-issuance-of-work-permit-to-expats-employed-in-investments-and-the-implementation-of-knowledge-and-skill-transfer-from-expats-to-ethiopians-directive-no-772-2021/",
+    "featured_media": 34077,
+    "modified": "2025-05-11T23:03:09"
+  },
+  "paths": {
+    "dir": "directives/2021/10805-a-directive-regulating-the-issuance-of-work-permit-to-expats",
+    "pdf": "directives/2021/10805-a-directive-regulating-the-issuance-of-work-permit-to-expats/source.pdf",
+    "metadata": "directives/2021/10805-a-directive-regulating-the-issuance-of-work-permit-to-expats/metadata.json",
+    "text": "directives/2021/10805-a-directive-regulating-the-issuance-of-work-permit-to-expats/text.txt",
+    "content": "directives/2021/10805-a-directive-regulating-the-issuance-of-work-permit-to-expats/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:18.664Z",
+  "content": {
+    "file": "directives/2021/10805-a-directive-regulating-the-issuance-of-work-permit-to-expats/content.txt",
+    "chars": 2952
+  }
+}

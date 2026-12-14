@@ -1,0 +1,64 @@
+{
+  "id": 10038,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Modified External Loan and Supplier’s Credit (Directive No. 842/2021)",
+    "am": "የተሻሻለው የውጭ ብድር እና የአቅራቢ ብድር የወጣ መመሪያ ቁጥር 842/2021"
+  },
+  "document_number": "842 /2021",
+  "date": "2021-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/modified-external-loan-and-suppliers-credit-directive-no-842-2021/",
+    "canonical": "https://justice.gov.et/am/directives/modified-external-loan-and-suppliers-credit-directive-no-842-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/10/Modified-External-Loan-and-Suppliers-Credit-Directive-No.-842-2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Finance & Investment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4516,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/10/Modified-External-Loan-and-Suppliers-Credit-Directive-No.-842-2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10038-modified-external-loan-and-suppliers-credit-directive-no-842/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 535851,
+    "sha256": "d9fa700d7989b2c1694fb086397bdce11c9434c767079352061db27c40c3c32f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10038,
+    "path": "/directives/modified-external-loan-and-suppliers-credit-directive-no-842-2021/",
+    "featured_media": 13554,
+    "modified": "2025-04-04T04:43:14"
+  },
+  "paths": {
+    "dir": "directives/2021/10038-modified-external-loan-and-suppliers-credit-directive-no-842",
+    "pdf": "directives/2021/10038-modified-external-loan-and-suppliers-credit-directive-no-842/source.pdf",
+    "metadata": "directives/2021/10038-modified-external-loan-and-suppliers-credit-directive-no-842/metadata.json",
+    "text": "directives/2021/10038-modified-external-loan-and-suppliers-credit-directive-no-842/text.txt",
+    "content": "directives/2021/10038-modified-external-loan-and-suppliers-credit-directive-no-842/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:48.692Z",
+  "content": {
+    "file": "directives/2021/10038-modified-external-loan-and-suppliers-credit-directive-no-842/content.txt",
+    "chars": 770
+  }
+}

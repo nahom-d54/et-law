@@ -1,0 +1,64 @@
+{
+  "id": 1760,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Kaizen Institute Human Resources Recruitment and Selection Procedures Guide (Directive No. 402/2013)",
+    "am": "የኢትዮጵያ ካይዘን ኢንስቲትዩት የሰው ሃብት ምልመላና መረጣ አፈጻጸም መመሪያ ቁጥር 402/2013"
+  },
+  "document_number": "402/2013",
+  "date": "2021-03-16",
+  "date_ethiopian": "መጋቢት 7፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-kaizen-institute-human-resources-recruitment-and-selection-procedures-guide-directive-no-402-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-kaizen-institute-human-resources-recruitment-and-selection-procedures-guide-directive-no-402-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/03/Ethiopian-Kaizen-Institute-Human-Resources-Recruitment-and-Selection-Procedures-Guide-Directive-No.-402-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/03/Ethiopian-Kaizen-Institute-Human-Resources-Recruitment-and-Selection-Procedures-Guide-Directive-No.-402-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1760-ethiopian-kaizen-institute-human-resources-recruitment-and-s/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1259759,
+    "sha256": "ca4125020bc99a0bf4bf869cf3a342b61e99c6115005655bf4a1a203f28d72f7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1760,
+    "path": "/directives/ethiopian-kaizen-institute-human-resources-recruitment-and-selection-procedures-guide-directive-no-402-2013/",
+    "featured_media": 25347,
+    "modified": "2025-04-13T10:35:52"
+  },
+  "paths": {
+    "dir": "directives/2021/1760-ethiopian-kaizen-institute-human-resources-recruitment-and-s",
+    "pdf": "directives/2021/1760-ethiopian-kaizen-institute-human-resources-recruitment-and-s/source.pdf",
+    "metadata": "directives/2021/1760-ethiopian-kaizen-institute-human-resources-recruitment-and-s/metadata.json",
+    "text": "directives/2021/1760-ethiopian-kaizen-institute-human-resources-recruitment-and-s/text.txt",
+    "content": "directives/2021/1760-ethiopian-kaizen-institute-human-resources-recruitment-and-s/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:09.933Z",
+  "content": {
+    "file": "directives/2021/1760-ethiopian-kaizen-institute-human-resources-recruitment-and-s/content.txt",
+    "chars": 738
+  }
+}

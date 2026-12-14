@@ -1,0 +1,66 @@
+{
+  "id": 1547,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Manner of Relinquishing Shareholdings of Foreign Nationals of Ethiopian Origin in a Bank or an Insurer (Directive  No. 194/2021)",
+    "am": "የውጭ ሀገር ዜጎች በባንክ ወይም በመድን ሰጪ ውስጥ ያላቸውን ድርሻ የመልቀቅ ዘዴ (መመሪያ ቁጥር 194/2021)"
+  },
+  "document_number": "194/2021",
+  "date": "2021-12-02",
+  "date_ethiopian": "ኅዳር 23፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/manner-of-relinquishing-shareholdings-of-foreign-nationals-of-ethiopian-origin-in-a-bank-or-an-insurer-directive-no-194-2021/",
+    "canonical": "https://justice.gov.et/am/directives/manner-of-relinquishing-shareholdings-of-foreign-nationals-of-ethiopian-origin-in-a-bank-or-an-insurer-directive-no-194-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/12/Manner-of-Relinquishing-Shareholdings-of-Foreign-Nationals-of-Ethiopian-Origin-in-a-Bank-or-an-Insurer-Directive-No.-194-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Citizenship & Immigration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4768,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/12/Manner-of-Relinquishing-Shareholdings-of-Foreign-Nationals-of-Ethiopian-Origin-in-a-Bank-or-an-Insurer-Directive-No.-194-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1547-manner-of-relinquishing-shareholdings-of-foreign-nationals-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1005602,
+    "sha256": "5d2176a25b346bdd34ac156f9786664e08e6343221cd74a06fb663e2624638ef"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1547,
+    "path": "/directives/manner-of-relinquishing-shareholdings-of-foreign-nationals-of-ethiopian-origin-in-a-bank-or-an-insurer-directive-no-194-2021/",
+    "featured_media": 23920,
+    "modified": "2025-04-10T11:57:43"
+  },
+  "paths": {
+    "dir": "directives/2021/1547-manner-of-relinquishing-shareholdings-of-foreign-nationals-o",
+    "pdf": "directives/2021/1547-manner-of-relinquishing-shareholdings-of-foreign-nationals-o/source.pdf",
+    "metadata": "directives/2021/1547-manner-of-relinquishing-shareholdings-of-foreign-nationals-o/metadata.json",
+    "text": "directives/2021/1547-manner-of-relinquishing-shareholdings-of-foreign-nationals-o/text.txt",
+    "content": "directives/2021/1547-manner-of-relinquishing-shareholdings-of-foreign-nationals-o/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:12.686Z",
+  "content": {
+    "file": "directives/2021/1547-manner-of-relinquishing-shareholdings-of-foreign-nationals-o/content.txt",
+    "chars": 934
+  }
+}

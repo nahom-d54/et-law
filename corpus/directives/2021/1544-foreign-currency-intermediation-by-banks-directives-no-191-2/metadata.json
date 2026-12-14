@@ -1,0 +1,66 @@
+{
+  "id": 1544,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Foreign Currency Intermediation by Banks (Directives No. 191/2021)",
+    "am": "በባንኮች የውጭ ምንዛሪ ጣልቃ ገብነት (መመሪያ ቁጥር 191/2021)"
+  },
+  "document_number": "191/2021",
+  "date": "2021-12-01",
+  "date_ethiopian": "ኅዳር 22፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/foreign-currency-intermediation-by-banks-directives-no-191-2021/",
+    "canonical": "https://justice.gov.et/am/directives/foreign-currency-intermediation-by-banks-directives-no-191-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/12/Foreign-Currency-Intermediation-by-Banks-Directives-No.-191-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/12/Foreign-Currency-Intermediation-by-Banks-Directives-No.-191-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1544-foreign-currency-intermediation-by-banks-directives-no-191-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 612340,
+    "sha256": "9a5c19c30fd9f0211ef25baa1e84be5fe98df9b320dde6f08aeaa5c7de5ee951"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1544,
+    "path": "/directives/foreign-currency-intermediation-by-banks-directives-no-191-2021/",
+    "featured_media": 23909,
+    "modified": "2025-04-10T11:48:38"
+  },
+  "paths": {
+    "dir": "directives/2021/1544-foreign-currency-intermediation-by-banks-directives-no-191-2",
+    "pdf": "directives/2021/1544-foreign-currency-intermediation-by-banks-directives-no-191-2/source.pdf",
+    "metadata": "directives/2021/1544-foreign-currency-intermediation-by-banks-directives-no-191-2/metadata.json",
+    "text": "directives/2021/1544-foreign-currency-intermediation-by-banks-directives-no-191-2/text.txt",
+    "content": "directives/2021/1544-foreign-currency-intermediation-by-banks-directives-no-191-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:11.873Z",
+  "content": {
+    "file": "directives/2021/1544-foreign-currency-intermediation-by-banks-directives-no-191-2/content.txt",
+    "chars": 928
+  }
+}

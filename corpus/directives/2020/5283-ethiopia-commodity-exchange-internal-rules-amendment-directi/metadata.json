@@ -1,0 +1,64 @@
+{
+  "id": 5283,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopia Commodity Exchange Internal Rules Amendment (Directive No. 559/2021)",
+    "am": "የኢትዮጵያ ምርት ገበያ የውስጥ ደንብ ማሻሻያ መመሪያ ቁጥር 559/2021"
+  },
+  "document_number": "559/2021",
+  "date": "2020-04-29",
+  "date_ethiopian": "ሚያዚያ 21፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopia-commodity-exchange-internal-rules-amendment-directive-no-559-2021/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopia-commodity-exchange-internal-rules-amendment-directive-no-559-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/04/Ethiopia-Commodity-Exchange-Internal-Rules-Amendment-Directive-No.-559-2021-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/04/Ethiopia-Commodity-Exchange-Internal-Rules-Amendment-Directive-No.-559-2021-2.pdf",
+    "source": "catalog",
+    "file": "directives/2020/5283-ethiopia-commodity-exchange-internal-rules-amendment-directi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 347414,
+    "sha256": "6b55ce22676a3d3ec6e89689ebae9d262acef575f80800b835bcbfd9ba0ff285"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5283,
+    "path": "/directives/ethiopia-commodity-exchange-internal-rules-amendment-directive-no-559-2021/",
+    "featured_media": 13754,
+    "modified": "2025-04-03T18:25:11"
+  },
+  "paths": {
+    "dir": "directives/2020/5283-ethiopia-commodity-exchange-internal-rules-amendment-directi",
+    "pdf": "directives/2020/5283-ethiopia-commodity-exchange-internal-rules-amendment-directi/source.pdf",
+    "metadata": "directives/2020/5283-ethiopia-commodity-exchange-internal-rules-amendment-directi/metadata.json",
+    "text": "directives/2020/5283-ethiopia-commodity-exchange-internal-rules-amendment-directi/text.txt",
+    "content": "directives/2020/5283-ethiopia-commodity-exchange-internal-rules-amendment-directi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:25.023Z",
+  "content": {
+    "file": "directives/2020/5283-ethiopia-commodity-exchange-internal-rules-amendment-directi/content.txt",
+    "chars": 720
+  }
+}

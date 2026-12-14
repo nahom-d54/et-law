@@ -1,0 +1,66 @@
+{
+  "id": 1804,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Accounting and Financial Management Directive No. 446/2013",
+    "am": "የሂሳብና ገንዘብ አያያዝ መመሪያ ቁጥር 446/2013"
+  },
+  "document_number": "446/2013",
+  "date": "2020-01-03",
+  "date_ethiopian": "ታህሳስ 24፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/accounting-and-financial-management-directive-no-446-2013/",
+    "canonical": "https://justice.gov.et/am/directives/accounting-and-financial-management-directive-no-446-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/01/Accounting-and-Financial-Management-Directive-No.-4462013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4883,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/01/Accounting-and-Financial-Management-Directive-No.-4462013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1804-accounting-and-financial-management-directive-no-446-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1315470,
+    "sha256": "9571f822e43f44620940413d9227e97f93d6a251164039d8c15b067ebc7aa18f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1804,
+    "path": "/directives/accounting-and-financial-management-directive-no-446-2013/",
+    "featured_media": 32144,
+    "modified": "2025-05-05T12:46:55"
+  },
+  "paths": {
+    "dir": "directives/2020/1804-accounting-and-financial-management-directive-no-446-2013",
+    "pdf": "directives/2020/1804-accounting-and-financial-management-directive-no-446-2013/source.pdf",
+    "metadata": "directives/2020/1804-accounting-and-financial-management-directive-no-446-2013/metadata.json",
+    "text": "directives/2020/1804-accounting-and-financial-management-directive-no-446-2013/text.txt",
+    "content": "directives/2020/1804-accounting-and-financial-management-directive-no-446-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:06.282Z",
+  "content": {
+    "file": "directives/2020/1804-accounting-and-financial-management-directive-no-446-2013/content.txt",
+    "chars": 630
+  }
+}

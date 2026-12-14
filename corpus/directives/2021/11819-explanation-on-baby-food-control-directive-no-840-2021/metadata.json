@@ -1,0 +1,64 @@
+{
+  "id": 11819,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanation on Baby Food Control (Directive No. 840/2021)",
+    "am": "የህፃናት ምግብ ቁጥጥር ማብራሪያ (መመሪያ ቁጥር 840/2021)"
+  },
+  "document_number": "840/2021",
+  "date": "2021-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/explanation-on-baby-food-control-directive-no-840-2021/",
+    "canonical": "https://justice.gov.et/am/directives/explanation-on-baby-food-control-directive-no-840-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/840-%E1%8B%A8%E1%88%85%E1%8C%BB%E1%8A%93%E1%89%B5-%E1%88%9D%E1%8C%8D%E1%89%A5-%E1%89%81%E1%8C%A5%E1%8C%A5%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/840-%E1%8B%A8%E1%88%85%E1%8C%BB%E1%8A%93%E1%89%B5-%E1%88%9D%E1%8C%8D%E1%89%A5-%E1%89%81%E1%8C%A5%E1%8C%A5%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-2.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11819-explanation-on-baby-food-control-directive-no-840-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 522324,
+    "sha256": "22137398512d3a1d006c5c5c95be769f42dc7e0d688ab0e953145571358db176"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11819,
+    "path": "/directives/explanation-on-baby-food-control-directive-no-840-2021/",
+    "featured_media": 11821,
+    "modified": "2025-02-26T02:01:59"
+  },
+  "paths": {
+    "dir": "directives/2021/11819-explanation-on-baby-food-control-directive-no-840-2021",
+    "pdf": "directives/2021/11819-explanation-on-baby-food-control-directive-no-840-2021/source.pdf",
+    "metadata": "directives/2021/11819-explanation-on-baby-food-control-directive-no-840-2021/metadata.json",
+    "text": "directives/2021/11819-explanation-on-baby-food-control-directive-no-840-2021/text.txt",
+    "content": "directives/2021/11819-explanation-on-baby-food-control-directive-no-840-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:50.345Z",
+  "content": {
+    "file": "directives/2021/11819-explanation-on-baby-food-control-directive-no-840-2021/content.txt",
+    "chars": 512
+  }
+}

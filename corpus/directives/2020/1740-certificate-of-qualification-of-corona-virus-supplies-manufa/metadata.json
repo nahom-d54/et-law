@@ -1,0 +1,64 @@
+{
+  "id": 1740,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Certificate of Qualification of Corona Virus Supplies Manufacturer, Importer and Distributor Organization Provisional Guide (Directive No. 382/2013)",
+    "am": "የኮሮና ቫይረስ ግብዓቶች አምራች አስመጪና አከፋፋይ ድርጅት የብቃት ማረጋገጫ የምስክር ወረቀት ጊዜያዊ መመሪያ ቁጥር 382/2013"
+  },
+  "document_number": "382/2013",
+  "date": "2020-04-09",
+  "date_ethiopian": "ሚያዚያ 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/certificate-of-qualification-of-corona-virus-supplies-manufacturer-importer-and-distributor-organization-provisional-guide-directive-no-382-2013/",
+    "canonical": "https://justice.gov.et/am/directives/certificate-of-qualification-of-corona-virus-supplies-manufacturer-importer-and-distributor-organization-provisional-guide-directive-no-382-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/04/Certificate-of-Qualification-of-Corona-Virus-Supplies-Manufacturer-Importer-and-Distributor-Organization-Provisional-Guide-Directive-No.-382-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Health & Crisis Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4512,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/04/Certificate-of-Qualification-of-Corona-Virus-Supplies-Manufacturer-Importer-and-Distributor-Organization-Provisional-Guide-Directive-No.-382-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1740-certificate-of-qualification-of-corona-virus-supplies-manufa/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3000621,
+    "sha256": "871957300964b46353d3cf7ab58707c5e0ac35999afd1a3411751be54a759609"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1740,
+    "path": "/directives/certificate-of-qualification-of-corona-virus-supplies-manufacturer-importer-and-distributor-organization-provisional-guide-directive-no-382-2013/",
+    "featured_media": 25325,
+    "modified": "2025-04-13T00:41:46"
+  },
+  "paths": {
+    "dir": "directives/2020/1740-certificate-of-qualification-of-corona-virus-supplies-manufa",
+    "pdf": "directives/2020/1740-certificate-of-qualification-of-corona-virus-supplies-manufa/source.pdf",
+    "metadata": "directives/2020/1740-certificate-of-qualification-of-corona-virus-supplies-manufa/metadata.json",
+    "text": "directives/2020/1740-certificate-of-qualification-of-corona-virus-supplies-manufa/text.txt",
+    "content": "directives/2020/1740-certificate-of-qualification-of-corona-virus-supplies-manufa/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:21.866Z",
+  "content": {
+    "file": "directives/2020/1740-certificate-of-qualification-of-corona-virus-supplies-manufa/content.txt",
+    "chars": 581
+  }
+}

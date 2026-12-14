@@ -1,0 +1,64 @@
+{
+  "id": 10739,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Heritage Registration Work Directive No. 759/2013",
+    "am": "የቅርስ ምዝገባ የሥራ መመሪያ ቁጥር 759/2013"
+  },
+  "document_number": "759/2013",
+  "date": "2021-02-16",
+  "date_ethiopian": "የካቲት 9፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/heritage-registration-work-directive-no-759-2013/",
+    "canonical": "https://justice.gov.et/am/directives/heritage-registration-work-directive-no-759-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Heritage-Registration-Work-Directive-No.-759-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National & World Heritage Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5403,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Heritage-Registration-Work-Directive-No.-759-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10739-heritage-registration-work-directive-no-759-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1440759,
+    "sha256": "cca1dede9e80096c23b860932303a5bed6d169af5a6298761fff1d0e3d02aaa2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10739,
+    "path": "/directives/heritage-registration-work-directive-no-759-2013/",
+    "featured_media": 34048,
+    "modified": "2025-05-11T21:51:56"
+  },
+  "paths": {
+    "dir": "directives/2021/10739-heritage-registration-work-directive-no-759-2013",
+    "pdf": "directives/2021/10739-heritage-registration-work-directive-no-759-2013/source.pdf",
+    "metadata": "directives/2021/10739-heritage-registration-work-directive-no-759-2013/metadata.json",
+    "text": "directives/2021/10739-heritage-registration-work-directive-no-759-2013/text.txt",
+    "content": "directives/2021/10739-heritage-registration-work-directive-no-759-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:32.146Z",
+  "content": {
+    "file": "directives/2021/10739-heritage-registration-work-directive-no-759-2013/content.txt",
+    "chars": 1423
+  }
+}

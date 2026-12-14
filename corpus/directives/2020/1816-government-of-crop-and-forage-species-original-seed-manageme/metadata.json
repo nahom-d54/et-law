@@ -1,0 +1,64 @@
+{
+  "id": 1816,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Government of Crop and Forage Species Original Seed Management Directive No. 458/2013",
+    "am": "የመንግስት የሰብል እና መኖ ዝርያዎች መነሻ ዘር አስተዳደር መመሪያ ረቂቅ (መመሪያ ቁጥር 458/2013)"
+  },
+  "document_number": "458/2013",
+  "date": "2020-05-30",
+  "date_ethiopian": "ግንቦት 22፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/government-of-crop-and-forage-species-original-seed-management-directive-no-458-2013/",
+    "canonical": "https://justice.gov.et/am/directives/government-of-crop-and-forage-species-original-seed-management-directive-no-458-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/05/Government-of-Crop-and-Forage-Species-Original-Seed-Management-Directive-No.-4582013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/05/Government-of-Crop-and-Forage-Species-Original-Seed-Management-Directive-No.-4582013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1816-government-of-crop-and-forage-species-original-seed-manageme/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5581274,
+    "sha256": "798dbd0769a0f60f24978e636151185bf06feda569889486fd6aa220cc424531"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1816,
+    "path": "/directives/government-of-crop-and-forage-species-original-seed-management-directive-no-458-2013/",
+    "featured_media": 32707,
+    "modified": "2025-05-06T10:38:46"
+  },
+  "paths": {
+    "dir": "directives/2020/1816-government-of-crop-and-forage-species-original-seed-manageme",
+    "pdf": "directives/2020/1816-government-of-crop-and-forage-species-original-seed-manageme/source.pdf",
+    "metadata": "directives/2020/1816-government-of-crop-and-forage-species-original-seed-manageme/metadata.json",
+    "text": "directives/2020/1816-government-of-crop-and-forage-species-original-seed-manageme/text.txt",
+    "content": "directives/2020/1816-government-of-crop-and-forage-species-original-seed-manageme/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:30.797Z",
+  "content": {
+    "file": "directives/2020/1816-government-of-crop-and-forage-species-original-seed-manageme/content.txt",
+    "chars": 785
+  }
+}

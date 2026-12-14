@@ -1,0 +1,66 @@
+{
+  "id": 1748,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Ministry of Health Vehicle Handling and Use Guideline (Directive No. 390/2013)",
+    "am": "የጤና ሚኒስቴር የተሽከርካሪ አያያዝና አጠቃቀም መመሪያ ቁጥር  390/2013"
+  },
+  "document_number": "390/2013",
+  "date": "2020-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-ministry-of-health-vehicle-handling-and-use-guideline-directive-no-390-2013/",
+    "canonical": "https://justice.gov.et/am/directives/federal-ministry-of-health-vehicle-handling-and-use-guideline-directive-no-390-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/11/Federal-Ministry-of-Health-Vehicle-Handling-and-Use-Guideline-Directive-No.-390-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/11/Federal-Ministry-of-Health-Vehicle-Handling-and-Use-Guideline-Directive-No.-390-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1748-federal-ministry-of-health-vehicle-handling-and-use-guidelin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 411927,
+    "sha256": "5021515ba71bf54946c2a48a024f45ef8aea7378db0cd306c9760337f36fcb3c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1748,
+    "path": "/directives/federal-ministry-of-health-vehicle-handling-and-use-guideline-directive-no-390-2013/",
+    "featured_media": 25337,
+    "modified": "2025-04-13T01:04:09"
+  },
+  "paths": {
+    "dir": "directives/2020/1748-federal-ministry-of-health-vehicle-handling-and-use-guidelin",
+    "pdf": "directives/2020/1748-federal-ministry-of-health-vehicle-handling-and-use-guidelin/source.pdf",
+    "metadata": "directives/2020/1748-federal-ministry-of-health-vehicle-handling-and-use-guidelin/metadata.json",
+    "text": "directives/2020/1748-federal-ministry-of-health-vehicle-handling-and-use-guidelin/text.txt",
+    "content": "directives/2020/1748-federal-ministry-of-health-vehicle-handling-and-use-guidelin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:32.975Z",
+  "content": {
+    "file": "directives/2020/1748-federal-ministry-of-health-vehicle-handling-and-use-guidelin/content.txt",
+    "chars": 580
+  }
+}

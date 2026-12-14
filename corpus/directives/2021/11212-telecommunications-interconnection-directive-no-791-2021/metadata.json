@@ -1,0 +1,64 @@
+{
+  "id": 11212,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Telecommunications Interconnection Directive No. 791/2021",
+    "am": "የቴሌኮሙኒኬሽን ኔትዎርክ ትስስር መመሪያ ቁጥር 791/2021"
+  },
+  "document_number": "791/2021",
+  "date": "2021-11-08",
+  "date_ethiopian": "ጥቅምት 29፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/telecommunications-interconnection-directive-no-791-2021/",
+    "canonical": "https://justice.gov.et/am/directives/telecommunications-interconnection-directive-no-791-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/11/791-Telecommunications-Interconnection-Directive-No.-791.2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4469,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/11/791-Telecommunications-Interconnection-Directive-No.-791.2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11212-telecommunications-interconnection-directive-no-791-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 604674,
+    "sha256": "b3e4795537ba0f1a782a9151cecc4da66e635fff05eea57012edee4964e4db94"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11212,
+    "path": "/directives/telecommunications-interconnection-directive-no-791-2021/",
+    "featured_media": 11286,
+    "modified": "2025-04-22T04:38:14"
+  },
+  "paths": {
+    "dir": "directives/2021/11212-telecommunications-interconnection-directive-no-791-2021",
+    "pdf": "directives/2021/11212-telecommunications-interconnection-directive-no-791-2021/source.pdf",
+    "metadata": "directives/2021/11212-telecommunications-interconnection-directive-no-791-2021/metadata.json",
+    "text": "directives/2021/11212-telecommunications-interconnection-directive-no-791-2021/text.txt",
+    "content": "directives/2021/11212-telecommunications-interconnection-directive-no-791-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:56.037Z",
+  "content": {
+    "file": "directives/2021/11212-telecommunications-interconnection-directive-no-791-2021/content.txt",
+    "chars": 786
+  }
+}

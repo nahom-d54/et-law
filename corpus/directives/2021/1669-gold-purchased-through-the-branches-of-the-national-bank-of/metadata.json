@@ -1,0 +1,68 @@
+{
+  "id": 1669,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Gold Purchased Through the Branches of the National Bank of Ethiopia and Commercial Bank Agents (Directive No. 312/2013)",
+    "am": "በኢትዮጵያ ብሔራዊ ባንክ እና በንግድ ባንክ ወኪል ቅርንጫፎች በኩል የሚገዛው ወርቅ የሚመራበት የሥራ ሂደት (መመሪያ ቁጥር 312/2013)"
+  },
+  "document_number": "312/2013",
+  "date": "2021-02-02",
+  "date_ethiopian": "ጥር 25፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/gold-purchased-through-the-branches-of-the-national-bank-of-ethiopia-and-commercial-bank-agents-directive-no-312-2013/",
+    "canonical": "https://justice.gov.et/am/directives/gold-purchased-through-the-branches-of-the-national-bank-of-ethiopia-and-commercial-bank-agents-directive-no-312-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Gold-purchased-through-the-branches-of-the-National-Bank-of-Ethiopia-and-Commercial-Bank-Agents-Directive-No.-3122013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environment & Natural Resources",
+      "Public Finance",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4500,
+      4582,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Gold-purchased-through-the-branches-of-the-National-Bank-of-Ethiopia-and-Commercial-Bank-Agents-Directive-No.-3122013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1669-gold-purchased-through-the-branches-of-the-national-bank-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1608822,
+    "sha256": "850d9df3d2c870b0a0db9928bfb26d660476cf16a9962814227149901e122d0e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1669,
+    "path": "/directives/gold-purchased-through-the-branches-of-the-national-bank-of-ethiopia-and-commercial-bank-agents-directive-no-312-2013/",
+    "featured_media": 34523,
+    "modified": "2025-05-13T09:43:18"
+  },
+  "paths": {
+    "dir": "directives/2021/1669-gold-purchased-through-the-branches-of-the-national-bank-of",
+    "pdf": "directives/2021/1669-gold-purchased-through-the-branches-of-the-national-bank-of/source.pdf",
+    "metadata": "directives/2021/1669-gold-purchased-through-the-branches-of-the-national-bank-of/metadata.json",
+    "text": "directives/2021/1669-gold-purchased-through-the-branches-of-the-national-bank-of/text.txt",
+    "content": "directives/2021/1669-gold-purchased-through-the-branches-of-the-national-bank-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:27.217Z",
+  "content": {
+    "file": "directives/2021/1669-gold-purchased-through-the-branches-of-the-national-bank-of/content.txt",
+    "chars": 1317
+  }
+}

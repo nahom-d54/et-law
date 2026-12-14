@@ -1,0 +1,66 @@
+{
+  "id": 7355,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Pension Fund Administration Agency Emergency Medical Service for Vehicle Accident Victims (Directive No. 655/2013)",
+    "am": "የመድን ፈንድ አስተዳዳር ኤጀንሲ የተሽከርካሪ አደጋ ተጐጂ የአስቸኳይ ህክምና አገልግሎት አፈፃፀም መመሪያ ቁጥር 655/2013"
+  },
+  "document_number": "655/2013",
+  "date": "2021-02-13",
+  "date_ethiopian": "የካቲት 9፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/pension-fund-administration-agency-emergency-medical-service-for-vehicle-accident-victims-directive-no-655-2013/",
+    "canonical": "https://justice.gov.et/am/directives/pension-fund-administration-agency-emergency-medical-service-for-vehicle-accident-victims-directive-no-655-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Pension-Fund-Administration-Agency-Emergency-Medical-Service-for-Vehicle-Accident-Victims-Directive-No.-6552013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Healthcare Services",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      36327,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Pension-Fund-Administration-Agency-Emergency-Medical-Service-for-Vehicle-Accident-Victims-Directive-No.-6552013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/7355-pension-fund-administration-agency-emergency-medical-service/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1496976,
+    "sha256": "e2850b0ccefb42b4aa767b88c03416eaecfe0a73c3e44d4d20fa46d1880602a8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7355,
+    "path": "/directives/pension-fund-administration-agency-emergency-medical-service-for-vehicle-accident-victims-directive-no-655-2013/",
+    "featured_media": 33971,
+    "modified": "2025-05-11T17:46:37"
+  },
+  "paths": {
+    "dir": "directives/2021/7355-pension-fund-administration-agency-emergency-medical-service",
+    "pdf": "directives/2021/7355-pension-fund-administration-agency-emergency-medical-service/source.pdf",
+    "metadata": "directives/2021/7355-pension-fund-administration-agency-emergency-medical-service/metadata.json",
+    "text": "directives/2021/7355-pension-fund-administration-agency-emergency-medical-service/text.txt",
+    "content": "directives/2021/7355-pension-fund-administration-agency-emergency-medical-service/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:29.415Z",
+  "content": {
+    "file": "directives/2021/7355-pension-fund-administration-agency-emergency-medical-service/content.txt",
+    "chars": 189
+  }
+}

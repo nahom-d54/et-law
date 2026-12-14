@@ -1,0 +1,64 @@
+{
+  "id": 1777,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for Electricity Tariff Setting Methodology and Guideline (Directive Number 419/2020)",
+    "am": "ለኤሌክትሪክ ታሪፍ ቅንብር ዘዴ እና መመሪያ (መመሪያ ቁጥር 419/2020)"
+  },
+  "document_number": "419/2020",
+  "date": "2020-05-27",
+  "date_ethiopian": "ግንቦት 19፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-electricity-tariff-setting-methodology-and-guideline-directive-number-419-2020/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-electricity-tariff-setting-methodology-and-guideline-directive-number-419-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/05/Directive-for-Electricity-Tariff-Setting-Methodology-and-Guideline-Directive-Number-419-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4517,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/05/Directive-for-Electricity-Tariff-Setting-Methodology-and-Guideline-Directive-Number-419-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1777-directive-for-electricity-tariff-setting-methodology-and-gui/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2402367,
+    "sha256": "ba1bd0ebd1f801aa1a92c0423fabd0d5b170e9d013f6e99994ea7ffa8981a87e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1777,
+    "path": "/directives/directive-for-electricity-tariff-setting-methodology-and-guideline-directive-number-419-2020/",
+    "featured_media": 30663,
+    "modified": "2025-04-30T12:47:05"
+  },
+  "paths": {
+    "dir": "directives/2020/1777-directive-for-electricity-tariff-setting-methodology-and-gui",
+    "pdf": "directives/2020/1777-directive-for-electricity-tariff-setting-methodology-and-gui/source.pdf",
+    "metadata": "directives/2020/1777-directive-for-electricity-tariff-setting-methodology-and-gui/metadata.json",
+    "text": "directives/2020/1777-directive-for-electricity-tariff-setting-methodology-and-gui/text.txt",
+    "content": "directives/2020/1777-directive-for-electricity-tariff-setting-methodology-and-gui/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:29.249Z",
+  "content": {
+    "file": "directives/2020/1777-directive-for-electricity-tariff-setting-methodology-and-gui/content.txt",
+    "chars": 1781
+  }
+}

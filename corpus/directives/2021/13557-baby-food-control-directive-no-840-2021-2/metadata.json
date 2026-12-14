@@ -1,0 +1,66 @@
+{
+  "id": 13557,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Baby Food Control (Directive No. 840/2021)",
+    "am": "የህፃናት ምግብ ቁጥጥር መመሪያ ቁጥር 840/2021"
+  },
+  "document_number": "840/2021",
+  "date": "2021-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/baby-food-control-directive-no-840-2021-2/",
+    "canonical": "https://justice.gov.et/am/directives/baby-food-control-directive-no-840-2021-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/10/Baby-Food-Control-Directive-No.-840-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Food & Nutrition",
+      "Health & Safety"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4774,
+      4572,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/10/Baby-Food-Control-Directive-No.-840-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/13557-baby-food-control-directive-no-840-2021-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1446949,
+    "sha256": "4d53d7dfd9942cbc7965fc508161b06d58cc82bf58bbe098d3f380dc714d7fd6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13557,
+    "path": "/directives/baby-food-control-directive-no-840-2021-2/",
+    "featured_media": 13560,
+    "modified": "2025-04-04T04:42:56"
+  },
+  "paths": {
+    "dir": "directives/2021/13557-baby-food-control-directive-no-840-2021-2",
+    "pdf": "directives/2021/13557-baby-food-control-directive-no-840-2021-2/source.pdf",
+    "metadata": "directives/2021/13557-baby-food-control-directive-no-840-2021-2/metadata.json",
+    "text": "directives/2021/13557-baby-food-control-directive-no-840-2021-2/text.txt",
+    "content": "directives/2021/13557-baby-food-control-directive-no-840-2021-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:50.775Z",
+  "content": {
+    "file": "directives/2021/13557-baby-food-control-directive-no-840-2021-2/content.txt",
+    "chars": 1516
+  }
+}

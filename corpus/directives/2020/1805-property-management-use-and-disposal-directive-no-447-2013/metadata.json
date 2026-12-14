@@ -1,0 +1,66 @@
+{
+  "id": 1805,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Property Management, Use and Disposal (Directive No. 447/2013)",
+    "am": "የንብረት አስተዳደር ፤ አጠቃቀም እና አወጋገድ መመሪያ ቁጥር 447/2013"
+  },
+  "document_number": "447/2013",
+  "date": "2020-01-17",
+  "date_ethiopian": "ጥር 8፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/property-management-use-and-disposal-directive-no-447-2013/",
+    "canonical": "https://justice.gov.et/am/directives/property-management-use-and-disposal-directive-no-447-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/01/Property-Management-Use-and-Disposal-Directive-No.-4472013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/01/Property-Management-Use-and-Disposal-Directive-No.-4472013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1805-property-management-use-and-disposal-directive-no-447-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 999041,
+    "sha256": "789665070c0626c71847601c2661577a66e936f27adf188fc855576057983a23"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1805,
+    "path": "/directives/property-management-use-and-disposal-directive-no-447-2013/",
+    "featured_media": 32145,
+    "modified": "2025-05-05T12:52:42"
+  },
+  "paths": {
+    "dir": "directives/2020/1805-property-management-use-and-disposal-directive-no-447-2013",
+    "pdf": "directives/2020/1805-property-management-use-and-disposal-directive-no-447-2013/source.pdf",
+    "metadata": "directives/2020/1805-property-management-use-and-disposal-directive-no-447-2013/metadata.json",
+    "text": "directives/2020/1805-property-management-use-and-disposal-directive-no-447-2013/text.txt",
+    "content": "directives/2020/1805-property-management-use-and-disposal-directive-no-447-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:08.215Z",
+  "content": {
+    "file": "directives/2020/1805-property-management-use-and-disposal-directive-no-447-2013/content.txt",
+    "chars": 494
+  }
+}

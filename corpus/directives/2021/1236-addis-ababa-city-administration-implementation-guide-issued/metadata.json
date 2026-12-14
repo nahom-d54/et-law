@@ -1,0 +1,64 @@
+{
+  "id": 1236,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Implementation Guide Issued to Ensure Sustainable Development Benefits for Farmers' Housing and Urban Agriculture Use Certificate Issuance (Directive No. 89/2014)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር የአርሶ አደር የመኖርያ ቤትና የከተማ ግብርና መጠቀሚያ የይዞታ ማረጋገጫ ምስክር ወረቀት አሰጣጥ እና ዘላቂ የልማት ተጠቃሚነት ለማረጋገጥ የወጣ የአፈጻጸም መመሪያ ቁጥር 89/2014"
+  },
+  "document_number": "89/2014",
+  "date": "2021-01-10",
+  "date_ethiopian": "ጥር 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-implementation-guide-issued-to-ensure-sustainable-development-benefits-for-farmers-housing-and-urban-agriculture-use-certificate-issuance-directive-no-89-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-implementation-guide-issued-to-ensure-sustainable-development-benefits-for-farmers-housing-and-urban-agriculture-use-certificate-issuance-directive-no-89-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/01/Addis-Ababa-City-Administration-Implementation-Guide-Issued-to-Ensure-Sustainable-Development-Benefits-for-Farmers-Housing-and-Urban-Agriculture-Use-Certificate-Issuance-Directive-No.-89-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Rural & Urban Land Regulations"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4475,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/01/Addis-Ababa-City-Administration-Implementation-Guide-Issued-to-Ensure-Sustainable-Development-Benefits-for-Farmers-Housing-and-Urban-Agriculture-Use-Certificate-Issuance-Directive-No.-89-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1236-addis-ababa-city-administration-implementation-guide-issued/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6721125,
+    "sha256": "6e83cf788614277ef0882810e0a8cfc6a80e52f2ba0d541fe1e33b981b9ddf8f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1236,
+    "path": "/directives/addis-ababa-city-administration-implementation-guide-issued-to-ensure-sustainable-development-benefits-for-farmers-housing-and-urban-agriculture-use-certificate-issuance-directive-no-89-2014/",
+    "featured_media": 34700,
+    "modified": "2025-05-14T14:23:14"
+  },
+  "paths": {
+    "dir": "directives/2021/1236-addis-ababa-city-administration-implementation-guide-issued",
+    "pdf": "directives/2021/1236-addis-ababa-city-administration-implementation-guide-issued/source.pdf",
+    "metadata": "directives/2021/1236-addis-ababa-city-administration-implementation-guide-issued/metadata.json",
+    "text": "directives/2021/1236-addis-ababa-city-administration-implementation-guide-issued/text.txt",
+    "content": "directives/2021/1236-addis-ababa-city-administration-implementation-guide-issued/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:21.914Z",
+  "content": {
+    "file": "directives/2021/1236-addis-ababa-city-administration-implementation-guide-issued/content.txt",
+    "chars": 1208
+  }
+}

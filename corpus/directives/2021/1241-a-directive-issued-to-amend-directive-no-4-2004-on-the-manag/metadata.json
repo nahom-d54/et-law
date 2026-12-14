@@ -1,0 +1,64 @@
+{
+  "id": 1241,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive Issued to Amend Directive No. 4/2004 on the Management and Operation of Theaters and to Determine the Implementation of Professional Incentives and Service Fees for Creative Artistic Works (Directive No. 94/2014)",
+    "am": "የቴአትር ቤቶች የአገልግሎት አሰጣጥ አስተዳደርና አሰራን ለመወሰን የወጣውን መመሪያ ቁጥር 4/2004 ለማሻሻል እና የኪነ-ጥበብ ፈጠራ ሥራዎች የባለሙያ የማበረታቻና የአገልግሎት ክፍያ አፈፃፀምን ለመወሰን የወጣ መመሪያ ቁጥር 94/2014"
+  },
+  "document_number": "94/2014",
+  "date": "2021-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-issued-to-amend-directive-no-4-2004-on-the-management-and-operation-of-theaters-and-to-determine-the-implementation-of-professional-incentives-and-service-fees-for-creative-artistic-works/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-issued-to-amend-directive-no-4-2004-on-the-management-and-operation-of-theaters-and-to-determine-the-implementation-of-professional-incentives-and-service-fees-for-creative-artistic-works/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/10/A-Directive-Issued-to-Amend-Directive-No.-4-2004-on-the-Management-and-Operation-of-Theaters-Directive-No.-94-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Culture & Arts"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4887,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/10/A-Directive-Issued-to-Amend-Directive-No.-4-2004-on-the-Management-and-Operation-of-Theaters-Directive-No.-94-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1241-a-directive-issued-to-amend-directive-no-4-2004-on-the-manag/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 910540,
+    "sha256": "0cc930cede308e95e8f398d7ab2768d1ee20b47f28eb2cab83210204853a5670"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1241,
+    "path": "/directives/a-directive-issued-to-amend-directive-no-4-2004-on-the-management-and-operation-of-theaters-and-to-determine-the-implementation-of-professional-incentives-and-service-fees-for-creative-artistic-works/",
+    "featured_media": 34705,
+    "modified": "2025-05-14T14:56:48"
+  },
+  "paths": {
+    "dir": "directives/2021/1241-a-directive-issued-to-amend-directive-no-4-2004-on-the-manag",
+    "pdf": "directives/2021/1241-a-directive-issued-to-amend-directive-no-4-2004-on-the-manag/source.pdf",
+    "metadata": "directives/2021/1241-a-directive-issued-to-amend-directive-no-4-2004-on-the-manag/metadata.json",
+    "text": "directives/2021/1241-a-directive-issued-to-amend-directive-no-4-2004-on-the-manag/text.txt",
+    "content": "directives/2021/1241-a-directive-issued-to-amend-directive-no-4-2004-on-the-manag/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:46.882Z",
+  "content": {
+    "file": "directives/2021/1241-a-directive-issued-to-amend-directive-no-4-2004-on-the-manag/content.txt",
+    "chars": 872
+  }
+}

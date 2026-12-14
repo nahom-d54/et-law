@@ -1,0 +1,66 @@
+{
+  "id": 6260,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Ethiopian Standards Agency's National Standards License Usage (Directive No. 588/2013)",
+    "am": "የኢትዮጵያ የደረጃዎች ኤጀንሲ የኢደ ምልክት ፍቃድ አጠቃቀም መመሪያ ቁጥር 588/2013"
+  },
+  "document_number": "588/2013",
+  "date": "2021-02-02",
+  "date_ethiopian": "ጥር 25፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-ethiopian-standards-agencys-national-standards-license-usage-directive-no-588-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-ethiopian-standards-agencys-national-standards-license-usage-directive-no-588-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Guidelines-for-Ethiopian-Standards-Agencys-National-Standards-License-Usage-Directive-No.-588-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Quality Control & Standards",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5398,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Guidelines-for-Ethiopian-Standards-Agencys-National-Standards-License-Usage-Directive-No.-588-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/6260-guidelines-for-ethiopian-standards-agencys-national-standard/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 560448,
+    "sha256": "974db0547dcc0e3492aac4417f88137c07479f0ebeab372b8b411b3343588f86"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6260,
+    "path": "/directives/guidelines-for-ethiopian-standards-agencys-national-standards-license-usage-directive-no-588-2013/",
+    "featured_media": 33821,
+    "modified": "2025-09-18T22:04:49"
+  },
+  "paths": {
+    "dir": "directives/2021/6260-guidelines-for-ethiopian-standards-agencys-national-standard",
+    "pdf": "directives/2021/6260-guidelines-for-ethiopian-standards-agencys-national-standard/source.pdf",
+    "metadata": "directives/2021/6260-guidelines-for-ethiopian-standards-agencys-national-standard/metadata.json",
+    "text": "directives/2021/6260-guidelines-for-ethiopian-standards-agencys-national-standard/text.txt",
+    "content": "directives/2021/6260-guidelines-for-ethiopian-standards-agencys-national-standard/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:28.755Z",
+  "content": {
+    "file": "directives/2021/6260-guidelines-for-ethiopian-standards-agencys-national-standard/content.txt",
+    "chars": 1253
+  }
+}

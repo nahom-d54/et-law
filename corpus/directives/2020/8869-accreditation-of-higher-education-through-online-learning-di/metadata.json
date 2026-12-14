@@ -1,0 +1,66 @@
+{
+  "id": 8869,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Accreditation of Higher Education Through Online Learning (Directive No. 806/2013)",
+    "am": "በበይነ መረብ መስመር ትምህርት የከፍተኛ ትምህርት እውቅና ፈቃድ አሰጣጥ (መመሪያ ቁጥር 806/2013)"
+  },
+  "document_number": "806/2013",
+  "date": "2020-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2012",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/accreditation-of-higher-education-through-online-learning-directive-no-806-2013/",
+    "canonical": "https://justice.gov.et/am/directives/accreditation-of-higher-education-through-online-learning-directive-no-806-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/07/Accreditation-of-Higher-Education-Through-Online-Learning-Directive-No.-806-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Information and Communication Technology (ICT)"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4762,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/07/Accreditation-of-Higher-Education-Through-Online-Learning-Directive-No.-806-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/8869-accreditation-of-higher-education-through-online-learning-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 10758145,
+    "sha256": "f4e9cef3571e7c2448764b311a4de4577d4502448e2f51817f3a42a7e901d03f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8869,
+    "path": "/directives/accreditation-of-higher-education-through-online-learning-directive-no-806-2013/",
+    "featured_media": 33939,
+    "modified": "2025-05-11T14:45:59"
+  },
+  "paths": {
+    "dir": "directives/2020/8869-accreditation-of-higher-education-through-online-learning-di",
+    "pdf": "directives/2020/8869-accreditation-of-higher-education-through-online-learning-di/source.pdf",
+    "metadata": "directives/2020/8869-accreditation-of-higher-education-through-online-learning-di/metadata.json",
+    "text": "directives/2020/8869-accreditation-of-higher-education-through-online-learning-di/text.txt",
+    "content": "directives/2020/8869-accreditation-of-higher-education-through-online-learning-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:35.309Z",
+  "content": {
+    "file": "directives/2020/8869-accreditation-of-higher-education-through-online-learning-di/content.txt",
+    "chars": 1135
+  }
+}

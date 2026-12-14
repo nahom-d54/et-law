@@ -1,0 +1,64 @@
+{
+  "id": 11141,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Capital Goods Finance Operational Modality (Amendment) (Directive No. 788/2021)",
+    "am": "የካፒታል እቃዎች ፋይናንስ ኦፕሬሽናል ሞዳልቲ (ማሻሻያ) (መመሪያ ቁጥር 788/2021)"
+  },
+  "document_number": "788/2021",
+  "date": "2021-06-15",
+  "date_ethiopian": "ሰኔ 8፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/capital-goods-finance-operational-modality-amendment-directive-no-788-2021/",
+    "canonical": "https://justice.gov.et/am/directives/capital-goods-finance-operational-modality-amendment-directive-no-788-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/06/788-Capital-Goods-Finance-Operational-Modality-Amendment-Directive-No.-788.2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/06/788-Capital-Goods-Finance-Operational-Modality-Amendment-Directive-No.-788.2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11141-capital-goods-finance-operational-modality-amendment-directi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 214317,
+    "sha256": "b0ab5cbaa30f6c0d0a28522403837ee9d5a99b55ef0643ea5b6d70760b3daad4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11141,
+    "path": "/directives/capital-goods-finance-operational-modality-amendment-directive-no-788-2021/",
+    "featured_media": 34100,
+    "modified": "2025-05-11T23:47:12"
+  },
+  "paths": {
+    "dir": "directives/2021/11141-capital-goods-finance-operational-modality-amendment-directi",
+    "pdf": "directives/2021/11141-capital-goods-finance-operational-modality-amendment-directi/source.pdf",
+    "metadata": "directives/2021/11141-capital-goods-finance-operational-modality-amendment-directi/metadata.json",
+    "text": "directives/2021/11141-capital-goods-finance-operational-modality-amendment-directi/text.txt",
+    "content": "directives/2021/11141-capital-goods-finance-operational-modality-amendment-directi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:20.299Z",
+  "content": {
+    "file": "directives/2021/11141-capital-goods-finance-operational-modality-amendment-directi/content.txt",
+    "chars": 410
+  }
+}

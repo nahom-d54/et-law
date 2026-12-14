@@ -1,0 +1,66 @@
+{
+  "id": 1549,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Risk Based Internal Audit (Directive No. 196/2021)",
+    "am": "በስጋት ላይ የተመሰረተ የውስጥ ኦዲት (መመሪያ ቁጥር 196/2021)"
+  },
+  "document_number": "196/2021",
+  "date": "2021-12-02",
+  "date_ethiopian": "ኅዳር 23፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/risk-based-internal-audit-directive-no-196-2021/",
+    "canonical": "https://justice.gov.et/am/directives/risk-based-internal-audit-directive-no-196-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/12/Risk-Based-Internal-Audit-Directive-No.-196-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4770,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/12/Risk-Based-Internal-Audit-Directive-No.-196-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1549-risk-based-internal-audit-directive-no-196-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 762778,
+    "sha256": "4b4e4a20bedb7def6a8933ed44909324afd043923a2363b45b0e9af52413a3aa"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1549,
+    "path": "/directives/risk-based-internal-audit-directive-no-196-2021/",
+    "featured_media": 23924,
+    "modified": "2025-04-10T11:59:57"
+  },
+  "paths": {
+    "dir": "directives/2021/1549-risk-based-internal-audit-directive-no-196-2021",
+    "pdf": "directives/2021/1549-risk-based-internal-audit-directive-no-196-2021/source.pdf",
+    "metadata": "directives/2021/1549-risk-based-internal-audit-directive-no-196-2021/metadata.json",
+    "text": "directives/2021/1549-risk-based-internal-audit-directive-no-196-2021/text.txt",
+    "content": "directives/2021/1549-risk-based-internal-audit-directive-no-196-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:14.576Z",
+  "content": {
+    "file": "directives/2021/1549-risk-based-internal-audit-directive-no-196-2021/content.txt",
+    "chars": 840
+  }
+}

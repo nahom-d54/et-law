@@ -1,0 +1,64 @@
+{
+  "id": 11143,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Open Market Operations and Standing Facilities (Directive No. 790/2021)",
+    "am": "ክፍት የገበያ ኦፕሬሽን እና ቋሚ መገልገያዎች (መመሪያ ቁጥር 790/2021)"
+  },
+  "document_number": "790/2021",
+  "date": "2021-08-02",
+  "date_ethiopian": "ሐምሌ 26፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/open-market-operations-and-standing-facilities-directive-no-790-2021/",
+    "canonical": "https://justice.gov.et/am/directives/open-market-operations-and-standing-facilities-directive-no-790-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/790-Open-Market-Operations-and-Standing-Facilities-Directive-No.-790.2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Markets"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4581,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/790-Open-Market-Operations-and-Standing-Facilities-Directive-No.-790.2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11143-open-market-operations-and-standing-facilities-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 480105,
+    "sha256": "ce056bf982fa3678299cb64def64dac3e666440c1d2d697a42d47d4fec8c76b4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11143,
+    "path": "/directives/open-market-operations-and-standing-facilities-directive-no-790-2021/",
+    "featured_media": 11204,
+    "modified": "2025-04-22T04:40:48"
+  },
+  "paths": {
+    "dir": "directives/2021/11143-open-market-operations-and-standing-facilities-directive-no",
+    "pdf": "directives/2021/11143-open-market-operations-and-standing-facilities-directive-no/source.pdf",
+    "metadata": "directives/2021/11143-open-market-operations-and-standing-facilities-directive-no/metadata.json",
+    "text": "directives/2021/11143-open-market-operations-and-standing-facilities-directive-no/text.txt",
+    "content": "directives/2021/11143-open-market-operations-and-standing-facilities-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:27.714Z",
+  "content": {
+    "file": "directives/2021/11143-open-market-operations-and-standing-facilities-directive-no/content.txt",
+    "chars": 974
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1724,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "National Blood Bank Service Vehicle Use and Management Internal Guidelines (Directive No. 366/2013)",
+    "am": "የብሔራዊ የደም ባንክ አገልግሎት የተሸከርካሪ አጠቃቀምና አስተዳደር የውስጥ መመሪያ 366/2013"
+  },
+  "document_number": "366/2013",
+  "date": "2020-09-09",
+  "date_ethiopian": "የካቲት 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/national-blood-bank-service-vehicle-use-and-management-internal-guidelines-366-2013/",
+    "canonical": "https://justice.gov.et/am/directives/national-blood-bank-service-vehicle-use-and-management-internal-guidelines-366-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/09/National-Blood-Bank-Service-Vehicle-Use-and-Management-Internal-Guidelines-Directive-No.-366-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/09/National-Blood-Bank-Service-Vehicle-Use-and-Management-Internal-Guidelines-Directive-No.-366-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1724-national-blood-bank-service-vehicle-use-and-management-inter/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 232101,
+    "sha256": "7519c0e2569726f27a3bbfd8d0ed877e7a84bd897fbdd5aaf54d8318a00cc77c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1724,
+    "path": "/directives/national-blood-bank-service-vehicle-use-and-management-internal-guidelines-366-2013/",
+    "featured_media": 25292,
+    "modified": "2025-04-12T22:48:01"
+  },
+  "paths": {
+    "dir": "directives/2020/1724-national-blood-bank-service-vehicle-use-and-management-inter",
+    "pdf": "directives/2020/1724-national-blood-bank-service-vehicle-use-and-management-inter/source.pdf",
+    "metadata": "directives/2020/1724-national-blood-bank-service-vehicle-use-and-management-inter/metadata.json",
+    "text": "directives/2020/1724-national-blood-bank-service-vehicle-use-and-management-inter/text.txt",
+    "content": "directives/2020/1724-national-blood-bank-service-vehicle-use-and-management-inter/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:08.383Z",
+  "content": {
+    "file": "directives/2020/1724-national-blood-bank-service-vehicle-use-and-management-inter/content.txt",
+    "chars": 136
+  }
+}

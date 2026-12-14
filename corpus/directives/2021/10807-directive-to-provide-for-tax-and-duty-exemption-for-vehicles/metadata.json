@@ -1,0 +1,66 @@
+{
+  "id": 10807,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive to Provide for Tax and Duty Exemption for Vehicles Rendering Taxi Transport Services (Directive No. 773/2013)",
+    "am": "የታክሲ ትራንስፖርት አገልግሎት የሚሰጡ ተሽከርካሪዎች ከቀረጥና ታክስ ነፃ እንዲሆኑ ለማድረግ የወጣ መመሪያ ቁጥር 773/2013"
+  },
+  "document_number": "773/2013",
+  "date": "2021-05-05",
+  "date_ethiopian": "ሚያዚያ 27፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-to-provide-for-tax-and-duty-exemption-for-vehicles-rendering-taxi-transport-services-directive-no-773-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-to-provide-for-tax-and-duty-exemption-for-vehicles-rendering-taxi-transport-services-directive-no-773-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/05/Directive-to-Provide-for-Tax-and-Duty-Exemption-for-Vehicles-Rendering-Taxi-Transport-Services-Directive-No.-773-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Tariffs",
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4605,
+      37520,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/05/Directive-to-Provide-for-Tax-and-Duty-Exemption-for-Vehicles-Rendering-Taxi-Transport-Services-Directive-No.-773-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10807-directive-to-provide-for-tax-and-duty-exemption-for-vehicles/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 349438,
+    "sha256": "6c99bf7312f11aa4e97caff5a5faf01cdea6c5c8e673f70c3868e865db12b5b7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10807,
+    "path": "/directives/directive-to-provide-for-tax-and-duty-exemption-for-vehicles-rendering-taxi-transport-services-directive-no-773-2013/",
+    "featured_media": 34080,
+    "modified": "2025-05-11T23:07:34"
+  },
+  "paths": {
+    "dir": "directives/2021/10807-directive-to-provide-for-tax-and-duty-exemption-for-vehicles",
+    "pdf": "directives/2021/10807-directive-to-provide-for-tax-and-duty-exemption-for-vehicles/source.pdf",
+    "metadata": "directives/2021/10807-directive-to-provide-for-tax-and-duty-exemption-for-vehicles/metadata.json",
+    "text": "directives/2021/10807-directive-to-provide-for-tax-and-duty-exemption-for-vehicles/text.txt",
+    "content": "directives/2021/10807-directive-to-provide-for-tax-and-duty-exemption-for-vehicles/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:11.677Z",
+  "content": {
+    "file": "directives/2021/10807-directive-to-provide-for-tax-and-duty-exemption-for-vehicles/content.txt",
+    "chars": 90
+  }
+}

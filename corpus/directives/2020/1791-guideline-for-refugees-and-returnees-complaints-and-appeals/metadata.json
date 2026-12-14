@@ -1,0 +1,64 @@
+{
+  "id": 1791,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guideline for Refugees and Returnees Complaints and Appeals Handling (Directive No. 433/2013)",
+    "am": "የስደተኞች ቅሬታና አቤቱታ ማስተናገጃ መመሪያ ቁጥር 433/2013"
+  },
+  "document_number": "433/2013",
+  "date": "2020-12-30",
+  "date_ethiopian": "ታህሳስ 20፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guideline-for-refugees-and-returnees-complaints-and-appeals-handling-directive-no-433-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guideline-for-refugees-and-returnees-complaints-and-appeals-handling-directive-no-433-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Guideline-for-Refugees-and-Returnees-Complaints-and-Appeals-Handling-Directive-No.-4332013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Guideline-for-Refugees-and-Returnees-Complaints-and-Appeals-Handling-Directive-No.-4332013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1791-guideline-for-refugees-and-returnees-complaints-and-appeals/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 356559,
+    "sha256": "a93594f28685748da7105ef292b44680c1b8078ba5f3d6747e8d0f3393aae6ad"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1791,
+    "path": "/directives/guideline-for-refugees-and-returnees-complaints-and-appeals-handling-directive-no-433-2013/",
+    "featured_media": 32088,
+    "modified": "2025-05-05T12:11:54"
+  },
+  "paths": {
+    "dir": "directives/2020/1791-guideline-for-refugees-and-returnees-complaints-and-appeals",
+    "pdf": "directives/2020/1791-guideline-for-refugees-and-returnees-complaints-and-appeals/source.pdf",
+    "metadata": "directives/2020/1791-guideline-for-refugees-and-returnees-complaints-and-appeals/metadata.json",
+    "text": "directives/2020/1791-guideline-for-refugees-and-returnees-complaints-and-appeals/text.txt",
+    "content": "directives/2020/1791-guideline-for-refugees-and-returnees-complaints-and-appeals/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:16.939Z",
+  "content": {
+    "file": "directives/2020/1791-guideline-for-refugees-and-returnees-complaints-and-appeals/content.txt",
+    "chars": 897
+  }
+}

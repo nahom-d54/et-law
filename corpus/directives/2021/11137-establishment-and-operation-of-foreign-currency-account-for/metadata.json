@@ -1,0 +1,66 @@
+{
+  "id": 11137,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Establishment and Operation of Foreign Currency Account for Non-Resident Ethiopians and Non-Resident Ethiopian Origin (As Amended) (Directive No. 784/2021)",
+    "am": "የውጭ ምንዛሪ ሂሳብ ማቋቋሚያ እና አሠራር ነዋሪ ላልሆኑ ኢትዮጵያውያን እና ነዋሪ ላልሆኑ ትውልደ ኢትዮጵያውያን (በተሻሻለው) (መመሪያ ቁጥር 784/2021)"
+  },
+  "document_number": "784/2021",
+  "date": "2021-03-08",
+  "date_ethiopian": "የካቲት 29፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/establishment-and-operation-of-foreign-currency-account-for-non-resident-ethiopians-and-non-resident-ethiopian-origin-as-amended-directive-no-784-2021/",
+    "canonical": "https://justice.gov.et/am/directives/establishment-and-operation-of-foreign-currency-account-for-non-resident-ethiopians-and-non-resident-ethiopian-origin-as-amended-directive-no-784-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/03/784-Establishment-And-Operation-Of-Foreign-Currency-Account-For-Non-Resident-Ethiopians-and-Non-Resident-Ethiopian-Origin-As-Amended-Directive-No.-784.2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Citizenship & Immigration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4768,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/03/784-Establishment-And-Operation-Of-Foreign-Currency-Account-For-Non-Resident-Ethiopians-and-Non-Resident-Ethiopian-Origin-As-Amended-Directive-No.-784.2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11137-establishment-and-operation-of-foreign-currency-account-for/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 510671,
+    "sha256": "2ae3d2416d9d5d89054d0c753eb5f6c2ce19c53d9bf155967f831feec184b869"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11137,
+    "path": "/directives/establishment-and-operation-of-foreign-currency-account-for-non-resident-ethiopians-and-non-resident-ethiopian-origin-as-amended-directive-no-784-2021/",
+    "featured_media": 11181,
+    "modified": "2025-05-11T23:41:15"
+  },
+  "paths": {
+    "dir": "directives/2021/11137-establishment-and-operation-of-foreign-currency-account-for",
+    "pdf": "directives/2021/11137-establishment-and-operation-of-foreign-currency-account-for/source.pdf",
+    "metadata": "directives/2021/11137-establishment-and-operation-of-foreign-currency-account-for/metadata.json",
+    "text": "directives/2021/11137-establishment-and-operation-of-foreign-currency-account-for/text.txt",
+    "content": "directives/2021/11137-establishment-and-operation-of-foreign-currency-account-for/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:08.489Z",
+  "content": {
+    "file": "directives/2021/11137-establishment-and-operation-of-foreign-currency-account-for/content.txt",
+    "chars": 715
+  }
+}

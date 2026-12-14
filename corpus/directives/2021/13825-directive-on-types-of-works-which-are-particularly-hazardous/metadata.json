@@ -1,0 +1,66 @@
+{
+  "id": 13825,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on Types of Works Which Are Particularly Hazardous or Dangerous to the Health and to the Reproductive Systems of Women Workers (Directive No. 811/2021)",
+    "am": "ለሴት ሠራተኞች ከባድ ወይም ለጤና ጎጂ የሆኑ ወይም የመውለድ ሁኔታ የሚያውኩ ስራዎችን እንደገና ለመወሰን የወጣ መመሪያ ቁጥር 811/2013"
+  },
+  "document_number": "811/2021",
+  "date": "2021-08-18",
+  "date_ethiopian": "ነሐሴ 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-types-of-works-which-are-particularly-hazardous-or-dangerous-to-the-health-and-to-the-reproductive-systems-of-women-workers-directive-no-811-2021/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-types-of-works-which-are-particularly-hazardous-or-dangerous-to-the-health-and-to-the-reproductive-systems-of-women-workers-directive-no-811-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/Directive-on-Types-of-Works-Which-Are-Particularly-Hazardous-or-Dangerous-to-the-Health-and-to-the-Reproductive-Systems-of-Women-Workers-Directive-No.-811-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment",
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4455,
+      4481,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/Directive-on-Types-of-Works-Which-Are-Particularly-Hazardous-or-Dangerous-to-the-Health-and-to-the-Reproductive-Systems-of-Women-Workers-Directive-No.-811-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/13825-directive-on-types-of-works-which-are-particularly-hazardous/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1049127,
+    "sha256": "4b33313d07ff2d19787a71dd8b3ef5036f3d85a50afe3853a71dfe13baec3c4a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13825,
+    "path": "/directives/directive-on-types-of-works-which-are-particularly-hazardous-or-dangerous-to-the-health-and-to-the-reproductive-systems-of-women-workers-directive-no-811-2021/",
+    "featured_media": 13833,
+    "modified": "2025-04-04T04:55:20"
+  },
+  "paths": {
+    "dir": "directives/2021/13825-directive-on-types-of-works-which-are-particularly-hazardous",
+    "pdf": "directives/2021/13825-directive-on-types-of-works-which-are-particularly-hazardous/source.pdf",
+    "metadata": "directives/2021/13825-directive-on-types-of-works-which-are-particularly-hazardous/metadata.json",
+    "text": "directives/2021/13825-directive-on-types-of-works-which-are-particularly-hazardous/text.txt",
+    "content": "directives/2021/13825-directive-on-types-of-works-which-are-particularly-hazardous/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:30.296Z",
+  "content": {
+    "file": "directives/2021/13825-directive-on-types-of-works-which-are-particularly-hazardous/content.txt",
+    "chars": 360
+  }
+}

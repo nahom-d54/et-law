@@ -1,0 +1,66 @@
+{
+  "id": 1867,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Evaluation of the Performance of the Board of Directors of Government Development Organizations (Directive No. 509/2013)",
+    "am": "የመንግስት የልማት ድርጅቶች የሥራ አመራር ቦርድ ግምገማ አፈጻጸም መመሪያ ቁጥር 509/2013"
+  },
+  "document_number": "509/2013",
+  "date": "2020-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-evaluation-of-the-performance-of-the-board-of-directors-of-government-development-organizations-directive-no-509-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-evaluation-of-the-performance-of-the-board-of-directors-of-government-development-organizations-directive-no-509-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/03/Guidelines-for-the-Evaluation-of-the-Performance-of-the-Board-of-Directors-of-Government-Development-Organizations-Directive-No.-509-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/03/Guidelines-for-the-Evaluation-of-the-Performance-of-the-Board-of-Directors-of-Government-Development-Organizations-Directive-No.-509-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1867-guidelines-for-the-evaluation-of-the-performance-of-the-boar/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 11552007,
+    "sha256": "5367524b993b9b40ce7d304ed6ac7cf66f12c9ee01fe4eb3de4e1704492c4331"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1867,
+    "path": "/directives/guidelines-for-the-evaluation-of-the-performance-of-the-board-of-directors-of-government-development-organizations-directive-no-509-2013/",
+    "featured_media": 11747,
+    "modified": "2025-04-03T18:08:16"
+  },
+  "paths": {
+    "dir": "directives/2020/1867-guidelines-for-the-evaluation-of-the-performance-of-the-boar",
+    "pdf": "directives/2020/1867-guidelines-for-the-evaluation-of-the-performance-of-the-boar/source.pdf",
+    "metadata": "directives/2020/1867-guidelines-for-the-evaluation-of-the-performance-of-the-boar/metadata.json",
+    "text": "directives/2020/1867-guidelines-for-the-evaluation-of-the-performance-of-the-boar/text.txt",
+    "content": "directives/2020/1867-guidelines-for-the-evaluation-of-the-performance-of-the-boar/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:16.365Z",
+  "content": {
+    "file": "directives/2020/1867-guidelines-for-the-evaluation-of-the-performance-of-the-boar/content.txt",
+    "chars": 1116
+  }
+}

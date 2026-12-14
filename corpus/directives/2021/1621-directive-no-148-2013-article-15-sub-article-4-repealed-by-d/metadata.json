@@ -1,0 +1,64 @@
+{
+  "id": 1621,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No. 148/2013 Article 15 Sub-Article 4 repealed by Directive No. 268/2013",
+    "am": "መመርያ ቁጥር 148/2013 አንቀጽ 15 ንዑስ አንቀፅ 4 የተሰረዘበት መመሪያ ቁጥር 268/2013"
+  },
+  "document_number": "268/2013",
+  "date": "2021-04-29",
+  "date_ethiopian": "ሚያዚያ 21፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-no-148-2013-article-15-sub-article-4-repealed-by-directive-no-268-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-no-148-2013-article-15-sub-article-4-repealed-by-directive-no-268-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/268-%E1%88%98%E1%88%98%E1%88%AD%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-148-2013-%E1%8A%A0%E1%8A%95%E1%89%80%E1%8C%BD-15-%E1%8A%95%E1%8B%91%E1%88%B5-%E1%8A%A0%E1%8A%95%E1%89%80%E1%8D%85-4-%E1%8B%A8%E1%89%B0%E1%88%B0%E1%88%A8%E1%8B%98%E1%89%A0%E1%89%B5-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/268-%E1%88%98%E1%88%98%E1%88%AD%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-148-2013-%E1%8A%A0%E1%8A%95%E1%89%80%E1%8C%BD-15-%E1%8A%95%E1%8B%91%E1%88%B5-%E1%8A%A0%E1%8A%95%E1%89%80%E1%8D%85-4-%E1%8B%A8%E1%89%B0%E1%88%B0%E1%88%A8%E1%8B%98%E1%89%A0%E1%89%B5-2.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1621-directive-no-148-2013-article-15-sub-article-4-repealed-by-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3277065,
+    "sha256": "e43188dc61d4e951ccfe0e5d50c6cb35b54c33efbe2332313906af5632e3c46f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1621,
+    "path": "/directives/directive-no-148-2013-article-15-sub-article-4-repealed-by-directive-no-268-2013/",
+    "featured_media": 4110,
+    "modified": "2025-02-08T07:44:43"
+  },
+  "paths": {
+    "dir": "directives/2021/1621-directive-no-148-2013-article-15-sub-article-4-repealed-by-d",
+    "pdf": "directives/2021/1621-directive-no-148-2013-article-15-sub-article-4-repealed-by-d/source.pdf",
+    "metadata": "directives/2021/1621-directive-no-148-2013-article-15-sub-article-4-repealed-by-d/metadata.json",
+    "text": "directives/2021/1621-directive-no-148-2013-article-15-sub-article-4-repealed-by-d/text.txt",
+    "content": "directives/2021/1621-directive-no-148-2013-article-15-sub-article-4-repealed-by-d/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:11.536Z",
+  "content": {
+    "file": "directives/2021/1621-directive-no-148-2013-article-15-sub-article-4-repealed-by-d/content.txt",
+    "chars": 278
+  }
+}

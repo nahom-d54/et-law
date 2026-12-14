@@ -1,0 +1,66 @@
+{
+  "id": 5757,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Registration, Inspection, Control, and Licensing of Space Materials and Activities Directive No. 573/2013",
+    "am": "የስፔስ ቁሶችና ተግባራት ምዝገባ፣ ኢንስፔክሽን፣ ቁጥጥርና ፈቃድ መመሪያ ቁጥር 573/2013"
+  },
+  "document_number": "573/2013",
+  "date": "2020-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/registration-inspection-control-and-licensing-of-space-materials-and-activities-directive-no-573-2013/",
+    "canonical": "https://justice.gov.et/am/directives/registration-inspection-control-and-licensing-of-space-materials-and-activities-directive-no-573-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/07/Registration-Inspection-Control-and-Licensing-of-Space-Materials-and-Activities-Directive-No.-573-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Space Science and Aerospace"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4764,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/07/Registration-Inspection-Control-and-Licensing-of-Space-Materials-and-Activities-Directive-No.-573-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/5757-registration-inspection-control-and-licensing-of-space-mater/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2083786,
+    "sha256": "0b1b18b1ded5f74b645b64393fdfa77168b7d7d1dbef10d5cc2f2ddd3e2a8107"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5757,
+    "path": "/directives/registration-inspection-control-and-licensing-of-space-materials-and-activities-directive-no-573-2013/",
+    "featured_media": 33809,
+    "modified": "2025-05-10T21:15:30"
+  },
+  "paths": {
+    "dir": "directives/2020/5757-registration-inspection-control-and-licensing-of-space-mater",
+    "pdf": "directives/2020/5757-registration-inspection-control-and-licensing-of-space-mater/source.pdf",
+    "metadata": "directives/2020/5757-registration-inspection-control-and-licensing-of-space-mater/metadata.json",
+    "text": "directives/2020/5757-registration-inspection-control-and-licensing-of-space-mater/text.txt",
+    "content": "directives/2020/5757-registration-inspection-control-and-licensing-of-space-mater/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:34.033Z",
+  "content": {
+    "file": "directives/2020/5757-registration-inspection-control-and-licensing-of-space-mater/content.txt",
+    "chars": 902
+  }
+}

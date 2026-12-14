@@ -1,0 +1,64 @@
+{
+  "id": 1798,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Employee Working Hours and Special Permits (Directive No. 440/2013)",
+    "am": "ሠራተኞች የሥራ ሰዓትና ልዩ ልዩ ፈቃዶች አፈፃፀም መመሪያ ቁጥር 440/2013"
+  },
+  "document_number": "440/2013",
+  "date": "2021-01-23",
+  "date_ethiopian": "ጥር 15፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/employee-working-hours-and-special-permits-directive-no-440-2013/",
+    "canonical": "https://justice.gov.et/am/directives/employee-working-hours-and-special-permits-directive-no-440-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/01/Employee-Working-Hours-and-Special-Permits-Directive-No.-4402013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/01/Employee-Working-Hours-and-Special-Permits-Directive-No.-4402013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1798-employee-working-hours-and-special-permits-directive-no-440/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 504520,
+    "sha256": "1c69a10972c98c486ba5327368552f330c99ffe1dca5a5c40c5a98b7a91754cc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1798,
+    "path": "/directives/employee-working-hours-and-special-permits-directive-no-440-2013/",
+    "featured_media": 32122,
+    "modified": "2025-05-05T12:30:21"
+  },
+  "paths": {
+    "dir": "directives/2021/1798-employee-working-hours-and-special-permits-directive-no-440",
+    "pdf": "directives/2021/1798-employee-working-hours-and-special-permits-directive-no-440/source.pdf",
+    "metadata": "directives/2021/1798-employee-working-hours-and-special-permits-directive-no-440/metadata.json",
+    "text": "directives/2021/1798-employee-working-hours-and-special-permits-directive-no-440/text.txt",
+    "content": "directives/2021/1798-employee-working-hours-and-special-permits-directive-no-440/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:25.180Z",
+  "content": {
+    "file": "directives/2021/1798-employee-working-hours-and-special-permits-directive-no-440/content.txt",
+    "chars": 294
+  }
+}

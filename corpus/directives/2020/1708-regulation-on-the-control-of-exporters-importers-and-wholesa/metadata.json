@@ -1,0 +1,66 @@
+{
+  "id": 1708,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Regulation on the Control of Exporters, Importers and Wholesalers of Medicines, Medical Supplies and Equipment (Directive No. 350/2013)",
+    "am": "የመድኃኒት፣ የህክምና መገልገያና መሳሪያ ላኪ፣ አስመጪ እና ጅምላ አከፋፋይ ድርጅቶች ቁጥጥር መመሪያ ቁጥር 350/2013"
+  },
+  "document_number": "350/2013",
+  "date": "2020-12-23",
+  "date_ethiopian": "ታህሳስ 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/regulation-on-the-control-of-exporters-importers-and-wholesalers-of-medicines-medical-supplies-and-equipment-directive-no-350-2013/",
+    "canonical": "https://justice.gov.et/am/directives/regulation-on-the-control-of-exporters-importers-and-wholesalers-of-medicines-medical-supplies-and-equipment-directive-no-350-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Regulation-on-the-Control-of-Exporters-Importers-and-Wholesalers-of-Medicines-Medical-Supplies-and-Equipment-Directive-No.-3502013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Regulation-on-the-Control-of-Exporters-Importers-and-Wholesalers-of-Medicines-Medical-Supplies-and-Equipment-Directive-No.-3502013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1708-regulation-on-the-control-of-exporters-importers-and-wholesa/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 771801,
+    "sha256": "7b1254cbe64208fb2aa8070e489fc6f4ef5b0e9a43fc195c7af2cd1af2215691"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1708,
+    "path": "/directives/regulation-on-the-control-of-exporters-importers-and-wholesalers-of-medicines-medical-supplies-and-equipment-directive-no-350-2013/",
+    "featured_media": 25184,
+    "modified": "2025-04-12T14:09:17"
+  },
+  "paths": {
+    "dir": "directives/2020/1708-regulation-on-the-control-of-exporters-importers-and-wholesa",
+    "pdf": "directives/2020/1708-regulation-on-the-control-of-exporters-importers-and-wholesa/source.pdf",
+    "metadata": "directives/2020/1708-regulation-on-the-control-of-exporters-importers-and-wholesa/metadata.json",
+    "text": "directives/2020/1708-regulation-on-the-control-of-exporters-importers-and-wholesa/text.txt",
+    "content": "directives/2020/1708-regulation-on-the-control-of-exporters-importers-and-wholesa/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:59.478Z",
+  "content": {
+    "file": "directives/2020/1708-regulation-on-the-control-of-exporters-importers-and-wholesa/content.txt",
+    "chars": 765
+  }
+}

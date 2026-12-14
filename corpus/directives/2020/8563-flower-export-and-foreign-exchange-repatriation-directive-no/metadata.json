@@ -1,0 +1,64 @@
+{
+  "id": 8563,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Flower Export and Foreign Exchange Repatriation Directive No. 619/2021",
+    "am": "አበባ ወደ ውጭ መላክ እና የውጭ ምንዛሪ ወደ ሀገር ቤት የመመለሻ መመሪያ ቁጥር 619/2021"
+  },
+  "document_number": "619/2021",
+  "date": "2020-09-01",
+  "date_ethiopian": "ነሃሴ 26፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/flower-export-and-foreign-exchange-repatriation-directive-no-619-2021/",
+    "canonical": "https://justice.gov.et/am/directives/flower-export-and-foreign-exchange-repatriation-directive-no-619-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Flower-Export-and-Foreign-Exchange-Repatriation-Directive-No.-619-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Flower-Export-and-Foreign-Exchange-Repatriation-Directive-No.-619-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2020/8563-flower-export-and-foreign-exchange-repatriation-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 413494,
+    "sha256": "a40e063944c15054a3650c1b2efc6f31a4b2a11b44267d4998f3fdf196b774c8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8563,
+    "path": "/directives/flower-export-and-foreign-exchange-repatriation-directive-no-619-2021/",
+    "featured_media": 8564,
+    "modified": "2025-04-18T09:33:18"
+  },
+  "paths": {
+    "dir": "directives/2020/8563-flower-export-and-foreign-exchange-repatriation-directive-no",
+    "pdf": "directives/2020/8563-flower-export-and-foreign-exchange-repatriation-directive-no/source.pdf",
+    "metadata": "directives/2020/8563-flower-export-and-foreign-exchange-repatriation-directive-no/metadata.json",
+    "text": "directives/2020/8563-flower-export-and-foreign-exchange-repatriation-directive-no/text.txt",
+    "content": "directives/2020/8563-flower-export-and-foreign-exchange-repatriation-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:06.607Z",
+  "content": {
+    "file": "directives/2020/8563-flower-export-and-foreign-exchange-repatriation-directive-no/content.txt",
+    "chars": 758
+  }
+}

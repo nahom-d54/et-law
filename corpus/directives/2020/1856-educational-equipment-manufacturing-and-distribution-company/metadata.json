@@ -1,0 +1,66 @@
+{
+  "id": 1856,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Educational Equipment Manufacturing and Distribution Company Sales Guide (Directive No. 498/2013)",
+    "am": "የትምህርት መሳሪያዎች ማምረቻና ማከፋፈያ ድርጅት የሽያጭ መመሪያ  ቁጥር 498/2013"
+  },
+  "document_number": "498/2013",
+  "date": "2020-12-24",
+  "date_ethiopian": "ጥር 15፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/educational-equipment-manufacturing-and-distribution-company-sales-guide-directive-no-498-2013/",
+    "canonical": "https://justice.gov.et/am/directives/educational-equipment-manufacturing-and-distribution-company-sales-guide-directive-no-498-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Educational-Equipment-Manufacturing-and-Distribution-Company-Sales-Guide-Directive-No.-498-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Industry & Manufacturing"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4773,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Educational-Equipment-Manufacturing-and-Distribution-Company-Sales-Guide-Directive-No.-498-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1856-educational-equipment-manufacturing-and-distribution-company/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1115637,
+    "sha256": "6b231135aea29edfbe020f966c6ff1b40bd9221ff9956ac904c186b2c3ab2b13"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1856,
+    "path": "/directives/educational-equipment-manufacturing-and-distribution-company-sales-guide-directive-no-498-2013/",
+    "featured_media": 31759,
+    "modified": "2025-05-04T18:17:38"
+  },
+  "paths": {
+    "dir": "directives/2020/1856-educational-equipment-manufacturing-and-distribution-company",
+    "pdf": "directives/2020/1856-educational-equipment-manufacturing-and-distribution-company/source.pdf",
+    "metadata": "directives/2020/1856-educational-equipment-manufacturing-and-distribution-company/metadata.json",
+    "text": "directives/2020/1856-educational-equipment-manufacturing-and-distribution-company/text.txt",
+    "content": "directives/2020/1856-educational-equipment-manufacturing-and-distribution-company/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:11.291Z",
+  "content": {
+    "file": "directives/2020/1856-educational-equipment-manufacturing-and-distribution-company/content.txt",
+    "chars": 422
+  }
+}

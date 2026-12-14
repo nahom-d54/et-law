@@ -1,0 +1,66 @@
+{
+  "id": 8488,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Establishment and Operation of Foreign Currency Saving Account for Residents of Ethiopia, Non-Resident Ethiopians, and Non-Resident Ethiopian Origin Directive No. 615/2021",
+    "am": "ለኢትዮጵያ ነዋሪዎች፣ ነዋሪ ላልሆኑ ኢትዮጵያዊያን እና ነዋሪ ያልሆኑ ትውልደ ኢትዮጵያውያን የውጭ ምንዛሬ የቁጠባ ሂሳብ መሠረት እና አስተዳደር መመሪያ ቁጥር 615/2021"
+  },
+  "document_number": "615/2021",
+  "date": "2020-11-19",
+  "date_ethiopian": "ህዳር 10፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/establishment-and-operation-of-foreign-currency-saving-account-for-residents-of-ethiopia-non-resident-ethiopians-and-non-resident-ethiopian-origin-directive-no-615-2021/",
+    "canonical": "https://justice.gov.et/am/directives/establishment-and-operation-of-foreign-currency-saving-account-for-residents-of-ethiopia-non-resident-ethiopians-and-non-resident-ethiopian-origin-directive-no-615-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Establishment-and-Operation-of-Foreign-Currency-Saving-Account-for-Residents-of-Ethiopia-Non-Resident-Ethiopians-and-Non-Resident-Ethiopian-Origin-Directive-No.-615-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Citizenship & Immigration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4768,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Establishment-and-Operation-of-Foreign-Currency-Saving-Account-for-Residents-of-Ethiopia-Non-Resident-Ethiopians-and-Non-Resident-Ethiopian-Origin-Directive-No.-615-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2020/8488-establishment-and-operation-of-foreign-currency-saving-accou/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 422777,
+    "sha256": "1a737b83ae1f1aa8ff48b21d62024598b4325b5b9192604de7040309d880bc90"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8488,
+    "path": "/directives/establishment-and-operation-of-foreign-currency-saving-account-for-residents-of-ethiopia-non-resident-ethiopians-and-non-resident-ethiopian-origin-directive-no-615-2021/",
+    "featured_media": 8496,
+    "modified": "2025-04-18T09:31:24"
+  },
+  "paths": {
+    "dir": "directives/2020/8488-establishment-and-operation-of-foreign-currency-saving-accou",
+    "pdf": "directives/2020/8488-establishment-and-operation-of-foreign-currency-saving-accou/source.pdf",
+    "metadata": "directives/2020/8488-establishment-and-operation-of-foreign-currency-saving-accou/metadata.json",
+    "text": "directives/2020/8488-establishment-and-operation-of-foreign-currency-saving-accou/text.txt",
+    "content": "directives/2020/8488-establishment-and-operation-of-foreign-currency-saving-accou/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:35.586Z",
+  "content": {
+    "file": "directives/2020/8488-establishment-and-operation-of-foreign-currency-saving-accou/content.txt",
+    "chars": 956
+  }
+}

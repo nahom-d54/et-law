@@ -1,0 +1,66 @@
+{
+  "id": 7055,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Construction Competency Verification and Registration (Directive No. 648/2013)",
+    "am": "የተሻሻለ ኮንስትራክሽን ብቃት ማረጋገጫና ምዝገባ መመሪያ ቁጥር 648/2013"
+  },
+  "document_number": "648/2013",
+  "date": "2020-12-10",
+  "date_ethiopian": "ታህሳስ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-construction-competency-verification-and-registration-directive-no-648-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-construction-competency-verification-and-registration-directive-no-648-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Revised-Construction-Competency-Verification-and-Registration-Directive-No.-6482013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Infrastructure & Construction",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4771,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Revised-Construction-Competency-Verification-and-Registration-Directive-No.-6482013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/7055-revised-construction-competency-verification-and-registratio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 308298,
+    "sha256": "11f0ef42d3f3aedff795a9c82125d1c5e9b84b11325682932d6d0c85035d599c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7055,
+    "path": "/directives/revised-construction-competency-verification-and-registration-directive-no-648-2013/",
+    "featured_media": 33961,
+    "modified": "2025-05-11T15:48:16"
+  },
+  "paths": {
+    "dir": "directives/2020/7055-revised-construction-competency-verification-and-registratio",
+    "pdf": "directives/2020/7055-revised-construction-competency-verification-and-registratio/source.pdf",
+    "metadata": "directives/2020/7055-revised-construction-competency-verification-and-registratio/metadata.json",
+    "text": "directives/2020/7055-revised-construction-competency-verification-and-registratio/text.txt",
+    "content": "directives/2020/7055-revised-construction-competency-verification-and-registratio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:54.456Z",
+  "content": {
+    "file": "directives/2020/7055-revised-construction-competency-verification-and-registratio/content.txt",
+    "chars": 1070
+  }
+}

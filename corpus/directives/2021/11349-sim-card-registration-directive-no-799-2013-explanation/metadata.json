@@ -1,0 +1,64 @@
+{
+  "id": 11349,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Sim Card Registration Directive No. 799/2013 Explanation",
+    "am": "የሲም ካርድ ምዝገባ መመሪያ ቁጥር 799/2013 ማብራሪያ"
+  },
+  "document_number": "799/2013",
+  "date": "2021-11-08",
+  "date_ethiopian": "ጥቅምት 29፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/sim-card-registration-directive-no-799-2013-explanation/",
+    "canonical": "https://justice.gov.et/am/directives/sim-card-registration-directive-no-799-2013-explanation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/11/799-%E1%8B%A8%E1%88%B2%E1%88%9D-%E1%8A%AB%E1%88%AD%E1%8B%B5-%E1%88%9D%E1%8B%9D%E1%8C%88%E1%89%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-799.2013-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4469,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/11/799-%E1%8B%A8%E1%88%B2%E1%88%9D-%E1%8A%AB%E1%88%AD%E1%8B%B5-%E1%88%9D%E1%8B%9D%E1%8C%88%E1%89%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-799.2013-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11349-sim-card-registration-directive-no-799-2013-explanation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1018955,
+    "sha256": "cc596235fc7e68ccb619fe297df6ee329b9d385d4895529b3d232b1f6270ba7d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11349,
+    "path": "/directives/sim-card-registration-directive-no-799-2013-explanation/",
+    "featured_media": 11377,
+    "modified": "2025-02-21T23:09:04"
+  },
+  "paths": {
+    "dir": "directives/2021/11349-sim-card-registration-directive-no-799-2013-explanation",
+    "pdf": "directives/2021/11349-sim-card-registration-directive-no-799-2013-explanation/source.pdf",
+    "metadata": "directives/2021/11349-sim-card-registration-directive-no-799-2013-explanation/metadata.json",
+    "text": "directives/2021/11349-sim-card-registration-directive-no-799-2013-explanation/text.txt",
+    "content": "directives/2021/11349-sim-card-registration-directive-no-799-2013-explanation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:10.036Z",
+  "content": {
+    "file": "directives/2021/11349-sim-card-registration-directive-no-799-2013-explanation/content.txt",
+    "chars": 466
+  }
+}

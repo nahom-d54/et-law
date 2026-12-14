@@ -1,0 +1,64 @@
+{
+  "id": 1801,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Code of Conduct (Directive No. 443/2013)",
+    "am": "የስነ-ምግባር ደንብ (መመሪያ ቁጥር 443/2013)"
+  },
+  "document_number": "443/2013",
+  "date": "2021-12-23",
+  "date_ethiopian": "ጥር 15፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/code-of-conduct-directive-no-443-2013/",
+    "canonical": "https://justice.gov.et/am/directives/code-of-conduct-directive-no-443-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/12/Code-of-Conduct-Directive-No.-4432013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/12/Code-of-Conduct-Directive-No.-4432013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1801-code-of-conduct-directive-no-443-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 546650,
+    "sha256": "d9bd41bd9b0ba6489b6f17328b44e55eecb05a76bfbcbe265f672a41a6e9b2f5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1801,
+    "path": "/directives/code-of-conduct-directive-no-443-2013/",
+    "featured_media": 32138,
+    "modified": "2025-05-05T12:36:42"
+  },
+  "paths": {
+    "dir": "directives/2021/1801-code-of-conduct-directive-no-443-2013",
+    "pdf": "directives/2021/1801-code-of-conduct-directive-no-443-2013/source.pdf",
+    "metadata": "directives/2021/1801-code-of-conduct-directive-no-443-2013/metadata.json",
+    "text": "directives/2021/1801-code-of-conduct-directive-no-443-2013/text.txt",
+    "content": "directives/2021/1801-code-of-conduct-directive-no-443-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:16.608Z",
+  "content": {
+    "file": "directives/2021/1801-code-of-conduct-directive-no-443-2013/content.txt",
+    "chars": 865
+  }
+}

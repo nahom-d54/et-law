@@ -1,0 +1,66 @@
+{
+  "id": 10866,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanation of Directive No. 772/2013 on Issuing Work Permits for Foreign Employees Working in Investments and Facilitating the Transfer of Knowledge and Skills from Foreign Employees to Ethiopians",
+    "am": "በኢንቨስትመንቶች ውስጥ ለሚሰሩ የውጭ አገር ሰራተኞች የስራ ፈቃድ የሚሰጥበት እና ከውጭ አገርሰራተኞች ወደ ኢትዮጵያውያን የሚሸጋገር እውቀት እና ክህሎት አፈፃፀምን ለመምራት የወጣ መመሪያ ቁጥር 772/2013 ማብራሪያ"
+  },
+  "document_number": "772/2013",
+  "date": "2021-01-01",
+  "date_ethiopian": "ታህሳስ 23፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/explanation-of-directive-no-772-2013-on-issuing-work-permits-for-foreign-employees-working-in-investments-and-facilitating-the-transfer-of-knowledge-and-skills-from-foreign-employees-to-ethiopians/",
+    "canonical": "https://justice.gov.et/am/directives/explanation-of-directive-no-772-2013-on-issuing-work-permits-for-foreign-employees-working-in-investments-and-facilitating-the-transfer-of-knowledge-and-skills-from-foreign-employees-to-ethiopians/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/01/Explanation-of-Directive-No.-772-2013-on-Issuing-Work-Permits-for-Foreign-Employees-Working-in-Investments-and-Facilitating-the-Transfer-of-Knowledge-and-Skills-from-Foreign-Employees-to-Ethiopians.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4768,
+      4455,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/01/Explanation-of-Directive-No.-772-2013-on-Issuing-Work-Permits-for-Foreign-Employees-Working-in-Investments-and-Facilitating-the-Transfer-of-Knowledge-and-Skills-from-Foreign-Employees-to-Ethiopians.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10866-explanation-of-directive-no-772-2013-on-issuing-work-permits/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 807564,
+    "sha256": "dc4f1e64d1edf58566cd78f1cd67dd5a3e86e4ff995c9a6df1bbd5cfb9b7bdf1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10866,
+    "path": "/directives/explanation-of-directive-no-772-2013-on-issuing-work-permits-for-foreign-employees-working-in-investments-and-facilitating-the-transfer-of-knowledge-and-skills-from-foreign-employees-to-ethiopians/",
+    "featured_media": 34078,
+    "modified": "2025-05-11T23:05:16"
+  },
+  "paths": {
+    "dir": "directives/2021/10866-explanation-of-directive-no-772-2013-on-issuing-work-permits",
+    "pdf": "directives/2021/10866-explanation-of-directive-no-772-2013-on-issuing-work-permits/source.pdf",
+    "metadata": "directives/2021/10866-explanation-of-directive-no-772-2013-on-issuing-work-permits/metadata.json",
+    "text": "directives/2021/10866-explanation-of-directive-no-772-2013-on-issuing-work-permits/text.txt",
+    "content": "directives/2021/10866-explanation-of-directive-no-772-2013-on-issuing-work-permits/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:19.305Z",
+  "content": {
+    "file": "directives/2021/10866-explanation-of-directive-no-772-2013-on-issuing-work-permits/content.txt",
+    "chars": 241
+  }
+}

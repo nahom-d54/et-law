@@ -1,0 +1,64 @@
+{
+  "id": 10043,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to Directive No. 50/2020 (Directive No. 843/2021)",
+    "am": "የመመሪያ ቁጥር 50/2020 ማሻሻያ የወጣ (መመሪያ ቁጥር 843/2021)"
+  },
+  "document_number": "843/2021",
+  "date": "2021-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-directive-no-50-2020-directive-no-843-2021/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-directive-no-50-2020-directive-no-843-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/10/Amendment-to-Directive-No.-50-2020-Directive-No.-843-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/10/Amendment-to-Directive-No.-50-2020-Directive-No.-843-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10043-amendment-to-directive-no-50-2020-directive-no-843-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 161547,
+    "sha256": "065d909edf09fc304d9d4661e451c2cf0076cb94b39fb9a3467d646030df8641"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10043,
+    "path": "/directives/amendment-to-directive-no-50-2020-directive-no-843-2021/",
+    "featured_media": 13555,
+    "modified": "2025-04-04T04:43:25"
+  },
+  "paths": {
+    "dir": "directives/2021/10043-amendment-to-directive-no-50-2020-directive-no-843-2021",
+    "pdf": "directives/2021/10043-amendment-to-directive-no-50-2020-directive-no-843-2021/source.pdf",
+    "metadata": "directives/2021/10043-amendment-to-directive-no-50-2020-directive-no-843-2021/metadata.json",
+    "text": "directives/2021/10043-amendment-to-directive-no-50-2020-directive-no-843-2021/text.txt",
+    "content": "directives/2021/10043-amendment-to-directive-no-50-2020-directive-no-843-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:48.972Z",
+  "content": {
+    "file": "directives/2021/10043-amendment-to-directive-no-50-2020-directive-no-843-2021/content.txt",
+    "chars": 391
+  }
+}

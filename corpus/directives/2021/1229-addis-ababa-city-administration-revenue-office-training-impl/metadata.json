@@ -1,0 +1,66 @@
+{
+  "id": 1229,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Revenue Office Training Implementation Guide (Directive No. 82/2014)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር ገቢዎች ቢሮ የሥልጠና አፈፃፀም መመሪያ ቁጥር 82/2014"
+  },
+  "document_number": "82/2014",
+  "date": "2021-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-revenue-office-training-implementation-guide-directive-no-82-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-revenue-office-training-implementation-guide-directive-no-82-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Office-Training-Implementation-Guide-Directive-No.-82-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Training",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4590,
+      4443,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Office-Training-Implementation-Guide-Directive-No.-82-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1229-addis-ababa-city-administration-revenue-office-training-impl/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 642215,
+    "sha256": "438e9bbc1edea64fd5af9c2d94f8ce76d293599c1a5e45b0d25ff44d267d1809"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1229,
+    "path": "/directives/addis-ababa-city-administration-revenue-office-training-implementation-guide-directive-no-82-2014/",
+    "featured_media": 33330,
+    "modified": "2025-05-07T23:28:47"
+  },
+  "paths": {
+    "dir": "directives/2021/1229-addis-ababa-city-administration-revenue-office-training-impl",
+    "pdf": "directives/2021/1229-addis-ababa-city-administration-revenue-office-training-impl/source.pdf",
+    "metadata": "directives/2021/1229-addis-ababa-city-administration-revenue-office-training-impl/metadata.json",
+    "text": "directives/2021/1229-addis-ababa-city-administration-revenue-office-training-impl/text.txt",
+    "content": "directives/2021/1229-addis-ababa-city-administration-revenue-office-training-impl/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:14.642Z",
+  "content": {
+    "file": "directives/2021/1229-addis-ababa-city-administration-revenue-office-training-impl/content.txt",
+    "chars": 352
+  }
+}

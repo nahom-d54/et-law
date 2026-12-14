@@ -1,0 +1,66 @@
+{
+  "id": 11227,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Telecommunications Licensing Directive No. 792/2013",
+    "am": "የቴሌኮሙኒኬሽን ፈቃድ መመሪያ ቁጥር 792/2013"
+  },
+  "document_number": "792/2013",
+  "date": "2021-11-08",
+  "date_ethiopian": "ጥቅምት 29፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/telecommunications-licensing-directive-no-792-2013/",
+    "canonical": "https://justice.gov.et/am/directives/telecommunications-licensing-directive-no-792-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/11/Telecommunications-Licensing-Directive-No.-792-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Licensing & Permits",
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      37616,
+      4469,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/11/Telecommunications-Licensing-Directive-No.-792-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11227-telecommunications-licensing-directive-no-792-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 617893,
+    "sha256": "b0fb0d73411720425f95e9f0fb40e2cab419e4b68952b7ce879bbb040d564ebe"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11227,
+    "path": "/directives/telecommunications-licensing-directive-no-792-2013/",
+    "featured_media": 34104,
+    "modified": "2025-05-11T23:53:22"
+  },
+  "paths": {
+    "dir": "directives/2021/11227-telecommunications-licensing-directive-no-792-2013",
+    "pdf": "directives/2021/11227-telecommunications-licensing-directive-no-792-2013/source.pdf",
+    "metadata": "directives/2021/11227-telecommunications-licensing-directive-no-792-2013/metadata.json",
+    "text": "directives/2021/11227-telecommunications-licensing-directive-no-792-2013/text.txt",
+    "content": "directives/2021/11227-telecommunications-licensing-directive-no-792-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:57.923Z",
+  "content": {
+    "file": "directives/2021/11227-telecommunications-licensing-directive-no-792-2013/content.txt",
+    "chars": 445
+  }
+}

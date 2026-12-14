@@ -1,0 +1,64 @@
+{
+  "id": 1799,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines on Work Environment Safety and Health (Directive No. 441/2013)",
+    "am": "የሥራ አካባቢ ደህንነትና ጤንነት አፈጻጸም መመሪያ ቁጥር 441/2013"
+  },
+  "document_number": "441/2013",
+  "date": "2020-12-30",
+  "date_ethiopian": "ታህሳስ 20፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-on-work-environment-safety-and-health-directive-no-441-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-on-work-environment-safety-and-health-directive-no-441-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-on-Work-Environment-Safety-and-Health-Directive-No.-4412013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-on-Work-Environment-Safety-and-Health-Directive-No.-4412013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1799-guidelines-on-work-environment-safety-and-health-directive-n/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 530787,
+    "sha256": "5dba9bc2100d2869ad00d599f0beaa617566e282cf4c9cae70196877c0aa32b1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1799,
+    "path": "/directives/guidelines-on-work-environment-safety-and-health-directive-no-441-2013/",
+    "featured_media": 32127,
+    "modified": "2025-05-05T12:32:12"
+  },
+  "paths": {
+    "dir": "directives/2020/1799-guidelines-on-work-environment-safety-and-health-directive-n",
+    "pdf": "directives/2020/1799-guidelines-on-work-environment-safety-and-health-directive-n/source.pdf",
+    "metadata": "directives/2020/1799-guidelines-on-work-environment-safety-and-health-directive-n/metadata.json",
+    "text": "directives/2020/1799-guidelines-on-work-environment-safety-and-health-directive-n/text.txt",
+    "content": "directives/2020/1799-guidelines-on-work-environment-safety-and-health-directive-n/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:17.481Z",
+  "content": {
+    "file": "directives/2020/1799-guidelines-on-work-environment-safety-and-health-directive-n/content.txt",
+    "chars": 247
+  }
+}

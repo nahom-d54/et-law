@@ -1,0 +1,64 @@
+{
+  "id": 1230,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Revenue Office Required Skill Criteria and Work Experience Management Guide (Directive No. 83/2014)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር  ገቢዎች ቢሮ  የተፈላጊ ችሎታ መስፈርት እና  የሥራ ልምድ አያያዝ መመሪያ ቁጥር 83/2014"
+  },
+  "document_number": "83/2014",
+  "date": "2021-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-revenue-office-required-skill-criteria-and-work-experience-management-guide-directive-no-83-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-revenue-office-required-skill-criteria-and-work-experience-management-guide-directive-no-83-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Office-Required-Skill-Criteria-and-Work-Experience-Management-Guide-Directive-No.-83-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Office-Required-Skill-Criteria-and-Work-Experience-Management-Guide-Directive-No.-83-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1230-addis-ababa-city-administration-revenue-office-required-skil/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 423637,
+    "sha256": "2c1a89e769f4c14ddf78f7bbd69bd4b2ef15cd8845885bc8185b6e6d76e90ce8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1230,
+    "path": "/directives/addis-ababa-city-administration-revenue-office-required-skill-criteria-and-work-experience-management-guide-directive-no-83-2014/",
+    "featured_media": 33332,
+    "modified": "2025-05-07T23:28:54"
+  },
+  "paths": {
+    "dir": "directives/2021/1230-addis-ababa-city-administration-revenue-office-required-skil",
+    "pdf": "directives/2021/1230-addis-ababa-city-administration-revenue-office-required-skil/source.pdf",
+    "metadata": "directives/2021/1230-addis-ababa-city-administration-revenue-office-required-skil/metadata.json",
+    "text": "directives/2021/1230-addis-ababa-city-administration-revenue-office-required-skil/text.txt",
+    "content": "directives/2021/1230-addis-ababa-city-administration-revenue-office-required-skil/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:14.683Z",
+  "content": {
+    "file": "directives/2021/1230-addis-ababa-city-administration-revenue-office-required-skil/content.txt",
+    "chars": 344
+  }
+}

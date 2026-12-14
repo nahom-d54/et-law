@@ -1,0 +1,66 @@
+{
+  "id": 11140,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Putting Newly Issued Ethiopian Birr Notes Into Circulation (As Amended) (Directive No. 787/2013)",
+    "am": "አዲስ የታተሙ የኢትዮጵያ የብር ኖቶችን ሥራ ላይ ለማዋል የወጣ መመሪያ ቁጥር 787/2013 (እንደተሻሻለ)"
+  },
+  "document_number": "787/2013",
+  "date": "2021-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/putting-newly-issued-ethiopian-birr-notes-into-circulation-directive-no-as-amended-787-2013/",
+    "canonical": "https://justice.gov.et/am/directives/putting-newly-issued-ethiopian-birr-notes-into-circulation-directive-no-as-amended-787-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/03/787-%E1%8A%A0%E1%8B%B2%E1%88%B5-%E1%8B%A8%E1%89%B3%E1%89%B0%E1%88%99-%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB-%E1%8B%A8%E1%89%A5%E1%88%AD-%E1%8A%96%E1%89%B6%E1%89%BD%E1%8A%95-%E1%88%A5%E1%88%AB-%E1%88%8B%E1%8B%AD-%E1%88%88%E1%88%9B%E1%8B%8B%E1%88%8D-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%8A%A5%E1%8A%95%E1%8B%B0%E1%89%B0%E1%88%BB%E1%88%BB%E1%88%88-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-787.2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Public Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4582,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/03/787-%E1%8A%A0%E1%8B%B2%E1%88%B5-%E1%8B%A8%E1%89%B3%E1%89%B0%E1%88%99-%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB-%E1%8B%A8%E1%89%A5%E1%88%AD-%E1%8A%96%E1%89%B6%E1%89%BD%E1%8A%95-%E1%88%A5%E1%88%AB-%E1%88%8B%E1%8B%AD-%E1%88%88%E1%88%9B%E1%8B%8B%E1%88%8D-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%8A%A5%E1%8A%95%E1%8B%B0%E1%89%B0%E1%88%BB%E1%88%BB%E1%88%88-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-787.2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11140-putting-newly-issued-ethiopian-birr-notes-into-circulation-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 360409,
+    "sha256": "4bedd5cd5e77780aa2eab0a785bf0f6f360954a981caf35cc46a0844a09c21b3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11140,
+    "path": "/directives/putting-newly-issued-ethiopian-birr-notes-into-circulation-directive-no-as-amended-787-2013/",
+    "featured_media": 34099,
+    "modified": "2025-05-11T23:44:54"
+  },
+  "paths": {
+    "dir": "directives/2021/11140-putting-newly-issued-ethiopian-birr-notes-into-circulation-d",
+    "pdf": "directives/2021/11140-putting-newly-issued-ethiopian-birr-notes-into-circulation-d/source.pdf",
+    "metadata": "directives/2021/11140-putting-newly-issued-ethiopian-birr-notes-into-circulation-d/metadata.json",
+    "text": "directives/2021/11140-putting-newly-issued-ethiopian-birr-notes-into-circulation-d/text.txt",
+    "content": "directives/2021/11140-putting-newly-issued-ethiopian-birr-notes-into-circulation-d/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:08.997Z",
+  "content": {
+    "file": "directives/2021/11140-putting-newly-issued-ethiopian-birr-notes-into-circulation-d/content.txt",
+    "chars": 165
+  }
+}

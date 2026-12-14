@@ -1,0 +1,66 @@
+{
+  "id": 10797,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for Certificate of Competence and Market Authorization of Fabric Face Mask (Directive No. 768/2021)",
+    "am": "የጨርቅ የፊት ጭንብል የብቃት ሰርተፍኬት እና የገበያ ፈቃድ መመሪያ ቁጥር 768/2021"
+  },
+  "document_number": "768/2021",
+  "date": "2021-02-17",
+  "date_ethiopian": "የካቲት 10፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-certificate-of-competence-and-market-authorization-of-fabric-face-mask-directive-no-768-2021/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-certificate-of-competence-and-market-authorization-of-fabric-face-mask-directive-no-768-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/768-Directive-For-Certificate-Of-Competence-And-Market-Authorization-Of-Fabric-Face-Mask-Directive-No.-768.2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4470,
+      5398,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/768-Directive-For-Certificate-Of-Competence-And-Market-Authorization-Of-Fabric-Face-Mask-Directive-No.-768.2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10797-directive-for-certificate-of-competence-and-market-authoriza/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 275161,
+    "sha256": "d6fb8e92aa4293bf8b7be930ec5f9e905496b7a42de94c420f7404c32a27bb70"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10797,
+    "path": "/directives/directive-for-certificate-of-competence-and-market-authorization-of-fabric-face-mask-directive-no-768-2021/",
+    "featured_media": 34068,
+    "modified": "2025-05-11T22:47:51"
+  },
+  "paths": {
+    "dir": "directives/2021/10797-directive-for-certificate-of-competence-and-market-authoriza",
+    "pdf": "directives/2021/10797-directive-for-certificate-of-competence-and-market-authoriza/source.pdf",
+    "metadata": "directives/2021/10797-directive-for-certificate-of-competence-and-market-authoriza/metadata.json",
+    "text": "directives/2021/10797-directive-for-certificate-of-competence-and-market-authoriza/text.txt",
+    "content": "directives/2021/10797-directive-for-certificate-of-competence-and-market-authoriza/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:38.491Z",
+  "content": {
+    "file": "directives/2021/10797-directive-for-certificate-of-competence-and-market-authoriza/content.txt",
+    "chars": 958
+  }
+}

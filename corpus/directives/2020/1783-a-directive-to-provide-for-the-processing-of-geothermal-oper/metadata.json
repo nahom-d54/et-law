@@ -1,0 +1,64 @@
+{
+  "id": 1783,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive to Provide for the Processing of Geothermal Operations Application (Directive No. 425/2020)",
+    "am": "የጂኦተርማል ኦፕሬሽንስ ትግበራን ለማቀነባበር የሚሰጥ መመሪያ ቁጥር 425/2020"
+  },
+  "document_number": "425/2020",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታኅሣሥ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-to-provide-for-the-processing-of-geothermal-operations-application-directive-no-425-2020/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-to-provide-for-the-processing-of-geothermal-operations-application-directive-no-425-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/A-Directive-to-Provide-for-the-Processing-of-Geothermal-Operations-Application-Directive-No.-425-2020-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Renewable Resources"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4502,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/A-Directive-to-Provide-for-the-Processing-of-Geothermal-Operations-Application-Directive-No.-425-2020-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1783-a-directive-to-provide-for-the-processing-of-geothermal-oper/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 11884379,
+    "sha256": "1aabffd7410869a40ce7c660bb9eb04b927d2f3f2603a8fc62179b97879dcdcc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1783,
+    "path": "/directives/a-directive-to-provide-for-the-processing-of-geothermal-operations-application-directive-no-425-2020/",
+    "featured_media": 30669,
+    "modified": "2025-04-30T13:11:18"
+  },
+  "paths": {
+    "dir": "directives/2020/1783-a-directive-to-provide-for-the-processing-of-geothermal-oper",
+    "pdf": "directives/2020/1783-a-directive-to-provide-for-the-processing-of-geothermal-oper/source.pdf",
+    "metadata": "directives/2020/1783-a-directive-to-provide-for-the-processing-of-geothermal-oper/metadata.json",
+    "text": "directives/2020/1783-a-directive-to-provide-for-the-processing-of-geothermal-oper/text.txt",
+    "content": "directives/2020/1783-a-directive-to-provide-for-the-processing-of-geothermal-oper/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:45.277Z",
+  "content": {
+    "file": "directives/2020/1783-a-directive-to-provide-for-the-processing-of-geothermal-oper/content.txt",
+    "chars": 340
+  }
+}

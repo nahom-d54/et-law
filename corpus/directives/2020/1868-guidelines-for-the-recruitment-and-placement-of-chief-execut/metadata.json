@@ -1,0 +1,66 @@
+{
+  "id": 1868,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Recruitment and Placement of Chief Executive Officers of Government Development Organizations (Directive No. 510/2013)",
+    "am": "የመንግሥት የልማት ድርጅቶች የዋና ሥራ አስፈፃሚዎች የምልመላ እና ምደባ ማዕቀፍ መመሪያ ቁጥር 510/2013"
+  },
+  "document_number": "510/2013",
+  "date": "2020-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-recruitment-and-placement-of-chief-executive-officers-of-government-development-organizations-directive-no-510-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-recruitment-and-placement-of-chief-executive-officers-of-government-development-organizations-directive-no-510-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/03/Guidelines-for-the-Recruitment-and-Placement-of-Chief-Executive-Officers-of-Government-Development-Organizations-Directive-No.-510-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/03/Guidelines-for-the-Recruitment-and-Placement-of-Chief-Executive-Officers-of-Government-Development-Organizations-Directive-No.-510-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1868-guidelines-for-the-recruitment-and-placement-of-chief-execut/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2962708,
+    "sha256": "88139a9272316da22a071fa0824d9e35439b7e30d97f3ecb86f4ae9136c1ecb6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1868,
+    "path": "/directives/guidelines-for-the-recruitment-and-placement-of-chief-executive-officers-of-government-development-organizations-directive-no-510-2013/",
+    "featured_media": 31769,
+    "modified": "2026-10-22T17:36:20"
+  },
+  "paths": {
+    "dir": "directives/2020/1868-guidelines-for-the-recruitment-and-placement-of-chief-execut",
+    "pdf": "directives/2020/1868-guidelines-for-the-recruitment-and-placement-of-chief-execut/source.pdf",
+    "metadata": "directives/2020/1868-guidelines-for-the-recruitment-and-placement-of-chief-execut/metadata.json",
+    "text": "directives/2020/1868-guidelines-for-the-recruitment-and-placement-of-chief-execut/text.txt",
+    "content": "directives/2020/1868-guidelines-for-the-recruitment-and-placement-of-chief-execut/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:18.858Z",
+  "content": {
+    "file": "directives/2020/1868-guidelines-for-the-recruitment-and-placement-of-chief-execut/content.txt",
+    "chars": 846
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1830,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Tourism Code of Ethics (Directive No. 472/2020)",
+    "am": "የቱሪዝም የሥነ-ምግባር ደንብ መመሪያ ቁጥር 472/2020"
+  },
+  "document_number": "472/2020",
+  "date": "2021-01-22",
+  "date_ethiopian": "ጥር 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/tourism-code-of-ethics-directive-no-472-2020/",
+    "canonical": "https://justice.gov.et/am/directives/tourism-code-of-ethics-directive-no-472-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/01/Tourism-Code-of-Ethics-Directive-No.-472-2020-1-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Tourism and Hospitality"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4770,
+      4554,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/01/Tourism-Code-of-Ethics-Directive-No.-472-2020-1-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1830-tourism-code-of-ethics-directive-no-472-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 530957,
+    "sha256": "57e901314391144212a191d1d8defdd14af1a653cc453a069ee8716f1754e4f4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1830,
+    "path": "/directives/tourism-code-of-ethics-directive-no-472-2020/",
+    "featured_media": 34550,
+    "modified": "2025-05-13T15:04:05"
+  },
+  "paths": {
+    "dir": "directives/2021/1830-tourism-code-of-ethics-directive-no-472-2020",
+    "pdf": "directives/2021/1830-tourism-code-of-ethics-directive-no-472-2020/source.pdf",
+    "metadata": "directives/2021/1830-tourism-code-of-ethics-directive-no-472-2020/metadata.json",
+    "text": "directives/2021/1830-tourism-code-of-ethics-directive-no-472-2020/text.txt",
+    "content": "directives/2021/1830-tourism-code-of-ethics-directive-no-472-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:22.707Z",
+  "content": {
+    "file": "directives/2021/1830-tourism-code-of-ethics-directive-no-472-2020/content.txt",
+    "chars": 2528
+  }
+}

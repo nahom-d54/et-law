@@ -1,0 +1,66 @@
+{
+  "id": 1232,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Revenue Bureau Employment Guide for Permanent and Temporary Contract Workers (Directive No. 85/2014)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር ገቢዎች ቢሮ የቋሚና የጊዜያዊ ኮንትራት ሠራተኞች ቅጥር አፈፃፀም መመሪያ ቁጥር 85/2014"
+  },
+  "document_number": "85/2014",
+  "date": "2021-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-revenue-bureau-employment-guide-for-permanent-and-temporary-contract-workers-directive-no-85-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-revenue-bureau-employment-guide-for-permanent-and-temporary-contract-workers-directive-no-85-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Bureau-Employment-Guide-for-Permanent-and-Temporary-Contract-Workers-Directive-No.-85-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Bureau-Employment-Guide-for-Permanent-and-Temporary-Contract-Workers-Directive-No.-85-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1232-addis-ababa-city-administration-revenue-bureau-employment-gu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 556471,
+    "sha256": "03d7518919a0600eb68d83636c8a5302ca5ae5c84321d5de0a0750427d5ea639"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1232,
+    "path": "/directives/addis-ababa-city-administration-revenue-bureau-employment-guide-for-permanent-and-temporary-contract-workers-directive-no-85-2014/",
+    "featured_media": 33337,
+    "modified": "2025-05-07T23:29:05"
+  },
+  "paths": {
+    "dir": "directives/2021/1232-addis-ababa-city-administration-revenue-bureau-employment-gu",
+    "pdf": "directives/2021/1232-addis-ababa-city-administration-revenue-bureau-employment-gu/source.pdf",
+    "metadata": "directives/2021/1232-addis-ababa-city-administration-revenue-bureau-employment-gu/metadata.json",
+    "text": "directives/2021/1232-addis-ababa-city-administration-revenue-bureau-employment-gu/text.txt",
+    "content": "directives/2021/1232-addis-ababa-city-administration-revenue-bureau-employment-gu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:14.898Z",
+  "content": {
+    "file": "directives/2021/1232-addis-ababa-city-administration-revenue-bureau-employment-gu/content.txt",
+    "chars": 393
+  }
+}

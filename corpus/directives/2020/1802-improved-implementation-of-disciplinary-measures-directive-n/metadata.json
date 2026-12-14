@@ -1,0 +1,64 @@
+{
+  "id": 1802,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Improved Implementation of Disciplinary Measures (Directive No. 444/2013)",
+    "am": "የተሻሻለ የዲሲፕሊን እርምጃዎች አፈፃፀም መመሪያ ቁጥር 444/2013"
+  },
+  "document_number": "444/2013",
+  "date": "2020-01-03",
+  "date_ethiopian": "ታህሳስ 24፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/improved-implementation-of-disciplinary-measures-directive-no-444-2013/",
+    "canonical": "https://justice.gov.et/am/directives/improved-implementation-of-disciplinary-measures-directive-no-444-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/01/Improved-implementation-of-disciplinary-measures-Directive-No.-4442013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/01/Improved-implementation-of-disciplinary-measures-Directive-No.-4442013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1802-improved-implementation-of-disciplinary-measures-directive-n/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 737384,
+    "sha256": "b69ed8057e0f2de595d12de7e70cde1135427b13fa736d78f37f0b493280764e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1802,
+    "path": "/directives/improved-implementation-of-disciplinary-measures-directive-no-444-2013/",
+    "featured_media": 32139,
+    "modified": "2025-05-05T12:42:25"
+  },
+  "paths": {
+    "dir": "directives/2020/1802-improved-implementation-of-disciplinary-measures-directive-n",
+    "pdf": "directives/2020/1802-improved-implementation-of-disciplinary-measures-directive-n/source.pdf",
+    "metadata": "directives/2020/1802-improved-implementation-of-disciplinary-measures-directive-n/metadata.json",
+    "text": "directives/2020/1802-improved-implementation-of-disciplinary-measures-directive-n/text.txt",
+    "content": "directives/2020/1802-improved-implementation-of-disciplinary-measures-directive-n/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:04.742Z",
+  "content": {
+    "file": "directives/2020/1802-improved-implementation-of-disciplinary-measures-directive-n/content.txt",
+    "chars": 409
+  }
+}

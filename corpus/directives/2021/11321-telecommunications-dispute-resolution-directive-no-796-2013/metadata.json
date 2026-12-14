@@ -1,0 +1,66 @@
+{
+  "id": 11321,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Telecommunications Dispute Resolution Directive No. 796/2013 Explanation",
+    "am": "የቴሌኮሙኒኬሽን ሙግት መፍቻ መመሪያ ቁጥር 796/2013 ማብራሪያ"
+  },
+  "document_number": "796/2013",
+  "date": "2021-11-08",
+  "date_ethiopian": "ጥቅምት 29፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/telecommunications-dispute-resolution-directive-no-796-2013-explanation/",
+    "canonical": "https://justice.gov.et/am/directives/telecommunications-dispute-resolution-directive-no-796-2013-explanation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/11/Telecommunications-Dispute-Resolution-Directive-No.-796-2013-Explanation.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Dispute Resolution & Judiciary",
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4458,
+      4469,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/11/Telecommunications-Dispute-Resolution-Directive-No.-796-2013-Explanation.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11321-telecommunications-dispute-resolution-directive-no-796-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 952930,
+    "sha256": "430ee9e14a36357262e49285287607a4361202e418969c7ca0c6f40a404ee403"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11321,
+    "path": "/directives/telecommunications-dispute-resolution-directive-no-796-2013-explanation/",
+    "featured_media": 34487,
+    "modified": "2025-05-13T07:43:29"
+  },
+  "paths": {
+    "dir": "directives/2021/11321-telecommunications-dispute-resolution-directive-no-796-2013",
+    "pdf": "directives/2021/11321-telecommunications-dispute-resolution-directive-no-796-2013/source.pdf",
+    "metadata": "directives/2021/11321-telecommunications-dispute-resolution-directive-no-796-2013/metadata.json",
+    "text": "directives/2021/11321-telecommunications-dispute-resolution-directive-no-796-2013/text.txt",
+    "content": "directives/2021/11321-telecommunications-dispute-resolution-directive-no-796-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:07.155Z",
+  "content": {
+    "file": "directives/2021/11321-telecommunications-dispute-resolution-directive-no-796-2013/content.txt",
+    "chars": 849
+  }
+}

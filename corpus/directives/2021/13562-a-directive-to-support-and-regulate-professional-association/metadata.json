@@ -1,0 +1,64 @@
+{
+  "id": 13562,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive to Support and Regulate Professional Association (Directive No. 849/2014)",
+    "am": "የሙያ ማህበራትን ለመደገፍና እና ለማስተዳደር የወጣ መመሪያ ቁጥር 849/2014"
+  },
+  "document_number": "849/2014",
+  "date": "2021-11-06",
+  "date_ethiopian": "ጥቅምት 26፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-to-support-and-regulate-professional-association-directive-no-849-2014-2/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-to-support-and-regulate-professional-association-directive-no-849-2014-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/11/A-Directive-to-Support-and-Regulate-Professional-Association-Directive-No.-849-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4443,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/11/A-Directive-to-Support-and-Regulate-Professional-Association-Directive-No.-849-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/13562-a-directive-to-support-and-regulate-professional-association/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 240220,
+    "sha256": "12c40c1f456865e43921889b8a538fe0ceafc780fed1cf07d7b22d6d0bd2031c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13562,
+    "path": "/directives/a-directive-to-support-and-regulate-professional-association-directive-no-849-2014-2/",
+    "featured_media": 13565,
+    "modified": "2025-04-04T04:30:16"
+  },
+  "paths": {
+    "dir": "directives/2021/13562-a-directive-to-support-and-regulate-professional-association",
+    "pdf": "directives/2021/13562-a-directive-to-support-and-regulate-professional-association/source.pdf",
+    "metadata": "directives/2021/13562-a-directive-to-support-and-regulate-professional-association/metadata.json",
+    "text": "directives/2021/13562-a-directive-to-support-and-regulate-professional-association/text.txt",
+    "content": "directives/2021/13562-a-directive-to-support-and-regulate-professional-association/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:55.463Z",
+  "content": {
+    "file": "directives/2021/13562-a-directive-to-support-and-regulate-professional-association/content.txt",
+    "chars": 1629
+  }
+}

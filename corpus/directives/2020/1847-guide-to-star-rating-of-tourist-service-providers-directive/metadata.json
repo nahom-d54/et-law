@@ -1,0 +1,64 @@
+{
+  "id": 1847,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guide to Star Rating of Tourist Service Providers (Directive No. 489/2013)",
+    "am": "የቱሪስት አገልግሎት ሰጪ ድርጅቶች የኮከብ ደረጃ ምደባ መመሪያ ቁጥር 489/2013"
+  },
+  "document_number": "489/2013",
+  "date": "2020-12-24",
+  "date_ethiopian": "ጥር 15፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guide-to-star-rating-of-tourist-service-providers-directive-no-489-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guide-to-star-rating-of-tourist-service-providers-directive-no-489-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Guide-to-Star-Rating-of-Tourist-Service-Providers-Directive-No.-489-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Tourism and Hospitality"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4554,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Guide-to-Star-Rating-of-Tourist-Service-Providers-Directive-No.-489-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1847-guide-to-star-rating-of-tourist-service-providers-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 500962,
+    "sha256": "2f1e3e8c7e0d633cfc0c05faa5c7e0f50243348d595b67ec294ce275feb2aeb1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1847,
+    "path": "/directives/guide-to-star-rating-of-tourist-service-providers-directive-no-489-2013/",
+    "featured_media": 11744,
+    "modified": "2025-04-03T18:01:57"
+  },
+  "paths": {
+    "dir": "directives/2020/1847-guide-to-star-rating-of-tourist-service-providers-directive",
+    "pdf": "directives/2020/1847-guide-to-star-rating-of-tourist-service-providers-directive/source.pdf",
+    "metadata": "directives/2020/1847-guide-to-star-rating-of-tourist-service-providers-directive/metadata.json",
+    "text": "directives/2020/1847-guide-to-star-rating-of-tourist-service-providers-directive/text.txt",
+    "content": "directives/2020/1847-guide-to-star-rating-of-tourist-service-providers-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:06.080Z",
+  "content": {
+    "file": "directives/2020/1847-guide-to-star-rating-of-tourist-service-providers-directive/content.txt",
+    "chars": 493
+  }
+}

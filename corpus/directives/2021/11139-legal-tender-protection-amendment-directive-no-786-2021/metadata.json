@@ -1,0 +1,64 @@
+{
+  "id": 11139,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Legal Tender Protection (Amendment) (Directive No. 786/2021)",
+    "am": "የህግ ጨረታ ጥበቃ (ማሻሻያ) (መመሪያ ቁጥር 786/2021)"
+  },
+  "document_number": "786/2021",
+  "date": "2021-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/legal-tender-protection-amendment-directive-no-786-2021/",
+    "canonical": "https://justice.gov.et/am/directives/legal-tender-protection-amendment-directive-no-786-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/03/786-Legal-Tender-Protection-Amendment-Directive-No.-786.2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/03/786-Legal-Tender-Protection-Amendment-Directive-No.-786.2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11139-legal-tender-protection-amendment-directive-no-786-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 560421,
+    "sha256": "ce3826435465a3b1539e8d795be314e58e9c2853aae8e2a8df38fce746fd6963"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11139,
+    "path": "/directives/legal-tender-protection-amendment-directive-no-786-2021/",
+    "featured_media": 11187,
+    "modified": "2025-04-22T04:01:50"
+  },
+  "paths": {
+    "dir": "directives/2021/11139-legal-tender-protection-amendment-directive-no-786-2021",
+    "pdf": "directives/2021/11139-legal-tender-protection-amendment-directive-no-786-2021/source.pdf",
+    "metadata": "directives/2021/11139-legal-tender-protection-amendment-directive-no-786-2021/metadata.json",
+    "text": "directives/2021/11139-legal-tender-protection-amendment-directive-no-786-2021/text.txt",
+    "content": "directives/2021/11139-legal-tender-protection-amendment-directive-no-786-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:08.957Z",
+  "content": {
+    "file": "directives/2021/11139-legal-tender-protection-amendment-directive-no-786-2021/content.txt",
+    "chars": 356
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 10092,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Civil Society Organizations’ Administrative Expense Implementation Directive No. 847/2014",
+    "am": "የሲቪል ማኅበረሰብ ድርጅቶች የአስተዳደር ወጪ አፈጻጸም መመሪያ ቁጥር 847/2014"
+  },
+  "document_number": "847/2014",
+  "date": "2021-11-06",
+  "date_ethiopian": "ጥቅምት 26፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/civil-society-organizations-administrative-expense-implementation-directive-no-847-2014/",
+    "canonical": "https://justice.gov.et/am/directives/civil-society-organizations-administrative-expense-implementation-directive-no-847-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/11/Civil-Society-Organizations-Administrative-Expense-Implementation-Directive-No.-847-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4883,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/11/Civil-Society-Organizations-Administrative-Expense-Implementation-Directive-No.-847-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10092-civil-society-organizations-administrative-expense-implement/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 328277,
+    "sha256": "3ab95e52b30b2b0ecb060ac24b9ca94a662ee53ce317390d058341a635432c5c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10092,
+    "path": "/directives/civil-society-organizations-administrative-expense-implementation-directive-no-847-2014/",
+    "featured_media": 13546,
+    "modified": "2025-04-04T04:28:26"
+  },
+  "paths": {
+    "dir": "directives/2021/10092-civil-society-organizations-administrative-expense-implement",
+    "pdf": "directives/2021/10092-civil-society-organizations-administrative-expense-implement/source.pdf",
+    "metadata": "directives/2021/10092-civil-society-organizations-administrative-expense-implement/metadata.json",
+    "text": "directives/2021/10092-civil-society-organizations-administrative-expense-implement/text.txt",
+    "content": "directives/2021/10092-civil-society-organizations-administrative-expense-implement/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:53.732Z",
+  "content": {
+    "file": "directives/2021/10092-civil-society-organizations-administrative-expense-implement/content.txt",
+    "chars": 2417
+  }
+}

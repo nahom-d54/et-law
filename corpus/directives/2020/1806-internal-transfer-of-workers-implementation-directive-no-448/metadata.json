@@ -1,0 +1,64 @@
+{
+  "id": 1806,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Internal Transfer of Workers Implementation Directive No. 448/2013",
+    "am": "የሠራተኞች የውስጥ ዝውውር አፈፃፀም መመሪያ ቁጥር 448/2013"
+  },
+  "document_number": "448/2013",
+  "date": "2020-02-09",
+  "date_ethiopian": "የካቲት 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/internal-transfer-of-workers-implementation-directive-no-448-2013/",
+    "canonical": "https://justice.gov.et/am/directives/internal-transfer-of-workers-implementation-directive-no-448-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/02/Internal-Transfer-of-Workers-Implementation-Directive-No.-4482013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/02/Internal-Transfer-of-Workers-Implementation-Directive-No.-4482013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1806-internal-transfer-of-workers-implementation-directive-no-448/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 434215,
+    "sha256": "71a2977cfff72e706e60d8d98f636dc40d34fea5a229c06c11d461040d14e396"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1806,
+    "path": "/directives/internal-transfer-of-workers-implementation-directive-no-448-2013/",
+    "featured_media": 32148,
+    "modified": "2025-05-05T12:55:33"
+  },
+  "paths": {
+    "dir": "directives/2020/1806-internal-transfer-of-workers-implementation-directive-no-448",
+    "pdf": "directives/2020/1806-internal-transfer-of-workers-implementation-directive-no-448/source.pdf",
+    "metadata": "directives/2020/1806-internal-transfer-of-workers-implementation-directive-no-448/metadata.json",
+    "text": "directives/2020/1806-internal-transfer-of-workers-implementation-directive-no-448/text.txt",
+    "content": "directives/2020/1806-internal-transfer-of-workers-implementation-directive-no-448/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:12.911Z",
+  "content": {
+    "file": "directives/2020/1806-internal-transfer-of-workers-implementation-directive-no-448/content.txt",
+    "chars": 554
+  }
+}

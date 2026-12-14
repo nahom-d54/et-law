@@ -1,0 +1,64 @@
+{
+  "id": 11801,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Brief Explanation of the Process of Dismissing Employees",
+    "am": "ሠራተኞችን ስለማሰናበት ሂደት አስመልክቶ የቀረበ አጭር ማብራሪያ"
+  },
+  "document_number": "833/2014",
+  "date": "2021-08-26",
+  "date_ethiopian": "ነሐሴ 20፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-brief-explanation-of-the-process-of-dismissing-employees-directive-no-833-2021/",
+    "canonical": "https://justice.gov.et/am/directives/a-brief-explanation-of-the-process-of-dismissing-employees-directive-no-833-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/A-Brief-Explanation-of-the-Process-of-Dismissing-Employees.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/A-Brief-Explanation-of-the-Process-of-Dismissing-Employees.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11801-a-brief-explanation-of-the-process-of-dismissing-employees-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 201864,
+    "sha256": "1b902b74016e813cd580cbc6a2aa2aba9b9f0fa5bdcc4560c3218c42fca8e879"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11801,
+    "path": "/directives/a-brief-explanation-of-the-process-of-dismissing-employees-directive-no-833-2021/",
+    "featured_media": 13850,
+    "modified": "2025-04-04T04:41:47"
+  },
+  "paths": {
+    "dir": "directives/2021/11801-a-brief-explanation-of-the-process-of-dismissing-employees-d",
+    "pdf": "directives/2021/11801-a-brief-explanation-of-the-process-of-dismissing-employees-d/source.pdf",
+    "metadata": "directives/2021/11801-a-brief-explanation-of-the-process-of-dismissing-employees-d/metadata.json",
+    "text": "directives/2021/11801-a-brief-explanation-of-the-process-of-dismissing-employees-d/text.txt",
+    "content": "directives/2021/11801-a-brief-explanation-of-the-process-of-dismissing-employees-d/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:38.102Z",
+  "content": {
+    "file": "directives/2021/11801-a-brief-explanation-of-the-process-of-dismissing-employees-d/content.txt",
+    "chars": 430
+  }
+}

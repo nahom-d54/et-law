@@ -1,0 +1,66 @@
+{
+  "id": 11329,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Telecommunications Lawful Tariffs Directive No. 797/2013 Explanation",
+    "am": "የቴሌኮሙኒኬሽን ህጋዊ ታሪፍ መመሪያ ቁጥር 797/2013 ማብራሪያ"
+  },
+  "document_number": "797/2013",
+  "date": "2021-11-08",
+  "date_ethiopian": "ጥቅምት 29፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/telecommunications-lawful-tariffs-directive-no-797-2013-explanation/",
+    "canonical": "https://justice.gov.et/am/directives/telecommunications-lawful-tariffs-directive-no-797-2013-explanation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/11/Telecommunications-Lawful-Tariffs-Directive-No.-797-2013-Explanation.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4599,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/11/Telecommunications-Lawful-Tariffs-Directive-No.-797-2013-Explanation.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11329-telecommunications-lawful-tariffs-directive-no-797-2013-expl/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1134288,
+    "sha256": "a8ffe4d5c3c81bb719186dff11ee53dbd155fe5aa6d107616c16e11d90bebea8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11329,
+    "path": "/directives/telecommunications-lawful-tariffs-directive-no-797-2013-explanation/",
+    "featured_media": 34493,
+    "modified": "2025-05-13T07:48:26"
+  },
+  "paths": {
+    "dir": "directives/2021/11329-telecommunications-lawful-tariffs-directive-no-797-2013-expl",
+    "pdf": "directives/2021/11329-telecommunications-lawful-tariffs-directive-no-797-2013-expl/source.pdf",
+    "metadata": "directives/2021/11329-telecommunications-lawful-tariffs-directive-no-797-2013-expl/metadata.json",
+    "text": "directives/2021/11329-telecommunications-lawful-tariffs-directive-no-797-2013-expl/text.txt",
+    "content": "directives/2021/11329-telecommunications-lawful-tariffs-directive-no-797-2013-expl/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:08.182Z",
+  "content": {
+    "file": "directives/2021/11329-telecommunications-lawful-tariffs-directive-no-797-2013-expl/content.txt",
+    "chars": 491
+  }
+}

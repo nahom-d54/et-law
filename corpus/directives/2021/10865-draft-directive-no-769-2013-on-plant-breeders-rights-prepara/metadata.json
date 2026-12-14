@@ -1,0 +1,66 @@
+{
+  "id": 10865,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Draft Directive No. 769/2013 On Plant Breeders' Rights: Preparation Process, Explanation, and Necessity",
+    "am": "የዕፅዋት አዳቃይ መብት ረቂቅ መመሪያ ቁጥር 769/2013 የዝግጅት ሂደት፣ ማብራርያ እና አስፈላጊነት"
+  },
+  "document_number": "769/2013",
+  "date": "2021-02-26",
+  "date_ethiopian": "የካቲት 19፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/draft-directive-no-769-2013-on-plant-breeders-rights-preparation-process-explanation-and-necessity/",
+    "canonical": "https://justice.gov.et/am/directives/draft-directive-no-769-2013-on-plant-breeders-rights-preparation-process-explanation-and-necessity/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Draft-Directive-No.-769-2013-On-Plant-Breeders-Rights-Preparation-Process-Explanation-and-Necessity.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Research and Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      4760,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Draft-Directive-No.-769-2013-On-Plant-Breeders-Rights-Preparation-Process-Explanation-and-Necessity.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10865-draft-directive-no-769-2013-on-plant-breeders-rights-prepara/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 414224,
+    "sha256": "2781264b81c0f02e37fc186b1890dc9db1cb197f171f8bca24f91d5451c8b13a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10865,
+    "path": "/directives/draft-directive-no-769-2013-on-plant-breeders-rights-preparation-process-explanation-and-necessity/",
+    "featured_media": 34072,
+    "modified": "2025-05-11T22:54:08"
+  },
+  "paths": {
+    "dir": "directives/2021/10865-draft-directive-no-769-2013-on-plant-breeders-rights-prepara",
+    "pdf": "directives/2021/10865-draft-directive-no-769-2013-on-plant-breeders-rights-prepara/source.pdf",
+    "metadata": "directives/2021/10865-draft-directive-no-769-2013-on-plant-breeders-rights-prepara/metadata.json",
+    "text": "directives/2021/10865-draft-directive-no-769-2013-on-plant-breeders-rights-prepara/text.txt",
+    "content": "directives/2021/10865-draft-directive-no-769-2013-on-plant-breeders-rights-prepara/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:06.598Z",
+  "content": {
+    "file": "directives/2021/10865-draft-directive-no-769-2013-on-plant-breeders-rights-prepara/content.txt",
+    "chars": 571
+  }
+}

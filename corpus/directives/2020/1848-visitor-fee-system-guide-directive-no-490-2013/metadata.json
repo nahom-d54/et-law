@@ -1,0 +1,64 @@
+{
+  "id": 1848,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Visitor Fee System Guide (Directive No. 490/2013)",
+    "am": "የጎብኚዎች የክፍያ ተመን ሥርዓት መመሪያ ቁጥር 490/2013"
+  },
+  "document_number": "490/2013",
+  "date": "2020-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/visitor-fee-system-guide-directive-no-490-2013/",
+    "canonical": "https://justice.gov.et/am/directives/visitor-fee-system-guide-directive-no-490-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Visitor-Fee-System-Guide-Directive-No.-490-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Tourism and Hospitality"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4554,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Visitor-Fee-System-Guide-Directive-No.-490-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1848-visitor-fee-system-guide-directive-no-490-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 8828986,
+    "sha256": "d01631f8b56220dd8ce61393948402a444c5a7c93d3abe4db8068acc3111018a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1848,
+    "path": "/directives/visitor-fee-system-guide-directive-no-490-2013/",
+    "featured_media": 31704,
+    "modified": "2025-05-04T17:49:03"
+  },
+  "paths": {
+    "dir": "directives/2020/1848-visitor-fee-system-guide-directive-no-490-2013",
+    "pdf": "directives/2020/1848-visitor-fee-system-guide-directive-no-490-2013/source.pdf",
+    "metadata": "directives/2020/1848-visitor-fee-system-guide-directive-no-490-2013/metadata.json",
+    "text": "directives/2020/1848-visitor-fee-system-guide-directive-no-490-2013/text.txt",
+    "content": "directives/2020/1848-visitor-fee-system-guide-directive-no-490-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:15.858Z",
+  "content": {
+    "file": "directives/2020/1848-visitor-fee-system-guide-directive-no-490-2013/content.txt",
+    "chars": 557
+  }
+}

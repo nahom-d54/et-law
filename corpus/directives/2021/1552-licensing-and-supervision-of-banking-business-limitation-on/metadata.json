@@ -1,0 +1,66 @@
+{
+  "id": 1552,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing and Supervision of Banking Business Limitation on Accommodation (Directive No. 199/2021)",
+    "am": "በመኖርያ ላይ የባንክ ሥራ ገደብ ፈቃድ እና ቁጥጥር (መመሪያ ቁጥር 199/2021)"
+  },
+  "document_number": "199/2021",
+  "date": "2021-12-02",
+  "date_ethiopian": "ኅዳር 23፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-and-supervision-of-banking-business-limitation-on-accommodation-directive-no-199-2021/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-and-supervision-of-banking-business-limitation-on-accommodation-directive-no-199-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/12/Licensing-and-Supervision-of-Banking-Business-Limitation-on-Accommodation-Directive-No.-199-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4770,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/12/Licensing-and-Supervision-of-Banking-Business-Limitation-on-Accommodation-Directive-No.-199-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1552-licensing-and-supervision-of-banking-business-limitation-on/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 274393,
+    "sha256": "2e0a54eedaa7ed126ef4dd4bc97c96bec05210682fd2d87d17afb12f92d1ccec"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1552,
+    "path": "/directives/licensing-and-supervision-of-banking-business-limitation-on-accommodation-directive-no-199-2021/",
+    "featured_media": 23929,
+    "modified": "2025-04-10T12:11:07"
+  },
+  "paths": {
+    "dir": "directives/2021/1552-licensing-and-supervision-of-banking-business-limitation-on",
+    "pdf": "directives/2021/1552-licensing-and-supervision-of-banking-business-limitation-on/source.pdf",
+    "metadata": "directives/2021/1552-licensing-and-supervision-of-banking-business-limitation-on/metadata.json",
+    "text": "directives/2021/1552-licensing-and-supervision-of-banking-business-limitation-on/text.txt",
+    "content": "directives/2021/1552-licensing-and-supervision-of-banking-business-limitation-on/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:15.466Z",
+  "content": {
+    "file": "directives/2021/1552-licensing-and-supervision-of-banking-business-limitation-on/content.txt",
+    "chars": 266
+  }
+}

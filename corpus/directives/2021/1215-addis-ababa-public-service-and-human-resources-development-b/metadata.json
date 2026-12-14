@@ -1,0 +1,66 @@
+{
+  "id": 1215,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa Public Service and Human Resources Development Bureau Guidelines for Transferring Employees in Institutions with Social Welfare and Governance Problems (Directive No. 68/2013)",
+    "am": "የአዲስ አበባ ፐብሊክ ሰርቪስና ሰው ሀብት ልማት ቢሮ ከፍተኛ የህብረተሰብ መስተንግዶና የመልካም አስተዳደር ችግር በሚታይባቸው ተቋማት ላይ የሰራተኞች ዝውውር ለማድረግ የተዘጋጀ መመሪያ ቁጥር 68/2013"
+  },
+  "document_number": "68/2013",
+  "date": "2021-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-public-service-and-human-resources-development-bureau-guidelines-for-transferring-employees-in-institutions-with-social-welfare-and-governance-problems-directive-no-68-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-public-service-and-human-resources-development-bureau-guidelines-for-transferring-employees-in-institutions-with-social-welfare-and-governance-problems-directive-no-68-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/Addis-Ababa-Public-Service-and-Human-Resources-Development-Bureau-Guidelines-for-Transferring-Employees-in-Institutions-with-Social-Welfare-and-Governance-Problems-Directive-No.-68-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/Addis-Ababa-Public-Service-and-Human-Resources-Development-Bureau-Guidelines-for-Transferring-Employees-in-Institutions-with-Social-Welfare-and-Governance-Problems-Directive-No.-68-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1215-addis-ababa-public-service-and-human-resources-development-b/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1426242,
+    "sha256": "843e492c8263724db2def47674f17823e053524a7ce5d54039726b4f15b10fb6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1215,
+    "path": "/directives/addis-ababa-public-service-and-human-resources-development-bureau-guidelines-for-transferring-employees-in-institutions-with-social-welfare-and-governance-problems-directive-no-68-2013/",
+    "featured_media": 13864,
+    "modified": "2025-04-28T23:22:53"
+  },
+  "paths": {
+    "dir": "directives/2021/1215-addis-ababa-public-service-and-human-resources-development-b",
+    "pdf": "directives/2021/1215-addis-ababa-public-service-and-human-resources-development-b/source.pdf",
+    "metadata": "directives/2021/1215-addis-ababa-public-service-and-human-resources-development-b/metadata.json",
+    "text": "directives/2021/1215-addis-ababa-public-service-and-human-resources-development-b/text.txt",
+    "content": "directives/2021/1215-addis-ababa-public-service-and-human-resources-development-b/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:28.909Z",
+  "content": {
+    "file": "directives/2021/1215-addis-ababa-public-service-and-human-resources-development-b/content.txt",
+    "chars": 586
+  }
+}

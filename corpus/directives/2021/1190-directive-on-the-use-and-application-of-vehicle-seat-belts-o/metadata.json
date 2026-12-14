@@ -1,0 +1,66 @@
+{
+  "id": 1190,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Use and Application of Vehicle Seat Belts on Vehicle Seats (Directive No. 44/2013)",
+    "am": "የተሸከርካሪ የደህንነት ቀበቶ በተሸከርካሪ ወንበሮች ላይ እንዲኖር እና ተግባራዊ እንዲደረግ የወጣ መመሪያ ቁጥር 44/2013"
+  },
+  "document_number": "44/2013",
+  "date": "2021-05-10",
+  "date_ethiopian": "ግንቦት 2፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-use-and-application-of-vehicle-seat-belts-on-vehicle-seats-directive-no-44-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-use-and-application-of-vehicle-seat-belts-on-vehicle-seats-directive-no-44-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/05/Directive-on-the-Use-and-Application-of-Vehicle-Seat-Belts-on-Vehicle-Seats-Directive-No.-44-2013-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Safety & Security",
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37520,
+      4556,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/05/Directive-on-the-Use-and-Application-of-Vehicle-Seat-Belts-on-Vehicle-Seats-Directive-No.-44-2013-2.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1190-directive-on-the-use-and-application-of-vehicle-seat-belts-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1995628,
+    "sha256": "42d26a537a9b1ec08816d7f523f82ea563b008000e6fd810369928cb3dd2ff1c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1190,
+    "path": "/directives/directive-on-the-use-and-application-of-vehicle-seat-belts-on-vehicle-seats-directive-no-44-2013/",
+    "featured_media": 32933,
+    "modified": "2025-05-06T22:56:02"
+  },
+  "paths": {
+    "dir": "directives/2021/1190-directive-on-the-use-and-application-of-vehicle-seat-belts-o",
+    "pdf": "directives/2021/1190-directive-on-the-use-and-application-of-vehicle-seat-belts-o/source.pdf",
+    "metadata": "directives/2021/1190-directive-on-the-use-and-application-of-vehicle-seat-belts-o/metadata.json",
+    "text": "directives/2021/1190-directive-on-the-use-and-application-of-vehicle-seat-belts-o/text.txt",
+    "content": "directives/2021/1190-directive-on-the-use-and-application-of-vehicle-seat-belts-o/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:13.078Z",
+  "content": {
+    "file": "directives/2021/1190-directive-on-the-use-and-application-of-vehicle-seat-belts-o/content.txt",
+    "chars": 1030
+  }
+}

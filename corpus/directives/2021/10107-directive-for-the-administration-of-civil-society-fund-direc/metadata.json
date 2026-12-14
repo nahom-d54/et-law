@@ -1,0 +1,68 @@
+{
+  "id": 10107,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for the Administration of Civil Society Fund (Directive No. 848/2014)",
+    "am": "የሲቪል ማህበረሰብ ፈንድ ለማስተዳደር የወጣ መመሪያ ቁጥር 848/2014"
+  },
+  "document_number": "848/2014",
+  "date": "2021-11-06",
+  "date_ethiopian": "ጥቅምት 26፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-the-administration-of-civil-society-fund-directive-no-848-2014/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-the-administration-of-civil-society-fund-directive-no-848-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/11/Directive-for-the-Administration-of-Civil-Society-Fund-Directive-No.-848-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4770,
+      4883,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/11/Directive-for-the-Administration-of-Civil-Society-Fund-Directive-No.-848-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10107-directive-for-the-administration-of-civil-society-fund-direc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 263144,
+    "sha256": "7ff9ff19deda6c48d71d248d2d935f5b733d8d9662d107e18b172c4dde5ad0a6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10107,
+    "path": "/directives/directive-for-the-administration-of-civil-society-fund-directive-no-848-2014/",
+    "featured_media": 13549,
+    "modified": "2025-04-04T04:29:01"
+  },
+  "paths": {
+    "dir": "directives/2021/10107-directive-for-the-administration-of-civil-society-fund-direc",
+    "pdf": "directives/2021/10107-directive-for-the-administration-of-civil-society-fund-direc/source.pdf",
+    "metadata": "directives/2021/10107-directive-for-the-administration-of-civil-society-fund-direc/metadata.json",
+    "text": "directives/2021/10107-directive-for-the-administration-of-civil-society-fund-direc/text.txt",
+    "content": "directives/2021/10107-directive-for-the-administration-of-civil-society-fund-direc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:54.334Z",
+  "content": {
+    "file": "directives/2021/10107-directive-for-the-administration-of-civil-society-fund-direc/content.txt",
+    "chars": 495
+  }
+}

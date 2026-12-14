@@ -1,0 +1,66 @@
+{
+  "id": 1753,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Senate Legislation of the Ethiopian Civil Service Society (Directive No. 395/2013)",
+    "am": "የኢትዮጵያ ሲቪል ሰርቪስ ዩኒቨርሲቲ የሴኔት ህግ (መመሪያ ቁጥር 395/2013)"
+  },
+  "document_number": "395/2013",
+  "date": "2020-12-23",
+  "date_ethiopian": "ታህሳስ 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-senate-legislation-of-the-ethiopian-civil-service-society-directive-no-395-2013/",
+    "canonical": "https://justice.gov.et/am/directives/the-senate-legislation-of-the-ethiopian-civil-service-society-directive-no-395-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/The-Senate-Legislation-of-the-Ethiopian-Civil-Service-Society-Directive-No.-395-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4770,
+      4471,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/The-Senate-Legislation-of-the-Ethiopian-Civil-Service-Society-Directive-No.-395-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1753-the-senate-legislation-of-the-ethiopian-civil-service-societ/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1742124,
+    "sha256": "d2227ee841cfc35512d62b3ede7a40ce564af4b4e9d3ec944a9b6d8eb091bcad"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1753,
+    "path": "/directives/the-senate-legislation-of-the-ethiopian-civil-service-society-directive-no-395-2013/",
+    "featured_media": 13738,
+    "modified": "2025-04-03T05:38:07"
+  },
+  "paths": {
+    "dir": "directives/2020/1753-the-senate-legislation-of-the-ethiopian-civil-service-societ",
+    "pdf": "directives/2020/1753-the-senate-legislation-of-the-ethiopian-civil-service-societ/source.pdf",
+    "metadata": "directives/2020/1753-the-senate-legislation-of-the-ethiopian-civil-service-societ/metadata.json",
+    "text": "directives/2020/1753-the-senate-legislation-of-the-ethiopian-civil-service-societ/text.txt",
+    "content": "directives/2020/1753-the-senate-legislation-of-the-ethiopian-civil-service-societ/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:00.079Z",
+  "content": {
+    "file": "directives/2020/1753-the-senate-legislation-of-the-ethiopian-civil-service-societ/content.txt",
+    "chars": 2182
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 2406,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Overtime Work Implementation Directive No. 26/2013",
+    "am": "የትርፍ ሰዓት ስራ አፈፃፀም መመሪያ ቁጥር 26/2013"
+  },
+  "document_number": "26/2013",
+  "date": "2021-05-10",
+  "date_ethiopian": "ግንቦት 2፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/overtime-work-implementation-directive-no-26-2013/",
+    "canonical": "https://justice.gov.et/am/directives/overtime-work-implementation-directive-no-26-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/05/Overtime-Work-Implementation-Directive-No.-26-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/05/Overtime-Work-Implementation-Directive-No.-26-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/2406-overtime-work-implementation-directive-no-26-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1236974,
+    "sha256": "8006778eb99b74d29e839bf5936b84b30aa307c3b4e7755c7c142b2d4e5c6724"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 2406,
+    "path": "/directives/overtime-work-implementation-directive-no-26-2013/",
+    "featured_media": 32883,
+    "modified": "2025-05-06T21:33:03"
+  },
+  "paths": {
+    "dir": "directives/2021/2406-overtime-work-implementation-directive-no-26-2013",
+    "pdf": "directives/2021/2406-overtime-work-implementation-directive-no-26-2013/source.pdf",
+    "metadata": "directives/2021/2406-overtime-work-implementation-directive-no-26-2013/metadata.json",
+    "text": "directives/2021/2406-overtime-work-implementation-directive-no-26-2013/text.txt",
+    "content": "directives/2021/2406-overtime-work-implementation-directive-no-26-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:13.313Z",
+  "content": {
+    "file": "directives/2021/2406-overtime-work-implementation-directive-no-26-2013/content.txt",
+    "chars": 1355
+  }
+}

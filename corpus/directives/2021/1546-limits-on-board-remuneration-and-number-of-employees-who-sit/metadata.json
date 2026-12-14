@@ -1,0 +1,66 @@
+{
+  "id": 1546,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Limits on Board Remuneration and Number of Employees Who Sit on a Bank Board (Directive No. 193/2021)",
+    "am": "በቦርድ ክፍያ ላይ ገደቦች እና በባንክ ቦርድ ላይ የሚቀመጡ የሰራተኞች ብዛት (መመሪያ ቁጥር 193/2021)"
+  },
+  "document_number": "193/2021",
+  "date": "2021-12-02",
+  "date_ethiopian": "ኅዳር 23፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/limits-on-board-remuneration-and-number-of-employees-who-sit-on-a-bank-board-directive-no-193-2021/",
+    "canonical": "https://justice.gov.et/am/directives/limits-on-board-remuneration-and-number-of-employees-who-sit-on-a-bank-board-directive-no-193-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/12/Limits-on-Board-Remuneration-and-Number-of-Employees-Who-Sit-on-a-Bank-Board-Directive-No.-193-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4770,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/12/Limits-on-Board-Remuneration-and-Number-of-Employees-Who-Sit-on-a-Bank-Board-Directive-No.-193-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1546-limits-on-board-remuneration-and-number-of-employees-who-sit/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 502391,
+    "sha256": "a5506656633d75286b47332c46060c229f6cc592321c5f8adff80ef470fc108c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1546,
+    "path": "/directives/limits-on-board-remuneration-and-number-of-employees-who-sit-on-a-bank-board-directive-no-193-2021/",
+    "featured_media": 23915,
+    "modified": "2025-04-10T11:52:37"
+  },
+  "paths": {
+    "dir": "directives/2021/1546-limits-on-board-remuneration-and-number-of-employees-who-sit",
+    "pdf": "directives/2021/1546-limits-on-board-remuneration-and-number-of-employees-who-sit/source.pdf",
+    "metadata": "directives/2021/1546-limits-on-board-remuneration-and-number-of-employees-who-sit/metadata.json",
+    "text": "directives/2021/1546-limits-on-board-remuneration-and-number-of-employees-who-sit/text.txt",
+    "content": "directives/2021/1546-limits-on-board-remuneration-and-number-of-employees-who-sit/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:12.654Z",
+  "content": {
+    "file": "directives/2021/1546-limits-on-board-remuneration-and-number-of-employees-who-sit/content.txt",
+    "chars": 595
+  }
+}

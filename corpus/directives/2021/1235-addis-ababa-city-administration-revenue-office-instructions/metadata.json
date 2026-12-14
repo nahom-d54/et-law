@@ -1,0 +1,64 @@
+{
+  "id": 1235,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Revenue Office Instructions for Issuing and Using Work Clothes, Uniforms, and Accident Prevention and Health Protection Equipment (Directive No. 88/2014)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር ገቢዎች ቢሮ የስራ ልብስ፣ የደንብ ልብስ እና የአደጋ መከላከያና የጤና መጠበቂያ መሳሪያዎች አሰጣጥና አጠቃቀም መመሪያ ቁጥር 88/2014"
+  },
+  "document_number": "88/2014",
+  "date": "2021-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-revenue-office-instructions-for-issuing-and-using-work-clothes-uniforms-and-accident-prevention-and-health-protection-equipment-directive-no-88-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-revenue-office-instructions-for-issuing-and-using-work-clothes-uniforms-and-accident-prevention-and-health-protection-equipment-directive-no-88-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Office-Instructions-for-Issuing-and-Using-Work-Clothes-Uniforms-and-Accident-Prevention-and-Health-Protection-Equipment-Directive-No.-88-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4481,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/06/Addis-Ababa-City-Administration-Revenue-Office-Instructions-for-Issuing-and-Using-Work-Clothes-Uniforms-and-Accident-Prevention-and-Health-Protection-Equipment-Directive-No.-88-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/1235-addis-ababa-city-administration-revenue-office-instructions/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 696859,
+    "sha256": "11138e01caee5086c89c2b96f36c2fdfb30a4c6b052194fe6f9880be17eb5c1d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1235,
+    "path": "/directives/addis-ababa-city-administration-revenue-office-instructions-for-issuing-and-using-work-clothes-uniforms-and-accident-prevention-and-health-protection-equipment-directive-no-88-2014/",
+    "featured_media": 34697,
+    "modified": "2025-05-14T14:08:23"
+  },
+  "paths": {
+    "dir": "directives/2021/1235-addis-ababa-city-administration-revenue-office-instructions",
+    "pdf": "directives/2021/1235-addis-ababa-city-administration-revenue-office-instructions/source.pdf",
+    "metadata": "directives/2021/1235-addis-ababa-city-administration-revenue-office-instructions/metadata.json",
+    "text": "directives/2021/1235-addis-ababa-city-administration-revenue-office-instructions/text.txt",
+    "content": "directives/2021/1235-addis-ababa-city-administration-revenue-office-instructions/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:17.399Z",
+  "content": {
+    "file": "directives/2021/1235-addis-ababa-city-administration-revenue-office-instructions/content.txt",
+    "chars": 426
+  }
+}

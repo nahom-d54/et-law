@@ -1,0 +1,66 @@
+{
+  "id": 10798,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Certificate of Qualification and Market Licensing Directive for Fabric Face Mask Manufacturer (Directive No. 768/2013)",
+    "am": "ከጨርቅ የተሰራ የፊት መሸፈኛ ጭምብል አምራች የብቃት ማረጋገጫ የምስክር ወረቀት እና የገበያ ፈቃድ አሰጣጥ መመሪያ ቁጥር 768/2013"
+  },
+  "document_number": "768/2013",
+  "date": "2021-02-17",
+  "date_ethiopian": "የካቲት 10፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/certificate-of-qualification-and-market-licensing-directive-for-fabric-face-mask-manufacturer-directive-no-768-2013/",
+    "canonical": "https://justice.gov.et/am/directives/certificate-of-qualification-and-market-licensing-directive-for-fabric-face-mask-manufacturer-directive-no-768-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Certificate-of-Qualification-and-Market-Licensing-Directive-for-Fabric-Face-Mask-Manufacturer-Directive-No.-768-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Certificate-of-Qualification-and-Market-Licensing-Directive-for-Fabric-Face-Mask-Manufacturer-Directive-No.-768-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/10798-certificate-of-qualification-and-market-licensing-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 172087,
+    "sha256": "c080eeeec1721f8ee2cc0dae232cfa02921cc6a2b0bfd692ba3405fd0a9512c4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10798,
+    "path": "/directives/certificate-of-qualification-and-market-licensing-directive-for-fabric-face-mask-manufacturer-directive-no-768-2013/",
+    "featured_media": 34067,
+    "modified": "2025-05-11T22:45:32"
+  },
+  "paths": {
+    "dir": "directives/2021/10798-certificate-of-qualification-and-market-licensing-directive",
+    "pdf": "directives/2021/10798-certificate-of-qualification-and-market-licensing-directive/source.pdf",
+    "metadata": "directives/2021/10798-certificate-of-qualification-and-market-licensing-directive/metadata.json",
+    "text": "directives/2021/10798-certificate-of-qualification-and-market-licensing-directive/text.txt",
+    "content": "directives/2021/10798-certificate-of-qualification-and-market-licensing-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:38.524Z",
+  "content": {
+    "file": "directives/2021/10798-certificate-of-qualification-and-market-licensing-directive/content.txt",
+    "chars": 647
+  }
+}

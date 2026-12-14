@@ -1,0 +1,60 @@
+{
+  "id": 13561,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanation of the Draft Guidelines for the Control of Children's Food",
+    "am": "የህፃናት ምግብ ቁጥጥር ረቂቅ መመሪያ ማብራሪያ"
+  },
+  "document_number": "840/2021",
+  "date": "2021-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/explanation-of-the-draft-guidelines-for-the-control-of-childrens-food/",
+    "canonical": "https://justice.gov.et/am/directives/explanation-of-the-draft-guidelines-for-the-control-of-childrens-food/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Food & Nutrition",
+      "Health & Safety"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4774,
+      4572,
+      4413,
+      4168
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13561,
+    "path": "/directives/explanation-of-the-draft-guidelines-for-the-control-of-childrens-food/",
+    "featured_media": null,
+    "modified": "2025-04-04T04:43:03"
+  },
+  "paths": {
+    "dir": "directives/2021/13561-explanation-of-the-draft-guidelines-for-the-control-of-child",
+    "pdf": "directives/2021/13561-explanation-of-the-draft-guidelines-for-the-control-of-child/source.pdf",
+    "metadata": "directives/2021/13561-explanation-of-the-draft-guidelines-for-the-control-of-child/metadata.json",
+    "text": "directives/2021/13561-explanation-of-the-draft-guidelines-for-the-control-of-child/text.txt",
+    "content": "directives/2021/13561-explanation-of-the-draft-guidelines-for-the-control-of-child/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:52.192Z",
+  "content": {
+    "file": "directives/2021/13561-explanation-of-the-draft-guidelines-for-the-control-of-child/content.txt",
+    "chars": 511
+  },
+  "attachment_error": "no PDF available"
+}

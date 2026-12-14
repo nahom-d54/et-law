@@ -1,0 +1,64 @@
+{
+  "id": 1930,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Electricity Service Customer Service Policy and Procedure (Directive No. 40/2013)",
+    "am": "የኢትዮጵያ ኤሌክትሪክ አገልግሎት የደንበኞች አገልግሎት ፖሊሲና ፕሮሲጀር መመሪያ ቁጥር 40/2013"
+  },
+  "document_number": "40/2013",
+  "date": "2020-10-28",
+  "date_ethiopian": "ጥቅምት 18፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-electricity-service-customer-service-policy-and-procedure-directive-no-40-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-electricity-service-customer-service-policy-and-procedure-directive-no-40-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/10/Ethiopian-Electricity-Service-Customer-Service-Policy-and-Procedure-Directive-No.-40-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4517,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/10/Ethiopian-Electricity-Service-Customer-Service-Policy-and-Procedure-Directive-No.-40-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1930-ethiopian-electricity-service-customer-service-policy-and-pr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1594024,
+    "sha256": "8d6ff57a4263fd21a0b6fc042bfdadc6f4a6ea49579bdb1c0046092b7a6cffd5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1930,
+    "path": "/directives/ethiopian-electricity-service-customer-service-policy-and-procedure-directive-no-40-2013/",
+    "featured_media": 20106,
+    "modified": "2025-04-03T15:50:46"
+  },
+  "paths": {
+    "dir": "directives/2020/1930-ethiopian-electricity-service-customer-service-policy-and-pr",
+    "pdf": "directives/2020/1930-ethiopian-electricity-service-customer-service-policy-and-pr/source.pdf",
+    "metadata": "directives/2020/1930-ethiopian-electricity-service-customer-service-policy-and-pr/metadata.json",
+    "text": "directives/2020/1930-ethiopian-electricity-service-customer-service-policy-and-pr/text.txt",
+    "content": "directives/2020/1930-ethiopian-electricity-service-customer-service-policy-and-pr/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:21.894Z",
+  "content": {
+    "file": "directives/2020/1930-ethiopian-electricity-service-customer-service-policy-and-pr/content.txt",
+    "chars": 335
+  }
+}

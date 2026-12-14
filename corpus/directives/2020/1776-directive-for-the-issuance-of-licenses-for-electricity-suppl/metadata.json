@@ -1,0 +1,64 @@
+{
+  "id": 1776,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for the Issuance of Licenses for Electricity Supply in the National Grid (Directive No. 418/2013)",
+    "am": "በብሔራዊ ግሪድ ውስጥ የኤሌክትሪክ አቅርቦት ፈቃድ የማውጣት መመሪያ ቁጥር 418/2013"
+  },
+  "document_number": "418/2020",
+  "date": "2020-05-27",
+  "date_ethiopian": "ግንቦት 19፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-the-issuance-of-licenses-for-electricity-supply-in-the-national-grid-directive-no-418-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-the-issuance-of-licenses-for-electricity-supply-in-the-national-grid-directive-no-418-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/05/Directive-for-the-Issuance-of-Licenses-for-Electricity-Supply-in-the-National-Grid-Directive-No.-418-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4517,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/05/Directive-for-the-Issuance-of-Licenses-for-Electricity-Supply-in-the-National-Grid-Directive-No.-418-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1776-directive-for-the-issuance-of-licenses-for-electricity-suppl/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 12812402,
+    "sha256": "3e6c3a89e9a9049435c9b63befd815d1eb46e0e3dcf9f435762d18af82dc2f79"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1776,
+    "path": "/directives/directive-for-the-issuance-of-licenses-for-electricity-supply-in-the-national-grid-directive-no-418-2013/",
+    "featured_media": 30662,
+    "modified": "2025-04-30T12:46:30"
+  },
+  "paths": {
+    "dir": "directives/2020/1776-directive-for-the-issuance-of-licenses-for-electricity-suppl",
+    "pdf": "directives/2020/1776-directive-for-the-issuance-of-licenses-for-electricity-suppl/source.pdf",
+    "metadata": "directives/2020/1776-directive-for-the-issuance-of-licenses-for-electricity-suppl/metadata.json",
+    "text": "directives/2020/1776-directive-for-the-issuance-of-licenses-for-electricity-suppl/text.txt",
+    "content": "directives/2020/1776-directive-for-the-issuance-of-licenses-for-electricity-suppl/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:29.182Z",
+  "content": {
+    "file": "directives/2020/1776-directive-for-the-issuance-of-licenses-for-electricity-suppl/content.txt",
+    "chars": 739
+  }
+}

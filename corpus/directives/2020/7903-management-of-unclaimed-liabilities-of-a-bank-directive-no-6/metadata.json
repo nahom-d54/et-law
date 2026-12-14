@@ -1,0 +1,64 @@
+{
+  "id": 7903,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Management of Unclaimed Liabilities of a Bank Directive No. 609/2020",
+    "am": "ያልተጠየቁ የባንክ ዕዳዎች አስተዳደር መመሪያ ቁጥር 609/2020"
+  },
+  "document_number": "609/2021",
+  "date": "2020-08-24",
+  "date_ethiopian": "ነሃሴ 18፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/management-of-unclaimed-liabilities-of-a-bank-directive-no-609-2020/",
+    "canonical": "https://justice.gov.et/am/directives/management-of-unclaimed-liabilities-of-a-bank-directive-no-609-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Management-of-Unclaimed-Liabilities-of-a-Bank-Directive-No.-609-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Management-of-Unclaimed-Liabilities-of-a-Bank-Directive-No.-609-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/7903-management-of-unclaimed-liabilities-of-a-bank-directive-no-6/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 478423,
+    "sha256": "4de2642df03d3576fc156d3dee67b8d39a14059b80ee25729bd75d6b7b879310"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7903,
+    "path": "/directives/management-of-unclaimed-liabilities-of-a-bank-directive-no-609-2020/",
+    "featured_media": 33848,
+    "modified": "2025-05-10T23:59:46"
+  },
+  "paths": {
+    "dir": "directives/2020/7903-management-of-unclaimed-liabilities-of-a-bank-directive-no-6",
+    "pdf": "directives/2020/7903-management-of-unclaimed-liabilities-of-a-bank-directive-no-6/source.pdf",
+    "metadata": "directives/2020/7903-management-of-unclaimed-liabilities-of-a-bank-directive-no-6/metadata.json",
+    "text": "directives/2020/7903-management-of-unclaimed-liabilities-of-a-bank-directive-no-6/text.txt",
+    "content": "directives/2020/7903-management-of-unclaimed-liabilities-of-a-bank-directive-no-6/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:01.370Z",
+  "content": {
+    "file": "directives/2020/7903-management-of-unclaimed-liabilities-of-a-bank-directive-no-6/content.txt",
+    "chars": 729
+  }
+}

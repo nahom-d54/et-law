@@ -1,0 +1,66 @@
+{
+  "id": 5294,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Code of Conduct for Product Market Workers (Directive No. 561/2013)",
+    "am": "የምርት ገበያ ሠራተኞች የሥነ-ምግባር መመሪያ ቁጥር 561/2013"
+  },
+  "document_number": "561/2013",
+  "date": "2020-10-16",
+  "date_ethiopian": "ጥቅምት 6፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/code-of-conduct-for-product-market-workers-directive-no-561-2013/",
+    "canonical": "https://justice.gov.et/am/directives/code-of-conduct-for-product-market-workers-directive-no-561-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/10/Code-of-Conduct-for-Product-Market-Workers-Directive-No.-561-2013-2-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4455,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/10/Code-of-Conduct-for-Product-Market-Workers-Directive-No.-561-2013-2-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/5294-code-of-conduct-for-product-market-workers-directive-no-561/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 602800,
+    "sha256": "bbcbd128b6f50ba59531adb730c3fd05db0137d170361eb352ef465bd7a3509b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5294,
+    "path": "/directives/code-of-conduct-for-product-market-workers-directive-no-561-2013/",
+    "featured_media": 34578,
+    "modified": "2025-05-14T07:21:05"
+  },
+  "paths": {
+    "dir": "directives/2020/5294-code-of-conduct-for-product-market-workers-directive-no-561",
+    "pdf": "directives/2020/5294-code-of-conduct-for-product-market-workers-directive-no-561/source.pdf",
+    "metadata": "directives/2020/5294-code-of-conduct-for-product-market-workers-directive-no-561/metadata.json",
+    "text": "directives/2020/5294-code-of-conduct-for-product-market-workers-directive-no-561/text.txt",
+    "content": "directives/2020/5294-code-of-conduct-for-product-market-workers-directive-no-561/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:19.680Z",
+  "content": {
+    "file": "directives/2020/5294-code-of-conduct-for-product-market-workers-directive-no-561/content.txt",
+    "chars": 487
+  }
+}

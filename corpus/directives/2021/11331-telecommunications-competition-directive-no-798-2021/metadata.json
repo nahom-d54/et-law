@@ -1,0 +1,64 @@
+{
+  "id": 11331,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Telecommunications Competition Directive No. 798/2021",
+    "am": "የቴሌኮሙኒኬሽን ውድድር መመሪያ ቁጥር 798/2021"
+  },
+  "document_number": "798/2021",
+  "date": "2021-11-08",
+  "date_ethiopian": "ጥቅምት 29፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/telecommunications-competition-directive-no-798-2021/",
+    "canonical": "https://justice.gov.et/am/directives/telecommunications-competition-directive-no-798-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/11/798-Telecommunications-Competition-Directive-No.-798.2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4599,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/11/798-Telecommunications-Competition-Directive-No.-798.2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/11331-telecommunications-competition-directive-no-798-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 594009,
+    "sha256": "9adc73bf53e8c7dd7570a57ded6e7b8d181d21ffda1fed36b379fe753699fb6e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11331,
+    "path": "/directives/telecommunications-competition-directive-no-798-2021/",
+    "featured_media": 34502,
+    "modified": "2025-05-13T07:54:53"
+  },
+  "paths": {
+    "dir": "directives/2021/11331-telecommunications-competition-directive-no-798-2021",
+    "pdf": "directives/2021/11331-telecommunications-competition-directive-no-798-2021/source.pdf",
+    "metadata": "directives/2021/11331-telecommunications-competition-directive-no-798-2021/metadata.json",
+    "text": "directives/2021/11331-telecommunications-competition-directive-no-798-2021/text.txt",
+    "content": "directives/2021/11331-telecommunications-competition-directive-no-798-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:08.195Z",
+  "content": {
+    "file": "directives/2021/11331-telecommunications-competition-directive-no-798-2021/content.txt",
+    "chars": 900
+  }
+}

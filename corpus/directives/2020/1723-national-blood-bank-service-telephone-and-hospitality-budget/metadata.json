@@ -1,0 +1,64 @@
+{
+  "id": 1723,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "National Blood Bank Service Telephone and Hospitality Budget Usage Directive No. 365/2013",
+    "am": "የብሔራዊ የደም ባንክ አገልግሎት የስልክና የመስተንግዶ በጀት አጠቃቀም መመሪያ ቁጥር 365/2013"
+  },
+  "document_number": "365/2013",
+  "date": "2020-02-09",
+  "date_ethiopian": "የካቲት 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/national-blood-bank-service-telephone-and-hospitality-budget-usage-directive-no-365-2013/",
+    "canonical": "https://justice.gov.et/am/directives/national-blood-bank-service-telephone-and-hospitality-budget-usage-directive-no-365-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/02/National-Blood-Bank-Service-Telephone-and-Hospitality-Budget-Usage-Directive-No.-365-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/02/National-Blood-Bank-Service-Telephone-and-Hospitality-Budget-Usage-Directive-No.-365-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1723-national-blood-bank-service-telephone-and-hospitality-budget/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 137162,
+    "sha256": "211c0e182d72ef40a7f233ecd5d7494fad41e27cd6f11afbc93190a2b0d42735"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1723,
+    "path": "/directives/national-blood-bank-service-telephone-and-hospitality-budget-usage-directive-no-365-2013/",
+    "featured_media": 25289,
+    "modified": "2025-04-12T22:45:19"
+  },
+  "paths": {
+    "dir": "directives/2020/1723-national-blood-bank-service-telephone-and-hospitality-budget",
+    "pdf": "directives/2020/1723-national-blood-bank-service-telephone-and-hospitality-budget/source.pdf",
+    "metadata": "directives/2020/1723-national-blood-bank-service-telephone-and-hospitality-budget/metadata.json",
+    "text": "directives/2020/1723-national-blood-bank-service-telephone-and-hospitality-budget/text.txt",
+    "content": "directives/2020/1723-national-blood-bank-service-telephone-and-hospitality-budget/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:12.652Z",
+  "content": {
+    "file": "directives/2020/1723-national-blood-bank-service-telephone-and-hospitality-budget/content.txt",
+    "chars": 119
+  }
+}

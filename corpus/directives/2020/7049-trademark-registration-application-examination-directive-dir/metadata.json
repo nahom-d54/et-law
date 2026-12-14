@@ -1,0 +1,66 @@
+{
+  "id": 7049,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Trademark Registration Application Examination Directive (Directive No. 647/2013)",
+    "am": "የንግድ ምልክት ምዝገባ ማመልከቻ ምርመራ መመሪያ ቁጥር 647/2013"
+  },
+  "document_number": "647/2013",
+  "date": "2020-04-16",
+  "date_ethiopian": "ሚያዝያ 8፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/trademark-registration-application-examination-directive-directive-no-647-2013/",
+    "canonical": "https://justice.gov.et/am/directives/trademark-registration-application-examination-directive-directive-no-647-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/04/Trademark-Registration-Application-Examination-Directive-Directive-No.-647-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Intellectual Property (Patents, Trademarks, Copyrights)",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4489,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/04/Trademark-Registration-Application-Examination-Directive-Directive-No.-647-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/7049-trademark-registration-application-examination-directive-dir/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1376212,
+    "sha256": "727d96b193ad625578379e8bad6596ce593e0c95039533624d3d1447ab394043"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7049,
+    "path": "/directives/trademark-registration-application-examination-directive-directive-no-647-2013/",
+    "featured_media": 33959,
+    "modified": "2025-05-11T15:34:44"
+  },
+  "paths": {
+    "dir": "directives/2020/7049-trademark-registration-application-examination-directive-dir",
+    "pdf": "directives/2020/7049-trademark-registration-application-examination-directive-dir/source.pdf",
+    "metadata": "directives/2020/7049-trademark-registration-application-examination-directive-dir/metadata.json",
+    "text": "directives/2020/7049-trademark-registration-application-examination-directive-dir/text.txt",
+    "content": "directives/2020/7049-trademark-registration-application-examination-directive-dir/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:24.021Z",
+  "content": {
+    "file": "directives/2020/7049-trademark-registration-application-examination-directive-dir/content.txt",
+    "chars": 291
+  }
+}

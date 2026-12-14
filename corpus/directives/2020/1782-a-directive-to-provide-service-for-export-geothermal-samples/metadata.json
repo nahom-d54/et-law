@@ -1,0 +1,64 @@
+{
+  "id": 1782,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive to Provide Service for Export Geothermal Samples for Laboratory Test (Directive No. 424/2020)",
+    "am": "ለላቦራቶሪ ሙከራ የጂኦተርማል ናሙናዎችን ወደ ውጭ ለመላክ አገልግሎት የሚሰጥ መመሪያ ቁጥር 424/2020"
+  },
+  "document_number": "424/2020",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታኅሣሥ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-to-provide-service-for-export-geothermal-samples-for-laboratory-test-directive-no-424-2020/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-to-provide-service-for-export-geothermal-samples-for-laboratory-test-directive-no-424-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/A-Directive-to-Provide-Service-for-Export-Geothermal-Samples-for-Laboratory-Test-Directive-No.-424-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Renewable Resources"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4502,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/A-Directive-to-Provide-Service-for-Export-Geothermal-Samples-for-Laboratory-Test-Directive-No.-424-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1782-a-directive-to-provide-service-for-export-geothermal-samples/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2979881,
+    "sha256": "de7d7806706d636639e38995f0aac66071559a1576a6ec4d60c5a93d39de638f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1782,
+    "path": "/directives/a-directive-to-provide-service-for-export-geothermal-samples-for-laboratory-test-directive-no-424-2020/",
+    "featured_media": 30664,
+    "modified": "2025-04-30T12:50:38"
+  },
+  "paths": {
+    "dir": "directives/2020/1782-a-directive-to-provide-service-for-export-geothermal-samples",
+    "pdf": "directives/2020/1782-a-directive-to-provide-service-for-export-geothermal-samples/source.pdf",
+    "metadata": "directives/2020/1782-a-directive-to-provide-service-for-export-geothermal-samples/metadata.json",
+    "text": "directives/2020/1782-a-directive-to-provide-service-for-export-geothermal-samples/text.txt",
+    "content": "directives/2020/1782-a-directive-to-provide-service-for-export-geothermal-samples/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:44.823Z",
+  "content": {
+    "file": "directives/2020/1782-a-directive-to-provide-service-for-export-geothermal-samples/content.txt",
+    "chars": 308
+  }
+}
