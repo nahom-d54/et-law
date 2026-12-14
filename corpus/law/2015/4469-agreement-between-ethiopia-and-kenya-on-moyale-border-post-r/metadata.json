@@ -1,0 +1,63 @@
+{
+  "id": 4469,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Bilateral Agreement between the Government of the Federal Democratic Republic of Ethiopia and the Government of Republic of Kenya on joint boarder controls, procedures, facilities and management at Moyale Border Post Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስትና በኬኒያ ሪፐብሊክ መንግሥት መካከል በሞያሌ ድንበር ጣቢያ የጋራ ቁጥጥር፣ ሥነ-ሥርዓት፣ አገልግሎቶችና አስተዳደር በተመለከተ የተደረገውን የሁለትዮሽ  ስምምነት  ለማጽደቅ  የወጣ  አዋጅ"
+  },
+  "document_number": "Proclamation No. 1057/2017 · አዋጅ ቁጥር 1057/2010",
+  "date": "2015-12-12",
+  "date_ethiopian": "ታህሳስ 3፥ 2010",
+  "ethiopian_year": 2010,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/agreement-between-ethiopia-and-kenya-on-moyale-border-post-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/agreement-between-ethiopia-and-kenya-on-moyale-border-post-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1057-2010.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "National Security",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4569,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1057-2010.pdf",
+    "source": "catalog",
+    "file": "law/2015/4469-agreement-between-ethiopia-and-kenya-on-moyale-border-post-r/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 404824,
+    "sha256": "bffeb99b911177674609fe433394501ebc874235043fc7d838535e16712406dc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4469,
+    "path": "/law/agreement-between-ethiopia-and-kenya-on-moyale-border-post-ratification-proclamation/",
+    "featured_media": 4652,
+    "modified": "2025-05-01T09:25:25"
+  },
+  "paths": {
+    "dir": "law/2015/4469-agreement-between-ethiopia-and-kenya-on-moyale-border-post-r",
+    "pdf": "law/2015/4469-agreement-between-ethiopia-and-kenya-on-moyale-border-post-r/source.pdf",
+    "metadata": "law/2015/4469-agreement-between-ethiopia-and-kenya-on-moyale-border-post-r/metadata.json",
+    "text": "law/2015/4469-agreement-between-ethiopia-and-kenya-on-moyale-border-post-r/text.txt",
+    "content": "law/2015/4469-agreement-between-ethiopia-and-kenya-on-moyale-border-post-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:11:50.319Z",
+  "content": {
+    "file": "law/2015/4469-agreement-between-ethiopia-and-kenya-on-moyale-border-post-r/content.txt",
+    "chars": 628
+  }
+}

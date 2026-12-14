@@ -1,0 +1,69 @@
+{
+  "id": 9586,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Procedure for Freezing of Terrorist’s Assets  Council of Ministers Regulations",
+    "am": "የሽብርተኛ ሀብት የሚታገድበት ሥነ-ሥርዓት የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 306/2014 · ደንብ ቁጥር 306/2006",
+  "date": "2014-06-03",
+  "date_ethiopian": "ግንቦት 26፥ 2006",
+  "ethiopian_year": 2006,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/procedure-for-freezing-of-terrorists-assets-council-of-ministers-regulation-council-of-ministers-regulation-no-306-2014/",
+    "canonical": "https://justice.gov.et/am/law/procedure-for-freezing-of-terrorists-assets-council-of-ministers-regulation-council-of-ministers-regulation-no-306-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-306-2006.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Arms Control & Disarmament",
+      "Criminal & Procedure",
+      "Criminal Procedure",
+      "Law Enforcement & Policing",
+      "Public Safety & Security"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4601,
+      4454,
+      4485,
+      4608,
+      4556,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-306-2006.pdf",
+    "source": "catalog",
+    "file": "law/2014/9586-procedure-for-freezing-of-terrorists-assets-council-of-minis/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 14088329,
+    "sha256": "00c50d86be1d35d05dbfd85c8352b90fb0f1e8c1f80785e84faf1e3cf028080e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9586,
+    "path": "/law/procedure-for-freezing-of-terrorists-assets-council-of-ministers-regulation-council-of-ministers-regulation-no-306-2014/",
+    "featured_media": 9588,
+    "modified": "2025-05-05T15:05:38"
+  },
+  "paths": {
+    "dir": "law/2014/9586-procedure-for-freezing-of-terrorists-assets-council-of-minis",
+    "pdf": "law/2014/9586-procedure-for-freezing-of-terrorists-assets-council-of-minis/source.pdf",
+    "metadata": "law/2014/9586-procedure-for-freezing-of-terrorists-assets-council-of-minis/metadata.json",
+    "text": "law/2014/9586-procedure-for-freezing-of-terrorists-assets-council-of-minis/text.txt",
+    "content": "law/2014/9586-procedure-for-freezing-of-terrorists-assets-council-of-minis/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:08:27.620Z",
+  "content": {
+    "file": "law/2014/9586-procedure-for-freezing-of-terrorists-assets-council-of-minis/content.txt",
+    "chars": 396
+  }
+}

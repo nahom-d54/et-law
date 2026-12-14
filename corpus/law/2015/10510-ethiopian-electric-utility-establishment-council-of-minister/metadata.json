@@ -1,0 +1,67 @@
+{
+  "id": 10510,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Electric Utility Establishment Council of Ministers (Amendment) Regulation",
+    "am": "የኢትዮጵያ ኤሌክትሪክ አገልግሎት ማቋቋሚያ ደንብ (ማሻሻያ) የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 382/2016 · ደንብ ቁጥር 382/2008",
+  "date": "2015-03-25",
+  "date_ethiopian": "መጋቢት 16፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-electric-utility-establishment-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-382-2016/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-electric-utility-establishment-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-382-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-382-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Energy",
+      "Energy & Utilities",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4439,
+      4218,
+      4517,
+      4443,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-382-2008.pdf",
+    "source": "catalog",
+    "file": "law/2015/10510-ethiopian-electric-utility-establishment-council-of-minister/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 266697,
+    "sha256": "bfcec3a75f0e59ff910579c6453b0b919b20d6bc819bc9938af0826f432eb7b9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10510,
+    "path": "/law/ethiopian-electric-utility-establishment-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-382-2016/",
+    "featured_media": 10530,
+    "modified": "2025-04-12T04:52:54"
+  },
+  "paths": {
+    "dir": "law/2015/10510-ethiopian-electric-utility-establishment-council-of-minister",
+    "pdf": "law/2015/10510-ethiopian-electric-utility-establishment-council-of-minister/source.pdf",
+    "metadata": "law/2015/10510-ethiopian-electric-utility-establishment-council-of-minister/metadata.json",
+    "text": "law/2015/10510-ethiopian-electric-utility-establishment-council-of-minister/text.txt",
+    "content": "law/2015/10510-ethiopian-electric-utility-establishment-council-of-minister/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:10:57.497Z",
+  "content": {
+    "file": "law/2015/10510-ethiopian-electric-utility-establishment-council-of-minister/content.txt",
+    "chars": 422
+  }
+}

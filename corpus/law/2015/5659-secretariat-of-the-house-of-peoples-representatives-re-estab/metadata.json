@@ -1,0 +1,61 @@
+{
+  "id": 5659,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Secretariat of the House of Peoples’ Representatives Re-Establishment Proclamation",
+    "am": "የህዝብ ተወካዮች ምክር ቤት ጽህፈት ቤትን እንደገና ለማቋቋም የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 906/2015 · አዋጅ ቁጥር 906/2007",
+  "date": "2015-07-22",
+  "date_ethiopian": "ሐምሌ 15፥ 2007",
+  "ethiopian_year": 2007,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/secretariat-of-the-house-of-peoples-representatives-re-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/secretariat-of-the-house-of-peoples-representatives-re-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-906-2007.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Legislative Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4595,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-906-2007.pdf",
+    "source": "catalog",
+    "file": "law/2015/5659-secretariat-of-the-house-of-peoples-representatives-re-estab/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 323443,
+    "sha256": "5cd111f8d6f266c1f46d9ae3870a630cba64ea633549c7d5a7eee7b7b19a7029"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5659,
+    "path": "/law/secretariat-of-the-house-of-peoples-representatives-re-establishment-proclamation/",
+    "featured_media": 5665,
+    "modified": "2025-04-29T09:37:54"
+  },
+  "paths": {
+    "dir": "law/2015/5659-secretariat-of-the-house-of-peoples-representatives-re-estab",
+    "pdf": "law/2015/5659-secretariat-of-the-house-of-peoples-representatives-re-estab/source.pdf",
+    "metadata": "law/2015/5659-secretariat-of-the-house-of-peoples-representatives-re-estab/metadata.json",
+    "text": "law/2015/5659-secretariat-of-the-house-of-peoples-representatives-re-estab/text.txt",
+    "content": "law/2015/5659-secretariat-of-the-house-of-peoples-representatives-re-estab/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:11:21.230Z",
+  "content": {
+    "file": "law/2015/5659-secretariat-of-the-house-of-peoples-representatives-re-estab/content.txt",
+    "chars": 599
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 10546,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Jinka University Establishment Council of Ministers Regulation",
+    "am": "የጂንካ ዩኒቨርሲቲ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 353/2015 · ደንብ ቁጥር 353/2008",
+  "date": "2015-11-04",
+  "date_ethiopian": "ጥቅምት 24፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/jinka-university-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-353-2015/",
+    "canonical": "https://justice.gov.et/am/law/jinka-university-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-353-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-353-2008-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Training",
+      "Social & Welfare",
+      "University Registration & Administration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4590,
+      4576,
+      4775,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-353-2008-1.pdf",
+    "source": "catalog",
+    "file": "law/2015/10546-jinka-university-establishment-council-of-ministers-regulati/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 716663,
+    "sha256": "973632fece9b0d8761b95f2e16470056e5d786a7e44f1d78b1814749762fd16c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10546,
+    "path": "/law/jinka-university-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-353-2015/",
+    "featured_media": 10561,
+    "modified": "2025-04-02T22:45:24"
+  },
+  "paths": {
+    "dir": "law/2015/10546-jinka-university-establishment-council-of-ministers-regulati",
+    "pdf": "law/2015/10546-jinka-university-establishment-council-of-ministers-regulati/source.pdf",
+    "metadata": "law/2015/10546-jinka-university-establishment-council-of-ministers-regulati/metadata.json",
+    "text": "law/2015/10546-jinka-university-establishment-council-of-ministers-regulati/text.txt",
+    "content": "law/2015/10546-jinka-university-establishment-council-of-ministers-regulati/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:11:43.753Z",
+  "content": {
+    "file": "law/2015/10546-jinka-university-establishment-council-of-ministers-regulati/content.txt",
+    "chars": 270
+  }
+}

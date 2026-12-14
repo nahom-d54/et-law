@@ -1,0 +1,69 @@
+{
+  "id": 9814,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Environment and Forest Institute Establishment Council of Ministers Regulation",
+    "am": "የኢትዮጵያ የአካባቢና የደን ምርምር ኢንስትትዩት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 327/2014 · ደንብ ቁጥር 327/2007",
+  "date": "2014-12-26",
+  "date_ethiopian": "ታህሳስ 17፥ 2007",
+  "ethiopian_year": 2007,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-environment-and-forest-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-327-2014/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-environment-and-forest-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-327-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-327-2007.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Environment & Natural Resources",
+      "Environmental Management",
+      "Environmental Protection & Sustainability",
+      "Forestry & Wildlife Conservation",
+      "Land & Environment"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4500,
+      4957,
+      4476,
+      4477,
+      4456,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-327-2007.pdf",
+    "source": "catalog",
+    "file": "law/2014/9814-ethiopian-environment-and-forest-institute-establishment-cou/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6021177,
+    "sha256": "3c62410147ef90d99011f00d09f1f74a1b95bedcb7ae03dd693a501487afcb74"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9814,
+    "path": "/law/ethiopian-environment-and-forest-institute-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-327-2014/",
+    "featured_media": 9830,
+    "modified": "2025-04-16T14:54:55"
+  },
+  "paths": {
+    "dir": "law/2014/9814-ethiopian-environment-and-forest-institute-establishment-cou",
+    "pdf": "law/2014/9814-ethiopian-environment-and-forest-institute-establishment-cou/source.pdf",
+    "metadata": "law/2014/9814-ethiopian-environment-and-forest-institute-establishment-cou/metadata.json",
+    "text": "law/2014/9814-ethiopian-environment-and-forest-institute-establishment-cou/text.txt",
+    "content": "law/2014/9814-ethiopian-environment-and-forest-institute-establishment-cou/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:09:36.221Z",
+  "content": {
+    "file": "law/2014/9814-ethiopian-environment-and-forest-institute-establishment-cou/content.txt",
+    "chars": 1225
+  }
+}

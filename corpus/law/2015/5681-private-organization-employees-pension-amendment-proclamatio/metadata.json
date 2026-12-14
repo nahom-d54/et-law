@@ -1,0 +1,55 @@
+{
+  "id": 5681,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Private Organization Employees' Pension (Amendment) Proclamation",
+    "am": "የግል ድርጅት ሠራተኞች ጡረታ (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 908/2015 · አዋጅ ቁጥር 908/2007",
+  "date": "2015-07-10",
+  "date_ethiopian": "ሐምሌ 3፥ 2007",
+  "ethiopian_year": 2007,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/private-organization-employees-pension-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/private-organization-employees-pension-amendment-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Social Security & Pensions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4483,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5681,
+    "path": "/law/private-organization-employees-pension-amendment-proclamation/",
+    "featured_media": 5682,
+    "modified": "2025-04-29T09:38:40"
+  },
+  "paths": {
+    "dir": "law/2015/5681-private-organization-employees-pension-amendment-proclamatio",
+    "pdf": "law/2015/5681-private-organization-employees-pension-amendment-proclamatio/source.pdf",
+    "metadata": "law/2015/5681-private-organization-employees-pension-amendment-proclamatio/metadata.json",
+    "text": "law/2015/5681-private-organization-employees-pension-amendment-proclamatio/text.txt",
+    "content": "law/2015/5681-private-organization-employees-pension-amendment-proclamatio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:11:21.065Z",
+  "content": {
+    "file": "law/2015/5681-private-organization-employees-pension-amendment-proclamatio/content.txt",
+    "chars": 266
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

@@ -1,0 +1,55 @@
+{
+  "id": 5863,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Definition of Powers and Duties of the Executive Organs of the Federal Democratic Republic of Ethiopia Proclamation",
+    "am": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ አስፈፃሚ አካላት ስልጣንና ተግባር መወሰኛ አዋጅ"
+  },
+  "document_number": "Proclamation No. 916/2015 · አዋጅ ቁጥር 916/2008",
+  "date": "2015-12-09",
+  "date_ethiopian": "ህዳር 29፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/definition-of-powers-and-duties-of-the-executiveorgans-of-the-federal-democratic-republic-ofethiopia-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/definition-of-powers-and-duties-of-the-executiveorgans-of-the-federal-democratic-republic-ofethiopia-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Legislative Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4595,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5863,
+    "path": "/law/definition-of-powers-and-duties-of-the-executiveorgans-of-the-federal-democratic-republic-ofethiopia-proclamation/",
+    "featured_media": 5866,
+    "modified": "2025-04-29T09:51:45"
+  },
+  "paths": {
+    "dir": "law/2015/5863-definition-of-powers-and-duties-of-the-executiveorgans-of-th",
+    "pdf": "law/2015/5863-definition-of-powers-and-duties-of-the-executiveorgans-of-th/source.pdf",
+    "metadata": "law/2015/5863-definition-of-powers-and-duties-of-the-executiveorgans-of-th/metadata.json",
+    "text": "law/2015/5863-definition-of-powers-and-duties-of-the-executiveorgans-of-th/text.txt",
+    "content": "law/2015/5863-definition-of-powers-and-duties-of-the-executiveorgans-of-th/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:11:49.853Z",
+  "content": {
+    "file": "law/2015/5863-definition-of-powers-and-duties-of-the-executiveorgans-of-th/content.txt",
+    "chars": 311
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

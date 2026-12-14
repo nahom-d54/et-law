@@ -1,0 +1,65 @@
+{
+  "id": 9816,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Awash National Park Designation Council of Ministers Regulation",
+    "am": "የአዋሽ ብሔራዊ ፓርክ መሰየምያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 329/2015 · ደንብ ቁጥር 329/2007",
+  "date": "2015-01-08",
+  "date_ethiopian": "ታህሳስ 30፥ 2007",
+  "ethiopian_year": 2007,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/awash-national-park-designation-council-of-ministers-regulation-council-of-ministers-regulation-no-329-2015/",
+    "canonical": "https://justice.gov.et/am/law/awash-national-park-designation-council-of-ministers-regulation-council-of-ministers-regulation-no-329-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-329-2007.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Forestry & Wildlife Conservation",
+      "Land & Environment",
+      "National Park Management"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4477,
+      4456,
+      5401,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-329-2007.pdf",
+    "source": "catalog",
+    "file": "law/2015/9816-awash-national-park-designation-council-of-ministers-regulat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7705042,
+    "sha256": "d3090600a8d3c506cb51fd1d5359a66a8ac92605e65be7a05714f1f56cff2f34"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9816,
+    "path": "/law/awash-national-park-designation-council-of-ministers-regulation-council-of-ministers-regulation-no-329-2015/",
+    "featured_media": 9832,
+    "modified": "2025-04-16T04:47:34"
+  },
+  "paths": {
+    "dir": "law/2015/9816-awash-national-park-designation-council-of-ministers-regulat",
+    "pdf": "law/2015/9816-awash-national-park-designation-council-of-ministers-regulat/source.pdf",
+    "metadata": "law/2015/9816-awash-national-park-designation-council-of-ministers-regulat/metadata.json",
+    "text": "law/2015/9816-awash-national-park-designation-council-of-ministers-regulat/text.txt",
+    "content": "law/2015/9816-awash-national-park-designation-council-of-ministers-regulat/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:09:54.454Z",
+  "content": {
+    "file": "law/2015/9816-awash-national-park-designation-council-of-ministers-regulat/content.txt",
+    "chars": 317
+  }
+}

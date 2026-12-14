@@ -1,0 +1,57 @@
+{
+  "id": 4731,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Copyright and Neighboring Rights Protection (Amendment) Proclamation",
+    "am": "የቅጅና ተዛማጅ መብቶች ጥበቃ አዋጅን (ማሻሻያ) አዋጅ"
+  },
+  "document_number": "Proclamation No. 872/2015 · አዋጅ ቁጥር 872/2007",
+  "date": "2015-01-14",
+  "date_ethiopian": "ጥር 6፥ 2009",
+  "ethiopian_year": 2007,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/copyright-and-neighboring-rights-protection-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/copyright-and-neighboring-rights-protection-amendment-proclamation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Intellectual Property (Patents, Trademarks, Copyrights)"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4489,
+      17
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4731,
+    "path": "/law/copyright-and-neighboring-rights-protection-amendment-proclamation/",
+    "featured_media": 4732,
+    "modified": "2025-04-29T11:40:24"
+  },
+  "paths": {
+    "dir": "law/2015/4731-copyright-and-neighboring-rights-protection-amendment-procla",
+    "pdf": "law/2015/4731-copyright-and-neighboring-rights-protection-amendment-procla/source.pdf",
+    "metadata": "law/2015/4731-copyright-and-neighboring-rights-protection-amendment-procla/metadata.json",
+    "text": "law/2015/4731-copyright-and-neighboring-rights-protection-amendment-procla/text.txt",
+    "content": "law/2015/4731-copyright-and-neighboring-rights-protection-amendment-procla/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:09:55.519Z",
+  "content": {
+    "file": "law/2015/4731-copyright-and-neighboring-rights-protection-amendment-procla/content.txt",
+    "chars": 501
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

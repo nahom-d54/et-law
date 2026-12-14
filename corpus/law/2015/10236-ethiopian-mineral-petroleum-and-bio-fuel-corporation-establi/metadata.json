@@ -1,0 +1,61 @@
+{
+  "id": 10236,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Mineral, Petroleum and Bio-fuel Corporation Establishment Council of Ministers Regulation",
+    "am": "የኢትዮጵያ የማዕድን፣ ነዳጅና ባዮፊዩል ኮርፖሬሽን ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 367/2015 · ደንብ ቁጥር 367/2008",
+  "date": "2015-12-18",
+  "date_ethiopian": "ታህሣሥ 8፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-mineral-petroleum-and-bio-fuel-corporation-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-367-2015/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-mineral-petroleum-and-bio-fuel-corporation-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-367-2015/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Energy",
+      "Energy & Mining",
+      "Energy & Renewable Resources",
+      "Mining & Natural Resources"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4218,
+      4473,
+      4502,
+      4507,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10236,
+    "path": "/law/ethiopian-mineral-petroleum-and-bio-fuel-corporation-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-367-2015/",
+    "featured_media": 10249,
+    "modified": "2025-04-12T05:25:00"
+  },
+  "paths": {
+    "dir": "law/2015/10236-ethiopian-mineral-petroleum-and-bio-fuel-corporation-establi",
+    "pdf": "law/2015/10236-ethiopian-mineral-petroleum-and-bio-fuel-corporation-establi/source.pdf",
+    "metadata": "law/2015/10236-ethiopian-mineral-petroleum-and-bio-fuel-corporation-establi/metadata.json",
+    "text": "law/2015/10236-ethiopian-mineral-petroleum-and-bio-fuel-corporation-establi/text.txt",
+    "content": "law/2015/10236-ethiopian-mineral-petroleum-and-bio-fuel-corporation-establi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:11:55.041Z",
+  "content": {
+    "file": "law/2015/10236-ethiopian-mineral-petroleum-and-bio-fuel-corporation-establi/content.txt",
+    "chars": 282
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

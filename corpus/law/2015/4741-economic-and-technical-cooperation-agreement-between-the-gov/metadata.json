@@ -1,0 +1,63 @@
+{
+  "id": 4741,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Economic and Technical Cooperation Agreement Between the Government of the Federal Democratic Republic of Ethiopia and the Government of the Republic of Indonesia Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስትና በኢንዶኔዢያ ሪፐብሊክ መንግስት መካከል የተደረገው የኢኮኖሚና ቴክኒክ ትብብር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 876/2014 · አዋጅ ቁጥር 876/2007",
+  "date": "2015-01-08",
+  "date_ethiopian": "ታህሳስ 30፥ 2007",
+  "ethiopian_year": 2007,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/economic-and-technical-cooperation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-indonesia-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/economic-and-technical-cooperation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-indonesia-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-876-2007.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-876-2007.pdf",
+    "source": "catalog",
+    "file": "law/2015/4741-economic-and-technical-cooperation-agreement-between-the-gov/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1612069,
+    "sha256": "c77b22b0979b3b7095e7a5ff4c1ab43b7699f872c12b132b8fbbdf4b901744fb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4741,
+    "path": "/law/economic-and-technical-cooperation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-indonesia-ratification-proclamation/",
+    "featured_media": 4742,
+    "modified": "2025-04-29T11:56:36"
+  },
+  "paths": {
+    "dir": "law/2015/4741-economic-and-technical-cooperation-agreement-between-the-gov",
+    "pdf": "law/2015/4741-economic-and-technical-cooperation-agreement-between-the-gov/source.pdf",
+    "metadata": "law/2015/4741-economic-and-technical-cooperation-agreement-between-the-gov/metadata.json",
+    "text": "law/2015/4741-economic-and-technical-cooperation-agreement-between-the-gov/text.txt",
+    "content": "law/2015/4741-economic-and-technical-cooperation-agreement-between-the-gov/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:09:44.237Z",
+  "content": {
+    "file": "law/2015/4741-economic-and-technical-cooperation-agreement-between-the-gov/content.txt",
+    "chars": 573
+  }
+}

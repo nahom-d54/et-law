@@ -1,0 +1,59 @@
+{
+  "id": 9817,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "National Blood Bank Service Establishment Council of Ministers Regulation",
+    "am": "የብሔራዊ ደም ባንክ አገልግሎት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 330/2015 · ደንብ ቁጥር 330/2007",
+  "date": "2015-01-08",
+  "date_ethiopian": "ታህሳስ 30፥ 2007",
+  "ethiopian_year": 2007,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/national-blood-bank-service-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-330-2015/",
+    "canonical": "https://justice.gov.et/am/law/national-blood-bank-service-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-330-2015/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Health",
+      "Health & Humanitarian Affairs",
+      "Public Health"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4219,
+      4515,
+      4438,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9817,
+    "path": "/law/national-blood-bank-service-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-330-2015/",
+    "featured_media": 9834,
+    "modified": "2025-04-16T14:56:09"
+  },
+  "paths": {
+    "dir": "law/2015/9817-national-blood-bank-service-establishment-council-of-ministe",
+    "pdf": "law/2015/9817-national-blood-bank-service-establishment-council-of-ministe/source.pdf",
+    "metadata": "law/2015/9817-national-blood-bank-service-establishment-council-of-ministe/metadata.json",
+    "text": "law/2015/9817-national-blood-bank-service-establishment-council-of-ministe/text.txt",
+    "content": "law/2015/9817-national-blood-bank-service-establishment-council-of-ministe/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:09:55.512Z",
+  "content": {
+    "file": "law/2015/9817-national-blood-bank-service-establishment-council-of-ministe/content.txt",
+    "chars": 262
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

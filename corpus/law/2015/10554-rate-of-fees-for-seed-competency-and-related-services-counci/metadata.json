@@ -1,0 +1,63 @@
+{
+  "id": 10554,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Rate of Fees for Seed Competency and Related Services Council of Ministers Regulation",
+    "am": "የዕጽዋት ዘር ብቃት ማረጋገጫና የተያያዥ አገልግሎቶችን ክፍያ ተመን መወሰኛ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 361/2015 · ደንብ ቁጥር 361/2008",
+  "date": "2015-12-15",
+  "date_ethiopian": "ታህሣሥ 4፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/rate-of-fees-for-seed-competency-and-related-services-council-of-ministers-regulation-council-of-ministers-regulation-no-361-2015/",
+    "canonical": "https://justice.gov.et/am/law/rate-of-fees-for-seed-competency-and-related-services-council-of-ministers-regulation-council-of-ministers-regulation-no-361-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-361-2008-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Agriculture",
+      "Agriculture & Land Use"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4217,
+      4557,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-361-2008-1.pdf",
+    "source": "catalog",
+    "file": "law/2015/10554-rate-of-fees-for-seed-competency-and-related-services-counci/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 238398,
+    "sha256": "279771d7127b2021242733f754be3f0fb2685b9cd4816ba52f0f955d2ca693a0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10554,
+    "path": "/law/rate-of-fees-for-seed-competency-and-related-services-council-of-ministers-regulation-council-of-ministers-regulation-no-361-2015/",
+    "featured_media": 10568,
+    "modified": "2025-04-02T22:46:46"
+  },
+  "paths": {
+    "dir": "law/2015/10554-rate-of-fees-for-seed-competency-and-related-services-counci",
+    "pdf": "law/2015/10554-rate-of-fees-for-seed-competency-and-related-services-counci/source.pdf",
+    "metadata": "law/2015/10554-rate-of-fees-for-seed-competency-and-related-services-counci/metadata.json",
+    "text": "law/2015/10554-rate-of-fees-for-seed-competency-and-related-services-counci/text.txt",
+    "content": "law/2015/10554-rate-of-fees-for-seed-competency-and-related-services-counci/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:11:52.620Z",
+  "content": {
+    "file": "law/2015/10554-rate-of-fees-for-seed-competency-and-related-services-counci/content.txt",
+    "chars": 368
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 5179,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "General Co-operation Agreement between the Government of the Federal Democratic Republic of Ethiopia and the Government of the Republic of Congo Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌደራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በኮንጎ ሪፐብሊክ መንግስት መካከል የተደረገ የጠቅላላ ትብብር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 898/2015 · አዋጅ ቁጥር 898/2007",
+  "date": "2015-07-31",
+  "date_ethiopian": "ሐምሌ 24፥ 2007",
+  "ethiopian_year": 2007,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/general-co-operation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-congo-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/general-co-operation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-congo-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-898-2007.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-898-2007.pdf",
+    "source": "catalog",
+    "file": "law/2015/5179-general-co-operation-agreement-between-the-government-of-the/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 405462,
+    "sha256": "af28e909c20a8427892cbce819369953218927cc39ba759f1dafc53e94811336"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5179,
+    "path": "/law/general-co-operation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-congo-ratification-proclamation/",
+    "featured_media": 5180,
+    "modified": "2025-04-29T23:31:30"
+  },
+  "paths": {
+    "dir": "law/2015/5179-general-co-operation-agreement-between-the-government-of-the",
+    "pdf": "law/2015/5179-general-co-operation-agreement-between-the-government-of-the/source.pdf",
+    "metadata": "law/2015/5179-general-co-operation-agreement-between-the-government-of-the/metadata.json",
+    "text": "law/2015/5179-general-co-operation-agreement-between-the-government-of-the/text.txt",
+    "content": "law/2015/5179-general-co-operation-agreement-between-the-government-of-the/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:11:26.372Z",
+  "content": {
+    "file": "law/2015/5179-general-co-operation-agreement-between-the-government-of-the/content.txt",
+    "chars": 554
+  }
+}

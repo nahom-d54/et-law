@@ -1,0 +1,59 @@
+{
+  "id": 10549,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Oda University Establishment Council of Ministers Regulation",
+    "am": "የኦዳ ቡልቲ ዩንቨርስቲ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 356/2015 · ደንብ ቁጥር 356/2008",
+  "date": "2015-11-04",
+  "date_ethiopian": "ጥቅምት 24፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/oda-university-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-356-2015/",
+    "canonical": "https://justice.gov.et/am/law/oda-university-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-356-2015/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Training",
+      "Social & Welfare",
+      "University Registration & Administration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4590,
+      4576,
+      4775,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10549,
+    "path": "/law/oda-university-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-356-2015/",
+    "featured_media": 10564,
+    "modified": "2025-04-02T22:46:21"
+  },
+  "paths": {
+    "dir": "law/2015/10549-oda-university-establishment-council-of-ministers-regulation",
+    "pdf": "law/2015/10549-oda-university-establishment-council-of-ministers-regulation/source.pdf",
+    "metadata": "law/2015/10549-oda-university-establishment-council-of-ministers-regulation/metadata.json",
+    "text": "law/2015/10549-oda-university-establishment-council-of-ministers-regulation/text.txt",
+    "content": "law/2015/10549-oda-university-establishment-council-of-ministers-regulation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:11:46.145Z",
+  "content": {
+    "file": "law/2015/10549-oda-university-establishment-council-of-ministers-regulation/content.txt",
+    "chars": 270
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

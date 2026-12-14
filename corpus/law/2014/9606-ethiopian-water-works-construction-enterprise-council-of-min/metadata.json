@@ -1,0 +1,65 @@
+{
+  "id": 9606,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Water Works Construction Enterprise Council of Ministers Regulation",
+    "am": "የኢትዮጵያ ውሃ ሥራዎች ኮንስትራክሽን  ድርጅት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 316/2014 · ደንብ ቁጥር 316/2006",
+  "date": "2014-09-04",
+  "date_ethiopian": "ነሐሴ 29፥ 2006",
+  "ethiopian_year": 2006,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-water-works-construction-enterprise-council-of-ministers-regulation-council-of-ministers-regulation-no-316-2014/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-water-works-construction-enterprise-council-of-ministers-regulation-council-of-ministers-regulation-no-316-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-316-2006.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Land & Environment",
+      "Water & Natural Resources Management",
+      "Water Resources & Sanitation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4456,
+      4478,
+      4772,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-316-2006.pdf",
+    "source": "catalog",
+    "file": "law/2014/9606-ethiopian-water-works-construction-enterprise-council-of-min/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2178944,
+    "sha256": "3d85c91d31224a31db1d0ecf7f3a9fc79fac15170246d6962bc0d270b24e6a42"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9606,
+    "path": "/law/ethiopian-water-works-construction-enterprise-council-of-ministers-regulation-council-of-ministers-regulation-no-316-2014/",
+    "featured_media": 9607,
+    "modified": "2025-04-16T14:53:31"
+  },
+  "paths": {
+    "dir": "law/2014/9606-ethiopian-water-works-construction-enterprise-council-of-min",
+    "pdf": "law/2014/9606-ethiopian-water-works-construction-enterprise-council-of-min/source.pdf",
+    "metadata": "law/2014/9606-ethiopian-water-works-construction-enterprise-council-of-min/metadata.json",
+    "text": "law/2014/9606-ethiopian-water-works-construction-enterprise-council-of-min/text.txt",
+    "content": "law/2014/9606-ethiopian-water-works-construction-enterprise-council-of-min/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:08:53.085Z",
+  "content": {
+    "file": "law/2014/9606-ethiopian-water-works-construction-enterprise-council-of-min/content.txt",
+    "chars": 286
+  }
+}

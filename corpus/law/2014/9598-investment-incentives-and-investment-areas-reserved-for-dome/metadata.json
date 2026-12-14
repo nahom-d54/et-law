@@ -1,0 +1,67 @@
+{
+  "id": 9598,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Investment Incentives and Investment Areas Reserved for Domestic Investors  Council of Ministers (Amendment) Regulation",
+    "am": "ስለኢንቨስትመንት ማበረታቻዎችና ለአገር ዉስጥ ባለሀብቶች ስለተከለሉ የስራ መስኮች የወጣ የሚኒስትሮች ምክር ቤት (ማሻሻያ) ደንብ"
+  },
+  "document_number": "Regulation No. 312/2014 · ደንብ ቁጥር 312/2006",
+  "date": "2014-08-13",
+  "date_ethiopian": "ነሐሴ 7፥ 2006",
+  "ethiopian_year": 2006,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/investment-incentives-and-investment-areas-reserved-for-domestic-investors-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-312-2014/",
+    "canonical": "https://justice.gov.et/am/law/investment-incentives-and-investment-areas-reserved-for-domestic-investors-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-312-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-312-2006.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Investment & Trade",
+      "Investment & Trade Regulations",
+      "Investment Law & Policy"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4506,
+      4491,
+      4596,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-312-2006.pdf",
+    "source": "catalog",
+    "file": "law/2014/9598-investment-incentives-and-investment-areas-reserved-for-dome/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2822417,
+    "sha256": "6cbd20729abe5700529007404f3b81850365a54a84446b7664a8df3030ce878e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9598,
+    "path": "/law/investment-incentives-and-investment-areas-reserved-for-domestic-investors-council-of-ministers-amendment-regulation-council-of-ministers-regulation-no-312-2014/",
+    "featured_media": 9599,
+    "modified": "2025-04-16T04:40:37"
+  },
+  "paths": {
+    "dir": "law/2014/9598-investment-incentives-and-investment-areas-reserved-for-dome",
+    "pdf": "law/2014/9598-investment-incentives-and-investment-areas-reserved-for-dome/source.pdf",
+    "metadata": "law/2014/9598-investment-incentives-and-investment-areas-reserved-for-dome/metadata.json",
+    "text": "law/2014/9598-investment-incentives-and-investment-areas-reserved-for-dome/text.txt",
+    "content": "law/2014/9598-investment-incentives-and-investment-areas-reserved-for-dome/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:08:46.073Z",
+  "content": {
+    "file": "law/2014/9598-investment-incentives-and-investment-areas-reserved-for-dome/content.txt",
+    "chars": 271
+  }
+}

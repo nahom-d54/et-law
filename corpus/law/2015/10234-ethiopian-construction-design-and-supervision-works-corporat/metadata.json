@@ -1,0 +1,63 @@
+{
+  "id": 10234,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Construction Design and Supervision Works Corporation Establishment Council of Ministers Regulation",
+    "am": "የኢትዮጵያ የኮንስትራክሽን ዱዛይንና ሱፐርቪዥን ሥራዎች ኮርፖሬሽን ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 365/2015 · ደንብ ቁጥር 365/2008",
+  "date": "2015-12-17",
+  "date_ethiopian": "ታህሣሥ 7፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-construction-design-and-supervision-works-corporation-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-365-2015/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-construction-design-and-supervision-works-corporation-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-365-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-365-2008.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Construction",
+      "Infrastructure & Construction"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4430,
+      4771,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-365-2008.pdf",
+    "source": "catalog",
+    "file": "law/2015/10234-ethiopian-construction-design-and-supervision-works-corporat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 284194,
+    "sha256": "3e8a4ef30d0deb46d82b2b9b5bc66562c5a96b5f0c268ccd8446050293f81ce2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10234,
+    "path": "/law/ethiopian-construction-design-and-supervision-works-corporation-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-365-2015/",
+    "featured_media": 10246,
+    "modified": "2025-04-12T04:48:31"
+  },
+  "paths": {
+    "dir": "law/2015/10234-ethiopian-construction-design-and-supervision-works-corporat",
+    "pdf": "law/2015/10234-ethiopian-construction-design-and-supervision-works-corporat/source.pdf",
+    "metadata": "law/2015/10234-ethiopian-construction-design-and-supervision-works-corporat/metadata.json",
+    "text": "law/2015/10234-ethiopian-construction-design-and-supervision-works-corporat/text.txt",
+    "content": "law/2015/10234-ethiopian-construction-design-and-supervision-works-corporat/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:11:53.245Z",
+  "content": {
+    "file": "law/2015/10234-ethiopian-construction-design-and-supervision-works-corporat/content.txt",
+    "chars": 282
+  }
+}

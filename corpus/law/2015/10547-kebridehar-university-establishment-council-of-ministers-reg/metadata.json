@@ -1,0 +1,65 @@
+{
+  "id": 10547,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Kebridehar University Establishment Council of Ministers Regulation",
+    "am": "የቀብሪደሀር ዩኒቨርሲቲ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 354/2015 · ደንብ ቁጥር 354/2008",
+  "date": "2015-11-04",
+  "date_ethiopian": "ጥቅምት 24፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/kebridehar-university-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-354-2015/",
+    "canonical": "https://justice.gov.et/am/law/kebridehar-university-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-354-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-354-2008-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Training",
+      "Social & Welfare",
+      "University Registration & Administration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4590,
+      4576,
+      4775,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-354-2008-1.pdf",
+    "source": "catalog",
+    "file": "law/2015/10547-kebridehar-university-establishment-council-of-ministers-reg/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 672280,
+    "sha256": "36750c918ad0392c7b1e2de283247702b37016d7d0efba6ca3da92a3f319c4ed"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10547,
+    "path": "/law/kebridehar-university-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-354-2015/",
+    "featured_media": 10562,
+    "modified": "2025-04-02T22:45:53"
+  },
+  "paths": {
+    "dir": "law/2015/10547-kebridehar-university-establishment-council-of-ministers-reg",
+    "pdf": "law/2015/10547-kebridehar-university-establishment-council-of-ministers-reg/source.pdf",
+    "metadata": "law/2015/10547-kebridehar-university-establishment-council-of-ministers-reg/metadata.json",
+    "text": "law/2015/10547-kebridehar-university-establishment-council-of-ministers-reg/text.txt",
+    "content": "law/2015/10547-kebridehar-university-establishment-council-of-ministers-reg/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:11:44.657Z",
+  "content": {
+    "file": "law/2015/10547-kebridehar-university-establishment-council-of-ministers-reg/content.txt",
+    "chars": 270
+  }
+}

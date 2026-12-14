@@ -1,0 +1,59 @@
+{
+  "id": 9818,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Agricultural Commodities Warehouse Service Enterprise Establishment Council of Ministers Regulation",
+    "am": "የኢትዮጲያ የግብርና ምርቶች የመ ጋዠን አገልግሎት ድርጅት ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 331/2015 · ደንብ ቁጥር 331/2007",
+  "date": "2015-01-14",
+  "date_ethiopian": "ጥር 6፥ 2007",
+  "ethiopian_year": 2007,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-agricultural-commodities-warehouse-service-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-331-2015/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-agricultural-commodities-warehouse-service-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-331-2015/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Agriculture",
+      "Agriculture & Land Use",
+      "Agriculture & Rural Development"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4217,
+      4557,
+      4508,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9818,
+    "path": "/law/ethiopian-agricultural-commodities-warehouse-service-enterprise-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-331-2015/",
+    "featured_media": 9838,
+    "modified": "2025-04-16T14:56:14"
+  },
+  "paths": {
+    "dir": "law/2015/9818-ethiopian-agricultural-commodities-warehouse-service-enterpr",
+    "pdf": "law/2015/9818-ethiopian-agricultural-commodities-warehouse-service-enterpr/source.pdf",
+    "metadata": "law/2015/9818-ethiopian-agricultural-commodities-warehouse-service-enterpr/metadata.json",
+    "text": "law/2015/9818-ethiopian-agricultural-commodities-warehouse-service-enterpr/text.txt",
+    "content": "law/2015/9818-ethiopian-agricultural-commodities-warehouse-service-enterpr/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:10:00.220Z",
+  "content": {
+    "file": "law/2015/9818-ethiopian-agricultural-commodities-warehouse-service-enterpr/content.txt",
+    "chars": 286
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

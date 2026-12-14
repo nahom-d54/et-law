@@ -1,0 +1,63 @@
+{
+  "id": 36038,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Amend the Revised Federal Ethics and Anti-Corruption Commission Establishment Proclamation",
+    "am": "የተሻሻለው የፌዴራል የሥነ-ምግባርና የፀረ ሙስና ኮሚሽን ማቋቋሚያ አዋጅን ለማሻሻል የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 883/2015 · አዋጅ ቁጥር  883/2007",
+  "date": "2015-04-03",
+  "date_ethiopian": "መጋቢት 25÷ 2007",
+  "ethiopian_year": 2007,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-amend-the-revised-federal-ethics-and-anti-corruption-commission-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-amend-the-revised-federal-ethics-and-anti-corruption-commission-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/883.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Anti-Corruption & Bribery",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4486,
+      26425,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/883.pdf",
+    "source": "catalog",
+    "file": "law/2015/36038-a-proclamation-to-amend-the-revised-federal-ethics-and-anti/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 871624,
+    "sha256": "8e7bc1e1306913cf2df3670e6f8fc30360e5bca4adf455af047985a5ec102e04"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36038,
+    "path": "/law/a-proclamation-to-amend-the-revised-federal-ethics-and-anti-corruption-commission-establishment-proclamation/",
+    "featured_media": 36001,
+    "modified": "2026-11-17T14:18:13"
+  },
+  "paths": {
+    "dir": "law/2015/36038-a-proclamation-to-amend-the-revised-federal-ethics-and-anti",
+    "pdf": "law/2015/36038-a-proclamation-to-amend-the-revised-federal-ethics-and-anti/source.pdf",
+    "metadata": "law/2015/36038-a-proclamation-to-amend-the-revised-federal-ethics-and-anti/metadata.json",
+    "text": "law/2015/36038-a-proclamation-to-amend-the-revised-federal-ethics-and-anti/text.txt",
+    "content": "law/2015/36038-a-proclamation-to-amend-the-revised-federal-ethics-and-anti/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:11:06.037Z",
+  "content": {
+    "file": "law/2015/36038-a-proclamation-to-amend-the-revised-federal-ethics-and-anti/content.txt",
+    "chars": 571
+  }
+}

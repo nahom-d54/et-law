@@ -1,0 +1,59 @@
+{
+  "id": 9620,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Meles Zenawi Leadership Academy  Establishment Council of Ministers Regulation",
+    "am": "መለስ ዜናዊ አመራር አካዳሚ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 321/2014 · ደንብ ቁጥር 321/2006",
+  "date": "2015-01-23",
+  "date_ethiopian": "ጥር 15፥ 2007",
+  "ethiopian_year": 2007,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/meles-zenawi-leadership-academy-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-321-2014/",
+    "canonical": "https://justice.gov.et/am/law/meles-zenawi-leadership-academy-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-321-2014/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Social & Welfare"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4590,
+      4576,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9620,
+    "path": "/law/meles-zenawi-leadership-academy-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-321-2014/",
+    "featured_media": 9622,
+    "modified": "2025-04-16T14:55:06"
+  },
+  "paths": {
+    "dir": "law/2015/9620-meles-zenawi-leadership-academy-establishment-council-of-min",
+    "pdf": "law/2015/9620-meles-zenawi-leadership-academy-establishment-council-of-min/source.pdf",
+    "metadata": "law/2015/9620-meles-zenawi-leadership-academy-establishment-council-of-min/metadata.json",
+    "text": "law/2015/9620-meles-zenawi-leadership-academy-establishment-council-of-min/text.txt",
+    "content": "law/2015/9620-meles-zenawi-leadership-academy-establishment-council-of-min/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:10:25.586Z",
+  "content": {
+    "file": "law/2015/9620-meles-zenawi-leadership-academy-establishment-council-of-min/content.txt",
+    "chars": 713
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

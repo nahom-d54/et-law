@@ -1,0 +1,67 @@
+{
+  "id": 9609,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Gambella University Establishment Council of Ministers Regulation",
+    "am": "የጋምቤላ ዩኒቨርሲቲ ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 317/2014 · ደንብ ቁጥር 317/2006",
+  "date": "2014-09-05",
+  "date_ethiopian": "ነሐሴ 30፥ 2006",
+  "ethiopian_year": 2006,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/gambella-university-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-317-2014/",
+    "canonical": "https://justice.gov.et/am/law/gambella-university-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-317-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-317-2006.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Social & Welfare",
+      "University Registration & Administration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4590,
+      4576,
+      4775,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-317-2006.pdf",
+    "source": "catalog",
+    "file": "law/2014/9609-gambella-university-establishment-council-of-ministers-regul/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1075619,
+    "sha256": "c8ed46dffb06ea7b8998209d2dfae69e26ce418536ab65fca1bd5f95a4874cdc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9609,
+    "path": "/law/gambella-university-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-317-2014/",
+    "featured_media": 9610,
+    "modified": "2025-04-16T04:42:02"
+  },
+  "paths": {
+    "dir": "law/2014/9609-gambella-university-establishment-council-of-ministers-regul",
+    "pdf": "law/2014/9609-gambella-university-establishment-council-of-ministers-regul/source.pdf",
+    "metadata": "law/2014/9609-gambella-university-establishment-council-of-ministers-regul/metadata.json",
+    "text": "law/2014/9609-gambella-university-establishment-council-of-ministers-regul/text.txt",
+    "content": "law/2014/9609-gambella-university-establishment-council-of-ministers-regul/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:08:53.663Z",
+  "content": {
+    "file": "law/2014/9609-gambella-university-establishment-council-of-ministers-regul/content.txt",
+    "chars": 279
+  }
+}

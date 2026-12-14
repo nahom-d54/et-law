@@ -1,0 +1,63 @@
+{
+  "id": 9637,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Service Fees for Veterinary Drug and Animal Feed Registration and Licensing Council of Ministers Regulation",
+    "am": "የእንስሳት መድኃኒትና መኖ ምዝገባና ፈቃድ አገልግሎት ክፍያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 325/2014 · ደንብ ቁጥር 325/2006",
+  "date": "2014-11-21",
+  "date_ethiopian": "ህዳር 12፥ 2007",
+  "ethiopian_year": 2007,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/service-fees-for-veterinary-drug-and-animal-feed-registration-and-licensing-council-of-ministers-regulation-council-of-ministers-regulation-no-325-2014/",
+    "canonical": "https://justice.gov.et/am/law/service-fees-for-veterinary-drug-and-animal-feed-registration-and-licensing-council-of-ministers-regulation-council-of-ministers-regulation-no-325-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-325-2006.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Animal Welfare",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4573,
+      4470,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-325-2006.pdf",
+    "source": "catalog",
+    "file": "law/2014/9637-service-fees-for-veterinary-drug-and-animal-feed-registratio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6993259,
+    "sha256": "966667e4cf759522929f3179878f8f9da55ad090fe4ec25419252476ead032f3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9637,
+    "path": "/law/service-fees-for-veterinary-drug-and-animal-feed-registration-and-licensing-council-of-ministers-regulation-council-of-ministers-regulation-no-325-2014/",
+    "featured_media": 9640,
+    "modified": "2025-04-16T04:45:41"
+  },
+  "paths": {
+    "dir": "law/2014/9637-service-fees-for-veterinary-drug-and-animal-feed-registratio",
+    "pdf": "law/2014/9637-service-fees-for-veterinary-drug-and-animal-feed-registratio/source.pdf",
+    "metadata": "law/2014/9637-service-fees-for-veterinary-drug-and-animal-feed-registratio/metadata.json",
+    "text": "law/2014/9637-service-fees-for-veterinary-drug-and-animal-feed-registratio/text.txt",
+    "content": "law/2014/9637-service-fees-for-veterinary-drug-and-animal-feed-registratio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:09:05.384Z",
+  "content": {
+    "file": "law/2014/9637-service-fees-for-veterinary-drug-and-animal-feed-registratio/content.txt",
+    "chars": 319
+  }
+}

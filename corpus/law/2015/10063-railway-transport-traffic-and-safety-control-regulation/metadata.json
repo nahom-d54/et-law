@@ -1,0 +1,55 @@
+{
+  "id": 10063,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Railway Transport Traffic and Safety Control Regulation",
+    "am": "የባቡር ትራንስፖርት ትራፊክ እና ደህንት መቆጣሪያ ደንብ"
+  },
+  "document_number": "Regulation No. 348/2015 · ደንብ ቁጥር 348/2008",
+  "date": "2015-10-30",
+  "date_ethiopian": "ጥቅምት 19፥ 2008",
+  "ethiopian_year": 2008,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/railway-transport-traffic-and-safety-control-regulation/",
+    "canonical": "https://justice.gov.et/am/law/railway-transport-traffic-and-safety-control-regulation/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Transportation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4315,
+      4522
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10063,
+    "path": "/law/railway-transport-traffic-and-safety-control-regulation/",
+    "featured_media": 10101,
+    "modified": "2025-04-12T05:24:52"
+  },
+  "paths": {
+    "dir": "law/2015/10063-railway-transport-traffic-and-safety-control-regulation",
+    "pdf": "law/2015/10063-railway-transport-traffic-and-safety-control-regulation/source.pdf",
+    "metadata": "law/2015/10063-railway-transport-traffic-and-safety-control-regulation/metadata.json",
+    "text": "law/2015/10063-railway-transport-traffic-and-safety-control-regulation/text.txt",
+    "content": "law/2015/10063-railway-transport-traffic-and-safety-control-regulation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:11:40.805Z",
+  "content": {
+    "file": "law/2015/10063-railway-transport-traffic-and-safety-control-regulation/content.txt",
+    "chars": 270
+  },
+  "attachment_error": "featured_media: not a PDF (content-type: text/html)"
+}

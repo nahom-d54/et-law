@@ -1,0 +1,67 @@
+{
+  "id": 10002,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Aksum World Heritage Reserved Area Designation Council of Ministers Regulation",
+    "am": "የአክሱም አለም አቀፍ ቅርሶች የተከለሉ ስፍራዎች መሰየሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 346/2015 · ደንብ ቁጥር 346/2007",
+  "date": "2015-08-28",
+  "date_ethiopian": "ነሐሴ 22፥ 2007",
+  "ethiopian_year": 2007,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/aksum-world-heritage-reserved-area-designation-council-of-ministers-regulation-council-of-ministers-regulation-no-346-2015/",
+    "canonical": "https://justice.gov.et/am/law/aksum-world-heritage-reserved-area-designation-council-of-ministers-regulation-council-of-ministers-regulation-no-346-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-346-2007.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Culture & Arts",
+      "National & World Heritage Management",
+      "Social & Welfare",
+      "Tourism and Hospitality"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4887,
+      5403,
+      4576,
+      4554,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-346-2007.pdf",
+    "source": "catalog",
+    "file": "law/2015/10002-aksum-world-heritage-reserved-area-designation-council-of-mi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1945023,
+    "sha256": "97cfb0a89e54d3f82bb91493bc896dd5ba3da0221dda82b4487562b8d45514c0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10002,
+    "path": "/law/aksum-world-heritage-reserved-area-designation-council-of-ministers-regulation-council-of-ministers-regulation-no-346-2015/",
+    "featured_media": 10007,
+    "modified": "2025-04-12T04:41:24"
+  },
+  "paths": {
+    "dir": "law/2015/10002-aksum-world-heritage-reserved-area-designation-council-of-mi",
+    "pdf": "law/2015/10002-aksum-world-heritage-reserved-area-designation-council-of-mi/source.pdf",
+    "metadata": "law/2015/10002-aksum-world-heritage-reserved-area-designation-council-of-mi/metadata.json",
+    "text": "law/2015/10002-aksum-world-heritage-reserved-area-designation-council-of-mi/text.txt",
+    "content": "law/2015/10002-aksum-world-heritage-reserved-area-designation-council-of-mi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:11:39.727Z",
+  "content": {
+    "file": "law/2015/10002-aksum-world-heritage-reserved-area-designation-council-of-mi/content.txt",
+    "chars": 309
+  }
+}
