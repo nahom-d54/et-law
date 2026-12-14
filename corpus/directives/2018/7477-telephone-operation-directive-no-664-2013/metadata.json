@@ -1,0 +1,64 @@
+{
+  "id": 7477,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Telephone Operation Directive No. 664/2013",
+    "am": "የቴሌፎን የአሰራር መመሪያ ቁጥር 664/2013"
+  },
+  "document_number": "664/2013",
+  "date": "2018-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/telephone-operation-directive-no-664-2013/",
+    "canonical": "https://justice.gov.et/am/directives/telephone-operation-directive-no-664-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/11/Telephone-Operation-Directive-No.-664-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4599,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/11/Telephone-Operation-Directive-No.-664-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/7477-telephone-operation-directive-no-664-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 961098,
+    "sha256": "a5ca746a1d47d094c87056d2890c40062d042ffad4c7d744af753d1a1fb7de8e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7477,
+    "path": "/directives/telephone-operation-directive-no-664-2013/",
+    "featured_media": 34592,
+    "modified": "2025-05-14T07:49:36"
+  },
+  "paths": {
+    "dir": "directives/2018/7477-telephone-operation-directive-no-664-2013",
+    "pdf": "directives/2018/7477-telephone-operation-directive-no-664-2013/source.pdf",
+    "metadata": "directives/2018/7477-telephone-operation-directive-no-664-2013/metadata.json",
+    "text": "directives/2018/7477-telephone-operation-directive-no-664-2013/text.txt",
+    "content": "directives/2018/7477-telephone-operation-directive-no-664-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:14.595Z",
+  "content": {
+    "file": "directives/2018/7477-telephone-operation-directive-no-664-2013/content.txt",
+    "chars": 445
+  }
+}

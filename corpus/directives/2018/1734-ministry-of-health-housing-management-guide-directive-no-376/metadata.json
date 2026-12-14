@@ -1,0 +1,64 @@
+{
+  "id": 1734,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ministry of Health Housing Management Guide (Directive No. 376/2013)",
+    "am": "የጤና ጥበቃ ሚኒስቴር የመኖሪያ ቤቶች አስተዳደር መመሪያ ቁጥር 376/2013"
+  },
+  "document_number": "376/2013",
+  "date": "2018-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ministry-of-health-housing-management-guide-directive-no-376-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ministry-of-health-housing-management-guide-directive-no-376-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/08/Ministry-of-Health-Housing-Management-Guide-Directive-No.-376-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/08/Ministry-of-Health-Housing-Management-Guide-Directive-No.-376-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1734-ministry-of-health-housing-management-guide-directive-no-376/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 597987,
+    "sha256": "cd6a83cbfca1ef85b6efd0b1046ae28a5087afdee4a1494637cd06619a3878d6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1734,
+    "path": "/directives/ministry-of-health-housing-management-guide-directive-no-376-2013/",
+    "featured_media": 25312,
+    "modified": "2025-04-13T00:04:23"
+  },
+  "paths": {
+    "dir": "directives/2018/1734-ministry-of-health-housing-management-guide-directive-no-376",
+    "pdf": "directives/2018/1734-ministry-of-health-housing-management-guide-directive-no-376/source.pdf",
+    "metadata": "directives/2018/1734-ministry-of-health-housing-management-guide-directive-no-376/metadata.json",
+    "text": "directives/2018/1734-ministry-of-health-housing-management-guide-directive-no-376/text.txt",
+    "content": "directives/2018/1734-ministry-of-health-housing-management-guide-directive-no-376/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:01.698Z",
+  "content": {
+    "file": "directives/2018/1734-ministry-of-health-housing-management-guide-directive-no-376/content.txt",
+    "chars": 637
+  }
+}

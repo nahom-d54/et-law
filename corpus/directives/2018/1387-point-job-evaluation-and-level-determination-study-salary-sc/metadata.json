@@ -1,0 +1,60 @@
+{
+  "id": 1387,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Point Job Evaluation and Level Determination Study Salary Scale Implementation Guide (No. 36/2013)",
+    "am": "የነጥብ የሥራ ምዘናና ደረጃ አወሳሰን ጥናት የደመወዝ ስኬል አፈጻጸም መመሪያ (ቁጥር 36/2013)"
+  },
+  "document_number": "36/2013",
+  "date": "2018-07-08",
+  "date_ethiopian": "መስከረም 8፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/point-job-evaluation-and-level-determination-study-salary-scale-implementation-guide-no-36-2013/",
+    "canonical": "https://justice.gov.et/am/directives/point-job-evaluation-and-level-determination-study-salary-scale-implementation-guide-no-36-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/07/Point-Job-Evaluation-and-Level-Determination-Study-Salary-Scale-Implementation-Directive-No.-36-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4455,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/07/Point-Job-Evaluation-and-Level-Determination-Study-Salary-Scale-Implementation-Directive-No.-36-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1387-point-job-evaluation-and-level-determination-study-salary-sc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1433924,
+    "sha256": "1e51982eb0f01a89662499c18035cf7abb73afb09236d8901bee6c545ff59c54"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1387,
+    "path": "/directives/point-job-evaluation-and-level-determination-study-salary-scale-implementation-guide-no-36-2013/",
+    "featured_media": 2939,
+    "modified": "2025-04-03T15:32:22"
+  },
+  "paths": {
+    "dir": "directives/2018/1387-point-job-evaluation-and-level-determination-study-salary-sc",
+    "pdf": "directives/2018/1387-point-job-evaluation-and-level-determination-study-salary-sc/source.pdf",
+    "metadata": "directives/2018/1387-point-job-evaluation-and-level-determination-study-salary-sc/metadata.json",
+    "text": "directives/2018/1387-point-job-evaluation-and-level-determination-study-salary-sc/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:25:57.750Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1725,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Management Committee of the National Blood Bank Service Collection Guidelines and Code of Conduct (Directive No. 367/2013)",
+    "am": "የብሔራዊ ደም ባንክ አገልግሎት የማኔጅመንት ኮሚቴ የስብስባ መመሪያ እና የሥነ-ምግባር ደንብ  (መመሪያ ቁጥር 367/2013)"
+  },
+  "document_number": "367/2013",
+  "date": "2018-07-10",
+  "date_ethiopian": "ሐምሌ 3፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/management-committee-of-the-national-blood-bank-service-collection-guidelines-and-code-of-conduct-367-2013/",
+    "canonical": "https://justice.gov.et/am/directives/management-committee-of-the-national-blood-bank-service-collection-guidelines-and-code-of-conduct-367-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/07/Management-Committee-of-the-National-Blood-Bank-Service-Collection-Guidelines-and-Code-of-Conduct-Directive-No.-367-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/07/Management-Committee-of-the-National-Blood-Bank-Service-Collection-Guidelines-and-Code-of-Conduct-Directive-No.-367-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1725-management-committee-of-the-national-blood-bank-service-coll/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1734621,
+    "sha256": "474d668c9dccacafe84e4ef6d2ae7ed2a9fa341510d16916f02b7bbd91ed0d6a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1725,
+    "path": "/directives/management-committee-of-the-national-blood-bank-service-collection-guidelines-and-code-of-conduct-367-2013/",
+    "featured_media": 25294,
+    "modified": "2025-04-12T22:50:38"
+  },
+  "paths": {
+    "dir": "directives/2018/1725-management-committee-of-the-national-blood-bank-service-coll",
+    "pdf": "directives/2018/1725-management-committee-of-the-national-blood-bank-service-coll/source.pdf",
+    "metadata": "directives/2018/1725-management-committee-of-the-national-blood-bank-service-coll/metadata.json",
+    "text": "directives/2018/1725-management-committee-of-the-national-blood-bank-service-coll/text.txt",
+    "content": "directives/2018/1725-management-committee-of-the-national-blood-bank-service-coll/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:59.485Z",
+  "content": {
+    "file": "directives/2018/1725-management-committee-of-the-national-blood-bank-service-coll/content.txt",
+    "chars": 356
+  }
+}

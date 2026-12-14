@@ -1,0 +1,64 @@
+{
+  "id": 1512,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Tax Payment Time Extension Directive No. 159/2013",
+    "am": "የታክስ ክፍያ ግዜ ማራዘሚያ መመሪያ ቁጥር 159/2013"
+  },
+  "document_number": "159/2013",
+  "date": "2018-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/tax-payment-time-extension-directive-no-159-2013/",
+    "canonical": "https://justice.gov.et/am/directives/tax-payment-time-extension-directive-no-159-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/02/Tax-Payment-Time-Extension-Directive-No.-159-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/02/Tax-Payment-Time-Extension-Directive-No.-159-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1512-tax-payment-time-extension-directive-no-159-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 17462394,
+    "sha256": "1da5b947ad2b85e20ebc2b1dbbc14d6da24a24255f16dd29407064ffb145757d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1512,
+    "path": "/directives/tax-payment-time-extension-directive-no-159-2013/",
+    "featured_media": 23518,
+    "modified": "2025-04-10T00:55:14"
+  },
+  "paths": {
+    "dir": "directives/2018/1512-tax-payment-time-extension-directive-no-159-2013",
+    "pdf": "directives/2018/1512-tax-payment-time-extension-directive-no-159-2013/source.pdf",
+    "metadata": "directives/2018/1512-tax-payment-time-extension-directive-no-159-2013/metadata.json",
+    "text": "directives/2018/1512-tax-payment-time-extension-directive-no-159-2013/text.txt",
+    "content": "directives/2018/1512-tax-payment-time-extension-directive-no-159-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:43.946Z",
+  "content": {
+    "file": "directives/2018/1512-tax-payment-time-extension-directive-no-159-2013/content.txt",
+    "chars": 448
+  }
+}

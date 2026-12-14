@@ -1,0 +1,64 @@
+{
+  "id": 1763,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Internal Guidelines for the Use and Implementation of Telephone and Hospitality Services for the Officers and Employees of the Ethiopian Kaizen Institute (Directive No. 405/2013)",
+    "am": "የተሻሻለው የኢትዮጵያ ካይዘን ኢንስቲትዩት ኃላፊዎችና ሠራተኞች የስልክ እና የመስተንግዶ አገልግሎት አፈቃቀድ አጠቃቀምና አፈፃፀም የውስጥ መመሪያ ቁጥር 405/2013"
+  },
+  "document_number": "405/2013",
+  "date": "2018-03-16",
+  "date_ethiopian": "መጋቢት 7፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-internal-guidelines-for-the-use-and-implementation-of-telephone-and-hospitality-services-for-the-officers-and-employees-of-the-ethiopian-kaizen-institute-directive-no-405-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-internal-guidelines-for-the-use-and-implementation-of-telephone-and-hospitality-services-for-the-officers-and-employees-of-the-ethiopian-kaizen-institute-directive-no-405-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/03/Revised-Internal-Guidelines-for-the-Use-and-Implementation-of-Telephone-and-Hospitality-Services-for-the-Officers-and-Employees-of-the-Ethiopian-Kaizen-Institute-Directive-No.-405-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/03/Revised-Internal-Guidelines-for-the-Use-and-Implementation-of-Telephone-and-Hospitality-Services-for-the-Officers-and-Employees-of-the-Ethiopian-Kaizen-Institute-Directive-No.-405-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1763-revised-internal-guidelines-for-the-use-and-implementation-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 818175,
+    "sha256": "57dd0ac1785cf95fd183f9a92c330d05724ff44bdd320320a04bcde8a15c430d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1763,
+    "path": "/directives/revised-internal-guidelines-for-the-use-and-implementation-of-telephone-and-hospitality-services-for-the-officers-and-employees-of-the-ethiopian-kaizen-institute-directive-no-405-2013/",
+    "featured_media": 25354,
+    "modified": "2025-04-13T10:51:37"
+  },
+  "paths": {
+    "dir": "directives/2018/1763-revised-internal-guidelines-for-the-use-and-implementation-o",
+    "pdf": "directives/2018/1763-revised-internal-guidelines-for-the-use-and-implementation-o/source.pdf",
+    "metadata": "directives/2018/1763-revised-internal-guidelines-for-the-use-and-implementation-o/metadata.json",
+    "text": "directives/2018/1763-revised-internal-guidelines-for-the-use-and-implementation-o/text.txt",
+    "content": "directives/2018/1763-revised-internal-guidelines-for-the-use-and-implementation-o/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:50.611Z",
+  "content": {
+    "file": "directives/2018/1763-revised-internal-guidelines-for-the-use-and-implementation-o/content.txt",
+    "chars": 490
+  }
+}

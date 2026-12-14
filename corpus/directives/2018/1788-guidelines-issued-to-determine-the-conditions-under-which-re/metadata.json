@@ -1,0 +1,64 @@
+{
+  "id": 1788,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Conditions Under Which Refugees Can Move and Live Outside Refugee Camps (Directive No. 430/2013)",
+    "am": "ስደተኞች ከስደተኛ መጠለያ ጣቢያ ውጭ የሚንቀሳቀሱበትና የሚኖሩበትን ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 430/2013"
+  },
+  "document_number": "430/2013",
+  "date": "2018-12-29",
+  "date_ethiopian": "ታህሳስ 20፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-conditions-under-which-refugees-can-move-and-live-outside-refugee-camps-directive-no-430-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-conditions-under-which-refugees-can-move-and-live-outside-refugee-camps-directive-no-430-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/12/Guidelines-Issued-to-Determine-the-Conditions-Under-Which-Refugees-Can-Move-and-Live-Outside-Refugee-Camps-Directive-No.-430-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/12/Guidelines-Issued-to-Determine-the-Conditions-Under-Which-Refugees-Can-Move-and-Live-Outside-Refugee-Camps-Directive-No.-430-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1788-guidelines-issued-to-determine-the-conditions-under-which-re/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 664019,
+    "sha256": "e3202a6d962de663f3d3afa1e502c6768f996136aaf5379dd59328bf9858bba0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1788,
+    "path": "/directives/guidelines-issued-to-determine-the-conditions-under-which-refugees-can-move-and-live-outside-refugee-camps-directive-no-430-2013/",
+    "featured_media": 13748,
+    "modified": "2025-04-03T05:51:23"
+  },
+  "paths": {
+    "dir": "directives/2018/1788-guidelines-issued-to-determine-the-conditions-under-which-re",
+    "pdf": "directives/2018/1788-guidelines-issued-to-determine-the-conditions-under-which-re/source.pdf",
+    "metadata": "directives/2018/1788-guidelines-issued-to-determine-the-conditions-under-which-re/metadata.json",
+    "text": "directives/2018/1788-guidelines-issued-to-determine-the-conditions-under-which-re/text.txt",
+    "content": "directives/2018/1788-guidelines-issued-to-determine-the-conditions-under-which-re/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:18.189Z",
+  "content": {
+    "file": "directives/2018/1788-guidelines-issued-to-determine-the-conditions-under-which-re/content.txt",
+    "chars": 1167
+  }
+}

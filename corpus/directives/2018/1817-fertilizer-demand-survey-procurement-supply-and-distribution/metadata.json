@@ -1,0 +1,64 @@
+{
+  "id": 1817,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Fertilizer Demand Survey, Procurement, Supply and Distribution (Directive No. 459/2013)",
+    "am": "የማዳበሪያ ፍላጎት ዳሰሳ፣ ግዥ፣ አቅርቦትና ስርጭት መመሪያ ቁጥር 459/2013"
+  },
+  "document_number": "459/2013",
+  "date": "2018-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/fertilizer-demand-survey-procurement-supply-and-distribution-directive-no-459-2013/",
+    "canonical": "https://justice.gov.et/am/directives/fertilizer-demand-survey-procurement-supply-and-distribution-directive-no-459-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/09/Fertilizer-Demand-Survey-Procurement-Supply-and-Distribution-Directive-No.-4592013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/09/Fertilizer-Demand-Survey-Procurement-Supply-and-Distribution-Directive-No.-4592013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1817-fertilizer-demand-survey-procurement-supply-and-distribution/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 426761,
+    "sha256": "53368553bcd94a02216d069c873b67112a4d07a5d9a452983fa459d17f418b6f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1817,
+    "path": "/directives/fertilizer-demand-survey-procurement-supply-and-distribution-directive-no-459-2013/",
+    "featured_media": 32708,
+    "modified": "2025-05-06T10:43:14"
+  },
+  "paths": {
+    "dir": "directives/2018/1817-fertilizer-demand-survey-procurement-supply-and-distribution",
+    "pdf": "directives/2018/1817-fertilizer-demand-survey-procurement-supply-and-distribution/source.pdf",
+    "metadata": "directives/2018/1817-fertilizer-demand-survey-procurement-supply-and-distribution/metadata.json",
+    "text": "directives/2018/1817-fertilizer-demand-survey-procurement-supply-and-distribution/text.txt",
+    "content": "directives/2018/1817-fertilizer-demand-survey-procurement-supply-and-distribution/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:08.957Z",
+  "content": {
+    "file": "directives/2018/1817-fertilizer-demand-survey-procurement-supply-and-distribution/content.txt",
+    "chars": 858
+  }
+}

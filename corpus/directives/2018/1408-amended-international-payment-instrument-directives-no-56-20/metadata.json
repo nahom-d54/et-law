@@ -1,0 +1,66 @@
+{
+  "id": 1408,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amended International Payment Instrument (Directives No. 56/2020)",
+    "am": "የተሻሻለው አለምአቀፍ የመክፈያ መሳሪያዎች መመሪያ ቁጥር 56/2020"
+  },
+  "document_number": "56/2020",
+  "date": "2018-09-04",
+  "date_ethiopian": "ነሐሴ 29፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amended-international-payment-instrument-directives-no-56-2020/",
+    "canonical": "https://justice.gov.et/am/directives/amended-international-payment-instrument-directives-no-56-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/09/Amended-International-Payment-Instrument-Directives-No.-56-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Financial Technology (FinTech)"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4567,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/09/Amended-International-Payment-Instrument-Directives-No.-56-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1408-amended-international-payment-instrument-directives-no-56-20/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 757787,
+    "sha256": "c88309c07e2a600d4f91ae776fb5f14ee8ebcd88f2f791f34cf7327b363abcbd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1408,
+    "path": "/directives/amended-international-payment-instrument-directives-no-56-2020/",
+    "featured_media": 13593,
+    "modified": "2025-04-03T04:05:42"
+  },
+  "paths": {
+    "dir": "directives/2018/1408-amended-international-payment-instrument-directives-no-56-20",
+    "pdf": "directives/2018/1408-amended-international-payment-instrument-directives-no-56-20/source.pdf",
+    "metadata": "directives/2018/1408-amended-international-payment-instrument-directives-no-56-20/metadata.json",
+    "text": "directives/2018/1408-amended-international-payment-instrument-directives-no-56-20/text.txt",
+    "content": "directives/2018/1408-amended-international-payment-instrument-directives-no-56-20/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:05.930Z",
+  "content": {
+    "file": "directives/2018/1408-amended-international-payment-instrument-directives-no-56-20/content.txt",
+    "chars": 574
+  }
+}

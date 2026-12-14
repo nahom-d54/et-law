@@ -1,0 +1,64 @@
+{
+  "id": 7354,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Code of Conduct for Supervisors and Employees (Directive No. 654/2013)",
+    "am": "የሥራ ኃላፊዎችና ሠራተኞች የሥነ-ምግባር መመሪያ ቁጥር 654/2013"
+  },
+  "document_number": "654/2013",
+  "date": "2018-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/code-of-conduct-for-supervisors-and-employees-directive-no-654-2013/",
+    "canonical": "https://justice.gov.et/am/directives/code-of-conduct-for-supervisors-and-employees-directive-no-654-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/02/Code-of-Conduct-for-Supervisors-and-Employees-Directive-No.-654-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/02/Code-of-Conduct-for-Supervisors-and-Employees-Directive-No.-654-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/7354-code-of-conduct-for-supervisors-and-employees-directive-no-6/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 667981,
+    "sha256": "de95150b9c4f28cc201448d23c47ae7baa888afe9d44e3cfc09a1db9f5c893fb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7354,
+    "path": "/directives/code-of-conduct-for-supervisors-and-employees-directive-no-654-2013/",
+    "featured_media": 34162,
+    "modified": "2025-05-12T14:40:17"
+  },
+  "paths": {
+    "dir": "directives/2018/7354-code-of-conduct-for-supervisors-and-employees-directive-no-6",
+    "pdf": "directives/2018/7354-code-of-conduct-for-supervisors-and-employees-directive-no-6/source.pdf",
+    "metadata": "directives/2018/7354-code-of-conduct-for-supervisors-and-employees-directive-no-6/metadata.json",
+    "text": "directives/2018/7354-code-of-conduct-for-supervisors-and-employees-directive-no-6/text.txt",
+    "content": "directives/2018/7354-code-of-conduct-for-supervisors-and-employees-directive-no-6/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:46.215Z",
+  "content": {
+    "file": "directives/2018/7354-code-of-conduct-for-supervisors-and-employees-directive-no-6/content.txt",
+    "chars": 905
+  }
+}

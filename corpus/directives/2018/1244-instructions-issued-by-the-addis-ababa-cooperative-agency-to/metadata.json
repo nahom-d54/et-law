@@ -1,0 +1,64 @@
+{
+  "id": 1244,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Instructions Issued by the Addis Ababa Cooperative Agency to Examine the Accounts of Cooperatives by Delegation (Directive No. 97/2014)",
+    "am": "በአዲስ አበባ ህብረት ሥራ ኤጀንሲ የኀብረት ሥራ ማኀበራትን ሂሣብ በውክልና ለማስመርመር የወጣ መመሪያ ቁጥር 97/2014"
+  },
+  "document_number": "97/2014",
+  "date": "2018-03-28",
+  "date_ethiopian": "መጋቢት 19፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/instructions-issued-by-the-addis-ababa-cooperative-agency-to-examine-the-accounts-of-cooperatives-by-delegation-directive-no-97-2014/",
+    "canonical": "https://justice.gov.et/am/directives/instructions-issued-by-the-addis-ababa-cooperative-agency-to-examine-the-accounts-of-cooperatives-by-delegation-directive-no-97-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/03/097-%E1%89%A0%E1%8A%A0%E1%8B%B2%E1%88%B5-%E1%8A%A0%E1%89%A0%E1%89%A3-%E1%88%85%E1%89%A5%E1%88%A8%E1%89%B5-%E1%88%B5%E1%88%AB-%E1%8A%A4%E1%8C%80%E1%8A%95%E1%88%B2-%E1%8B%A8%E1%8A%80%E1%89%A5%E1%88%A8%E1%89%B5-%E1%88%A5%E1%88%AB-%E1%88%9B%E1%8A%80%E1%89%A0%E1%88%AB%E1%89%B5%E1%8A%95-%E1%88%82%E1%88%A3%E1%89%A5-%E1%89%A0%E1%8B%8D%E1%8A%AD%E1%88%8D%E1%8A%93-%E1%88%88%E1%88%9B%E1%88%B5%E1%88%98%E1%88%AD%E1%88%98%E1%88%AD-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4883,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/03/097-%E1%89%A0%E1%8A%A0%E1%8B%B2%E1%88%B5-%E1%8A%A0%E1%89%A0%E1%89%A3-%E1%88%85%E1%89%A5%E1%88%A8%E1%89%B5-%E1%88%B5%E1%88%AB-%E1%8A%A4%E1%8C%80%E1%8A%95%E1%88%B2-%E1%8B%A8%E1%8A%80%E1%89%A5%E1%88%A8%E1%89%B5-%E1%88%A5%E1%88%AB-%E1%88%9B%E1%8A%80%E1%89%A0%E1%88%AB%E1%89%B5%E1%8A%95-%E1%88%82%E1%88%A3%E1%89%A5-%E1%89%A0%E1%8B%8D%E1%8A%AD%E1%88%8D%E1%8A%93-%E1%88%88%E1%88%9B%E1%88%B5%E1%88%98%E1%88%AD%E1%88%98%E1%88%AD-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-1.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1244-instructions-issued-by-the-addis-ababa-cooperative-agency-to/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 905887,
+    "sha256": "e488df9faff0247f9091e95e722aae4c3519b7f62750b22d40a7c2574d2a3b82"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1244,
+    "path": "/directives/instructions-issued-by-the-addis-ababa-cooperative-agency-to-examine-the-accounts-of-cooperatives-by-delegation-directive-no-97-2014/",
+    "featured_media": 11440,
+    "modified": "2025-04-29T00:03:03"
+  },
+  "paths": {
+    "dir": "directives/2018/1244-instructions-issued-by-the-addis-ababa-cooperative-agency-to",
+    "pdf": "directives/2018/1244-instructions-issued-by-the-addis-ababa-cooperative-agency-to/source.pdf",
+    "metadata": "directives/2018/1244-instructions-issued-by-the-addis-ababa-cooperative-agency-to/metadata.json",
+    "text": "directives/2018/1244-instructions-issued-by-the-addis-ababa-cooperative-agency-to/text.txt",
+    "content": "directives/2018/1244-instructions-issued-by-the-addis-ababa-cooperative-agency-to/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:53.326Z",
+  "content": {
+    "file": "directives/2018/1244-instructions-issued-by-the-addis-ababa-cooperative-agency-to/content.txt",
+    "chars": 1058
+  }
+}

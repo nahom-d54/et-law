@@ -1,0 +1,66 @@
+{
+  "id": 1741,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Medicine Fund and Supply Agency Uniform and Emergency Equipment and Materials Implementation Guide (Directive No. 383/2013)",
+    "am": "የመድኃኒት ፈንድና አቅርቦት ኤጀንሲ የደንብ ልብስና የአደጋ መሳሪያዎችና ቁሳቁሶች አፈጻጸም መመሪያ ቁጥር 383/2013"
+  },
+  "document_number": "383/2013",
+  "date": "2018-07-10",
+  "date_ethiopian": "ሐምሌ 3፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/medicine-fund-and-supply-agency-uniform-and-emergency-equipment-and-materials-guide-directive-no-383-2013/",
+    "canonical": "https://justice.gov.et/am/directives/medicine-fund-and-supply-agency-uniform-and-emergency-equipment-and-materials-guide-directive-no-383-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/07/Medicine-Fund-and-Supply-Agency-Uniform-and-Emergency-Equipment-and-Materials-Implementation-Guide-Directive-No.-383-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4443,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/07/Medicine-Fund-and-Supply-Agency-Uniform-and-Emergency-Equipment-and-Materials-Implementation-Guide-Directive-No.-383-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1741-medicine-fund-and-supply-agency-uniform-and-emergency-equipm/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7109153,
+    "sha256": "10b9f4b272a93c58ea1fabea3a01ee91787412da15bac95eda45f8c993d20f58"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1741,
+    "path": "/directives/medicine-fund-and-supply-agency-uniform-and-emergency-equipment-and-materials-guide-directive-no-383-2013/",
+    "featured_media": 13728,
+    "modified": "2025-04-03T05:36:02"
+  },
+  "paths": {
+    "dir": "directives/2018/1741-medicine-fund-and-supply-agency-uniform-and-emergency-equipm",
+    "pdf": "directives/2018/1741-medicine-fund-and-supply-agency-uniform-and-emergency-equipm/source.pdf",
+    "metadata": "directives/2018/1741-medicine-fund-and-supply-agency-uniform-and-emergency-equipm/metadata.json",
+    "text": "directives/2018/1741-medicine-fund-and-supply-agency-uniform-and-emergency-equipm/text.txt",
+    "content": "directives/2018/1741-medicine-fund-and-supply-agency-uniform-and-emergency-equipm/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:59.608Z",
+  "content": {
+    "file": "directives/2018/1741-medicine-fund-and-supply-agency-uniform-and-emergency-equipm/content.txt",
+    "chars": 497
+  }
+}

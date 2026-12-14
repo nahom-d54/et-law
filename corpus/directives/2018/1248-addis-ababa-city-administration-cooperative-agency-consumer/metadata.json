@@ -1,0 +1,64 @@
+{
+  "id": 1248,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Cooperative Agency Consumer Cooperatives Human Resources Organization and Management Guidelines (Directive No. 101/2014)",
+    "am": "በአዲስ አበባ ከተማ አስተዳደር ኅብረት ስራ ኤጀንሲ የሸማች ኅብረት ሥራ ማህበራት የሰው ኃይል አደረጃጀት እና አስተዳደር መመሪያ ቁጥር 101/2014"
+  },
+  "document_number": "101/2014",
+  "date": "2018-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-cooperative-agency-consumer-cooperatives-human-resources-organization-and-management-guidelines-directive-no-101-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-cooperative-agency-consumer-cooperatives-human-resources-organization-and-management-guidelines-directive-no-101-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Addis-Ababa-City-Administration-Cooperative-Agency-Consumer-Cooperatives-Human-Resources-Organization-and-Management-Guidelines-Directive-No.-101-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Addis-Ababa-City-Administration-Cooperative-Agency-Consumer-Cooperatives-Human-Resources-Organization-and-Management-Guidelines-Directive-No.-101-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1248-addis-ababa-city-administration-cooperative-agency-consumer/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 373069,
+    "sha256": "25d64aeb688ba26f8478e66794b6dfdc1b79ec68aaa7e04b434ff3413d9744a6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1248,
+    "path": "/directives/addis-ababa-city-administration-cooperative-agency-consumer-cooperatives-human-resources-organization-and-management-guidelines-directive-no-101-2014/",
+    "featured_media": 10916,
+    "modified": "2025-04-29T00:05:56"
+  },
+  "paths": {
+    "dir": "directives/2018/1248-addis-ababa-city-administration-cooperative-agency-consumer",
+    "pdf": "directives/2018/1248-addis-ababa-city-administration-cooperative-agency-consumer/source.pdf",
+    "metadata": "directives/2018/1248-addis-ababa-city-administration-cooperative-agency-consumer/metadata.json",
+    "text": "directives/2018/1248-addis-ababa-city-administration-cooperative-agency-consumer/text.txt",
+    "content": "directives/2018/1248-addis-ababa-city-administration-cooperative-agency-consumer/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:43.684Z",
+  "content": {
+    "file": "directives/2018/1248-addis-ababa-city-administration-cooperative-agency-consumer/content.txt",
+    "chars": 649
+  }
+}

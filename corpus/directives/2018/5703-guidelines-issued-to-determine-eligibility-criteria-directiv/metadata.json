@@ -1,0 +1,66 @@
+{
+  "id": 5703,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine Eligibility Criteria (Directive No. 571/2013)",
+    "am": "የብቃት ማረጋገጫ መስፈርቶችን ለመወሰን የወጣ መመሪያ ቁጥር 571/2013"
+  },
+  "document_number": "571/2013",
+  "date": "2018-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-eligibility-criteria-directive-no-571-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-eligibility-criteria-directive-no-571-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/09/Guidelines-Issued-to-Determine-Eligibility-Criteria-Directive-No.-571-2013-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/09/Guidelines-Issued-to-Determine-Eligibility-Criteria-Directive-No.-571-2013-2.pdf",
+    "source": "catalog",
+    "file": "directives/2018/5703-guidelines-issued-to-determine-eligibility-criteria-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1499420,
+    "sha256": "1eb7662026b8cae44efcadbb635374c398ee8a7879a09b017224061244a804bd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5703,
+    "path": "/directives/guidelines-issued-to-determine-eligibility-criteria-directive-no-571-2013/",
+    "featured_media": 33811,
+    "modified": "2025-05-10T21:21:12"
+  },
+  "paths": {
+    "dir": "directives/2018/5703-guidelines-issued-to-determine-eligibility-criteria-directiv",
+    "pdf": "directives/2018/5703-guidelines-issued-to-determine-eligibility-criteria-directiv/source.pdf",
+    "metadata": "directives/2018/5703-guidelines-issued-to-determine-eligibility-criteria-directiv/metadata.json",
+    "text": "directives/2018/5703-guidelines-issued-to-determine-eligibility-criteria-directiv/text.txt",
+    "content": "directives/2018/5703-guidelines-issued-to-determine-eligibility-criteria-directiv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:09.405Z",
+  "content": {
+    "file": "directives/2018/5703-guidelines-issued-to-determine-eligibility-criteria-directiv/content.txt",
+    "chars": 1357
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 7859,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Asset Classification and Provisioning (5th Replacement) Directive No. 605/2021",
+    "am": "የንብረት ምደባ እና አቅርቦት (5ኛ ምትክ) መመሪያ ቁጥር 605/2021"
+  },
+  "document_number": "605/2021",
+  "date": "2018-11-08",
+  "date_ethiopian": "ጥቅምት 29፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/asset-classification-and-provisioning-5th-replacement-directive-no-605-2021/",
+    "canonical": "https://justice.gov.et/am/directives/asset-classification-and-provisioning-5th-replacement-directive-no-605-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/11/Asset-Classification-and-Provisioning-5th-Replacement-Directive-No.-605-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4883,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/11/Asset-Classification-and-Provisioning-5th-Replacement-Directive-No.-605-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2018/7859-asset-classification-and-provisioning-5th-replacement-direct/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 597584,
+    "sha256": "a09c84fcd5cf48693262603a86a9107ac00b1021c0223760cef05e1091cb726c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7859,
+    "path": "/directives/asset-classification-and-provisioning-5th-replacement-directive-no-605-2021/",
+    "featured_media": 33843,
+    "modified": "2025-05-10T23:54:29"
+  },
+  "paths": {
+    "dir": "directives/2018/7859-asset-classification-and-provisioning-5th-replacement-direct",
+    "pdf": "directives/2018/7859-asset-classification-and-provisioning-5th-replacement-direct/source.pdf",
+    "metadata": "directives/2018/7859-asset-classification-and-provisioning-5th-replacement-direct/metadata.json",
+    "text": "directives/2018/7859-asset-classification-and-provisioning-5th-replacement-direct/text.txt",
+    "content": "directives/2018/7859-asset-classification-and-provisioning-5th-replacement-direct/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:14.286Z",
+  "content": {
+    "file": "directives/2018/7859-asset-classification-and-provisioning-5th-replacement-direct/content.txt",
+    "chars": 1022
+  }
+}

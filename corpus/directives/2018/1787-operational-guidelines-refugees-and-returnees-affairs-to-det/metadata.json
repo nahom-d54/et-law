@@ -1,0 +1,66 @@
+{
+  "id": 1787,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Determining the Employment Status of Immigrants (Directive No. 429/2013)",
+    "am": "ስደተኞች በስራ የሚሰማሩበትን ሁኔታ ለመወሰን የወጣ የአሠራር መመሪያ ቁጥር 429/2013"
+  },
+  "document_number": "429/13",
+  "date": "2018-12-29",
+  "date_ethiopian": "ታህሳስ 20፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/operational-guidelines-refugees-and-returnees-affairs-to-determine-the-employment-status-of-refugees-no-429-2013/",
+    "canonical": "https://justice.gov.et/am/directives/operational-guidelines-refugees-and-returnees-affairs-to-determine-the-employment-status-of-refugees-no-429-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/12/Guidelines-for-Determining-the-Employment-Status-of-Immigrants-Directive-No.-429-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4455,
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/12/Guidelines-for-Determining-the-Employment-Status-of-Immigrants-Directive-No.-429-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1787-operational-guidelines-refugees-and-returnees-affairs-to-det/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 314986,
+    "sha256": "f0ec62d9639ac954ffc81ffd4e58626233ee904503253efc9fc8b251c9d2235a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1787,
+    "path": "/directives/operational-guidelines-refugees-and-returnees-affairs-to-determine-the-employment-status-of-refugees-no-429-2013/",
+    "featured_media": 30671,
+    "modified": "2025-04-30T13:27:56"
+  },
+  "paths": {
+    "dir": "directives/2018/1787-operational-guidelines-refugees-and-returnees-affairs-to-det",
+    "pdf": "directives/2018/1787-operational-guidelines-refugees-and-returnees-affairs-to-det/source.pdf",
+    "metadata": "directives/2018/1787-operational-guidelines-refugees-and-returnees-affairs-to-det/metadata.json",
+    "text": "directives/2018/1787-operational-guidelines-refugees-and-returnees-affairs-to-det/text.txt",
+    "content": "directives/2018/1787-operational-guidelines-refugees-and-returnees-affairs-to-det/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:17.987Z",
+  "content": {
+    "file": "directives/2018/1787-operational-guidelines-refugees-and-returnees-affairs-to-det/content.txt",
+    "chars": 922
+  }
+}

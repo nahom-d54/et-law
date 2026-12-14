@@ -1,0 +1,66 @@
+{
+  "id": 7401,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Third-Party Vehicle Accident Insurance Policy and Compensation Implementation (Directive No. 656/2013)",
+    "am": "የተሽከርካሪ አደጋ የሶስተኛ ወገን መድን የመድን ውልና የካሳ አፈፃፀም መመሪያ ቁጥር 656/2013"
+  },
+  "document_number": "656/2013",
+  "date": "2017-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/third-party-vehicle-accident-insurance-policy-and-compensation-implementation-directive-no-656-2013/",
+    "canonical": "https://justice.gov.et/am/directives/third-party-vehicle-accident-insurance-policy-and-compensation-implementation-directive-no-656-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/11/Third-Party-Vehicle-Accident-Insurance-Policy-and-Compensation-Implementation-Directive-No.-656-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4452,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/11/Third-Party-Vehicle-Accident-Insurance-Policy-and-Compensation-Implementation-Directive-No.-656-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/7401-third-party-vehicle-accident-insurance-policy-and-compensati/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 8110287,
+    "sha256": "a69c56bc80c9b60a2df5096e75c765527fee78747a86d9bdc8c7920a3806500e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7401,
+    "path": "/directives/third-party-vehicle-accident-insurance-policy-and-compensation-implementation-directive-no-656-2013/",
+    "featured_media": 13779,
+    "modified": "2025-04-18T11:44:18"
+  },
+  "paths": {
+    "dir": "directives/2017/7401-third-party-vehicle-accident-insurance-policy-and-compensati",
+    "pdf": "directives/2017/7401-third-party-vehicle-accident-insurance-policy-and-compensati/source.pdf",
+    "metadata": "directives/2017/7401-third-party-vehicle-accident-insurance-policy-and-compensati/metadata.json",
+    "text": "directives/2017/7401-third-party-vehicle-accident-insurance-policy-and-compensati/text.txt",
+    "content": "directives/2017/7401-third-party-vehicle-accident-insurance-policy-and-compensati/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:32.877Z",
+  "content": {
+    "file": "directives/2017/7401-third-party-vehicle-accident-insurance-policy-and-compensati/content.txt",
+    "chars": 430
+  }
+}

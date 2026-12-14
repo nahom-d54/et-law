@@ -1,0 +1,64 @@
+{
+  "id": 1429,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Management and Control of Houses Around the Addis Ababa Stadium (Directive No. 77/2013)",
+    "am": "የአዲስ አበባ ስታዲየም ዙሪያ ቤቶች አስተዳደርና ቁጥጥር መመሪያ ቁጥር 77/2013"
+  },
+  "document_number": "77/2013",
+  "date": "2018-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-management-and-control-of-houses-around-the-addis-ababa-stadium-directive-no-77-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-management-and-control-of-houses-around-the-addis-ababa-stadium-directive-no-77-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/07/Guidelines-for-the-Management-and-Control-of-Houses-Around-the-Addis-Ababa-Stadium-Directive-No.-77-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Planning"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4551,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/07/Guidelines-for-the-Management-and-Control-of-Houses-Around-the-Addis-Ababa-Stadium-Directive-No.-77-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1429-guidelines-for-the-management-and-control-of-houses-around-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 706550,
+    "sha256": "8457f62565a7dde955db8f035dd371edcc677011d4976a4401108f543d20b9a7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1429,
+    "path": "/directives/guidelines-for-the-management-and-control-of-houses-around-the-addis-ababa-stadium-directive-no-77-2013/",
+    "featured_media": 13624,
+    "modified": "2025-04-01T14:56:44"
+  },
+  "paths": {
+    "dir": "directives/2018/1429-guidelines-for-the-management-and-control-of-houses-around-t",
+    "pdf": "directives/2018/1429-guidelines-for-the-management-and-control-of-houses-around-t/source.pdf",
+    "metadata": "directives/2018/1429-guidelines-for-the-management-and-control-of-houses-around-t/metadata.json",
+    "text": "directives/2018/1429-guidelines-for-the-management-and-control-of-houses-around-t/text.txt",
+    "content": "directives/2018/1429-guidelines-for-the-management-and-control-of-houses-around-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:58.104Z",
+  "content": {
+    "file": "directives/2018/1429-guidelines-for-the-management-and-control-of-houses-around-t/content.txt",
+    "chars": 449
+  }
+}

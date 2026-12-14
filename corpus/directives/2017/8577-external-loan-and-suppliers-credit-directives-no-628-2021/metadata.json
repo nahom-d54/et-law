@@ -1,0 +1,64 @@
+{
+  "id": 8577,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "External Loan and Supplier’s Credit Directives No. 628/2021",
+    "am": "የውጭ ብድር እና የአቅራቢ ብድር መመሪያዎች ቁጥር 628/2021"
+  },
+  "document_number": "628/2021",
+  "date": "2017-10-03",
+  "date_ethiopian": "መስከረም 23፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/external-loan-and-suppliers-credit-directives-no-628-2021/",
+    "canonical": "https://justice.gov.et/am/directives/external-loan-and-suppliers-credit-directives-no-628-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/10/External-Loan-and-Suppliers-Credit-Directives-No.-628-2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Loans & Financing Agreements"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4571,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/10/External-Loan-and-Suppliers-Credit-Directives-No.-628-2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2017/8577-external-loan-and-suppliers-credit-directives-no-628-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 531940,
+    "sha256": "f65b7d8feb2c2dd909224be9c3ee1a79f15d8f39d6c3fddf4c7f8e33b494be14"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8577,
+    "path": "/directives/external-loan-and-suppliers-credit-directives-no-628-2021/",
+    "featured_media": 8578,
+    "modified": "2025-04-18T09:51:14"
+  },
+  "paths": {
+    "dir": "directives/2017/8577-external-loan-and-suppliers-credit-directives-no-628-2021",
+    "pdf": "directives/2017/8577-external-loan-and-suppliers-credit-directives-no-628-2021/source.pdf",
+    "metadata": "directives/2017/8577-external-loan-and-suppliers-credit-directives-no-628-2021/metadata.json",
+    "text": "directives/2017/8577-external-loan-and-suppliers-credit-directives-no-628-2021/text.txt",
+    "content": "directives/2017/8577-external-loan-and-suppliers-credit-directives-no-628-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:24.065Z",
+  "content": {
+    "file": "directives/2017/8577-external-loan-and-suppliers-credit-directives-no-628-2021/content.txt",
+    "chars": 763
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 10923,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Consumer Cooperatives Accounting, Purchasing, Warehouse Management and Asset Management Directive No. 104/2014",
+    "am": "የሸማቾች ሕብረት ስራ ማሕበራት የሂሳብ አያያዝ፤ የግዢ አፈጻጸም፣ የመጋዘን አያያዝና ንብረት አስተዳደር መመሪያ ቁጥር 104/2014"
+  },
+  "document_number": "104/2014",
+  "date": "2018-01-26",
+  "date_ethiopian": "ጥር 18፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/consumer-cooperatives-accounting-purchasing-warehouse-management-and-asset-management-directive-no-104-2014/",
+    "canonical": "https://justice.gov.et/am/directives/consumer-cooperatives-accounting-purchasing-warehouse-management-and-asset-management-directive-no-104-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Consumer-Cooperatives-Accounting-Purchasing-Warehouse-Management-and-Asset-Management-Directive-No.-104-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4883,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Consumer-Cooperatives-Accounting-Purchasing-Warehouse-Management-and-Asset-Management-Directive-No.-104-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2018/10923-consumer-cooperatives-accounting-purchasing-warehouse-manage/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 645545,
+    "sha256": "6b9f6f7ea11264f52b77f85e808150d8086d99593641d6fae16eb84762d9bd6f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10923,
+    "path": "/directives/consumer-cooperatives-accounting-purchasing-warehouse-management-and-asset-management-directive-no-104-2014/",
+    "featured_media": 10926,
+    "modified": "2025-04-29T00:07:00"
+  },
+  "paths": {
+    "dir": "directives/2018/10923-consumer-cooperatives-accounting-purchasing-warehouse-manage",
+    "pdf": "directives/2018/10923-consumer-cooperatives-accounting-purchasing-warehouse-manage/source.pdf",
+    "metadata": "directives/2018/10923-consumer-cooperatives-accounting-purchasing-warehouse-manage/metadata.json",
+    "text": "directives/2018/10923-consumer-cooperatives-accounting-purchasing-warehouse-manage/text.txt",
+    "content": "directives/2018/10923-consumer-cooperatives-accounting-purchasing-warehouse-manage/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:41.906Z",
+  "content": {
+    "file": "directives/2018/10923-consumer-cooperatives-accounting-purchasing-warehouse-manage/content.txt",
+    "chars": 1020
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 6182,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Higher Education Strategy Center Management Committee's Internal Procedure (Directive No. 581/2013)",
+    "am": "የከፍተኛ ትምህርት ስትራቴጂ ማዕከል የማኔጅመንት ኰሚቴ የውስጥ አሠራር መመሪያ ቁጥር 581/2013"
+  },
+  "document_number": "581/2013",
+  "date": "2018-12-10",
+  "date_ethiopian": "ታህሳስ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/higher-education-strategy-center-management-committees-internal-procedure-directive-no-581-2013/",
+    "canonical": "https://justice.gov.et/am/directives/higher-education-strategy-center-management-committees-internal-procedure-directive-no-581-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/12/Higher-Education-Strategy-Center-Management-Committees-Internal-Procedure-Directive-No.-581-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/12/Higher-Education-Strategy-Center-Management-Committees-Internal-Procedure-Directive-No.-581-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2018/6182-higher-education-strategy-center-management-committees-inter/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 892161,
+    "sha256": "7438ea829184b944ad82fad17a57eef3e9ae2ae6109c24368ab69a3a9364ebf8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6182,
+    "path": "/directives/higher-education-strategy-center-management-committees-internal-procedure-directive-no-581-2013/",
+    "featured_media": 33817,
+    "modified": "2025-05-10T23:13:33"
+  },
+  "paths": {
+    "dir": "directives/2018/6182-higher-education-strategy-center-management-committees-inter",
+    "pdf": "directives/2018/6182-higher-education-strategy-center-management-committees-inter/source.pdf",
+    "metadata": "directives/2018/6182-higher-education-strategy-center-management-committees-inter/metadata.json",
+    "text": "directives/2018/6182-higher-education-strategy-center-management-committees-inter/text.txt",
+    "content": "directives/2018/6182-higher-education-strategy-center-management-committees-inter/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:16.488Z",
+  "content": {
+    "file": "directives/2018/6182-higher-education-strategy-center-management-committees-inter/content.txt",
+    "chars": 654
+  }
+}

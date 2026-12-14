@@ -1,0 +1,66 @@
+{
+  "id": 1423,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for International Remittance Service (Amended) (Directive No. 71/2020)",
+    "am": "የአለምአቀፍ የገንዘብ መላኪያ አገልግሎት የተሻሻለ መመሪያ ቁጥር 71/2020"
+  },
+  "document_number": "71/2020",
+  "date": "2018-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-international-remittance-service-amended-directive-no-71-2020/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-international-remittance-service-amended-directive-no-71-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/11/Guidelines-for-International-Remittance-Service-Amended-Directive-No.-71-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "International Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4563,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/11/Guidelines-for-International-Remittance-Service-Amended-Directive-No.-71-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1423-guidelines-for-international-remittance-service-amended-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 503140,
+    "sha256": "f060e9adade7196e617d16794fda0ec89921a02d9ddeb0517cf372f9bc87e049"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1423,
+    "path": "/directives/guidelines-for-international-remittance-service-amended-directive-no-71-2020/",
+    "featured_media": 13621,
+    "modified": "2025-04-03T04:06:33"
+  },
+  "paths": {
+    "dir": "directives/2018/1423-guidelines-for-international-remittance-service-amended-dire",
+    "pdf": "directives/2018/1423-guidelines-for-international-remittance-service-amended-dire/source.pdf",
+    "metadata": "directives/2018/1423-guidelines-for-international-remittance-service-amended-dire/metadata.json",
+    "text": "directives/2018/1423-guidelines-for-international-remittance-service-amended-dire/text.txt",
+    "content": "directives/2018/1423-guidelines-for-international-remittance-service-amended-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:14.524Z",
+  "content": {
+    "file": "directives/2018/1423-guidelines-for-international-remittance-service-amended-dire/content.txt",
+    "chars": 607
+  }
+}

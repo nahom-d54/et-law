@@ -1,0 +1,66 @@
+{
+  "id": 1616,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Amending the Accounting Guidelines for Federal Government Offices (Directive No. 263/2013)",
+    "am": "የፌዴራል መንግሥት መሥሪያ ቤቶች የሂሣብ አያያዝ መመሪያን ማሻሻያ መመሪያ ቁጥር 263/2013"
+  },
+  "document_number": "263/2013",
+  "date": "2018-12-06",
+  "date_ethiopian": "ኅዳር 27፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-amending-the-accounting-guidelines-for-federal-government-offices-directive-no-263-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-amending-the-accounting-guidelines-for-federal-government-offices-directive-no-263-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/12/Guidelines-for-Amending-the-Accounting-Guidelines-for-Federal-Government-Offices-Directive-No.-263-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management",
+      "Public Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4883,
+      4582,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/12/Guidelines-for-Amending-the-Accounting-Guidelines-for-Federal-Government-Offices-Directive-No.-263-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1616-guidelines-for-amending-the-accounting-guidelines-for-federa/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 548519,
+    "sha256": "b6ce4e27289b88a83e4570f81cc24e048066bd120e84f5fc306f222b89a2a022"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1616,
+    "path": "/directives/guidelines-for-amending-the-accounting-guidelines-for-federal-government-offices-directive-no-263-2013/",
+    "featured_media": 24660,
+    "modified": "2025-04-11T22:05:17"
+  },
+  "paths": {
+    "dir": "directives/2018/1616-guidelines-for-amending-the-accounting-guidelines-for-federa",
+    "pdf": "directives/2018/1616-guidelines-for-amending-the-accounting-guidelines-for-federa/source.pdf",
+    "metadata": "directives/2018/1616-guidelines-for-amending-the-accounting-guidelines-for-federa/metadata.json",
+    "text": "directives/2018/1616-guidelines-for-amending-the-accounting-guidelines-for-federa/text.txt",
+    "content": "directives/2018/1616-guidelines-for-amending-the-accounting-guidelines-for-federa/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:16.325Z",
+  "content": {
+    "file": "directives/2018/1616-guidelines-for-amending-the-accounting-guidelines-for-federa/content.txt",
+    "chars": 175
+  }
+}

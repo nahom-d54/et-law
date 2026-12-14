@@ -1,0 +1,66 @@
+{
+  "id": 6214,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Urban Drinking Water and Sanitation Service Provider Institutions and Irrigation Water User Associations Loan Disbursement Directive No. 583/2013",
+    "am": "የከተሞች መጠጥ ውሃና ሳኒቴሽን አገልግሎት ሰጪ ተቋማት እና የመስኖ ውሃ ተጠቃሚ ማህበራት የብድር አሰጣጥ መመሪያ ቁጥር 583/2013"
+  },
+  "document_number": "583/2013",
+  "date": "2017-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/urban-drinking-water-and-sanitation-service-provider-institutions-and-irrigation-water-user-associations-loan-disbursement-directive-no-583-2013/",
+    "canonical": "https://justice.gov.et/am/directives/urban-drinking-water-and-sanitation-service-provider-institutions-and-irrigation-water-user-associations-loan-disbursement-directive-no-583-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/05/Urban-Drinking-Water-and-Sanitation-Service-Provider-Institutions-and-Irrigation-Water-User-Associations-Loan-Disbursement-Directive-No.-583-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Loans & Financing Agreements",
+      "Water & Natural Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4571,
+      4478,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/05/Urban-Drinking-Water-and-Sanitation-Service-Provider-Institutions-and-Irrigation-Water-User-Associations-Loan-Disbursement-Directive-No.-583-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2017/6214-urban-drinking-water-and-sanitation-service-provider-institu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7009837,
+    "sha256": "52592ffb00b2f2c9cf0816f1a650e48813c2c4d3659e9f9d6b28fa9a154e6a51"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6214,
+    "path": "/directives/urban-drinking-water-and-sanitation-service-provider-institutions-and-irrigation-water-user-associations-loan-disbursement-directive-no-583-2013/",
+    "featured_media": 33819,
+    "modified": "2025-05-10T23:17:49"
+  },
+  "paths": {
+    "dir": "directives/2017/6214-urban-drinking-water-and-sanitation-service-provider-institu",
+    "pdf": "directives/2017/6214-urban-drinking-water-and-sanitation-service-provider-institu/source.pdf",
+    "metadata": "directives/2017/6214-urban-drinking-water-and-sanitation-service-provider-institu/metadata.json",
+    "text": "directives/2017/6214-urban-drinking-water-and-sanitation-service-provider-institu/text.txt",
+    "content": "directives/2017/6214-urban-drinking-water-and-sanitation-service-provider-institu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:49.888Z",
+  "content": {
+    "file": "directives/2017/6214-urban-drinking-water-and-sanitation-service-provider-institu/content.txt",
+    "chars": 322
+  }
+}

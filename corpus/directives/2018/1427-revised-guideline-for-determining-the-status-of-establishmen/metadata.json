@@ -1,0 +1,66 @@
+{
+  "id": 1427,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Guideline for Determining the Status of Establishment of Sports Associations (Directive No. 75/2013)",
+    "am": "የስፖርት ማህበራት ስለሚቋቋሙበት ሁኔታ ለመወሰን ተሻሽሎ የወጣ መመሪያ ቁጥር 75/2013"
+  },
+  "document_number": "75/2013",
+  "date": "2018-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-guideline-for-determining-the-status-of-establishment-of-sports-associations-directive-no-75-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-guideline-for-determining-the-status-of-establishment-of-sports-associations-directive-no-75-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/09/Revised-Guideline-for-Determining-the-Status-of-Establishment-of-Sports-Associations-Directive-No.-75-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Sports & Recreation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      26425,
+      4562,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/09/Revised-Guideline-for-Determining-the-Status-of-Establishment-of-Sports-Associations-Directive-No.-75-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1427-revised-guideline-for-determining-the-status-of-establishmen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 576795,
+    "sha256": "733e69a2bda5d361f395eec3e8afe98bf7fc29908d82265106fc19db81f361ec"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1427,
+    "path": "/directives/revised-guideline-for-determining-the-status-of-establishment-of-sports-associations-directive-no-75-2013/",
+    "featured_media": 20164,
+    "modified": "2025-04-03T17:59:23"
+  },
+  "paths": {
+    "dir": "directives/2018/1427-revised-guideline-for-determining-the-status-of-establishmen",
+    "pdf": "directives/2018/1427-revised-guideline-for-determining-the-status-of-establishmen/source.pdf",
+    "metadata": "directives/2018/1427-revised-guideline-for-determining-the-status-of-establishmen/metadata.json",
+    "text": "directives/2018/1427-revised-guideline-for-determining-the-status-of-establishmen/text.txt",
+    "content": "directives/2018/1427-revised-guideline-for-determining-the-status-of-establishmen/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:06.057Z",
+  "content": {
+    "file": "directives/2018/1427-revised-guideline-for-determining-the-status-of-establishmen/content.txt",
+    "chars": 865
+  }
+}

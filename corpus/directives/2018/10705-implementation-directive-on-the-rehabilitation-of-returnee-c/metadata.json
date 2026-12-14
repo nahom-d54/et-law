@@ -1,0 +1,64 @@
+{
+  "id": 10705,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation Directive on the Rehabilitation of Returnee Citizens Affected by Displacement (Directive No. 753/2013)",
+    "am": "ተጎጂ ከስደት ተመላሽ ዜጎችን መልሶ ለማቋቋም የወጣ የአፈፃፀም መመሪያ ቁጥር 753/2013"
+  },
+  "document_number": "753/2013",
+  "date": "2018-09-25",
+  "date_ethiopian": "መስከረም 15፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-directive-on-the-rehabilitation-of-returnee-citizens-affected-by-displacement-directive-no-753-2013/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-directive-on-the-rehabilitation-of-returnee-citizens-affected-by-displacement-directive-no-753-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/09/Implementation-Directive-on-the-Rehabilitation-of-Returnee-Citizens-Affected-by-Displacement-Directive-No.-7532013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/09/Implementation-Directive-on-the-Rehabilitation-of-Returnee-Citizens-Affected-by-Displacement-Directive-No.-7532013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/10705-implementation-directive-on-the-rehabilitation-of-returnee-c/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2851462,
+    "sha256": "423450fdb5b1df6d7983829c7813a12593cad253416615fbda470a5be1d726bc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10705,
+    "path": "/directives/implementation-directive-on-the-rehabilitation-of-returnee-citizens-affected-by-displacement-directive-no-753-2013/",
+    "featured_media": 34041,
+    "modified": "2025-05-11T21:19:15"
+  },
+  "paths": {
+    "dir": "directives/2018/10705-implementation-directive-on-the-rehabilitation-of-returnee-c",
+    "pdf": "directives/2018/10705-implementation-directive-on-the-rehabilitation-of-returnee-c/source.pdf",
+    "metadata": "directives/2018/10705-implementation-directive-on-the-rehabilitation-of-returnee-c/metadata.json",
+    "text": "directives/2018/10705-implementation-directive-on-the-rehabilitation-of-returnee-c/text.txt",
+    "content": "directives/2018/10705-implementation-directive-on-the-rehabilitation-of-returnee-c/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:11.517Z",
+  "content": {
+    "file": "directives/2018/10705-implementation-directive-on-the-rehabilitation-of-returnee-c/content.txt",
+    "chars": 1054
+  }
+}

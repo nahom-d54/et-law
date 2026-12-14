@@ -1,0 +1,62 @@
+{
+  "id": 1786,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Type and Level of Issuance of Electrical Professional Qualification Certificates (Directive No. 428/2013)",
+    "am": "የኤሌክትሪክ ሥራ የሙያ ብቃት ማረጋገጫ ምስክር ወረቀት አሰጣጥ ዓይነትና ደረጃን ለመወሰን የወጣ መመሪያ ቁጥር 428/2013"
+  },
+  "document_number": "428/2013",
+  "date": "2018-12-23",
+  "date_ethiopian": "ታህሳስ 14፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-type-and-level-of-issuance-of-electrical-professional-qualification-certificates/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-type-and-level-of-issuance-of-electrical-professional-qualification-certificates/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/12/Guidelines-Issued-to-Determine-the-Type-and-Level-of-Issuance-of-Electrical-Professional-Qualification-Certificates-Directive-No.-428-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4517,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/12/Guidelines-Issued-to-Determine-the-Type-and-Level-of-Issuance-of-Electrical-Professional-Qualification-Certificates-Directive-No.-428-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1786-guidelines-issued-to-determine-the-type-and-level-of-issuanc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6301768,
+    "sha256": "8a065e288067645d671fafdf829cf93e5017fbc85999c4fef1cdb4e17a52ea08"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1786,
+    "path": "/directives/guidelines-issued-to-determine-the-type-and-level-of-issuance-of-electrical-professional-qualification-certificates/",
+    "featured_media": 30668,
+    "modified": "2025-04-30T13:12:16"
+  },
+  "paths": {
+    "dir": "directives/2018/1786-guidelines-issued-to-determine-the-type-and-level-of-issuanc",
+    "pdf": "directives/2018/1786-guidelines-issued-to-determine-the-type-and-level-of-issuanc/source.pdf",
+    "metadata": "directives/2018/1786-guidelines-issued-to-determine-the-type-and-level-of-issuanc/metadata.json",
+    "text": "directives/2018/1786-guidelines-issued-to-determine-the-type-and-level-of-issuanc/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:26:16.548Z"
+}

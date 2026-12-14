@@ -1,0 +1,64 @@
+{
+  "id": 8530,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Limits on the Birr and Foreign Currency Holding in the Territory of Ethiopia (Directive No. 618/2021)",
+    "am": "በኢትዮጵያ ግዛት ውስጥ የብር እና የውጭ ምንዛሪ መያዣ መመርያዎች ገደብ (መመሪያ ቁጥር 618/2021)"
+  },
+  "document_number": "618/2021",
+  "date": "2017-10-03",
+  "date_ethiopian": "መስከረም 23፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/limits-on-the-birr-and-foreign-currency-holding-in-the-territory-of-ethiopia-directive-no-618-2021/",
+    "canonical": "https://justice.gov.et/am/directives/limits-on-the-birr-and-foreign-currency-holding-in-the-territory-of-ethiopia-directive-no-618-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Limits-on-the-Birr-and-Foreign-Currency-Holding-in-the-Territory-of-Ethiopia-Directive-No.-618-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Limits-on-the-Birr-and-Foreign-Currency-Holding-in-the-Territory-of-Ethiopia-Directive-No.-618-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2017/8530-limits-on-the-birr-and-foreign-currency-holding-in-the-terri/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 775861,
+    "sha256": "ac278386f8140bb3fbf94804466626870922260af85925090c843f276e2891f2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8530,
+    "path": "/directives/limits-on-the-birr-and-foreign-currency-holding-in-the-territory-of-ethiopia-directive-no-618-2021/",
+    "featured_media": 8534,
+    "modified": "2025-04-18T09:32:58"
+  },
+  "paths": {
+    "dir": "directives/2017/8530-limits-on-the-birr-and-foreign-currency-holding-in-the-terri",
+    "pdf": "directives/2017/8530-limits-on-the-birr-and-foreign-currency-holding-in-the-terri/source.pdf",
+    "metadata": "directives/2017/8530-limits-on-the-birr-and-foreign-currency-holding-in-the-terri/metadata.json",
+    "text": "directives/2017/8530-limits-on-the-birr-and-foreign-currency-holding-in-the-terri/text.txt",
+    "content": "directives/2017/8530-limits-on-the-birr-and-foreign-currency-holding-in-the-terri/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:22.938Z",
+  "content": {
+    "file": "directives/2017/8530-limits-on-the-birr-and-foreign-currency-holding-in-the-terri/content.txt",
+    "chars": 539
+  }
+}

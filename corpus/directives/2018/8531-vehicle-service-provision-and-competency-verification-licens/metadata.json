@@ -1,0 +1,66 @@
+{
+  "id": 8531,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Vehicle Service Provision and Competency Verification License Procedure (Directive No. 671/2013)",
+    "am": "የተሽከርካሪ አገልግሎት አሰጣጥና ብቃት ማረጋገጫ ፈቃድ አሰራር መመሪያ ቁጥር 671/2013"
+  },
+  "document_number": "671/2013",
+  "date": "2018-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/vehicle-service-provision-and-competency-verification-license-procedure-directive-no-671-2013/",
+    "canonical": "https://justice.gov.et/am/directives/vehicle-service-provision-and-competency-verification-license-procedure-directive-no-671-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/02/Vehicle-Service-Provision-and-Competency-Verification-License-Procedure-Directive-No.-671-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Quality Control & Standards",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5398,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/02/Vehicle-Service-Provision-and-Competency-Verification-License-Procedure-Directive-No.-671-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/8531-vehicle-service-provision-and-competency-verification-licens/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 22104534,
+    "sha256": "870b545777d09054e5efdee242a9c9a1aa7901b33620854284fcd588f5e03a28"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8531,
+    "path": "/directives/vehicle-service-provision-and-competency-verification-license-procedure-directive-no-671-2013/",
+    "featured_media": 13789,
+    "modified": "2025-04-18T12:13:27"
+  },
+  "paths": {
+    "dir": "directives/2018/8531-vehicle-service-provision-and-competency-verification-licens",
+    "pdf": "directives/2018/8531-vehicle-service-provision-and-competency-verification-licens/source.pdf",
+    "metadata": "directives/2018/8531-vehicle-service-provision-and-competency-verification-licens/metadata.json",
+    "text": "directives/2018/8531-vehicle-service-provision-and-competency-verification-licens/text.txt",
+    "content": "directives/2018/8531-vehicle-service-provision-and-competency-verification-licens/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:46.619Z",
+  "content": {
+    "file": "directives/2018/8531-vehicle-service-provision-and-competency-verification-licens/content.txt",
+    "chars": 1016
+  }
+}

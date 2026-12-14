@@ -1,0 +1,64 @@
+{
+  "id": 5491,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Repatriation of Remains, Conducting Burial Ceremonies, Handling Funeral Expenses, and Related Responsibilities for Our Citizens Who Passed Away Abroad (Directive No. 532/2013)",
+    "am": "በውጭ አገር ሕይወታቸው ያለፈ ዜጎቻችን አስክሬን አላላክ፣ የቀብር ስነ-ስርዓት አፈፃፀም፣ የመድህን ካሣ እና ተያያዥነተ  ያላቸውን ሌሎች ተግባራትን ለማከናወን የወጣ (መመሪያ ቁጥር 532/2013)"
+  },
+  "document_number": "532/2013",
+  "date": "2017-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-repatriation-of-remains-conducting-burial-ceremonies-handling-funeral-expenses-and-related-responsibilities-for-our-citizens-who-passed-away-abroad-directive-no-532-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-repatriation-of-remains-conducting-burial-ceremonies-handling-funeral-expenses-and-related-responsibilities-for-our-citizens-who-passed-away-abroad-directive-no-532-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/05/Directive-on-the-Repatriation-of-Remains-Conducting-Burial-Ceremonies-Handling-Funeral-Expenses-and-Related-Responsibilities-for-Our-Citizens-Who-Passed-Away-Abroad-Directive-No.-532-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Family Matters (Marriage, Divorce, Inheritance, Adoption)"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4450,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/05/Directive-on-the-Repatriation-of-Remains-Conducting-Burial-Ceremonies-Handling-Funeral-Expenses-and-Related-Responsibilities-for-Our-Citizens-Who-Passed-Away-Abroad-Directive-No.-532-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/5491-directive-on-the-repatriation-of-remains-conducting-burial-c/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 205769,
+    "sha256": "003d9512a3bfec6d6e0dc71ad37ffa831b421551fca8e8361f150bc97465faef"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5491,
+    "path": "/directives/directive-on-the-repatriation-of-remains-conducting-burial-ceremonies-handling-funeral-expenses-and-related-responsibilities-for-our-citizens-who-passed-away-abroad-directive-no-532-2013/",
+    "featured_media": 33945,
+    "modified": "2025-05-11T15:08:03"
+  },
+  "paths": {
+    "dir": "directives/2017/5491-directive-on-the-repatriation-of-remains-conducting-burial-c",
+    "pdf": "directives/2017/5491-directive-on-the-repatriation-of-remains-conducting-burial-c/source.pdf",
+    "metadata": "directives/2017/5491-directive-on-the-repatriation-of-remains-conducting-burial-c/metadata.json",
+    "text": "directives/2017/5491-directive-on-the-repatriation-of-remains-conducting-burial-c/text.txt",
+    "content": "directives/2017/5491-directive-on-the-repatriation-of-remains-conducting-burial-c/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:49.503Z",
+  "content": {
+    "file": "directives/2017/5491-directive-on-the-repatriation-of-remains-conducting-burial-c/content.txt",
+    "chars": 280
+  }
+}

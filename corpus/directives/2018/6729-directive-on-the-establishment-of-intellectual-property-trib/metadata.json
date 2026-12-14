@@ -1,0 +1,64 @@
+{
+  "id": 6729,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on The Establishment of Intellectual Property Tribunal (Directive No. 642/2013)",
+    "am": "የአዕምሮአዊ ንብረት ትሪቡናል ለማቋቋም የወጣ መመሪያ (መመሪያ ቁጥር 642/2013)"
+  },
+  "document_number": "642/2013",
+  "date": "2018-09-06",
+  "date_ethiopian": "ጳጉሜ 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-establishment-of-intellectual-property-tribunal-directive-no-642-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-establishment-of-intellectual-property-tribunal-directive-no-642-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/09/Directive-on-The-Establishment-of-Intellectual-Property-Tribunal-Directive-No.-642-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/09/Directive-on-The-Establishment-of-Intellectual-Property-Tribunal-Directive-No.-642-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/6729-directive-on-the-establishment-of-intellectual-property-trib/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5634467,
+    "sha256": "ef53a72964269f283e60f0b843a3346c66431f23640b0669a8aeee82795d9093"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6729,
+    "path": "/directives/directive-on-the-establishment-of-intellectual-property-tribunal-directive-no-642-2013/",
+    "featured_media": 33954,
+    "modified": "2025-05-11T15:18:26"
+  },
+  "paths": {
+    "dir": "directives/2018/6729-directive-on-the-establishment-of-intellectual-property-trib",
+    "pdf": "directives/2018/6729-directive-on-the-establishment-of-intellectual-property-trib/source.pdf",
+    "metadata": "directives/2018/6729-directive-on-the-establishment-of-intellectual-property-trib/metadata.json",
+    "text": "directives/2018/6729-directive-on-the-establishment-of-intellectual-property-trib/text.txt",
+    "content": "directives/2018/6729-directive-on-the-establishment-of-intellectual-property-trib/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:05.981Z",
+  "content": {
+    "file": "directives/2018/6729-directive-on-the-establishment-of-intellectual-property-trib/content.txt",
+    "chars": 521
+  }
+}

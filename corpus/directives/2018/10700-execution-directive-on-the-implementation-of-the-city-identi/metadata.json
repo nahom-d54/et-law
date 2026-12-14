@@ -1,0 +1,64 @@
+{
+  "id": 10700,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Execution Directive on the Implementation of the City Identification Competition (Directive No. 751/2013)",
+    "am": "የከተሞች ራስን የማስተዋወቅ ውድድር ማስፈጸሚያ መመሪያ ቁጥር 751/2013"
+  },
+  "document_number": "751/2013",
+  "date": "2018-09-18",
+  "date_ethiopian": "መስከረም 8፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/execution-directive-on-the-implementation-of-the-city-identification-competition-directive-no-751-2013/",
+    "canonical": "https://justice.gov.et/am/directives/execution-directive-on-the-implementation-of-the-city-identification-competition-directive-no-751-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/09/Execution-Directive-on-the-Implementation-of-the-City-Identification-Competition-Directive-No.-751-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4583,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/09/Execution-Directive-on-the-Implementation-of-the-City-Identification-Competition-Directive-No.-751-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/10700-execution-directive-on-the-implementation-of-the-city-identi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3351121,
+    "sha256": "b7023df5f5c2f81a4c97958c59511590ef7e5b6e2445e06a97926186db3a90a1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10700,
+    "path": "/directives/execution-directive-on-the-implementation-of-the-city-identification-competition-directive-no-751-2013/",
+    "featured_media": 34035,
+    "modified": "2025-05-11T21:09:22"
+  },
+  "paths": {
+    "dir": "directives/2018/10700-execution-directive-on-the-implementation-of-the-city-identi",
+    "pdf": "directives/2018/10700-execution-directive-on-the-implementation-of-the-city-identi/source.pdf",
+    "metadata": "directives/2018/10700-execution-directive-on-the-implementation-of-the-city-identi/metadata.json",
+    "text": "directives/2018/10700-execution-directive-on-the-implementation-of-the-city-identi/text.txt",
+    "content": "directives/2018/10700-execution-directive-on-the-implementation-of-the-city-identi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:09.653Z",
+  "content": {
+    "file": "directives/2018/10700-execution-directive-on-the-implementation-of-the-city-identi/content.txt",
+    "chars": 825
+  }
+}

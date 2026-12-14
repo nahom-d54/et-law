@@ -1,0 +1,64 @@
+{
+  "id": 2032,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Commercial/Organizational Housing Rental Request (Directive No. 454/2013)",
+    "am": "የንግድ/ድርጅት ቤቶች ኪራይ ትመና (መመሪያ ቁጥር 454/2013)"
+  },
+  "document_number": "454/2013",
+  "date": "2018-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/commercial-organizational-housing-rental-request-directive-no-454-2013/",
+    "canonical": "https://justice.gov.et/am/directives/commercial-organizational-housing-rental-request-directive-no-454-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/09/Commercial-or-Organizational-Housing-Rental-Request-Directive-No.-4542013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/09/Commercial-or-Organizational-Housing-Rental-Request-Directive-No.-4542013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/2032-commercial-organizational-housing-rental-request-directive-n/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 345214,
+    "sha256": "cba4ebf27b26c4c5363d902fd14166f07e285c9224111a3085573a4dbe2dbd27"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 2032,
+    "path": "/directives/commercial-organizational-housing-rental-request-directive-no-454-2013/",
+    "featured_media": 32189,
+    "modified": "2025-05-05T13:46:18"
+  },
+  "paths": {
+    "dir": "directives/2018/2032-commercial-organizational-housing-rental-request-directive-n",
+    "pdf": "directives/2018/2032-commercial-organizational-housing-rental-request-directive-n/source.pdf",
+    "metadata": "directives/2018/2032-commercial-organizational-housing-rental-request-directive-n/metadata.json",
+    "text": "directives/2018/2032-commercial-organizational-housing-rental-request-directive-n/text.txt",
+    "content": "directives/2018/2032-commercial-organizational-housing-rental-request-directive-n/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:09.106Z",
+  "content": {
+    "file": "directives/2018/2032-commercial-organizational-housing-rental-request-directive-n/content.txt",
+    "chars": 648
+  }
+}

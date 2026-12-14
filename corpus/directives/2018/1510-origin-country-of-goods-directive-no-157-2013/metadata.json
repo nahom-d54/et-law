@@ -1,0 +1,64 @@
+{
+  "id": 1510,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Goods Version Country Determination Guide (Directive No. 157/2013)",
+    "am": "የዕቃዎች የስሪት አገር አወሳሰን መመሪያ ቁጥር 157/2013"
+  },
+  "document_number": "157/2013",
+  "date": "2018-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/origin-country-of-goods-directive-no-157-2013/",
+    "canonical": "https://justice.gov.et/am/directives/origin-country-of-goods-directive-no-157-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/03/Goods-Version-Country-Determination-Guide-Directive-No.-157-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/03/Goods-Version-Country-Determination-Guide-Directive-No.-157-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1510-origin-country-of-goods-directive-no-157-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 35504564,
+    "sha256": "5db3b45aa11fb21f052e45557b424222d777a709e49d31a22490ef0622e5002a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1510,
+    "path": "/directives/origin-country-of-goods-directive-no-157-2013/",
+    "featured_media": 23486,
+    "modified": "2025-04-10T00:31:09"
+  },
+  "paths": {
+    "dir": "directives/2018/1510-origin-country-of-goods-directive-no-157-2013",
+    "pdf": "directives/2018/1510-origin-country-of-goods-directive-no-157-2013/source.pdf",
+    "metadata": "directives/2018/1510-origin-country-of-goods-directive-no-157-2013/metadata.json",
+    "text": "directives/2018/1510-origin-country-of-goods-directive-no-157-2013/text.txt",
+    "content": "directives/2018/1510-origin-country-of-goods-directive-no-157-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:47.504Z",
+  "content": {
+    "file": "directives/2018/1510-origin-country-of-goods-directive-no-157-2013/content.txt",
+    "chars": 540
+  }
+}

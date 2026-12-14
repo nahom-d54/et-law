@@ -1,0 +1,64 @@
+{
+  "id": 1592,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "List of Non-Commercial Personal Appliances Guidelines (Directive No. 239/2013)",
+    "am": "ለንግድ የማይውሉ የግል መገልገያ ዕቃዎችን ዝርዝር ለመወሰን የወጣ መመሪያ ቁጥር 239/2013"
+  },
+  "document_number": "239/2013",
+  "date": "2018-01-01",
+  "date_ethiopian": "ጥር 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/list-of-non-commercial-personal-appliances-guidelines-directive-no-239-2013/",
+    "canonical": "https://justice.gov.et/am/directives/list-of-non-commercial-personal-appliances-guidelines-directive-no-239-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/01/List-of-Non-Commercial-Personal-Appliances-Guidelines-Directive-No.-239-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/01/List-of-Non-Commercial-Personal-Appliances-Guidelines-Directive-No.-239-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1592-list-of-non-commercial-personal-appliances-guidelines-direct/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 691807,
+    "sha256": "2551ae25d83cf19f06da652c99701f913806b97cd9243ebda55b87dc89dad95d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1592,
+    "path": "/directives/list-of-non-commercial-personal-appliances-guidelines-directive-no-239-2013/",
+    "featured_media": 34512,
+    "modified": "2025-05-13T09:18:35"
+  },
+  "paths": {
+    "dir": "directives/2018/1592-list-of-non-commercial-personal-appliances-guidelines-direct",
+    "pdf": "directives/2018/1592-list-of-non-commercial-personal-appliances-guidelines-direct/source.pdf",
+    "metadata": "directives/2018/1592-list-of-non-commercial-personal-appliances-guidelines-direct/metadata.json",
+    "text": "directives/2018/1592-list-of-non-commercial-personal-appliances-guidelines-direct/text.txt",
+    "content": "directives/2018/1592-list-of-non-commercial-personal-appliances-guidelines-direct/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:39.653Z",
+  "content": {
+    "file": "directives/2018/1592-list-of-non-commercial-personal-appliances-guidelines-direct/content.txt",
+    "chars": 683
+  }
+}

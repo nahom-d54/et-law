@@ -1,0 +1,64 @@
+{
+  "id": 1511,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Estimated Tax Calculation Implementation Directive No. 158/2013",
+    "am": "የግምት ታክስ ስሌት አፈጻጸም መመሪያ ቁጥር 158/2013"
+  },
+  "document_number": "158/2013",
+  "date": "2018-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/estimated-tax-calculation-implementation-directive-no-158-2013/",
+    "canonical": "https://justice.gov.et/am/directives/estimated-tax-calculation-implementation-directive-no-158-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/08/Estimated-Tax-Calculation-Implementation-Directive-No.-158-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/08/Estimated-Tax-Calculation-Implementation-Directive-No.-158-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1511-estimated-tax-calculation-implementation-directive-no-158-20/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 18973686,
+    "sha256": "e037b01e5bfe3c1f8ce7ada45a3da642ca9f863e32b9fefe74dc1f929ef9f49a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1511,
+    "path": "/directives/estimated-tax-calculation-implementation-directive-no-158-2013/",
+    "featured_media": 23495,
+    "modified": "2025-04-10T00:43:21"
+  },
+  "paths": {
+    "dir": "directives/2018/1511-estimated-tax-calculation-implementation-directive-no-158-20",
+    "pdf": "directives/2018/1511-estimated-tax-calculation-implementation-directive-no-158-20/source.pdf",
+    "metadata": "directives/2018/1511-estimated-tax-calculation-implementation-directive-no-158-20/metadata.json",
+    "text": "directives/2018/1511-estimated-tax-calculation-implementation-directive-no-158-20/text.txt",
+    "content": "directives/2018/1511-estimated-tax-calculation-implementation-directive-no-158-20/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:00.534Z",
+  "content": {
+    "file": "directives/2018/1511-estimated-tax-calculation-implementation-directive-no-158-20/content.txt",
+    "chars": 451
+  }
+}

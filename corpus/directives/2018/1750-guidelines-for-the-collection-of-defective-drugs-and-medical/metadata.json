@@ -1,0 +1,64 @@
+{
+  "id": 1750,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Collection of Defective Drugs and Medical Equipment (Directive No. 392/2013)",
+    "am": "ጉድለት የተገኘበት መድኃኒት እና የህክምና መሳሪያ አሰባሰብ መመሪያ ቁጥር 392/2013"
+  },
+  "document_number": "392/2013",
+  "date": "2018-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-collection-of-defective-drugs-and-medical-equipment-directive-no-392-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-collection-of-defective-drugs-and-medical-equipment-directive-no-392-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/07/Guidelines-for-the-Collection-of-Defective-Drugs-and-Medical-Equipment-Directive-No.-392-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/07/Guidelines-for-the-Collection-of-Defective-Drugs-and-Medical-Equipment-Directive-No.-392-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1750-guidelines-for-the-collection-of-defective-drugs-and-medical/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 293108,
+    "sha256": "c3c49b52d607f58ca049ae4ffe850bc091994e60807422296a14dd7427e8602a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1750,
+    "path": "/directives/guidelines-for-the-collection-of-defective-drugs-and-medical-equipment-directive-no-392-2013/",
+    "featured_media": 13729,
+    "modified": "2025-04-03T05:37:27"
+  },
+  "paths": {
+    "dir": "directives/2018/1750-guidelines-for-the-collection-of-defective-drugs-and-medical",
+    "pdf": "directives/2018/1750-guidelines-for-the-collection-of-defective-drugs-and-medical/source.pdf",
+    "metadata": "directives/2018/1750-guidelines-for-the-collection-of-defective-drugs-and-medical/metadata.json",
+    "text": "directives/2018/1750-guidelines-for-the-collection-of-defective-drugs-and-medical/text.txt",
+    "content": "directives/2018/1750-guidelines-for-the-collection-of-defective-drugs-and-medical/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:58.786Z",
+  "content": {
+    "file": "directives/2018/1750-guidelines-for-the-collection-of-defective-drugs-and-medical/content.txt",
+    "chars": 873
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1398,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Government Offices Childcare Procedure Directive No. 47/2013",
+    "am": "የፌዴራል የመንግስት መስሪያ ቤቶች የህፃናት ማቆያ የአሰራር (መመሪያ ቁጥር 47/2013)"
+  },
+  "document_number": "47/2013",
+  "date": "2018-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-government-offices-childcare-procedure-guideline-no-47-2013/",
+    "canonical": "https://justice.gov.et/am/directives/federal-government-offices-childcare-procedure-guideline-no-47-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/07/Federal-Government-Offices-Childcare-Procedure-Directive-No.-47-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor and Social Affairs",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4357,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/07/Federal-Government-Offices-Childcare-Procedure-Directive-No.-47-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1398-federal-government-offices-childcare-procedure-guideline-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 352959,
+    "sha256": "58362bb6661cc24a8378ceb477541fad150e21b47fc682423ef895ba7a32b45d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1398,
+    "path": "/directives/federal-government-offices-childcare-procedure-guideline-no-47-2013/",
+    "featured_media": 20111,
+    "modified": "2025-04-03T16:03:12"
+  },
+  "paths": {
+    "dir": "directives/2018/1398-federal-government-offices-childcare-procedure-guideline-no",
+    "pdf": "directives/2018/1398-federal-government-offices-childcare-procedure-guideline-no/source.pdf",
+    "metadata": "directives/2018/1398-federal-government-offices-childcare-procedure-guideline-no/metadata.json",
+    "text": "directives/2018/1398-federal-government-offices-childcare-procedure-guideline-no/text.txt",
+    "content": "directives/2018/1398-federal-government-offices-childcare-procedure-guideline-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:57.902Z",
+  "content": {
+    "file": "directives/2018/1398-federal-government-offices-childcare-procedure-guideline-no/content.txt",
+    "chars": 635
+  }
+}

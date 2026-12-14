@@ -1,0 +1,62 @@
+{
+  "id": 1595,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Implement the Public-Private Partnership Proclamation (Directive No. 242/2013)",
+    "am": "የመንግስትና የግል አጋርነት አዋጅ ለማስፈጸም የወጣ መመሪያ ቁጥር 242/2013"
+  },
+  "document_number": "242/2013",
+  "date": "2018-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-implement-the-public-private-partnership-proclamation-directive-no-242-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-implement-the-public-private-partnership-proclamation-directive-no-242-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/02/Guidelines-Issued-to-Implement-the-Public-Private-Partnership-Proclamation-Directive-No.-242-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4439,
+      4443,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/02/Guidelines-Issued-to-Implement-the-Public-Private-Partnership-Proclamation-Directive-No.-242-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1595-guidelines-issued-to-implement-the-public-private-partnershi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1015480,
+    "sha256": "aa2ea692af41b1d26b56637bdccf86d09f487e545faab5bfc5762a2470de9714"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1595,
+    "path": "/directives/guidelines-issued-to-implement-the-public-private-partnership-proclamation-directive-no-242-2013/",
+    "featured_media": 13692,
+    "modified": "2025-04-03T04:53:23"
+  },
+  "paths": {
+    "dir": "directives/2018/1595-guidelines-issued-to-implement-the-public-private-partnershi",
+    "pdf": "directives/2018/1595-guidelines-issued-to-implement-the-public-private-partnershi/source.pdf",
+    "metadata": "directives/2018/1595-guidelines-issued-to-implement-the-public-private-partnershi/metadata.json",
+    "text": "directives/2018/1595-guidelines-issued-to-implement-the-public-private-partnershi/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:25:44.016Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": 8610,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Assessment and Verification of Professional Competency for Small and Medium-Scale Construction Industry Professionals in the Building Construction Sub-Sector (Directive No. 696/2013)",
+    "am": "የኮንስትራክሽን ኢንዱስትሪ የህንፃ ግንባታ ንዑስ ዘርፍ አነስተኛና መለስተኛ ባለሙያዎች የሙያ ብቃት ምዘና ማረጋገጫ መመሪያ ቁጥር 696/2013"
+  },
+  "document_number": "696/2013",
+  "date": "2017-04-10",
+  "date_ethiopian": "ሚያዚያ 2፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/assessment-and-verification-of-professional-competency-for-small-and-medium-scale-construction-industry-professionals-in-the-building-construction-sub-sector-directive-no-696-2013/",
+    "canonical": "https://justice.gov.et/am/directives/assessment-and-verification-of-professional-competency-for-small-and-medium-scale-construction-industry-professionals-in-the-building-construction-sub-sector-directive-no-696-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/04/Assessment-and-Verification-of-Professional-Competency-for-Small-and-Medium-Scale-Construction-Industry-Professionals-in-the-Building-Construction-Sub-Sector-Directive-No.-696-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Development",
+      "Entrepreneurship & Small Business Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4560,
+      4586,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/04/Assessment-and-Verification-of-Professional-Competency-for-Small-and-Medium-Scale-Construction-Industry-Professionals-in-the-Building-Construction-Sub-Sector-Directive-No.-696-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/8610-assessment-and-verification-of-professional-competency-for-s/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4551624,
+    "sha256": "f8dd7b0a20e31089c441026d699e93fd9e356828ca851e8f88895dac0306cddd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8610,
+    "path": "/directives/assessment-and-verification-of-professional-competency-for-small-and-medium-scale-construction-industry-professionals-in-the-building-construction-sub-sector-directive-no-696-2013/",
+    "featured_media": 34666,
+    "modified": "2025-05-14T11:38:55"
+  },
+  "paths": {
+    "dir": "directives/2017/8610-assessment-and-verification-of-professional-competency-for-s",
+    "pdf": "directives/2017/8610-assessment-and-verification-of-professional-competency-for-s/source.pdf",
+    "metadata": "directives/2017/8610-assessment-and-verification-of-professional-competency-for-s/metadata.json",
+    "text": "directives/2017/8610-assessment-and-verification-of-professional-competency-for-s/text.txt",
+    "content": "directives/2017/8610-assessment-and-verification-of-professional-competency-for-s/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:49.341Z",
+  "content": {
+    "file": "directives/2017/8610-assessment-and-verification-of-professional-competency-for-s/content.txt",
+    "chars": 898
+  }
+}

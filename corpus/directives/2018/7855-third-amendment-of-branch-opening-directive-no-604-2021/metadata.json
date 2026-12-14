@@ -1,0 +1,66 @@
+{
+  "id": 7855,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Third Amendment of Branch Opening Directive No.604/2021",
+    "am": "ሦስተኛው የቅርንጫፍ መክፈቻ ማሻሻያ መመሪያ ቁጥር 604/2021"
+  },
+  "document_number": "604/2021",
+  "date": "2018-08-29",
+  "date_ethiopian": "ነሃሴ 23፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/third-amendment-of-branch-opening-directive-no-604-2021/",
+    "canonical": "https://justice.gov.et/am/directives/third-amendment-of-branch-opening-directive-no-604-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/08/Third-Amendment-of-Branch-Opening-Directive-No.604-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4770,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/08/Third-Amendment-of-Branch-Opening-Directive-No.604-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2018/7855-third-amendment-of-branch-opening-directive-no-604-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1179098,
+    "sha256": "bb70638127688bb8fc232c3975aac21371d6316e240c063a3affaf1da7165386"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7855,
+    "path": "/directives/third-amendment-of-branch-opening-directive-no-604-2021/",
+    "featured_media": 33840,
+    "modified": "2025-05-10T23:51:37"
+  },
+  "paths": {
+    "dir": "directives/2018/7855-third-amendment-of-branch-opening-directive-no-604-2021",
+    "pdf": "directives/2018/7855-third-amendment-of-branch-opening-directive-no-604-2021/source.pdf",
+    "metadata": "directives/2018/7855-third-amendment-of-branch-opening-directive-no-604-2021/metadata.json",
+    "text": "directives/2018/7855-third-amendment-of-branch-opening-directive-no-604-2021/text.txt",
+    "content": "directives/2018/7855-third-amendment-of-branch-opening-directive-no-604-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:02.326Z",
+  "content": {
+    "file": "directives/2018/7855-third-amendment-of-branch-opening-directive-no-604-2021/content.txt",
+    "chars": 438
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1411,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amended Foreign Exchange Surrender Requirements of Banks (Directive No. 59/2020)",
+    "am": "የተሻሻለው የባንኮች የውጭ ምንዛሬ የማስረከብ መስፈርቶች (መመሪያ ቁጥር 59/2020)"
+  },
+  "document_number": "59/2020",
+  "date": "2018-08-28",
+  "date_ethiopian": "ነሐሴ 22፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amended-foreign-exchange-surrender-requirements-of-banks-directive-no-59-2020/",
+    "canonical": "https://justice.gov.et/am/directives/amended-foreign-exchange-surrender-requirements-of-banks-directive-no-59-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/08/Modified-Foreign-Exchange-Surrender-Requirements-of-Banks-Directive-No.-59-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/08/Modified-Foreign-Exchange-Surrender-Requirements-of-Banks-Directive-No.-59-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1411-amended-foreign-exchange-surrender-requirements-of-banks-dir/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 629045,
+    "sha256": "b0c6299231a8b9f72c033011392b207263e2584ef6e206d11d68c5a50f5068b1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1411,
+    "path": "/directives/amended-foreign-exchange-surrender-requirements-of-banks-directive-no-59-2020/",
+    "featured_media": 13596,
+    "modified": "2025-04-03T04:05:50"
+  },
+  "paths": {
+    "dir": "directives/2018/1411-amended-foreign-exchange-surrender-requirements-of-banks-dir",
+    "pdf": "directives/2018/1411-amended-foreign-exchange-surrender-requirements-of-banks-dir/source.pdf",
+    "metadata": "directives/2018/1411-amended-foreign-exchange-surrender-requirements-of-banks-dir/metadata.json",
+    "text": "directives/2018/1411-amended-foreign-exchange-surrender-requirements-of-banks-dir/text.txt",
+    "content": "directives/2018/1411-amended-foreign-exchange-surrender-requirements-of-banks-dir/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:01.833Z",
+  "content": {
+    "file": "directives/2018/1411-amended-foreign-exchange-surrender-requirements-of-banks-dir/content.txt",
+    "chars": 546
+  }
+}

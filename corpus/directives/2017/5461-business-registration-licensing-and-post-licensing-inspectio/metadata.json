@@ -1,0 +1,64 @@
+{
+  "id": 5461,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Business Registration, Licensing, And Post-Licensing Inspection (Directive No. 528/2013)",
+    "am": "የንግድ ምዝገባ፣ ፈቃድ እና ድህረ ፈቃድ ኢንስፔክሽን (መመሪያ ቁጥር 528/2013)"
+  },
+  "document_number": "528/2013",
+  "date": "2017-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/business-registration-licensing-and-post-licensing-inspection-directive-no-528-2013/",
+    "canonical": "https://justice.gov.et/am/directives/business-registration-licensing-and-post-licensing-inspection-directive-no-528-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/03/Business-Registration-Licensing-And-Post-Licensing-Inspection-Directive-No.-528-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/03/Business-Registration-Licensing-And-Post-Licensing-Inspection-Directive-No.-528-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/5461-business-registration-licensing-and-post-licensing-inspectio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 9053740,
+    "sha256": "70aba6a242b10cab95d187a577ae689eda5c92a56aaed0a9202b3a5926f6da8e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5461,
+    "path": "/directives/business-registration-licensing-and-post-licensing-inspection-directive-no-528-2013/",
+    "featured_media": 33760,
+    "modified": "2025-05-10T19:29:41"
+  },
+  "paths": {
+    "dir": "directives/2017/5461-business-registration-licensing-and-post-licensing-inspectio",
+    "pdf": "directives/2017/5461-business-registration-licensing-and-post-licensing-inspectio/source.pdf",
+    "metadata": "directives/2017/5461-business-registration-licensing-and-post-licensing-inspectio/metadata.json",
+    "text": "directives/2017/5461-business-registration-licensing-and-post-licensing-inspectio/text.txt",
+    "content": "directives/2017/5461-business-registration-licensing-and-post-licensing-inspectio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:46.856Z",
+  "content": {
+    "file": "directives/2017/5461-business-registration-licensing-and-post-licensing-inspectio/content.txt",
+    "chars": 246
+  }
+}

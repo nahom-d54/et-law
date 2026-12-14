@@ -1,0 +1,66 @@
+{
+  "id": 1855,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Educational Equipment Manufacturing and Distribution Organization Board of Directors and Management Members Incentive Payment Guidelines (Directive No. 497/2013)",
+    "am": "የትምህርት መሣሪያዎች ማምረቻና ማከፋፈያ ድርጅት የስራ አመራር ቦርድ እና የማኔጅመንት አባላት የማበረታቻ ክፍያ መመሪያ ቁጥር 497/2013"
+  },
+  "document_number": "497/2013",
+  "date": "2018-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/educational-equipment-manufacturing-and-distribution-organization-board-of-directors-and-management-members-incentive-payment-guidelines-directive-no-497-2013/",
+    "canonical": "https://justice.gov.et/am/directives/educational-equipment-manufacturing-and-distribution-organization-board-of-directors-and-management-members-incentive-payment-guidelines-directive-no-497-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/07/Educational-Equipment-Manufacturing-and-Distribution-Organization-Board-of-Directors-and-Management-Members-Incentive-Payment-Guidelines-Directive-No.-497-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/07/Educational-Equipment-Manufacturing-and-Distribution-Organization-Board-of-Directors-and-Management-Members-Incentive-Payment-Guidelines-Directive-No.-497-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1855-educational-equipment-manufacturing-and-distribution-organiz/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1426269,
+    "sha256": "5374aa10c900a22c1d4cf445eebd7ca11a18bd95c185e390fe7912290d5b3e3b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1855,
+    "path": "/directives/educational-equipment-manufacturing-and-distribution-organization-board-of-directors-and-management-members-incentive-payment-guidelines-directive-no-497-2013/",
+    "featured_media": 31758,
+    "modified": "2025-05-04T18:15:33"
+  },
+  "paths": {
+    "dir": "directives/2018/1855-educational-equipment-manufacturing-and-distribution-organiz",
+    "pdf": "directives/2018/1855-educational-equipment-manufacturing-and-distribution-organiz/source.pdf",
+    "metadata": "directives/2018/1855-educational-equipment-manufacturing-and-distribution-organiz/metadata.json",
+    "text": "directives/2018/1855-educational-equipment-manufacturing-and-distribution-organiz/text.txt",
+    "content": "directives/2018/1855-educational-equipment-manufacturing-and-distribution-organiz/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:59.464Z",
+  "content": {
+    "file": "directives/2018/1855-educational-equipment-manufacturing-and-distribution-organiz/content.txt",
+    "chars": 1574
+  }
+}

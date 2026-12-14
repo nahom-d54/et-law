@@ -1,0 +1,66 @@
+{
+  "id": 1769,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Performance of Health Professionals in the Point Assessment Method (Directive No. 411/2013)",
+    "am": "የጤና ባለሙያዎች በነጥብ ምዘና ዘዴ የድልድል አፈጻጸም መመሪያ ቁጥር 411/2013"
+  },
+  "document_number": "411/2013",
+  "date": "2018-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-performance-of-health-professionals-in-the-point-assessment-method-directive-no-411-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-performance-of-health-professionals-in-the-point-assessment-method-directive-no-411-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/07/Guidelines-for-the-Performance-of-Health-Professionals-in-the-Point-Assessment-Method-Directive-No.-411-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/07/Guidelines-for-the-Performance-of-Health-Professionals-in-the-Point-Assessment-Method-Directive-No.-411-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1769-guidelines-for-the-performance-of-health-professionals-in-th/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 560327,
+    "sha256": "923f72671a2d04d009fd2caa4bdf1c168b28aa0588b5164d0d817fa6a04842be"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1769,
+    "path": "/directives/guidelines-for-the-performance-of-health-professionals-in-the-point-assessment-method-directive-no-411-2013/",
+    "featured_media": 6767,
+    "modified": "2025-04-30T11:02:56"
+  },
+  "paths": {
+    "dir": "directives/2018/1769-guidelines-for-the-performance-of-health-professionals-in-th",
+    "pdf": "directives/2018/1769-guidelines-for-the-performance-of-health-professionals-in-th/source.pdf",
+    "metadata": "directives/2018/1769-guidelines-for-the-performance-of-health-professionals-in-th/metadata.json",
+    "text": "directives/2018/1769-guidelines-for-the-performance-of-health-professionals-in-th/text.txt",
+    "content": "directives/2018/1769-guidelines-for-the-performance-of-health-professionals-in-th/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:59.408Z",
+  "content": {
+    "file": "directives/2018/1769-guidelines-for-the-performance-of-health-professionals-in-th/content.txt",
+    "chars": 878
+  }
+}

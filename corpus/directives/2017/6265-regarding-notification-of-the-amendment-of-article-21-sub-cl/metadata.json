@@ -1,0 +1,60 @@
+{
+  "id": 6265,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Regarding Notification of the Amendment of Article 21 Sub-Clause (3) of Directive No. 589/2013",
+    "am": "የመመሪያ ቁጥር 589/2013 አንቀጽ 21 ንዑስ አንቀጽ(3) መሻሻሉን ስለማሳወቅ"
+  },
+  "document_number": "589/2013",
+  "date": "2017-01-12",
+  "date_ethiopian": "ጥር 4፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/regarding-notification-of-the-amendment-of-article-21-sub-clause-3-of-directive-no-589-2013/",
+    "canonical": "https://justice.gov.et/am/directives/regarding-notification-of-the-amendment-of-article-21-sub-clause-3-of-directive-no-589-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/01/Regarding-Notification-of-the-Amendment-of-Article-21-Sub-Clause-3-of-Directive-No.-589-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/01/Regarding-Notification-of-the-Amendment-of-Article-21-Sub-Clause-3-of-Directive-No.-589-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/6265-regarding-notification-of-the-amendment-of-article-21-sub-cl/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 11513523,
+    "sha256": "4a36b01494e8ba7291b0ba6fe1246ab5684bb7e63e53d22f1dca0c92afdd30ff"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6265,
+    "path": "/directives/regarding-notification-of-the-amendment-of-article-21-sub-clause-3-of-directive-no-589-2013/",
+    "featured_media": 33823,
+    "modified": "2025-05-10T23:29:43"
+  },
+  "paths": {
+    "dir": "directives/2017/6265-regarding-notification-of-the-amendment-of-article-21-sub-cl",
+    "pdf": "directives/2017/6265-regarding-notification-of-the-amendment-of-article-21-sub-cl/source.pdf",
+    "metadata": "directives/2017/6265-regarding-notification-of-the-amendment-of-article-21-sub-cl/metadata.json",
+    "text": "directives/2017/6265-regarding-notification-of-the-amendment-of-article-21-sub-cl/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:24:44.903Z"
+}

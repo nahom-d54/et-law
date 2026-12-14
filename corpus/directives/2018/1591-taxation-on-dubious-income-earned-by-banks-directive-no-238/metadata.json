@@ -1,0 +1,66 @@
+{
+  "id": 1591,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Taxation on Dubious Income Earned by Banks (Directive No. 238/2013)",
+    "am": "ባንኮች ባገኙት ንፋስ አመጣሽ ገቢ ላይ ግብር የሚከፈልበትን ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 238/2013"
+  },
+  "document_number": "238/2013",
+  "date": "2018-01-01",
+  "date_ethiopian": "ጥር 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/taxation-on-dubious-income-earned-by-banks-directive-no-238-2013/",
+    "canonical": "https://justice.gov.et/am/directives/taxation-on-dubious-income-earned-by-banks-directive-no-238-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/01/Taxation-on-Dubious-Income-Earned-by-Banks-Directive-No.-238-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4492,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/01/Taxation-on-Dubious-Income-Earned-by-Banks-Directive-No.-238-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1591-taxation-on-dubious-income-earned-by-banks-directive-no-238/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 342408,
+    "sha256": "c52b52435ebee076b8b399f6f6cadb1e3a687e7c2af53ba4f2c1f9120b2be1b2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1591,
+    "path": "/directives/taxation-on-dubious-income-earned-by-banks-directive-no-238-2013/",
+    "featured_media": 13686,
+    "modified": "2025-04-03T04:52:50"
+  },
+  "paths": {
+    "dir": "directives/2018/1591-taxation-on-dubious-income-earned-by-banks-directive-no-238",
+    "pdf": "directives/2018/1591-taxation-on-dubious-income-earned-by-banks-directive-no-238/source.pdf",
+    "metadata": "directives/2018/1591-taxation-on-dubious-income-earned-by-banks-directive-no-238/metadata.json",
+    "text": "directives/2018/1591-taxation-on-dubious-income-earned-by-banks-directive-no-238/text.txt",
+    "content": "directives/2018/1591-taxation-on-dubious-income-earned-by-banks-directive-no-238/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:37.893Z",
+  "content": {
+    "file": "directives/2018/1591-taxation-on-dubious-income-earned-by-banks-directive-no-238/content.txt",
+    "chars": 367
+  }
+}

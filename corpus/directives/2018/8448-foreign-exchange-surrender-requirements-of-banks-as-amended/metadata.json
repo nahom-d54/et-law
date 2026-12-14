@@ -1,0 +1,64 @@
+{
+  "id": 8448,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Foreign Exchange Surrender Requirements of Banks (As Amended) Directive No. 611/2021",
+    "am": "የባንኮች የውጭ ምንዛሬ አቅርቦት መስፈርቶች (እንደተሻሻለው) መመሪያ ቁጥር 611/2021"
+  },
+  "document_number": "611/2021",
+  "date": "2018-08-29",
+  "date_ethiopian": "ነሃሴ 23፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/foreign-exchange-surrender-requirements-of-banks-as-amended-directive-no-611-2021/",
+    "canonical": "https://justice.gov.et/am/directives/foreign-exchange-surrender-requirements-of-banks-as-amended-directive-no-611-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/08/Foreign-Exchange-Surrender-Requirements-of-Banks-As-Amended-Directive-No.-611-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/08/Foreign-Exchange-Surrender-Requirements-of-Banks-As-Amended-Directive-No.-611-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2018/8448-foreign-exchange-surrender-requirements-of-banks-as-amended/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 633150,
+    "sha256": "7c9e15b2fe49707012ac418d869771f1577c69cb68dc9221aeaf2bb8ec53563e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8448,
+    "path": "/directives/foreign-exchange-surrender-requirements-of-banks-as-amended-directive-no-611-2021/",
+    "featured_media": 33851,
+    "modified": "2025-05-11T00:02:37"
+  },
+  "paths": {
+    "dir": "directives/2018/8448-foreign-exchange-surrender-requirements-of-banks-as-amended",
+    "pdf": "directives/2018/8448-foreign-exchange-surrender-requirements-of-banks-as-amended/source.pdf",
+    "metadata": "directives/2018/8448-foreign-exchange-surrender-requirements-of-banks-as-amended/metadata.json",
+    "text": "directives/2018/8448-foreign-exchange-surrender-requirements-of-banks-as-amended/text.txt",
+    "content": "directives/2018/8448-foreign-exchange-surrender-requirements-of-banks-as-amended/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:02.433Z",
+  "content": {
+    "file": "directives/2018/8448-foreign-exchange-surrender-requirements-of-banks-as-amended/content.txt",
+    "chars": 452
+  }
+}

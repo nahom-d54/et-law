@@ -1,0 +1,66 @@
+{
+  "id": 1869,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Post Privatization Support and Performance Monitoring Procedure Manual for the Investment Administration and Privatization Directorate Under the Corporate Finance and Administration Sector (Directive No. 511/2013)",
+    "am": "በኮርፖሬት ፋይናንስና አስተዳደር ዘርፍ የኢንቨስትመንት አስተዳደር እና ፕራይቬታይዜሽን ዳይሬክቶሬት የድህረ ፕራይቬታይዜሽን ድጋፍና አፈጻጸም ክትትል አሰራር ማንዋል (መመሪያ ቁጥር 511/2013)"
+  },
+  "document_number": "511/2013",
+  "date": "2018-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/post-privatization-support-and-performance-monitoring-procedure-manual-for-the-investment-administration-and-privatization-directorate-under-the-corporate-finance-and-sector-directive-no-511-2013/",
+    "canonical": "https://justice.gov.et/am/directives/post-privatization-support-and-performance-monitoring-procedure-manual-for-the-investment-administration-and-privatization-directorate-under-the-corporate-finance-and-sector-directive-no-511-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/10/511-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/10/511-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1869-post-privatization-support-and-performance-monitoring-proced/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 402246,
+    "sha256": "7dc0426ce61e29d40f2a5d0cd3356db8cab4e3490d30c8cc4e9625139e1dee5a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1869,
+    "path": "/directives/post-privatization-support-and-performance-monitoring-procedure-manual-for-the-investment-administration-and-privatization-directorate-under-the-corporate-finance-and-sector-directive-no-511-2013/",
+    "featured_media": 33364,
+    "modified": "2025-05-08T08:53:41"
+  },
+  "paths": {
+    "dir": "directives/2018/1869-post-privatization-support-and-performance-monitoring-proced",
+    "pdf": "directives/2018/1869-post-privatization-support-and-performance-monitoring-proced/source.pdf",
+    "metadata": "directives/2018/1869-post-privatization-support-and-performance-monitoring-proced/metadata.json",
+    "text": "directives/2018/1869-post-privatization-support-and-performance-monitoring-proced/text.txt",
+    "content": "directives/2018/1869-post-privatization-support-and-performance-monitoring-proced/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:11.913Z",
+  "content": {
+    "file": "directives/2018/1869-post-privatization-support-and-performance-monitoring-proced/content.txt",
+    "chars": 741
+  }
+}

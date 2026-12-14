@@ -1,0 +1,66 @@
+{
+  "id": 6174,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Regulate the Recruitment, Employment, and Development System of Local Teachers in Government Higher Education Institutions (Directive No. 580/2013)",
+    "am": "በመንግስት ከፍተኛ ትምህርት ተቋማት የሀገር ውስጥ መምህራን ምልመላ፣ ቅጥርና ልማት ሥርዓት ለመደንገግ የወጣ መመሪያ ቁጥር 580/2013"
+  },
+  "document_number": "580/2013",
+  "date": "2018-11-20",
+  "date_ethiopian": "ሕዳር 11፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-regulate-the-recruitment-employment-and-development-system-of-local-teachers-in-government-higher-education-institutions-directive-number-580-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-regulate-the-recruitment-employment-and-development-system-of-local-teachers-in-government-higher-education-institutions-directive-number-580-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/11/Guidelines-Issued-to-Regulate-the-Recruitment-Employment-and-Development-System-of-Local-Teachers-in-Government-Higher-Education-Institutions-Directive-Number-580-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/11/Guidelines-Issued-to-Regulate-the-Recruitment-Employment-and-Development-System-of-Local-Teachers-in-Government-Higher-Education-Institutions-Directive-Number-580-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2018/6174-guidelines-issued-to-regulate-the-recruitment-employment-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4571659,
+    "sha256": "e6bbf832640ba8aa78cc61d8da00a9d0df5270f295892027279afa943808f738"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6174,
+    "path": "/directives/guidelines-issued-to-regulate-the-recruitment-employment-and-development-system-of-local-teachers-in-government-higher-education-institutions-directive-number-580-2013/",
+    "featured_media": 33813,
+    "modified": "2025-05-10T21:27:01"
+  },
+  "paths": {
+    "dir": "directives/2018/6174-guidelines-issued-to-regulate-the-recruitment-employment-and",
+    "pdf": "directives/2018/6174-guidelines-issued-to-regulate-the-recruitment-employment-and/source.pdf",
+    "metadata": "directives/2018/6174-guidelines-issued-to-regulate-the-recruitment-employment-and/metadata.json",
+    "text": "directives/2018/6174-guidelines-issued-to-regulate-the-recruitment-employment-and/text.txt",
+    "content": "directives/2018/6174-guidelines-issued-to-regulate-the-recruitment-employment-and/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:15.689Z",
+  "content": {
+    "file": "directives/2018/6174-guidelines-issued-to-regulate-the-recruitment-employment-and/content.txt",
+    "chars": 954
+  }
+}

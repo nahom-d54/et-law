@@ -1,0 +1,64 @@
+{
+  "id": 10710,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Cities Forum Directive on Exhibition and City Registration (Directive No. 754/2013)",
+    "am": "የኢትዮጵያ ከተሞች ፎረም የኤግዚቢሽንና የከተሞች ምዝገባ መመሪያ ቁጥር 754/2013"
+  },
+  "document_number": "754/2013",
+  "date": "2018-11-06",
+  "date_ethiopian": "ጥቅምት 27፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-cities-forum-directive-on-exhibition-and-city-registration-directive-no-754-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-cities-forum-directive-on-exhibition-and-city-registration-directive-no-754-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/11/Ethiopian-Cities-Forum-Directive-on-Exhibition-and-City-Registration-Directive-No.-754-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4583,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/11/Ethiopian-Cities-Forum-Directive-on-Exhibition-and-City-Registration-Directive-No.-754-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/10710-ethiopian-cities-forum-directive-on-exhibition-and-city-regi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2810624,
+    "sha256": "aede6dcc5c6200ed8526b8d6d7fb5a9ede4fd249af5da97d761db1fa387ad4c4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10710,
+    "path": "/directives/ethiopian-cities-forum-directive-on-exhibition-and-city-registration-directive-no-754-2013/",
+    "featured_media": 34042,
+    "modified": "2025-05-11T21:21:59"
+  },
+  "paths": {
+    "dir": "directives/2018/10710-ethiopian-cities-forum-directive-on-exhibition-and-city-regi",
+    "pdf": "directives/2018/10710-ethiopian-cities-forum-directive-on-exhibition-and-city-regi/source.pdf",
+    "metadata": "directives/2018/10710-ethiopian-cities-forum-directive-on-exhibition-and-city-regi/metadata.json",
+    "text": "directives/2018/10710-ethiopian-cities-forum-directive-on-exhibition-and-city-regi/text.txt",
+    "content": "directives/2018/10710-ethiopian-cities-forum-directive-on-exhibition-and-city-regi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:13.773Z",
+  "content": {
+    "file": "directives/2018/10710-ethiopian-cities-forum-directive-on-exhibition-and-city-regi/content.txt",
+    "chars": 1150
+  }
+}

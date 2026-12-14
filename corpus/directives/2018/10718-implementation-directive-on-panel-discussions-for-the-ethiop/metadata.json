@@ -1,0 +1,64 @@
+{
+  "id": 10718,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation Directive on Panel Discussions for the Ethiopian Cities Forum (Directive No. 755/2013)",
+    "am": "የኢትዮጵያ ከተሞች ፎረም የፓናል ውይይት ማስፈጸሚያ መመሪያ ቁጥር 755/2013"
+  },
+  "document_number": "755/2013",
+  "date": "2018-11-08",
+  "date_ethiopian": "ጥቅምት 29፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-directive-on-panel-discussions-for-the-ethiopian-cities-forum-directive-no-755-2013/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-directive-on-panel-discussions-for-the-ethiopian-cities-forum-directive-no-755-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/11/Implementation-Directive-on-Panel-Discussions-for-the-Ethiopian-Cities-Forum-Directive-No.-755-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4583,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/11/Implementation-Directive-on-Panel-Discussions-for-the-Ethiopian-Cities-Forum-Directive-No.-755-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/10718-implementation-directive-on-panel-discussions-for-the-ethiop/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1384792,
+    "sha256": "ca2e0c42d20eae0ee3ed9cb5d66704b0e2507d82e34e78ee3b82e97ef9145482"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10718,
+    "path": "/directives/implementation-directive-on-panel-discussions-for-the-ethiopian-cities-forum-directive-no-755-2013/",
+    "featured_media": 34043,
+    "modified": "2025-05-11T21:23:27"
+  },
+  "paths": {
+    "dir": "directives/2018/10718-implementation-directive-on-panel-discussions-for-the-ethiop",
+    "pdf": "directives/2018/10718-implementation-directive-on-panel-discussions-for-the-ethiop/source.pdf",
+    "metadata": "directives/2018/10718-implementation-directive-on-panel-discussions-for-the-ethiop/metadata.json",
+    "text": "directives/2018/10718-implementation-directive-on-panel-discussions-for-the-ethiop/text.txt",
+    "content": "directives/2018/10718-implementation-directive-on-panel-discussions-for-the-ethiop/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:14.404Z",
+  "content": {
+    "file": "directives/2018/10718-implementation-directive-on-panel-discussions-for-the-ethiop/content.txt",
+    "chars": 1541
+  }
+}

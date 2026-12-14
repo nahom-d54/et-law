@@ -1,0 +1,64 @@
+{
+  "id": 1821,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Plant Seed Propagation and Commercialization Certification and Management (Directive No. 463/2013)",
+    "am": "የዕፅዋት ዘር ብዜትና ንግድ ሥራ የብቃት ማረጋገጫ አሰጣጥና አስተዳደር መመሪያ ቁጥር 463/2013"
+  },
+  "document_number": "463/2013",
+  "date": "2018-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/plant-seed-propagation-and-commercialization-certification-and-management-directive-no-463-2013/",
+    "canonical": "https://justice.gov.et/am/directives/plant-seed-propagation-and-commercialization-certification-and-management-directive-no-463-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/02/Plant-Seed-Propagation-and-Commercialization-Certification-and-Management-Directive-No.-4632013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/02/Plant-Seed-Propagation-and-Commercialization-Certification-and-Management-Directive-No.-4632013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1821-plant-seed-propagation-and-commercialization-certification-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7881252,
+    "sha256": "181ba0715de102dcb6eac96aa907ccd2c991f7e6d79a090f595f7cbfa2cb5617"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1821,
+    "path": "/directives/plant-seed-propagation-and-commercialization-certification-and-management-directive-no-463-2013/",
+    "featured_media": 32714,
+    "modified": "2025-05-06T10:51:54"
+  },
+  "paths": {
+    "dir": "directives/2018/1821-plant-seed-propagation-and-commercialization-certification-a",
+    "pdf": "directives/2018/1821-plant-seed-propagation-and-commercialization-certification-a/source.pdf",
+    "metadata": "directives/2018/1821-plant-seed-propagation-and-commercialization-certification-a/metadata.json",
+    "text": "directives/2018/1821-plant-seed-propagation-and-commercialization-certification-a/text.txt",
+    "content": "directives/2018/1821-plant-seed-propagation-and-commercialization-certification-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:44.284Z",
+  "content": {
+    "file": "directives/2018/1821-plant-seed-propagation-and-commercialization-certification-a/content.txt",
+    "chars": 499
+  }
+}

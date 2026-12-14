@@ -1,0 +1,62 @@
+{
+  "id": 1594,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Income Tax Exemption for Foreign Experts Hired by Investors Engaged in Export-Oriented Work Sectors (Directive No. 241/2013)",
+    "am": "በኤክስፖርት ተኮር የሥራ ዘርፍ የተሰማሩየሚሠማሩ ባለሀብቶች ለልዩ ልዩ ሥራዎች ከውጭ አገር ቀጥረው የሚያመጧቸውን የውጭ ባለሙያዎች ከገቢ ግብር ነፃ ለማድረግ የወጣ መመሪያ ቁጥር 241/2013"
+  },
+  "document_number": "241/2013",
+  "date": "2018-02-27",
+  "date_ethiopian": "የካቲት 20፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/income-tax-exemption-for-foreign-experts-hired-by-investors-engaged-in-export-oriented-work-sectors-guideline-no-241-2013/",
+    "canonical": "https://justice.gov.et/am/directives/income-tax-exemption-for-foreign-experts-hired-by-investors-engaged-in-export-oriented-work-sectors-guideline-no-241-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/02/Income-Tax-Exemption-for-Foreign-Experts-Hired-by-Investors-Engaged-in-Export-Oriented-Work-Sectors-Directive-No.-241-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4768,
+      4455,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/02/Income-Tax-Exemption-for-Foreign-Experts-Hired-by-Investors-Engaged-in-Export-Oriented-Work-Sectors-Directive-No.-241-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1594-income-tax-exemption-for-foreign-experts-hired-by-investors/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 630205,
+    "sha256": "a9e349618a884e4915a4ce5c4773118a2337d53ee52f3d7cde98b36fe109b1aa"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1594,
+    "path": "/directives/income-tax-exemption-for-foreign-experts-hired-by-investors-engaged-in-export-oriented-work-sectors-guideline-no-241-2013/",
+    "featured_media": 34515,
+    "modified": "2025-05-13T09:24:15"
+  },
+  "paths": {
+    "dir": "directives/2018/1594-income-tax-exemption-for-foreign-experts-hired-by-investors",
+    "pdf": "directives/2018/1594-income-tax-exemption-for-foreign-experts-hired-by-investors/source.pdf",
+    "metadata": "directives/2018/1594-income-tax-exemption-for-foreign-experts-hired-by-investors/metadata.json",
+    "text": "directives/2018/1594-income-tax-exemption-for-foreign-experts-hired-by-investors/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:25:46.961Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 8457,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "International Remittance Service (As Amended) Directive No. 612/2021",
+    "am": "ዓለም አቀፍ የገንዘብ ማስተላለፍ አገልግሎት (እንደተሻሻለው) መመሪያ ቁጥር 612/2021"
+  },
+  "document_number": "612/2021",
+  "date": "2018-01-01",
+  "date_ethiopian": "ታህሳስ 23፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/international-remittance-service-as-amended-directive-no-612-2021/",
+    "canonical": "https://justice.gov.et/am/directives/international-remittance-service-as-amended-directive-no-612-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/01/International-Remittance-Service-As-Amended-Directive-No.-612-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4563,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/01/International-Remittance-Service-As-Amended-Directive-No.-612-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2018/8457-international-remittance-service-as-amended-directive-no-612/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 506293,
+    "sha256": "65bc41aa2a2bdfddf7a7e6356ca9abada86d52f3be623c2f58f88eb05ba62759"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8457,
+    "path": "/directives/international-remittance-service-as-amended-directive-no-612-2021/",
+    "featured_media": 33852,
+    "modified": "2025-05-11T00:04:03"
+  },
+  "paths": {
+    "dir": "directives/2018/8457-international-remittance-service-as-amended-directive-no-612",
+    "pdf": "directives/2018/8457-international-remittance-service-as-amended-directive-no-612/source.pdf",
+    "metadata": "directives/2018/8457-international-remittance-service-as-amended-directive-no-612/metadata.json",
+    "text": "directives/2018/8457-international-remittance-service-as-amended-directive-no-612/text.txt",
+    "content": "directives/2018/8457-international-remittance-service-as-amended-directive-no-612/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:40.628Z",
+  "content": {
+    "file": "directives/2018/8457-international-remittance-service-as-amended-directive-no-612/content.txt",
+    "chars": 601
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1809,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Procurement Implementation Directive (No. 451/2013)",
+    "am": "የግዥ አፈጻጸም መመሪያ ቁጥር 451/2013"
+  },
+  "document_number": "451/2013",
+  "date": "2018-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/procurement-implementation-directive-no-451-2013/",
+    "canonical": "https://justice.gov.et/am/directives/procurement-implementation-directive-no-451-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/09/Procurement-Implementation-Directive-No.-4512013-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/09/Procurement-Implementation-Directive-No.-4512013-2.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1809-procurement-implementation-directive-no-451-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1620795,
+    "sha256": "a0a2b1cc1f1dcc74b6e45ab0915b260727dbb31976fbe2b5ed117f12d981268b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1809,
+    "path": "/directives/procurement-implementation-directive-no-451-2013/",
+    "featured_media": 32173,
+    "modified": "2025-05-05T13:28:12"
+  },
+  "paths": {
+    "dir": "directives/2018/1809-procurement-implementation-directive-no-451-2013",
+    "pdf": "directives/2018/1809-procurement-implementation-directive-no-451-2013/source.pdf",
+    "metadata": "directives/2018/1809-procurement-implementation-directive-no-451-2013/metadata.json",
+    "text": "directives/2018/1809-procurement-implementation-directive-no-451-2013/text.txt",
+    "content": "directives/2018/1809-procurement-implementation-directive-no-451-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:08.442Z",
+  "content": {
+    "file": "directives/2018/1809-procurement-implementation-directive-no-451-2013/content.txt",
+    "chars": 780
+  }
+}

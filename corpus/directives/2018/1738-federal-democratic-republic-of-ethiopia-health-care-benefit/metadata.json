@@ -1,0 +1,66 @@
+{
+  "id": 1738,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Democratic Republic of Ethiopia Health Care Benefit Guide (Directive No. 380/2013)",
+    "am": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ የጤና ጥበቃ የጥቅማ-ጥቅም መመሪያ ቁጥር 380/2013"
+  },
+  "document_number": "380/2013",
+  "date": "2018-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-democratic-republic-of-ethiopia-health-care-benefit-guide-directive-no-380-2013/",
+    "canonical": "https://justice.gov.et/am/directives/federal-democratic-republic-of-ethiopia-health-care-benefit-guide-directive-no-380-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/09/Federal-Democratic-Republic-of-Ethiopia-Health-Care-Benefit-Guide-Directive-No.-380-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/09/Federal-Democratic-Republic-of-Ethiopia-Health-Care-Benefit-Guide-Directive-No.-380-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1738-federal-democratic-republic-of-ethiopia-health-care-benefit/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 181397,
+    "sha256": "01161331f20e610818a5d689e436c78e0ace1663f19ee028ed82b91c0d40da8d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1738,
+    "path": "/directives/federal-democratic-republic-of-ethiopia-health-care-benefit-guide-directive-no-380-2013/",
+    "featured_media": 13726,
+    "modified": "2025-04-03T05:35:44"
+  },
+  "paths": {
+    "dir": "directives/2018/1738-federal-democratic-republic-of-ethiopia-health-care-benefit",
+    "pdf": "directives/2018/1738-federal-democratic-republic-of-ethiopia-health-care-benefit/source.pdf",
+    "metadata": "directives/2018/1738-federal-democratic-republic-of-ethiopia-health-care-benefit/metadata.json",
+    "text": "directives/2018/1738-federal-democratic-republic-of-ethiopia-health-care-benefit/text.txt",
+    "content": "directives/2018/1738-federal-democratic-republic-of-ethiopia-health-care-benefit/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:06.299Z",
+  "content": {
+    "file": "directives/2018/1738-federal-democratic-republic-of-ethiopia-health-care-benefit/content.txt",
+    "chars": 721
+  }
+}

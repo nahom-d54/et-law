@@ -1,0 +1,64 @@
+{
+  "id": 1811,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Housing Management Directive No. 453/2013",
+    "am": "የቤቶች አስተዳደር መመሪያ ቁጥር 453/2013"
+  },
+  "document_number": "453/2013",
+  "date": "2018-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/housing-management-directive-no-453-2013/",
+    "canonical": "https://justice.gov.et/am/directives/housing-management-directive-no-453-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/05/Housing-Management-Directive-No.-4532013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/05/Housing-Management-Directive-No.-4532013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1811-housing-management-directive-no-453-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 807863,
+    "sha256": "20b7001f1fd70f3f718451ff93140df2028a1ce8b68254332bf9c69f3a7ec301"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1811,
+    "path": "/directives/housing-management-directive-no-453-2013/",
+    "featured_media": 32187,
+    "modified": "2025-05-05T13:44:50"
+  },
+  "paths": {
+    "dir": "directives/2018/1811-housing-management-directive-no-453-2013",
+    "pdf": "directives/2018/1811-housing-management-directive-no-453-2013/source.pdf",
+    "metadata": "directives/2018/1811-housing-management-directive-no-453-2013/metadata.json",
+    "text": "directives/2018/1811-housing-management-directive-no-453-2013/text.txt",
+    "content": "directives/2018/1811-housing-management-directive-no-453-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:54.686Z",
+  "content": {
+    "file": "directives/2018/1811-housing-management-directive-no-453-2013/content.txt",
+    "chars": 1226
+  }
+}

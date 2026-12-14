@@ -1,0 +1,66 @@
+{
+  "id": 5495,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Private Service Equipment Directive No. 533/2013",
+    "am": "ግል መገልገያ ዕቃዎች መመሪያ ቁጥር 533/2013"
+  },
+  "document_number": "533/2013",
+  "date": "2017-12-14",
+  "date_ethiopian": "ታኅሣሥ 5፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/private-service-equipment-directive-no-533-2013/",
+    "canonical": "https://justice.gov.et/am/directives/private-service-equipment-directive-no-533-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/12/Private-Service-Equipment-Directive-No.-533-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Tariffs",
+      "Transport & Aviation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4605,
+      4472,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/12/Private-Service-Equipment-Directive-No.-533-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/5495-private-service-equipment-directive-no-533-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 901335,
+    "sha256": "b22a5c1c806c09a591c877475aa645ad244acb64b83c0a1f444414e415f6a13c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5495,
+    "path": "/directives/private-service-equipment-directive-no-533-2013/",
+    "featured_media": 33785,
+    "modified": "2025-05-10T20:25:55"
+  },
+  "paths": {
+    "dir": "directives/2017/5495-private-service-equipment-directive-no-533-2013",
+    "pdf": "directives/2017/5495-private-service-equipment-directive-no-533-2013/source.pdf",
+    "metadata": "directives/2017/5495-private-service-equipment-directive-no-533-2013/metadata.json",
+    "text": "directives/2017/5495-private-service-equipment-directive-no-533-2013/text.txt",
+    "content": "directives/2017/5495-private-service-equipment-directive-no-533-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:37.783Z",
+  "content": {
+    "file": "directives/2017/5495-private-service-equipment-directive-no-533-2013/content.txt",
+    "chars": 680
+  }
+}

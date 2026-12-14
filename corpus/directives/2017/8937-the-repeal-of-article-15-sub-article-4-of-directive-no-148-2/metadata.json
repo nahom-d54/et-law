@@ -1,0 +1,58 @@
+{
+  "id": 8937,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Repeal of Article 15 Sub-Article 4 of Directive No. 148/2013 (Directive No. 166/2013)",
+    "am": "የመመሪያ ቁጥር 148/2013 አንቀፅ 15 ንዑስ አንቀፅ 4 የተሰረዘ መሆኑን ስለማሳወቅ (መመሪያ ቁጥር 166/2013)"
+  },
+  "document_number": "166/2013",
+  "date": "2017-01-02",
+  "date_ethiopian": "ታህሳስ 24፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-repeal-of-article-15-sub-article-4-of-directive-no-148-2013-directive-no-166-2013/",
+    "canonical": "https://justice.gov.et/am/directives/the-repeal-of-article-15-sub-article-4-of-directive-no-148-2013-directive-no-166-2013/",
+    "pdf": null
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": null,
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8937,
+    "path": "/directives/the-repeal-of-article-15-sub-article-4-of-directive-no-148-2013-directive-no-166-2013/",
+    "featured_media": 23395,
+    "modified": "2025-04-09T23:24:26"
+  },
+  "paths": {
+    "dir": "directives/2017/8937-the-repeal-of-article-15-sub-article-4-of-directive-no-148-2",
+    "pdf": "directives/2017/8937-the-repeal-of-article-15-sub-article-4-of-directive-no-148-2/source.pdf",
+    "metadata": "directives/2017/8937-the-repeal-of-article-15-sub-article-4-of-directive-no-148-2/metadata.json",
+    "text": "directives/2017/8937-the-repeal-of-article-15-sub-article-4-of-directive-no-148-2/text.txt",
+    "content": "directives/2017/8937-the-repeal-of-article-15-sub-article-4-of-directive-no-148-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:43.929Z",
+  "content": {
+    "file": "directives/2017/8937-the-repeal-of-article-15-sub-article-4-of-directive-no-148-2/content.txt",
+    "chars": 946
+  },
+  "attachment_error": "catalog: not a PDF (content-type: text/html)"
+}

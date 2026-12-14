@@ -1,0 +1,64 @@
+{
+  "id": 6247,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Council of Ministers Directive Issued on World Trade Organization Membership and Local Trade Relations and Negotiations (Directive No. 587/2013)",
+    "am": "ስለዓለም ንግድ ድርጅት አባልነት እና የአካባቢያዊ የንግድ ግንኙነትና ድርድር ጉዳዮች የወጣ የሚኒስትሮች ምክር ቤት መመሪያ ቁጥር 587/2013"
+  },
+  "document_number": "587/2013",
+  "date": "2017-07-14",
+  "date_ethiopian": "ሐምሌ 7፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/council-of-ministers-directive-issued-on-world-trade-organization-membership-and-local-trade-relations-and-negotiations-directive-no-587-2013/",
+    "canonical": "https://justice.gov.et/am/directives/council-of-ministers-directive-issued-on-world-trade-organization-membership-and-local-trade-relations-and-negotiations-directive-no-587-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/07/Council-of-Ministers-Directive-Issued-on-World-Trade-Organization-Membership-and-Local-Trade-Relations-and-Negotiations-Directive-No.-587-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4461,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/07/Council-of-Ministers-Directive-Issued-on-World-Trade-Organization-Membership-and-Local-Trade-Relations-and-Negotiations-Directive-No.-587-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2017/6247-council-of-ministers-directive-issued-on-world-trade-organiz/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1819922,
+    "sha256": "4aef705434cb7c662b866018b873c9510aebe7c71042b9338c26ff94ddac96ad"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6247,
+    "path": "/directives/council-of-ministers-directive-issued-on-world-trade-organization-membership-and-local-trade-relations-and-negotiations-directive-no-587-2013/",
+    "featured_media": 33820,
+    "modified": "2025-05-10T23:19:50"
+  },
+  "paths": {
+    "dir": "directives/2017/6247-council-of-ministers-directive-issued-on-world-trade-organiz",
+    "pdf": "directives/2017/6247-council-of-ministers-directive-issued-on-world-trade-organiz/source.pdf",
+    "metadata": "directives/2017/6247-council-of-ministers-directive-issued-on-world-trade-organiz/metadata.json",
+    "text": "directives/2017/6247-council-of-ministers-directive-issued-on-world-trade-organiz/text.txt",
+    "content": "directives/2017/6247-council-of-ministers-directive-issued-on-world-trade-organiz/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:57.056Z",
+  "content": {
+    "file": "directives/2017/6247-council-of-ministers-directive-issued-on-world-trade-organiz/content.txt",
+    "chars": 541
+  }
+}

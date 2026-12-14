@@ -1,0 +1,64 @@
+{
+  "id": 1209,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Health Office and Health Facilities Located Under It, Guidelines for Drug Supply and Pharmacy Service Delivery (Directive No. 63/2013)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር ጤና ቢሮ እና በስሩ የሚገኙ ጤና ተቋማት የመድኃኒት አቅርቦትና የፋርማሲ አገልግሎት አሰጣጥ መመሪያ ቁጥር 63/2013"
+  },
+  "document_number": "63/2013",
+  "date": "2018-10-22",
+  "date_ethiopian": "ጥቅምት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-health-office-and-health-facilities-located-under-it-guidelines-for-drug-supply-and-pharmacy-service-delivery-directive-no-63-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-health-office-and-health-facilities-located-under-it-guidelines-for-drug-supply-and-pharmacy-service-delivery-directive-no-63-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/10/Addis-Ababa-City-Administration-Health-Office-and-Health-Facilities-Located-Under-It-Guidelines-for-Drug-Supply-and-Pharmacy-Service-Delivery-Directive-No.-63-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/10/Addis-Ababa-City-Administration-Health-Office-and-Health-Facilities-Located-Under-It-Guidelines-for-Drug-Supply-and-Pharmacy-Service-Delivery-Directive-No.-63-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1209-addis-ababa-city-administration-health-office-and-health-fac/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2430390,
+    "sha256": "88dd1dcc13b88e4e37d223febc769a2c9ab68a7344184ab71cf2aad1382cb63c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1209,
+    "path": "/directives/addis-ababa-city-administration-health-office-and-health-facilities-located-under-it-guidelines-for-drug-supply-and-pharmacy-service-delivery-directive-no-63-2013/",
+    "featured_media": 33291,
+    "modified": "2025-05-07T21:11:26"
+  },
+  "paths": {
+    "dir": "directives/2018/1209-addis-ababa-city-administration-health-office-and-health-fac",
+    "pdf": "directives/2018/1209-addis-ababa-city-administration-health-office-and-health-fac/source.pdf",
+    "metadata": "directives/2018/1209-addis-ababa-city-administration-health-office-and-health-fac/metadata.json",
+    "text": "directives/2018/1209-addis-ababa-city-administration-health-office-and-health-fac/text.txt",
+    "content": "directives/2018/1209-addis-ababa-city-administration-health-office-and-health-fac/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:12.130Z",
+  "content": {
+    "file": "directives/2018/1209-addis-ababa-city-administration-health-office-and-health-fac/content.txt",
+    "chars": 1088
+  }
+}

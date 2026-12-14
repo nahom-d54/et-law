@@ -1,0 +1,66 @@
+{
+  "id": 6654,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Setting of Indicative Minimum Price for Selected Import Items (Directive No. 57/2020)",
+    "am": "ተመርጠው ከውጭ የሚምጡ ዕቃዎች ዝቅተኛ ዋጋ ማዋቀር አመላካች መመሪያ ቁጥር 57/2020"
+  },
+  "document_number": "57/2020",
+  "date": "2018-03-15",
+  "date_ethiopian": "መጋቢት 6፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/setting-of-indicative-minimum-price-for-selected-import-items-directive-no-57-2020/",
+    "canonical": "https://justice.gov.et/am/directives/setting-of-indicative-minimum-price-for-selected-import-items-directive-no-57-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/03/057-Setting-of-Indicative-Minimum-Price-for-Selected-Import-Items-Directives-No.-57-2020-21.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4598,
+      4561,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/03/057-Setting-of-Indicative-Minimum-Price-for-Selected-Import-Items-Directives-No.-57-2020-21.pdf",
+    "source": "catalog",
+    "file": "directives/2018/6654-setting-of-indicative-minimum-price-for-selected-import-item/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 802603,
+    "sha256": "279c0d7cf37c731db72df9cc88cc1cebcdbe8013d68281a22e46684b7280c85f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6654,
+    "path": "/directives/setting-of-indicative-minimum-price-for-selected-import-items-directive-no-57-2020/",
+    "featured_media": 20133,
+    "modified": "2025-04-03T17:34:20"
+  },
+  "paths": {
+    "dir": "directives/2018/6654-setting-of-indicative-minimum-price-for-selected-import-item",
+    "pdf": "directives/2018/6654-setting-of-indicative-minimum-price-for-selected-import-item/source.pdf",
+    "metadata": "directives/2018/6654-setting-of-indicative-minimum-price-for-selected-import-item/metadata.json",
+    "text": "directives/2018/6654-setting-of-indicative-minimum-price-for-selected-import-item/text.txt",
+    "content": "directives/2018/6654-setting-of-indicative-minimum-price-for-selected-import-item/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:49.882Z",
+  "content": {
+    "file": "directives/2018/6654-setting-of-indicative-minimum-price-for-selected-import-item/content.txt",
+    "chars": 546
+  }
+}

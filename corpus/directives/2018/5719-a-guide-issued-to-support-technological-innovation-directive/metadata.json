@@ -1,0 +1,66 @@
+{
+  "id": 5719,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Guide Issued to Support Technological Innovation (Directive No. 572/2013)",
+    "am": "የቴክኖሎጂ ፈጠራ ስራዎችን ለመደገፍ የወጣ የድጋፍ መመሪያ ቁጥር 572/2013"
+  },
+  "document_number": "572/2013",
+  "date": "2018-12-10",
+  "date_ethiopian": "ታህሳስ 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-guide-issued-to-support-technological-innovation-directive-no-572-2013/",
+    "canonical": "https://justice.gov.et/am/directives/a-guide-issued-to-support-technological-innovation-directive-no-572-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/12/A-Guide-Issued-to-Support-Technological-Innovation-Directive-No.-572-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Technology & Innovation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4886,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/12/A-Guide-Issued-to-Support-Technological-Innovation-Directive-No.-572-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2018/5719-a-guide-issued-to-support-technological-innovation-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4747773,
+    "sha256": "38725d73c6def7e9c6a804aba08a3902aaf3eb5e2a5d09d02e59d1a90b4251c4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5719,
+    "path": "/directives/a-guide-issued-to-support-technological-innovation-directive-no-572-2013/",
+    "featured_media": 33801,
+    "modified": "2025-05-10T20:58:22"
+  },
+  "paths": {
+    "dir": "directives/2018/5719-a-guide-issued-to-support-technological-innovation-directive",
+    "pdf": "directives/2018/5719-a-guide-issued-to-support-technological-innovation-directive/source.pdf",
+    "metadata": "directives/2018/5719-a-guide-issued-to-support-technological-innovation-directive/metadata.json",
+    "text": "directives/2018/5719-a-guide-issued-to-support-technological-innovation-directive/text.txt",
+    "content": "directives/2018/5719-a-guide-issued-to-support-technological-innovation-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:16.336Z",
+  "content": {
+    "file": "directives/2018/5719-a-guide-issued-to-support-technological-innovation-directive/content.txt",
+    "chars": 1264
+  }
+}

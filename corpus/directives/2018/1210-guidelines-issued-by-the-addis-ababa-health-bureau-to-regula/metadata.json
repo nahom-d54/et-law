@@ -1,0 +1,64 @@
+{
+  "id": 1210,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued by the Addis Ababa Health Bureau to Regulate the Management, Selection, and Appointment of Hospitals (Directive No. 64/2013)",
+    "am": "በአዲስ አበባ ጤና ቢሮ ተጠሪ ለሆኑ የሆስፒታሎች የአመራር አሰያየምን ለመደንገግ የወጣ መመሪያ ቁጥር 64/2013"
+  },
+  "document_number": "64/2013",
+  "date": "2018-10-22",
+  "date_ethiopian": "ጥቅምት 1፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-by-the-addis-ababa-health-bureau-to-regulate-the-management-selection-and-appointment-of-hospitals-directive-no-64-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-by-the-addis-ababa-health-bureau-to-regulate-the-management-selection-and-appointment-of-hospitals-directive-no-64-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/10/Guidelines-Issued-by-the-Addis-Ababa-Health-Bureau-to-Regulate-the-Management-Selection-and-Appointment-of-Hospitals-Directive-No.-64-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/10/Guidelines-Issued-by-the-Addis-Ababa-Health-Bureau-to-Regulate-the-Management-Selection-and-Appointment-of-Hospitals-Directive-No.-64-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1210-guidelines-issued-by-the-addis-ababa-health-bureau-to-regula/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1020846,
+    "sha256": "aa95c8f0113d59cfad83ac844c8ce13d7db4852a78c00db6966fcb0dc88c37ce"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1210,
+    "path": "/directives/guidelines-issued-by-the-addis-ababa-health-bureau-to-regulate-the-management-selection-and-appointment-of-hospitals-directive-no-64-2013/",
+    "featured_media": 33293,
+    "modified": "2025-05-07T21:12:13"
+  },
+  "paths": {
+    "dir": "directives/2018/1210-guidelines-issued-by-the-addis-ababa-health-bureau-to-regula",
+    "pdf": "directives/2018/1210-guidelines-issued-by-the-addis-ababa-health-bureau-to-regula/source.pdf",
+    "metadata": "directives/2018/1210-guidelines-issued-by-the-addis-ababa-health-bureau-to-regula/metadata.json",
+    "text": "directives/2018/1210-guidelines-issued-by-the-addis-ababa-health-bureau-to-regula/text.txt",
+    "content": "directives/2018/1210-guidelines-issued-by-the-addis-ababa-health-bureau-to-regula/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:12.242Z",
+  "content": {
+    "file": "directives/2018/1210-guidelines-issued-by-the-addis-ababa-health-bureau-to-regula/content.txt",
+    "chars": 948
+  }
+}

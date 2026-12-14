@@ -1,0 +1,64 @@
+{
+  "id": 1590,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Performance of the Allocated Capital Budget to Achieve Sustainable Development Goals (Directive No. 237/2013)",
+    "am": "የዘላቂ የልማት ግቦችን ለማሳካት የተመደበው የካፒታል በጀት አፈፃፀም ለመወሰን የወጣ መመሪያ ቁጥር 237/2013"
+  },
+  "document_number": "237/2013",
+  "date": "2018-02-02",
+  "date_ethiopian": "ጥር 25፥ 2010",
+  "ethiopian_year": 2010,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/performance-of-the-allocated-capital-budget-to-achieve-sustainable-development-goals-directive-no-237-2013/",
+    "canonical": "https://justice.gov.et/am/directives/performance-of-the-allocated-capital-budget-to-achieve-sustainable-development-goals-directive-no-237-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/02/Guidelines-Issued-to-Determine-the-Performance-of-the-Allocated-Capital-Budget-to-Achieve-Sustainable-Development-Goals-Directive-No.-237-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Social Development Programs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4584,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/02/Guidelines-Issued-to-Determine-the-Performance-of-the-Allocated-Capital-Budget-to-Achieve-Sustainable-Development-Goals-Directive-No.-237-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/1590-performance-of-the-allocated-capital-budget-to-achieve-susta/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 861361,
+    "sha256": "35992aecb1ca9dc20efcfb4cfcc826510e27477ce1bb0e1810dae0530c3f5cb5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1590,
+    "path": "/directives/performance-of-the-allocated-capital-budget-to-achieve-sustainable-development-goals-directive-no-237-2013/",
+    "featured_media": 24029,
+    "modified": "2025-04-10T17:10:12"
+  },
+  "paths": {
+    "dir": "directives/2018/1590-performance-of-the-allocated-capital-budget-to-achieve-susta",
+    "pdf": "directives/2018/1590-performance-of-the-allocated-capital-budget-to-achieve-susta/source.pdf",
+    "metadata": "directives/2018/1590-performance-of-the-allocated-capital-budget-to-achieve-susta/metadata.json",
+    "text": "directives/2018/1590-performance-of-the-allocated-capital-budget-to-achieve-susta/text.txt",
+    "content": "directives/2018/1590-performance-of-the-allocated-capital-budget-to-achieve-susta/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:25:42.262Z",
+  "content": {
+    "file": "directives/2018/1590-performance-of-the-allocated-capital-budget-to-achieve-susta/content.txt",
+    "chars": 355
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 9460,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Vehicle Deployment and Usage Guidelines (Directive No. 821/2013)",
+    "am": "የተሽከርካሪዎች ስምሪትና አጠቃቀም (መመሪያ ቁጥር 821/2013)"
+  },
+  "document_number": "821/2013",
+  "date": "2017-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2009",
+  "ethiopian_year": 2009,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/vehicle-deployment-and-usage-guidelines-directive-no-821-2013/",
+    "canonical": "https://justice.gov.et/am/directives/vehicle-deployment-and-usage-guidelines-directive-no-821-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2017/05/Vehicle-Deployment-and-Usage-Guidelines-Directive-No.-821-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2017/05/Vehicle-Deployment-and-Usage-Guidelines-Directive-No.-821-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2017/9460-vehicle-deployment-and-usage-guidelines-directive-no-821-201/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 251011,
+    "sha256": "766f24b2e776c714f566b7083d49a8362e9b1d8731c189d97c2d1e9fd1359d95"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9460,
+    "path": "/directives/vehicle-deployment-and-usage-guidelines-directive-no-821-2013/",
+    "featured_media": 33931,
+    "modified": "2025-05-11T14:32:14"
+  },
+  "paths": {
+    "dir": "directives/2017/9460-vehicle-deployment-and-usage-guidelines-directive-no-821-201",
+    "pdf": "directives/2017/9460-vehicle-deployment-and-usage-guidelines-directive-no-821-201/source.pdf",
+    "metadata": "directives/2017/9460-vehicle-deployment-and-usage-guidelines-directive-no-821-201/metadata.json",
+    "text": "directives/2017/9460-vehicle-deployment-and-usage-guidelines-directive-no-821-201/text.txt",
+    "content": "directives/2017/9460-vehicle-deployment-and-usage-guidelines-directive-no-821-201/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:51.203Z",
+  "content": {
+    "file": "directives/2017/9460-vehicle-deployment-and-usage-guidelines-directive-no-821-201/content.txt",
+    "chars": 125
+  }
+}

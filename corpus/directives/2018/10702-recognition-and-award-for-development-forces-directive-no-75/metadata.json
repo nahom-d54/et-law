@@ -1,0 +1,64 @@
+{
+  "id": 10702,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Recognition and Award for Development Forces (Directive No. 752/2013)",
+    "am": "የልማት ኃይሎች የዕውቅናና የሽልማት መመሪያ ቁጥር 752/2013"
+  },
+  "document_number": "752/2013",
+  "date": "2018-09-18",
+  "date_ethiopian": "መስከረም 8፥ 2011",
+  "ethiopian_year": 2011,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/recognition-and-award-for-development-forces-directive-no-752-2013/",
+    "canonical": "https://justice.gov.et/am/directives/recognition-and-award-for-development-forces-directive-no-752-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2018/09/Recognition-and-Award-for-Development-Forces-Directive-No.-7522013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2018/09/Recognition-and-Award-for-Development-Forces-Directive-No.-7522013.pdf",
+    "source": "catalog",
+    "file": "directives/2018/10702-recognition-and-award-for-development-forces-directive-no-75/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 37525803,
+    "sha256": "4ad79cf3f9d5e28cb84fe75010163fecb1a5053f2cc106d1b4712355c70d4274"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10702,
+    "path": "/directives/recognition-and-award-for-development-forces-directive-no-752-2013/",
+    "featured_media": 34038,
+    "modified": "2025-05-11T21:16:32"
+  },
+  "paths": {
+    "dir": "directives/2018/10702-recognition-and-award-for-development-forces-directive-no-75",
+    "pdf": "directives/2018/10702-recognition-and-award-for-development-forces-directive-no-75/source.pdf",
+    "metadata": "directives/2018/10702-recognition-and-award-for-development-forces-directive-no-75/metadata.json",
+    "text": "directives/2018/10702-recognition-and-award-for-development-forces-directive-no-75/text.txt",
+    "content": "directives/2018/10702-recognition-and-award-for-development-forces-directive-no-75/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:26:11.517Z",
+  "content": {
+    "file": "directives/2018/10702-recognition-and-award-for-development-forces-directive-no-75/content.txt",
+    "chars": 985
+  }
+}
