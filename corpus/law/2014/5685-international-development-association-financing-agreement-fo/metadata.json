@@ -1,0 +1,61 @@
+{
+  "id": 5685,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Financing Agreement for the Second General Education Quality Improvement Project II Ratification Proclamation",
+    "am": "ለሁለተኛው አጠቃላይ ትምህርት ጥራት ማሻሻያ ፕሮጀክት ማስፈፀሚያ ከዓለም አቀፍ የልማት ማህበር የተገኘው ብድር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 823/2014 · አዋጅ ቁጥር 823/2006",
+  "date": "2014-02-17",
+  "date_ethiopian": "የካቲት 10፥ 2006",
+  "ethiopian_year": 2006,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-financing-agreement-for-financing-the-second-general-education-quality-improvement-project-ii-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-financing-agreement-for-financing-the-second-general-education-quality-improvement-project-ii-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-823-2006.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-823-2006.pdf",
+    "source": "catalog",
+    "file": "law/2014/5685-international-development-association-financing-agreement-fo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1867575,
+    "sha256": "d5ecbfd6afa5dce0fbb28622e449287b264901b65e8037185b13d86774879d45"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5685,
+    "path": "/law/international-development-association-financing-agreement-for-financing-the-second-general-education-quality-improvement-project-ii-ratification-proclamation/",
+    "featured_media": 5689,
+    "modified": "2025-04-28T11:25:35"
+  },
+  "paths": {
+    "dir": "law/2014/5685-international-development-association-financing-agreement-fo",
+    "pdf": "law/2014/5685-international-development-association-financing-agreement-fo/source.pdf",
+    "metadata": "law/2014/5685-international-development-association-financing-agreement-fo/metadata.json",
+    "text": "law/2014/5685-international-development-association-financing-agreement-fo/text.txt",
+    "content": "law/2014/5685-international-development-association-financing-agreement-fo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:08:18.632Z",
+  "content": {
+    "file": "law/2014/5685-international-development-association-financing-agreement-fo/content.txt",
+    "chars": 856
+  }
+}

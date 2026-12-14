@@ -1,0 +1,63 @@
+{
+  "id": 4726,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Technical Cooperation Agreement Between the Government of the Federal Democratic Republic of Ethiopia and the Government of the Federative Republic of Brazil Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በብራዚል ፌዴሬቲቭ ሪፐብሊክ መንግስት መካከል የተደረገውን የቴክኒክ ትብብር ስምምነት ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 870/2014 · አዋጅ ቁጥር 870/2007",
+  "date": "2014-12-26",
+  "date_ethiopian": "ታህሳስ 17፥ 2007",
+  "ethiopian_year": 2007,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/technical-cooperation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-federative-republic-of-brazil-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/technical-cooperation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-federative-republic-of-brazil-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-870-2007.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-870-2007.pdf",
+    "source": "catalog",
+    "file": "law/2014/4726-technical-cooperation-agreement-between-the-government-of-th/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1648772,
+    "sha256": "7acdd5e7a5611e803a380eab8abacf12a24ef2e073000336cfec2516a71809a5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4726,
+    "path": "/law/technical-cooperation-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-federative-republic-of-brazil-ratification-proclamation/",
+    "featured_media": 4727,
+    "modified": "2025-04-28T22:39:55"
+  },
+  "paths": {
+    "dir": "law/2014/4726-technical-cooperation-agreement-between-the-government-of-th",
+    "pdf": "law/2014/4726-technical-cooperation-agreement-between-the-government-of-th/source.pdf",
+    "metadata": "law/2014/4726-technical-cooperation-agreement-between-the-government-of-th/metadata.json",
+    "text": "law/2014/4726-technical-cooperation-agreement-between-the-government-of-th/text.txt",
+    "content": "law/2014/4726-technical-cooperation-agreement-between-the-government-of-th/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:09:34.443Z",
+  "content": {
+    "file": "law/2014/4726-technical-cooperation-agreement-between-the-government-of-th/content.txt",
+    "chars": 576
+  }
+}

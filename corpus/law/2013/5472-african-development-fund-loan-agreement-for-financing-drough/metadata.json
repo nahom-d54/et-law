@@ -1,0 +1,63 @@
+{
+  "id": 5472,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "African Development Fund Loan Agreement for Financing Drought Resilience and Sustainable Livelihoods Programme, In the Horn of Africa Ethiopia Project Ratification Proclamation",
+    "am": "በተደጋጋሚ የሚከሰተውን ድርቅ በዘላቂነት ለማስወገድ ለሚያስችለው ፕሮጀክት ማስፈፀሚያ የሚውል ብድር ከአፍሪካ ልማት ፈንድ ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 800/2013 · አዋጅ ቁጥር 800/2005",
+  "date": "2013-07-15",
+  "date_ethiopian": "ሐምሌ 8፥ 2005",
+  "ethiopian_year": 2005,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/african-development-fund-loan-agreement-for-financing-drought-resilience-and-sustainable-livelihoods-programme-in-the-horn-of-africa-ethiopia-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/african-development-fund-loan-agreement-for-financing-drought-resilience-and-sustainable-livelihoods-programme-in-the-horn-of-africa-ethiopia-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-800-2005.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-800-2005.pdf",
+    "source": "catalog",
+    "file": "law/2013/5472-african-development-fund-loan-agreement-for-financing-drough/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1755582,
+    "sha256": "710935fe24c2b78a15b4639d5d1c57bb767a91b1cd8aef36e543109dbddc4bc6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5472,
+    "path": "/law/african-development-fund-loan-agreement-for-financing-drought-resilience-and-sustainable-livelihoods-programme-in-the-horn-of-africa-ethiopia-project-ratification-proclamation/",
+    "featured_media": 5478,
+    "modified": "2026-10-23T19:17:51"
+  },
+  "paths": {
+    "dir": "law/2013/5472-african-development-fund-loan-agreement-for-financing-drough",
+    "pdf": "law/2013/5472-african-development-fund-loan-agreement-for-financing-drough/source.pdf",
+    "metadata": "law/2013/5472-african-development-fund-loan-agreement-for-financing-drough/metadata.json",
+    "text": "law/2013/5472-african-development-fund-loan-agreement-for-financing-drough/text.txt",
+    "content": "law/2013/5472-african-development-fund-loan-agreement-for-financing-drough/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:57.925Z",
+  "content": {
+    "file": "law/2013/5472-african-development-fund-loan-agreement-for-financing-drough/content.txt",
+    "chars": 812
+  }
+}

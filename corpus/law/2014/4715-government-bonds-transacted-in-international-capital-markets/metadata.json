@@ -1,0 +1,63 @@
+{
+  "id": 4715,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Government Bonds Transacted in International Capital Markets Proclamation",
+    "am": "በዓለም አቀፍ የካፒታል ገበያ ስለሚሸጡ የመንግሥት ዕዳ ሰነዶች አዋጅ"
+  },
+  "document_number": "Proclamation No. 867/2014 · አዋጅ ቁጥር 867/2007",
+  "date": "2014-11-12",
+  "date_ethiopian": "ህዳር 3፥ 2007",
+  "ethiopian_year": 2007,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/government-bonds-transacted-in-international-capital-markets-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/government-bonds-transacted-in-international-capital-markets-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-867-2007.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Banking & Finance",
+      "Commercial & Business"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4492,
+      4453,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-867-2007.pdf",
+    "source": "catalog",
+    "file": "law/2014/4715-government-bonds-transacted-in-international-capital-markets/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1774535,
+    "sha256": "22ce7c15b06920a480a764a72715695d312cc9afe0002107faa7e22128267551"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4715,
+    "path": "/law/government-bonds-transacted-in-international-capital-markets-proclamation/",
+    "featured_media": 4717,
+    "modified": "2025-04-28T22:32:49"
+  },
+  "paths": {
+    "dir": "law/2014/4715-government-bonds-transacted-in-international-capital-markets",
+    "pdf": "law/2014/4715-government-bonds-transacted-in-international-capital-markets/source.pdf",
+    "metadata": "law/2014/4715-government-bonds-transacted-in-international-capital-markets/metadata.json",
+    "text": "law/2014/4715-government-bonds-transacted-in-international-capital-markets/text.txt",
+    "content": "law/2014/4715-government-bonds-transacted-in-international-capital-markets/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:09:00.544Z",
+  "content": {
+    "file": "law/2014/4715-government-bonds-transacted-in-international-capital-markets/content.txt",
+    "chars": 351
+  }
+}

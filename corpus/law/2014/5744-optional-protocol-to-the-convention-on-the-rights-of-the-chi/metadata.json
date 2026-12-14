@@ -1,0 +1,63 @@
+{
+  "id": 5744,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Optional Protocol to the Convention on the Rights of the Child on the Involvement of Children in Armed Conflicts Ratification Proclamation",
+    "am": "ህፃናትን በጦርነት ማሳተፍን በሚመለከት የወጣው የህፃናት መብቶች ኮንቬንሽን ተጨማሪ ፕሮቶከል ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 826/2014 · አዋጅ ቁጥር 826/2006",
+  "date": "2014-02-17",
+  "date_ethiopian": "የካቲት 10፥ 2006",
+  "ethiopian_year": 2006,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/optional-protocol-to-the-convention-on-the-rights-of-the-child-on-the-involvement-of-children-in-armed-conflicts-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/optional-protocol-to-the-convention-on-the-rights-of-the-child-on-the-involvement-of-children-in-armed-conflicts-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-826-2006.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-826-2006.pdf",
+    "source": "catalog",
+    "file": "law/2014/5744-optional-protocol-to-the-convention-on-the-rights-of-the-chi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1787150,
+    "sha256": "ec3a6967d106e3ed4655d6e58dd2a7ede22df93fd86a19f938a8d4c8bc6f8499"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5744,
+    "path": "/law/optional-protocol-to-the-convention-on-the-rights-of-the-child-on-the-involvement-of-children-in-armed-conflicts-ratification-proclamation/",
+    "featured_media": 5751,
+    "modified": "2025-04-28T11:27:52"
+  },
+  "paths": {
+    "dir": "law/2014/5744-optional-protocol-to-the-convention-on-the-rights-of-the-chi",
+    "pdf": "law/2014/5744-optional-protocol-to-the-convention-on-the-rights-of-the-chi/source.pdf",
+    "metadata": "law/2014/5744-optional-protocol-to-the-convention-on-the-rights-of-the-chi/metadata.json",
+    "text": "law/2014/5744-optional-protocol-to-the-convention-on-the-rights-of-the-chi/text.txt",
+    "content": "law/2014/5744-optional-protocol-to-the-convention-on-the-rights-of-the-chi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:08:19.108Z",
+  "content": {
+    "file": "law/2014/5744-optional-protocol-to-the-convention-on-the-rights-of-the-chi/content.txt",
+    "chars": 596
+  }
+}

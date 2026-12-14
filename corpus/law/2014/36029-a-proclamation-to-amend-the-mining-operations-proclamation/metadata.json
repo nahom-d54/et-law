@@ -1,0 +1,61 @@
+{
+  "id": 36029,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation To Amend The Mining Operations Proclamation",
+    "am": "የማዕድን ሥራዎች አዋጅን ለማሻሻል የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 816/2013 · አዋጅ ቁጥር 816/2006",
+  "date": "2014-03-19",
+  "date_ethiopian": "መጋቢት 10÷ 2006",
+  "ethiopian_year": 2006,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-amend-the-mining-operations-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-amend-the-mining-operations-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/816.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Mining & Natural Resources"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4507,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/816.pdf",
+    "source": "catalog",
+    "file": "law/2014/36029-a-proclamation-to-amend-the-mining-operations-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 717627,
+    "sha256": "631d4dc1bbc0eca1f8641aa7f7987911690b70fb6ac985a4e9c723f1db68b895"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36029,
+    "path": "/law/a-proclamation-to-amend-the-mining-operations-proclamation/",
+    "featured_media": 36031,
+    "modified": "2026-11-17T14:18:22"
+  },
+  "paths": {
+    "dir": "law/2014/36029-a-proclamation-to-amend-the-mining-operations-proclamation",
+    "pdf": "law/2014/36029-a-proclamation-to-amend-the-mining-operations-proclamation/source.pdf",
+    "metadata": "law/2014/36029-a-proclamation-to-amend-the-mining-operations-proclamation/metadata.json",
+    "text": "law/2014/36029-a-proclamation-to-amend-the-mining-operations-proclamation/text.txt",
+    "content": "law/2014/36029-a-proclamation-to-amend-the-mining-operations-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:08:22.545Z",
+  "content": {
+    "file": "law/2014/36029-a-proclamation-to-amend-the-mining-operations-proclamation/content.txt",
+    "chars": 231
+  }
+}

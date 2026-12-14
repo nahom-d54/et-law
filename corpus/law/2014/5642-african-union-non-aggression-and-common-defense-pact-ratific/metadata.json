@@ -1,0 +1,63 @@
+{
+  "id": 5642,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "African Union Non-Aggression and Common Defense Pact Ratification Proclamation",
+    "am": "የአፍሪካ ህብረት ወረራ ያለመፈፀምና የጋራ መከላከያ ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 821/2014 · አዋጅ ቁጥር 821/2006",
+  "date": "2014-02-17",
+  "date_ethiopian": "የካቲት 10፥ 2006",
+  "ethiopian_year": 2006,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/african-union-non-aggression-and-common-defense-pact-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/african-union-non-aggression-and-common-defense-pact-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-821-2006.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-821-2006.pdf",
+    "source": "catalog",
+    "file": "law/2014/5642-african-union-non-aggression-and-common-defense-pact-ratific/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1655883,
+    "sha256": "a17ee1c960c811b1c1d1f250c5fab99d0aa5adb9bb780fb0917df2bfce6afc25"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5642,
+    "path": "/law/african-union-non-aggression-and-common-defense-pact-ratification-proclamation/",
+    "featured_media": 5646,
+    "modified": "2025-04-28T11:23:40"
+  },
+  "paths": {
+    "dir": "law/2014/5642-african-union-non-aggression-and-common-defense-pact-ratific",
+    "pdf": "law/2014/5642-african-union-non-aggression-and-common-defense-pact-ratific/source.pdf",
+    "metadata": "law/2014/5642-african-union-non-aggression-and-common-defense-pact-ratific/metadata.json",
+    "text": "law/2014/5642-african-union-non-aggression-and-common-defense-pact-ratific/text.txt",
+    "content": "law/2014/5642-african-union-non-aggression-and-common-defense-pact-ratific/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:08:17.646Z",
+  "content": {
+    "file": "law/2014/5642-african-union-non-aggression-and-common-defense-pact-ratific/content.txt",
+    "chars": 543
+  }
+}

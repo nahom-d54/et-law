@@ -1,0 +1,61 @@
+{
+  "id": 9212,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Education Strategy Centre Establishment Council of Ministers Regulations",
+    "am": "የትምህርት ስትራቴጂ ማዕከል ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 276/2012 · ደንብ ቁጥር 276/2005",
+  "date": "2013-01-02",
+  "date_ethiopian": "ታህሳስ 24፥ 2005",
+  "ethiopian_year": 2005,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/education-strategy-centre-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-276-2012/",
+    "canonical": "https://justice.gov.et/am/law/education-strategy-centre-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-276-2012/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-276-2005.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-276-2005.pdf",
+    "source": "catalog",
+    "file": "law/2013/9212-education-strategy-centre-establishment-council-of-ministers/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3842426,
+    "sha256": "53c34112985bfea4d029e87bc24b3fde834bdb71eaf59d0b9456f276d6185798"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9212,
+    "path": "/law/education-strategy-centre-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-276-2012/",
+    "featured_media": 9215,
+    "modified": "2026-10-23T19:21:48"
+  },
+  "paths": {
+    "dir": "law/2013/9212-education-strategy-centre-establishment-council-of-ministers",
+    "pdf": "law/2013/9212-education-strategy-centre-establishment-council-of-ministers/source.pdf",
+    "metadata": "law/2013/9212-education-strategy-centre-establishment-council-of-ministers/metadata.json",
+    "text": "law/2013/9212-education-strategy-centre-establishment-council-of-ministers/text.txt",
+    "content": "law/2013/9212-education-strategy-centre-establishment-council-of-ministers/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:45.481Z",
+  "content": {
+    "file": "law/2013/9212-education-strategy-centre-establishment-council-of-ministers/content.txt",
+    "chars": 227
+  }
+}

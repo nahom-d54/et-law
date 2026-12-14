@@ -1,0 +1,63 @@
+{
+  "id": 5630,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Montreal Convention for the Unification of Certain Rules for International Carriage by Air Ratification Proclamation",
+    "am": "ዓለም አቀፍ የአየር ትራንስፖርት የሚገዛባቸውን ደንቦች ለማዋሃድ የወጣው የሞንትሪያል ኮንቬንሽን ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 820/2014 · አዋጅ ቁጥር 820/2006",
+  "date": "2014-02-17",
+  "date_ethiopian": "የካቲት 10፥ 2006",
+  "ethiopian_year": 2006,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/montreal-convention-for-the-unification-of-certain-rules-for-international-carriage-by-air-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/montreal-convention-for-the-unification-of-certain-rules-for-international-carriage-by-air-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-820-2006.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International & Regional",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4459,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-820-2006.pdf",
+    "source": "catalog",
+    "file": "law/2014/5630-montreal-convention-for-the-unification-of-certain-rules-for/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1473817,
+    "sha256": "ded66d2cf0c27dcd129ed5b163a2610b8dc99ae1400a8c28739333f90c554c38"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5630,
+    "path": "/law/montreal-convention-for-the-unification-of-certain-rules-for-international-carriage-by-air-ratification-proclamation/",
+    "featured_media": 5637,
+    "modified": "2025-04-28T11:22:51"
+  },
+  "paths": {
+    "dir": "law/2014/5630-montreal-convention-for-the-unification-of-certain-rules-for",
+    "pdf": "law/2014/5630-montreal-convention-for-the-unification-of-certain-rules-for/source.pdf",
+    "metadata": "law/2014/5630-montreal-convention-for-the-unification-of-certain-rules-for/metadata.json",
+    "text": "law/2014/5630-montreal-convention-for-the-unification-of-certain-rules-for/text.txt",
+    "content": "law/2014/5630-montreal-convention-for-the-unification-of-certain-rules-for/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:08:17.078Z",
+  "content": {
+    "file": "law/2014/5630-montreal-convention-for-the-unification-of-certain-rules-for/content.txt",
+    "chars": 530
+  }
+}

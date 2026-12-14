@@ -1,0 +1,63 @@
+{
+  "id": 9271,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Airlines Enterprise Establishment (Amendment) Council of Ministers Regulation",
+    "am": "የኢትዮጵያ አየር መንገድ ድርጅት ማቋቋሚያ (ማሻሻያ) የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 292/2013 · ደንብ ቁጥር 292/2005",
+  "date": "2013-07-17",
+  "date_ethiopian": "ሐምሌ 10፥ 2005",
+  "ethiopian_year": 2005,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-airlines-enterprise-establishment-amendment-council-of-ministers-regulation-council-of-ministers-regulation-no-292-2013/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-airlines-enterprise-establishment-amendment-council-of-ministers-regulation-council-of-ministers-regulation-no-292-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-292-2005.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Tourism and Hospitality",
+      "Transport & Aviation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4554,
+      4472,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-292-2005.pdf",
+    "source": "catalog",
+    "file": "law/2013/9271-ethiopian-airlines-enterprise-establishment-amendment-counci/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1180655,
+    "sha256": "47e602b386e4ced9be181b29ab1a3417b3bfd872fa42331f7d4682cc01cb8d2a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9271,
+    "path": "/law/ethiopian-airlines-enterprise-establishment-amendment-council-of-ministers-regulation-council-of-ministers-regulation-no-292-2013/",
+    "featured_media": 9272,
+    "modified": "2025-04-16T14:50:02"
+  },
+  "paths": {
+    "dir": "law/2013/9271-ethiopian-airlines-enterprise-establishment-amendment-counci",
+    "pdf": "law/2013/9271-ethiopian-airlines-enterprise-establishment-amendment-counci/source.pdf",
+    "metadata": "law/2013/9271-ethiopian-airlines-enterprise-establishment-amendment-counci/metadata.json",
+    "text": "law/2013/9271-ethiopian-airlines-enterprise-establishment-amendment-counci/text.txt",
+    "content": "law/2013/9271-ethiopian-airlines-enterprise-establishment-amendment-counci/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:07:58.950Z",
+  "content": {
+    "file": "law/2013/9271-ethiopian-airlines-enterprise-establishment-amendment-counci/content.txt",
+    "chars": 284
+  }
+}
