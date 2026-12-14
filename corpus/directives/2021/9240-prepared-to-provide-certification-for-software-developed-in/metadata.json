@@ -1,0 +1,66 @@
+{
+  "id": 9240,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Prepared to Provide Certification for Software Developed in Each Department (Directive No. 740/2013)",
+    "am": "በየሥራ ክፍሉ ለሚለሙ ሶፍትዌሮች ማረጋገጫ ለመስጠት የተዘጋጀ መመሪያ ቁጥር 740/2013"
+  },
+  "document_number": "740/2013",
+  "date": "2021-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/prepared-to-provide-certification-for-software-developed-in-each-department-directive-no-740-2013/",
+    "canonical": "https://justice.gov.et/am/directives/prepared-to-provide-certification-for-software-developed-in-each-department-directive-no-740-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Prepared-to-Provide-Certification-for-Software-Developed-in-Each-Department-Directive-No.-7402013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4599,
+      37616,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Prepared-to-Provide-Certification-for-Software-Developed-in-Each-Department-Directive-No.-7402013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9240-prepared-to-provide-certification-for-software-developed-in/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1012883,
+    "sha256": "de14a8e543c64a431bd8a81456083dff2148366f34a7ddb5bf0ba0de5e094f33"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9240,
+    "path": "/directives/prepared-to-provide-certification-for-software-developed-in-each-department-directive-no-740-2013/",
+    "featured_media": 34024,
+    "modified": "2025-05-11T20:35:45"
+  },
+  "paths": {
+    "dir": "directives/2021/9240-prepared-to-provide-certification-for-software-developed-in",
+    "pdf": "directives/2021/9240-prepared-to-provide-certification-for-software-developed-in/source.pdf",
+    "metadata": "directives/2021/9240-prepared-to-provide-certification-for-software-developed-in/metadata.json",
+    "text": "directives/2021/9240-prepared-to-provide-certification-for-software-developed-in/text.txt",
+    "content": "directives/2021/9240-prepared-to-provide-certification-for-software-developed-in/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:59.357Z",
+  "content": {
+    "file": "directives/2021/9240-prepared-to-provide-certification-for-software-developed-in/content.txt",
+    "chars": 841
+  }
+}

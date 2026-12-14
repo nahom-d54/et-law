@@ -1,0 +1,66 @@
+{
+  "id": 9495,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing and Authorization of Interest Free Micro-financing Business (Directive No. 824/2021)",
+    "am": "ከወለድ ነፃ የማይክሮ ፋይናንስ ንግድ ፈቃድ እና ፍቃድ መስጠት (መመሪያ ቁጥር 824/2021)"
+  },
+  "document_number": "824/2021",
+  "date": "2021-08-26",
+  "date_ethiopian": "ነሐሴ 20፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-and-authorization-of-interest-free-micro-financing-business-directive-no-824-2021/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-and-authorization-of-interest-free-micro-financing-business-directive-no-824-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/824-Licensing-and-Authorization-of-Interest-Free-Microfinancing-Business-Directive-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations",
+      "Credit and Borrowing"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      33442,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/824-Licensing-and-Authorization-of-Interest-Free-Microfinancing-Business-Directive-2.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9495-licensing-and-authorization-of-interest-free-micro-financing/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 394642,
+    "sha256": "2ac8dd72641b32b7be268b4a7669a0a0d2701cabd2925692bdc085353083559b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9495,
+    "path": "/directives/licensing-and-authorization-of-interest-free-micro-financing-business-directive-no-824-2021/",
+    "featured_media": 33928,
+    "modified": "2025-05-11T14:25:51"
+  },
+  "paths": {
+    "dir": "directives/2021/9495-licensing-and-authorization-of-interest-free-micro-financing",
+    "pdf": "directives/2021/9495-licensing-and-authorization-of-interest-free-micro-financing/source.pdf",
+    "metadata": "directives/2021/9495-licensing-and-authorization-of-interest-free-micro-financing/metadata.json",
+    "text": "directives/2021/9495-licensing-and-authorization-of-interest-free-micro-financing/text.txt",
+    "content": "directives/2021/9495-licensing-and-authorization-of-interest-free-micro-financing/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:33.753Z",
+  "content": {
+    "file": "directives/2021/9495-licensing-and-authorization-of-interest-free-micro-financing/content.txt",
+    "chars": 612
+  }
+}

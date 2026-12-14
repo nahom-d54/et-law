@@ -1,0 +1,62 @@
+{
+  "id": 10397,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to the Directive on the Exemption of Vehicles Used by Persons with Disabilities for Personal Use from Duty and Tax Directive No. 894/2014",
+    "am": "አካል ጉዳተኞች ለግል አገልግሎት የሚውሉ ተሽከርካሪዎችን ከቀረጥና ታክስ ነፃ የሚያስገቡበትን ሁኔታ ለመወሰን የወጣው መመሪያ ማሻሻያ  መመሪያ ቁጥር 894/2014"
+  },
+  "document_number": "894/2014",
+  "date": "2022-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-the-directive-on-the-exemption-of-vehicles-used-by-persons-with-disabilities-for-personal-use-from-duty-and-tax-directive-no-894-2014/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-the-directive-on-the-exemption-of-vehicles-used-by-persons-with-disabilities-for-personal-use-from-duty-and-tax-directive-no-894-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/05/Amendment-to-the-Directive-on-the-Exemption-of-Vehicles-Used-by-Persons-with-Disabilities-for-Personal-Use-from-Duty-and-Tax-Directive-No.-894-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations",
+      "Social Inclusion & Equity"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      27386,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/05/Amendment-to-the-Directive-on-the-Exemption-of-Vehicles-Used-by-Persons-with-Disabilities-for-Personal-Use-from-Duty-and-Tax-Directive-No.-894-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10397-amendment-to-the-directive-on-the-exemption-of-vehicles-used/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 306940,
+    "sha256": "28328cfd6ab0517bb530a30cf787bad87b7b38c372ed341745f60ac29194af65"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10397,
+    "path": "/directives/amendment-to-the-directive-on-the-exemption-of-vehicles-used-by-persons-with-disabilities-for-personal-use-from-duty-and-tax-directive-no-894-2014/",
+    "featured_media": 32060,
+    "modified": "2025-05-05T11:49:07"
+  },
+  "paths": {
+    "dir": "directives/2022/10397-amendment-to-the-directive-on-the-exemption-of-vehicles-used",
+    "pdf": "directives/2022/10397-amendment-to-the-directive-on-the-exemption-of-vehicles-used/source.pdf",
+    "metadata": "directives/2022/10397-amendment-to-the-directive-on-the-exemption-of-vehicles-used/metadata.json",
+    "text": "directives/2022/10397-amendment-to-the-directive-on-the-exemption-of-vehicles-used/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:33:39.274Z"
+}

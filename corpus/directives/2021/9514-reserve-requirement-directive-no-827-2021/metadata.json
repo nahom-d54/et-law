@@ -1,0 +1,64 @@
+{
+  "id": 9514,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Reserve Requirement (Directive No. 827/2021)",
+    "am": "የመጠባበቂያ ገንዘብ መስፈርት የወጣ መመሪያ ቁጥር 827/2021"
+  },
+  "document_number": "827/2021",
+  "date": "2021-09-01",
+  "date_ethiopian": "ነሐሴ 26፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/reserve-requirement-directive-no-827-2021/",
+    "canonical": "https://justice.gov.et/am/directives/reserve-requirement-directive-no-827-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/09/827-Reserve-Requirement%E2%80%937th-Replacement-Directive-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/09/827-Reserve-Requirement%E2%80%937th-Replacement-Directive-2.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9514-reserve-requirement-directive-no-827-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 726131,
+    "sha256": "b77dce220e5ab92d8e2aba2ebe55629e5c13607a55d339259cdbce1564c1ded6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9514,
+    "path": "/directives/reserve-requirement-directive-no-827-2021/",
+    "featured_media": 33923,
+    "modified": "2025-05-11T14:20:22"
+  },
+  "paths": {
+    "dir": "directives/2021/9514-reserve-requirement-directive-no-827-2021",
+    "pdf": "directives/2021/9514-reserve-requirement-directive-no-827-2021/source.pdf",
+    "metadata": "directives/2021/9514-reserve-requirement-directive-no-827-2021/metadata.json",
+    "text": "directives/2021/9514-reserve-requirement-directive-no-827-2021/text.txt",
+    "content": "directives/2021/9514-reserve-requirement-directive-no-827-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:41.575Z",
+  "content": {
+    "file": "directives/2021/9514-reserve-requirement-directive-no-827-2021/content.txt",
+    "chars": 711
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 10116,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Health Professions Ethics Committee Directive No. 878/2014",
+    "am": "የፌዴራል የጤና ሙያ ሥነ-ምግባር ኮሚቴ መመሪያ ቁጥር 878/2014"
+  },
+  "document_number": "878/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-health-professions-ethics-committee-directive-no-878-2014/",
+    "canonical": "https://justice.gov.et/am/directives/federal-health-professions-ethics-committee-directive-no-878-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Federal-Health-Professions-Ethics-Committee-Directive-No.-878-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Federal-Health-Professions-Ethics-Committee-Directive-No.-878-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10116-federal-health-professions-ethics-committee-directive-no-878/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 580983,
+    "sha256": "ef0c156ded67605592f8d3762741d50744ccb00d19c84b59d8dc5f32722af7a1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10116,
+    "path": "/directives/federal-health-professions-ethics-committee-directive-no-878-2014/",
+    "featured_media": 31884,
+    "modified": "2025-05-04T23:37:51"
+  },
+  "paths": {
+    "dir": "directives/2022/10116-federal-health-professions-ethics-committee-directive-no-878",
+    "pdf": "directives/2022/10116-federal-health-professions-ethics-committee-directive-no-878/source.pdf",
+    "metadata": "directives/2022/10116-federal-health-professions-ethics-committee-directive-no-878/metadata.json",
+    "text": "directives/2022/10116-federal-health-professions-ethics-committee-directive-no-878/text.txt",
+    "content": "directives/2022/10116-federal-health-professions-ethics-committee-directive-no-878/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:30.228Z",
+  "content": {
+    "file": "directives/2022/10116-federal-health-professions-ethics-committee-directive-no-878/content.txt",
+    "chars": 462
+  }
+}

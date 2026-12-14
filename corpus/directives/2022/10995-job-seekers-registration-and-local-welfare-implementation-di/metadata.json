@@ -1,0 +1,64 @@
+{
+  "id": 10995,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Job Seekers Registration and Local Welfare Implementation Directive No. 119/2014",
+    "am": "የሥራ ፈላጊዎች ምዝገባ እና የአካባቢ ፀጋ ልየታ አፈጻጸም መመሪያ ቁጥር 119/2014"
+  },
+  "document_number": "119/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/job-seekers-registration-and-local-welfare-implementation-directive-no-119-2014/",
+    "canonical": "https://justice.gov.et/am/directives/job-seekers-registration-and-local-welfare-implementation-directive-no-119-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Job-Seekers-Registration-and-Local-Welfare-Implementation-Directive-No.-119-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4455,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Job-Seekers-Registration-and-Local-Welfare-Implementation-Directive-No.-119-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10995-job-seekers-registration-and-local-welfare-implementation-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 731189,
+    "sha256": "f15387595c92124d00227fd142b291c31e5d2747cd7d31cea9017d86e060a76c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10995,
+    "path": "/directives/job-seekers-registration-and-local-welfare-implementation-directive-no-119-2014/",
+    "featured_media": 10998,
+    "modified": "2025-04-29T00:19:15"
+  },
+  "paths": {
+    "dir": "directives/2022/10995-job-seekers-registration-and-local-welfare-implementation-di",
+    "pdf": "directives/2022/10995-job-seekers-registration-and-local-welfare-implementation-di/source.pdf",
+    "metadata": "directives/2022/10995-job-seekers-registration-and-local-welfare-implementation-di/metadata.json",
+    "text": "directives/2022/10995-job-seekers-registration-and-local-welfare-implementation-di/text.txt",
+    "content": "directives/2022/10995-job-seekers-registration-and-local-welfare-implementation-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:24.778Z",
+  "content": {
+    "file": "directives/2022/10995-job-seekers-registration-and-local-welfare-implementation-di/content.txt",
+    "chars": 406
+  }
+}

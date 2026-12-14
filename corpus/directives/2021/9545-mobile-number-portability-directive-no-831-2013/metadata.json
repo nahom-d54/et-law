@@ -1,0 +1,66 @@
+{
+  "id": 9545,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Mobile Number Portability (Directive No. 831/2013)",
+    "am": "የስልክ ቁጥር ተንቀሳቃሽነት መመሪያ ቁጥር 831/2013"
+  },
+  "document_number": "831/2013",
+  "date": "2021-07-01",
+  "date_ethiopian": "ሐምሌ 25፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/mobile-number-portability-directive-no-831-2013/",
+    "canonical": "https://justice.gov.et/am/directives/mobile-number-portability-directive-no-831-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/07/831-%E1%8B%A8%E1%88%9E%E1%89%A3%E1%8B%AD%E1%88%8D-%E1%88%B5%E1%88%8D%E1%8A%AD-%E1%89%81%E1%8C%A5%E1%88%AD-%E1%88%9B%E1%8B%9B%E1%8B%88%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations",
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4599,
+      4469,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/07/831-%E1%8B%A8%E1%88%9E%E1%89%A3%E1%8B%AD%E1%88%8D-%E1%88%B5%E1%88%8D%E1%8A%AD-%E1%89%81%E1%8C%A5%E1%88%AD-%E1%88%9B%E1%8B%9B%E1%8B%88%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9545-mobile-number-portability-directive-no-831-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 472058,
+    "sha256": "6e61a983ef897dab00e19c575092fc40173a0e5aadeb7d0462915fe8d0808c87"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9545,
+    "path": "/directives/mobile-number-portability-directive-no-831-2013/",
+    "featured_media": 33916,
+    "modified": "2025-05-11T13:59:31"
+  },
+  "paths": {
+    "dir": "directives/2021/9545-mobile-number-portability-directive-no-831-2013",
+    "pdf": "directives/2021/9545-mobile-number-portability-directive-no-831-2013/source.pdf",
+    "metadata": "directives/2021/9545-mobile-number-portability-directive-no-831-2013/metadata.json",
+    "text": "directives/2021/9545-mobile-number-portability-directive-no-831-2013/text.txt",
+    "content": "directives/2021/9545-mobile-number-portability-directive-no-831-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:23.754Z",
+  "content": {
+    "file": "directives/2021/9545-mobile-number-portability-directive-no-831-2013/content.txt",
+    "chars": 563
+  }
+}

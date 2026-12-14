@@ -1,0 +1,68 @@
+{
+  "id": 9773,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Warehouse Receipt System (Directive No. 835/2014)",
+    "am": "የዕቃ ማከማቻ ደረሰኝ ሥርዓት (መመሪያ ቁጥር 835/2014)"
+  },
+  "document_number": "835/2014",
+  "date": "2021-09-30",
+  "date_ethiopian": "መስከረም 20፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/warehouse-receipt-system-directive-no-835-2014/",
+    "canonical": "https://justice.gov.et/am/directives/warehouse-receipt-system-directive-no-835-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/835-%E1%8B%A8%E1%8B%95%E1%89%83-%E1%88%9B%E1%8A%A8%E1%88%9B%E1%89%BB-%E1%8B%B0%E1%88%A8%E1%88%B0%E1%8A%9D-%E1%88%A5%E1%88%AD%E1%8B%93%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Technology (FinTech)",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4567,
+      4561,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/835-%E1%8B%A8%E1%8B%95%E1%89%83-%E1%88%9B%E1%8A%A8%E1%88%9B%E1%89%BB-%E1%8B%B0%E1%88%A8%E1%88%B0%E1%8A%9D-%E1%88%A5%E1%88%AD%E1%8B%93%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-2.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9773-warehouse-receipt-system-directive-no-835-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1024780,
+    "sha256": "3ad02657ff8253a6106e48eaf08234ba6b38fc39f24182bdad49224e19ac12bb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9773,
+    "path": "/directives/warehouse-receipt-system-directive-no-835-2014/",
+    "featured_media": 33905,
+    "modified": "2025-05-11T12:31:09"
+  },
+  "paths": {
+    "dir": "directives/2021/9773-warehouse-receipt-system-directive-no-835-2014",
+    "pdf": "directives/2021/9773-warehouse-receipt-system-directive-no-835-2014/source.pdf",
+    "metadata": "directives/2021/9773-warehouse-receipt-system-directive-no-835-2014/metadata.json",
+    "text": "directives/2021/9773-warehouse-receipt-system-directive-no-835-2014/text.txt",
+    "content": "directives/2021/9773-warehouse-receipt-system-directive-no-835-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:43.618Z",
+  "content": {
+    "file": "directives/2021/9773-warehouse-receipt-system-directive-no-835-2014/content.txt",
+    "chars": 1569
+  }
+}

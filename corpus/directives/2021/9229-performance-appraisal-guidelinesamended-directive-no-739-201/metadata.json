@@ -1,0 +1,66 @@
+{
+  "id": 9229,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Performance Appraisal Guidelines (Amended) (Directive No. 739/2013)",
+    "am": "የተሻሻለው የሥራ አፈጻጸም ምዘና መመሪያ ቁጥር 739/2013"
+  },
+  "document_number": "739/2013",
+  "date": "2021-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/performance-appraisal-guidelinesamended-directive-no-739-2013/",
+    "canonical": "https://justice.gov.et/am/directives/performance-appraisal-guidelinesamended-directive-no-739-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Personnel-Allocation-Directive-Amended-No.-7292013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Personnel-Allocation-Directive-Amended-No.-7292013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9229-performance-appraisal-guidelinesamended-directive-no-739-201/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2016013,
+    "sha256": "17791c19996fad83efadc97c7610443b261b8774a7e3b9d3633f091b3aadedb6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9229,
+    "path": "/directives/performance-appraisal-guidelinesamended-directive-no-739-2013/",
+    "featured_media": 34023,
+    "modified": "2025-05-11T20:34:31"
+  },
+  "paths": {
+    "dir": "directives/2021/9229-performance-appraisal-guidelinesamended-directive-no-739-201",
+    "pdf": "directives/2021/9229-performance-appraisal-guidelinesamended-directive-no-739-201/source.pdf",
+    "metadata": "directives/2021/9229-performance-appraisal-guidelinesamended-directive-no-739-201/metadata.json",
+    "text": "directives/2021/9229-performance-appraisal-guidelinesamended-directive-no-739-201/text.txt",
+    "content": "directives/2021/9229-performance-appraisal-guidelinesamended-directive-no-739-201/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:59.109Z",
+  "content": {
+    "file": "directives/2021/9229-performance-appraisal-guidelinesamended-directive-no-739-201/content.txt",
+    "chars": 1142
+  }
+}

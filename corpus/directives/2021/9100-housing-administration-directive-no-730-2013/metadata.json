@@ -1,0 +1,66 @@
+{
+  "id": 9100,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Housing Administration Directive No. 730/2013",
+    "am": "የቤቶች አስተዳደር መመሪያ ቁጥር 730/2013"
+  },
+  "document_number": "730/2013",
+  "date": "2021-02-19",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/housing-administration-directive-no-730-2013/",
+    "canonical": "https://justice.gov.et/am/directives/housing-administration-directive-no-730-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Housing-Administration-Directive-No.-7302013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4583,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Housing-Administration-Directive-No.-7302013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9100-housing-administration-directive-no-730-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6619172,
+    "sha256": "6e56639cbdaca33672fefca96062edd67e776d853d49c35bbb884638b3f6a97d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9100,
+    "path": "/directives/housing-administration-directive-no-730-2013/",
+    "featured_media": 34015,
+    "modified": "2025-05-11T20:19:48"
+  },
+  "paths": {
+    "dir": "directives/2021/9100-housing-administration-directive-no-730-2013",
+    "pdf": "directives/2021/9100-housing-administration-directive-no-730-2013/source.pdf",
+    "metadata": "directives/2021/9100-housing-administration-directive-no-730-2013/metadata.json",
+    "text": "directives/2021/9100-housing-administration-directive-no-730-2013/text.txt",
+    "content": "directives/2021/9100-housing-administration-directive-no-730-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:49.327Z",
+  "content": {
+    "file": "directives/2021/9100-housing-administration-directive-no-730-2013/content.txt",
+    "chars": 917
+  }
+}

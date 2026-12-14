@@ -1,0 +1,64 @@
+{
+  "id": 11055,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Heritage Conservation and Management Directive No. 126/2014",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር ቅርሶች ጥበቃና አስተዳደር መመሪያ ቁጥር 126/2014"
+  },
+  "document_number": "126/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-heritage-conservation-and-management-directive-no-126-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-heritage-conservation-and-management-directive-no-126-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Addis-Ababa-City-Administration-Heritage-Conservation-and-Management-Directive-No.-126-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National & World Heritage Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5403,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Addis-Ababa-City-Administration-Heritage-Conservation-and-Management-Directive-No.-126-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/11055-addis-ababa-city-administration-heritage-conservation-and-ma/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 309039,
+    "sha256": "d5987113b32312f0f4eed93774278343ee882f18abda965edf5fe1e0447d891c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11055,
+    "path": "/directives/addis-ababa-city-administration-heritage-conservation-and-management-directive-no-126-2014/",
+    "featured_media": 11059,
+    "modified": "2025-04-29T00:25:43"
+  },
+  "paths": {
+    "dir": "directives/2022/11055-addis-ababa-city-administration-heritage-conservation-and-ma",
+    "pdf": "directives/2022/11055-addis-ababa-city-administration-heritage-conservation-and-ma/source.pdf",
+    "metadata": "directives/2022/11055-addis-ababa-city-administration-heritage-conservation-and-ma/metadata.json",
+    "text": "directives/2022/11055-addis-ababa-city-administration-heritage-conservation-and-ma/text.txt",
+    "content": "directives/2022/11055-addis-ababa-city-administration-heritage-conservation-and-ma/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:27.751Z",
+  "content": {
+    "file": "directives/2022/11055-addis-ababa-city-administration-heritage-conservation-and-ma/content.txt",
+    "chars": 587
+  }
+}

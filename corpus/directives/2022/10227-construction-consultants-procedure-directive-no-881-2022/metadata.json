@@ -1,0 +1,66 @@
+{
+  "id": 10227,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Construction Consultants Procedure Directive No. 881/2022",
+    "am": "የኮንስትራክሽን አማካሪዎች የአሰራር ረቂቅ መመሪያ ቁጥር 881/2012"
+  },
+  "document_number": "881/2012",
+  "date": "2022-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/construction-consultants-procedure-directive-no-881-2022/",
+    "canonical": "https://justice.gov.et/am/directives/construction-consultants-procedure-directive-no-881-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/03/Construction-Consultants-Procedure-Directive-No.-881-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Infrastructure & Construction",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4771,
+      37616,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/03/Construction-Consultants-Procedure-Directive-No.-881-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10227-construction-consultants-procedure-directive-no-881-2022/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1136076,
+    "sha256": "1dd35b0a09f12386e128065d738ebe125409e75e2007899528e5300768aa9333"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10227,
+    "path": "/directives/construction-consultants-procedure-directive-no-881-2022/",
+    "featured_media": 31887,
+    "modified": "2025-05-04T23:46:50"
+  },
+  "paths": {
+    "dir": "directives/2022/10227-construction-consultants-procedure-directive-no-881-2022",
+    "pdf": "directives/2022/10227-construction-consultants-procedure-directive-no-881-2022/source.pdf",
+    "metadata": "directives/2022/10227-construction-consultants-procedure-directive-no-881-2022/metadata.json",
+    "text": "directives/2022/10227-construction-consultants-procedure-directive-no-881-2022/text.txt",
+    "content": "directives/2022/10227-construction-consultants-procedure-directive-no-881-2022/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:34.991Z",
+  "content": {
+    "file": "directives/2022/10227-construction-consultants-procedure-directive-no-881-2022/content.txt",
+    "chars": 1620
+  }
+}

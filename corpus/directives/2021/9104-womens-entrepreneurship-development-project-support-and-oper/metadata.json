@@ -1,0 +1,66 @@
+{
+  "id": 9104,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Women's Entrepreneurship Development Project Support and Operational Guidelines (Directive No. 731/2013)",
+    "am": "የሴቶች ኢንተርፕሪነርሽፕ ልማት ፕሮጀክት የድጋፍና የአሠራር መመሪያ ቁጥር 731/2013"
+  },
+  "document_number": "731/2013",
+  "date": "2021-02-19",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/womens-entrepreneurship-development-project-support-and-operational-guidelines-directive-no-731-2013/",
+    "canonical": "https://justice.gov.et/am/directives/womens-entrepreneurship-development-project-support-and-operational-guidelines-directive-no-731-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Womens-Entrepreneurship-Development-Project-Support-and-Operational-Guidelines-Directive-No.-7312013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Entrepreneurship & Small Business Development",
+      "Social Inclusion & Equity"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4586,
+      27386,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Womens-Entrepreneurship-Development-Project-Support-and-Operational-Guidelines-Directive-No.-7312013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9104-womens-entrepreneurship-development-project-support-and-oper/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2708224,
+    "sha256": "1ce5e5d12cfa6d548dd28bb9fa6b3d345d56f2dec2681e129f36943b6324d637"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9104,
+    "path": "/directives/womens-entrepreneurship-development-project-support-and-operational-guidelines-directive-no-731-2013/",
+    "featured_media": 34016,
+    "modified": "2025-05-11T20:21:13"
+  },
+  "paths": {
+    "dir": "directives/2021/9104-womens-entrepreneurship-development-project-support-and-oper",
+    "pdf": "directives/2021/9104-womens-entrepreneurship-development-project-support-and-oper/source.pdf",
+    "metadata": "directives/2021/9104-womens-entrepreneurship-development-project-support-and-oper/metadata.json",
+    "text": "directives/2021/9104-womens-entrepreneurship-development-project-support-and-oper/text.txt",
+    "content": "directives/2021/9104-womens-entrepreneurship-development-project-support-and-oper/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:50.250Z",
+  "content": {
+    "file": "directives/2021/9104-womens-entrepreneurship-development-project-support-and-oper/content.txt",
+    "chars": 1897
+  }
+}

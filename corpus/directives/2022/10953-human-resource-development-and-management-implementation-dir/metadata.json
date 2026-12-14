@@ -1,0 +1,64 @@
+{
+  "id": 10953,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Human Resource Development and Management Implementation Directive No. 108/2014",
+    "am": "የሰው ሀብት ልማትና አስተዳደር ማስፈጸሚያ መመሪያ ቁጥር 108/2014"
+  },
+  "document_number": "108/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/human-resource-development-and-management-implementation-directive-no-108-2014/",
+    "canonical": "https://justice.gov.et/am/directives/human-resource-development-and-management-implementation-directive-no-108-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Human-Resource-Development-and-Management-Implementation-Directive-No.-108-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Human-Resource-Development-and-Management-Implementation-Directive-No.-108-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10953-human-resource-development-and-management-implementation-dir/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 810203,
+    "sha256": "4bc8c633f6d1a7c79906ddd0774153048645ffa60e14099860544f234ccebce8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10953,
+    "path": "/directives/human-resource-development-and-management-implementation-directive-no-108-2014/",
+    "featured_media": 10954,
+    "modified": "2025-04-29T00:09:42"
+  },
+  "paths": {
+    "dir": "directives/2022/10953-human-resource-development-and-management-implementation-dir",
+    "pdf": "directives/2022/10953-human-resource-development-and-management-implementation-dir/source.pdf",
+    "metadata": "directives/2022/10953-human-resource-development-and-management-implementation-dir/metadata.json",
+    "text": "directives/2022/10953-human-resource-development-and-management-implementation-dir/text.txt",
+    "content": "directives/2022/10953-human-resource-development-and-management-implementation-dir/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:17.811Z",
+  "content": {
+    "file": "directives/2022/10953-human-resource-development-and-management-implementation-dir/content.txt",
+    "chars": 563
+  }
+}

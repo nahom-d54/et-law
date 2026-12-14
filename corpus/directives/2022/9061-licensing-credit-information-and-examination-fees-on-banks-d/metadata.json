@@ -1,0 +1,66 @@
+{
+  "id": 9061,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing, Credit Information and Examination Fees on Banks (Directive No. 952/2022)",
+    "am": "የፈቃድ አሰጣጥ፣ የዱቤ መረጃ እና በባንኮች ላይ የፈተና ክፍያዎች መመሪያ ቁጥር 952/2022"
+  },
+  "document_number": "952/2022",
+  "date": "2022-10-03",
+  "date_ethiopian": "መስከረም 23፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-credit-information-and-examination-fees-on-banks-directive-no-952-2022/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-credit-information-and-examination-fees-on-banks-directive-no-952-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/10/Licensing-Credit-Information-and-Examination-Fees-on-Banks-Directive-No.-952-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Financial Services"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4579,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/10/Licensing-Credit-Information-and-Examination-Fees-on-Banks-Directive-No.-952-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9061-licensing-credit-information-and-examination-fees-on-banks-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 635383,
+    "sha256": "08c291d308625db4e0f6e74a2b2e497bf0f64fd13aeceac125f3cc93d721c9ad"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9061,
+    "path": "/directives/licensing-credit-information-and-examination-fees-on-banks-directive-no-952-2022/",
+    "featured_media": 17757,
+    "modified": "2025-04-04T03:57:37"
+  },
+  "paths": {
+    "dir": "directives/2022/9061-licensing-credit-information-and-examination-fees-on-banks-d",
+    "pdf": "directives/2022/9061-licensing-credit-information-and-examination-fees-on-banks-d/source.pdf",
+    "metadata": "directives/2022/9061-licensing-credit-information-and-examination-fees-on-banks-d/metadata.json",
+    "text": "directives/2022/9061-licensing-credit-information-and-examination-fees-on-banks-d/text.txt",
+    "content": "directives/2022/9061-licensing-credit-information-and-examination-fees-on-banks-d/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:01.042Z",
+  "content": {
+    "file": "directives/2022/9061-licensing-credit-information-and-examination-fees-on-banks-d/content.txt",
+    "chars": 506
+  }
+}

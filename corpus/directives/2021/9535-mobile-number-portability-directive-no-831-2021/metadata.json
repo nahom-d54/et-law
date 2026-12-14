@@ -1,0 +1,66 @@
+{
+  "id": 9535,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Mobile Number Portability (Directive No. 831/2021)",
+    "am": "የስልክ ቁጥር ተንቀሳቃሽነት መመሪያ ቁጥር 831/2021"
+  },
+  "document_number": "831/2021",
+  "date": "2021-08-01",
+  "date_ethiopian": "ሐምሌ 25፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/mobile-number-portability-directive-no-831-2021/",
+    "canonical": "https://justice.gov.et/am/directives/mobile-number-portability-directive-no-831-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/831-Mobile-Number-Portability-Directive-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations",
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4599,
+      4469,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/831-Mobile-Number-Portability-Directive-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9535-mobile-number-portability-directive-no-831-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 410041,
+    "sha256": "22114e20cd75d4c8cee31b2b9048e1496edac64b2f864aec20cdd8a01797f6e9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9535,
+    "path": "/directives/mobile-number-portability-directive-no-831-2021/",
+    "featured_media": 33917,
+    "modified": "2025-05-11T14:04:30"
+  },
+  "paths": {
+    "dir": "directives/2021/9535-mobile-number-portability-directive-no-831-2021",
+    "pdf": "directives/2021/9535-mobile-number-portability-directive-no-831-2021/source.pdf",
+    "metadata": "directives/2021/9535-mobile-number-portability-directive-no-831-2021/metadata.json",
+    "text": "directives/2021/9535-mobile-number-portability-directive-no-831-2021/text.txt",
+    "content": "directives/2021/9535-mobile-number-portability-directive-no-831-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:27.289Z",
+  "content": {
+    "file": "directives/2021/9535-mobile-number-portability-directive-no-831-2021/content.txt",
+    "chars": 1020
+  }
+}

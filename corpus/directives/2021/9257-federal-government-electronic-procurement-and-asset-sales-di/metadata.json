@@ -1,0 +1,64 @@
+{
+  "id": 9257,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Government Electronic Procurement and Asset Sales (Directive No. 814/2013)",
+    "am": "የፌደራል ኤሌክትሮኒክስ የመንግስት ግዥ እና ሽያጭ የሚጣሉ ንብረቶች (መመሪያ ቁጥር 814/2013)"
+  },
+  "document_number": "814/2013",
+  "date": "2021-08-27",
+  "date_ethiopian": "ነሐሴ 21፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-government-electronic-procurement-and-asset-sales-directive-no-814-2013/",
+    "canonical": "https://justice.gov.et/am/directives/federal-government-electronic-procurement-and-asset-sales-directive-no-814-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/The-Federal-Electronic-Government-Procurement-and-Sale-of-Disposable-Property-Directive-No.-814-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/The-Federal-Electronic-Government-Procurement-and-Sale-of-Disposable-Property-Directive-No.-814-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9257-federal-government-electronic-procurement-and-asset-sales-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 554124,
+    "sha256": "c6736a0beba5075786e57035f40073e02caeff4a552704633df63f54ffc7550a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9257,
+    "path": "/directives/federal-government-electronic-procurement-and-asset-sales-directive-no-814-2013/",
+    "featured_media": 13843,
+    "modified": "2025-04-04T04:52:11"
+  },
+  "paths": {
+    "dir": "directives/2021/9257-federal-government-electronic-procurement-and-asset-sales-di",
+    "pdf": "directives/2021/9257-federal-government-electronic-procurement-and-asset-sales-di/source.pdf",
+    "metadata": "directives/2021/9257-federal-government-electronic-procurement-and-asset-sales-di/metadata.json",
+    "text": "directives/2021/9257-federal-government-electronic-procurement-and-asset-sales-di/text.txt",
+    "content": "directives/2021/9257-federal-government-electronic-procurement-and-asset-sales-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:38.949Z",
+  "content": {
+    "file": "directives/2021/9257-federal-government-electronic-procurement-and-asset-sales-di/content.txt",
+    "chars": 125
+  }
+}

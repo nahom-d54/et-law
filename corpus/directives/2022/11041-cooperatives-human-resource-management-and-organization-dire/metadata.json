@@ -1,0 +1,64 @@
+{
+  "id": 11041,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Cooperatives Human Resource Management and Organization Directive No. 124/2014",
+    "am": "የህብረት ሥራ ማህበራት የሰዉ ሃብት አስተዳደርና አደረጃጀት መመሪያ ቁጥር 124/2014"
+  },
+  "document_number": "124/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/cooperatives-human-resource-management-and-organization-directive-no-124-2014/",
+    "canonical": "https://justice.gov.et/am/directives/cooperatives-human-resource-management-and-organization-directive-no-124-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Cooperatives-Human-Resource-Management-and-Organization-Directive-No.-124-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Cooperatives-Human-Resource-Management-and-Organization-Directive-No.-124-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/11041-cooperatives-human-resource-management-and-organization-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2054746,
+    "sha256": "e0966e49b65f1e3bacff83c52f0ff767af97117b4c83fe6c6c966d03ad7c7a45"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11041,
+    "path": "/directives/cooperatives-human-resource-management-and-organization-directive-no-124-2014/",
+    "featured_media": 11043,
+    "modified": "2025-04-29T00:23:57"
+  },
+  "paths": {
+    "dir": "directives/2022/11041-cooperatives-human-resource-management-and-organization-dire",
+    "pdf": "directives/2022/11041-cooperatives-human-resource-management-and-organization-dire/source.pdf",
+    "metadata": "directives/2022/11041-cooperatives-human-resource-management-and-organization-dire/metadata.json",
+    "text": "directives/2022/11041-cooperatives-human-resource-management-and-organization-dire/text.txt",
+    "content": "directives/2022/11041-cooperatives-human-resource-management-and-organization-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:27.525Z",
+  "content": {
+    "file": "directives/2022/11041-cooperatives-human-resource-management-and-organization-dire/content.txt",
+    "chars": 906
+  }
+}

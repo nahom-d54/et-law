@@ -1,0 +1,64 @@
+{
+  "id": 10682,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Fees on Insurance Auxiliary (Directive No. 946/2022)",
+    "am": "የኢንሹራንስ አጋዥ አገልግሎት ክፍያዎች (መመሪያ ቁጥር 946/2022)"
+  },
+  "document_number": "946/2022",
+  "date": "2022-10-03",
+  "date_ethiopian": "መስከረም 23፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/fees-on-insurance-auxiliary-directive-no-946-2022/",
+    "canonical": "https://justice.gov.et/am/directives/fees-on-insurance-auxiliary-directive-no-946-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/10/Fees-on-Insurance-Auxiliary-Directive-No.-946-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/10/Fees-on-Insurance-Auxiliary-Directive-No.-946-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10682-fees-on-insurance-auxiliary-directive-no-946-2022/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 447119,
+    "sha256": "eff8589cc7333f15841301fc99c031fd0507c1f88bc6787fa36c13ddaa1c6475"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10682,
+    "path": "/directives/fees-on-insurance-auxiliary-directive-no-946-2022/",
+    "featured_media": 33456,
+    "modified": "2025-05-09T09:54:08"
+  },
+  "paths": {
+    "dir": "directives/2022/10682-fees-on-insurance-auxiliary-directive-no-946-2022",
+    "pdf": "directives/2022/10682-fees-on-insurance-auxiliary-directive-no-946-2022/source.pdf",
+    "metadata": "directives/2022/10682-fees-on-insurance-auxiliary-directive-no-946-2022/metadata.json",
+    "text": "directives/2022/10682-fees-on-insurance-auxiliary-directive-no-946-2022/text.txt",
+    "content": "directives/2022/10682-fees-on-insurance-auxiliary-directive-no-946-2022/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:05.937Z",
+  "content": {
+    "file": "directives/2022/10682-fees-on-insurance-auxiliary-directive-no-946-2022/content.txt",
+    "chars": 502
+  }
+}

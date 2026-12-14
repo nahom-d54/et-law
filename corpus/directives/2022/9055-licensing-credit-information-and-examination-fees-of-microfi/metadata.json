@@ -1,0 +1,66 @@
+{
+  "id": 9055,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing, Credit Information and Examination Fees of Microfinance Institutions (Directive No. 951/2022)",
+    "am": "የማይክሮ ፋይናንስ ተቋማት የፈቃድ፣ የዱቤ መረጃ እና የፈተና ክፍያዎች መመሪያ ቁጥር 951/2022"
+  },
+  "document_number": "951/2022",
+  "date": "2022-10-05",
+  "date_ethiopian": "መስከረም 25፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-credit-information-and-examination-fees-of-microfinance-institutions-directive-no-951-2022/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-credit-information-and-examination-fees-of-microfinance-institutions-directive-no-951-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/10/Licensing-Credit-Information-and-Examination-Fees-of-Microfinance-Institutions-Directive-No.-951-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Financial Services"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4579,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/10/Licensing-Credit-Information-and-Examination-Fees-of-Microfinance-Institutions-Directive-No.-951-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9055-licensing-credit-information-and-examination-fees-of-microfi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 524819,
+    "sha256": "9e8e5debc1fe2d04126c4aeaa8c57ab222237a471ac268da054a164d2f1a0416"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9055,
+    "path": "/directives/licensing-credit-information-and-examination-fees-of-microfinance-institutions-directive-no-951-2022/",
+    "featured_media": 17755,
+    "modified": "2025-04-04T03:57:35"
+  },
+  "paths": {
+    "dir": "directives/2022/9055-licensing-credit-information-and-examination-fees-of-microfi",
+    "pdf": "directives/2022/9055-licensing-credit-information-and-examination-fees-of-microfi/source.pdf",
+    "metadata": "directives/2022/9055-licensing-credit-information-and-examination-fees-of-microfi/metadata.json",
+    "text": "directives/2022/9055-licensing-credit-information-and-examination-fees-of-microfi/text.txt",
+    "content": "directives/2022/9055-licensing-credit-information-and-examination-fees-of-microfi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:06.560Z",
+  "content": {
+    "file": "directives/2022/9055-licensing-credit-information-and-examination-fees-of-microfi/content.txt",
+    "chars": 712
+  }
+}

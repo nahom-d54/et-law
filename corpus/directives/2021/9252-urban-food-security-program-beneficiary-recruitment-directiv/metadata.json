@@ -1,0 +1,66 @@
+{
+  "id": 9252,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Urban Food Security Program Beneficiary Recruitment Directive No. 742/2013",
+    "am": "የከተሞች ምግብ ዋስትና ፕሮግራም የተጠቃሚዎች መመልመያ መመሪያ ቁጥር 742/2013"
+  },
+  "document_number": "742/2013",
+  "date": "2021-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/urban-food-security-program-beneficiary-recruitment-directive-no-742-2013/",
+    "canonical": "https://justice.gov.et/am/directives/urban-food-security-program-beneficiary-recruitment-directive-no-742-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Urban-Food-Security-Program-Beneficiary-Recruitment-DirectiveNo.-7422013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Food & Nutrition",
+      "Social Development Programs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4774,
+      4584,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Urban-Food-Security-Program-Beneficiary-Recruitment-DirectiveNo.-7422013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9252-urban-food-security-program-beneficiary-recruitment-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2217537,
+    "sha256": "bb3c8c231fef06ee6da29759752d491ef74babf76d2ce187a075de6e615804b7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9252,
+    "path": "/directives/urban-food-security-program-beneficiary-recruitment-directive-no-742-2013/",
+    "featured_media": 34027,
+    "modified": "2025-05-11T20:39:22"
+  },
+  "paths": {
+    "dir": "directives/2021/9252-urban-food-security-program-beneficiary-recruitment-directiv",
+    "pdf": "directives/2021/9252-urban-food-security-program-beneficiary-recruitment-directiv/source.pdf",
+    "metadata": "directives/2021/9252-urban-food-security-program-beneficiary-recruitment-directiv/metadata.json",
+    "text": "directives/2021/9252-urban-food-security-program-beneficiary-recruitment-directiv/text.txt",
+    "content": "directives/2021/9252-urban-food-security-program-beneficiary-recruitment-directiv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:00.965Z",
+  "content": {
+    "file": "directives/2021/9252-urban-food-security-program-beneficiary-recruitment-directiv/content.txt",
+    "chars": 886
+  }
+}

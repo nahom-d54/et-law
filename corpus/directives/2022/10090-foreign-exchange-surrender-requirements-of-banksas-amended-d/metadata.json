@@ -1,0 +1,64 @@
+{
+  "id": 10090,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Foreign Exchange Surrender Requirements of Banks (As Amended) (Directive No. 876/2022)",
+    "am": "የባንኮች የውጭ ምንዛሪ የማስረከብ መስፈርቶች (በተሻሻለው) (መመሪያ ቁጥር 876/2022)"
+  },
+  "document_number": "876/2022",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/foreign-exchange-surrender-requirements-of-banksas-amended-directive-no-876-2022/",
+    "canonical": "https://justice.gov.et/am/directives/foreign-exchange-surrender-requirements-of-banksas-amended-directive-no-876-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Foreign-Exchange-surrender-requirements-of-Banksas-Amended-Directive-No.-876-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Foreign-Exchange-surrender-requirements-of-Banksas-Amended-Directive-No.-876-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10090-foreign-exchange-surrender-requirements-of-banksas-amended-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 630968,
+    "sha256": "642602d4a4bfb761d98d537d6dce32a02375d2b9f7c55ebac15f682aec8a6e2e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10090,
+    "path": "/directives/foreign-exchange-surrender-requirements-of-banksas-amended-directive-no-876-2022/",
+    "featured_media": 10098,
+    "modified": "2025-04-23T08:10:49"
+  },
+  "paths": {
+    "dir": "directives/2022/10090-foreign-exchange-surrender-requirements-of-banksas-amended-d",
+    "pdf": "directives/2022/10090-foreign-exchange-surrender-requirements-of-banksas-amended-d/source.pdf",
+    "metadata": "directives/2022/10090-foreign-exchange-surrender-requirements-of-banksas-amended-d/metadata.json",
+    "text": "directives/2022/10090-foreign-exchange-surrender-requirements-of-banksas-amended-d/text.txt",
+    "content": "directives/2022/10090-foreign-exchange-surrender-requirements-of-banksas-amended-d/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:29.298Z",
+  "content": {
+    "file": "directives/2022/10090-foreign-exchange-surrender-requirements-of-banksas-amended-d/content.txt",
+    "chars": 452
+  }
+}

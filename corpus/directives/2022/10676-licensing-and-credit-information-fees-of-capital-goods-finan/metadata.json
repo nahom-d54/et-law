@@ -1,0 +1,66 @@
+{
+  "id": 10676,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing and Credit Information Fees of Capital Goods Finance Companies (Directive No. 950/2022)",
+    "am": "የካፒታል እቃ ፋይናንስ ኩባንያዎች የፈቃድ እና የብድር መረጃ ክፍያ መመሪያ ቁጥር 950/2022"
+  },
+  "document_number": "950/2022",
+  "date": "2022-10-05",
+  "date_ethiopian": "መስከረም 24፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-and-credit-information-fees-of-capital-goods-finance-companies-directive-no-950-2022/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-and-credit-information-fees-of-capital-goods-finance-companies-directive-no-950-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/10/Licensing-and-Credit-Information-Fees-of-Capital-Goods-Finance-Companies-Directive-No.-950-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Credit and Borrowing",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      33442,
+      4883,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/10/Licensing-and-Credit-Information-Fees-of-Capital-Goods-Finance-Companies-Directive-No.-950-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10676-licensing-and-credit-information-fees-of-capital-goods-finan/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 447890,
+    "sha256": "6d8c532cbb00e39df82f56499caf9189932a925d15f92f7a0e1b5429ebe5535f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10676,
+    "path": "/directives/licensing-and-credit-information-fees-of-capital-goods-finance-companies-directive-no-950-2022/",
+    "featured_media": 33461,
+    "modified": "2025-05-09T10:01:44"
+  },
+  "paths": {
+    "dir": "directives/2022/10676-licensing-and-credit-information-fees-of-capital-goods-finan",
+    "pdf": "directives/2022/10676-licensing-and-credit-information-fees-of-capital-goods-finan/source.pdf",
+    "metadata": "directives/2022/10676-licensing-and-credit-information-fees-of-capital-goods-finan/metadata.json",
+    "text": "directives/2022/10676-licensing-and-credit-information-fees-of-capital-goods-finan/text.txt",
+    "content": "directives/2022/10676-licensing-and-credit-information-fees-of-capital-goods-finan/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:06.870Z",
+  "content": {
+    "file": "directives/2022/10676-licensing-and-credit-information-fees-of-capital-goods-finan/content.txt",
+    "chars": 575
+  }
+}

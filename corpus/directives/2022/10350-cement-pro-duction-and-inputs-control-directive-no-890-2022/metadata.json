@@ -1,0 +1,64 @@
+{
+  "id": 10350,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Cement Production and Inputs Control Directive No. 890/2022",
+    "am": "የሲሚንቶ ምርትና ግብአት መቆጣጠሪያ መመሪያ ቁጥር 890/2014"
+  },
+  "document_number": "890/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/cement-pro-duction-and-inputs-control-directive-no-890-2022-2/",
+    "canonical": "https://justice.gov.et/am/directives/cement-pro-duction-and-inputs-control-directive-no-890-2022-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Cement-Pro-duction-and-Inputs-Control-Directive-No.-890-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Cement-Pro-duction-and-Inputs-Control-Directive-No.-890-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10350-cement-pro-duction-and-inputs-control-directive-no-890-2022/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 623385,
+    "sha256": "69933adcaf362bafec5f3d0143d1ef447f6ce96cc7b9ee550d0aa1c9f8806b2f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10350,
+    "path": "/directives/cement-pro-duction-and-inputs-control-directive-no-890-2022-2/",
+    "featured_media": 32057,
+    "modified": "2025-05-05T11:43:59"
+  },
+  "paths": {
+    "dir": "directives/2022/10350-cement-pro-duction-and-inputs-control-directive-no-890-2022",
+    "pdf": "directives/2022/10350-cement-pro-duction-and-inputs-control-directive-no-890-2022/source.pdf",
+    "metadata": "directives/2022/10350-cement-pro-duction-and-inputs-control-directive-no-890-2022/metadata.json",
+    "text": "directives/2022/10350-cement-pro-duction-and-inputs-control-directive-no-890-2022/text.txt",
+    "content": "directives/2022/10350-cement-pro-duction-and-inputs-control-directive-no-890-2022/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:34.424Z",
+  "content": {
+    "file": "directives/2022/10350-cement-pro-duction-and-inputs-control-directive-no-890-2022/content.txt",
+    "chars": 983
+  }
+}

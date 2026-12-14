@@ -1,0 +1,64 @@
+{
+  "id": 9057,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Development Partners Recognition Directive No. 725/2013",
+    "am": "የልማት ኃዩሎች እውቅና መስጫ መመሪያ ቁጥር 725/2013"
+  },
+  "document_number": "725/2013",
+  "date": "2021-02-19",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/development-partners-recognition-directive-no-725-2013/",
+    "canonical": "https://justice.gov.et/am/directives/development-partners-recognition-directive-no-725-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Development-Partners-Recognition-Directive-No.-725-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4560,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Development-Partners-Recognition-Directive-No.-725-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9057-development-partners-recognition-directive-no-725-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 18453683,
+    "sha256": "b5e2d23d50b6a0e41b1c47382caa999439e606e9ca64e0f349689e9d27866aa7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9057,
+    "path": "/directives/development-partners-recognition-directive-no-725-2013/",
+    "featured_media": 13813,
+    "modified": "2025-04-18T21:32:41"
+  },
+  "paths": {
+    "dir": "directives/2021/9057-development-partners-recognition-directive-no-725-2013",
+    "pdf": "directives/2021/9057-development-partners-recognition-directive-no-725-2013/source.pdf",
+    "metadata": "directives/2021/9057-development-partners-recognition-directive-no-725-2013/metadata.json",
+    "text": "directives/2021/9057-development-partners-recognition-directive-no-725-2013/text.txt",
+    "content": "directives/2021/9057-development-partners-recognition-directive-no-725-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:47.236Z",
+  "content": {
+    "file": "directives/2021/9057-development-partners-recognition-directive-no-725-2013/content.txt",
+    "chars": 755
+  }
+}

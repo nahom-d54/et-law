@@ -1,0 +1,66 @@
+{
+  "id": 9743,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Urban Land Tenure Verification and Registration Directive No. 749/2013",
+    "am": "የተሻሻለው የከተማ መሬት ይዞታ ማረጋገጥ እና ምዝገባ መመሪያ ቁጥር 749/2013"
+  },
+  "document_number": "749/2013",
+  "date": "2021-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-urban-land-tenure-verification-and-registration-directive-no-749-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-urban-land-tenure-verification-and-registration-directive-no-749-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Revised-Urban-Land-Tenure-Verification-and-Registration-Directive-No.-7492013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Land Tenure & Ownership",
+      "Rural & Urban Land Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4474,
+      4475,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Revised-Urban-Land-Tenure-Verification-and-Registration-Directive-No.-7492013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9743-revised-urban-land-tenure-verification-and-registration-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 15667697,
+    "sha256": "22ff2b3663a07030ac2427d40bc3ff1d4b161124dfbb1a552e36e702043348ba"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9743,
+    "path": "/directives/revised-urban-land-tenure-verification-and-registration-directive-no-749-2013/",
+    "featured_media": 34033,
+    "modified": "2025-05-11T21:03:57"
+  },
+  "paths": {
+    "dir": "directives/2021/9743-revised-urban-land-tenure-verification-and-registration-dire",
+    "pdf": "directives/2021/9743-revised-urban-land-tenure-verification-and-registration-dire/source.pdf",
+    "metadata": "directives/2021/9743-revised-urban-land-tenure-verification-and-registration-dire/metadata.json",
+    "text": "directives/2021/9743-revised-urban-land-tenure-verification-and-registration-dire/text.txt",
+    "content": "directives/2021/9743-revised-urban-land-tenure-verification-and-registration-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:05.825Z",
+  "content": {
+    "file": "directives/2021/9743-revised-urban-land-tenure-verification-and-registration-dire/content.txt",
+    "chars": 362
+  }
+}

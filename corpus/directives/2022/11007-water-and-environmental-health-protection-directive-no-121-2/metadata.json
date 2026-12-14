@@ -1,0 +1,66 @@
+{
+  "id": 11007,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Hygiene and Environmental Health Protection Directive No. 121/2014",
+    "am": "የኃይጅንና አካባቢ ጤና አጠባበቅ መመሪያ ቁጥር 121/2014"
+  },
+  "document_number": "121/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/water-and-environmental-health-protection-directive-no-121-2014/",
+    "canonical": "https://justice.gov.et/am/directives/water-and-environmental-health-protection-directive-no-121-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Hygiene-and-Environmental-Health-Protection-Directive-No.-121-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environmental Management",
+      "Health & Safety"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4957,
+      4572,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Hygiene-and-Environmental-Health-Protection-Directive-No.-121-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/11007-water-and-environmental-health-protection-directive-no-121-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 521803,
+    "sha256": "c4c8c193f6dbd1fc4b726265427dd9877fabb20bdae443676f21c0381fbe0b92"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11007,
+    "path": "/directives/water-and-environmental-health-protection-directive-no-121-2014/",
+    "featured_media": 11008,
+    "modified": "2025-04-29T00:21:23"
+  },
+  "paths": {
+    "dir": "directives/2022/11007-water-and-environmental-health-protection-directive-no-121-2",
+    "pdf": "directives/2022/11007-water-and-environmental-health-protection-directive-no-121-2/source.pdf",
+    "metadata": "directives/2022/11007-water-and-environmental-health-protection-directive-no-121-2/metadata.json",
+    "text": "directives/2022/11007-water-and-environmental-health-protection-directive-no-121-2/text.txt",
+    "content": "directives/2022/11007-water-and-environmental-health-protection-directive-no-121-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:25.663Z",
+  "content": {
+    "file": "directives/2022/11007-water-and-environmental-health-protection-directive-no-121-2/content.txt",
+    "chars": 629
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1237,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Construction Bureau Infrastructure Coordination Construction Permit Inspection Building Guide (Directive No. 90/2014)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር የኮንስትራክሽን ቢሮ የመሰረተ ልማት ቅንጅት ግንባታ ፍቃድ ቁጥጥር የህንፃ መመሪያ ቁጥር 90/2014"
+  },
+  "document_number": "90/2014",
+  "date": "2022-04-09",
+  "date_ethiopian": "ሚያዝያ 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-construction-bureau-infrastructure-coordination-construction-permit-inspection-building-guide-directive-no-90-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-construction-bureau-infrastructure-coordination-construction-permit-inspection-building-guide-directive-no-90-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/04/Addis-Ababa-City-Administration-Construction-Bureau-Infrastructure-Coordination-Construction-Permit-Inspection-Building-Guide-Directive-No.-90-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Planning",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4551,
+      37616,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/04/Addis-Ababa-City-Administration-Construction-Bureau-Infrastructure-Coordination-Construction-Permit-Inspection-Building-Guide-Directive-No.-90-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/1237-addis-ababa-city-administration-construction-bureau-infrastr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1527319,
+    "sha256": "bf949d645a27d6122559c9845d1d4417e721bed07b90f0c23303706503273f08"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1237,
+    "path": "/directives/addis-ababa-city-administration-construction-bureau-infrastructure-coordination-construction-permit-inspection-building-guide-directive-no-90-2014/",
+    "featured_media": 34702,
+    "modified": "2025-05-14T14:23:05"
+  },
+  "paths": {
+    "dir": "directives/2022/1237-addis-ababa-city-administration-construction-bureau-infrastr",
+    "pdf": "directives/2022/1237-addis-ababa-city-administration-construction-bureau-infrastr/source.pdf",
+    "metadata": "directives/2022/1237-addis-ababa-city-administration-construction-bureau-infrastr/metadata.json",
+    "text": "directives/2022/1237-addis-ababa-city-administration-construction-bureau-infrastr/text.txt",
+    "content": "directives/2022/1237-addis-ababa-city-administration-construction-bureau-infrastr/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:35.805Z",
+  "content": {
+    "file": "directives/2022/1237-addis-ababa-city-administration-construction-bureau-infrastr/content.txt",
+    "chars": 1296
+  }
+}

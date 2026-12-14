@@ -1,0 +1,66 @@
+{
+  "id": 9767,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Establishment of Occupational Safety and Health Committee (Directive No. 834/2014)",
+    "am": "የሙያ ደኀንነትና ጤንነት ኮሚቴ ስለሚቋቋምበት ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 834/2014"
+  },
+  "document_number": "834/2014",
+  "date": "2021-08-26",
+  "date_ethiopian": "ነሐሴ 20፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-establishment-of-occupational-safety-and-health-committee-directive-no-834-2014-2/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-establishment-of-occupational-safety-and-health-committee-directive-no-834-2014-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/Directive-on-the-Establishment-of-Occupational-Safety-and-Health-Committee-Directive-No.-834-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment",
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4455,
+      4481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/Directive-on-the-Establishment-of-Occupational-Safety-and-Health-Committee-Directive-No.-834-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9767-directive-on-the-establishment-of-occupational-safety-and-he/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 295607,
+    "sha256": "575f455a0d7c25375b765362ae346f2da88a103945c5b36356f52a473c018d97"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9767,
+    "path": "/directives/directive-on-the-establishment-of-occupational-safety-and-health-committee-directive-no-834-2014-2/",
+    "featured_media": 13851,
+    "modified": "2025-04-04T04:41:58"
+  },
+  "paths": {
+    "dir": "directives/2021/9767-directive-on-the-establishment-of-occupational-safety-and-he",
+    "pdf": "directives/2021/9767-directive-on-the-establishment-of-occupational-safety-and-he/source.pdf",
+    "metadata": "directives/2021/9767-directive-on-the-establishment-of-occupational-safety-and-he/metadata.json",
+    "text": "directives/2021/9767-directive-on-the-establishment-of-occupational-safety-and-he/text.txt",
+    "content": "directives/2021/9767-directive-on-the-establishment-of-occupational-safety-and-he/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:36.633Z",
+  "content": {
+    "file": "directives/2021/9767-directive-on-the-establishment-of-occupational-safety-and-he/content.txt",
+    "chars": 213
+  }
+}

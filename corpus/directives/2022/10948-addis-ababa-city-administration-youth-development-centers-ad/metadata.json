@@ -1,0 +1,64 @@
+{
+  "id": 10948,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Youth Development Centers Administration and Service Delivery Directive No. 107/2014",
+    "am": "በአዲስ አበባ ከተማ አስተዳደር የወጣት ስብዕና መገንቢያ ማዕከላት አስተዳደርና አገልግሎት አሰጣጥ መመሪያ ቁጥር 107/2014"
+  },
+  "document_number": "107/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ጥር 18፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-youth-development-centers-administration-and-service-delivery-directive-no-107-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-youth-development-centers-administration-and-service-delivery-directive-no-107-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Addis-Ababa-City-Administration-Youth-Development-Centers-Administration-and-Service-Delivery-Directive-No.-107-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Culture, Sports & Recreation"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4574,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Addis-Ababa-City-Administration-Youth-Development-Centers-Administration-and-Service-Delivery-Directive-No.-107-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10948-addis-ababa-city-administration-youth-development-centers-ad/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 796367,
+    "sha256": "51ed1b72516dec3ec05fba0ccad078e06c3b4fdcad51162e433da5d341b2a24e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10948,
+    "path": "/directives/addis-ababa-city-administration-youth-development-centers-administration-and-service-delivery-directive-no-107-2014/",
+    "featured_media": 10952,
+    "modified": "2025-04-29T00:09:30"
+  },
+  "paths": {
+    "dir": "directives/2022/10948-addis-ababa-city-administration-youth-development-centers-ad",
+    "pdf": "directives/2022/10948-addis-ababa-city-administration-youth-development-centers-ad/source.pdf",
+    "metadata": "directives/2022/10948-addis-ababa-city-administration-youth-development-centers-ad/metadata.json",
+    "text": "directives/2022/10948-addis-ababa-city-administration-youth-development-centers-ad/text.txt",
+    "content": "directives/2022/10948-addis-ababa-city-administration-youth-development-centers-ad/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:40.413Z",
+  "content": {
+    "file": "directives/2022/10948-addis-ababa-city-administration-youth-development-centers-ad/content.txt",
+    "chars": 1405
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 10290,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Democratic Republic of Ethiopia Ministry of Labor and Skills Technical and Vocational Training Institute Internal Assessment Implementation Directive No. 883/2022",
+    "am": "በኢትዮጵያ ፌደራላዊ ዲሞክራሲያዊ ሪፐብሊክ የሥራና ክህሎት ሚኒስቴርየቴክኒክና ሙያ ስልጠና ማሰልጠኛ ተቋም የውስጥ ምዘና ማስተግበሪያ መመሪያ ቁጥር 883/2014"
+  },
+  "document_number": "883/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-democratic-republic-of-ethiopia-ministry-of-labor-and-skills-technical-and-vocational-training-institute-internal-assessment-implementation-directive-no-883-2022/",
+    "canonical": "https://justice.gov.et/am/directives/federal-democratic-republic-of-ethiopia-ministry-of-labor-and-skills-technical-and-vocational-training-institute-internal-assessment-implementation-directive-no-883-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Federal-Democratic-Republic-of-Ethiopia-Ministry-of-Labor-and-Skills-Technical-and-Vocational-Training-Institute-Internal-Assessment-Implementation-Directive-No.-883-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Training",
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4590,
+      4455,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Federal-Democratic-Republic-of-Ethiopia-Ministry-of-Labor-and-Skills-Technical-and-Vocational-Training-Institute-Internal-Assessment-Implementation-Directive-No.-883-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10290-federal-democratic-republic-of-ethiopia-ministry-of-labor-an/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1138337,
+    "sha256": "a315155609472846db20991040ff162b4eb7f04cf2b53cb2f26c3a56c21a85b9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10290,
+    "path": "/directives/federal-democratic-republic-of-ethiopia-ministry-of-labor-and-skills-technical-and-vocational-training-institute-internal-assessment-implementation-directive-no-883-2022/",
+    "featured_media": 10309,
+    "modified": "2025-04-04T04:20:26"
+  },
+  "paths": {
+    "dir": "directives/2022/10290-federal-democratic-republic-of-ethiopia-ministry-of-labor-an",
+    "pdf": "directives/2022/10290-federal-democratic-republic-of-ethiopia-ministry-of-labor-an/source.pdf",
+    "metadata": "directives/2022/10290-federal-democratic-republic-of-ethiopia-ministry-of-labor-an/metadata.json",
+    "text": "directives/2022/10290-federal-democratic-republic-of-ethiopia-ministry-of-labor-an/text.txt",
+    "content": "directives/2022/10290-federal-democratic-republic-of-ethiopia-ministry-of-labor-an/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:31.230Z",
+  "content": {
+    "file": "directives/2022/10290-federal-democratic-republic-of-ethiopia-ministry-of-labor-an/content.txt",
+    "chars": 2616
+  }
+}

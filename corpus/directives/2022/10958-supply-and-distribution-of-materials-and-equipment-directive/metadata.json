@@ -1,0 +1,64 @@
+{
+  "id": 10958,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Supply and Distribution of Materials and Equipment Directive No. 110/2014",
+    "am": "የግብዓትና ቁሳቁስ አቅርቦት እና ሥርጭት መመሪያ ቁጥር 110/2014"
+  },
+  "document_number": "110/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/supply-and-distribution-of-materials-and-equipment-directive-no-110-2014/",
+    "canonical": "https://justice.gov.et/am/directives/supply-and-distribution-of-materials-and-equipment-directive-no-110-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Supply-and-Distribution-of-Materials-and-Equipment-Directive-No.-110-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Supply-and-Distribution-of-Materials-and-Equipment-Directive-No.-110-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10958-supply-and-distribution-of-materials-and-equipment-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 542787,
+    "sha256": "dd1b326db83f67ea711af3de8f1cf860c5684208bb19b13fbfd599194ca1dbb1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10958,
+    "path": "/directives/supply-and-distribution-of-materials-and-equipment-directive-no-110-2014/",
+    "featured_media": 10961,
+    "modified": "2025-04-29T00:10:36"
+  },
+  "paths": {
+    "dir": "directives/2022/10958-supply-and-distribution-of-materials-and-equipment-directive",
+    "pdf": "directives/2022/10958-supply-and-distribution-of-materials-and-equipment-directive/source.pdf",
+    "metadata": "directives/2022/10958-supply-and-distribution-of-materials-and-equipment-directive/metadata.json",
+    "text": "directives/2022/10958-supply-and-distribution-of-materials-and-equipment-directive/text.txt",
+    "content": "directives/2022/10958-supply-and-distribution-of-materials-and-equipment-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:19.258Z",
+  "content": {
+    "file": "directives/2022/10958-supply-and-distribution-of-materials-and-equipment-directive/content.txt",
+    "chars": 367
+  }
+}

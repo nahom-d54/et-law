@@ -1,0 +1,64 @@
+{
+  "id": 9503,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Investment on Development Bank of Ethiopia Bonds (Directive No. 825/2021)",
+    "am": "በኢትዮጵያ ልማት ባንክ ቦንድ ላይ ኢንቨስትመንት የወጣ መመሪያ ቁጥር 825/2021"
+  },
+  "document_number": "825/2021",
+  "date": "2021-09-01",
+  "date_ethiopian": "ነሐሴ 26፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/investment-on-development-bank-of-ethiopia-bonds-directive-no-825-2021/",
+    "canonical": "https://justice.gov.et/am/directives/investment-on-development-bank-of-ethiopia-bonds-directive-no-825-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/09/825-Investment-on-DBE-Bonds-Directive.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment Law & Policy"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4596,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/09/825-Investment-on-DBE-Bonds-Directive.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9503-investment-on-development-bank-of-ethiopia-bonds-directive-n/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 280305,
+    "sha256": "65864f7abfc731755e337ddcc935c1d4e483c9878bbb75259bcb894f3ca6c70e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9503,
+    "path": "/directives/investment-on-development-bank-of-ethiopia-bonds-directive-no-825-2021/",
+    "featured_media": 33927,
+    "modified": "2025-05-11T14:23:44"
+  },
+  "paths": {
+    "dir": "directives/2021/9503-investment-on-development-bank-of-ethiopia-bonds-directive-n",
+    "pdf": "directives/2021/9503-investment-on-development-bank-of-ethiopia-bonds-directive-n/source.pdf",
+    "metadata": "directives/2021/9503-investment-on-development-bank-of-ethiopia-bonds-directive-n/metadata.json",
+    "text": "directives/2021/9503-investment-on-development-bank-of-ethiopia-bonds-directive-n/text.txt",
+    "content": "directives/2021/9503-investment-on-development-bank-of-ethiopia-bonds-directive-n/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:40.047Z",
+  "content": {
+    "file": "directives/2021/9503-investment-on-development-bank-of-ethiopia-bonds-directive-n/content.txt",
+    "chars": 596
+  }
+}

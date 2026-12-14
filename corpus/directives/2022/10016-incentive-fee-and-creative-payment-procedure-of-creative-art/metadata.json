@@ -1,0 +1,64 @@
+{
+  "id": 10016,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Incentive Fee And Creative Payment Procedure Of Creative Arts (Directive No. 49/2021)",
+    "am": "የኪነጥበባዊ የፈጠራ ሥራዎች የክፍያ እና የማበረታቻ ሥርዓት አፈፃፀም (መመሪያ ቁጥር 871/2014)"
+  },
+  "document_number": "49/2021",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/incentive-fee-and-creative-payment-procedure-of-creative-arts-directive-no-49-2021/",
+    "canonical": "https://justice.gov.et/am/directives/incentive-fee-and-creative-payment-procedure-of-creative-arts-directive-no-49-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Incentive-Fee-And-Creative-Payment-Procedure-Of-Creative-Arts-Directive-No.-49-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Uncategorized Sector"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      48598,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Incentive-Fee-And-Creative-Payment-Procedure-Of-Creative-Arts-Directive-No.-49-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10016-incentive-fee-and-creative-payment-procedure-of-creative-art/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 860229,
+    "sha256": "2420996128ce020eded9d12e679ee3f731a3da03170a3fc5b6352d98579641e5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10016,
+    "path": "/directives/incentive-fee-and-creative-payment-procedure-of-creative-arts-directive-no-49-2021/",
+    "featured_media": 10032,
+    "modified": "2025-02-18T15:17:28"
+  },
+  "paths": {
+    "dir": "directives/2022/10016-incentive-fee-and-creative-payment-procedure-of-creative-art",
+    "pdf": "directives/2022/10016-incentive-fee-and-creative-payment-procedure-of-creative-art/source.pdf",
+    "metadata": "directives/2022/10016-incentive-fee-and-creative-payment-procedure-of-creative-art/metadata.json",
+    "text": "directives/2022/10016-incentive-fee-and-creative-payment-procedure-of-creative-art/text.txt",
+    "content": "directives/2022/10016-incentive-fee-and-creative-payment-procedure-of-creative-art/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:28.422Z",
+  "content": {
+    "file": "directives/2022/10016-incentive-fee-and-creative-payment-procedure-of-creative-art/content.txt",
+    "chars": 1850
+  }
+}

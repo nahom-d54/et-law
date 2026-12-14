@@ -1,0 +1,68 @@
+{
+  "id": 10458,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Fees on Cash Processing, Sale of Gold/Silver and Cost of Boxes (Directive No. 948/ 2022)",
+    "am": "የገንዘብ ማቀነባበሪያ፣ የወርቅ/ብር ሽያጭ እና የሳጥኖች ክፍያ መመሪያ ቁጥር 948/2022"
+  },
+  "document_number": "948/2022",
+  "date": "2022-10-04",
+  "date_ethiopian": "መስከረም 24፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/fees-on-cash-processing-sale-of-gold-silver-and-cost-of-boxes-directive-no-948-2022/",
+    "canonical": "https://justice.gov.et/am/directives/fees-on-cash-processing-sale-of-gold-silver-and-cost-of-boxes-directive-no-948-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/10/Fees-on-Cash-Processing-Sale-of-GoldSilver-and-Cost-of-Boxes-Directive-No.-948-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Mining & Natural Resources",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4507,
+      4561,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/10/Fees-on-Cash-Processing-Sale-of-GoldSilver-and-Cost-of-Boxes-Directive-No.-948-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10458-fees-on-cash-processing-sale-of-gold-silver-and-cost-of-boxe/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 444224,
+    "sha256": "071dbed18c8d2fd5900f3df087f7275eeaf1df0fee3648902675dad79b474344"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10458,
+    "path": "/directives/fees-on-cash-processing-sale-of-gold-silver-and-cost-of-boxes-directive-no-948-2022/",
+    "featured_media": 33459,
+    "modified": "2025-05-09T09:57:58"
+  },
+  "paths": {
+    "dir": "directives/2022/10458-fees-on-cash-processing-sale-of-gold-silver-and-cost-of-boxe",
+    "pdf": "directives/2022/10458-fees-on-cash-processing-sale-of-gold-silver-and-cost-of-boxe/source.pdf",
+    "metadata": "directives/2022/10458-fees-on-cash-processing-sale-of-gold-silver-and-cost-of-boxe/metadata.json",
+    "text": "directives/2022/10458-fees-on-cash-processing-sale-of-gold-silver-and-cost-of-boxe/text.txt",
+    "content": "directives/2022/10458-fees-on-cash-processing-sale-of-gold-silver-and-cost-of-boxe/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:06.531Z",
+  "content": {
+    "file": "directives/2022/10458-fees-on-cash-processing-sale-of-gold-silver-and-cost-of-boxe/content.txt",
+    "chars": 680
+  }
+}

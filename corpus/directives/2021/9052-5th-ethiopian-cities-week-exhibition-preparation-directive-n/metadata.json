@@ -1,0 +1,66 @@
+{
+  "id": 9052,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "5th Ethiopian Cities Week Exhibition Preparation (Directive No. 723/2013)",
+    "am": "5ኛው የኢትዮጵያ ከተሞች ሣምንት የኤግዚቢሽን ዝግጅት መመሪያ ቁጥር 723/2013"
+  },
+  "document_number": "723/2013",
+  "date": "2021-02-19",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/5th-ethiopian-cities-week-exhibition-preparation-directive-no-723-2013/",
+    "canonical": "https://justice.gov.et/am/directives/5th-ethiopian-cities-week-exhibition-preparation-directive-no-723-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/The-5th-Ethiopian-Cities-Week-Financial-and-Logistic-Provision-Implementation-Guide-No.-7222013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance",
+      "Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4583,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/The-5th-Ethiopian-Cities-Week-Financial-and-Logistic-Provision-Implementation-Guide-No.-7222013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9052-5th-ethiopian-cities-week-exhibition-preparation-directive-n/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 26061210,
+    "sha256": "93b1e878e70a5275a9d50382900413251610afb0cace7931a8ddcbcc9d86866a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9052,
+    "path": "/directives/5th-ethiopian-cities-week-exhibition-preparation-directive-no-723-2013/",
+    "featured_media": 34007,
+    "modified": "2025-05-11T20:09:01"
+  },
+  "paths": {
+    "dir": "directives/2021/9052-5th-ethiopian-cities-week-exhibition-preparation-directive-n",
+    "pdf": "directives/2021/9052-5th-ethiopian-cities-week-exhibition-preparation-directive-n/source.pdf",
+    "metadata": "directives/2021/9052-5th-ethiopian-cities-week-exhibition-preparation-directive-n/metadata.json",
+    "text": "directives/2021/9052-5th-ethiopian-cities-week-exhibition-preparation-directive-n/text.txt",
+    "content": "directives/2021/9052-5th-ethiopian-cities-week-exhibition-preparation-directive-n/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:45.143Z",
+  "content": {
+    "file": "directives/2021/9052-5th-ethiopian-cities-week-exhibition-preparation-directive-n/content.txt",
+    "chars": 1125
+  }
+}

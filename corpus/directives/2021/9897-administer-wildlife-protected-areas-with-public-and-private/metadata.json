@@ -1,0 +1,64 @@
+{
+  "id": 9897,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Administer Wildlife Protected Areas with Public and Private Partnership (Directive No. 838/2014)",
+    "am": "በዱር እንስሳት የተጠበቁ ቦታዎችን ከህዝብ እና ከግል አጋርነት ጋር ለማስተዳደር የወጣ መመሪያ ቁጥር 838/2014"
+  },
+  "document_number": "838/2014",
+  "date": "2021-09-30",
+  "date_ethiopian": "መስከረም 20፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/administer-wildlife-protected-areas-with-public-and-private-partnership-directive-no-838-2014/",
+    "canonical": "https://justice.gov.et/am/directives/administer-wildlife-protected-areas-with-public-and-private-partnership-directive-no-838-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/09/%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB-%E1%8B%A8%E1%8B%B1%E1%88%AD-%E1%8A%A5%E1%8A%95%E1%88%B5%E1%88%B3%E1%89%B5-%E1%88%80%E1%89%A5%E1%89%B5-%E1%88%8D%E1%88%9B%E1%89%B5%E1%8D%A3-%E1%8C%A5%E1%89%A0%E1%89%83%E1%8A%93-%E1%8A%A0%E1%8C%A0%E1%89%83%E1%89%80%E1%88%9D-%E1%8A%A5%E1%8A%95%E1%8B%B2%E1%88%81%E1%88%9D-%E1%8B%A8%E1%8B%B1%E1%88%AD.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National Park Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5401,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/09/%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB-%E1%8B%A8%E1%8B%B1%E1%88%AD-%E1%8A%A5%E1%8A%95%E1%88%B5%E1%88%B3%E1%89%B5-%E1%88%80%E1%89%A5%E1%89%B5-%E1%88%8D%E1%88%9B%E1%89%B5%E1%8D%A3-%E1%8C%A5%E1%89%A0%E1%89%83%E1%8A%93-%E1%8A%A0%E1%8C%A0%E1%89%83%E1%89%80%E1%88%9D-%E1%8A%A5%E1%8A%95%E1%8B%B2%E1%88%81%E1%88%9D-%E1%8B%A8%E1%8B%B1%E1%88%AD.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9897-administer-wildlife-protected-areas-with-public-and-private/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 364464,
+    "sha256": "e704dc9583e80cadfbfb96bff420b47b41fe5744b98a46f2afff30e7cf5152e6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9897,
+    "path": "/directives/administer-wildlife-protected-areas-with-public-and-private-partnership-directive-no-838-2014/",
+    "featured_media": 33909,
+    "modified": "2025-05-11T12:39:51"
+  },
+  "paths": {
+    "dir": "directives/2021/9897-administer-wildlife-protected-areas-with-public-and-private",
+    "pdf": "directives/2021/9897-administer-wildlife-protected-areas-with-public-and-private/source.pdf",
+    "metadata": "directives/2021/9897-administer-wildlife-protected-areas-with-public-and-private/metadata.json",
+    "text": "directives/2021/9897-administer-wildlife-protected-areas-with-public-and-private/text.txt",
+    "content": "directives/2021/9897-administer-wildlife-protected-areas-with-public-and-private/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:44.481Z",
+  "content": {
+    "file": "directives/2021/9897-administer-wildlife-protected-areas-with-public-and-private/content.txt",
+    "chars": 651
+  }
+}

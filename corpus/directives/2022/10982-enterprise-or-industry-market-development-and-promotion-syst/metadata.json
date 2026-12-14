@@ -1,0 +1,64 @@
+{
+  "id": 10982,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Enterprise or Industry Market Development and Promotion System Directive No. 116/2014",
+    "am": "የኢንተርፕራይዝ ወይም ኢንዱስትሪ ገበያ ልማትና ፕሮሞሽን ሥርዓት መመሪያ ቁጥር 116/2014"
+  },
+  "document_number": "116/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/enterprise-or-industry-market-development-and-promotion-system-directive-no-116-2014/",
+    "canonical": "https://justice.gov.et/am/directives/enterprise-or-industry-market-development-and-promotion-system-directive-no-116-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Enterprise-or-Industry-Market-Development-and-Promotion-System-Directive-No.-116-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment Law & Policy"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4596,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Enterprise-or-Industry-Market-Development-and-Promotion-System-Directive-No.-116-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10982-enterprise-or-industry-market-development-and-promotion-syst/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 473549,
+    "sha256": "1af7471330e8d11acc5e2a4b6a19456e436745ca9e3684e68c191d69f5e88bd4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10982,
+    "path": "/directives/enterprise-or-industry-market-development-and-promotion-system-directive-no-116-2014/",
+    "featured_media": 10983,
+    "modified": "2025-04-29T00:17:11"
+  },
+  "paths": {
+    "dir": "directives/2022/10982-enterprise-or-industry-market-development-and-promotion-syst",
+    "pdf": "directives/2022/10982-enterprise-or-industry-market-development-and-promotion-syst/source.pdf",
+    "metadata": "directives/2022/10982-enterprise-or-industry-market-development-and-promotion-syst/metadata.json",
+    "text": "directives/2022/10982-enterprise-or-industry-market-development-and-promotion-syst/text.txt",
+    "content": "directives/2022/10982-enterprise-or-industry-market-development-and-promotion-syst/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:22.965Z",
+  "content": {
+    "file": "directives/2022/10982-enterprise-or-industry-market-development-and-promotion-syst/content.txt",
+    "chars": 1056
+  }
+}

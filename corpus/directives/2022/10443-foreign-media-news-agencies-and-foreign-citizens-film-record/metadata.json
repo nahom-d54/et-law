@@ -1,0 +1,66 @@
+{
+  "id": 10443,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Foreign Media, News Agencies and Foreign Citizens Film Recording Registration and Licensing Directive No. 900/2014",
+    "am": "የውጭ አገር መገናኛ ብዙሃን የዜና ወኪሎች እና የውጭ አገር ዜጎች የፊልም ቀረጻ ምዝገባና ፈቃድ አሰጣጥ መመሪያ ቁጥር 900/2014"
+  },
+  "document_number": "900/2014",
+  "date": "2022-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/foreign-media-news-agencies-and-foreign-citizens-film-recording-registration-and-licensing-directive-no-900-2014/",
+    "canonical": "https://justice.gov.et/am/directives/foreign-media-news-agencies-and-foreign-citizens-film-recording-registration-and-licensing-directive-no-900-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Foreign-Media-News-Agencies-and-Foreign-Citizens-Film-Recording-Registration-and-Licensing-Directive-No.-900-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Licensing & Permits",
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37616,
+      4469,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Foreign-Media-News-Agencies-and-Foreign-Citizens-Film-Recording-Registration-and-Licensing-Directive-No.-900-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10443-foreign-media-news-agencies-and-foreign-citizens-film-record/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 179019,
+    "sha256": "333ed9391c674b28027b99605181934bdfbe6084d11043444bfe62d223974ae3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10443,
+    "path": "/directives/foreign-media-news-agencies-and-foreign-citizens-film-recording-registration-and-licensing-directive-no-900-2014/",
+    "featured_media": 10444,
+    "modified": "2025-04-23T07:46:03"
+  },
+  "paths": {
+    "dir": "directives/2022/10443-foreign-media-news-agencies-and-foreign-citizens-film-record",
+    "pdf": "directives/2022/10443-foreign-media-news-agencies-and-foreign-citizens-film-record/source.pdf",
+    "metadata": "directives/2022/10443-foreign-media-news-agencies-and-foreign-citizens-film-record/metadata.json",
+    "text": "directives/2022/10443-foreign-media-news-agencies-and-foreign-citizens-film-record/text.txt",
+    "content": "directives/2022/10443-foreign-media-news-agencies-and-foreign-citizens-film-record/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:43.211Z",
+  "content": {
+    "file": "directives/2022/10443-foreign-media-news-agencies-and-foreign-citizens-film-record/content.txt",
+    "chars": 831
+  }
+}

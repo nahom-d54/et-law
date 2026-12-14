@@ -1,0 +1,66 @@
+{
+  "id": 9078,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Penalty for Non-Compliance with the Directives of the National Bank (Directive No. 955/2022)",
+    "am": "የብሔራዊ ባንክ መመሪያን ያለማክበር ቅጣት መመሪያ ቁጥር 955/2022"
+  },
+  "document_number": "955/2022",
+  "date": "2022-10-03",
+  "date_ethiopian": "መስከረም 23፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/oversight-of-the-national-payment-system-penalty-for-non-compliance-with-the-directives-of-the-national-bank-directive-no-955-2022/",
+    "canonical": "https://justice.gov.et/am/directives/oversight-of-the-national-payment-system-penalty-for-non-compliance-with-the-directives-of-the-national-bank-directive-no-955-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/10/Penalty-for-Non-Compliance-with-the-Directives-of-the-National-Bank-Directive-No.-955-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Criminal Procedure"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4485,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/10/Penalty-for-Non-Compliance-with-the-Directives-of-the-National-Bank-Directive-No.-955-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9078-oversight-of-the-national-payment-system-penalty-for-non-com/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 345567,
+    "sha256": "a3de2225a1f3d277889bc9e8b8f2a1e537c5359c8d28b88d7b25d8f6ac55baeb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9078,
+    "path": "/directives/oversight-of-the-national-payment-system-penalty-for-non-compliance-with-the-directives-of-the-national-bank-directive-no-955-2022/",
+    "featured_media": 17762,
+    "modified": "2025-04-04T03:46:39"
+  },
+  "paths": {
+    "dir": "directives/2022/9078-oversight-of-the-national-payment-system-penalty-for-non-com",
+    "pdf": "directives/2022/9078-oversight-of-the-national-payment-system-penalty-for-non-com/source.pdf",
+    "metadata": "directives/2022/9078-oversight-of-the-national-payment-system-penalty-for-non-com/metadata.json",
+    "text": "directives/2022/9078-oversight-of-the-national-payment-system-penalty-for-non-com/text.txt",
+    "content": "directives/2022/9078-oversight-of-the-national-payment-system-penalty-for-non-com/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:02.227Z",
+  "content": {
+    "file": "directives/2022/9078-oversight-of-the-national-payment-system-penalty-for-non-com/content.txt",
+    "chars": 461
+  }
+}

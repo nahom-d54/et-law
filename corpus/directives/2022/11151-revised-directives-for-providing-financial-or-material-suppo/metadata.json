@@ -1,0 +1,64 @@
+{
+  "id": 11151,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Directives for Providing Financial or Material Support to Women Who Are Residents of Addis Ababa City and Need Special Support (Directive No. 133/2015)",
+    "am": "በአዲስ አበባ ከተማ ነዋሪ የሆኑና ልዩ ድጋፍ ስሚያስፈልጋቸው ሴቶች የገንዘብ ወይም የቁሳቁስ ድጋፍ ስማድረግ ተሻሽሎ የወጣ መመሪያ ቁጥር 133/2015"
+  },
+  "document_number": "133/2015",
+  "date": "2022-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-directives-for-providing-financial-or-material-support-to-women-who-are-residents-of-addis-ababa-city-and-need-special-support-directive-no-133-2015/",
+    "canonical": "https://justice.gov.et/am/directives/revised-directives-for-providing-financial-or-material-support-to-women-who-are-residents-of-addis-ababa-city-and-need-special-support-directive-no-133-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Revised-Directives-for-Providing-Financial-or-Material-Support-to-Women-Who-Are-Residents-of-Addis-Ababa-City-and-Need-Special-Support-Directive-No.-133-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Social Inclusion & Equity"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      27386,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Revised-Directives-for-Providing-Financial-or-Material-Support-to-Women-Who-Are-Residents-of-Addis-Ababa-City-and-Need-Special-Support-Directive-No.-133-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2022/11151-revised-directives-for-providing-financial-or-material-suppo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 168355,
+    "sha256": "29368a9a196e7000c0e6f9600fd83555ae9ec6fff1453285baf0f7f6b75d4ffa"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11151,
+    "path": "/directives/revised-directives-for-providing-financial-or-material-support-to-women-who-are-residents-of-addis-ababa-city-and-need-special-support-directive-no-133-2015/",
+    "featured_media": 11153,
+    "modified": "2025-04-29T00:29:44"
+  },
+  "paths": {
+    "dir": "directives/2022/11151-revised-directives-for-providing-financial-or-material-suppo",
+    "pdf": "directives/2022/11151-revised-directives-for-providing-financial-or-material-suppo/source.pdf",
+    "metadata": "directives/2022/11151-revised-directives-for-providing-financial-or-material-suppo/metadata.json",
+    "text": "directives/2022/11151-revised-directives-for-providing-financial-or-material-suppo/text.txt",
+    "content": "directives/2022/11151-revised-directives-for-providing-financial-or-material-suppo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:09.330Z",
+  "content": {
+    "file": "directives/2022/11151-revised-directives-for-providing-financial-or-material-suppo/content.txt",
+    "chars": 689
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 9137,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Housing Repair and Renovation Directive No. 734/2013",
+    "am": "የቤቶች ጥገናና ዕድሳት መመሪያ ቁጥር 734/2013"
+  },
+  "document_number": "734/2013",
+  "date": "2021-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/housing-repair-and-renovation-directive-no-734-2013/",
+    "canonical": "https://justice.gov.et/am/directives/housing-repair-and-renovation-directive-no-734-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Housing-Repair-and-Renovation-Directive-No.-7342013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Public Housing and Tenancy"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      38253,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Housing-Repair-and-Renovation-Directive-No.-7342013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9137-housing-repair-and-renovation-directive-no-734-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 9460692,
+    "sha256": "a68016c23ef7678ae08c627ed48a5f433353c11182da44d857bad35da10956df"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9137,
+    "path": "/directives/housing-repair-and-renovation-directive-no-734-2013/",
+    "featured_media": 34018,
+    "modified": "2025-05-11T20:25:14"
+  },
+  "paths": {
+    "dir": "directives/2021/9137-housing-repair-and-renovation-directive-no-734-2013",
+    "pdf": "directives/2021/9137-housing-repair-and-renovation-directive-no-734-2013/source.pdf",
+    "metadata": "directives/2021/9137-housing-repair-and-renovation-directive-no-734-2013/metadata.json",
+    "text": "directives/2021/9137-housing-repair-and-renovation-directive-no-734-2013/text.txt",
+    "content": "directives/2021/9137-housing-repair-and-renovation-directive-no-734-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:55.545Z",
+  "content": {
+    "file": "directives/2021/9137-housing-repair-and-renovation-directive-no-734-2013/content.txt",
+    "chars": 722
+  }
+}

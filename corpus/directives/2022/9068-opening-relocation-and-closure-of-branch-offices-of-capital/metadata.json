@@ -1,0 +1,66 @@
+{
+  "id": 9068,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Opening, Relocation and Closure of Branch Offices of Capital Goods Finance Companies (Directive No. 953/2022)",
+    "am": "የካፒታል ዕቃዎች ፋይናንስ ንግድ ሥራ መክፈት፣ ማዛወር እና መዘጋት የካፒታል ዕቃዎች ፋይናንስ ኩባንያዎች ቅርንጫፍ ቢሮዎች ፈቃድ እና ቁጥጥር መመሪያ ቁጥር 953/2022"
+  },
+  "document_number": "953/2022",
+  "date": "2022-11-23",
+  "date_ethiopian": "ህዳር 14፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/opening-relocation-and-closure-of-branch-offices-of-capital-goods-finance-companies-directive-no-953-2022/",
+    "canonical": "https://justice.gov.et/am/directives/opening-relocation-and-closure-of-branch-offices-of-capital-goods-finance-companies-directive-no-953-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/11/Opening-Relocation-and-Closure-of-Branch-Offices-of-Capital-Goods-Finance-Companies-Directive-No.-953-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4493,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/11/Opening-Relocation-and-Closure-of-Branch-Offices-of-Capital-Goods-Finance-Companies-Directive-No.-953-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9068-opening-relocation-and-closure-of-branch-offices-of-capital/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 470985,
+    "sha256": "90cbcefe845a6dd8c23d4e1a58b779af9590aab612e5265393b6850d5233dfbb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9068,
+    "path": "/directives/opening-relocation-and-closure-of-branch-offices-of-capital-goods-finance-companies-directive-no-953-2022/",
+    "featured_media": 17760,
+    "modified": "2025-04-04T03:57:39"
+  },
+  "paths": {
+    "dir": "directives/2022/9068-opening-relocation-and-closure-of-branch-offices-of-capital",
+    "pdf": "directives/2022/9068-opening-relocation-and-closure-of-branch-offices-of-capital/source.pdf",
+    "metadata": "directives/2022/9068-opening-relocation-and-closure-of-branch-offices-of-capital/metadata.json",
+    "text": "directives/2022/9068-opening-relocation-and-closure-of-branch-offices-of-capital/text.txt",
+    "content": "directives/2022/9068-opening-relocation-and-closure-of-branch-offices-of-capital/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:11.515Z",
+  "content": {
+    "file": "directives/2022/9068-opening-relocation-and-closure-of-branch-offices-of-capital/content.txt",
+    "chars": 439
+  }
+}

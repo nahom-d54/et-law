@@ -1,0 +1,64 @@
+{
+  "id": 10327,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Requirements for Information Technology (IT) Management (Directive No. 886/2022)",
+    "am": "ለመረጃ ቴክኖሎጂ (አይቲ) አስተዳደር መስፈርቶች (መመሪያ ቁጥር 886/2022)"
+  },
+  "document_number": "866/2022",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/requirements-for-information-technology-it-management-directive-no-886-2022/",
+    "canonical": "https://justice.gov.et/am/directives/requirements-for-information-technology-it-management-directive-no-886-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Requirements-for-Information-Technology-IT-Management-Directive-No.-886-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4599,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Requirements-for-Information-Technology-IT-Management-Directive-No.-886-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10327-requirements-for-information-technology-it-management-direct/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 496971,
+    "sha256": "9558558b7bfafdc96539c7e0b659a922ef7daca652f908172bc9c4e9f9989a6a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10327,
+    "path": "/directives/requirements-for-information-technology-it-management-directive-no-886-2022/",
+    "featured_media": 10328,
+    "modified": "2025-05-05T11:40:47"
+  },
+  "paths": {
+    "dir": "directives/2022/10327-requirements-for-information-technology-it-management-direct",
+    "pdf": "directives/2022/10327-requirements-for-information-technology-it-management-direct/source.pdf",
+    "metadata": "directives/2022/10327-requirements-for-information-technology-it-management-direct/metadata.json",
+    "text": "directives/2022/10327-requirements-for-information-technology-it-management-direct/text.txt",
+    "content": "directives/2022/10327-requirements-for-information-technology-it-management-direct/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:32.548Z",
+  "content": {
+    "file": "directives/2022/10327-requirements-for-information-technology-it-management-direct/content.txt",
+    "chars": 919
+  }
+}

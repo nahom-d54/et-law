@@ -1,0 +1,64 @@
+{
+  "id": 10937,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the System for Handling Late Appeals or Extensions of Time for Filing Appeals (Directive No. 106/2014)",
+    "am": "የይግባኝ ማቅረቢያ ጊዜ እንዲራዘም ወይም ዘግይቶ የሚቀርብ የይግባኝ ማመልከቻ የሚስተናገድበት ሥርዓት ለመወሰን የወጣ መመሪያ ቁጥር 106/2014"
+  },
+  "document_number": "106/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ጥር 18፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-system-for-handling-late-appeals-or-extensions-of-time-for-filing-appeals-directive-no-106-2014/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-system-for-handling-late-appeals-or-extensions-of-time-for-filing-appeals-directive-no-106-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Guidelines-Issued-to-Determine-the-System-for-Handling-Late-Appeals-or-Extensions-of-Time-for-Filing-Appeals-Directive-No.-106-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Courts & Judicial System"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4465,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Guidelines-Issued-to-Determine-the-System-for-Handling-Late-Appeals-or-Extensions-of-Time-for-Filing-Appeals-Directive-No.-106-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10937-guidelines-issued-to-determine-the-system-for-handling-late/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 404717,
+    "sha256": "2b8eb1e4216ca411e94cf90b4b83acdd0627d6a930141d81723a50af9435a4f2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10937,
+    "path": "/directives/guidelines-issued-to-determine-the-system-for-handling-late-appeals-or-extensions-of-time-for-filing-appeals-directive-no-106-2014/",
+    "featured_media": 10940,
+    "modified": "2025-04-29T00:09:12"
+  },
+  "paths": {
+    "dir": "directives/2022/10937-guidelines-issued-to-determine-the-system-for-handling-late",
+    "pdf": "directives/2022/10937-guidelines-issued-to-determine-the-system-for-handling-late/source.pdf",
+    "metadata": "directives/2022/10937-guidelines-issued-to-determine-the-system-for-handling-late/metadata.json",
+    "text": "directives/2022/10937-guidelines-issued-to-determine-the-system-for-handling-late/text.txt",
+    "content": "directives/2022/10937-guidelines-issued-to-determine-the-system-for-handling-late/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:39.448Z",
+  "content": {
+    "file": "directives/2022/10937-guidelines-issued-to-determine-the-system-for-handling-late/content.txt",
+    "chars": 267
+  }
+}

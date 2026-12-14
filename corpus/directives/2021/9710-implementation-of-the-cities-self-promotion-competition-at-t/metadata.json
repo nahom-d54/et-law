@@ -1,0 +1,64 @@
+{
+  "id": 9710,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation of the Cities Self-Promotion Competition at the 7th Ethiopian Cities Forum (Directive No. 746/2013)",
+    "am": "በ7ኛው የኢትዮጵያ ከተሞች ፎረም የከተሞች ራስን የማስተዋወቅ ውድድር ማስፈጸሚ መመሪያ ቁጥር 746/2013"
+  },
+  "document_number": "746/2013",
+  "date": "2021-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-of-the-cities-self-promotion-competition-at-the-7th-ethiopian-cities-forum-directive-no-746-2013/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-of-the-cities-self-promotion-competition-at-the-7th-ethiopian-cities-forum-directive-no-746-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Implementation-of-the-Cities-Self-Promotion-Competition-at-the-7th-Ethiopian-Cities-Forum-Directive-No.-7462013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4583,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Implementation-of-the-Cities-Self-Promotion-Competition-at-the-7th-Ethiopian-Cities-Forum-Directive-No.-7462013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9710-implementation-of-the-cities-self-promotion-competition-at-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4131455,
+    "sha256": "484c7e32bacb47ab359baaecc943c85163fa461dd164c738120b4a9ff42a3b24"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9710,
+    "path": "/directives/implementation-of-the-cities-self-promotion-competition-at-the-7th-ethiopian-cities-forum-directive-no-746-2013/",
+    "featured_media": 9720,
+    "modified": "2025-04-18T22:05:11"
+  },
+  "paths": {
+    "dir": "directives/2021/9710-implementation-of-the-cities-self-promotion-competition-at-t",
+    "pdf": "directives/2021/9710-implementation-of-the-cities-self-promotion-competition-at-t/source.pdf",
+    "metadata": "directives/2021/9710-implementation-of-the-cities-self-promotion-competition-at-t/metadata.json",
+    "text": "directives/2021/9710-implementation-of-the-cities-self-promotion-competition-at-t/text.txt",
+    "content": "directives/2021/9710-implementation-of-the-cities-self-promotion-competition-at-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:02.455Z",
+  "content": {
+    "file": "directives/2021/9710-implementation-of-the-cities-self-promotion-competition-at-t/content.txt",
+    "chars": 747
+  }
+}

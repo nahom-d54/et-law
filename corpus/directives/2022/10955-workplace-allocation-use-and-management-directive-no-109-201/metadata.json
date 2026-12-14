@@ -1,0 +1,64 @@
+{
+  "id": 10955,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Workplace Allocation, Use and Management Directive No. 109/2014",
+    "am": "የመሥሪያ ቦታ አሰጣጥ፣ አጠቃቀምና አስተዳደር መመሪያ ቁጥር 109/2014"
+  },
+  "document_number": "109/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/workplace-allocation-use-and-management-directive-no-109-2014/",
+    "canonical": "https://justice.gov.et/am/directives/workplace-allocation-use-and-management-directive-no-109-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Workplace-Allocation-Use-and-Management-Directive-No.-109-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Entrepreneurship & Small Business Development"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4586,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Workplace-Allocation-Use-and-Management-Directive-No.-109-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10955-workplace-allocation-use-and-management-directive-no-109-201/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 682554,
+    "sha256": "18b6bdd556da1b99631a21d6b0749df495b4f0c3503dfeeaf64fc3c9a96484d8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10955,
+    "path": "/directives/workplace-allocation-use-and-management-directive-no-109-2014/",
+    "featured_media": 10957,
+    "modified": "2025-04-29T00:10:03"
+  },
+  "paths": {
+    "dir": "directives/2022/10955-workplace-allocation-use-and-management-directive-no-109-201",
+    "pdf": "directives/2022/10955-workplace-allocation-use-and-management-directive-no-109-201/source.pdf",
+    "metadata": "directives/2022/10955-workplace-allocation-use-and-management-directive-no-109-201/metadata.json",
+    "text": "directives/2022/10955-workplace-allocation-use-and-management-directive-no-109-201/text.txt",
+    "content": "directives/2022/10955-workplace-allocation-use-and-management-directive-no-109-201/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:17.917Z",
+  "content": {
+    "file": "directives/2022/10955-workplace-allocation-use-and-management-directive-no-109-201/content.txt",
+    "chars": 1180
+  }
+}

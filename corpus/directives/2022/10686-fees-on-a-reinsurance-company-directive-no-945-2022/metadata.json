@@ -1,0 +1,64 @@
+{
+  "id": 10686,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Fees on a Reinsurance Company (Directive No. 945/2022)",
+    "am": "የሪኢንሹራንስ ኩባንያ ክፍያ (መመሪያ ቁጥር 945/2022)"
+  },
+  "document_number": "945/2022",
+  "date": "2022-10-03",
+  "date_ethiopian": "መስከረም 23፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/fees-on-a-reinsurance-company-directive-no-945-2022/",
+    "canonical": "https://justice.gov.et/am/directives/fees-on-a-reinsurance-company-directive-no-945-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/10/Fees-on-a-Reinsurance-Company-Directive-No.-945-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/10/Fees-on-a-Reinsurance-Company-Directive-No.-945-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10686-fees-on-a-reinsurance-company-directive-no-945-2022/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 348896,
+    "sha256": "a05c4e541c741c4d63d0e3904f927eaf9c994bc725a43c0608c5c856b460eb8a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10686,
+    "path": "/directives/fees-on-a-reinsurance-company-directive-no-945-2022/",
+    "featured_media": 33455,
+    "modified": "2025-05-09T09:52:54"
+  },
+  "paths": {
+    "dir": "directives/2022/10686-fees-on-a-reinsurance-company-directive-no-945-2022",
+    "pdf": "directives/2022/10686-fees-on-a-reinsurance-company-directive-no-945-2022/source.pdf",
+    "metadata": "directives/2022/10686-fees-on-a-reinsurance-company-directive-no-945-2022/metadata.json",
+    "text": "directives/2022/10686-fees-on-a-reinsurance-company-directive-no-945-2022/text.txt",
+    "content": "directives/2022/10686-fees-on-a-reinsurance-company-directive-no-945-2022/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:06.188Z",
+  "content": {
+    "file": "directives/2022/10686-fees-on-a-reinsurance-company-directive-no-945-2022/content.txt",
+    "chars": 496
+  }
+}

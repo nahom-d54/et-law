@@ -1,0 +1,68 @@
+{
+  "id": 10120,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on Avoiding Conflict of Interest (Directive No. 939/2022)",
+    "am": "የጥቅም ግጭትን ለማስቀረት የወጣ መመሪያ ቁጥር 939/2015"
+  },
+  "document_number": "939/2015",
+  "date": "2022-12-22",
+  "date_ethiopian": "ታኅሣሥ 13፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-avoiding-conflict-of-interest-directive-no-939-2022/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-avoiding-conflict-of-interest-directive-no-939-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Directive-for-Registration-and-Administration-of-Local-Organizations-Directive-No.-938-2022-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Civil Society",
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      5049,
+      4770,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Directive-for-Registration-and-Administration-of-Local-Organizations-Directive-No.-938-2022-1.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10120-directive-on-avoiding-conflict-of-interest-directive-no-939/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1118648,
+    "sha256": "f23949d8de50e113a312cdb4439e24ccd867142374378555b537fb585050f61e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10120,
+    "path": "/directives/directive-on-avoiding-conflict-of-interest-directive-no-939-2022/",
+    "featured_media": 33439,
+    "modified": "2025-05-09T09:14:29"
+  },
+  "paths": {
+    "dir": "directives/2022/10120-directive-on-avoiding-conflict-of-interest-directive-no-939",
+    "pdf": "directives/2022/10120-directive-on-avoiding-conflict-of-interest-directive-no-939/source.pdf",
+    "metadata": "directives/2022/10120-directive-on-avoiding-conflict-of-interest-directive-no-939/metadata.json",
+    "text": "directives/2022/10120-directive-on-avoiding-conflict-of-interest-directive-no-939/text.txt",
+    "content": "directives/2022/10120-directive-on-avoiding-conflict-of-interest-directive-no-939/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:14.156Z",
+  "content": {
+    "file": "directives/2022/10120-directive-on-avoiding-conflict-of-interest-directive-no-939/content.txt",
+    "chars": 1058
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 11000,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Health Professions Ethics Committee Directive No. 120/2014",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር የጤና ሙያ ሥነ-ምግባር ኮሚቴ መመሪያ ቁጥር 120/2014"
+  },
+  "document_number": "120/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-health-professions-ethics-committee-directive-no-120-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-health-professions-ethics-committee-directive-no-120-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Addis-Ababa-City-Administration-Health-Professions-Ethics-Committee-Directive-No.-120-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Healthcare Services"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      36327,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Addis-Ababa-City-Administration-Health-Professions-Ethics-Committee-Directive-No.-120-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/11000-addis-ababa-city-administration-health-professions-ethics-co/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 647873,
+    "sha256": "83d88f939383d36bd6145ced536c376eeef1194befec0b06d432413ebb0f4228"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11000,
+    "path": "/directives/addis-ababa-city-administration-health-professions-ethics-committee-directive-no-120-2014/",
+    "featured_media": 11006,
+    "modified": "2025-04-29T00:19:48"
+  },
+  "paths": {
+    "dir": "directives/2022/11000-addis-ababa-city-administration-health-professions-ethics-co",
+    "pdf": "directives/2022/11000-addis-ababa-city-administration-health-professions-ethics-co/source.pdf",
+    "metadata": "directives/2022/11000-addis-ababa-city-administration-health-professions-ethics-co/metadata.json",
+    "text": "directives/2022/11000-addis-ababa-city-administration-health-professions-ethics-co/text.txt",
+    "content": "directives/2022/11000-addis-ababa-city-administration-health-professions-ethics-co/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:25.212Z",
+  "content": {
+    "file": "directives/2022/11000-addis-ababa-city-administration-health-professions-ethics-co/content.txt",
+    "chars": 625
+  }
+}

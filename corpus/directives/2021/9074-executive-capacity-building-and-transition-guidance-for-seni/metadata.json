@@ -1,0 +1,66 @@
+{
+  "id": 9074,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Executive Capacity Building and Transition Guidance for Senior and Middle Management Directive No. 728/2013",
+    "am": "የከፍተኛና መካከለኛ አመራሮች የማስፈጸም አቅም ግንባታና የሽግሽግ መመሪያ ቁጥር 728/2013"
+  },
+  "document_number": "728/2013",
+  "date": "2021-02-19",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/executive-capacity-building-and-transition-guidance-for-senior-and-middle-management-directive-no-728-2013/",
+    "canonical": "https://justice.gov.et/am/directives/executive-capacity-building-and-transition-guidance-for-senior-and-middle-management-directive-no-728-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Executive-capacity-building-and-transition-guidance-for-senior-and-middle-management-Directive-No.-7282013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Executive-capacity-building-and-transition-guidance-for-senior-and-middle-management-Directive-No.-7282013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9074-executive-capacity-building-and-transition-guidance-for-seni/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2422753,
+    "sha256": "174b45b8e88967aa3d9bca08e312f5fddc1e46f7a235bc6a46760b5e27ba932b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9074,
+    "path": "/directives/executive-capacity-building-and-transition-guidance-for-senior-and-middle-management-directive-no-728-2013/",
+    "featured_media": 34012,
+    "modified": "2025-05-11T20:16:30"
+  },
+  "paths": {
+    "dir": "directives/2021/9074-executive-capacity-building-and-transition-guidance-for-seni",
+    "pdf": "directives/2021/9074-executive-capacity-building-and-transition-guidance-for-seni/source.pdf",
+    "metadata": "directives/2021/9074-executive-capacity-building-and-transition-guidance-for-seni/metadata.json",
+    "text": "directives/2021/9074-executive-capacity-building-and-transition-guidance-for-seni/text.txt",
+    "content": "directives/2021/9074-executive-capacity-building-and-transition-guidance-for-seni/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:48.140Z",
+  "content": {
+    "file": "directives/2021/9074-executive-capacity-building-and-transition-guidance-for-seni/content.txt",
+    "chars": 1486
+  }
+}

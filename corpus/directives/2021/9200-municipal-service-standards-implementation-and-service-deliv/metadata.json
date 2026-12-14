@@ -1,0 +1,64 @@
+{
+  "id": 9200,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Municipal Service Standards Implementation and Service Delivery Performance Evaluation (Directive No. 738/2013)",
+    "am": "የማዘጋጃ-ቤታዊ አገልግሎት ስታንዳርዶች ማስተግበሪያና የአገልግሎት አቅርቦት የአፈጻጸም ምዘና መመሪያ ቁጥር 738/2013"
+  },
+  "document_number": "738/2013",
+  "date": "2021-02-19",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/municipal-service-standards-implementation-and-service-delivery-performance-evaluation-directive-no-738-2013/",
+    "canonical": "https://justice.gov.et/am/directives/municipal-service-standards-implementation-and-service-delivery-performance-evaluation-directive-no-738-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Municipal-Service-Standards-Implementation-and-Service-Delivery-Performance-Evaluation-Directive-No.-7382013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Municipal-Service-Standards-Implementation-and-Service-Delivery-Performance-Evaluation-Directive-No.-7382013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9200-municipal-service-standards-implementation-and-service-deliv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4659165,
+    "sha256": "4cf5bf1c80f47a37fdb56bb974475b065594589cfae31b66fa3ff3b59f500a2f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9200,
+    "path": "/directives/municipal-service-standards-implementation-and-service-delivery-performance-evaluation-directive-no-738-2013/",
+    "featured_media": 34022,
+    "modified": "2025-05-11T20:32:18"
+  },
+  "paths": {
+    "dir": "directives/2021/9200-municipal-service-standards-implementation-and-service-deliv",
+    "pdf": "directives/2021/9200-municipal-service-standards-implementation-and-service-deliv/source.pdf",
+    "metadata": "directives/2021/9200-municipal-service-standards-implementation-and-service-deliv/metadata.json",
+    "text": "directives/2021/9200-municipal-service-standards-implementation-and-service-deliv/text.txt",
+    "content": "directives/2021/9200-municipal-service-standards-implementation-and-service-deliv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:51.160Z",
+  "content": {
+    "file": "directives/2021/9200-municipal-service-standards-implementation-and-service-deliv/content.txt",
+    "chars": 1466
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": 9216,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "COVID-19 Precautions and Safety in Service Delivery of Cultural Institutions (Directive No. 810/2013)",
+    "am": "የባህል ተቋማት የአገልግሎት አሰጣጥ የኮቪድ-19 ጥንቃቄ እና ደህንነት አጠባበቅ (መመሪያ ቁጥር 810/2013)"
+  },
+  "document_number": "810/2013",
+  "date": "2021-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/covid-19-precautions-and-safety-in-service-delivery-of-cultural-institutions-directive-no-810-2013/",
+    "canonical": "https://justice.gov.et/am/directives/covid-19-precautions-and-safety-in-service-delivery-of-cultural-institutions-directive-no-810-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/07/COVID-19-Precautions-and-Safety-in-Service-Delivery-of-Cultural-Institutions-Directive-No.-810-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Public Health & Crisis Management",
+      "Tourism and Hospitality"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4512,
+      4554,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/07/COVID-19-Precautions-and-Safety-in-Service-Delivery-of-Cultural-Institutions-Directive-No.-810-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9216-covid-19-precautions-and-safety-in-service-delivery-of-cultu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 361646,
+    "sha256": "a6f188b995f81965b5000f0e0e676d053240c6d4e699b4fee73a23a7633d8b0d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9216,
+    "path": "/directives/covid-19-precautions-and-safety-in-service-delivery-of-cultural-institutions-directive-no-810-2013/",
+    "featured_media": 13821,
+    "modified": "2025-04-04T04:51:42"
+  },
+  "paths": {
+    "dir": "directives/2021/9216-covid-19-precautions-and-safety-in-service-delivery-of-cultu",
+    "pdf": "directives/2021/9216-covid-19-precautions-and-safety-in-service-delivery-of-cultu/source.pdf",
+    "metadata": "directives/2021/9216-covid-19-precautions-and-safety-in-service-delivery-of-cultu/metadata.json",
+    "text": "directives/2021/9216-covid-19-precautions-and-safety-in-service-delivery-of-cultu/text.txt",
+    "content": "directives/2021/9216-covid-19-precautions-and-safety-in-service-delivery-of-cultu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:26.893Z",
+  "content": {
+    "file": "directives/2021/9216-covid-19-precautions-and-safety-in-service-delivery-of-cultu/content.txt",
+    "chars": 493
+  }
+}

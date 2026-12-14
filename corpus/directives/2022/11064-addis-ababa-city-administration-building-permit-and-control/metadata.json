@@ -1,0 +1,66 @@
+{
+  "id": 11064,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Building Permit and Control Authority Building Guidelines and Standards (Directive No. 127/2014)",
+    "am": "በአዲስ አበባ ከተማ አስተዳደር የግንባታ ፈቃድና ቁጥጥር ባለስልጣን የህንጻ መመሪያና ስታንዳርድ ቁጥር 127/2014"
+  },
+  "document_number": "127/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ግንቦት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-building-permit-and-control-authority-building-guidelines-and-standards-directive-no-127-2014/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-building-permit-and-control-authority-building-guidelines-and-standards-directive-no-127-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Addis-Ababa-City-Administration-Building-Permit-and-Control-Authority-Building-Guidelines-and-Standards-Directive-No.-127-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Infrastructure & Construction",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4771,
+      37616,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Addis-Ababa-City-Administration-Building-Permit-and-Control-Authority-Building-Guidelines-and-Standards-Directive-No.-127-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/11064-addis-ababa-city-administration-building-permit-and-control/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2677009,
+    "sha256": "800de78fc690571a44154729759f099aaf90dd6e7b7ecd96bd5110cd266b3b73"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11064,
+    "path": "/directives/addis-ababa-city-administration-building-permit-and-control-authority-building-guidelines-and-standards-directive-no-127-2014/",
+    "featured_media": 11068,
+    "modified": "2025-04-29T00:26:03"
+  },
+  "paths": {
+    "dir": "directives/2022/11064-addis-ababa-city-administration-building-permit-and-control",
+    "pdf": "directives/2022/11064-addis-ababa-city-administration-building-permit-and-control/source.pdf",
+    "metadata": "directives/2022/11064-addis-ababa-city-administration-building-permit-and-control/metadata.json",
+    "text": "directives/2022/11064-addis-ababa-city-administration-building-permit-and-control/text.txt",
+    "content": "directives/2022/11064-addis-ababa-city-administration-building-permit-and-control/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:28.461Z",
+  "content": {
+    "file": "directives/2022/11064-addis-ababa-city-administration-building-permit-and-control/content.txt",
+    "chars": 943
+  }
+}

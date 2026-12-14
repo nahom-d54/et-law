@@ -1,0 +1,64 @@
+{
+  "id": 10990,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Urban Development Safety Net Project User Complaints and Appeals Submission and Resolution Directive No. 118/2014",
+    "am": "የከተማ ልማታዊ ሴፍቲ ኔት በስራ ፕሮጀክት የተጠቃሚዎች የቅሬታና አቤቱታ አቀራረብና አፈታት መመሪያ ቁጥር 118/2014"
+  },
+  "document_number": "118/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/urban-development-safety-net-project-user-complaints-and-appeals-submission-and-resolution-directive-no-118-2014/",
+    "canonical": "https://justice.gov.et/am/directives/urban-development-safety-net-project-user-complaints-and-appeals-submission-and-resolution-directive-no-118-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/01/Urban-Development-Safety-net-Project-User-Complaints-and-Appeals-Submission-and-Resolution-Directive-No.-118-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Social Development Programs"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4584,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/01/Urban-Development-Safety-net-Project-User-Complaints-and-Appeals-Submission-and-Resolution-Directive-No.-118-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10990-urban-development-safety-net-project-user-complaints-and-app/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 357628,
+    "sha256": "bf55aa01571cdc538b3c1c24d35b984d7ee0578653170711d28bf71bb269b0f6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10990,
+    "path": "/directives/urban-development-safety-net-project-user-complaints-and-appeals-submission-and-resolution-directive-no-118-2014/",
+    "featured_media": 10994,
+    "modified": "2025-04-29T00:18:52"
+  },
+  "paths": {
+    "dir": "directives/2022/10990-urban-development-safety-net-project-user-complaints-and-app",
+    "pdf": "directives/2022/10990-urban-development-safety-net-project-user-complaints-and-app/source.pdf",
+    "metadata": "directives/2022/10990-urban-development-safety-net-project-user-complaints-and-app/metadata.json",
+    "text": "directives/2022/10990-urban-development-safety-net-project-user-complaints-and-app/text.txt",
+    "content": "directives/2022/10990-urban-development-safety-net-project-user-complaints-and-app/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:24.732Z",
+  "content": {
+    "file": "directives/2022/10990-urban-development-safety-net-project-user-complaints-and-app/content.txt",
+    "chars": 841
+  }
+}

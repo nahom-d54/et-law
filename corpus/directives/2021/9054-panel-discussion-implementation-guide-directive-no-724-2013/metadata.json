@@ -1,0 +1,64 @@
+{
+  "id": 9054,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Panel Discussion Implementation Guide (Directive No. 724/2013)",
+    "am": "የፓናል ውይይት የአፈጻጸም መመሪያ ቁጥር 724/2013"
+  },
+  "document_number": "724/2013",
+  "date": "2021-02-19",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/panel-discussion-implementation-guide-directive-no-724-2013/",
+    "canonical": "https://justice.gov.et/am/directives/panel-discussion-implementation-guide-directive-no-724-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Panel-Discussion-Implementation-Guide-Directive-No.-7242013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Panel-Discussion-Implementation-Guide-Directive-No.-7242013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9054-panel-discussion-implementation-guide-directive-no-724-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 13387813,
+    "sha256": "4c161590706c65568b9a73aaaa6a391942fac4baf317aae4cb87fc546aeaeee9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9054,
+    "path": "/directives/panel-discussion-implementation-guide-directive-no-724-2013/",
+    "featured_media": 34009,
+    "modified": "2025-05-11T20:10:59"
+  },
+  "paths": {
+    "dir": "directives/2021/9054-panel-discussion-implementation-guide-directive-no-724-2013",
+    "pdf": "directives/2021/9054-panel-discussion-implementation-guide-directive-no-724-2013/source.pdf",
+    "metadata": "directives/2021/9054-panel-discussion-implementation-guide-directive-no-724-2013/metadata.json",
+    "text": "directives/2021/9054-panel-discussion-implementation-guide-directive-no-724-2013/text.txt",
+    "content": "directives/2021/9054-panel-discussion-implementation-guide-directive-no-724-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:45.930Z",
+  "content": {
+    "file": "directives/2021/9054-panel-discussion-implementation-guide-directive-no-724-2013/content.txt",
+    "chars": 1435
+  }
+}

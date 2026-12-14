@@ -1,0 +1,66 @@
+{
+  "id": 9095,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Personnel Allocation (Amended) Directive No. 729/2013",
+    "am": "ተሻሻሎ የቀረበ የሠራተኞች ድልድል መመሪያ ቁጥር 729/2013"
+  },
+  "document_number": "729/2013",
+  "date": "2021-02-19",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/personnel-allocation-directive-amended-no-729-2013/",
+    "canonical": "https://justice.gov.et/am/directives/personnel-allocation-directive-amended-no-729-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Personnel-Allocation-Directive-Amended-No.-7292013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Personnel-Allocation-Directive-Amended-No.-7292013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9095-personnel-allocation-directive-amended-no-729-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2015679,
+    "sha256": "c2ff362e443acd604231d40ccfe9c5a8a4f5ef42570bb4b15dfdb9c3b35cb9bd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9095,
+    "path": "/directives/personnel-allocation-directive-amended-no-729-2013/",
+    "featured_media": 34013,
+    "modified": "2025-05-11T20:17:43"
+  },
+  "paths": {
+    "dir": "directives/2021/9095-personnel-allocation-directive-amended-no-729-2013",
+    "pdf": "directives/2021/9095-personnel-allocation-directive-amended-no-729-2013/source.pdf",
+    "metadata": "directives/2021/9095-personnel-allocation-directive-amended-no-729-2013/metadata.json",
+    "text": "directives/2021/9095-personnel-allocation-directive-amended-no-729-2013/text.txt",
+    "content": "directives/2021/9095-personnel-allocation-directive-amended-no-729-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:48.610Z",
+  "content": {
+    "file": "directives/2021/9095-personnel-allocation-directive-amended-no-729-2013/content.txt",
+    "chars": 1124
+  }
+}

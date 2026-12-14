@@ -1,0 +1,64 @@
+{
+  "id": 10054,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Provision and Use of Workers' Safety Equipment and Clothing Guidelines (Directive No. 873/2014)",
+    "am": "የሠራተኞች የአደጋ መከላከያ ቁሳቁሶችና አልባሳት አሰጣጥና አጠቃቀም መመሪያ ቁጥር 873/2014"
+  },
+  "document_number": "873/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/provision-and-use-of-workers-safety-equipment-and-clothing-guidelines-directive-no-873-2014/",
+    "canonical": "https://justice.gov.et/am/directives/provision-and-use-of-workers-safety-equipment-and-clothing-guidelines-directive-no-873-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Provision-and-Use-of-Workers-Safety-Equipment-and-Clothing-Guidelines-Directive-No.-873-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Provision-and-Use-of-Workers-Safety-Equipment-and-Clothing-Guidelines-Directive-No.-873-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10054-provision-and-use-of-workers-safety-equipment-and-clothing-g/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 524329,
+    "sha256": "708809272132f75cf9a49bdfb8150e852e01230609a79f3713c49254c9b8a4fb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10054,
+    "path": "/directives/provision-and-use-of-workers-safety-equipment-and-clothing-guidelines-directive-no-873-2014/",
+    "featured_media": 31874,
+    "modified": "2025-05-04T23:20:31"
+  },
+  "paths": {
+    "dir": "directives/2022/10054-provision-and-use-of-workers-safety-equipment-and-clothing-g",
+    "pdf": "directives/2022/10054-provision-and-use-of-workers-safety-equipment-and-clothing-g/source.pdf",
+    "metadata": "directives/2022/10054-provision-and-use-of-workers-safety-equipment-and-clothing-g/metadata.json",
+    "text": "directives/2022/10054-provision-and-use-of-workers-safety-equipment-and-clothing-g/text.txt",
+    "content": "directives/2022/10054-provision-and-use-of-workers-safety-equipment-and-clothing-g/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:28.448Z",
+  "content": {
+    "file": "directives/2022/10054-provision-and-use-of-workers-safety-equipment-and-clothing-g/content.txt",
+    "chars": 1625
+  }
+}

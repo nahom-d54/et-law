@@ -1,0 +1,66 @@
+{
+  "id": 9166,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Sector Institutions Growth and Transformation Plan 4th Year Performance Evaluation, Implementation and Feedback (Directive No. 736/2013)",
+    "am": "የሴክተር ተቋማት የዕድገትና ትራንስፎርሜሽን ዕቅድ የ4ኛው ዓመት አፈጻጸም ምዘና ማስፈጸሚያና ግብረ-መልስ (መመሪያ ቁጥር 736/2013)"
+  },
+  "document_number": "736/2013",
+  "date": "2021-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/sector-institutions-growth-and-transformation-plan-4th-year-performance-evaluation-implementation-and-feedback-directive-no-736-2013/",
+    "canonical": "https://justice.gov.et/am/directives/sector-institutions-growth-and-transformation-plan-4th-year-performance-evaluation-implementation-and-feedback-directive-no-736-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Sector-Institutions-Growth-and-Transformation-Plan-4th-Year-Performance-Evaluation-Implementation-and-Feedback-Directive-No.-7362013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Construction & Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4560,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Sector-Institutions-Growth-and-Transformation-Plan-4th-Year-Performance-Evaluation-Implementation-and-Feedback-Directive-No.-7362013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9166-sector-institutions-growth-and-transformation-plan-4th-year/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4081981,
+    "sha256": "ea76499180766635398b2338e69e8b5aaa0fa0cf96893860c74bb993f336e02b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9166,
+    "path": "/directives/sector-institutions-growth-and-transformation-plan-4th-year-performance-evaluation-implementation-and-feedback-directive-no-736-2013/",
+    "featured_media": 34020,
+    "modified": "2025-05-11T20:29:20"
+  },
+  "paths": {
+    "dir": "directives/2021/9166-sector-institutions-growth-and-transformation-plan-4th-year",
+    "pdf": "directives/2021/9166-sector-institutions-growth-and-transformation-plan-4th-year/source.pdf",
+    "metadata": "directives/2021/9166-sector-institutions-growth-and-transformation-plan-4th-year/metadata.json",
+    "text": "directives/2021/9166-sector-institutions-growth-and-transformation-plan-4th-year/text.txt",
+    "content": "directives/2021/9166-sector-institutions-growth-and-transformation-plan-4th-year/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:57.121Z",
+  "content": {
+    "file": "directives/2021/9166-sector-institutions-growth-and-transformation-plan-4th-year/content.txt",
+    "chars": 1604
+  }
+}

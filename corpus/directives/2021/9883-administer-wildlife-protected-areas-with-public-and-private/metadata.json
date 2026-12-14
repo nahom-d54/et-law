@@ -1,0 +1,64 @@
+{
+  "id": 9883,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Administer Wildlife Protected Areas with Public and Private Partnership (Directive No. 838/2021)",
+    "am": "በዱር እንስሳት የተጠበቁ ቦታዎችን ከህዝብ እና ከግል አጋርነት ጋር ለማስተዳደር የወጣ መመሪያ ቁጥር 838/2021"
+  },
+  "document_number": "838/2021",
+  "date": "2021-09-30",
+  "date_ethiopian": "መስከረም 20፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/administer-wildlife-protected-areas-with-public-and-private-partnership-directive-no-838-2021/",
+    "canonical": "https://justice.gov.et/am/directives/administer-wildlife-protected-areas-with-public-and-private-partnership-directive-no-838-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/09/838-directive-enacted-to-manage-wildlife-protected-areas-with-public-and-private-partnership-directive.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National Park Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      5401,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/09/838-directive-enacted-to-manage-wildlife-protected-areas-with-public-and-private-partnership-directive.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9883-administer-wildlife-protected-areas-with-public-and-private/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 540263,
+    "sha256": "5866ea06b4e2868a0cfc0c1677955b5ce4f5e425998a0a2fb49a9127172cb549"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9883,
+    "path": "/directives/administer-wildlife-protected-areas-with-public-and-private-partnership-directive-no-838-2021/",
+    "featured_media": 33908,
+    "modified": "2025-05-11T12:37:56"
+  },
+  "paths": {
+    "dir": "directives/2021/9883-administer-wildlife-protected-areas-with-public-and-private",
+    "pdf": "directives/2021/9883-administer-wildlife-protected-areas-with-public-and-private/source.pdf",
+    "metadata": "directives/2021/9883-administer-wildlife-protected-areas-with-public-and-private/metadata.json",
+    "text": "directives/2021/9883-administer-wildlife-protected-areas-with-public-and-private/text.txt",
+    "content": "directives/2021/9883-administer-wildlife-protected-areas-with-public-and-private/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:44.417Z",
+  "content": {
+    "file": "directives/2021/9883-administer-wildlife-protected-areas-with-public-and-private/content.txt",
+    "chars": 1126
+  }
+}

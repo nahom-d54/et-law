@@ -1,0 +1,64 @@
+{
+  "id": 9734,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "7th Ethiopian Cities Forum Sponsoring Organizations (Directive No. 748/2013)",
+    "am": "7ኛው የኢትዮጵያ ከተሞች ፎረም የስፖንሰር አድራጊ ድርጅቶች (መመሪያ ቁጥር 748/2013)"
+  },
+  "document_number": "748/2013",
+  "date": "2021-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/7th-ethiopian-cities-forum-sponsoring-organizations-directive-no-748-2013/",
+    "canonical": "https://justice.gov.et/am/directives/7th-ethiopian-cities-forum-sponsoring-organizations-directive-no-748-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/7th-Ethiopian-Cities-Forum-Sponsoring-Organizations-Directive-No.-7482013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4583,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/7th-Ethiopian-Cities-Forum-Sponsoring-Organizations-Directive-No.-7482013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9734-7th-ethiopian-cities-forum-sponsoring-organizations-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2320237,
+    "sha256": "8287f81764cddcbb221fe0d0e83d5d21b65c547c49a46b131636401879ba52a7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9734,
+    "path": "/directives/7th-ethiopian-cities-forum-sponsoring-organizations-directive-no-748-2013/",
+    "featured_media": 34032,
+    "modified": "2025-05-11T21:00:57"
+  },
+  "paths": {
+    "dir": "directives/2021/9734-7th-ethiopian-cities-forum-sponsoring-organizations-directiv",
+    "pdf": "directives/2021/9734-7th-ethiopian-cities-forum-sponsoring-organizations-directiv/source.pdf",
+    "metadata": "directives/2021/9734-7th-ethiopian-cities-forum-sponsoring-organizations-directiv/metadata.json",
+    "text": "directives/2021/9734-7th-ethiopian-cities-forum-sponsoring-organizations-directiv/text.txt",
+    "content": "directives/2021/9734-7th-ethiopian-cities-forum-sponsoring-organizations-directiv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:03.283Z",
+  "content": {
+    "file": "directives/2021/9734-7th-ethiopian-cities-forum-sponsoring-organizations-directiv/content.txt",
+    "chars": 711
+  }
+}

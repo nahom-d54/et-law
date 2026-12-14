@@ -1,0 +1,64 @@
+{
+  "id": 9241,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Re-Determining the List of Prohibited Jobs for Young Workers (Directive No. 813/2021)",
+    "am": "ለወጣት ሠራተኞች የተከለከሉ ሥራዎች ዝርዝር እንደገና ለመወሰን የወጣ መመሪያ ቁጥር 813/2013"
+  },
+  "document_number": "813/2013",
+  "date": "2021-08-24",
+  "date_ethiopian": "ነሐሴ 18፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-re-determining-the-list-of-prohibited-jobs-for-young-workers-directive-no-813-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-re-determining-the-list-of-prohibited-jobs-for-young-workers-directive-no-813-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/Guidelines-for-Re-Determining-the-List-of-Prohibited-Jobs-for-Young-Workers-Directive-No.-813-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/Guidelines-for-Re-Determining-the-List-of-Prohibited-Jobs-for-Young-Workers-Directive-No.-813-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9241-guidelines-for-re-determining-the-list-of-prohibited-jobs-fo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 391665,
+    "sha256": "63b0bbc2403ff4c39f027186cde73dc6cf7fe280676c89b496460d770d6aaf62"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9241,
+    "path": "/directives/guidelines-for-re-determining-the-list-of-prohibited-jobs-for-young-workers-directive-no-813-2013/",
+    "featured_media": 13839,
+    "modified": "2025-04-04T04:52:05"
+  },
+  "paths": {
+    "dir": "directives/2021/9241-guidelines-for-re-determining-the-list-of-prohibited-jobs-fo",
+    "pdf": "directives/2021/9241-guidelines-for-re-determining-the-list-of-prohibited-jobs-fo/source.pdf",
+    "metadata": "directives/2021/9241-guidelines-for-re-determining-the-list-of-prohibited-jobs-fo/metadata.json",
+    "text": "directives/2021/9241-guidelines-for-re-determining-the-list-of-prohibited-jobs-fo/text.txt",
+    "content": "directives/2021/9241-guidelines-for-re-determining-the-list-of-prohibited-jobs-fo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:32.409Z",
+  "content": {
+    "file": "directives/2021/9241-guidelines-for-re-determining-the-list-of-prohibited-jobs-fo/content.txt",
+    "chars": 283
+  }
+}

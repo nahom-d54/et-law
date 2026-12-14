@@ -1,0 +1,66 @@
+{
+  "id": 9694,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "7th Ethiopian Cities Forum Financial and Logistics Implementation Guideline (Directive No. 744/2013)",
+    "am": "7ኛው የኢትዮጵያ ከተሞች ፎረም የፋይናንስና ሎጂስቲከ አቅርቦት አፈጻጸም መመሪያ ቁጥር 744/2013"
+  },
+  "document_number": "744/2013",
+  "date": "2021-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/7th-ethiopian-cities-forum-financial-and-logistics-implementation-guideline-directive-no-744-2013/",
+    "canonical": "https://justice.gov.et/am/directives/7th-ethiopian-cities-forum-financial-and-logistics-implementation-guideline-directive-no-744-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/7th-Ethiopian-Cities-Forum-Financial-and-Logistics-Implementation-Guideline-Directive-No.-7442013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Finance & Budgeting",
+      "Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4510,
+      4583,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/7th-Ethiopian-Cities-Forum-Financial-and-Logistics-Implementation-Guideline-Directive-No.-7442013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9694-7th-ethiopian-cities-forum-financial-and-logistics-implement/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3919729,
+    "sha256": "f7de421d2d743bda7da4df605d95423a438d51f6b58861b36882fb8b8e0216fa"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9694,
+    "path": "/directives/7th-ethiopian-cities-forum-financial-and-logistics-implementation-guideline-directive-no-744-2013/",
+    "featured_media": 34029,
+    "modified": "2025-05-11T20:43:52"
+  },
+  "paths": {
+    "dir": "directives/2021/9694-7th-ethiopian-cities-forum-financial-and-logistics-implement",
+    "pdf": "directives/2021/9694-7th-ethiopian-cities-forum-financial-and-logistics-implement/source.pdf",
+    "metadata": "directives/2021/9694-7th-ethiopian-cities-forum-financial-and-logistics-implement/metadata.json",
+    "text": "directives/2021/9694-7th-ethiopian-cities-forum-financial-and-logistics-implement/text.txt",
+    "content": "directives/2021/9694-7th-ethiopian-cities-forum-financial-and-logistics-implement/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:01.364Z",
+  "content": {
+    "file": "directives/2021/9694-7th-ethiopian-cities-forum-financial-and-logistics-implement/content.txt",
+    "chars": 1098
+  }
+}

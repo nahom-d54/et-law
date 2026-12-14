@@ -1,0 +1,64 @@
+{
+  "id": 9568,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Telecommunications Consumer Rights and Protection (Directive No. 832/2013)",
+    "am": "የቴሌኮሙኒኬሽን ተጠቃሚዎች መብት እና ጥበቃ መመሪያ ቁጥር 832/2013"
+  },
+  "document_number": "832/2013",
+  "date": "2021-08-26",
+  "date_ethiopian": "ነሐሴ 20፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/telecommunications-consumer-rights-and-protection-directive-no-832-2013/",
+    "canonical": "https://justice.gov.et/am/directives/telecommunications-consumer-rights-and-protection-directive-no-832-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/832-%E1%8B%A8%E1%89%B4%E1%88%8C%E1%8A%AE%E1%88%99%E1%8A%92%E1%8A%AC%E1%88%BD%E1%8A%95-%E1%89%B0%E1%8C%A0%E1%89%83%E1%88%9A%E1%8B%8E%E1%89%BD-%E1%88%98%E1%89%A5%E1%89%B5-%E1%8A%A5%E1%8A%93-%E1%8C%A5%E1%89%A0%E1%89%83-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4469,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/832-%E1%8B%A8%E1%89%B4%E1%88%8C%E1%8A%AE%E1%88%99%E1%8A%92%E1%8A%AC%E1%88%BD%E1%8A%95-%E1%89%B0%E1%8C%A0%E1%89%83%E1%88%9A%E1%8B%8E%E1%89%BD-%E1%88%98%E1%89%A5%E1%89%B5-%E1%8A%A5%E1%8A%93-%E1%8C%A5%E1%89%A0%E1%89%83-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9568-telecommunications-consumer-rights-and-protection-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 432919,
+    "sha256": "e05eec3e6046f0fa96419a0bded572e3338e150700b1ba0d1969194ea26241c7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9568,
+    "path": "/directives/telecommunications-consumer-rights-and-protection-directive-no-832-2013/",
+    "featured_media": 33914,
+    "modified": "2025-05-11T13:55:05"
+  },
+  "paths": {
+    "dir": "directives/2021/9568-telecommunications-consumer-rights-and-protection-directive",
+    "pdf": "directives/2021/9568-telecommunications-consumer-rights-and-protection-directive/source.pdf",
+    "metadata": "directives/2021/9568-telecommunications-consumer-rights-and-protection-directive/metadata.json",
+    "text": "directives/2021/9568-telecommunications-consumer-rights-and-protection-directive/text.txt",
+    "content": "directives/2021/9568-telecommunications-consumer-rights-and-protection-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:35.502Z",
+  "content": {
+    "file": "directives/2021/9568-telecommunications-consumer-rights-and-protection-directive/content.txt",
+    "chars": 645
+  }
+}

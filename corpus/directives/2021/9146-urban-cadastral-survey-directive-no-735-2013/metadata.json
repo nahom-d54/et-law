@@ -1,0 +1,64 @@
+{
+  "id": 9146,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Urban Cadastral Survey Directive No. 735/2013",
+    "am": "የከተማ ካዳስተር ቅየሳ መመሪያ ቁጥር 735/2013"
+  },
+  "document_number": "735/2013",
+  "date": "2021-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/urban-cadastral-survey-directive-no-735-2013/",
+    "canonical": "https://justice.gov.et/am/directives/urban-cadastral-survey-directive-no-735-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Urban-Cadastral-Survey-Directive-No.-7352013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Land Use & Planning"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4570,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Urban-Cadastral-Survey-Directive-No.-7352013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9146-urban-cadastral-survey-directive-no-735-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6786670,
+    "sha256": "72c15919b5fa27d8e293e8b19469476a9c3260dbe85142baf4eb2538f662898d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9146,
+    "path": "/directives/urban-cadastral-survey-directive-no-735-2013/",
+    "featured_media": 34019,
+    "modified": "2025-05-11T20:27:07"
+  },
+  "paths": {
+    "dir": "directives/2021/9146-urban-cadastral-survey-directive-no-735-2013",
+    "pdf": "directives/2021/9146-urban-cadastral-survey-directive-no-735-2013/source.pdf",
+    "metadata": "directives/2021/9146-urban-cadastral-survey-directive-no-735-2013/metadata.json",
+    "text": "directives/2021/9146-urban-cadastral-survey-directive-no-735-2013/text.txt",
+    "content": "directives/2021/9146-urban-cadastral-survey-directive-no-735-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:55.720Z",
+  "content": {
+    "file": "directives/2021/9146-urban-cadastral-survey-directive-no-735-2013/content.txt",
+    "chars": 341
+  }
+}

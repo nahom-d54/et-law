@@ -1,0 +1,68 @@
+{
+  "id": 9128,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Medicine Marketing Authorization Directive No. 963/2023",
+    "am": "የመድኃኒት የገበያ ፈቃድ አሰጣጥ መመሪያ ቁጥር 963/2015"
+  },
+  "document_number": "963/2015",
+  "date": "2022-12-30",
+  "date_ethiopian": "ታህሳስ 21፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/medicine-marketing-authorization-directive-no-963-2023/",
+    "canonical": "https://justice.gov.et/am/directives/medicine-marketing-authorization-directive-no-963-2023/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Medicine-Marketing-Authorization-Directive-No.-963-2023.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4493,
+      4470,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Medicine-Marketing-Authorization-Directive-No.-963-2023.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9128-medicine-marketing-authorization-directive-no-963-2023/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1242615,
+    "sha256": "b15a562d995fd629951c70ae9b14cf5cb75493a6426af0989de0242195783979"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9128,
+    "path": "/directives/medicine-marketing-authorization-directive-no-963-2023/",
+    "featured_media": 17816,
+    "modified": "2025-04-04T03:49:01"
+  },
+  "paths": {
+    "dir": "directives/2022/9128-medicine-marketing-authorization-directive-no-963-2023",
+    "pdf": "directives/2022/9128-medicine-marketing-authorization-directive-no-963-2023/source.pdf",
+    "metadata": "directives/2022/9128-medicine-marketing-authorization-directive-no-963-2023/metadata.json",
+    "text": "directives/2022/9128-medicine-marketing-authorization-directive-no-963-2023/text.txt",
+    "content": "directives/2022/9128-medicine-marketing-authorization-directive-no-963-2023/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:40.854Z",
+  "content": {
+    "file": "directives/2022/9128-medicine-marketing-authorization-directive-no-963-2023/content.txt",
+    "chars": 1148
+  }
+}

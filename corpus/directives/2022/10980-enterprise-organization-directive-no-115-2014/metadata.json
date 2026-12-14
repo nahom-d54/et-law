@@ -1,0 +1,64 @@
+{
+  "id": 10980,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Enterprise Organization Directive No. 115/2014",
+    "am": "የኢንተርፕራይዝ አደረጃጀት መመሪያ ቁጥር 115/2014"
+  },
+  "document_number": "115/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/enterprise-organization-directive-no-115-2014/",
+    "canonical": "https://justice.gov.et/am/directives/enterprise-organization-directive-no-115-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Enterprise-Organization-Directive-No.-115-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Enterprise-Organization-Directive-No.-115-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10980-enterprise-organization-directive-no-115-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 408064,
+    "sha256": "7068b42ae07d91aaea1fbbf1dfa6725312776830bcdb5102abc09c0c8a6fda13"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10980,
+    "path": "/directives/enterprise-organization-directive-no-115-2014/",
+    "featured_media": 10981,
+    "modified": "2025-04-29T00:14:09"
+  },
+  "paths": {
+    "dir": "directives/2022/10980-enterprise-organization-directive-no-115-2014",
+    "pdf": "directives/2022/10980-enterprise-organization-directive-no-115-2014/source.pdf",
+    "metadata": "directives/2022/10980-enterprise-organization-directive-no-115-2014/metadata.json",
+    "text": "directives/2022/10980-enterprise-organization-directive-no-115-2014/text.txt",
+    "content": "directives/2022/10980-enterprise-organization-directive-no-115-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:22.380Z",
+  "content": {
+    "file": "directives/2022/10980-enterprise-organization-directive-no-115-2014/content.txt",
+    "chars": 519
+  }
+}

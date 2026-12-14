@@ -1,0 +1,64 @@
+{
+  "id": 10380,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Sesame and White Sesame Marketing Performance (Improvement) (Directive No. 892/2014)",
+    "am": "የሰሊጥ እና ነጭ ቦሎቄ ግብይት አፈጻጸም (ማሻሻያ) መመሪያ ቁጥር 892/2014"
+  },
+  "document_number": "892/2014",
+  "date": "2022-12-31",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/sesame-and-white-sesame-marketing-performance-improvement-directive-no-892-2014/",
+    "canonical": "https://justice.gov.et/am/directives/sesame-and-white-sesame-marketing-performance-improvement-directive-no-892-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Sesame-and-White-Sesame-Marketing-Performance-Improvement-Directive-No.-892-2014-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Sesame-and-White-Sesame-Marketing-Performance-Improvement-Directive-No.-892-2014-1.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10380-sesame-and-white-sesame-marketing-performance-improvement-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 277595,
+    "sha256": "ac0334b33258969526b034671541dee2e4e92c5e613c86c06cbe400c2ce5c389"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10380,
+    "path": "/directives/sesame-and-white-sesame-marketing-performance-improvement-directive-no-892-2014/",
+    "featured_media": 10387,
+    "modified": "2025-05-05T11:45:16"
+  },
+  "paths": {
+    "dir": "directives/2022/10380-sesame-and-white-sesame-marketing-performance-improvement-di",
+    "pdf": "directives/2022/10380-sesame-and-white-sesame-marketing-performance-improvement-di/source.pdf",
+    "metadata": "directives/2022/10380-sesame-and-white-sesame-marketing-performance-improvement-di/metadata.json",
+    "text": "directives/2022/10380-sesame-and-white-sesame-marketing-performance-improvement-di/text.txt",
+    "content": "directives/2022/10380-sesame-and-white-sesame-marketing-performance-improvement-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:41.165Z",
+  "content": {
+    "file": "directives/2022/10380-sesame-and-white-sesame-marketing-performance-improvement-di/content.txt",
+    "chars": 207
+  }
+}

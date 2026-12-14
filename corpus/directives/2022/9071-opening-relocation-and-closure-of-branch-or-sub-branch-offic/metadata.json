@@ -1,0 +1,66 @@
+{
+  "id": 9071,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Opening, Relocation, and Closure of Branch or Sub-Branch Offices of Microfinance Institutions (Directive No. 954/2022)",
+    "am": "የማይክሮ ፋይናንስ ተቋማት ቅርንጫፍ ወይም ንዑስ ቅርንጫፍ ቢሮ መክፈት፣ ማዛወር እና መዘጋት (መመሪያ ቁጥር 954/2022)"
+  },
+  "document_number": "954/2022",
+  "date": "2022-11-23",
+  "date_ethiopian": "ህዳር 14፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/opening-relocation-and-closure-of-branch-or-sub-branch-offices-of-microfinance-institutions-directive-no-954-2022/",
+    "canonical": "https://justice.gov.et/am/directives/opening-relocation-and-closure-of-branch-or-sub-branch-offices-of-microfinance-institutions-directive-no-954-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/11/Opening-Relocation-and-Closure-of-Branch-or-Sub-Branch-Offices-of-Microfinance-Institutions-Directive-No.-954-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4493,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/11/Opening-Relocation-and-Closure-of-Branch-or-Sub-Branch-Offices-of-Microfinance-Institutions-Directive-No.-954-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9071-opening-relocation-and-closure-of-branch-or-sub-branch-offic/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 480374,
+    "sha256": "63a48c67d1b900597a026857797c8c9ac0ee4a5db21a7157b38c378b162db218"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9071,
+    "path": "/directives/opening-relocation-and-closure-of-branch-or-sub-branch-offices-of-microfinance-institutions-directive-no-954-2022/",
+    "featured_media": 17758,
+    "modified": "2025-04-04T03:46:23"
+  },
+  "paths": {
+    "dir": "directives/2022/9071-opening-relocation-and-closure-of-branch-or-sub-branch-offic",
+    "pdf": "directives/2022/9071-opening-relocation-and-closure-of-branch-or-sub-branch-offic/source.pdf",
+    "metadata": "directives/2022/9071-opening-relocation-and-closure-of-branch-or-sub-branch-offic/metadata.json",
+    "text": "directives/2022/9071-opening-relocation-and-closure-of-branch-or-sub-branch-offic/text.txt",
+    "content": "directives/2022/9071-opening-relocation-and-closure-of-branch-or-sub-branch-offic/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:11.526Z",
+  "content": {
+    "file": "directives/2022/9071-opening-relocation-and-closure-of-branch-or-sub-branch-offic/content.txt",
+    "chars": 472
+  }
+}

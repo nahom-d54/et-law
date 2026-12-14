@@ -1,0 +1,68 @@
+{
+  "id": 9099,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Medicine Donation Control Directive No. 958/2023",
+    "am": "የዕርዳታ መድኃኒት ቁጥጥር መመሪያ ቁጥር 958/2015"
+  },
+  "document_number": "958/2015",
+  "date": "2022-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/medicine-donation-control-directive-no-958-2023/",
+    "canonical": "https://justice.gov.et/am/directives/medicine-donation-control-directive-no-958-2023/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Medicine-Donation-Control-Directive-No.-958-2023.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Health & Safety"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4470,
+      4572,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Medicine-Donation-Control-Directive-No.-958-2023.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9099-medicine-donation-control-directive-no-958-2023/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 228592,
+    "sha256": "d6d6301f7a4c57748b5dbc94aeeeb2be9fbd0257a6e8c8ceae793d64b582474d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9099,
+    "path": "/directives/medicine-donation-control-directive-no-958-2023/",
+    "featured_media": 17770,
+    "modified": "2025-04-04T03:47:13"
+  },
+  "paths": {
+    "dir": "directives/2022/9099-medicine-donation-control-directive-no-958-2023",
+    "pdf": "directives/2022/9099-medicine-donation-control-directive-no-958-2023/source.pdf",
+    "metadata": "directives/2022/9099-medicine-donation-control-directive-no-958-2023/metadata.json",
+    "text": "directives/2022/9099-medicine-donation-control-directive-no-958-2023/text.txt",
+    "content": "directives/2022/9099-medicine-donation-control-directive-no-958-2023/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:09.185Z",
+  "content": {
+    "file": "directives/2022/9099-medicine-donation-control-directive-no-958-2023/content.txt",
+    "chars": 1194
+  }
+}

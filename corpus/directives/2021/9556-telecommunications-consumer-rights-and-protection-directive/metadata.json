@@ -1,0 +1,64 @@
+{
+  "id": 9556,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Telecommunications Consumer Rights and Protection (Directive No. 832/2021)",
+    "am": "የቴሌኮሙኒኬሽን ተጠቃሚዎች መብት እና ጥበቃ መመሪያ ቁጥር 832/2021"
+  },
+  "document_number": "832/2021",
+  "date": "2021-08-26",
+  "date_ethiopian": "ነሐሴ 20፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/telecommunications-consumer-rights-and-protection-directive-no-832-2021/",
+    "canonical": "https://justice.gov.et/am/directives/telecommunications-consumer-rights-and-protection-directive-no-832-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/832-Telecommunications-Consumer-Rights-and-Protection-Directive-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4469,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/832-Telecommunications-Consumer-Rights-and-Protection-Directive-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9556-telecommunications-consumer-rights-and-protection-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 424183,
+    "sha256": "3e35a9e01bfff7349393144dba827e6cabf90c4132fe7194c3d8b5feb0ba884b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9556,
+    "path": "/directives/telecommunications-consumer-rights-and-protection-directive-no-832-2021/",
+    "featured_media": 33915,
+    "modified": "2025-05-11T13:57:44"
+  },
+  "paths": {
+    "dir": "directives/2021/9556-telecommunications-consumer-rights-and-protection-directive",
+    "pdf": "directives/2021/9556-telecommunications-consumer-rights-and-protection-directive/source.pdf",
+    "metadata": "directives/2021/9556-telecommunications-consumer-rights-and-protection-directive/metadata.json",
+    "text": "directives/2021/9556-telecommunications-consumer-rights-and-protection-directive/text.txt",
+    "content": "directives/2021/9556-telecommunications-consumer-rights-and-protection-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:34.555Z",
+  "content": {
+    "file": "directives/2021/9556-telecommunications-consumer-rights-and-protection-directive/content.txt",
+    "chars": 1017
+  }
+}

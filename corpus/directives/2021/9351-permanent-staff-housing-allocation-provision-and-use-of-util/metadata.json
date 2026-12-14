@@ -1,0 +1,66 @@
+{
+  "id": 9351,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Permanent Staff Housing Allocation; Provision and Use of Utilities Guidelines (Directive No. 817/2013)",
+    "am": "የቋሚ ሠራተኞች የመኖሪያ ቤት ድልድል፤ መገልገያ ዕቃዎች አሰጣጥና አጠቃቀም መመሪያ ቁጥር 817/2013"
+  },
+  "document_number": "817/2013",
+  "date": "2021-09-07",
+  "date_ethiopian": "ጳጉሜ 2፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/permanent-staff-housing-allocation-provision-and-use-of-utilities-guidelines-directive-no-817-2013/",
+    "canonical": "https://justice.gov.et/am/directives/permanent-staff-housing-allocation-provision-and-use-of-utilities-guidelines-directive-no-817-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/09/Permanent-Staff-Housing-Allocation-Provision-and-Use-of-Utilities-Guidelines-Directive-No.-817-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Housing and Tenancy",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      38253,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/09/Permanent-Staff-Housing-Allocation-Provision-and-Use-of-Utilities-Guidelines-Directive-No.-817-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9351-permanent-staff-housing-allocation-provision-and-use-of-util/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 261469,
+    "sha256": "f50f87e93b3a64ec115ca2f2016cadc2e6d1bb4c8723eae8ce6ab31cc25b9889"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9351,
+    "path": "/directives/permanent-staff-housing-allocation-provision-and-use-of-utilities-guidelines-directive-no-817-2013/",
+    "featured_media": 33937,
+    "modified": "2025-05-11T14:40:30"
+  },
+  "paths": {
+    "dir": "directives/2021/9351-permanent-staff-housing-allocation-provision-and-use-of-util",
+    "pdf": "directives/2021/9351-permanent-staff-housing-allocation-provision-and-use-of-util/source.pdf",
+    "metadata": "directives/2021/9351-permanent-staff-housing-allocation-provision-and-use-of-util/metadata.json",
+    "text": "directives/2021/9351-permanent-staff-housing-allocation-provision-and-use-of-util/text.txt",
+    "content": "directives/2021/9351-permanent-staff-housing-allocation-provision-and-use-of-util/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:43.105Z",
+  "content": {
+    "file": "directives/2021/9351-permanent-staff-housing-allocation-provision-and-use-of-util/content.txt",
+    "chars": 693
+  }
+}

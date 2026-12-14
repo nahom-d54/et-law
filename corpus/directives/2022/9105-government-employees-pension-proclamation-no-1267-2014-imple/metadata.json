@@ -1,0 +1,64 @@
+{
+  "id": 9105,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Government Employees' Pension Proclamation No. 1267/2014 Implementation Directive No. 959/2015",
+    "am": "የመንግስት ሠራተኞች ጡረታ አዋጅ ቁጥር 1267/2014 ማስፈፀሚያ መመሪያ ቁጥር 959/2015"
+  },
+  "document_number": "959/2015",
+  "date": "2022-12-09",
+  "date_ethiopian": "ህዳር 30፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/government-employees-pension-proclamation-no-1267-2014-implementation-directive-no-959-2015/",
+    "canonical": "https://justice.gov.et/am/directives/government-employees-pension-proclamation-no-1267-2014-implementation-directive-no-959-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Government-Employees-Pension-Proclamation-No.-1267-2014-Implementation-Directive-No.-959-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Social Security & Pensions"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4483,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Government-Employees-Pension-Proclamation-No.-1267-2014-Implementation-Directive-No.-959-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9105-government-employees-pension-proclamation-no-1267-2014-imple/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 561295,
+    "sha256": "2445edad6e7206b59b7cb256e5f5324f0b0a6b16cc83cabd382bba115c6337ea"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9105,
+    "path": "/directives/government-employees-pension-proclamation-no-1267-2014-implementation-directive-no-959-2015/",
+    "featured_media": 17786,
+    "modified": "2025-04-04T03:47:20"
+  },
+  "paths": {
+    "dir": "directives/2022/9105-government-employees-pension-proclamation-no-1267-2014-imple",
+    "pdf": "directives/2022/9105-government-employees-pension-proclamation-no-1267-2014-imple/source.pdf",
+    "metadata": "directives/2022/9105-government-employees-pension-proclamation-no-1267-2014-imple/metadata.json",
+    "text": "directives/2022/9105-government-employees-pension-proclamation-no-1267-2014-imple/text.txt",
+    "content": "directives/2022/9105-government-employees-pension-proclamation-no-1267-2014-imple/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:11.989Z",
+  "content": {
+    "file": "directives/2022/9105-government-employees-pension-proclamation-no-1267-2014-imple/content.txt",
+    "chars": 517
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1133,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Code of Conduct for Consumer Cooperatives No. 102/2014",
+    "am": "የሸማቾች ህብረት ስራ ማህበራት የሥነ-ምግባር መመሪያ ቁጥር 102/2014"
+  },
+  "document_number": "102/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ጥር 18፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/code-of-conduct-for-consumer-cooperatives-no-102-2014/",
+    "canonical": "https://justice.gov.et/am/directives/code-of-conduct-for-consumer-cooperatives-no-102-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Code-of-Conduct-for-Consumer-Cooperatives-No.-102-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Code-of-Conduct-for-Consumer-Cooperatives-No.-102-2014.pdf",
+    "source": "featured_media",
+    "file": "directives/2022/1133-code-of-conduct-for-consumer-cooperatives-no-102-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 341950,
+    "sha256": "c408d323fe7851215ef90b1a014162d70d48840ac201b28b7fd85b84b6e1973e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1133,
+    "path": "/directives/code-of-conduct-for-consumer-cooperatives-no-102-2014/",
+    "featured_media": 10921,
+    "modified": "2025-04-29T00:06:30"
+  },
+  "paths": {
+    "dir": "directives/2022/1133-code-of-conduct-for-consumer-cooperatives-no-102-2014",
+    "pdf": "directives/2022/1133-code-of-conduct-for-consumer-cooperatives-no-102-2014/source.pdf",
+    "metadata": "directives/2022/1133-code-of-conduct-for-consumer-cooperatives-no-102-2014/metadata.json",
+    "text": "directives/2022/1133-code-of-conduct-for-consumer-cooperatives-no-102-2014/text.txt",
+    "content": "directives/2022/1133-code-of-conduct-for-consumer-cooperatives-no-102-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:14.505Z",
+  "content": {
+    "file": "directives/2022/1133-code-of-conduct-for-consumer-cooperatives-no-102-2014/content.txt",
+    "chars": 712
+  }
+}

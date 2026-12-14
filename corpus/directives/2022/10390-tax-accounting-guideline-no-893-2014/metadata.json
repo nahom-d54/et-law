@@ -1,0 +1,66 @@
+{
+  "id": 10390,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Tax Accounting Guideline No. 893/2014",
+    "am": "የታክስ ሒሳብ መዝገብ አያያዝ መመሪያ ቁጥር 893/2014"
+  },
+  "document_number": "893/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/tax-accounting-guideline-no-893-2014/",
+    "canonical": "https://justice.gov.et/am/directives/tax-accounting-guideline-no-893-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Tax-Accounting-Directive-No.-893-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Accounting & Taxation",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4890,
+      4883,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Tax-Accounting-Directive-No.-893-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10390-tax-accounting-guideline-no-893-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 441552,
+    "sha256": "5300c79869ed1c35f910df6a817ed3b7274a3bdf22151373fcf22b7689ea98d2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10390,
+    "path": "/directives/tax-accounting-guideline-no-893-2014/",
+    "featured_media": 32059,
+    "modified": "2025-05-05T11:46:53"
+  },
+  "paths": {
+    "dir": "directives/2022/10390-tax-accounting-guideline-no-893-2014",
+    "pdf": "directives/2022/10390-tax-accounting-guideline-no-893-2014/source.pdf",
+    "metadata": "directives/2022/10390-tax-accounting-guideline-no-893-2014/metadata.json",
+    "text": "directives/2022/10390-tax-accounting-guideline-no-893-2014/text.txt",
+    "content": "directives/2022/10390-tax-accounting-guideline-no-893-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:36.439Z",
+  "content": {
+    "file": "directives/2022/10390-tax-accounting-guideline-no-893-2014/content.txt",
+    "chars": 520
+  }
+}

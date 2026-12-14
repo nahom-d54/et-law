@@ -1,0 +1,64 @@
+{
+  "id": 10972,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Resource Acquisition, Collection and Management Implementation Directive No. 113/2014",
+    "am": "የግብዓት ማፈላለግ፣ ማሰባሰብና ማስተዳደር የአፈጻጸም መመሪያ ቁጥር 113/2014"
+  },
+  "document_number": "113/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/resource-acquisition-collection-and-management-implementation-directive-no-113-2014/",
+    "canonical": "https://justice.gov.et/am/directives/resource-acquisition-collection-and-management-implementation-directive-no-113-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Resource-Acquisition-Collection-and-Management-Implementation-Directive-No.-113-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Social Development Programs"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4584,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Resource-Acquisition-Collection-and-Management-Implementation-Directive-No.-113-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10972-resource-acquisition-collection-and-management-implementatio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 500928,
+    "sha256": "48bf9aa6a31f924b04fbc09c0ee7d7dabcb16a88a0056fbb9c19d372cd77b3ec"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10972,
+    "path": "/directives/resource-acquisition-collection-and-management-implementation-directive-no-113-2014/",
+    "featured_media": 10975,
+    "modified": "2025-04-29T00:12:58"
+  },
+  "paths": {
+    "dir": "directives/2022/10972-resource-acquisition-collection-and-management-implementatio",
+    "pdf": "directives/2022/10972-resource-acquisition-collection-and-management-implementatio/source.pdf",
+    "metadata": "directives/2022/10972-resource-acquisition-collection-and-management-implementatio/metadata.json",
+    "text": "directives/2022/10972-resource-acquisition-collection-and-management-implementatio/text.txt",
+    "content": "directives/2022/10972-resource-acquisition-collection-and-management-implementatio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:21.995Z",
+  "content": {
+    "file": "directives/2022/10972-resource-acquisition-collection-and-management-implementatio/content.txt",
+    "chars": 352
+  }
+}

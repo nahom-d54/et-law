@@ -1,0 +1,64 @@
+{
+  "id": 11146,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Code of Conduct for Leaders and Employees (Directive No. 130/2014)",
+    "am": "የሥራ መሪዎችና የሠራተኞች የሥነ-ምግባር መመሪያ ቁጥር 130/2014"
+  },
+  "document_number": "130/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/code-of-conduct-for-leaders-and-employees-directive-no-130-2014/",
+    "canonical": "https://justice.gov.et/am/directives/code-of-conduct-for-leaders-and-employees-directive-no-130-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Code-of-Conduct-for-Leaders-and-Employees-Directive-No.-130-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Code-of-Conduct-for-Leaders-and-Employees-Directive-No.-130-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/11146-code-of-conduct-for-leaders-and-employees-directive-no-130-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 527518,
+    "sha256": "5d35a89ce18e197ad8ad8b599e153cc64bfbbfb7d4a9c9391b5b8a57fe6f7498"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11146,
+    "path": "/directives/code-of-conduct-for-leaders-and-employees-directive-no-130-2014/",
+    "featured_media": 11148,
+    "modified": "2025-04-29T00:28:35"
+  },
+  "paths": {
+    "dir": "directives/2022/11146-code-of-conduct-for-leaders-and-employees-directive-no-130-2",
+    "pdf": "directives/2022/11146-code-of-conduct-for-leaders-and-employees-directive-no-130-2/source.pdf",
+    "metadata": "directives/2022/11146-code-of-conduct-for-leaders-and-employees-directive-no-130-2/metadata.json",
+    "text": "directives/2022/11146-code-of-conduct-for-leaders-and-employees-directive-no-130-2/text.txt",
+    "content": "directives/2022/11146-code-of-conduct-for-leaders-and-employees-directive-no-130-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:30.290Z",
+  "content": {
+    "file": "directives/2022/11146-code-of-conduct-for-leaders-and-employees-directive-no-130-2/content.txt",
+    "chars": 364
+  }
+}

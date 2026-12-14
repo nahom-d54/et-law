@@ -1,0 +1,64 @@
+{
+  "id": 9704,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "7th Ethiopian Cities Forum Exhibition and Cities Registration (Directive No. 745/2013)",
+    "am": "7ኛው የኢትዮጵያ ከተሞች ፎረም የኤግዚቢሽንና የከተሞች ምዝገባ (መመሪያ ቁጥር 745/2013)"
+  },
+  "document_number": "745/2013",
+  "date": "2021-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/7th-ethiopian-cities-forum-exhibition-and-cities-registration-directive-no-7452013/",
+    "canonical": "https://justice.gov.et/am/directives/7th-ethiopian-cities-forum-exhibition-and-cities-registration-directive-no-7452013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/7th-Ethiopian-Cities-Forum-Exhibition-and-Cities-Registration-Directive-No.-7452013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4583,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/7th-Ethiopian-Cities-Forum-Exhibition-and-Cities-Registration-Directive-No.-7452013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9704-7th-ethiopian-cities-forum-exhibition-and-cities-registratio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2615302,
+    "sha256": "bf67efadc59eb8ff04f8325f9629c30686dabc59c3f959183e74672952b2ad72"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9704,
+    "path": "/directives/7th-ethiopian-cities-forum-exhibition-and-cities-registration-directive-no-7452013/",
+    "featured_media": 34030,
+    "modified": "2025-05-11T20:57:15"
+  },
+  "paths": {
+    "dir": "directives/2021/9704-7th-ethiopian-cities-forum-exhibition-and-cities-registratio",
+    "pdf": "directives/2021/9704-7th-ethiopian-cities-forum-exhibition-and-cities-registratio/source.pdf",
+    "metadata": "directives/2021/9704-7th-ethiopian-cities-forum-exhibition-and-cities-registratio/metadata.json",
+    "text": "directives/2021/9704-7th-ethiopian-cities-forum-exhibition-and-cities-registratio/text.txt",
+    "content": "directives/2021/9704-7th-ethiopian-cities-forum-exhibition-and-cities-registratio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:01.742Z",
+  "content": {
+    "file": "directives/2021/9704-7th-ethiopian-cities-forum-exhibition-and-cities-registratio/content.txt",
+    "chars": 1150
+  }
+}

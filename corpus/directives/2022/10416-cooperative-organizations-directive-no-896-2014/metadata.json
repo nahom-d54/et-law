@@ -1,0 +1,64 @@
+{
+  "id": 10416,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Cooperative Organizations Directive No. 896/2014",
+    "am": "የኅብረት ሥራ ማህበራት አደረጃጀት መመሪያ ቁጥር 896/2014"
+  },
+  "document_number": "896/2014",
+  "date": "2022-05-09",
+  "date_ethiopian": "መጋቢት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/cooperative-organizations-directive-no-896-2014/",
+    "canonical": "https://justice.gov.et/am/directives/cooperative-organizations-directive-no-896-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/05/Cooperative-Organizations-Directive-No.-896-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/05/Cooperative-Organizations-Directive-No.-896-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10416-cooperative-organizations-directive-no-896-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1051673,
+    "sha256": "34f5b81519699a907bb2c5d18889f6648a2cb8064f7eea6ef9b7ada9f7c291a9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10416,
+    "path": "/directives/cooperative-organizations-directive-no-896-2014/",
+    "featured_media": 10424,
+    "modified": "2025-04-04T04:21:41"
+  },
+  "paths": {
+    "dir": "directives/2022/10416-cooperative-organizations-directive-no-896-2014",
+    "pdf": "directives/2022/10416-cooperative-organizations-directive-no-896-2014/source.pdf",
+    "metadata": "directives/2022/10416-cooperative-organizations-directive-no-896-2014/metadata.json",
+    "text": "directives/2022/10416-cooperative-organizations-directive-no-896-2014/text.txt",
+    "content": "directives/2022/10416-cooperative-organizations-directive-no-896-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:40.050Z",
+  "content": {
+    "file": "directives/2022/10416-cooperative-organizations-directive-no-896-2014/content.txt",
+    "chars": 1008
+  }
+}

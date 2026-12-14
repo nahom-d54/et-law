@@ -1,0 +1,64 @@
+{
+  "id": 9067,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "E-Service Management and Usage Directive No. 727/2013",
+    "am": "የኢ-ሰርቪስ አስተዳደርና አጠቃቀም መመሪያ ቁጥር 727/2013"
+  },
+  "document_number": "727/2013",
+  "date": "2021-02-19",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/e-service-management-and-usage-directive-no-727-2013/",
+    "canonical": "https://justice.gov.et/am/directives/e-service-management-and-usage-directive-no-727-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/E-Service-Management-and-Usage-Directive-No.-7272013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4599,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/E-Service-Management-and-Usage-Directive-No.-7272013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9067-e-service-management-and-usage-directive-no-727-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2133713,
+    "sha256": "f2485f4631d199c4c06103afbe79824f13b4238ef29e764056ecb9dbf027fe0f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9067,
+    "path": "/directives/e-service-management-and-usage-directive-no-727-2013/",
+    "featured_media": 34011,
+    "modified": "2025-05-11T20:14:58"
+  },
+  "paths": {
+    "dir": "directives/2021/9067-e-service-management-and-usage-directive-no-727-2013",
+    "pdf": "directives/2021/9067-e-service-management-and-usage-directive-no-727-2013/source.pdf",
+    "metadata": "directives/2021/9067-e-service-management-and-usage-directive-no-727-2013/metadata.json",
+    "text": "directives/2021/9067-e-service-management-and-usage-directive-no-727-2013/text.txt",
+    "content": "directives/2021/9067-e-service-management-and-usage-directive-no-727-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:47.897Z",
+  "content": {
+    "file": "directives/2021/9067-e-service-management-and-usage-directive-no-727-2013/content.txt",
+    "chars": 1322
+  }
+}

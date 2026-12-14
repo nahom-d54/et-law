@@ -1,0 +1,66 @@
+{
+  "id": 10438,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Religious Radio and Television Licensing Directive No. 899/2014",
+    "am": "የሃይማኖት ሬዲዮ እና ቴሌቪዥን ፈቃድ አሠጣጥ መመሪያ ቁጥር 899/2014"
+  },
+  "document_number": "899/2014",
+  "date": "2022-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/religious-radio-and-television-licensing-directive-no-899-2014/",
+    "canonical": "https://justice.gov.et/am/directives/religious-radio-and-television-licensing-directive-no-899-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/05/Religious-Radio-and-Television-Licensing-Directive-No.-899-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Licensing & Permits",
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37616,
+      4469,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/05/Religious-Radio-and-Television-Licensing-Directive-No.-899-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10438-religious-radio-and-television-licensing-directive-no-899-20/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 465206,
+    "sha256": "ee53f7e5e199a7e4662a69953c4283d3415ee70653f141fcd8534d1a8cffb2f8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10438,
+    "path": "/directives/religious-radio-and-television-licensing-directive-no-899-2014/",
+    "featured_media": 32066,
+    "modified": "2025-05-05T12:02:13"
+  },
+  "paths": {
+    "dir": "directives/2022/10438-religious-radio-and-television-licensing-directive-no-899-20",
+    "pdf": "directives/2022/10438-religious-radio-and-television-licensing-directive-no-899-20/source.pdf",
+    "metadata": "directives/2022/10438-religious-radio-and-television-licensing-directive-no-899-20/metadata.json",
+    "text": "directives/2022/10438-religious-radio-and-television-licensing-directive-no-899-20/text.txt",
+    "content": "directives/2022/10438-religious-radio-and-television-licensing-directive-no-899-20/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:40.924Z",
+  "content": {
+    "file": "directives/2022/10438-religious-radio-and-television-licensing-directive-no-899-20/content.txt",
+    "chars": 679
+  }
+}

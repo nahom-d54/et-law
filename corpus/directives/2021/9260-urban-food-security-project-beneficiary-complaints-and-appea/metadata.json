@@ -1,0 +1,66 @@
+{
+  "id": 9260,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Urban Food Security Project Beneficiary Complaints and Appeals Submission and Resolution Guideline (Directive No. 743/2013)",
+    "am": "የከተሞች የምግብ ዋስትና ፕሮጀክት የተጠቃሚዎች የቅሬታና አቤቱታ አቀራረብና አፈታት መመሪያ ቁጥር 743/2013"
+  },
+  "document_number": "743/2013",
+  "date": "2021-02-19",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/urban-food-security-project-beneficiary-complaints-and-appeals-submission-and-resolution-guideline-no-743-2013/",
+    "canonical": "https://justice.gov.et/am/directives/urban-food-security-project-beneficiary-complaints-and-appeals-submission-and-resolution-guideline-no-743-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Urban-Food-Security-Project-Beneficiary-Complaints-and-Appeals-Submission-and-Resolution-Guideline-No.-7432013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Social Development Programs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4584,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Urban-Food-Security-Project-Beneficiary-Complaints-and-Appeals-Submission-and-Resolution-Guideline-No.-7432013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9260-urban-food-security-project-beneficiary-complaints-and-appea/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2246640,
+    "sha256": "ecdd5e0cba946fc19a6308aab129f930bec1476df0a4e462c8e9050cf55cfdb7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9260,
+    "path": "/directives/urban-food-security-project-beneficiary-complaints-and-appeals-submission-and-resolution-guideline-no-743-2013/",
+    "featured_media": 34028,
+    "modified": "2025-05-11T20:42:23"
+  },
+  "paths": {
+    "dir": "directives/2021/9260-urban-food-security-project-beneficiary-complaints-and-appea",
+    "pdf": "directives/2021/9260-urban-food-security-project-beneficiary-complaints-and-appea/source.pdf",
+    "metadata": "directives/2021/9260-urban-food-security-project-beneficiary-complaints-and-appea/metadata.json",
+    "text": "directives/2021/9260-urban-food-security-project-beneficiary-complaints-and-appea/text.txt",
+    "content": "directives/2021/9260-urban-food-security-project-beneficiary-complaints-and-appea/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:51.834Z",
+  "content": {
+    "file": "directives/2021/9260-urban-food-security-project-beneficiary-complaints-and-appea/content.txt",
+    "chars": 1123
+  }
+}

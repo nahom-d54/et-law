@@ -1,0 +1,66 @@
+{
+  "id": 9086,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Establishment and Operation of Treasury Bonds (Directive No. 956/2022)",
+    "am": "የግምጃ ቤት ቦንዶች ማቋቋም እና አሠራር መመሪያ ቁጥር 956/2022"
+  },
+  "document_number": "956/2022",
+  "date": "2022-11-01",
+  "date_ethiopian": "ጥቅምት 22፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/establishment-and-operation-of-treasury-bonds-directive-no-956-2022/",
+    "canonical": "https://justice.gov.et/am/directives/establishment-and-operation-of-treasury-bonds-directive-no-956-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/11/Establishment-and-Operation-of-Treasury-Bonds-Directive-No.-956-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4493,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/11/Establishment-and-Operation-of-Treasury-Bonds-Directive-No.-956-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9086-establishment-and-operation-of-treasury-bonds-directive-no-9/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 531894,
+    "sha256": "8b4f5cb58ae26cb0f7cc58955981da2b693c626e70a928173eb8ef33fae7c3db"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9086,
+    "path": "/directives/establishment-and-operation-of-treasury-bonds-directive-no-956-2022/",
+    "featured_media": 17766,
+    "modified": "2025-04-04T03:46:49"
+  },
+  "paths": {
+    "dir": "directives/2022/9086-establishment-and-operation-of-treasury-bonds-directive-no-9",
+    "pdf": "directives/2022/9086-establishment-and-operation-of-treasury-bonds-directive-no-9/source.pdf",
+    "metadata": "directives/2022/9086-establishment-and-operation-of-treasury-bonds-directive-no-9/metadata.json",
+    "text": "directives/2022/9086-establishment-and-operation-of-treasury-bonds-directive-no-9/text.txt",
+    "content": "directives/2022/9086-establishment-and-operation-of-treasury-bonds-directive-no-9/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:10.224Z",
+  "content": {
+    "file": "directives/2022/9086-establishment-and-operation-of-treasury-bonds-directive-no-9/content.txt",
+    "chars": 931
+  }
+}

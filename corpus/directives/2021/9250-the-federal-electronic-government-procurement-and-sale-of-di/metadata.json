@@ -1,0 +1,66 @@
+{
+  "id": 9250,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Federal Electronic Government Procurement and Sale of Disposable Property (Directive No. 814/2021)",
+    "am": "የፌደራል ኤሌክትሮኒክስ የመንግስት ግዥ እና ሽያጭ የሚጣሉ ንብረቶች መመሪያ ቁጥር 814/2013"
+  },
+  "document_number": "814/2021",
+  "date": "2021-08-27",
+  "date_ethiopian": "ነሐሴ 21፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-federal-electronic-government-procurement-and-sale-of-disposable-property-directive-no-814-2021/",
+    "canonical": "https://justice.gov.et/am/directives/the-federal-electronic-government-procurement-and-sale-of-disposable-property-directive-no-814-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/The-Federal-Electronic-Government-Procurement-and-Sale-of-Disposable-Property-Directive-No.-814-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4442,
+      4439,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/The-Federal-Electronic-Government-Procurement-and-Sale-of-Disposable-Property-Directive-No.-814-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9250-the-federal-electronic-government-procurement-and-sale-of-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 536762,
+    "sha256": "145b5425ae718317d53516b0a83fc5071b497ca526ec342644a0fd1acec943a7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9250,
+    "path": "/directives/the-federal-electronic-government-procurement-and-sale-of-disposable-property-directive-no-814-2021/",
+    "featured_media": 13842,
+    "modified": "2025-04-04T04:52:18"
+  },
+  "paths": {
+    "dir": "directives/2021/9250-the-federal-electronic-government-procurement-and-sale-of-di",
+    "pdf": "directives/2021/9250-the-federal-electronic-government-procurement-and-sale-of-di/source.pdf",
+    "metadata": "directives/2021/9250-the-federal-electronic-government-procurement-and-sale-of-di/metadata.json",
+    "text": "directives/2021/9250-the-federal-electronic-government-procurement-and-sale-of-di/text.txt",
+    "content": "directives/2021/9250-the-federal-electronic-government-procurement-and-sale-of-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:38.947Z",
+  "content": {
+    "file": "directives/2021/9250-the-federal-electronic-government-procurement-and-sale-of-di/content.txt",
+    "chars": 330
+  }
+}

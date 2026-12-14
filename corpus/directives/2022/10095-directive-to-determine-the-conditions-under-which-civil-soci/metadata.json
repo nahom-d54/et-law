@@ -1,0 +1,68 @@
+{
+  "id": 10095,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive to Determine the Conditions Under Which Civil Society Organizations Are Engaged in Income-Generating Activities (Directive No. 937/2022)",
+    "am": "የሲቪል ማኅበረሰብ ድርጅቶች በገቢ ማስገኛ ሥራዎች ላይ የሚሰማሩበትን ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 937/2015"
+  },
+  "document_number": "937/2015",
+  "date": "2022-12-22",
+  "date_ethiopian": "ታኅሣሥ 13፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-to-determine-the-conditions-under-which-civil-society-organizations-are-engaged-in-income-generating-activities-directive-no-937-2022/",
+    "canonical": "https://justice.gov.et/am/directives/directive-to-determine-the-conditions-under-which-civil-society-organizations-are-engaged-in-income-generating-activities-directive-no-937-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Directive-on-the-Merger-Division-Conversion-and-Dissolution-of-Organizations-Directive-No-936-2022-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management",
+      "Religious & Civil Society Affairs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4883,
+      4504,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Directive-on-the-Merger-Division-Conversion-and-Dissolution-of-Organizations-Directive-No-936-2022-1.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10095-directive-to-determine-the-conditions-under-which-civil-soci/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 729600,
+    "sha256": "ef2a0a2bd18a80f750c6e7430d77b9ac18912e02f5cb38506847400b8b21a1cc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10095,
+    "path": "/directives/directive-to-determine-the-conditions-under-which-civil-society-organizations-are-engaged-in-income-generating-activities-directive-no-937-2022/",
+    "featured_media": 33437,
+    "modified": "2025-05-09T09:07:59"
+  },
+  "paths": {
+    "dir": "directives/2022/10095-directive-to-determine-the-conditions-under-which-civil-soci",
+    "pdf": "directives/2022/10095-directive-to-determine-the-conditions-under-which-civil-soci/source.pdf",
+    "metadata": "directives/2022/10095-directive-to-determine-the-conditions-under-which-civil-soci/metadata.json",
+    "text": "directives/2022/10095-directive-to-determine-the-conditions-under-which-civil-soci/text.txt",
+    "content": "directives/2022/10095-directive-to-determine-the-conditions-under-which-civil-soci/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:14.103Z",
+  "content": {
+    "file": "directives/2022/10095-directive-to-determine-the-conditions-under-which-civil-soci/content.txt",
+    "chars": 2772
+  }
+}

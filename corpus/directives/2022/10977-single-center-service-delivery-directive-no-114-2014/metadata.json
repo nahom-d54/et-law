@@ -1,0 +1,64 @@
+{
+  "id": 10977,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Single Center Service Delivery Directive No. 114/2014",
+    "am": "የአንድ ማዕከል አገልግሎት አሰጣጥ መመሪያ ቁጥር 114/2014"
+  },
+  "document_number": "114/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/single-center-service-delivery-directive-no-114-2014/",
+    "canonical": "https://justice.gov.et/am/directives/single-center-service-delivery-directive-no-114-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Single-Center-Service-Delivery-Directive-No.-114-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Single-Center-Service-Delivery-Directive-No.-114-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10977-single-center-service-delivery-directive-no-114-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 393035,
+    "sha256": "ebeb459cdd50d49f0fdd4cf834533a922f04c135727484d3a8da74bd83de8cf2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10977,
+    "path": "/directives/single-center-service-delivery-directive-no-114-2014/",
+    "featured_media": 10979,
+    "modified": "2025-04-29T00:13:55"
+  },
+  "paths": {
+    "dir": "directives/2022/10977-single-center-service-delivery-directive-no-114-2014",
+    "pdf": "directives/2022/10977-single-center-service-delivery-directive-no-114-2014/source.pdf",
+    "metadata": "directives/2022/10977-single-center-service-delivery-directive-no-114-2014/metadata.json",
+    "text": "directives/2022/10977-single-center-service-delivery-directive-no-114-2014/text.txt",
+    "content": "directives/2022/10977-single-center-service-delivery-directive-no-114-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:22.293Z",
+  "content": {
+    "file": "directives/2022/10977-single-center-service-delivery-directive-no-114-2014/content.txt",
+    "chars": 1008
+  }
+}

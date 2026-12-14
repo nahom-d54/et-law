@@ -1,0 +1,62 @@
+{
+  "id": 9824,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for the Issuance of Certificate to Non-Commercial Electricity Providers (Directive No. 836/2014)",
+    "am": "ለንግድ ላልሆነ ዓላማ የኤሌክትሪክ ኃይል አቅርቦት የምስክር ወረቀት ለስጠት የወጣ መመሪያ ቁጥር 836/2014"
+  },
+  "document_number": "836/2014",
+  "date": "2021-08-26",
+  "date_ethiopian": "ነሐሴ 20፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-the-issuance-of-certificate-to-non-commercial-electricity-providers-directive-no-836-2014/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-the-issuance-of-certificate-to-non-commercial-electricity-providers-directive-no-836-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/Directive-for-the-Issuance-of-Certificate-to-Non-Commercial-Electricity-Providers-Directive-No.-836-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4517,
+      37616,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/Directive-for-the-Issuance-of-Certificate-to-Non-Commercial-Electricity-Providers-Directive-No.-836-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9824-directive-for-the-issuance-of-certificate-to-non-commercial/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1142088,
+    "sha256": "37b5c3aac0ee67e96e7218ef4d3da79eb55bc00eee0744e31fff7196839c2113"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9824,
+    "path": "/directives/directive-for-the-issuance-of-certificate-to-non-commercial-electricity-providers-directive-no-836-2014/",
+    "featured_media": 33906,
+    "modified": "2025-05-11T12:34:08"
+  },
+  "paths": {
+    "dir": "directives/2021/9824-directive-for-the-issuance-of-certificate-to-non-commercial",
+    "pdf": "directives/2021/9824-directive-for-the-issuance-of-certificate-to-non-commercial/source.pdf",
+    "metadata": "directives/2021/9824-directive-for-the-issuance-of-certificate-to-non-commercial/metadata.json",
+    "text": "directives/2021/9824-directive-for-the-issuance-of-certificate-to-non-commercial/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:32:37.455Z"
+}

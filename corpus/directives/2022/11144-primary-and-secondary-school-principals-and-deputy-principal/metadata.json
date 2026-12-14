@@ -1,0 +1,66 @@
+{
+  "id": 11144,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Primary and Secondary School Principals and Deputy Principals Allocation Implementation Directive No. 129/2014",
+    "am": "የመጀመሪያ ደረጃ እና የሁለተኛ ደረጃ ትምህርት ቤቶች ርዕሰ መምህራንና ምክትል ርዕሰ መምህራን የድልድል አፈጻጸም መመሪያ ቁጥር 129/2014"
+  },
+  "document_number": "129/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/primary-and-secondary-school-principals-and-deputy-principals-allocation-implementation-directive-no-129-2014/",
+    "canonical": "https://justice.gov.et/am/directives/primary-and-secondary-school-principals-and-deputy-principals-allocation-implementation-directive-no-129-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/01/Primary-and-Secondary-School-Principals-and-Deputy-Principals-Allocation-Implementation-Directive-No.-129-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/01/Primary-and-Secondary-School-Principals-and-Deputy-Principals-Allocation-Implementation-Directive-No.-129-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/11144-primary-and-secondary-school-principals-and-deputy-principal/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 511375,
+    "sha256": "2a54f384561ec070d93fcf2f42b1552b384881e09c051c8e83f350e927367786"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11144,
+    "path": "/directives/primary-and-secondary-school-principals-and-deputy-principals-allocation-implementation-directive-no-129-2014/",
+    "featured_media": 13869,
+    "modified": "2025-04-29T00:26:41"
+  },
+  "paths": {
+    "dir": "directives/2022/11144-primary-and-secondary-school-principals-and-deputy-principal",
+    "pdf": "directives/2022/11144-primary-and-secondary-school-principals-and-deputy-principal/source.pdf",
+    "metadata": "directives/2022/11144-primary-and-secondary-school-principals-and-deputy-principal/metadata.json",
+    "text": "directives/2022/11144-primary-and-secondary-school-principals-and-deputy-principal/text.txt",
+    "content": "directives/2022/11144-primary-and-secondary-school-principals-and-deputy-principal/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:29.735Z",
+  "content": {
+    "file": "directives/2022/11144-primary-and-secondary-school-principals-and-deputy-principal/content.txt",
+    "chars": 731
+  }
+}

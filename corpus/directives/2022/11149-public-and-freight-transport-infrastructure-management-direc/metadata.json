@@ -1,0 +1,64 @@
+{
+  "id": 11149,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Public and Freight Transport Infrastructure Management Directive No. 131/2014",
+    "am": "የህዝብና ጭነት ትራንስፖርት መሰረተ ልማት አስተዳደር መመሪያ ቁጥር 131/2014"
+  },
+  "document_number": "131/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/public-and-freight-transport-infrastructure-management-directive-no-131-2014/",
+    "canonical": "https://justice.gov.et/am/directives/public-and-freight-transport-infrastructure-management-directive-no-131-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Public-and-Freight-Transport-Infrastructure-Management-Directive-No.-131-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4553,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Public-and-Freight-Transport-Infrastructure-Management-Directive-No.-131-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/11149-public-and-freight-transport-infrastructure-management-direc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 325369,
+    "sha256": "cd82d05bfccf31fb8b4282ad77f7d315cc87cea60b8ae666c34d954b965daaf0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11149,
+    "path": "/directives/public-and-freight-transport-infrastructure-management-directive-no-131-2014/",
+    "featured_media": 11150,
+    "modified": "2025-04-29T00:31:45"
+  },
+  "paths": {
+    "dir": "directives/2022/11149-public-and-freight-transport-infrastructure-management-direc",
+    "pdf": "directives/2022/11149-public-and-freight-transport-infrastructure-management-direc/source.pdf",
+    "metadata": "directives/2022/11149-public-and-freight-transport-infrastructure-management-direc/metadata.json",
+    "text": "directives/2022/11149-public-and-freight-transport-infrastructure-management-direc/text.txt",
+    "content": "directives/2022/11149-public-and-freight-transport-infrastructure-management-direc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:31.106Z",
+  "content": {
+    "file": "directives/2022/11149-public-and-freight-transport-infrastructure-management-direc/content.txt",
+    "chars": 792
+  }
+}

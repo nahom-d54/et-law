@@ -1,0 +1,66 @@
+{
+  "id": 9122,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "6th Ethiopian Cities Forum Financial and Logistics Implementation Directive No. 732/2013",
+    "am": "6ኛው የኢተዮጵያ ከተሞች ፎረም የፋይናንስና ሎጂስቲክ አቅርቦት አፈፃፀም መመሪያ ቁጥር 732/2013"
+  },
+  "document_number": "732/2013",
+  "date": "2021-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/6th-ethiopian-cities-forum-financial-and-logistics-implementation-directive-no-732-2013/",
+    "canonical": "https://justice.gov.et/am/directives/6th-ethiopian-cities-forum-financial-and-logistics-implementation-directive-no-732-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/6th-Ethiopian-Cities-Forum-Financial-and-Logistics-Implementation-Directive-No.-7322013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Development",
+      "Finance & Budgeting"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4560,
+      4510,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/6th-Ethiopian-Cities-Forum-Financial-and-Logistics-Implementation-Directive-No.-7322013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9122-6th-ethiopian-cities-forum-financial-and-logistics-implement/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2310181,
+    "sha256": "b2fdb3e2e5ae36fc916a1a6a32b4fcf905bf94adac5354f46741d5684c1ab5ae"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9122,
+    "path": "/directives/6th-ethiopian-cities-forum-financial-and-logistics-implementation-directive-no-732-2013/",
+    "featured_media": 34017,
+    "modified": "2025-05-11T20:22:54"
+  },
+  "paths": {
+    "dir": "directives/2021/9122-6th-ethiopian-cities-forum-financial-and-logistics-implement",
+    "pdf": "directives/2021/9122-6th-ethiopian-cities-forum-financial-and-logistics-implement/source.pdf",
+    "metadata": "directives/2021/9122-6th-ethiopian-cities-forum-financial-and-logistics-implement/metadata.json",
+    "text": "directives/2021/9122-6th-ethiopian-cities-forum-financial-and-logistics-implement/text.txt",
+    "content": "directives/2021/9122-6th-ethiopian-cities-forum-financial-and-logistics-implement/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:55.275Z",
+  "content": {
+    "file": "directives/2021/9122-6th-ethiopian-cities-forum-financial-and-logistics-implement/content.txt",
+    "chars": 1030
+  }
+}

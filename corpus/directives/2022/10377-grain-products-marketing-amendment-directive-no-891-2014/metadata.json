@@ -1,0 +1,64 @@
+{
+  "id": 10377,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Grain Products Marketing (Amendment) Directive No. 891/2014",
+    "am": "የጥራጥሬ ምርቶች ግብይት (ማሻሻያ) መመሪያ ቁጥር 891/2014"
+  },
+  "document_number": "891/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/grain-products-marketing-amendment-directive-no-891-2014/",
+    "canonical": "https://justice.gov.et/am/directives/grain-products-marketing-amendment-directive-no-891-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Grain-Products-Marketing-Amendment-Directive-No.-891-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Grain-Products-Marketing-Amendment-Directive-No.-891-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10377-grain-products-marketing-amendment-directive-no-891-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 275481,
+    "sha256": "c2974aaad533e5b40f8d8f40ddc23144e18c193150a4ae0d76c805ef4df1aa49"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10377,
+    "path": "/directives/grain-products-marketing-amendment-directive-no-891-2014/",
+    "featured_media": 10379,
+    "modified": "2025-05-05T11:44:33"
+  },
+  "paths": {
+    "dir": "directives/2022/10377-grain-products-marketing-amendment-directive-no-891-2014",
+    "pdf": "directives/2022/10377-grain-products-marketing-amendment-directive-no-891-2014/source.pdf",
+    "metadata": "directives/2022/10377-grain-products-marketing-amendment-directive-no-891-2014/metadata.json",
+    "text": "directives/2022/10377-grain-products-marketing-amendment-directive-no-891-2014/text.txt",
+    "content": "directives/2022/10377-grain-products-marketing-amendment-directive-no-891-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:35.081Z",
+  "content": {
+    "file": "directives/2022/10377-grain-products-marketing-amendment-directive-no-891-2014/content.txt",
+    "chars": 204
+  }
+}

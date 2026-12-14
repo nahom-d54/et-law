@@ -1,0 +1,64 @@
+{
+  "id": 9575,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on Procedure to Layoff Workers (Directive No. 833/2021)",
+    "am": "ሠራተኞችን ስለማሰናበት ሂደት የወጣ መመሪያ ቁጥር 833/2021"
+  },
+  "document_number": "833/2021",
+  "date": "2021-08-26",
+  "date_ethiopian": "ነሐሴ 20፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-procedure-to-lay-off-workers-directive-no-833-2021/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-procedure-to-lay-off-workers-directive-no-833-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/08/Directive-on-Procedure-to-Layoff-Workers-Directive-No.-833-2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/08/Directive-on-Procedure-to-Layoff-Workers-Directive-No.-833-2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9575-directive-on-procedure-to-lay-off-workers-directive-no-833-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 403225,
+    "sha256": "e8ec8eb973a1280930b2610fa9c7347db47f7e9940ccc879763ff7829502bcce"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9575,
+    "path": "/directives/directive-on-procedure-to-lay-off-workers-directive-no-833-2021/",
+    "featured_media": 33913,
+    "modified": "2025-05-11T13:53:27"
+  },
+  "paths": {
+    "dir": "directives/2021/9575-directive-on-procedure-to-lay-off-workers-directive-no-833-2",
+    "pdf": "directives/2021/9575-directive-on-procedure-to-lay-off-workers-directive-no-833-2/source.pdf",
+    "metadata": "directives/2021/9575-directive-on-procedure-to-lay-off-workers-directive-no-833-2/metadata.json",
+    "text": "directives/2021/9575-directive-on-procedure-to-lay-off-workers-directive-no-833-2/text.txt",
+    "content": "directives/2021/9575-directive-on-procedure-to-lay-off-workers-directive-no-833-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:36.007Z",
+  "content": {
+    "file": "directives/2021/9575-directive-on-procedure-to-lay-off-workers-directive-no-833-2/content.txt",
+    "chars": 153
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 10430,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to the Directive to provide for Tax and Duty Exemption for Vehicles Rendering Taxi Transport Services Directive No. 898/2022",
+    "am": "የታክሲ ትራንስፖርት አገልግሎት ለሚሰጡ ተሸከርካሪዎች ከቀረጥ እና ከቀረጥ ነፃ ለመውጣት የመመሪያው ማሻሻያ መመሪያ ቁጥር 898/2014"
+  },
+  "document_number": "898/2022",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-the-directive-to-provide-for-tax-and-duty-exemption-for-vehicles-rendering-taxi-transport-services-directive-no-898-2022/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-the-directive-to-provide-for-tax-and-duty-exemption-for-vehicles-rendering-taxi-transport-services-directive-no-898-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Amendment-to-the-Directive-to-provide-for-Tax-and-Duty-Exemption-for-Vehicles-Rendering-Taxi-Transport-Services-Directive-No.-898-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations",
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4598,
+      37520,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Amendment-to-the-Directive-to-provide-for-Tax-and-Duty-Exemption-for-Vehicles-Rendering-Taxi-Transport-Services-Directive-No.-898-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10430-amendment-to-the-directive-to-provide-for-tax-and-duty-exemp/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 234246,
+    "sha256": "327aebcf9e77fd8f1a3c6f97b255ceecde2dad1c4e55fc11b2433348ae982874"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10430,
+    "path": "/directives/amendment-to-the-directive-to-provide-for-tax-and-duty-exemption-for-vehicles-rendering-taxi-transport-services-directive-no-898-2022/",
+    "featured_media": 10431,
+    "modified": "2025-05-05T11:56:31"
+  },
+  "paths": {
+    "dir": "directives/2022/10430-amendment-to-the-directive-to-provide-for-tax-and-duty-exemp",
+    "pdf": "directives/2022/10430-amendment-to-the-directive-to-provide-for-tax-and-duty-exemp/source.pdf",
+    "metadata": "directives/2022/10430-amendment-to-the-directive-to-provide-for-tax-and-duty-exemp/metadata.json",
+    "text": "directives/2022/10430-amendment-to-the-directive-to-provide-for-tax-and-duty-exemp/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:34:38.004Z"
+}

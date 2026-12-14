@@ -1,0 +1,66 @@
+{
+  "id": 11035,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Organizational Guidelines for Various Cooperatives Organized Under the Addis Ababa City Administration Cooperative Agency (Directive No. 123/2014)",
+    "am": "በአዲስ አበባ ከተማ አስተዳደር ህብረት ሥራ ኤጀንሲ ስር በልዩ ልዩ የህብረት ሥራ ማህበር ለሚደራጁ የአደረጃጀት መመሪያ ቁጥር 123/2014"
+  },
+  "document_number": "123/2014",
+  "date": "2022-01-22",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/organizational-guidelines-for-various-cooperatives-organized-under-the-addis-ababa-city-administration-cooperative-agency-directive-no-123-2014/",
+    "canonical": "https://justice.gov.et/am/directives/organizational-guidelines-for-various-cooperatives-organized-under-the-addis-ababa-city-administration-cooperative-agency-directive-no-123-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Organizational-Guidelines-for-Various-Cooperatives-Organized-Under-the-Addis-Ababa-City-Administration-Cooperative-Agency-Directive-No.-123-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Entrepreneurship & Small Business Development"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4586,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Organizational-Guidelines-for-Various-Cooperatives-Organized-Under-the-Addis-Ababa-City-Administration-Cooperative-Agency-Directive-No.-123-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/11035-organizational-guidelines-for-various-cooperatives-organized/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 916965,
+    "sha256": "698e526c75778446905dd7c4ea690516e9414a1dc087f9883103c65d17af521c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11035,
+    "path": "/directives/organizational-guidelines-for-various-cooperatives-organized-under-the-addis-ababa-city-administration-cooperative-agency-directive-no-123-2014/",
+    "featured_media": 11040,
+    "modified": "2025-04-29T00:22:40"
+  },
+  "paths": {
+    "dir": "directives/2022/11035-organizational-guidelines-for-various-cooperatives-organized",
+    "pdf": "directives/2022/11035-organizational-guidelines-for-various-cooperatives-organized/source.pdf",
+    "metadata": "directives/2022/11035-organizational-guidelines-for-various-cooperatives-organized/metadata.json",
+    "text": "directives/2022/11035-organizational-guidelines-for-various-cooperatives-organized/text.txt",
+    "content": "directives/2022/11035-organizational-guidelines-for-various-cooperatives-organized/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:17.512Z",
+  "content": {
+    "file": "directives/2022/11035-organizational-guidelines-for-various-cooperatives-organized/content.txt",
+    "chars": 640
+  }
+}

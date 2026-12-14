@@ -1,0 +1,64 @@
+{
+  "id": 11046,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Savings and Credit Cooperatives Directive No. 125/2014",
+    "am": "ለቁጠባና ብድር ህብረት ሥራ ማህበራት መመሪያ ቁጥር 125/2014"
+  },
+  "document_number": "125/2014",
+  "date": "2022-04-09",
+  "date_ethiopian": "ሚያዝያ 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/savings-and-credit-cooperatives-directive-no-125-2014/",
+    "canonical": "https://justice.gov.et/am/directives/savings-and-credit-cooperatives-directive-no-125-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Savings-and-Credit-Cooperatives-Directive-No.-125-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4492,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Savings-and-Credit-Cooperatives-Directive-No.-125-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/11046-savings-and-credit-cooperatives-directive-no-125-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1255550,
+    "sha256": "d23e1713c9917f794d4957f558739ecdcf8f25e4424422f5952cfcb5b2b8d994"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11046,
+    "path": "/directives/savings-and-credit-cooperatives-directive-no-125-2014/",
+    "featured_media": 11052,
+    "modified": "2025-04-29T00:24:16"
+  },
+  "paths": {
+    "dir": "directives/2022/11046-savings-and-credit-cooperatives-directive-no-125-2014",
+    "pdf": "directives/2022/11046-savings-and-credit-cooperatives-directive-no-125-2014/source.pdf",
+    "metadata": "directives/2022/11046-savings-and-credit-cooperatives-directive-no-125-2014/metadata.json",
+    "text": "directives/2022/11046-savings-and-credit-cooperatives-directive-no-125-2014/text.txt",
+    "content": "directives/2022/11046-savings-and-credit-cooperatives-directive-no-125-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:38.363Z",
+  "content": {
+    "file": "directives/2022/11046-savings-and-credit-cooperatives-directive-no-125-2014/content.txt",
+    "chars": 524
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 9246,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Allocation Directive No. 741/2013",
+    "am": "የድልድል መመሪያ ቁጥር 741/2013"
+  },
+  "document_number": "741/2013",
+  "date": "2021-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/allocation-directive-no-7412013/",
+    "canonical": "https://justice.gov.et/am/directives/allocation-directive-no-7412013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Allocation-Directive-No.-7412013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Allocation-Directive-No.-7412013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9246-allocation-directive-no-7412013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2650849,
+    "sha256": "df0662a8f84135fee30662dc8039ba5feccbe542fc8dd6aa5fa701c15ca0f31f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9246,
+    "path": "/directives/allocation-directive-no-7412013/",
+    "featured_media": 34026,
+    "modified": "2025-05-11T20:37:24"
+  },
+  "paths": {
+    "dir": "directives/2021/9246-allocation-directive-no-7412013",
+    "pdf": "directives/2021/9246-allocation-directive-no-7412013/source.pdf",
+    "metadata": "directives/2021/9246-allocation-directive-no-7412013/metadata.json",
+    "text": "directives/2021/9246-allocation-directive-no-7412013/text.txt",
+    "content": "directives/2021/9246-allocation-directive-no-7412013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:59.555Z",
+  "content": {
+    "file": "directives/2021/9246-allocation-directive-no-7412013/content.txt",
+    "chars": 1037
+  }
+}

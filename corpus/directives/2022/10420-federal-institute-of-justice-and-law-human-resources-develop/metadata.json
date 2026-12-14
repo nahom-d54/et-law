@@ -1,0 +1,64 @@
+{
+  "id": 10420,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Institute of Justice and Law Human Resources Development Implementation Directive No. 897/2014",
+    "am": "የፌዴራል ፍትሕና የሕግ ኢንስቲትዩት የሰው ሀብት ልማት አፈፃፀም መመሪያ ቁጥር 897/2014"
+  },
+  "document_number": "897/2014",
+  "date": "2022-04-09",
+  "date_ethiopian": "ሚያዝያ 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-institute-of-justice-and-law-human-resources-development-implementation-directive-no-897-2014/",
+    "canonical": "https://justice.gov.et/am/directives/federal-institute-of-justice-and-law-human-resources-development-implementation-directive-no-897-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/04/Federal-Institute-of-Justice-and-Law-Human-Resources-Development-Implementation-Directive-No.-897-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/04/Federal-Institute-of-Justice-and-Law-Human-Resources-Development-Implementation-Directive-No.-897-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10420-federal-institute-of-justice-and-law-human-resources-develop/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 400804,
+    "sha256": "49393fac8e014a233693de2b0ee4ac0f9716c451c86df3ae5d73a852266ed29e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10420,
+    "path": "/directives/federal-institute-of-justice-and-law-human-resources-development-implementation-directive-no-897-2014/",
+    "featured_media": 32064,
+    "modified": "2025-05-05T11:55:58"
+  },
+  "paths": {
+    "dir": "directives/2022/10420-federal-institute-of-justice-and-law-human-resources-develop",
+    "pdf": "directives/2022/10420-federal-institute-of-justice-and-law-human-resources-develop/source.pdf",
+    "metadata": "directives/2022/10420-federal-institute-of-justice-and-law-human-resources-develop/metadata.json",
+    "text": "directives/2022/10420-federal-institute-of-justice-and-law-human-resources-develop/text.txt",
+    "content": "directives/2022/10420-federal-institute-of-justice-and-law-human-resources-develop/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:38.184Z",
+  "content": {
+    "file": "directives/2022/10420-federal-institute-of-justice-and-law-human-resources-develop/content.txt",
+    "chars": 1269
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 9721,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Development Forces Recognition and Award Directive No. 747/2013",
+    "am": "የልማት ኃይሎች የዕውቅናና የሽልማት መመሪያ ቁጥር 747/2013"
+  },
+  "document_number": "747/2013",
+  "date": "2021-02-19",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/development-forces-recognition-and-award-directive-no-747-2013/",
+    "canonical": "https://justice.gov.et/am/directives/development-forces-recognition-and-award-directive-no-747-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Development-Forces-Recognition-and-Award-Directive-No.-7472013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Development-Forces-Recognition-and-Award-Directive-No.-7472013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9721-development-forces-recognition-and-award-directive-no-747-20/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6116160,
+    "sha256": "3fa4e36d37f9752610cbf5c07d7b5c5e7e34c55af3ee904d595a72662f21a592"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9721,
+    "path": "/directives/development-forces-recognition-and-award-directive-no-747-2013/",
+    "featured_media": 34031,
+    "modified": "2025-05-11T20:59:15"
+  },
+  "paths": {
+    "dir": "directives/2021/9721-development-forces-recognition-and-award-directive-no-747-20",
+    "pdf": "directives/2021/9721-development-forces-recognition-and-award-directive-no-747-20/source.pdf",
+    "metadata": "directives/2021/9721-development-forces-recognition-and-award-directive-no-747-20/metadata.json",
+    "text": "directives/2021/9721-development-forces-recognition-and-award-directive-no-747-20/text.txt",
+    "content": "directives/2021/9721-development-forces-recognition-and-award-directive-no-747-20/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:53.294Z",
+  "content": {
+    "file": "directives/2021/9721-development-forces-recognition-and-award-directive-no-747-20/content.txt",
+    "chars": 839
+  }
+}

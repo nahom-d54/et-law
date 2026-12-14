@@ -1,0 +1,62 @@
+{
+  "id": 9181,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Liquidators, Procurement, Sale, and Disposal of Assets of Civil Society Organizations (Directive No. 850/2021)",
+    "am": "የሂሣብ አጣሪዎች የድርጅት ንብረት ግዢ፣ ሽያጭና አወጋገድ መመሪያ ቁጥር 850/2014"
+  },
+  "document_number": "850/2014",
+  "date": "2021-11-06",
+  "date_ethiopian": "ጥቅምት 26፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/liquidators-procurement-sale-and-disposal-of-assets-of-civil-society-organizations-directive-no-850-2021/",
+    "canonical": "https://justice.gov.et/am/directives/liquidators-procurement-sale-and-disposal-of-assets-of-civil-society-organizations-directive-no-850-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Liquidators-Procurement-Sale-and-Disposal-of-Assets-of-Civil-Society-Organizations-Directive-No.-850-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Civil & Obligations",
+      "Property & Ownership"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4446,
+      4449,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Liquidators-Procurement-Sale-and-Disposal-of-Assets-of-Civil-Society-Organizations-Directive-No.-850-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9181-liquidators-procurement-sale-and-disposal-of-assets-of-civil/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 380022,
+    "sha256": "791a2efcb7f87203b89cfa179004fd3b50320681644079be0a85b583d4ee2683"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9181,
+    "path": "/directives/liquidators-procurement-sale-and-disposal-of-assets-of-civil-society-organizations-directive-no-850-2021/",
+    "featured_media": 9454,
+    "modified": "2025-02-17T23:16:31"
+  },
+  "paths": {
+    "dir": "directives/2021/9181-liquidators-procurement-sale-and-disposal-of-assets-of-civil",
+    "pdf": "directives/2021/9181-liquidators-procurement-sale-and-disposal-of-assets-of-civil/source.pdf",
+    "metadata": "directives/2021/9181-liquidators-procurement-sale-and-disposal-of-assets-of-civil/metadata.json",
+    "text": "directives/2021/9181-liquidators-procurement-sale-and-disposal-of-assets-of-civil/text.txt",
+    "content": "directives/2021/9181-liquidators-procurement-sale-and-disposal-of-assets-of-civil/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:52.244Z"
+}

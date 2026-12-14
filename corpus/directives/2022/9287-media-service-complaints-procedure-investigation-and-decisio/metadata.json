@@ -1,0 +1,66 @@
+{
+  "id": 9287,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Media Service Complaints Procedure, Investigation, and Decision Procedure Directive No. 901/2014",
+    "am": "የመገናኛ ብዙሃን አገልግሎት የቅሬታ አቀራረብ፣ ምርመራና ውሳኔ አሠጣጥ ሥነ-ሥርዓት መመሪያ ቁጥር 901/2014"
+  },
+  "document_number": "901/2014",
+  "date": "2022-05-17",
+  "date_ethiopian": "ግንቦት 9፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/media-service-complaints-procedure-investigation-and-decision-procedure-directive-no-901-2014/",
+    "canonical": "https://justice.gov.et/am/directives/media-service-complaints-procedure-investigation-and-decision-procedure-directive-no-901-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/05/Media-Service-Complaints-Procedure-Investigation-and-Decision-Procedure-Directive-No.-901-2014-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Arbitration & Mediation",
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4466,
+      4469,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/05/Media-Service-Complaints-Procedure-Investigation-and-Decision-Procedure-Directive-No.-901-2014-1.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9287-media-service-complaints-procedure-investigation-and-decisio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 251484,
+    "sha256": "94f0bcb541ae3c45c1dfc445c6780abdc152a47ca5dca19d32e99223a5fbf679"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9287,
+    "path": "/directives/media-service-complaints-procedure-investigation-and-decision-procedure-directive-no-901-2014/",
+    "featured_media": 33391,
+    "modified": "2025-05-08T09:56:46"
+  },
+  "paths": {
+    "dir": "directives/2022/9287-media-service-complaints-procedure-investigation-and-decisio",
+    "pdf": "directives/2022/9287-media-service-complaints-procedure-investigation-and-decisio/source.pdf",
+    "metadata": "directives/2022/9287-media-service-complaints-procedure-investigation-and-decisio/metadata.json",
+    "text": "directives/2022/9287-media-service-complaints-procedure-investigation-and-decisio/text.txt",
+    "content": "directives/2022/9287-media-service-complaints-procedure-investigation-and-decisio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:43.820Z",
+  "content": {
+    "file": "directives/2022/9287-media-service-complaints-procedure-investigation-and-decisio/content.txt",
+    "chars": 1228
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 10127,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Construction Works Joint Venture (Directive No. 879/2014)",
+    "am": "የኮንስትራክሽን ስራዎች የጋራ ማኅበር መመሪያ ቁጥር 879/2014"
+  },
+  "document_number": "879/2014",
+  "date": "2022-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/construction-works-joint-venture-directive-no-879-2014/",
+    "canonical": "https://justice.gov.et/am/directives/construction-works-joint-venture-directive-no-879-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/03/Construction-Works-Joint-Venture-Directive-No.-879-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Infrastructure & Construction"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4771,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/03/Construction-Works-Joint-Venture-Directive-No.-879-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10127-construction-works-joint-venture-directive-no-879-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 402332,
+    "sha256": "d4219522171ea6623636bfa97d568fda438b06b444f3805b986411ad24631de8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10127,
+    "path": "/directives/construction-works-joint-venture-directive-no-879-2014/",
+    "featured_media": 31885,
+    "modified": "2025-05-04T23:40:25"
+  },
+  "paths": {
+    "dir": "directives/2022/10127-construction-works-joint-venture-directive-no-879-2014",
+    "pdf": "directives/2022/10127-construction-works-joint-venture-directive-no-879-2014/source.pdf",
+    "metadata": "directives/2022/10127-construction-works-joint-venture-directive-no-879-2014/metadata.json",
+    "text": "directives/2022/10127-construction-works-joint-venture-directive-no-879-2014/text.txt",
+    "content": "directives/2022/10127-construction-works-joint-venture-directive-no-879-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:33.365Z",
+  "content": {
+    "file": "directives/2022/10127-construction-works-joint-venture-directive-no-879-2014/content.txt",
+    "chars": 3117
+  }
+}

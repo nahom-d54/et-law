@@ -1,0 +1,66 @@
+{
+  "id": 10027,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Medicine and Medical Device Import, Export and Wholesale Control Directive No. 872/2022",
+    "am": "የመድኃኒት እና የህክምና መሳሪያ አስመጪ፣ ላኪ እና ጅምላ አከፋፋይ ድርጅቶች ቁጥጥር መመሪያ ቁጥር 872/2014"
+  },
+  "document_number": "872/2014",
+  "date": "2022-02-12",
+  "date_ethiopian": "የካቲት 5፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/medicine-and-medical-device-import-export-and-wholesale-control-directive-no-872-2022/",
+    "canonical": "https://justice.gov.et/am/directives/medicine-and-medical-device-import-export-and-wholesale-control-directive-no-872-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/02/Medicine-and-Medical-Device-Import-Export-and-Wholesale-Control-Directive-No.-872-2022-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      37616,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/02/Medicine-and-Medical-Device-Import-Export-and-Wholesale-Control-Directive-No.-872-2022-1.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10027-medicine-and-medical-device-import-export-and-wholesale-cont/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1179193,
+    "sha256": "8673357b7e8037228d17b4f1b130d59093e0ac7522deee19742a238cadce2fbf"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10027,
+    "path": "/directives/medicine-and-medical-device-import-export-and-wholesale-control-directive-no-872-2022/",
+    "featured_media": 31872,
+    "modified": "2025-05-04T23:17:07"
+  },
+  "paths": {
+    "dir": "directives/2022/10027-medicine-and-medical-device-import-export-and-wholesale-cont",
+    "pdf": "directives/2022/10027-medicine-and-medical-device-import-export-and-wholesale-cont/source.pdf",
+    "metadata": "directives/2022/10027-medicine-and-medical-device-import-export-and-wholesale-cont/metadata.json",
+    "text": "directives/2022/10027-medicine-and-medical-device-import-export-and-wholesale-cont/text.txt",
+    "content": "directives/2022/10027-medicine-and-medical-device-import-export-and-wholesale-cont/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:31.318Z",
+  "content": {
+    "file": "directives/2022/10027-medicine-and-medical-device-import-export-and-wholesale-cont/content.txt",
+    "chars": 1882
+  }
+}

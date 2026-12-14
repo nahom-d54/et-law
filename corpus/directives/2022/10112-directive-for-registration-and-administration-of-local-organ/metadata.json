@@ -1,0 +1,66 @@
+{
+  "id": 10112,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for Registration and Administration of Local Organizations (Directive No. 938/2022)",
+    "am": "የሀገር በቀል ድርጅቶች ምዝገባ እና አስተዳደር መመሪያ ቁጥር 938/2015"
+  },
+  "document_number": "938/2015",
+  "date": "2022-12-22",
+  "date_ethiopian": "ታኅሣሥ 13፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-registration-and-administration-of-local-organizations-directive-no-938-2022/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-registration-and-administration-of-local-organizations-directive-no-938-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Directive-for-Registration-and-Administration-of-Local-Organizations-Directive-No.-938-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4493,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Directive-for-Registration-and-Administration-of-Local-Organizations-Directive-No.-938-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10112-directive-for-registration-and-administration-of-local-organ/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1037278,
+    "sha256": "51188a62d6cf7a00ec38c11fc36a7837334cc9fe76d1d5e38d9004d67cc4389f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10112,
+    "path": "/directives/directive-for-registration-and-administration-of-local-organizations-directive-no-938-2022/",
+    "featured_media": 33438,
+    "modified": "2025-05-09T09:09:36"
+  },
+  "paths": {
+    "dir": "directives/2022/10112-directive-for-registration-and-administration-of-local-organ",
+    "pdf": "directives/2022/10112-directive-for-registration-and-administration-of-local-organ/source.pdf",
+    "metadata": "directives/2022/10112-directive-for-registration-and-administration-of-local-organ/metadata.json",
+    "text": "directives/2022/10112-directive-for-registration-and-administration-of-local-organ/text.txt",
+    "content": "directives/2022/10112-directive-for-registration-and-administration-of-local-organ/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:14.122Z",
+  "content": {
+    "file": "directives/2022/10112-directive-for-registration-and-administration-of-local-organ/content.txt",
+    "chars": 2315
+  }
+}

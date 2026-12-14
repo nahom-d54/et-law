@@ -1,0 +1,64 @@
+{
+  "id": 10150,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Contractors Construction Project Performance Evaluation Directive No. 880/2014",
+    "am": "የግንባታ ሥራ ተቋራጮች የፕሮጀክት አፈጻጸም ምዘና መመሪያ ቁጥር 880/2014"
+  },
+  "document_number": "880/2014",
+  "date": "2022-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/contractors-construction-project-performance-evaluation-directive-no-880-2014-2/",
+    "canonical": "https://justice.gov.et/am/directives/contractors-construction-project-performance-evaluation-directive-no-880-2014-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Contractors-Construction-Project-Performance-Evaluation-Directive-No.-880-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4430,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Contractors-Construction-Project-Performance-Evaluation-Directive-No.-880-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10150-contractors-construction-project-performance-evaluation-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 451597,
+    "sha256": "e2c7569d8223295c9e8e87823ff6bc1402f567f42fd1cbf37e5f1ed277c84231"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10150,
+    "path": "/directives/contractors-construction-project-performance-evaluation-directive-no-880-2014-2/",
+    "featured_media": 10151,
+    "modified": "2025-02-18T17:34:34"
+  },
+  "paths": {
+    "dir": "directives/2022/10150-contractors-construction-project-performance-evaluation-dire",
+    "pdf": "directives/2022/10150-contractors-construction-project-performance-evaluation-dire/source.pdf",
+    "metadata": "directives/2022/10150-contractors-construction-project-performance-evaluation-dire/metadata.json",
+    "text": "directives/2022/10150-contractors-construction-project-performance-evaluation-dire/text.txt",
+    "content": "directives/2022/10150-contractors-construction-project-performance-evaluation-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:34.643Z",
+  "content": {
+    "file": "directives/2022/10150-contractors-construction-project-performance-evaluation-dire/content.txt",
+    "chars": 2499
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 10409,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Cooperative Organizational Directive No. 896/2022",
+    "am": "የትብብር ድርጅታዊ መመሪያ ቁጥር 896/2014"
+  },
+  "document_number": "896/2022",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/cooperative-organizational-directive-no-896-2022/",
+    "canonical": "https://justice.gov.et/am/directives/cooperative-organizational-directive-no-896-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Cooperative-Organizational-Directive-No.-896-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4770,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Cooperative-Organizational-Directive-No.-896-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10409-cooperative-organizational-directive-no-896-2022/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 838011,
+    "sha256": "e1cc66ca7d4c4933309d7c5dec103d4c0dd04495d8e481db95952ef85efede3f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10409,
+    "path": "/directives/cooperative-organizational-directive-no-896-2022/",
+    "featured_media": 10415,
+    "modified": "2025-05-05T11:54:47"
+  },
+  "paths": {
+    "dir": "directives/2022/10409-cooperative-organizational-directive-no-896-2022",
+    "pdf": "directives/2022/10409-cooperative-organizational-directive-no-896-2022/source.pdf",
+    "metadata": "directives/2022/10409-cooperative-organizational-directive-no-896-2022/metadata.json",
+    "text": "directives/2022/10409-cooperative-organizational-directive-no-896-2022/text.txt",
+    "content": "directives/2022/10409-cooperative-organizational-directive-no-896-2022/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:37.609Z",
+  "content": {
+    "file": "directives/2022/10409-cooperative-organizational-directive-no-896-2022/content.txt",
+    "chars": 1391
+  }
+}

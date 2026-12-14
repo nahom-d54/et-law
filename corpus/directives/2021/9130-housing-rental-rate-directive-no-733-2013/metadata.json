@@ -1,0 +1,64 @@
+{
+  "id": 9130,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Housing Rental Rate Directive No. 733/2013",
+    "am": "የቤቶች ኪራይ ተመን መመሪያ ቁጥር 733/2013"
+  },
+  "document_number": "733/2013",
+  "date": "2021-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/housing-rental-rate-directive-no-733-2013/",
+    "canonical": "https://justice.gov.et/am/directives/housing-rental-rate-directive-no-733-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Housing-Rental-Rate-Directive-No.-733-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Housing and Tenancy"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      38253,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Housing-Rental-Rate-Directive-No.-733-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9130-housing-rental-rate-directive-no-733-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5646680,
+    "sha256": "af6b57351b3b51a8d4ce6f7d99ffa9b345918e31f3d1e96740a201e05e3ef0f9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9130,
+    "path": "/directives/housing-rental-rate-directive-no-733-2013/",
+    "featured_media": 13815,
+    "modified": "2025-04-18T21:44:15"
+  },
+  "paths": {
+    "dir": "directives/2021/9130-housing-rental-rate-directive-no-733-2013",
+    "pdf": "directives/2021/9130-housing-rental-rate-directive-no-733-2013/source.pdf",
+    "metadata": "directives/2021/9130-housing-rental-rate-directive-no-733-2013/metadata.json",
+    "text": "directives/2021/9130-housing-rental-rate-directive-no-733-2013/text.txt",
+    "content": "directives/2021/9130-housing-rental-rate-directive-no-733-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:55.306Z",
+  "content": {
+    "file": "directives/2021/9130-housing-rental-rate-directive-no-733-2013/content.txt",
+    "chars": 628
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 11072,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Employee Allocation Implementation Guide for Advanced Level Categories Directive No. 128/2014",
+    "am": "ደረጃ ለወጣላቸው መደቦች የተዘጋጀ የሰራተኞች የድልድል የአፈፃፀም መመሪያ ቁጥር 128/2014"
+  },
+  "document_number": "128/2014",
+  "date": "2022-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/employee-allocation-implementation-guide-for-advanced-level-categories-directive-no-128-2014/",
+    "canonical": "https://justice.gov.et/am/directives/employee-allocation-implementation-guide-for-advanced-level-categories-directive-no-128-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Employee-Allocation-Implementation-Guide-for-Advanced-Level-Categories-Directive-No.-128-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Employee-Allocation-Implementation-Guide-for-Advanced-Level-Categories-Directive-No.-128-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/11072-employee-allocation-implementation-guide-for-advanced-level/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 545196,
+    "sha256": "5e68d2a2b3ea223bfa0471d5f2af0dae3e7f81d287b597f413b712655d645e3d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11072,
+    "path": "/directives/employee-allocation-implementation-guide-for-advanced-level-categories-directive-no-128-2014/",
+    "featured_media": 11075,
+    "modified": "2025-04-29T00:26:18"
+  },
+  "paths": {
+    "dir": "directives/2022/11072-employee-allocation-implementation-guide-for-advanced-level",
+    "pdf": "directives/2022/11072-employee-allocation-implementation-guide-for-advanced-level/source.pdf",
+    "metadata": "directives/2022/11072-employee-allocation-implementation-guide-for-advanced-level/metadata.json",
+    "text": "directives/2022/11072-employee-allocation-implementation-guide-for-advanced-level/text.txt",
+    "content": "directives/2022/11072-employee-allocation-implementation-guide-for-advanced-level/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:47.140Z",
+  "content": {
+    "file": "directives/2022/11072-employee-allocation-implementation-guide-for-advanced-level/content.txt",
+    "chars": 470
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 9451,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Appeal Procedure of the Authority for Civil Society Organizations’ Board (Directive No. 970/2023)",
+    "am": "የሲቪል ማህበረሰብ ድርጅቶች ባለስልጣን ቦርድ ይግባኝ ስነ ስርአትና አሰራርን ለመወሰን የወጣ መመሪያ ቁጥር 970/2015"
+  },
+  "document_number": "970/2015",
+  "date": "2021-02-19",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-appeal-procedure-of-the-authority-for-civil-society-organizations-board-directive-no-970-2023/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-appeal-procedure-of-the-authority-for-civil-society-organizations-board-directive-no-970-2023/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Directive-on-the-Appeal-Procedure-of-the-Authority-for-Civil-Society-Organizations-Board-Directive-No.-970-2023.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Civil Society",
+      "Courts & Judicial System"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5049,
+      4465,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Directive-on-the-Appeal-Procedure-of-the-Authority-for-Civil-Society-Organizations-Board-Directive-No.-970-2023.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9451-directive-on-the-appeal-procedure-of-the-authority-for-civil/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1400172,
+    "sha256": "e7a54c86fa495eb7e52d0580f57b2c5bac81a2bee7214a78911f69b7b2124fa0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9451,
+    "path": "/directives/directive-on-the-appeal-procedure-of-the-authority-for-civil-society-organizations-board-directive-no-970-2023/",
+    "featured_media": 17853,
+    "modified": "2025-04-04T03:48:56"
+  },
+  "paths": {
+    "dir": "directives/2021/9451-directive-on-the-appeal-procedure-of-the-authority-for-civil",
+    "pdf": "directives/2021/9451-directive-on-the-appeal-procedure-of-the-authority-for-civil/source.pdf",
+    "metadata": "directives/2021/9451-directive-on-the-appeal-procedure-of-the-authority-for-civil/metadata.json",
+    "text": "directives/2021/9451-directive-on-the-appeal-procedure-of-the-authority-for-civil/text.txt",
+    "content": "directives/2021/9451-directive-on-the-appeal-procedure-of-the-authority-for-civil/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:52.467Z",
+  "content": {
+    "file": "directives/2021/9451-directive-on-the-appeal-procedure-of-the-authority-for-civil/content.txt",
+    "chars": 1689
+  }
+}

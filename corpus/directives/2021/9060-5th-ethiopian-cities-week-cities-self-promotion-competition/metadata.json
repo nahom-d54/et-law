@@ -1,0 +1,64 @@
+{
+  "id": 9060,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "5th Ethiopian Cities Week Cities Self-Promotion Competition (Directive No. 726/2013)",
+    "am": "5 ኛው የኢትዮጵያ ከተሞች ሣምንት የከተሞች ራስን የማስተዋወቅ ውድድር (መመሪያ ቁጥር 726/2013)"
+  },
+  "document_number": "726/2013",
+  "date": "2021-02-19",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/5th-ethiopian-cities-week-cities-self-promotion-competition-directive-no-726-2013/",
+    "canonical": "https://justice.gov.et/am/directives/5th-ethiopian-cities-week-cities-self-promotion-competition-directive-no-726-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/5th-Ethiopian-Cities-Week-Cities-Self-Promotion-Competition-Directive-No.-7262013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Urban Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4583,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/5th-Ethiopian-Cities-Week-Cities-Self-Promotion-Competition-Directive-No.-7262013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9060-5th-ethiopian-cities-week-cities-self-promotion-competition/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 11546439,
+    "sha256": "2f67f23c950f524ffec631bafbdb19defa6b59b7c0936b9e8a359902fd6f0d77"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9060,
+    "path": "/directives/5th-ethiopian-cities-week-cities-self-promotion-competition-directive-no-726-2013/",
+    "featured_media": 34010,
+    "modified": "2025-05-11T20:13:23"
+  },
+  "paths": {
+    "dir": "directives/2021/9060-5th-ethiopian-cities-week-cities-self-promotion-competition",
+    "pdf": "directives/2021/9060-5th-ethiopian-cities-week-cities-self-promotion-competition/source.pdf",
+    "metadata": "directives/2021/9060-5th-ethiopian-cities-week-cities-self-promotion-competition/metadata.json",
+    "text": "directives/2021/9060-5th-ethiopian-cities-week-cities-self-promotion-competition/text.txt",
+    "content": "directives/2021/9060-5th-ethiopian-cities-week-cities-self-promotion-competition/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:47.528Z",
+  "content": {
+    "file": "directives/2021/9060-5th-ethiopian-cities-week-cities-self-promotion-competition/content.txt",
+    "chars": 1318
+  }
+}

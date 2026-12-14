@@ -1,0 +1,64 @@
+{
+  "id": 9507,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Investing in Development Bank Bond (Directive No. 826/2021)",
+    "am": "በልማት ባንክ ቦንድ ውስጥ ኢንቨስት ለማድረግ የወጣ መመሪያ ቁጥር 826/2021"
+  },
+  "document_number": "826/2021",
+  "date": "2021-09-01",
+  "date_ethiopian": "ነሐሴ 26፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/investing-in-development-bank-bond-directive-no-826-2021/",
+    "canonical": "https://justice.gov.et/am/directives/investing-in-development-bank-bond-directive-no-826-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/09/826-Investing-in-Development-Bank-Bond-Directive-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment Law & Policy"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4596,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/09/826-Investing-in-Development-Bank-Bond-Directive-1.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9507-investing-in-development-bank-bond-directive-no-826-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 278747,
+    "sha256": "7f207fb26b0403083c9fd9554821de2e0e808ee08ce2fcf2106609ceacce581d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9507,
+    "path": "/directives/investing-in-development-bank-bond-directive-no-826-2021/",
+    "featured_media": 33926,
+    "modified": "2025-05-11T14:22:42"
+  },
+  "paths": {
+    "dir": "directives/2021/9507-investing-in-development-bank-bond-directive-no-826-2021",
+    "pdf": "directives/2021/9507-investing-in-development-bank-bond-directive-no-826-2021/source.pdf",
+    "metadata": "directives/2021/9507-investing-in-development-bank-bond-directive-no-826-2021/metadata.json",
+    "text": "directives/2021/9507-investing-in-development-bank-bond-directive-no-826-2021/text.txt",
+    "content": "directives/2021/9507-investing-in-development-bank-bond-directive-no-826-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:40.852Z",
+  "content": {
+    "file": "directives/2021/9507-investing-in-development-bank-bond-directive-no-826-2021/content.txt",
+    "chars": 436
+  }
+}

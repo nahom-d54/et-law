@@ -1,0 +1,64 @@
+{
+  "id": 9762,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Survey Control Point Management Directive No. 750/2013",
+    "am": "የቅየሳ መቆጣጠሪያ ነጥብ አስተዳደር መመሪያ ቁጥር 750/2013"
+  },
+  "document_number": "750/2013",
+  "date": "2021-02-20",
+  "date_ethiopian": "የካቲት 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/survey-control-point-management-directive-no-750-2013/",
+    "canonical": "https://justice.gov.et/am/directives/survey-control-point-management-directive-no-750-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/02/Survey-Control-Point-Management-Directive-No.-7502013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Land Use & Planning"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4570,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/02/Survey-Control-Point-Management-Directive-No.-7502013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9762-survey-control-point-management-directive-no-750-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1072896,
+    "sha256": "4990a09223b253a9afc101f4e3afb8038eee681759b4f915b6ce313cd9832ed7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9762,
+    "path": "/directives/survey-control-point-management-directive-no-750-2013/",
+    "featured_media": 34034,
+    "modified": "2025-05-11T21:06:05"
+  },
+  "paths": {
+    "dir": "directives/2021/9762-survey-control-point-management-directive-no-750-2013",
+    "pdf": "directives/2021/9762-survey-control-point-management-directive-no-750-2013/source.pdf",
+    "metadata": "directives/2021/9762-survey-control-point-management-directive-no-750-2013/metadata.json",
+    "text": "directives/2021/9762-survey-control-point-management-directive-no-750-2013/text.txt",
+    "content": "directives/2021/9762-survey-control-point-management-directive-no-750-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:06.594Z",
+  "content": {
+    "file": "directives/2021/9762-survey-control-point-management-directive-no-750-2013/content.txt",
+    "chars": 498
+  }
+}

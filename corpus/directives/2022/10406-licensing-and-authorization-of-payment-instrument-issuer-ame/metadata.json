@@ -1,0 +1,66 @@
+{
+  "id": 10406,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing and Authorization of Payment Instrument Issuer (Amendment) Directive No. 395/2022",
+    "am": "የክፍያ መሣሪያ ሰጪ ፈቃድ እና ፍቃድ አሰጣት (ማሻሻያ) መመሪያ ቁጥር 395/2014"
+  },
+  "document_number": "395/2022",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-and-authorization-of-payment-instrument-issuer-amendment-directive-no-395-2022/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-and-authorization-of-payment-instrument-issuer-amendment-directive-no-395-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/895-Licensing-and-Authorization-of-Payment-Instrument-Issuer-Amendment-Directive.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Technology (FinTech)",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4567,
+      37616,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/895-Licensing-and-Authorization-of-Payment-Instrument-Issuer-Amendment-Directive.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10406-licensing-and-authorization-of-payment-instrument-issuer-ame/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 209168,
+    "sha256": "c5b6ce02a55008c5c14565d05442a9def08986389f6059dded3e7fc99323b8ed"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10406,
+    "path": "/directives/licensing-and-authorization-of-payment-instrument-issuer-amendment-directive-no-395-2022/",
+    "featured_media": 34680,
+    "modified": "2025-05-14T11:58:10"
+  },
+  "paths": {
+    "dir": "directives/2022/10406-licensing-and-authorization-of-payment-instrument-issuer-ame",
+    "pdf": "directives/2022/10406-licensing-and-authorization-of-payment-instrument-issuer-ame/source.pdf",
+    "metadata": "directives/2022/10406-licensing-and-authorization-of-payment-instrument-issuer-ame/metadata.json",
+    "text": "directives/2022/10406-licensing-and-authorization-of-payment-instrument-issuer-ame/text.txt",
+    "content": "directives/2022/10406-licensing-and-authorization-of-payment-instrument-issuer-ame/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:37.537Z",
+  "content": {
+    "file": "directives/2022/10406-licensing-and-authorization-of-payment-instrument-issuer-ame/content.txt",
+    "chars": 325
+  }
+}

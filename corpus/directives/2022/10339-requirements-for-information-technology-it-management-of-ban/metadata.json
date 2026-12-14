@@ -1,0 +1,66 @@
+{
+  "id": 10339,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Requirements for Information Technology (IT) Management of Banks Directive No. 889/2022",
+    "am": "ለኢንፎርሜሽን ቴክኖሎጂ (አይቲ) መስፈርቶች የባንክ መመሪያ ቁጥር 889/2022"
+  },
+  "document_number": "889/2022",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/requirements-for-information-technology-it-management-of-banks-directive-no-889-2022/",
+    "canonical": "https://justice.gov.et/am/directives/requirements-for-information-technology-it-management-of-banks-directive-no-889-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Requirements-for-Information-Technology-IT-Management-of-Banks-Directive-No.-889-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Information and Communications Technology (ICT) Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4599,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Requirements-for-Information-Technology-IT-Management-of-Banks-Directive-No.-889-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10339-requirements-for-information-technology-it-management-of-ban/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 497375,
+    "sha256": "cda4c7f111abeb1e8f60a84d60e72edcc437dea8f6de0980a8c7ea87dd81e0a8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10339,
+    "path": "/directives/requirements-for-information-technology-it-management-of-banks-directive-no-889-2022/",
+    "featured_media": 10345,
+    "modified": "2025-05-05T11:42:08"
+  },
+  "paths": {
+    "dir": "directives/2022/10339-requirements-for-information-technology-it-management-of-ban",
+    "pdf": "directives/2022/10339-requirements-for-information-technology-it-management-of-ban/source.pdf",
+    "metadata": "directives/2022/10339-requirements-for-information-technology-it-management-of-ban/metadata.json",
+    "text": "directives/2022/10339-requirements-for-information-technology-it-management-of-ban/text.txt",
+    "content": "directives/2022/10339-requirements-for-information-technology-it-management-of-ban/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:34.400Z",
+  "content": {
+    "file": "directives/2022/10339-requirements-for-information-technology-it-management-of-ban/content.txt",
+    "chars": 826
+  }
+}

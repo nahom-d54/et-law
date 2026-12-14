@@ -1,0 +1,66 @@
+{
+  "id": 10062,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive to License a Takaful Operator or Authorize a Takaful Window Operator (Directive No. 874/2020)",
+    "am": "የታካፉል ኦፕሬተር ፈቃድ የመስጠት ወይም የታካፉል መስኮት ኦፕሬተርን የመፍቀድ መመሪያ ቁጥር 874/2020"
+  },
+  "document_number": "874/2020",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-to-license-a-takaful-operator-or-authorize-a-takaful-window-operator-directive-no-874-2020/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-to-license-a-takaful-operator-or-authorize-a-takaful-window-operator-directive-no-874-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/A-Directive-to-License-a-Takaful-Operator-or-Authorize-a-Takaful-Window-Operator-Directive-No.-874-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Services",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4579,
+      37616,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/A-Directive-to-License-a-Takaful-Operator-or-Authorize-a-Takaful-Window-Operator-Directive-No.-874-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10062-a-directive-to-license-a-takaful-operator-or-authorize-a-tak/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 799878,
+    "sha256": "5335b5b698ed0382b741d3e4aae322e6f9811b1196503325de610961e5c2014a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10062,
+    "path": "/directives/a-directive-to-license-a-takaful-operator-or-authorize-a-takaful-window-operator-directive-no-874-2020/",
+    "featured_media": 31879,
+    "modified": "2025-05-04T23:25:46"
+  },
+  "paths": {
+    "dir": "directives/2022/10062-a-directive-to-license-a-takaful-operator-or-authorize-a-tak",
+    "pdf": "directives/2022/10062-a-directive-to-license-a-takaful-operator-or-authorize-a-tak/source.pdf",
+    "metadata": "directives/2022/10062-a-directive-to-license-a-takaful-operator-or-authorize-a-tak/metadata.json",
+    "text": "directives/2022/10062-a-directive-to-license-a-takaful-operator-or-authorize-a-tak/text.txt",
+    "content": "directives/2022/10062-a-directive-to-license-a-takaful-operator-or-authorize-a-tak/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:28.569Z",
+  "content": {
+    "file": "directives/2022/10062-a-directive-to-license-a-takaful-operator-or-authorize-a-tak/content.txt",
+    "chars": 623
+  }
+}

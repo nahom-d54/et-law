@@ -1,0 +1,64 @@
+{
+  "id": 10984,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation of Micro, Small, Medium and Large Enterprises and Industrial Growth Level Transition Directive No 117/2014",
+    "am": "የጥቃቅን፣ አነስተኛ፣ መካከለኛ እና ከፍተኛ ኢንተርፕራይዞች እና ኢንዱስትሪ ዕድገት ደረጃ ሽግግር አፈፃፀም  መመሪያ ቁጥር 117/2014"
+  },
+  "document_number": "117/2014",
+  "date": "2022-01-26",
+  "date_ethiopian": "ጥር 18፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-of-micro-small-medium-and-large-enterprises-and-industrial-growth-level-transition-directive-no-117-2014/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-of-micro-small-medium-and-large-enterprises-and-industrial-growth-level-transition-directive-no-117-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Implementation-of-Micro-Small-Medium-and-Large-Enterprises-and-Industrial-Growth-Level-Transition-Directive-No-117-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Entrepreneurship & Small Business Development"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4586,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Implementation-of-Micro-Small-Medium-and-Large-Enterprises-and-Industrial-Growth-Level-Transition-Directive-No-117-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10984-implementation-of-micro-small-medium-and-large-enterprises-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 828902,
+    "sha256": "c0ddc6a9a631c4186cdadc464cba8a5b0621d216a54d8bbaab2921e13870a4ee"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10984,
+    "path": "/directives/implementation-of-micro-small-medium-and-large-enterprises-and-industrial-growth-level-transition-directive-no-117-2014/",
+    "featured_media": 10989,
+    "modified": "2025-04-29T00:17:37"
+  },
+  "paths": {
+    "dir": "directives/2022/10984-implementation-of-micro-small-medium-and-large-enterprises-a",
+    "pdf": "directives/2022/10984-implementation-of-micro-small-medium-and-large-enterprises-a/source.pdf",
+    "metadata": "directives/2022/10984-implementation-of-micro-small-medium-and-large-enterprises-a/metadata.json",
+    "text": "directives/2022/10984-implementation-of-micro-small-medium-and-large-enterprises-a/text.txt",
+    "content": "directives/2022/10984-implementation-of-micro-small-medium-and-large-enterprises-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:24.251Z",
+  "content": {
+    "file": "directives/2022/10984-implementation-of-micro-small-medium-and-large-enterprises-a/content.txt",
+    "chars": 672
+  }
+}

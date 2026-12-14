@@ -1,0 +1,64 @@
+{
+  "id": 1343,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Overtime Pay or Compensatory Leave Implementation Directive No. 105/2014",
+    "am": "የትርፍ ስዓት ክፍያ ወይም የማካካሻ እረፍት ማስፈጸሚያ መመሪያ ቁጥር 105/2014"
+  },
+  "document_number": "104/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ጥር 18፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/overtime-pay-or-compensatory-leave-implementation-directive-no-105-2014/",
+    "canonical": "https://justice.gov.et/am/directives/overtime-pay-or-compensatory-leave-implementation-directive-no-105-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Overtime-Pay-or-Compensatory-Leave-Implementation-Directive-No.-105-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Overtime-Pay-or-Compensatory-Leave-Implementation-Directive-No.-105-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/1343-overtime-pay-or-compensatory-leave-implementation-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 327270,
+    "sha256": "8447e875ef12af8b36e4ad90437f1975ba227a425413555a78d291440c086d7d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1343,
+    "path": "/directives/overtime-pay-or-compensatory-leave-implementation-directive-no-105-2014/",
+    "featured_media": 10936,
+    "modified": "2025-04-29T00:07:14"
+  },
+  "paths": {
+    "dir": "directives/2022/1343-overtime-pay-or-compensatory-leave-implementation-directive",
+    "pdf": "directives/2022/1343-overtime-pay-or-compensatory-leave-implementation-directive/source.pdf",
+    "metadata": "directives/2022/1343-overtime-pay-or-compensatory-leave-implementation-directive/metadata.json",
+    "text": "directives/2022/1343-overtime-pay-or-compensatory-leave-implementation-directive/text.txt",
+    "content": "directives/2022/1343-overtime-pay-or-compensatory-leave-implementation-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:16.909Z",
+  "content": {
+    "file": "directives/2022/1343-overtime-pay-or-compensatory-leave-implementation-directive/content.txt",
+    "chars": 331
+  }
+}

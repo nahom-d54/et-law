@@ -1,0 +1,66 @@
+{
+  "id": 9194,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine the Manner in Which Decisions to Grant and Terminate Mining Licenses Will Be Reviewed (Directive No. 809/2013)",
+    "am": "የማዕድን ሥራዎች ፈቃድ ለመስጠትና ለማቋረጥ የሚቀርቡ ወሳኔዎች የሚጣራበትን አግባብ ለመወሰን የወጣ መመሪያ ቁጥር 809/2013"
+  },
+  "document_number": "809/2013",
+  "date": "2021-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-the-manner-in-which-decisions-to-grant-and-terminate-mining-licenses-will-be-reviewed-directive-no-809-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-the-manner-in-which-decisions-to-grant-and-terminate-mining-licenses-will-be-reviewed-directive-no-809-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2021/07/Guidelines-Issued-to-Determine-the-Manner-in-Which-Decisions-to-Grant-and-Terminate-Mining-Licenses-Will-Be-Reviewed-Directive-No.-809-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Mining & Natural Resources"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4507,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2021/07/Guidelines-Issued-to-Determine-the-Manner-in-Which-Decisions-to-Grant-and-Terminate-Mining-Licenses-Will-Be-Reviewed-Directive-No.-809-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2021/9194-guidelines-issued-to-determine-the-manner-in-which-decisions/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 240175,
+    "sha256": "0656cf7797b52790e56ac20965ae9551af828e0d1f2611d055f20837b6999d8b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9194,
+    "path": "/directives/guidelines-issued-to-determine-the-manner-in-which-decisions-to-grant-and-terminate-mining-licenses-will-be-reviewed-directive-no-809-2013/",
+    "featured_media": 13820,
+    "modified": "2025-04-01T23:35:57"
+  },
+  "paths": {
+    "dir": "directives/2021/9194-guidelines-issued-to-determine-the-manner-in-which-decisions",
+    "pdf": "directives/2021/9194-guidelines-issued-to-determine-the-manner-in-which-decisions/source.pdf",
+    "metadata": "directives/2021/9194-guidelines-issued-to-determine-the-manner-in-which-decisions/metadata.json",
+    "text": "directives/2021/9194-guidelines-issued-to-determine-the-manner-in-which-decisions/text.txt",
+    "content": "directives/2021/9194-guidelines-issued-to-determine-the-manner-in-which-decisions/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:32:26.650Z",
+  "content": {
+    "file": "directives/2021/9194-guidelines-issued-to-determine-the-manner-in-which-decisions/content.txt",
+    "chars": 620
+  }
+}

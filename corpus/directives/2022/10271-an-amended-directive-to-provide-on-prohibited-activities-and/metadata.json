@@ -1,0 +1,66 @@
+{
+  "id": 10271,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "An Amended Directive to Provide on Prohibited Activities and Imposed Duties for the Prevention and Control of COVID-19 Pandemic (Directive No. 882/2022)",
+    "am": "የኮቪድ-19 ወረርሽኝ ለመከላከል እና ለመቆጣጣር ስለሚወሰዱ እርምጃዎች ለመወሰን የወጣ መመሪያ ቁጥር 882/2014"
+  },
+  "document_number": "882/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/an-amended-directive-to-provide-on-prohibited-activities-and-imposed-duties-for-the-prevention-and-control-of-covid-19-pandemic-directive-no-882-2022-2/",
+    "canonical": "https://justice.gov.et/am/directives/an-amended-directive-to-provide-on-prohibited-activities-and-imposed-duties-for-the-prevention-and-control-of-covid-19-pandemic-directive-no-882-2022-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/An-Amended-Directive-to-Provide-on-Prohibited-Activities-and-Imposed-Duties-for-the-Prevention-and-Control-of-COVID-19-Pandemic-Directive-No.-882-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Import Regulations",
+      "Public Health & Crisis Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4603,
+      4512,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/An-Amended-Directive-to-Provide-on-Prohibited-Activities-and-Imposed-Duties-for-the-Prevention-and-Control-of-COVID-19-Pandemic-Directive-No.-882-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/10271-an-amended-directive-to-provide-on-prohibited-activities-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 337994,
+    "sha256": "2ff9fdb68b721e110e1cd0e1dd35440710ed85f0ec48bf9d7a1b1242713812f8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10271,
+    "path": "/directives/an-amended-directive-to-provide-on-prohibited-activities-and-imposed-duties-for-the-prevention-and-control-of-covid-19-pandemic-directive-no-882-2022-2/",
+    "featured_media": 31889,
+    "modified": "2025-05-04T23:48:59"
+  },
+  "paths": {
+    "dir": "directives/2022/10271-an-amended-directive-to-provide-on-prohibited-activities-and",
+    "pdf": "directives/2022/10271-an-amended-directive-to-provide-on-prohibited-activities-and/source.pdf",
+    "metadata": "directives/2022/10271-an-amended-directive-to-provide-on-prohibited-activities-and/metadata.json",
+    "text": "directives/2022/10271-an-amended-directive-to-provide-on-prohibited-activities-and/text.txt",
+    "content": "directives/2022/10271-an-amended-directive-to-provide-on-prohibited-activities-and/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:30.321Z",
+  "content": {
+    "file": "directives/2022/10271-an-amended-directive-to-provide-on-prohibited-activities-and/content.txt",
+    "chars": 1600
+  }
+}

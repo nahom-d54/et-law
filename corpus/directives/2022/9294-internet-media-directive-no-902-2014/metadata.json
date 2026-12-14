@@ -1,0 +1,64 @@
+{
+  "id": 9294,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Internet Media Directive No. 902/2014",
+    "am": "የበይነ-መረብ መገናኛ ብዙኃን መመሪያ ቁጥር 902/2014"
+  },
+  "document_number": "902/2014",
+  "date": "2022-05-17",
+  "date_ethiopian": "ግንቦት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/internet-media-directive-no-902-2014/",
+    "canonical": "https://justice.gov.et/am/directives/internet-media-directive-no-902-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/05/Internet-Media-Directive-No.-902-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4469,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/05/Internet-Media-Directive-No.-902-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9294-internet-media-directive-no-902-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 202489,
+    "sha256": "96160590a9ddac7c8caf73bb95fb3b83b833d0999a0730f6399e4398280c40f2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9294,
+    "path": "/directives/internet-media-directive-no-902-2014/",
+    "featured_media": 33390,
+    "modified": "2025-05-08T09:54:03"
+  },
+  "paths": {
+    "dir": "directives/2022/9294-internet-media-directive-no-902-2014",
+    "pdf": "directives/2022/9294-internet-media-directive-no-902-2014/source.pdf",
+    "metadata": "directives/2022/9294-internet-media-directive-no-902-2014/metadata.json",
+    "text": "directives/2022/9294-internet-media-directive-no-902-2014/text.txt",
+    "content": "directives/2022/9294-internet-media-directive-no-902-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:43.840Z",
+  "content": {
+    "file": "directives/2022/9294-internet-media-directive-no-902-2014/content.txt",
+    "chars": 1010
+  }
+}
