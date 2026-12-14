@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T19:44:56.829Z",
+  "generated_at": "2026-12-14T19:50:07.148Z",
   "run": {
     "types": [
       "law",
@@ -10,9 +10,9 @@
     "ids": null,
     "force": false
   },
-  "count": 3728,
+  "count": 3729,
   "counts": {
-    "already-downloaded": 3725,
+    "already-downloaded": 3726,
     "no-pdf": 3
   },
   "items": [
@@ -26445,6 +26445,20 @@
       "path": "/law/a-proclamation-to-establish-institute-of-ethiopian-certified-public-accountants/",
       "url": "https://justice.gov.et/law/a-proclamation-to-establish-institute-of-ethiopian-certified-public-accountants/",
       "dir": "law/2025/36219-a-proclamation-to-establish-institute-of-ethiopian-certified",
+      "has_pdf": true,
+      "reason": "already-downloaded"
+    },
+    {
+      "id": 36223,
+      "type": "law",
+      "name_en": "A Proclamation Issued to Provide for the Marketing System of Petroleum",
+      "name_am": "የነዳጅ ውጤቶችን የግብይት ሥርዓት ለመደንገግ የወጣ አዋጅ",
+      "document_number": "Proclamation No. 1383/2025 · አዋጅ ቁጥር 1383/2017",
+      "date": "2025-03-03",
+      "status": "In Force",
+      "path": "/law/a-proclamation-issued-to-provide-for-the-marketing-system-of-petroleum/",
+      "url": "https://justice.gov.et/law/a-proclamation-issued-to-provide-for-the-marketing-system-of-petroleum/",
+      "dir": "law/2025/36223-a-proclamation-issued-to-provide-for-the-marketing-system-of",
       "has_pdf": true,
       "reason": "already-downloaded"
     },

@@ -1,6 +1,6 @@
 # Ethiopian Law Corpus
 
-Generated from `source.json` on 2026-12-14T19:44:56.853Z.
+Generated from `source.json` on 2026-12-14T19:50:07.174Z.
 
 ## Layout
 
