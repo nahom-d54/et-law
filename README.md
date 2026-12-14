@@ -47,22 +47,25 @@ Then open **Actions → Download law corpus → Run workflow** and choose:
 | `concurrency` | `5` | Parallel downloads |
 | `force` | `false` | Re-download existing files |
 | `extract_text` | `true` | Run `extract-text.py` after downloading |
-| `publish` | `commit` | `commit` pushes the corpus to the branch; `artifact` keeps it as a downloadable workflow artifact |
+| `publish` | `commit` | `commit` pushes the corpus to the branch (in batches); `artifact` keeps it as a downloadable workflow artifact |
+| `batch_mb` | `250` | Max size in MB of each corpus commit/push batch (commit mode) |
 
 In `commit` mode the job commits `corpus/` as `github-actions[bot]` and pushes
-to the branch the workflow was started from. The job is resumable: documents
-already committed are skipped on later runs, and those skips are recorded in
-`corpus/skipped.json`.
+to the branch the workflow was started from. Corpus files are committed and
+pushed in size-bounded batches (default 250 MB, set by `batch_mb`) so no single
+push hits GitHub's ~2 GB limit; each push is retried up to 4 times with
+backoff. The job is resumable: documents already committed are skipped on later
+runs, and those skips are recorded in `corpus/skipped.json`.
 
 ### Repository size warning
 
-GitHub rejects files over 100 MB and may reject pushes above ~2 GB. The full
-corpus is several GB of PDFs (check `du -sh corpus`), so a single `commit` run
-can be too large.
-The workflow prints a warning when this is likely. If it is, either:
+GitHub rejects files over 100 MB. The full corpus is several GB of PDFs (check
+`du -sh corpus`). Batching keeps each push small, but the repository itself
+will still grow to the full corpus size. If that is too much:
 
 - set `publish: artifact` (download `law-corpus` from the run page), or
-- run one type at a time, e.g. `types: law` then `types: directives,treaty`.
+- run one type at a time, e.g. `types: law` then `types: directives,treaty`, or
+- lower `batch_mb` (e.g. `100`) if pushes still fail.
 
 ## What gets created
 

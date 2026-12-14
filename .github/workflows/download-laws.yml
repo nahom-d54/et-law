@@ -37,6 +37,11 @@ on:
         options:
           - commit
           - artifact
+      batch_mb:
+        description: "Max size of each corpus commit/push batch in MB"
+        required: true
+        default: "250"
+        type: string
 
 permissions:
   contents: write
@@ -140,24 +145,107 @@ jobs:
       - name: Commit corpus to repository
         if: ${{ inputs.publish == 'commit' }}
         shell: bash
+        env:
+          BATCH_MB: ${{ inputs.batch_mb }}
         run: |
           set -euo pipefail
 
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          # Large binary pushes need a bigger HTTP buffer.
+          # Large pushes: bigger HTTP buffer, stable protocol, single pack thread.
           git config http.postBuffer 524288000
+          git config http.version HTTP/1.1
+          git config pack.threads 1
 
-          git add -A corpus
-
-          if git diff --cached --quiet; then
-            echo "Corpus is already up to date; nothing to commit."
-            exit 0
+          BATCH_MB="${BATCH_MB:-250}"
+          if ! [[ "$BATCH_MB" =~ ^[0-9]+$ ]] || [ "$BATCH_MB" -lt 10 ]; then
+            BATCH_MB=250
           fi
+          LIMIT_BYTES=$((BATCH_MB * 1024 * 1024))
+          echo "Batch size limit: ${BATCH_MB} MB"
 
-          docs=$(wc -l < corpus/manifest.jsonl | tr -d ' ')
-          git commit -m "Update law corpus (${docs} documents)"
-          git push origin "HEAD:${GITHUB_REF_NAME}"
+          push_with_retry() {
+            local attempt=1 max=4 delay=15
+            while true; do
+              if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+                return 0
+              fi
+              if [ "$attempt" -ge "$max" ]; then
+                echo "::error::git push failed after ${max} attempts"
+                return 1
+              fi
+              echo "::warning::git push failed (attempt ${attempt}/${max}); retrying in ${delay}s..."
+              sleep "$delay"
+              attempt=$((attempt + 1))
+              delay=$((delay * 2))
+            done
+          }
+
+          commit_batch() {
+            local message="$1"
+            shift
+            if [ "$#" -eq 0 ]; then
+              return 0
+            fi
+            printf '%s\0' "$@" | git add -A --pathspec-from-file=- --pathspec-file-nul
+            if git diff --cached --quiet; then
+              return 0
+            fi
+            git commit -m "$message"
+          }
+
+          # 1) Small top-level index files.
+          top=()
+          for f in corpus/manifest.jsonl corpus/manifest.csv \
+                   corpus/taxonomies.json corpus/skipped.json \
+                   corpus/README.md corpus/failures.jsonl \
+                   corpus/ocr-manifest.jsonl; do
+            [ -e "$f" ] && top+=("$f")
+          done
+          if [ "${#top[@]}" -gt 0 ]; then
+            commit_batch "Update corpus index" "${top[@]}"
+          fi
+          push_with_retry
+
+          # 2) Documents in size-bounded batches so no single push exceeds the
+          #    GitHub limit.
+          batch=()
+          batch_bytes=0
+          batch_no=0
+
+          flush_batch() {
+            if [ "${#batch[@]}" -eq 0 ]; then
+              return 0
+            fi
+            batch_no=$((batch_no + 1))
+            commit_batch "Update corpus files (batch ${batch_no}, ${#batch[@]} files)" "${batch[@]}"
+            push_with_retry
+            echo "Pushed batch ${batch_no} (${#batch[@]} files, $((batch_bytes / 1024 / 1024)) MB)"
+            batch=()
+            batch_bytes=0
+          }
+
+          while IFS= read -r -d '' file; do
+            case "$file" in
+              corpus/manifest.jsonl|corpus/manifest.csv|corpus/taxonomies.json|corpus/skipped.json|corpus/README.md|corpus/failures.jsonl|corpus/ocr-manifest.jsonl)
+                continue ;;
+            esac
+
+            size=$(stat -c %s -- "$file" 2>/dev/null || echo 0)
+            if [ "${#batch[@]}" -gt 0 ] && [ $((batch_bytes + size)) -gt "$LIMIT_BYTES" ]; then
+              flush_batch
+            fi
+            batch+=("$file")
+            batch_bytes=$((batch_bytes + size))
+          done < <(git ls-files -z --modified --others --deleted --exclude-standard -- corpus)
+
+          flush_batch
+
+          if [ "$batch_no" -eq 0 ] && git diff --quiet && git diff --cached --quiet; then
+            echo "Corpus is already up to date; nothing to commit."
+          else
+            echo "Corpus updated in ${batch_no} document batch(es)."
+          fi
 
       - name: Upload corpus as workflow artifact
         if: ${{ inputs.publish == 'artifact' }}
