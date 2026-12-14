@@ -1,0 +1,64 @@
+{
+  "id": 8548,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Operational Directive For Issuing Travel Permits During High Public Demand Beyond Regular Public Transport Services Directive No. 674/2013",
+    "am": "ከመደበኛ የሕዝብ ትራንስፖርት አገልገሎት በላይ ከፍተኛ የሕዝብ ክምችት ሲኖር ስለሚሰጥ ጉዞ ፈቃድ የተዘጋጀ የአሠራር መመሪያ ቁጥር 674/2013"
+  },
+  "document_number": "674/2013",
+  "date": "2013-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/operational-directive-for-issuing-travel-permits-during-high-public-demand-beyond-regular-public-transport-services-directive-no-674-2013/",
+    "canonical": "https://justice.gov.et/am/directives/operational-directive-for-issuing-travel-permits-during-high-public-demand-beyond-regular-public-transport-services-directive-no-674-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/03/Operational-Directive-For-Issuing-Travel-Permits-During-High-Public-Demand-Beyond-Regular-Public-Transport-Services-Directive-No.-674-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37520,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/03/Operational-Directive-For-Issuing-Travel-Permits-During-High-Public-Demand-Beyond-Regular-Public-Transport-Services-Directive-No.-674-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/8548-operational-directive-for-issuing-travel-permits-during-high/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1381840,
+    "sha256": "2c8116ec9bd39adf17a0acb21fc4ab0499536a02b0409b94435f71a9d25e28aa"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8548,
+    "path": "/directives/operational-directive-for-issuing-travel-permits-during-high-public-demand-beyond-regular-public-transport-services-directive-no-674-2013/",
+    "featured_media": 34165,
+    "modified": "2025-05-12T14:52:48"
+  },
+  "paths": {
+    "dir": "directives/2013/8548-operational-directive-for-issuing-travel-permits-during-high",
+    "pdf": "directives/2013/8548-operational-directive-for-issuing-travel-permits-during-high/source.pdf",
+    "metadata": "directives/2013/8548-operational-directive-for-issuing-travel-permits-during-high/metadata.json",
+    "text": "directives/2013/8548-operational-directive-for-issuing-travel-permits-during-high/text.txt",
+    "content": "directives/2013/8548-operational-directive-for-issuing-travel-permits-during-high/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:08.095Z",
+  "content": {
+    "file": "directives/2013/8548-operational-directive-for-issuing-travel-permits-during-high/content.txt",
+    "chars": 566
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 8593,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Use of Transferable License Plates for Used Vehicle Importers Directive No. 681/2013",
+    "am": "ያገለገሉ ተሸከርካሪ አስመጪዎች የተላላፊ መለያ ቁጥር ሠሌዳ አጠቃቀም መመሪያ ቁጥር 681/2013"
+  },
+  "document_number": "681/2013",
+  "date": "2014-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-use-of-transferable-license-plates-for-used-vehicle-importers-directive-no-681-2013/",
+    "canonical": "https://justice.gov.et/am/directives/the-use-of-transferable-license-plates-for-used-vehicle-importers-directive-no-681-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/09/The-Use-of-Transferable-License-Plates-for-Used-Vehicle-Importers-Directive-No.-681-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37520,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/09/The-Use-of-Transferable-License-Plates-for-Used-Vehicle-Importers-Directive-No.-681-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2014/8593-the-use-of-transferable-license-plates-for-used-vehicle-impo/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 17840003,
+    "sha256": "7bfcc56d617a6f5d9f357753e063cd37a58e788723686bec497aba3240877a0b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8593,
+    "path": "/directives/the-use-of-transferable-license-plates-for-used-vehicle-importers-directive-no-681-2013/",
+    "featured_media": 34647,
+    "modified": "2025-05-14T10:45:53"
+  },
+  "paths": {
+    "dir": "directives/2014/8593-the-use-of-transferable-license-plates-for-used-vehicle-impo",
+    "pdf": "directives/2014/8593-the-use-of-transferable-license-plates-for-used-vehicle-impo/source.pdf",
+    "metadata": "directives/2014/8593-the-use-of-transferable-license-plates-for-used-vehicle-impo/metadata.json",
+    "text": "directives/2014/8593-the-use-of-transferable-license-plates-for-used-vehicle-impo/text.txt",
+    "content": "directives/2014/8593-the-use-of-transferable-license-plates-for-used-vehicle-impo/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:56.438Z",
+  "content": {
+    "file": "directives/2014/8593-the-use-of-transferable-license-plates-for-used-vehicle-impo/content.txt",
+    "chars": 101
+  }
+}

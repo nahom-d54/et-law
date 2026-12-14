@@ -1,0 +1,66 @@
+{
+  "id": 1663,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Fraud Monitoring (Directive No. 306/2020)",
+    "am": "የማጭበርበር ቁጥጥር መመሪያ ቁጥር 306/2020"
+  },
+  "document_number": "306/2020",
+  "date": "2014-12-01",
+  "date_ethiopian": "ኅዳር 22፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/fraud-monitoring-directive-no-306-2020/",
+    "canonical": "https://justice.gov.et/am/directives/fraud-monitoring-directive-no-306-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/12/Fraud-Monitoring-Directive-No.-306-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Criminal Procedure"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4485,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/12/Fraud-Monitoring-Directive-No.-306-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1663-fraud-monitoring-directive-no-306-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3248040,
+    "sha256": "ae3baa99c3195feb8a42fac7e1953a659c3aa67fa6fc55e95b501e5e9aa0b976"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1663,
+    "path": "/directives/fraud-monitoring-directive-no-306-2020/",
+    "featured_media": 25121,
+    "modified": "2025-04-12T11:10:30"
+  },
+  "paths": {
+    "dir": "directives/2014/1663-fraud-monitoring-directive-no-306-2020",
+    "pdf": "directives/2014/1663-fraud-monitoring-directive-no-306-2020/source.pdf",
+    "metadata": "directives/2014/1663-fraud-monitoring-directive-no-306-2020/metadata.json",
+    "text": "directives/2014/1663-fraud-monitoring-directive-no-306-2020/text.txt",
+    "content": "directives/2014/1663-fraud-monitoring-directive-no-306-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:02.713Z",
+  "content": {
+    "file": "directives/2014/1663-fraud-monitoring-directive-no-306-2020/content.txt",
+    "chars": 603
+  }
+}

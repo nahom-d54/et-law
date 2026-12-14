@@ -1,0 +1,64 @@
+{
+  "id": 8543,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive For Determining Rest, Meal, And Accommodation Facilities In Cross-Country Public Transport Services Directive No. 673/2013",
+    "am": "በአገር አቋራጭ የሕዝብ ትራንስፖርት አገልግሎት የቁርስ፤ የምሳና የማደሪያ ቦታዎችን ለመወሰን የወጣ መመሪያ ቁጥር 673/2013"
+  },
+  "document_number": "673/2013",
+  "date": "2014-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-determining-rest-meal-and-accommodation-facilities-in-cross-country-public-transport-services-directive-no-673-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-determining-rest-meal-and-accommodation-facilities-in-cross-country-public-transport-services-directive-no-673-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/07/Directive-For-Determining-Rest-Meal-And-Accommodation-Facilities-In-Cross-Country-Public-Transport-Services-Directive-No.-673-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37520,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/07/Directive-For-Determining-Rest-Meal-And-Accommodation-Facilities-In-Cross-Country-Public-Transport-Services-Directive-No.-673-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2014/8543-directive-for-determining-rest-meal-and-accommodation-facili/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1528728,
+    "sha256": "98ddbfdc290642471fe6a7cda37f7a9eeec70fc249a66616b19084afba1214e8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8543,
+    "path": "/directives/directive-for-determining-rest-meal-and-accommodation-facilities-in-cross-country-public-transport-services-directive-no-673-2013/",
+    "featured_media": 34163,
+    "modified": "2025-05-12T14:50:50"
+  },
+  "paths": {
+    "dir": "directives/2014/8543-directive-for-determining-rest-meal-and-accommodation-facili",
+    "pdf": "directives/2014/8543-directive-for-determining-rest-meal-and-accommodation-facili/source.pdf",
+    "metadata": "directives/2014/8543-directive-for-determining-rest-meal-and-accommodation-facili/metadata.json",
+    "text": "directives/2014/8543-directive-for-determining-rest-meal-and-accommodation-facili/text.txt",
+    "content": "directives/2014/8543-directive-for-determining-rest-meal-and-accommodation-facili/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:52.466Z",
+  "content": {
+    "file": "directives/2014/8543-directive-for-determining-rest-meal-and-accommodation-facili/content.txt",
+    "chars": 1214
+  }
+}

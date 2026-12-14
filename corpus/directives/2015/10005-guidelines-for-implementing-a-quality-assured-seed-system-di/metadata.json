@@ -1,0 +1,66 @@
+{
+  "id": 10005,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Implementing a Quality-Assured Seed System (Directive No. 839/2007)",
+    "am": "ጥራቱ የተገለጸ ዘር ሥርዓት ማስፈጸማያ መመሪያ ቁጥር 839/2007"
+  },
+  "document_number": "839 /2007",
+  "date": "2015-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-implementing-a-quality-assured-seed-system-directive-no-839-2007/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-implementing-a-quality-assured-seed-system-directive-no-839-2007/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/07/839-%E1%8C%A5%E1%88%AB%E1%89%B1-%E1%8B%A8%E1%89%B0%E1%8C%88%E1%88%88%E1%8C%B8-%E1%8B%98%E1%88%AD-Quality-Declared-Seed-%E1%88%A5%E1%88%AD%E1%8B%93%E1%89%B5-%E1%88%9B%E1%88%B5%E1%8D%88%E1%8C%B8%E1%88%9A%E1%8B%AB1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/07/839-%E1%8C%A5%E1%88%AB%E1%89%B1-%E1%8B%A8%E1%89%B0%E1%8C%88%E1%88%88%E1%8C%B8-%E1%8B%98%E1%88%AD-Quality-Declared-Seed-%E1%88%A5%E1%88%AD%E1%8B%93%E1%89%B5-%E1%88%9B%E1%88%B5%E1%8D%88%E1%8C%B8%E1%88%9A%E1%8B%AB1.pdf",
+    "source": "catalog",
+    "file": "directives/2015/10005-guidelines-for-implementing-a-quality-assured-seed-system-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 623216,
+    "sha256": "62155bbb7570caa39a0e9b4e5dc65cd81bb59093077b9bbbdd515114a6e9f693"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10005,
+    "path": "/directives/guidelines-for-implementing-a-quality-assured-seed-system-directive-no-839-2007/",
+    "featured_media": 33910,
+    "modified": "2025-05-11T12:42:45"
+  },
+  "paths": {
+    "dir": "directives/2015/10005-guidelines-for-implementing-a-quality-assured-seed-system-di",
+    "pdf": "directives/2015/10005-guidelines-for-implementing-a-quality-assured-seed-system-di/source.pdf",
+    "metadata": "directives/2015/10005-guidelines-for-implementing-a-quality-assured-seed-system-di/metadata.json",
+    "text": "directives/2015/10005-guidelines-for-implementing-a-quality-assured-seed-system-di/text.txt",
+    "content": "directives/2015/10005-guidelines-for-implementing-a-quality-assured-seed-system-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:15.043Z",
+  "content": {
+    "file": "directives/2015/10005-guidelines-for-implementing-a-quality-assured-seed-system-di/content.txt",
+    "chars": 617
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1532,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal Pardon Board Members Meeting Procedures (Directive No. 179/2013)",
+    "am": "የፌደራል ይቅርታ ቦርድ አባላት የስብሰባ ሥነ-ሥርዓትና የአሠራር መመሪያ ቁጥር 179/2013"
+  },
+  "document_number": "179/2013",
+  "date": "2015-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-pardon-board-members-meeting-procedures-directive-no-179-2013/",
+    "canonical": "https://justice.gov.et/am/directives/federal-pardon-board-members-meeting-procedures-directive-no-179-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/06/Federal-Pardon-Board-Members-Meeting-Procedures-Directive-No.-179-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corrections & Prisons"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4780,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/06/Federal-Pardon-Board-Members-Meeting-Procedures-Directive-No.-179-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/1532-federal-pardon-board-members-meeting-procedures-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 9065681,
+    "sha256": "af7a4a5d6d8cde207edcccb334f230160b08e4384df22087958c609ec2e5c491"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1532,
+    "path": "/directives/federal-pardon-board-members-meeting-procedures-directive-no-179-2013/",
+    "featured_media": 23869,
+    "modified": "2025-04-10T10:46:27"
+  },
+  "paths": {
+    "dir": "directives/2015/1532-federal-pardon-board-members-meeting-procedures-directive-no",
+    "pdf": "directives/2015/1532-federal-pardon-board-members-meeting-procedures-directive-no/source.pdf",
+    "metadata": "directives/2015/1532-federal-pardon-board-members-meeting-procedures-directive-no/metadata.json",
+    "text": "directives/2015/1532-federal-pardon-board-members-meeting-procedures-directive-no/text.txt",
+    "content": "directives/2015/1532-federal-pardon-board-members-meeting-procedures-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:11.948Z",
+  "content": {
+    "file": "directives/2015/1532-federal-pardon-board-members-meeting-procedures-directive-no/content.txt",
+    "chars": 605
+  }
+}

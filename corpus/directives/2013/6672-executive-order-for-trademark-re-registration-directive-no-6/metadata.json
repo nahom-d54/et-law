@@ -1,0 +1,64 @@
+{
+  "id": 6672,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Executive Order For Trademark Re-Registration Directive No. 640/2013",
+    "am": "የንግድ ምልክትን እንደገና ለመመዝገብ የወጣ የአፈጻጸም መመሪያ ቁጥር 640/2013"
+  },
+  "document_number": "640/2013",
+  "date": "2013-01-09",
+  "date_ethiopian": "ጥር 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/executive-order-for-trademark-re-registration-directive-no-640-2013/",
+    "canonical": "https://justice.gov.et/am/directives/executive-order-for-trademark-re-registration-directive-no-640-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/01/Executive-Order-For-Trademark-Re-Registration-Directive-No.-640-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Intellectual Property (Patents, Trademarks, Copyrights)"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4489,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/01/Executive-Order-For-Trademark-Re-Registration-Directive-No.-640-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/6672-executive-order-for-trademark-re-registration-directive-no-6/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 455276,
+    "sha256": "74054561cb008f8bf7ff64a8661490171ef1cbaefb97f98b88a788b577a8ec2c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6672,
+    "path": "/directives/executive-order-for-trademark-re-registration-directive-no-640-2013/",
+    "featured_media": 33949,
+    "modified": "2025-05-11T15:15:01"
+  },
+  "paths": {
+    "dir": "directives/2013/6672-executive-order-for-trademark-re-registration-directive-no-6",
+    "pdf": "directives/2013/6672-executive-order-for-trademark-re-registration-directive-no-6/source.pdf",
+    "metadata": "directives/2013/6672-executive-order-for-trademark-re-registration-directive-no-6/metadata.json",
+    "text": "directives/2013/6672-executive-order-for-trademark-re-registration-directive-no-6/text.txt",
+    "content": "directives/2013/6672-executive-order-for-trademark-re-registration-directive-no-6/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:22:58.644Z",
+  "content": {
+    "file": "directives/2013/6672-executive-order-for-trademark-re-registration-directive-no-6/content.txt",
+    "chars": 1176
+  }
+}

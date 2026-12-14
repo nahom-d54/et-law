@@ -1,0 +1,64 @@
+{
+  "id": 1612,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amended Directive to Determine the Foreign Travel Expenses of the Deputy Prime Minister, the First Lady and the Prime Minister's Children of the Federal Democratic Republic of Ethiopia (Directive No. 259/2013)",
+    "am": "የኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክን ምክትል ጠቅላይ ሚኒስትር፣ የቀዳማይ እመቤት እና የጠቅላይ ሚኒስትሩን ልጆች የውጭ ጉዞ ወጪ አሸፋፈን ለመወሰን የወጣ ማሻሻያ መመሪያ ቁጥር 259/2013"
+  },
+  "document_number": "259/2013",
+  "date": "2015-11-10",
+  "date_ethiopian": "ጥቅምት 30፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amended-directive-to-determine-the-foreign-travel-expenses-of-the-deputy-prime-minister-the-first-lady-and-the-prime-ministers-children-of-the-federal-democratic-republic-of-ethiopia-directive-no-259/",
+    "canonical": "https://justice.gov.et/am/directives/amended-directive-to-determine-the-foreign-travel-expenses-of-the-deputy-prime-minister-the-first-lady-and-the-prime-ministers-children-of-the-federal-democratic-republic-of-ethiopia-directive-no-259/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/11/Amended-Directive-to-Determine-the-Foreign-Travel-Expenses-of-the-Deputy-Prime-Minister-the-First-Lady-and-the-Prime-Ministers-Children-of-the-Federal-Democratic-Republic-of-Ethiopia-Directive-No.-259-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/11/Amended-Directive-to-Determine-the-Foreign-Travel-Expenses-of-the-Deputy-Prime-Minister-the-First-Lady-and-the-Prime-Ministers-Children-of-the-Federal-Democratic-Republic-of-Ethiopia-Directive-No.-259-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/1612-amended-directive-to-determine-the-foreign-travel-expenses-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 778343,
+    "sha256": "7d921bd3c8195ce5570b253d47450f0ec51710d0dee69a848f0a4b10d06eee57"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1612,
+    "path": "/directives/amended-directive-to-determine-the-foreign-travel-expenses-of-the-deputy-prime-minister-the-first-lady-and-the-prime-ministers-children-of-the-federal-democratic-republic-of-ethiopia-directive-no-259/",
+    "featured_media": 24646,
+    "modified": "2025-04-11T21:42:56"
+  },
+  "paths": {
+    "dir": "directives/2015/1612-amended-directive-to-determine-the-foreign-travel-expenses-o",
+    "pdf": "directives/2015/1612-amended-directive-to-determine-the-foreign-travel-expenses-o/source.pdf",
+    "metadata": "directives/2015/1612-amended-directive-to-determine-the-foreign-travel-expenses-o/metadata.json",
+    "text": "directives/2015/1612-amended-directive-to-determine-the-foreign-travel-expenses-o/text.txt",
+    "content": "directives/2015/1612-amended-directive-to-determine-the-foreign-travel-expenses-o/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:19.756Z",
+  "content": {
+    "file": "directives/2015/1612-amended-directive-to-determine-the-foreign-travel-expenses-o/content.txt",
+    "chars": 136
+  }
+}

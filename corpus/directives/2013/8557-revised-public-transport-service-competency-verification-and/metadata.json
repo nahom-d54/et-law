@@ -1,0 +1,64 @@
+{
+  "id": 8557,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Public Transport Service Competency Verification and Certification Directive Operational Procedure Directive No. 676/2013",
+    "am": "የተሻሻለ የሕዝብ ትራንስፖርት አገልግሎት ብቃት ማረጋገጫና ሥምሪት የሥራ ሂደት አፈፃፀም መመሪያ ቁጥር 676/2013"
+  },
+  "document_number": "676/2013",
+  "date": "2013-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-public-transport-service-competency-verification-and-certification-directive-operational-procedure-directive-no-676-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-public-transport-service-competency-verification-and-certification-directive-operational-procedure-directive-no-676-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/03/Revised-Public-Transport-Service-Competency-Verification-and-Certification-Directive-Operational-Procedure-Directive-No.-676-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37520,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/03/Revised-Public-Transport-Service-Competency-Verification-and-Certification-Directive-Operational-Procedure-Directive-No.-676-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/8557-revised-public-transport-service-competency-verification-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5925792,
+    "sha256": "b066f92509a689e87b9391dc41daba8810dc48aa57a6e80dd7fbf87381d4dbd9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8557,
+    "path": "/directives/revised-public-transport-service-competency-verification-and-certification-directive-operational-procedure-directive-no-676-2013/",
+    "featured_media": 34168,
+    "modified": "2025-05-12T15:00:21"
+  },
+  "paths": {
+    "dir": "directives/2013/8557-revised-public-transport-service-competency-verification-and",
+    "pdf": "directives/2013/8557-revised-public-transport-service-competency-verification-and/source.pdf",
+    "metadata": "directives/2013/8557-revised-public-transport-service-competency-verification-and/metadata.json",
+    "text": "directives/2013/8557-revised-public-transport-service-competency-verification-and/text.txt",
+    "content": "directives/2013/8557-revised-public-transport-service-competency-verification-and/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:08.851Z",
+  "content": {
+    "file": "directives/2013/8557-revised-public-transport-service-competency-verification-and/content.txt",
+    "chars": 985
+  }
+}

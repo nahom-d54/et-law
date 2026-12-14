@@ -1,0 +1,64 @@
+{
+  "id": 1826,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "ETH-NADO  Results Management Guiding Procedure (Directive No. 468/2020)",
+    "am": "ETH-NADO ውጤቶች አስተዳደር መመሪያ ቁጥር 468/2020"
+  },
+  "document_number": "468/2020",
+  "date": "2014-10-01",
+  "date_ethiopian": "መስከረም 21፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/eth-nado-results-management-guiding-procedure-directiveno-468-2020/",
+    "canonical": "https://justice.gov.et/am/directives/eth-nado-results-management-guiding-procedure-directiveno-468-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/10/ETH-NADO-Results-Management-Guiding-Procedure-DirectiveNo.-468-2020-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/10/ETH-NADO-Results-Management-Guiding-Procedure-DirectiveNo.-468-2020-1.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1826-eth-nado-results-management-guiding-procedure-directiveno-46/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1159535,
+    "sha256": "d4bd5ac3a8a885330d0d322fab85d43442f3b447e0602602386b75e7b13e17bc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1826,
+    "path": "/directives/eth-nado-results-management-guiding-procedure-directiveno-468-2020/",
+    "featured_media": 32724,
+    "modified": "2025-05-06T11:07:44"
+  },
+  "paths": {
+    "dir": "directives/2014/1826-eth-nado-results-management-guiding-procedure-directiveno-46",
+    "pdf": "directives/2014/1826-eth-nado-results-management-guiding-procedure-directiveno-46/source.pdf",
+    "metadata": "directives/2014/1826-eth-nado-results-management-guiding-procedure-directiveno-46/metadata.json",
+    "text": "directives/2014/1826-eth-nado-results-management-guiding-procedure-directiveno-46/text.txt",
+    "content": "directives/2014/1826-eth-nado-results-management-guiding-procedure-directiveno-46/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:57.116Z",
+  "content": {
+    "file": "directives/2014/1826-eth-nado-results-management-guiding-procedure-directiveno-46/content.txt",
+    "chars": 3768
+  }
+}

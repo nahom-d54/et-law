@@ -1,0 +1,60 @@
+{
+  "id": 6550,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to Directive No. 622/2021 on the Operation of Foreign Exchange Bureau (Directive No. 634/2021)",
+    "am": "የውጭ ምንዛሪ ቢሮዎች አሠራር መመሪያ ቁጥር 622/2021 ለውጥ"
+  },
+  "document_number": "634/2021",
+  "date": "2013-10-04",
+  "date_ethiopian": "መስከረም 24፥  2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-directive-no-622-2021on-the-operation-of-foreign-exchange-bureau-directive-no-634-2021/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-directive-no-622-2021on-the-operation-of-foreign-exchange-bureau-directive-no-634-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/10/Amendment-to-Directive-No.-622-2021-on-the-Operation-of-Foreign-Exchange-Bureau-Directive-No.-634-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/10/Amendment-to-Directive-No.-622-2021-on-the-Operation-of-Foreign-Exchange-Bureau-Directive-No.-634-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2013/6550-amendment-to-directive-no-622-2021on-the-operation-of-foreig/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 532587,
+    "sha256": "5a7d5b974bc4e0fd191bc4fa39e8bf6701a8270ccd27445682fefeb961057d10"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6550,
+    "path": "/directives/amendment-to-directive-no-622-2021on-the-operation-of-foreign-exchange-bureau-directive-no-634-2021/",
+    "featured_media": 13767,
+    "modified": "2025-04-04T05:32:21"
+  },
+  "paths": {
+    "dir": "directives/2013/6550-amendment-to-directive-no-622-2021on-the-operation-of-foreig",
+    "pdf": "directives/2013/6550-amendment-to-directive-no-622-2021on-the-operation-of-foreig/source.pdf",
+    "metadata": "directives/2013/6550-amendment-to-directive-no-622-2021on-the-operation-of-foreig/metadata.json",
+    "text": "directives/2013/6550-amendment-to-directive-no-622-2021on-the-operation-of-foreig/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:23:26.896Z"
+}

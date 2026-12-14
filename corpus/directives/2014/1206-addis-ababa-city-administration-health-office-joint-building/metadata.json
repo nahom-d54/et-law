@@ -1,0 +1,64 @@
+{
+  "id": 1206,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Health Office Joint Building Condominium House Delivery and Use Manual (Directive No. 60/2013)",
+    "am": "አዲስ አበባ ከተማ አስተዳደር ጤና ቢሮ የጋራ ህንፃ ኮንደምንየም ቤት አሰጣጥና አጠቃቀም መመሪያ ቁጥር 60/2013"
+  },
+  "document_number": "60/2013",
+  "date": "2014-06-24",
+  "date_ethiopian": "ሰኔ 17፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-health-office-joint-building-condominium-house-delivery-and-use-manual-directive-no-60-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-health-office-joint-building-condominium-house-delivery-and-use-manual-directive-no-60-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/06/Addis-Ababa-City-Administration-Health-Office-Joint-Building-Condominium-House-Delivery-and-Use-Manual-Directive-No.-60-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Healthcare Services"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      36327,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/06/Addis-Ababa-City-Administration-Health-Office-Joint-Building-Condominium-House-Delivery-and-Use-Manual-Directive-No.-60-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1206-addis-ababa-city-administration-health-office-joint-building/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 936474,
+    "sha256": "4497a2e5f83b2a53425985e2bfab549cc603d677e9225ca6c85bd857fe01705f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1206,
+    "path": "/directives/addis-ababa-city-administration-health-office-joint-building-condominium-house-delivery-and-use-manual-directive-no-60-2013/",
+    "featured_media": 33286,
+    "modified": "2025-05-07T20:59:51"
+  },
+  "paths": {
+    "dir": "directives/2014/1206-addis-ababa-city-administration-health-office-joint-building",
+    "pdf": "directives/2014/1206-addis-ababa-city-administration-health-office-joint-building/source.pdf",
+    "metadata": "directives/2014/1206-addis-ababa-city-administration-health-office-joint-building/metadata.json",
+    "text": "directives/2014/1206-addis-ababa-city-administration-health-office-joint-building/text.txt",
+    "content": "directives/2014/1206-addis-ababa-city-administration-health-office-joint-building/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:51.738Z",
+  "content": {
+    "file": "directives/2014/1206-addis-ababa-city-administration-health-office-joint-building/content.txt",
+    "chars": 976
+  }
+}

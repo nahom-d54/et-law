@@ -1,0 +1,64 @@
+{
+  "id": 5533,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Product Market Warehouse Agents Operational and Regulatory Directive No. 543/2013 (As Revised)",
+    "am": "የምርት ገበያ የመጋዘን ወኪሎች የአሠራርና የቁጥጥር መመሪያ ቁጥር 543/2013 (እንደተሻሻለው)"
+  },
+  "document_number": "543/2013",
+  "date": "2013-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/product-market-warehouse-agents-operational-and-regulatory-directive-no-543-2013-as-revised/",
+    "canonical": "https://justice.gov.et/am/directives/product-market-warehouse-agents-operational-and-regulatory-directive-no-543-2013-as-revised/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/02/Product-Market-Warehouse-Agents-Operational-and-Regulatory-Directive-No.-543-2013-As-Revised.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/02/Product-Market-Warehouse-Agents-Operational-and-Regulatory-Directive-No.-543-2013-As-Revised.pdf",
+    "source": "catalog",
+    "file": "directives/2013/5533-product-market-warehouse-agents-operational-and-regulatory-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 730144,
+    "sha256": "537a5d7090547fd56d2e497c2533a81195cc83b58048fe2635d41ce2634c6e47"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5533,
+    "path": "/directives/product-market-warehouse-agents-operational-and-regulatory-directive-no-543-2013-as-revised/",
+    "featured_media": 33763,
+    "modified": "2025-05-10T19:37:51"
+  },
+  "paths": {
+    "dir": "directives/2013/5533-product-market-warehouse-agents-operational-and-regulatory-d",
+    "pdf": "directives/2013/5533-product-market-warehouse-agents-operational-and-regulatory-d/source.pdf",
+    "metadata": "directives/2013/5533-product-market-warehouse-agents-operational-and-regulatory-d/metadata.json",
+    "text": "directives/2013/5533-product-market-warehouse-agents-operational-and-regulatory-d/text.txt",
+    "content": "directives/2013/5533-product-market-warehouse-agents-operational-and-regulatory-d/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:01.210Z",
+  "content": {
+    "file": "directives/2013/5533-product-market-warehouse-agents-operational-and-regulatory-d/content.txt",
+    "chars": 318
+  }
+}

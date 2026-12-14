@@ -1,0 +1,64 @@
+{
+  "id": 7324,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Railway Corporation Managers' Administration (Amendment) Regulation (Directive No. 651/2013)",
+    "am": "የኢትዮጵያ ምድር ባቡር ኮርፖሬሽን የሥራ መሪዎች መተዳደሪያ (ማሻሻያ) ደንብ (መመሪያ ቁጥር 651/2013)"
+  },
+  "document_number": "651/2013",
+  "date": "2013-02-16",
+  "date_ethiopian": "የካቲት 9፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-railway-corporation-managers-administration-amendment-regulation-directive-no-651-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-railway-corporation-managers-administration-amendment-regulation-directive-no-651-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/02/Ethiopian-Railway-Corporation-Managers-Administration-Amendment-Regulation-Directive-No.-651-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/02/Ethiopian-Railway-Corporation-Managers-Administration-Amendment-Regulation-Directive-No.-651-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/7324-ethiopian-railway-corporation-managers-administration-amendm/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 819126,
+    "sha256": "73792ff93daad7b2b68d198f12d1d7876634cacb3d223e420e7a43ed35ceefe7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7324,
+    "path": "/directives/ethiopian-railway-corporation-managers-administration-amendment-regulation-directive-no-651-2013/",
+    "featured_media": 34156,
+    "modified": "2025-05-12T14:30:54"
+  },
+  "paths": {
+    "dir": "directives/2013/7324-ethiopian-railway-corporation-managers-administration-amendm",
+    "pdf": "directives/2013/7324-ethiopian-railway-corporation-managers-administration-amendm/source.pdf",
+    "metadata": "directives/2013/7324-ethiopian-railway-corporation-managers-administration-amendm/metadata.json",
+    "text": "directives/2013/7324-ethiopian-railway-corporation-managers-administration-amendm/text.txt",
+    "content": "directives/2013/7324-ethiopian-railway-corporation-managers-administration-amendm/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:03.692Z",
+  "content": {
+    "file": "directives/2013/7324-ethiopian-railway-corporation-managers-administration-amendm/content.txt",
+    "chars": 655
+  }
+}

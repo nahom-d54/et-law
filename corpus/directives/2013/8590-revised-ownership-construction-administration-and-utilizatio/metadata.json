@@ -1,0 +1,64 @@
+{
+  "id": 8590,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Ownership, Construction, Administration, and Utilization of Parking Facilities Directive No. 678/2013",
+    "am": "የተሻሻለ የመናኸሪያ ባለቤትነትና ግንባታ፣ አስተዳደርና አጠቃቀም አገር አቀር መመሪያ ቁጥር 678/2013"
+  },
+  "document_number": "678/2013",
+  "date": "2013-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-ownership-construction-administration-and-utilization-of-parking-facilities-directive-no-678-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-ownership-construction-administration-and-utilization-of-parking-facilities-directive-no-678-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/02/Revised-Ownership-Construction-Administration-and-Utilization-of-Parking-Facilities-Directive-No.-678-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37520,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/02/Revised-Ownership-Construction-Administration-and-Utilization-of-Parking-Facilities-Directive-No.-678-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2013/8590-revised-ownership-construction-administration-and-utilizatio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1679238,
+    "sha256": "e9cbc5519d7c1696c0e708af1ca63bc944e9a353877d2c2bd3d2ac40b92a7391"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8590,
+    "path": "/directives/revised-ownership-construction-administration-and-utilization-of-parking-facilities-directive-no-678-2013/",
+    "featured_media": 34643,
+    "modified": "2025-05-14T10:35:34"
+  },
+  "paths": {
+    "dir": "directives/2013/8590-revised-ownership-construction-administration-and-utilizatio",
+    "pdf": "directives/2013/8590-revised-ownership-construction-administration-and-utilizatio/source.pdf",
+    "metadata": "directives/2013/8590-revised-ownership-construction-administration-and-utilizatio/metadata.json",
+    "text": "directives/2013/8590-revised-ownership-construction-administration-and-utilizatio/text.txt",
+    "content": "directives/2013/8590-revised-ownership-construction-administration-and-utilizatio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:02.277Z",
+  "content": {
+    "file": "directives/2013/8590-revised-ownership-construction-administration-and-utilizatio/content.txt",
+    "chars": 993
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1839,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Heritage Conservation Laboratory Service Delivery Guidelines (Directive No. 481/2013)",
+    "am": "የቅርስ እንክብካቤ (ኮንሠርቬሽን) ቤተሙከራ አገልግሎት አሰጣጥ መመሪያ ቁጥር 481/2013"
+  },
+  "document_number": "481/2013",
+  "date": "2014-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/heritage-conservation-laboratory-service-delivery-guidelines-directive-no-481-2013/",
+    "canonical": "https://justice.gov.et/am/directives/heritage-conservation-laboratory-service-delivery-guidelines-directive-no-481-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/03/Heritage-Conservation-Laboratory-Service-Delivery-Guidelines-Directive-No.-481-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National & World Heritage Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5403,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/03/Heritage-Conservation-Laboratory-Service-Delivery-Guidelines-Directive-No.-481-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1839-heritage-conservation-laboratory-service-delivery-guidelines/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 9112063,
+    "sha256": "498a6cefb33b836898b90165d84632e03a22811b5820a14e854f7200d73e589a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1839,
+    "path": "/directives/heritage-conservation-laboratory-service-delivery-guidelines-directive-no-481-2013/",
+    "featured_media": 31694,
+    "modified": "2025-05-04T17:30:51"
+  },
+  "paths": {
+    "dir": "directives/2014/1839-heritage-conservation-laboratory-service-delivery-guidelines",
+    "pdf": "directives/2014/1839-heritage-conservation-laboratory-service-delivery-guidelines/source.pdf",
+    "metadata": "directives/2014/1839-heritage-conservation-laboratory-service-delivery-guidelines/metadata.json",
+    "text": "directives/2014/1839-heritage-conservation-laboratory-service-delivery-guidelines/text.txt",
+    "content": "directives/2014/1839-heritage-conservation-laboratory-service-delivery-guidelines/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:44.457Z",
+  "content": {
+    "file": "directives/2014/1839-heritage-conservation-laboratory-service-delivery-guidelines/content.txt",
+    "chars": 588
+  }
+}

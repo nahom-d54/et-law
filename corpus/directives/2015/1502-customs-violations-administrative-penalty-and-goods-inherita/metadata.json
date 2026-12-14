@@ -1,0 +1,66 @@
+{
+  "id": 1502,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Customs Violations Administrative Penalty and Goods Inheritance Enforcement Directive No. 149/2013",
+    "am": "የጉምሩክ ጥፋቶች አስተዳደራዊ ቅጣት እና የዕቃ ውርስ አፈፃፀም መመሪያ ቁጥር 149/2013"
+  },
+  "document_number": "149/2013",
+  "date": "2015-10-12",
+  "date_ethiopian": "ጥቅምት 1፥  2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/customs-violations-administrative-penalty-and-goods-inheritance-enforcement-directive-no-149-2013/",
+    "canonical": "https://justice.gov.et/am/directives/customs-violations-administrative-penalty-and-goods-inheritance-enforcement-directive-no-149-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/10/Customs-Violations-Administrative-Penalty-and-Goods-Inheritance-Enforcement-Directive-No.-149-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/10/Customs-Violations-Administrative-Penalty-and-Goods-Inheritance-Enforcement-Directive-No.-149-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2015/1502-customs-violations-administrative-penalty-and-goods-inherita/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 35905609,
+    "sha256": "b3552f86c915588b0eda2ca3398c4361a65ed8f45ce6d7ea0ecadec1d94a26de"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1502,
+    "path": "/directives/customs-violations-administrative-penalty-and-goods-inheritance-enforcement-directive-no-149-2013/",
+    "featured_media": 11543,
+    "modified": "2025-04-03T04:30:37"
+  },
+  "paths": {
+    "dir": "directives/2015/1502-customs-violations-administrative-penalty-and-goods-inherita",
+    "pdf": "directives/2015/1502-customs-violations-administrative-penalty-and-goods-inherita/source.pdf",
+    "metadata": "directives/2015/1502-customs-violations-administrative-penalty-and-goods-inherita/metadata.json",
+    "text": "directives/2015/1502-customs-violations-administrative-penalty-and-goods-inherita/text.txt",
+    "content": "directives/2015/1502-customs-violations-administrative-penalty-and-goods-inherita/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:17.167Z",
+  "content": {
+    "file": "directives/2015/1502-customs-violations-administrative-penalty-and-goods-inherita/content.txt",
+    "chars": 501
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1840,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Heritage Loan Guide (Directive No. 482/2013)",
+    "am": "የቅርስ ውሰት መመሪያ ቁጥር 482/2013"
+  },
+  "document_number": "482/2013",
+  "date": "2014-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/heritage-loan-guide-directive-no-482-2013/",
+    "canonical": "https://justice.gov.et/am/directives/heritage-loan-guide-directive-no-482-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Heritage-Loan-Guide-Directive-No.-482-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National & World Heritage Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5403,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Heritage-Loan-Guide-Directive-No.-482-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1840-heritage-loan-guide-directive-no-482-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 275864,
+    "sha256": "f0b5c9f7149e298939223eb3153089b19259b07f913daf5dfc319589da3cba5c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1840,
+    "path": "/directives/heritage-loan-guide-directive-no-482-2013/",
+    "featured_media": 8156,
+    "modified": "2025-05-04T17:31:00"
+  },
+  "paths": {
+    "dir": "directives/2014/1840-heritage-loan-guide-directive-no-482-2013",
+    "pdf": "directives/2014/1840-heritage-loan-guide-directive-no-482-2013/source.pdf",
+    "metadata": "directives/2014/1840-heritage-loan-guide-directive-no-482-2013/metadata.json",
+    "text": "directives/2014/1840-heritage-loan-guide-directive-no-482-2013/text.txt",
+    "content": "directives/2014/1840-heritage-loan-guide-directive-no-482-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:45.203Z",
+  "content": {
+    "file": "directives/2014/1840-heritage-loan-guide-directive-no-482-2013/content.txt",
+    "chars": 289
+  }
+}

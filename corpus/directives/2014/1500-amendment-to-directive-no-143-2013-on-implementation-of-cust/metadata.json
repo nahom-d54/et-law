@@ -1,0 +1,64 @@
+{
+  "id": 1500,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to Directive No. 143/2013 on Implementation of Customs Procedures and Licensing to Promote Exports Directive No. 147/2013",
+    "am": "የውጪ ንግድ ማበረታቻ ስርዓት ለማስፈፀም የወጣ መመሪያ ቁጥር 143/2013 ለማሻሻል የወጣ መመሪያ ቁጥር 147/2013"
+  },
+  "document_number": "147/2013",
+  "date": "2014-03-10",
+  "date_ethiopian": "ታኅሣሥ 1፥  2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-directive-no-143-2013-on-implementation-of-customs-procedures-and-licensing-to-promote-exports-directive-no-147-2013/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-directive-no-143-2013-on-implementation-of-customs-procedures-and-licensing-to-promote-exports-directive-no-147-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/03/Amendment-to-Directive-No.-143-2013-on-Implementation-of-Customs-Procedures-and-Licensing-to-Promote-Exports-Directive-No.-147-2013-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4604,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/03/Amendment-to-Directive-No.-143-2013-on-Implementation-of-Customs-Procedures-and-Licensing-to-Promote-Exports-Directive-No.-147-2013-2.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1500-amendment-to-directive-no-143-2013-on-implementation-of-cust/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 16558287,
+    "sha256": "d3e6c2c2a4ff1ca27c6ff6d6e7c8343051298e9c424062545970a18d8d4ce4d3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1500,
+    "path": "/directives/amendment-to-directive-no-143-2013-on-implementation-of-customs-procedures-and-licensing-to-promote-exports-directive-no-147-2013/",
+    "featured_media": 13679,
+    "modified": "2025-04-03T04:30:35"
+  },
+  "paths": {
+    "dir": "directives/2014/1500-amendment-to-directive-no-143-2013-on-implementation-of-cust",
+    "pdf": "directives/2014/1500-amendment-to-directive-no-143-2013-on-implementation-of-cust/source.pdf",
+    "metadata": "directives/2014/1500-amendment-to-directive-no-143-2013-on-implementation-of-cust/metadata.json",
+    "text": "directives/2014/1500-amendment-to-directive-no-143-2013-on-implementation-of-cust/text.txt",
+    "content": "directives/2014/1500-amendment-to-directive-no-143-2013-on-implementation-of-cust/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:43.715Z",
+  "content": {
+    "file": "directives/2014/1500-amendment-to-directive-no-143-2013-on-implementation-of-cust/content.txt",
+    "chars": 273
+  }
+}

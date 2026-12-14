@@ -1,0 +1,64 @@
+{
+  "id": 6257,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Commodity Exchange Authority Directive for Improvement (Directive No. 544/2013)",
+    "am": "የኢትዮጵያ ምርት ገበያ ባለስልጣን መመሪያን እንደገና ለማሻሻል የወጣ መመሪያ ቁጥር 544/2013"
+  },
+  "document_number": "544/2013",
+  "date": "2013-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-commodity-exchange-authority-directive-for-improvement-directive-no-544-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-commodity-exchange-authority-directive-for-improvement-directive-no-544-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/02/Ethiopian-Commodity-Exchange-Authority-Directive-for-Improvement-Directive-No.-544-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/02/Ethiopian-Commodity-Exchange-Authority-Directive-for-Improvement-Directive-No.-544-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/6257-ethiopian-commodity-exchange-authority-directive-for-improve/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 334988,
+    "sha256": "7be5459e8661573a96e525d6b23a32dfd47114f50330581b8c1fb5cf02be0bf6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6257,
+    "path": "/directives/ethiopian-commodity-exchange-authority-directive-for-improvement-directive-no-544-2013/",
+    "featured_media": 33766,
+    "modified": "2025-05-10T19:39:46"
+  },
+  "paths": {
+    "dir": "directives/2013/6257-ethiopian-commodity-exchange-authority-directive-for-improve",
+    "pdf": "directives/2013/6257-ethiopian-commodity-exchange-authority-directive-for-improve/source.pdf",
+    "metadata": "directives/2013/6257-ethiopian-commodity-exchange-authority-directive-for-improve/metadata.json",
+    "text": "directives/2013/6257-ethiopian-commodity-exchange-authority-directive-for-improve/text.txt",
+    "content": "directives/2013/6257-ethiopian-commodity-exchange-authority-directive-for-improve/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:01.348Z",
+  "content": {
+    "file": "directives/2013/6257-ethiopian-commodity-exchange-authority-directive-for-improve/content.txt",
+    "chars": 174
+  }
+}

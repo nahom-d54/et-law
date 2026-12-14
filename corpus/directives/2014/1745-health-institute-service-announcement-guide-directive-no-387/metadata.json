@@ -1,0 +1,64 @@
+{
+  "id": 1745,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Health Institute Service Announcement Guide (Directive No. 387/2013)",
+    "am": "የጤና ተቋም አገልግሎት ማስታወቂያ መመሪያ ቁጥር 387/2013"
+  },
+  "document_number": "387/2013",
+  "date": "2014-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/health-institute-service-announcement-guide-directive-no-387-2013/",
+    "canonical": "https://justice.gov.et/am/directives/health-institute-service-announcement-guide-directive-no-387-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/06/Health-Institute-Service-Announcement-Guide-Directive-No.-387-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/06/Health-Institute-Service-Announcement-Guide-Directive-No.-387-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1745-health-institute-service-announcement-guide-directive-no-387/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1528171,
+    "sha256": "2d5a190780e26f8e45fef8f9a48c54e9a0ee7037c66287d60da34441c438d3b0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1745,
+    "path": "/directives/health-institute-service-announcement-guide-directive-no-387-2013/",
+    "featured_media": 25330,
+    "modified": "2025-04-13T00:51:07"
+  },
+  "paths": {
+    "dir": "directives/2014/1745-health-institute-service-announcement-guide-directive-no-387",
+    "pdf": "directives/2014/1745-health-institute-service-announcement-guide-directive-no-387/source.pdf",
+    "metadata": "directives/2014/1745-health-institute-service-announcement-guide-directive-no-387/metadata.json",
+    "text": "directives/2014/1745-health-institute-service-announcement-guide-directive-no-387/text.txt",
+    "content": "directives/2014/1745-health-institute-service-announcement-guide-directive-no-387/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:48.468Z",
+  "content": {
+    "file": "directives/2014/1745-health-institute-service-announcement-guide-directive-no-387/content.txt",
+    "chars": 591
+  }
+}

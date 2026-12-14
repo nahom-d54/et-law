@@ -1,0 +1,64 @@
+{
+  "id": 8773,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Liquidity Requirement Directive No. 602/2021",
+    "am": "የጥሬ ገንዘብ መስፈርቶች መመሪያ ቁጥር 602/2021"
+  },
+  "document_number": "602/2021",
+  "date": "2014-10-01",
+  "date_ethiopian": "መስከረም 21፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/liquidity-requirement-directive-no-602-2021/",
+    "canonical": "https://justice.gov.et/am/directives/liquidity-requirement-directive-no-602-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/10/Liquidity-Requirement-Directive-No.-602-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/10/Liquidity-Requirement-Directive-No.-602-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2014/8773-liquidity-requirement-directive-no-602-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 838346,
+    "sha256": "51cfb5a2764e2991bfd1764dae23ec7f55e6091b37704746227de0a937555b3d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8773,
+    "path": "/directives/liquidity-requirement-directive-no-602-2021/",
+    "featured_media": 13759,
+    "modified": "2025-04-04T05:18:49"
+  },
+  "paths": {
+    "dir": "directives/2014/8773-liquidity-requirement-directive-no-602-2021",
+    "pdf": "directives/2014/8773-liquidity-requirement-directive-no-602-2021/source.pdf",
+    "metadata": "directives/2014/8773-liquidity-requirement-directive-no-602-2021/metadata.json",
+    "text": "directives/2014/8773-liquidity-requirement-directive-no-602-2021/text.txt",
+    "content": "directives/2014/8773-liquidity-requirement-directive-no-602-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:58.654Z",
+  "content": {
+    "file": "directives/2014/8773-liquidity-requirement-directive-no-602-2021/content.txt",
+    "chars": 506
+  }
+}

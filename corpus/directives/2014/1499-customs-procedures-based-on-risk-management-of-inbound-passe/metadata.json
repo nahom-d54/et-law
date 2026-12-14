@@ -1,0 +1,64 @@
+{
+  "id": 1499,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Customs Procedures Based on Risk Management of Inbound Passengers (Directive No. 146/2013)",
+    "am": "የገቢ መንገደኞች የስጋት ስራ አመራርን መሰረት ያደረገ የጉምሩክ ስነስርዓት አፈጻጸም (መመሪያ ቁጥር 146/2013)"
+  },
+  "document_number": "146/2013",
+  "date": "2014-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/customs-procedures-based-on-risk-management-of-inbound-passengers-directive-no-146-2013/",
+    "canonical": "https://justice.gov.et/am/directives/customs-procedures-based-on-risk-management-of-inbound-passengers-directive-no-146-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/03/Customs-Procedures-Based-on-Risk-Management-of-Inbound-Passengers-Directive-No.-146-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4603,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/03/Customs-Procedures-Based-on-Risk-Management-of-Inbound-Passengers-Directive-No.-146-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1499-customs-procedures-based-on-risk-management-of-inbound-passe/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 46294668,
+    "sha256": "1cd570573ca92c054b2cfe85cbae190a01ec365a7dbf821553be15ee06e54b1b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1499,
+    "path": "/directives/customs-procedures-based-on-risk-management-of-inbound-passengers-directive-no-146-2013/",
+    "featured_media": 23409,
+    "modified": "2025-04-09T23:44:16"
+  },
+  "paths": {
+    "dir": "directives/2014/1499-customs-procedures-based-on-risk-management-of-inbound-passe",
+    "pdf": "directives/2014/1499-customs-procedures-based-on-risk-management-of-inbound-passe/source.pdf",
+    "metadata": "directives/2014/1499-customs-procedures-based-on-risk-management-of-inbound-passe/metadata.json",
+    "text": "directives/2014/1499-customs-procedures-based-on-risk-management-of-inbound-passe/text.txt",
+    "content": "directives/2014/1499-customs-procedures-based-on-risk-management-of-inbound-passe/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:43.286Z",
+  "content": {
+    "file": "directives/2014/1499-customs-procedures-based-on-risk-management-of-inbound-passe/content.txt",
+    "chars": 427
+  }
+}

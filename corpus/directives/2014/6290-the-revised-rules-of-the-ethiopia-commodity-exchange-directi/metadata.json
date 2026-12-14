@@ -1,0 +1,66 @@
+{
+  "id": 6290,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Revised Rules of the Ethiopia Commodity Exchange (Directive No. 549/2021)",
+    "am": "የኢትዮጵያ ምርት ገበያ የተሻሻሉ ደንቦች (መመሪያ ቁጥር 549/2021)"
+  },
+  "document_number": "549/2021",
+  "date": "2014-10-23",
+  "date_ethiopian": "ጥቅምት 13፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-revised-rules-of-the-ethiopia-commodity-exchange-directive-no-549-2021/",
+    "canonical": "https://justice.gov.et/am/directives/the-revised-rules-of-the-ethiopia-commodity-exchange-directive-no-549-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/10/549-The-Revised-Rules-of-the-Ethiopia-Commodity-Exchange-Directive-No.-5492021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Commercial & Business",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4453,
+      4491,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/10/549-The-Revised-Rules-of-the-Ethiopia-Commodity-Exchange-Directive-No.-5492021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2014/6290-the-revised-rules-of-the-ethiopia-commodity-exchange-directi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1269864,
+    "sha256": "ec22380cc202d0fdd3d1c0293f1e369a664eff7e5569cf7724b1b416ed5c49f1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6290,
+    "path": "/directives/the-revised-rules-of-the-ethiopia-commodity-exchange-directive-no-549-2021/",
+    "featured_media": 33773,
+    "modified": "2025-05-10T19:48:27"
+  },
+  "paths": {
+    "dir": "directives/2014/6290-the-revised-rules-of-the-ethiopia-commodity-exchange-directi",
+    "pdf": "directives/2014/6290-the-revised-rules-of-the-ethiopia-commodity-exchange-directi/source.pdf",
+    "metadata": "directives/2014/6290-the-revised-rules-of-the-ethiopia-commodity-exchange-directi/metadata.json",
+    "text": "directives/2014/6290-the-revised-rules-of-the-ethiopia-commodity-exchange-directi/text.txt",
+    "content": "directives/2014/6290-the-revised-rules-of-the-ethiopia-commodity-exchange-directi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:00.722Z",
+  "content": {
+    "file": "directives/2014/6290-the-revised-rules-of-the-ethiopia-commodity-exchange-directi/content.txt",
+    "chars": 96
+  }
+}

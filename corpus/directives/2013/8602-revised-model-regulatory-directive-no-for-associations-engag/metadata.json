@@ -1,0 +1,66 @@
+{
+  "id": 8602,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Model Regulatory for Associations Engaged in Road Cargo Transport Services (Directive No. 690/2013)",
+    "am": "የመንገድ በጭነት ማመላለሻ ትራንስፖርት ለተሠማሩ ማኅበራት የተዘጋጀ የተሻሻለ ሞዴል መተዳደሪያ ደንብ (መመሪያ ቁጥር 690/2013)"
+  },
+  "document_number": "690/2013",
+  "date": "2013-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-model-regulatory-directive-no-for-associations-engaged-in-road-cargo-transport-services-directive-no-690-2013/",
+    "canonical": "https://justice.gov.et/am/directives/revised-model-regulatory-directive-no-for-associations-engaged-in-road-cargo-transport-services-directive-no-690-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/10/Revised-Model-Regulatory-for-Associations-Engaged-in-Road-Cargo-Transport-Services-Directive-No.-690-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/10/Revised-Model-Regulatory-for-Associations-Engaged-in-Road-Cargo-Transport-Services-Directive-No.-690-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/8602-revised-model-regulatory-directive-no-for-associations-engag/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3145641,
+    "sha256": "846d026b167a6bf3ed18b8371de03b262146d7978a1daa32f5ed65894ea24b68"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8602,
+    "path": "/directives/revised-model-regulatory-directive-no-for-associations-engaged-in-road-cargo-transport-services-directive-no-690-2013/",
+    "featured_media": 34661,
+    "modified": "2025-05-14T11:29:44"
+  },
+  "paths": {
+    "dir": "directives/2013/8602-revised-model-regulatory-directive-no-for-associations-engag",
+    "pdf": "directives/2013/8602-revised-model-regulatory-directive-no-for-associations-engag/source.pdf",
+    "metadata": "directives/2013/8602-revised-model-regulatory-directive-no-for-associations-engag/metadata.json",
+    "text": "directives/2013/8602-revised-model-regulatory-directive-no-for-associations-engag/text.txt",
+    "content": "directives/2013/8602-revised-model-regulatory-directive-no-for-associations-engag/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:32.848Z",
+  "content": {
+    "file": "directives/2013/8602-revised-model-regulatory-directive-no-for-associations-engag/content.txt",
+    "chars": 760
+  }
+}

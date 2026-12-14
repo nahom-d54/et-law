@@ -1,0 +1,68 @@
+{
+  "id": 1583,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Persons With Disabilities to Import Special Vehicles Free of Duty and Tax for Personal Use (Directive No. 230/2013)",
+    "am": "የአካል ጉዳተኞች ለግል አገልግሎት ብቻ የሚውሉ ልዩ ተሽከርካሪዎችን ከቀረጥና ታክስ ነፃ እንዲያስገቡ ለመፍቀድ የወጣ መመሪያ ቁጥር 230/2013"
+  },
+  "document_number": "230/2013",
+  "date": "2014-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/persons-with-disabilities-to-import-special-use-vehicles-duty-free-directive-no-230-2013/",
+    "canonical": "https://justice.gov.et/am/directives/persons-with-disabilities-to-import-special-use-vehicles-duty-free-directive-no-230-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/09/Guidelines-for-Persons-With-Disabilities-to-Import-Special-Vehicles-Free-of-Duty-and-Tax-for-Personal-Use-Directive-No.-230-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations",
+      "Social Inclusion & Equity",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      27386,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/09/Guidelines-for-Persons-With-Disabilities-to-Import-Special-Vehicles-Free-of-Duty-and-Tax-for-Personal-Use-Directive-No.-230-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1583-persons-with-disabilities-to-import-special-use-vehicles-dut/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 564708,
+    "sha256": "0fe6a2237bd15f5ed32132c6459197752646d61181311226c7bd974081acc9d7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1583,
+    "path": "/directives/persons-with-disabilities-to-import-special-use-vehicles-duty-free-directive-no-230-2013/",
+    "featured_media": 24007,
+    "modified": "2025-04-10T16:33:18"
+  },
+  "paths": {
+    "dir": "directives/2014/1583-persons-with-disabilities-to-import-special-use-vehicles-dut",
+    "pdf": "directives/2014/1583-persons-with-disabilities-to-import-special-use-vehicles-dut/source.pdf",
+    "metadata": "directives/2014/1583-persons-with-disabilities-to-import-special-use-vehicles-dut/metadata.json",
+    "text": "directives/2014/1583-persons-with-disabilities-to-import-special-use-vehicles-dut/text.txt",
+    "content": "directives/2014/1583-persons-with-disabilities-to-import-special-use-vehicles-dut/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:55.534Z",
+  "content": {
+    "file": "directives/2014/1583-persons-with-disabilities-to-import-special-use-vehicles-dut/content.txt",
+    "chars": 355
+  }
+}

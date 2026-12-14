@@ -1,0 +1,66 @@
+{
+  "id": 7839,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Requirements for Licensing and Renewal of Banking Business (Directive No. 601/2021)",
+    "am": "የባንክ ሥራ የፍቃድ አሰጣጥ እና እድሳት መስፈርቶች (መመሪያ ቁጥር 601/2021)"
+  },
+  "document_number": "601/2021",
+  "date": "2013-03-01",
+  "date_ethiopian": "የካቲት 22፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/requirements-for-licensing-and-renewal-of-banking-business-directive-no-601-2021/",
+    "canonical": "https://justice.gov.et/am/directives/requirements-for-licensing-and-renewal-of-banking-business-directive-no-601-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/03/Requirements-for-Licensing-and-Renewal-of-Banking-Business-Directive-No.-601-2021-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4493,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/03/Requirements-for-Licensing-and-Renewal-of-Banking-Business-Directive-No.-601-2021-1.pdf",
+    "source": "catalog",
+    "file": "directives/2013/7839-requirements-for-licensing-and-renewal-of-banking-business-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 915029,
+    "sha256": "3528df843f58e6539d58a8b4b4dc404d920f91e68f53479f720c17536ad60705"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7839,
+    "path": "/directives/requirements-for-licensing-and-renewal-of-banking-business-directive-no-601-2021/",
+    "featured_media": 33838,
+    "modified": "2025-05-10T23:48:32"
+  },
+  "paths": {
+    "dir": "directives/2013/7839-requirements-for-licensing-and-renewal-of-banking-business-d",
+    "pdf": "directives/2013/7839-requirements-for-licensing-and-renewal-of-banking-business-d/source.pdf",
+    "metadata": "directives/2013/7839-requirements-for-licensing-and-renewal-of-banking-business-d/metadata.json",
+    "text": "directives/2013/7839-requirements-for-licensing-and-renewal-of-banking-business-d/text.txt",
+    "content": "directives/2013/7839-requirements-for-licensing-and-renewal-of-banking-business-d/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:06.015Z",
+  "content": {
+    "file": "directives/2013/7839-requirements-for-licensing-and-renewal-of-banking-business-d/content.txt",
+    "chars": 559
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 11132,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Financial Anti-Money Laundering and Countering the Financing of Terrorism Compliance Directive No. 780/2021",
+    "am": "የፋይናንስ ፀረ-ገንዘብ ማጭበርበር እና የሽብርተኝነት ፋይናንስ ተገዢነት መመሪያ ቁጥር 780/2021"
+  },
+  "document_number": "780/2021",
+  "date": "2014-01-24",
+  "date_ethiopian": "ጥር 16፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/financial-anti-money-laundering-and-countering-the-financing-of-terrorism-compliance-directive-no-780-2021/",
+    "canonical": "https://justice.gov.et/am/directives/financial-anti-money-laundering-and-countering-the-financing-of-terrorism-compliance-directive-no-780-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/01/780-Financial-Anti-Money-Laundering-And-Countering-The-Financing-Of-Terrorism-Compliance-Directive-No.-780.2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Criminal & Procedure",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4454,
+      4883,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/01/780-Financial-Anti-Money-Laundering-And-Countering-The-Financing-Of-Terrorism-Compliance-Directive-No.-780.2021.pdf",
+    "source": "catalog",
+    "file": "directives/2014/11132-financial-anti-money-laundering-and-countering-the-financing/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 987815,
+    "sha256": "575e2cf4d1e298b46976cfec156767846ef07d4887ac5136465df7730abbed12"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11132,
+    "path": "/directives/financial-anti-money-laundering-and-countering-the-financing-of-terrorism-compliance-directive-no-780-2021/",
+    "featured_media": 11170,
+    "modified": "2025-04-22T04:15:17"
+  },
+  "paths": {
+    "dir": "directives/2014/11132-financial-anti-money-laundering-and-countering-the-financing",
+    "pdf": "directives/2014/11132-financial-anti-money-laundering-and-countering-the-financing/source.pdf",
+    "metadata": "directives/2014/11132-financial-anti-money-laundering-and-countering-the-financing/metadata.json",
+    "text": "directives/2014/11132-financial-anti-money-laundering-and-countering-the-financing/text.txt",
+    "content": "directives/2014/11132-financial-anti-money-laundering-and-countering-the-financing/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:42.123Z",
+  "content": {
+    "file": "directives/2014/11132-financial-anti-money-laundering-and-countering-the-financing/content.txt",
+    "chars": 1035
+  }
+}

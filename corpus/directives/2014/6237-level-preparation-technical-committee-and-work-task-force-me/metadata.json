@@ -1,0 +1,64 @@
+{
+  "id": 6237,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Level Preparation Technical Committee and Work Task Force Members Payment Directive No. 586/2013",
+    "am": "የደረጃ ዝግጅት ቴክኒክ ኮሚቴና የስራ ግብረ-ሃይል አባላት ማትጊያ ክፍያ መመሪያ ቁጥር 586/2013"
+  },
+  "document_number": "586/2013",
+  "date": "2014-01-09",
+  "date_ethiopian": "ጥር 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/level-preparation-technical-committee-and-work-task-force-members-payment-directive-586-2013/",
+    "canonical": "https://justice.gov.et/am/directives/level-preparation-technical-committee-and-work-task-force-members-payment-directive-586-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/01/Level-Preparation-Technical-Committee-and-Work-Task-Force-Members-Payment-Directive-586-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/01/Level-Preparation-Technical-Committee-and-Work-Task-Force-Members-Payment-Directive-586-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2014/6237-level-preparation-technical-committee-and-work-task-force-me/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1566241,
+    "sha256": "32f7f67655b0a579371204e9292c6560a282f03f7ec8728fcc6baeeb887712dc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6237,
+    "path": "/directives/level-preparation-technical-committee-and-work-task-force-members-payment-directive-586-2013/",
+    "featured_media": 7191,
+    "modified": "2025-04-18T00:26:49"
+  },
+  "paths": {
+    "dir": "directives/2014/6237-level-preparation-technical-committee-and-work-task-force-me",
+    "pdf": "directives/2014/6237-level-preparation-technical-committee-and-work-task-force-me/source.pdf",
+    "metadata": "directives/2014/6237-level-preparation-technical-committee-and-work-task-force-me/metadata.json",
+    "text": "directives/2014/6237-level-preparation-technical-committee-and-work-task-force-me/text.txt",
+    "content": "directives/2014/6237-level-preparation-technical-committee-and-work-task-force-me/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:40.480Z",
+  "content": {
+    "file": "directives/2014/6237-level-preparation-technical-committee-and-work-task-force-me/content.txt",
+    "chars": 655
+  }
+}

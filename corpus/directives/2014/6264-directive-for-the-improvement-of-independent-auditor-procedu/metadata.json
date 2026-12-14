@@ -1,0 +1,66 @@
+{
+  "id": 6264,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for the Improvement of Independent Auditor Procedures for Commodity Trade (Directive No. 545/2013)",
+    "am": "የምርት ግብይት የገለልተኛ ኦዲተር አሰራር መመሪያን ለማሻሻል የወጣ (መመሪያ ቁጥር 545/2013)"
+  },
+  "document_number": "545/2013",
+  "date": "2014-07-19",
+  "date_ethiopian": "ሐምሌ 12፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-the-improvement-of-independent-auditor-procedures-for-commodity-trade-directive-no-545-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-the-improvement-of-independent-auditor-procedures-for-commodity-trade-directive-no-545-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/07/Directive-for-the-Improvement-of-Independent-Auditor-Procedures-for-Commodity-Trade-Directive-No.-545-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Commercial & Business"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4492,
+      4453,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/07/Directive-for-the-Improvement-of-Independent-Auditor-Procedures-for-Commodity-Trade-Directive-No.-545-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2014/6264-directive-for-the-improvement-of-independent-auditor-procedu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 680257,
+    "sha256": "ba36f2c7e965350eb152ca79b575fd614c82eec2b335eab374a1909f44246155"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6264,
+    "path": "/directives/directive-for-the-improvement-of-independent-auditor-procedures-for-commodity-trade-directive-no-545-2013/",
+    "featured_media": 33769,
+    "modified": "2025-05-10T19:43:01"
+  },
+  "paths": {
+    "dir": "directives/2014/6264-directive-for-the-improvement-of-independent-auditor-procedu",
+    "pdf": "directives/2014/6264-directive-for-the-improvement-of-independent-auditor-procedu/source.pdf",
+    "metadata": "directives/2014/6264-directive-for-the-improvement-of-independent-auditor-procedu/metadata.json",
+    "text": "directives/2014/6264-directive-for-the-improvement-of-independent-auditor-procedu/text.txt",
+    "content": "directives/2014/6264-directive-for-the-improvement-of-independent-auditor-procedu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:53.709Z",
+  "content": {
+    "file": "directives/2014/6264-directive-for-the-improvement-of-independent-auditor-procedu/content.txt",
+    "chars": 216
+  }
+}

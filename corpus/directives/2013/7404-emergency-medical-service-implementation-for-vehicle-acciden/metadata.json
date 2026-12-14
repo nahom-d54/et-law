@@ -1,0 +1,66 @@
+{
+  "id": 7404,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Emergency Medical Service Implementation for Vehicle Accident Victims (Directive No. 657/2013)",
+    "am": "የተሸከርካሪ አደጋ ተጎጂ የአስቸኳይ ህክምና አገልግሎት አፈፃፀም መመሪያ ቁጥር 657/2013"
+  },
+  "document_number": "657/2013",
+  "date": "2013-09-11",
+  "date_ethiopian": "መስከረም 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/emergency-medical-service-implementation-for-vehicle-accident-victims-directive-no-657-2013/",
+    "canonical": "https://justice.gov.et/am/directives/emergency-medical-service-implementation-for-vehicle-accident-victims-directive-no-657-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/09/Emergency-Medical-Service-Implementation-for-Vehicle-Accident-Victims-Directive-No.-657-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Healthcare Services",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      36327,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/09/Emergency-Medical-Service-Implementation-for-Vehicle-Accident-Victims-Directive-No.-657-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/7404-emergency-medical-service-implementation-for-vehicle-acciden/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2120793,
+    "sha256": "cc452597870b049505489f9c6f1c078d78f34c2f59e3950afbfb8b1d025c3208"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7404,
+    "path": "/directives/emergency-medical-service-implementation-for-vehicle-accident-victims-directive-no-657-2013/",
+    "featured_media": 13778,
+    "modified": "2025-04-18T11:44:41"
+  },
+  "paths": {
+    "dir": "directives/2013/7404-emergency-medical-service-implementation-for-vehicle-acciden",
+    "pdf": "directives/2013/7404-emergency-medical-service-implementation-for-vehicle-acciden/source.pdf",
+    "metadata": "directives/2013/7404-emergency-medical-service-implementation-for-vehicle-acciden/metadata.json",
+    "text": "directives/2013/7404-emergency-medical-service-implementation-for-vehicle-acciden/text.txt",
+    "content": "directives/2013/7404-emergency-medical-service-implementation-for-vehicle-acciden/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:23.842Z",
+  "content": {
+    "file": "directives/2013/7404-emergency-medical-service-implementation-for-vehicle-acciden/content.txt",
+    "chars": 347
+  }
+}

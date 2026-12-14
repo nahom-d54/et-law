@@ -1,0 +1,66 @@
+{
+  "id": 1631,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Opal Waste Product (Directive No. 278/2013)",
+    "am": "የኦፓል ተረፈ ምርት (መመሪያ ቁጥር 278/2013)"
+  },
+  "document_number": "278/2013",
+  "date": "2015-04-09",
+  "date_ethiopian": "ሚያዝያ 1፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/opal-waste-product-directive-no-278-2013/",
+    "canonical": "https://justice.gov.et/am/directives/opal-waste-product-directive-no-278-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/04/Opal-Waste-Product-Directive-No.-278-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Mining & Natural Resources",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4507,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/04/Opal-Waste-Product-Directive-No.-278-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/1631-opal-waste-product-directive-no-278-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3138713,
+    "sha256": "399f96fe61d5d4de0f679e3efda6dce5e7c2f674ef4e9a1661803cc16f394436"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1631,
+    "path": "/directives/opal-waste-product-directive-no-278-2013/",
+    "featured_media": 24889,
+    "modified": "2025-04-12T00:13:55"
+  },
+  "paths": {
+    "dir": "directives/2015/1631-opal-waste-product-directive-no-278-2013",
+    "pdf": "directives/2015/1631-opal-waste-product-directive-no-278-2013/source.pdf",
+    "metadata": "directives/2015/1631-opal-waste-product-directive-no-278-2013/metadata.json",
+    "text": "directives/2015/1631-opal-waste-product-directive-no-278-2013/text.txt",
+    "content": "directives/2015/1631-opal-waste-product-directive-no-278-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:10.005Z",
+  "content": {
+    "file": "directives/2015/1631-opal-waste-product-directive-no-278-2013/content.txt",
+    "chars": 850
+  }
+}

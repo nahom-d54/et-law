@@ -1,0 +1,66 @@
+{
+  "id": 6275,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for the Improvement of Warehouse Representatives' Operation and Control Procedures in the Commodity Market (Directive No. 546/2013)",
+    "am": "የምርት ገበያ የመጋዘን ወኪሎች የአሠራርና የቁጥጥር መመሪያን ለማሻሻል የወጣ (መመሪያ ቁጥር 546/2013)"
+  },
+  "document_number": "546/2013",
+  "date": "2014-07-19",
+  "date_ethiopian": "ሐምሌ 12፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-the-improvement-of-warehouse-representatives-operation-and-control-procedures-in-the-commodity-market-directive-no-546-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-the-improvement-of-warehouse-representatives-operation-and-control-procedures-in-the-commodity-market-directive-no-546-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/07/Directive-for-the-Improvement-of-Warehouse-Representatives-Operation-and-Control-Procedures-in-the-Commodity-Market-Directive-No.-546-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/07/Directive-for-the-Improvement-of-Warehouse-Representatives-Operation-and-Control-Procedures-in-the-Commodity-Market-Directive-No.-546-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2014/6275-directive-for-the-improvement-of-warehouse-representatives-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 419219,
+    "sha256": "95f04bc56ca4e37c096c5ac07b4bf55cc3860586b3e308b0313042323d8eb79e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6275,
+    "path": "/directives/directive-for-the-improvement-of-warehouse-representatives-operation-and-control-procedures-in-the-commodity-market-directive-no-546-2013/",
+    "featured_media": 33771,
+    "modified": "2025-05-10T19:44:53"
+  },
+  "paths": {
+    "dir": "directives/2014/6275-directive-for-the-improvement-of-warehouse-representatives-o",
+    "pdf": "directives/2014/6275-directive-for-the-improvement-of-warehouse-representatives-o/source.pdf",
+    "metadata": "directives/2014/6275-directive-for-the-improvement-of-warehouse-representatives-o/metadata.json",
+    "text": "directives/2014/6275-directive-for-the-improvement-of-warehouse-representatives-o/text.txt",
+    "content": "directives/2014/6275-directive-for-the-improvement-of-warehouse-representatives-o/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:55.196Z",
+  "content": {
+    "file": "directives/2014/6275-directive-for-the-improvement-of-warehouse-representatives-o/content.txt",
+    "chars": 226
+  }
+}

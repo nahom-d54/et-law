@@ -1,0 +1,66 @@
+{
+  "id": 8605,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Transportation of Hazardous Goods Directive No. 691/2013",
+    "am": "የአደገኛ ዕቃዎች ማጓጓዣ መመሪያ ቁጥር 691/2013"
+  },
+  "document_number": "691/2013",
+  "date": "2014-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/transportation-of-hazardous-goods-directive-no-691-2013/",
+    "canonical": "https://justice.gov.et/am/directives/transportation-of-hazardous-goods-directive-no-691-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/05/Transportation-of-Hazardous-Goods-Directive-No.-691-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Safety & Security",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4556,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/05/Transportation-of-Hazardous-Goods-Directive-No.-691-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2014/8605-transportation-of-hazardous-goods-directive-no-691-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7369824,
+    "sha256": "517ff2289c49a1dd60054df90debc5bd312d4820ac8ca90fe1473e79f1f3a52c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8605,
+    "path": "/directives/transportation-of-hazardous-goods-directive-no-691-2013/",
+    "featured_media": 34662,
+    "modified": "2025-05-14T11:31:54"
+  },
+  "paths": {
+    "dir": "directives/2014/8605-transportation-of-hazardous-goods-directive-no-691-2013",
+    "pdf": "directives/2014/8605-transportation-of-hazardous-goods-directive-no-691-2013/source.pdf",
+    "metadata": "directives/2014/8605-transportation-of-hazardous-goods-directive-no-691-2013/metadata.json",
+    "text": "directives/2014/8605-transportation-of-hazardous-goods-directive-no-691-2013/text.txt",
+    "content": "directives/2014/8605-transportation-of-hazardous-goods-directive-no-691-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:46.532Z",
+  "content": {
+    "file": "directives/2014/8605-transportation-of-hazardous-goods-directive-no-691-2013/content.txt",
+    "chars": 345
+  }
+}

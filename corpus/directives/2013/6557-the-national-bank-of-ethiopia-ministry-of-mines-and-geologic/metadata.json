@@ -1,0 +1,66 @@
+{
+  "id": 6557,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The National Bank of Ethiopia, Ministry of Mines and Geological Survey of Ethiopia Have Revised the Joint Operating on Gold Procurement and Delivery (Directive No. 635/2013)",
+    "am": "የኢትዮጵያ ብሔራዊ ባንክ፣ የማዕድን ማኒስቴር እና የኢትዮጵያ ጂኦሎጂካል ሰርቬይ በወርቅ ግዥና ርክክብ ሂደት የተሻሻለ የጋራ የአሰራር መመሪያ ቁጥር 635/2013"
+  },
+  "document_number": "635/2013",
+  "date": "2013-04-12",
+  "date_ethiopian": "ሚያዚያ 4፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-national-bank-of-ethiopia-ministry-of-mines-and-geological-survey-of-ethiopia-have-revised-the-joint-operating-on-gold-procurement-and-delivery-directive-no-635-2013/",
+    "canonical": "https://justice.gov.et/am/directives/the-national-bank-of-ethiopia-ministry-of-mines-and-geological-survey-of-ethiopia-have-revised-the-joint-operating-on-gold-procurement-and-delivery-directive-no-635-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/04/The-National-Bank-of-Ethiopia-Ministry-of-Mines-and-Geological-Survey-of-Ethiopia-Have-Revised-the-Joint-Operating-on-Gold-Procurement-and-Delivery-Directive-No.-635-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Mining & Natural Resources",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4507,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/04/The-National-Bank-of-Ethiopia-Ministry-of-Mines-and-Geological-Survey-of-Ethiopia-Have-Revised-the-Joint-Operating-on-Gold-Procurement-and-Delivery-Directive-No.-635-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/6557-the-national-bank-of-ethiopia-ministry-of-mines-and-geologic/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1016009,
+    "sha256": "9730227698de137bd9d4f55ace62d939e821e5021826cacc120d9655b43f9198"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6557,
+    "path": "/directives/the-national-bank-of-ethiopia-ministry-of-mines-and-geological-survey-of-ethiopia-have-revised-the-joint-operating-on-gold-procurement-and-delivery-directive-no-635-2013/",
+    "featured_media": 13769,
+    "modified": "2025-04-04T05:32:23"
+  },
+  "paths": {
+    "dir": "directives/2013/6557-the-national-bank-of-ethiopia-ministry-of-mines-and-geologic",
+    "pdf": "directives/2013/6557-the-national-bank-of-ethiopia-ministry-of-mines-and-geologic/source.pdf",
+    "metadata": "directives/2013/6557-the-national-bank-of-ethiopia-ministry-of-mines-and-geologic/metadata.json",
+    "text": "directives/2013/6557-the-national-bank-of-ethiopia-ministry-of-mines-and-geologic/text.txt",
+    "content": "directives/2013/6557-the-national-bank-of-ethiopia-ministry-of-mines-and-geologic/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:14.880Z",
+  "content": {
+    "file": "directives/2013/6557-the-national-bank-of-ethiopia-ministry-of-mines-and-geologic/content.txt",
+    "chars": 1057
+  }
+}

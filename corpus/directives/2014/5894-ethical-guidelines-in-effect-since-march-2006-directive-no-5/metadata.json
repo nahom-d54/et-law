@@ -1,0 +1,64 @@
+{
+  "id": 5894,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethical Guidelines in Effect Since March 2006 (Directive No. 578/2013)",
+    "am": "ከመጋቢት 2006 ዓ.ም ጀምሮ በስራ ላይ የዋለ የሥነ-ምግባር መመሪያ ቁጥር 578/2013"
+  },
+  "document_number": "578/2013",
+  "date": "2014-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethical-guidelines-in-effect-since-march-2006-directive-no-578-2013/",
+    "canonical": "https://justice.gov.et/am/directives/ethical-guidelines-in-effect-since-march-2006-directive-no-578-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/03/Ethical-Guidelines-in-Effect-Since-March-2006-Directive-No.-578-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/03/Ethical-Guidelines-in-Effect-Since-March-2006-Directive-No.-578-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2014/5894-ethical-guidelines-in-effect-since-march-2006-directive-no-5/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 523173,
+    "sha256": "034941e5903ae455b964581163fe01cabf18ca363a0ea7d406dfe3c5e97a5a71"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5894,
+    "path": "/directives/ethical-guidelines-in-effect-since-march-2006-directive-no-578-2013/",
+    "featured_media": 33808,
+    "modified": "2025-05-10T21:09:39"
+  },
+  "paths": {
+    "dir": "directives/2014/5894-ethical-guidelines-in-effect-since-march-2006-directive-no-5",
+    "pdf": "directives/2014/5894-ethical-guidelines-in-effect-since-march-2006-directive-no-5/source.pdf",
+    "metadata": "directives/2014/5894-ethical-guidelines-in-effect-since-march-2006-directive-no-5/metadata.json",
+    "text": "directives/2014/5894-ethical-guidelines-in-effect-since-march-2006-directive-no-5/text.txt",
+    "content": "directives/2014/5894-ethical-guidelines-in-effect-since-march-2006-directive-no-5/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:45.360Z",
+  "content": {
+    "file": "directives/2014/5894-ethical-guidelines-in-effect-since-march-2006-directive-no-5/content.txt",
+    "chars": 586
+  }
+}

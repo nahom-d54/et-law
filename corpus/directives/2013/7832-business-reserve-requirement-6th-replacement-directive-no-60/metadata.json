@@ -1,0 +1,64 @@
+{
+  "id": 7832,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Business Reserve Requirement (6th Replacement) (Directive No. 600/2021)",
+    "am": "የንግድ ቦታ ማስያዝ መስፈርት (6ኛ ምትክ) (መመሪያ ቁጥር 600/2021)"
+  },
+  "document_number": "600/2021",
+  "date": "2013-03-01",
+  "date_ethiopian": "የካቲት 22፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/business-reserve-requirement-6th-replacement-directive-no-600-2021/",
+    "canonical": "https://justice.gov.et/am/directives/business-reserve-requirement-6th-replacement-directive-no-600-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/03/600-Reserve-Requirement-Directives-No.600-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment Law & Policy"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4596,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/03/600-Reserve-Requirement-Directives-No.600-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2013/7832-business-reserve-requirement-6th-replacement-directive-no-60/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 261903,
+    "sha256": "ef8e1b19c0671a267107835aaeebf42b5873644d89ca413e5af95809ea626a8d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 7832,
+    "path": "/directives/business-reserve-requirement-6th-replacement-directive-no-600-2021/",
+    "featured_media": 33836,
+    "modified": "2025-05-10T23:47:07"
+  },
+  "paths": {
+    "dir": "directives/2013/7832-business-reserve-requirement-6th-replacement-directive-no-60",
+    "pdf": "directives/2013/7832-business-reserve-requirement-6th-replacement-directive-no-60/source.pdf",
+    "metadata": "directives/2013/7832-business-reserve-requirement-6th-replacement-directive-no-60/metadata.json",
+    "text": "directives/2013/7832-business-reserve-requirement-6th-replacement-directive-no-60/text.txt",
+    "content": "directives/2013/7832-business-reserve-requirement-6th-replacement-directive-no-60/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:05.883Z",
+  "content": {
+    "file": "directives/2013/7832-business-reserve-requirement-6th-replacement-directive-no-60/content.txt",
+    "chars": 669
+  }
+}

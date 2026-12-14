@@ -1,0 +1,66 @@
+{
+  "id": 1558,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Improve the Accounting Guidelines in Federal Government Agencies (Directive No. 205/2013)",
+    "am": "የፌዴራል የመንግሥት መስሪያ ቤቶች የሂሣብ አያያዝ ለማሻሻል የወጣ መመሪያ ቁጥር 205/2013"
+  },
+  "document_number": "205/2013",
+  "date": "2015-10-01",
+  "date_ethiopian": "መስከረም 20፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/improve-accounting-in-federal-government-agencies-directive-no-205-2013/",
+    "canonical": "https://justice.gov.et/am/directives/improve-accounting-in-federal-government-agencies-directive-no-205-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/10/Guidelines-Issued-to-Improve-the-Accounting-Guidelines-in-Federal-Government-Agencies-Directive-No.-205-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Finance & Budgeting"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4510,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/10/Guidelines-Issued-to-Improve-the-Accounting-Guidelines-in-Federal-Government-Agencies-Directive-No.-205-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/1558-improve-accounting-in-federal-government-agencies-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 537609,
+    "sha256": "18da4c11aa88c142eda4316299009f9e9c4182b3ec2efc14c5dba028d3950771"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1558,
+    "path": "/directives/improve-accounting-in-federal-government-agencies-directive-no-205-2013/",
+    "featured_media": 23942,
+    "modified": "2025-04-10T13:05:53"
+  },
+  "paths": {
+    "dir": "directives/2015/1558-improve-accounting-in-federal-government-agencies-directive",
+    "pdf": "directives/2015/1558-improve-accounting-in-federal-government-agencies-directive/source.pdf",
+    "metadata": "directives/2015/1558-improve-accounting-in-federal-government-agencies-directive/metadata.json",
+    "text": "directives/2015/1558-improve-accounting-in-federal-government-agencies-directive/text.txt",
+    "content": "directives/2015/1558-improve-accounting-in-federal-government-agencies-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:16.917Z",
+  "content": {
+    "file": "directives/2015/1558-improve-accounting-in-federal-government-agencies-directive/content.txt",
+    "chars": 175
+  }
+}

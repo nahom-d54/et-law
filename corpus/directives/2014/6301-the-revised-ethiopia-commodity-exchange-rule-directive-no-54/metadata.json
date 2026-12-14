@@ -1,0 +1,64 @@
+{
+  "id": 6301,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Revised Ethiopia Commodity Exchange Rule (Directive No. 549/2013)",
+    "am": "የተሻሻለው የኢትዮጵያ ምርት ገበያ ደንብ (መመሪያ ቁጥር 549/2013)"
+  },
+  "document_number": "549/2013",
+  "date": "2014-02-23",
+  "date_ethiopian": "ጥቅምት 13፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-revised-ethiopia-commodity-exchange-rule-directive-no-549-2013/",
+    "canonical": "https://justice.gov.et/am/directives/the-revised-ethiopia-commodity-exchange-rule-directive-no-549-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/02/The-Revised-Ethiopia-Commodity-Exchange-Rule-Directive-No.-549-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4491,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/02/The-Revised-Ethiopia-Commodity-Exchange-Rule-Directive-No.-549-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2014/6301-the-revised-ethiopia-commodity-exchange-rule-directive-no-54/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1244890,
+    "sha256": "466e0711b73850fb9812f97a2da2cb2ce3c478c855cee5940abae05c34472858"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6301,
+    "path": "/directives/the-revised-ethiopia-commodity-exchange-rule-directive-no-549-2013/",
+    "featured_media": 33775,
+    "modified": "2025-05-10T19:50:58"
+  },
+  "paths": {
+    "dir": "directives/2014/6301-the-revised-ethiopia-commodity-exchange-rule-directive-no-54",
+    "pdf": "directives/2014/6301-the-revised-ethiopia-commodity-exchange-rule-directive-no-54/source.pdf",
+    "metadata": "directives/2014/6301-the-revised-ethiopia-commodity-exchange-rule-directive-no-54/metadata.json",
+    "text": "directives/2014/6301-the-revised-ethiopia-commodity-exchange-rule-directive-no-54/text.txt",
+    "content": "directives/2014/6301-the-revised-ethiopia-commodity-exchange-rule-directive-no-54/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:42.485Z",
+  "content": {
+    "file": "directives/2014/6301-the-revised-ethiopia-commodity-exchange-rule-directive-no-54/content.txt",
+    "chars": 60
+  }
+}

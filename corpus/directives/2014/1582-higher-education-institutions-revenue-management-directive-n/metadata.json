@@ -1,0 +1,70 @@
+{
+  "id": 1582,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Internal Revenue Management of Higher Education Institutions (Directive No. 229/2013)",
+    "am": "የከፍተኛ ትምህርት ተቋማት የውስጥ ገቢ አስተዳደር መመሪያ ቁጥር 229/2013"
+  },
+  "document_number": "229/2013",
+  "date": "2014-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/higher-education-institutions-revenue-management-directive-no-229-2013/",
+    "canonical": "https://justice.gov.et/am/directives/higher-education-institutions-revenue-management-directive-no-229-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/07/Internal-Revenue-Management-of-Higher-Education-Institutions-Directive-No.-229-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Training",
+      "Financial Management",
+      "Revenue",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4590,
+      4883,
+      4239,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/07/Internal-Revenue-Management-of-Higher-Education-Institutions-Directive-No.-229-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1582-higher-education-institutions-revenue-management-directive-n/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 600291,
+    "sha256": "198e80be02efc959352ff58920a7f162379f582fe006518bee35dbb060435cd4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1582,
+    "path": "/directives/higher-education-institutions-revenue-management-directive-no-229-2013/",
+    "featured_media": 24004,
+    "modified": "2025-04-10T16:30:05"
+  },
+  "paths": {
+    "dir": "directives/2014/1582-higher-education-institutions-revenue-management-directive-n",
+    "pdf": "directives/2014/1582-higher-education-institutions-revenue-management-directive-n/source.pdf",
+    "metadata": "directives/2014/1582-higher-education-institutions-revenue-management-directive-n/metadata.json",
+    "text": "directives/2014/1582-higher-education-institutions-revenue-management-directive-n/text.txt",
+    "content": "directives/2014/1582-higher-education-institutions-revenue-management-directive-n/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:52.395Z",
+  "content": {
+    "file": "directives/2014/1582-higher-education-institutions-revenue-management-directive-n/content.txt",
+    "chars": 289
+  }
+}

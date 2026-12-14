@@ -1,0 +1,66 @@
+{
+  "id": 8600,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Implementation of Level Provision Standards and Professional Competency Verification for Domestic Cargo Transport Operators (Directive No. 688/2013)",
+    "am": "የሀገር ውስጥ የጭነት ትራንስፖርት ኦፕሬተር የደረጃ አሰጣጥ መስፈርትና የሙያ ብቃት ማረጋገጫ የአፈፃፀም መመሪያ ቁጥር 688/2013"
+  },
+  "document_number": "688/2013",
+  "date": "2013-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-implementation-of-level-provision-standards-and-professional-competency-verification-for-domestic-cargo-transport-operators-directive-no-688-2013/",
+    "canonical": "https://justice.gov.et/am/directives/the-implementation-of-level-provision-standards-and-professional-competency-verification-for-domestic-cargo-transport-operators-directive-no-688-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/10/The-Implementation-of-Level-Provision-Standards-and-Professional-Competency-Verification-for-Domestic-Cargo-Transport-Operators-Directive-No.-688-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Quality Control & Standards",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5398,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/10/The-Implementation-of-Level-Provision-Standards-and-Professional-Competency-Verification-for-Domestic-Cargo-Transport-Operators-Directive-No.-688-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/8600-the-implementation-of-level-provision-standards-and-professi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2170123,
+    "sha256": "6388eab5db3b0e03da93760f1b13ea5b6cfdb71dab3f6b5be331e8ef9b101d7a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8600,
+    "path": "/directives/the-implementation-of-level-provision-standards-and-professional-competency-verification-for-domestic-cargo-transport-operators-directive-no-688-2013/",
+    "featured_media": 34655,
+    "modified": "2025-05-14T11:23:32"
+  },
+  "paths": {
+    "dir": "directives/2013/8600-the-implementation-of-level-provision-standards-and-professi",
+    "pdf": "directives/2013/8600-the-implementation-of-level-provision-standards-and-professi/source.pdf",
+    "metadata": "directives/2013/8600-the-implementation-of-level-provision-standards-and-professi/metadata.json",
+    "text": "directives/2013/8600-the-implementation-of-level-provision-standards-and-professi/text.txt",
+    "content": "directives/2013/8600-the-implementation-of-level-provision-standards-and-professi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:32.047Z",
+  "content": {
+    "file": "directives/2013/8600-the-implementation-of-level-provision-standards-and-professi/content.txt",
+    "chars": 1169
+  }
+}

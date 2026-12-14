@@ -1,0 +1,64 @@
+{
+  "id": 6700,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Additional Directive on the Registration of Trademarks (Directive No. 641/2013)",
+    "am": "የንግድ ምልክትን ለመመዝገብ የወጣ ተጨማሪ መመሪያ (መመሪያ ቁጥር 641/2013)"
+  },
+  "document_number": "641/2013",
+  "date": "2013-12-30",
+  "date_ethiopian": "ታህሳስ 21፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/additional-directive-on-the-registration-of-trademarks-directive-no-641-2013/",
+    "canonical": "https://justice.gov.et/am/directives/additional-directive-on-the-registration-of-trademarks-directive-no-641-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/12/Additional-Directive-on-the-Registration-of-Trademarks-Directive-No.-641-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Intellectual Property (Patents, Trademarks, Copyrights)"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4489,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/12/Additional-Directive-on-the-Registration-of-Trademarks-Directive-No.-641-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2013/6700-additional-directive-on-the-registration-of-trademarks-direc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 388697,
+    "sha256": "b0c6cae78aca6599cdd579d4edce496d4d297dbca2fd79b86dfbb4adcff76bab"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 6700,
+    "path": "/directives/additional-directive-on-the-registration-of-trademarks-directive-no-641-2013/",
+    "featured_media": 33952,
+    "modified": "2025-05-11T15:16:41"
+  },
+  "paths": {
+    "dir": "directives/2013/6700-additional-directive-on-the-registration-of-trademarks-direc",
+    "pdf": "directives/2013/6700-additional-directive-on-the-registration-of-trademarks-direc/source.pdf",
+    "metadata": "directives/2013/6700-additional-directive-on-the-registration-of-trademarks-direc/metadata.json",
+    "text": "directives/2013/6700-additional-directive-on-the-registration-of-trademarks-direc/text.txt",
+    "content": "directives/2013/6700-additional-directive-on-the-registration-of-trademarks-direc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:39.271Z",
+  "content": {
+    "file": "directives/2013/6700-additional-directive-on-the-registration-of-trademarks-direc/content.txt",
+    "chars": 866
+  }
+}

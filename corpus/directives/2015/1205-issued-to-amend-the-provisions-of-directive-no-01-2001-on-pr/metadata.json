@@ -1,0 +1,64 @@
+{
+  "id": 1205,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Issued to Amend the Provisions of Directive No. 01/2001 on Private Medical Services (Directive No. 59/2013)",
+    "am": "በመመሪያ ቁጥር 01/2001 ስለ ግል ህክምና አገልግሎት አሰጣጥ የተደነገጉትን ለማሻሻል የወጣ መመሪያ ቁጥር 59/2013"
+  },
+  "document_number": "59/2013",
+  "date": "2015-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issued-to-amend-the-provisions-of-directive-no-01-2001-on-private-medical-services-directive-no-59-2013/",
+    "canonical": "https://justice.gov.et/am/directives/issued-to-amend-the-provisions-of-directive-no-01-2001-on-private-medical-services-directive-no-59-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/05/Issued-to-Amend-the-Provisions-of-Directive-No.-01-2001-on-Private-Medical-Services-Directive-No.-59-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Healthcare Services"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      36327,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/05/Issued-to-Amend-the-Provisions-of-Directive-No.-01-2001-on-Private-Medical-Services-Directive-No.-59-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2015/1205-issued-to-amend-the-provisions-of-directive-no-01-2001-on-pr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2719768,
+    "sha256": "8147cf95759c9024daed47edc14760c680e00be4d69021fcd4fdfc6eff2abef8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1205,
+    "path": "/directives/issued-to-amend-the-provisions-of-directive-no-01-2001-on-private-medical-services-directive-no-59-2013/",
+    "featured_media": 33287,
+    "modified": "2025-05-07T20:59:44"
+  },
+  "paths": {
+    "dir": "directives/2015/1205-issued-to-amend-the-provisions-of-directive-no-01-2001-on-pr",
+    "pdf": "directives/2015/1205-issued-to-amend-the-provisions-of-directive-no-01-2001-on-pr/source.pdf",
+    "metadata": "directives/2015/1205-issued-to-amend-the-provisions-of-directive-no-01-2001-on-pr/metadata.json",
+    "text": "directives/2015/1205-issued-to-amend-the-provisions-of-directive-no-01-2001-on-pr/text.txt",
+    "content": "directives/2015/1205-issued-to-amend-the-provisions-of-directive-no-01-2001-on-pr/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:11.802Z",
+  "content": {
+    "file": "directives/2015/1205-issued-to-amend-the-provisions-of-directive-no-01-2001-on-pr/content.txt",
+    "chars": 944
+  }
+}

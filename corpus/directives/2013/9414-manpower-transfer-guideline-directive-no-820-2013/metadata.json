@@ -1,0 +1,64 @@
+{
+  "id": 9414,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Manpower Transfer Guideline (Directive No. 820/2013)",
+    "am": "የሰው ኃይል የዝውውር መመሪያ ቁጥር 820/2013"
+  },
+  "document_number": "820/2013",
+  "date": "2013-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2005",
+  "ethiopian_year": 2005,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/manpower-transfer-guideline-directive-no-820-2013/",
+    "canonical": "https://justice.gov.et/am/directives/manpower-transfer-guideline-directive-no-820-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2013/05/820-%E1%8B%A8%E1%88%B0%E1%8B%8D-%E1%8A%83%E1%8B%AD%E1%88%8D-%E1%8B%A8%E1%8B%9D%E1%8B%8D%E1%8B%8D%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB1-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2013/05/820-%E1%8B%A8%E1%88%B0%E1%8B%8D-%E1%8A%83%E1%8B%AD%E1%88%8D-%E1%8B%A8%E1%8B%9D%E1%8B%8D%E1%8B%8D%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB1-1.pdf",
+    "source": "catalog",
+    "file": "directives/2013/9414-manpower-transfer-guideline-directive-no-820-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 356943,
+    "sha256": "601e8ee9344300edea091c4cd09ef7ea58fdb9a3652a72c8ff61450449c100b9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9414,
+    "path": "/directives/manpower-transfer-guideline-directive-no-820-2013/",
+    "featured_media": 33933,
+    "modified": "2025-05-11T14:34:50"
+  },
+  "paths": {
+    "dir": "directives/2013/9414-manpower-transfer-guideline-directive-no-820-2013",
+    "pdf": "directives/2013/9414-manpower-transfer-guideline-directive-no-820-2013/source.pdf",
+    "metadata": "directives/2013/9414-manpower-transfer-guideline-directive-no-820-2013/metadata.json",
+    "text": "directives/2013/9414-manpower-transfer-guideline-directive-no-820-2013/text.txt",
+    "content": "directives/2013/9414-manpower-transfer-guideline-directive-no-820-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:15.248Z",
+  "content": {
+    "file": "directives/2013/9414-manpower-transfer-guideline-directive-no-820-2013/content.txt",
+    "chars": 1045
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1662,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Minimum Capital Requirement (Directive No. 305/2020)",
+    "am": "ዝቅተኛ የካፒታል መስፈርት (መመሪያ ቁጥር 305/2020)"
+  },
+  "document_number": "305/2020",
+  "date": "2015-01-26",
+  "date_ethiopian": "ጥር 18፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/minimum-capital-requirement-directive-no-305-2020/",
+    "canonical": "https://justice.gov.et/am/directives/minimum-capital-requirement-directive-no-305-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/01/Minimum-Capital-Requirement-Directive-No.-305-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4491,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/01/Minimum-Capital-Requirement-Directive-No.-305-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2015/1662-minimum-capital-requirement-directive-no-305-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2569265,
+    "sha256": "386b6a73787ee766ea1ba794359bdc57772dd69cfbc513dc498290f4717401f6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1662,
+    "path": "/directives/minimum-capital-requirement-directive-no-305-2020/",
+    "featured_media": 25117,
+    "modified": "2025-04-12T11:07:20"
+  },
+  "paths": {
+    "dir": "directives/2015/1662-minimum-capital-requirement-directive-no-305-2020",
+    "pdf": "directives/2015/1662-minimum-capital-requirement-directive-no-305-2020/source.pdf",
+    "metadata": "directives/2015/1662-minimum-capital-requirement-directive-no-305-2020/metadata.json",
+    "text": "directives/2015/1662-minimum-capital-requirement-directive-no-305-2020/text.txt",
+    "content": "directives/2015/1662-minimum-capital-requirement-directive-no-305-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:05.275Z",
+  "content": {
+    "file": "directives/2015/1662-minimum-capital-requirement-directive-no-305-2020/content.txt",
+    "chars": 644
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 5334,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Use and Management of the National Science and Technology Research Council's Research Support Budget (Directive No. 565/2013)",
+    "am": "የብሔራዊ ሳይንስና ቴክኖሎጂ ምርምር ካውንስል የምርምር ድጋፍ በጀት አጠቃቀምና አስተዳደር አሰራር መመሪያ ቁጥር 565/2013"
+  },
+  "document_number": "565/2013",
+  "date": "2014-10-11",
+  "date_ethiopian": "ጥቅምት 1፥ 2008",
+  "ethiopian_year": 2008,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-use-and-management-of-the-national-science-and-technology-research-councils-research-support-budget-directive-no-565-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-use-and-management-of-the-national-science-and-technology-research-councils-research-support-budget-directive-no-565-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/10/Guidelines-for-the-Use-and-Management-of-the-National-Science-and-Technology-Research-Councils-Research-Support-Budget-Directive-No.-565-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4883,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/10/Guidelines-for-the-Use-and-Management-of-the-National-Science-and-Technology-Research-Councils-Research-Support-Budget-Directive-No.-565-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2014/5334-guidelines-for-the-use-and-management-of-the-national-scienc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 634275,
+    "sha256": "3be34f40c0d1cd6386086a7af6be6befc522c89c622c03bea8fa4307184fa0e7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 5334,
+    "path": "/directives/guidelines-for-the-use-and-management-of-the-national-science-and-technology-research-councils-research-support-budget-directive-no-565-2013/",
+    "featured_media": 33795,
+    "modified": "2025-05-10T20:46:10"
+  },
+  "paths": {
+    "dir": "directives/2014/5334-guidelines-for-the-use-and-management-of-the-national-scienc",
+    "pdf": "directives/2014/5334-guidelines-for-the-use-and-management-of-the-national-scienc/source.pdf",
+    "metadata": "directives/2014/5334-guidelines-for-the-use-and-management-of-the-national-scienc/metadata.json",
+    "text": "directives/2014/5334-guidelines-for-the-use-and-management-of-the-national-scienc/text.txt",
+    "content": "directives/2014/5334-guidelines-for-the-use-and-management-of-the-national-scienc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:59.636Z",
+  "content": {
+    "file": "directives/2014/5334-guidelines-for-the-use-and-management-of-the-national-scienc/content.txt",
+    "chars": 1801
+  }
+}

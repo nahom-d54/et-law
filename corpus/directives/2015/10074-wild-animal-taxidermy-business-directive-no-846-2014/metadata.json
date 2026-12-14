@@ -1,0 +1,66 @@
+{
+  "id": 10074,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Wild Animal Taxidermy Business (Directive No. 846/2014)",
+    "am": "የዱር እንስሳት የታክሲ ደርሚ ንግድ (መመሪያ ቁጥር 846/2014)"
+  },
+  "document_number": "846/2014",
+  "date": "2015-10-11",
+  "date_ethiopian": "ሰኔ 1፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/wild-animal-taxidermy-business-directive-no-846-2014/",
+    "canonical": "https://justice.gov.et/am/directives/wild-animal-taxidermy-business-directive-no-846-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/10/Wild-Animal-Taxidermy-Business-Directive-No.-846-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Forestry & Wildlife Conservation",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4477,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/10/Wild-Animal-Taxidermy-Business-Directive-No.-846-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2015/10074-wild-animal-taxidermy-business-directive-no-846-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 458851,
+    "sha256": "ef8b71d690cd0a60335a1ab5bf5b0a8c1e84e604bb8032381e65b4d3cdae4c6a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10074,
+    "path": "/directives/wild-animal-taxidermy-business-directive-no-846-2014/",
+    "featured_media": 33904,
+    "modified": "2025-05-11T12:28:15"
+  },
+  "paths": {
+    "dir": "directives/2015/10074-wild-animal-taxidermy-business-directive-no-846-2014",
+    "pdf": "directives/2015/10074-wild-animal-taxidermy-business-directive-no-846-2014/source.pdf",
+    "metadata": "directives/2015/10074-wild-animal-taxidermy-business-directive-no-846-2014/metadata.json",
+    "text": "directives/2015/10074-wild-animal-taxidermy-business-directive-no-846-2014/text.txt",
+    "content": "directives/2015/10074-wild-animal-taxidermy-business-directive-no-846-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:17.024Z",
+  "content": {
+    "file": "directives/2015/10074-wild-animal-taxidermy-business-directive-no-846-2014/content.txt",
+    "chars": 592
+  }
+}

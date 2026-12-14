@@ -1,0 +1,66 @@
+{
+  "id": 1501,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Procedures of the Customs Complaints Investigation Department Directive No. 148/2013",
+    "am": "የጉምሩክ ጉዳዮች አቤቱታ አጣሪ የስራ ክፍል አሰራርን ለመወሰን የወጣ መመሪያ ቁጥር 148/2013"
+  },
+  "document_number": "148/2013",
+  "date": "2015-04-09",
+  "date_ethiopian": "ሚያዝያ 1፥  2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/procedures-of-the-customs-complaints-investigation-department-directive-no-148-2013/",
+    "canonical": "https://justice.gov.et/am/directives/procedures-of-the-customs-complaints-investigation-department-directive-no-148-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/04/Procedures-of-the-Customs-Complaints-Investigation-Department-Directive-No.-148-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/04/Procedures-of-the-Customs-Complaints-Investigation-Department-Directive-No.-148-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2015/1501-procedures-of-the-customs-complaints-investigation-departmen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 19240225,
+    "sha256": "42c18051103614275113b6491455a5816a92fd798923a4a9cef071b4bd3ba6ce"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1501,
+    "path": "/directives/procedures-of-the-customs-complaints-investigation-department-directive-no-148-2013/",
+    "featured_media": 11540,
+    "modified": "2025-04-03T04:30:33"
+  },
+  "paths": {
+    "dir": "directives/2015/1501-procedures-of-the-customs-complaints-investigation-departmen",
+    "pdf": "directives/2015/1501-procedures-of-the-customs-complaints-investigation-departmen/source.pdf",
+    "metadata": "directives/2015/1501-procedures-of-the-customs-complaints-investigation-departmen/metadata.json",
+    "text": "directives/2015/1501-procedures-of-the-customs-complaints-investigation-departmen/text.txt",
+    "content": "directives/2015/1501-procedures-of-the-customs-complaints-investigation-departmen/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:09.790Z",
+  "content": {
+    "file": "directives/2015/1501-procedures-of-the-customs-complaints-investigation-departmen/content.txt",
+    "chars": 640
+  }
+}

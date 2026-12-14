@@ -1,0 +1,64 @@
+{
+  "id": 1756,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued Regarding the Management of Work Experience of Employees Who Have Improved Their Education Level to a Degree Level While Serving in Secretarial Positions (Directive No. 398/2013)",
+    "am": "በፀሀፊነት ሴክሬታሪ የሥራ መደቦች ሲያገለግሉ ቆይተው የትምህርት ደረጃቸውን በዲግሪ ደረጃ ያሻሻሉ ሰራተኞች የስራ ልምድ አያያዝን በተመለከተ የወጣ መመሪያ ቁጥር 398/2013"
+  },
+  "document_number": "398/2013",
+  "date": "2014-11-04",
+  "date_ethiopian": "ጥቅምት 25፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-regarding-the-management-of-work-experience-of-employees-who-have-improved-their-education-level-to-a-degree-level-while-serving-in-secretarial-positions-directive-no-398-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-regarding-the-management-of-work-experience-of-employees-who-have-improved-their-education-level-to-a-degree-level-while-serving-in-secretarial-positions-directive-no-398-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/11/Guidelines-Issued-Regarding-the-Management-of-Work-Experience-of-Employees-Who-Have-Improved-Their-Education-Level-to-a-Degree-Level-While-Serving-in-Secretarial-Positions-Directive-No.-398-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4455,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/11/Guidelines-Issued-Regarding-the-Management-of-Work-Experience-of-Employees-Who-Have-Improved-Their-Education-Level-to-a-Degree-Level-While-Serving-in-Secretarial-Positions-Directive-No.-398-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1756-guidelines-issued-regarding-the-management-of-work-experienc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 130664,
+    "sha256": "41a88d5c4f672e01137b13ae074d72f735158c35d72d8c3f348eab5a642ec477"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1756,
+    "path": "/directives/guidelines-issued-regarding-the-management-of-work-experience-of-employees-who-have-improved-their-education-level-to-a-degree-level-while-serving-in-secretarial-positions-directive-no-398-2013/",
+    "featured_media": 13741,
+    "modified": "2025-04-03T05:38:18"
+  },
+  "paths": {
+    "dir": "directives/2014/1756-guidelines-issued-regarding-the-management-of-work-experienc",
+    "pdf": "directives/2014/1756-guidelines-issued-regarding-the-management-of-work-experienc/source.pdf",
+    "metadata": "directives/2014/1756-guidelines-issued-regarding-the-management-of-work-experienc/metadata.json",
+    "text": "directives/2014/1756-guidelines-issued-regarding-the-management-of-work-experienc/text.txt",
+    "content": "directives/2014/1756-guidelines-issued-regarding-the-management-of-work-experienc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:00.780Z",
+  "content": {
+    "file": "directives/2014/1756-guidelines-issued-regarding-the-management-of-work-experienc/content.txt",
+    "chars": 821
+  }
+}

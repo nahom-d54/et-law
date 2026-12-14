@@ -1,0 +1,66 @@
+{
+  "id": 1609,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to the Federal Procurement Process Guideline No. 256/2013",
+    "am": "የፌዴራል መንግስት የግዥ አፈጻጸም መመሪያን ለማሻሻል የወጣ መመሪያ 256/2013"
+  },
+  "document_number": "256/2013",
+  "date": "2014-06-14",
+  "date_ethiopian": "ሰኔ 20፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-the-federal-procurement-process-guideline-no-256-2013/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-the-federal-procurement-process-guideline-no-256-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/06/256-%E1%8B%A8%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D-%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5-%E1%8B%A8%E1%8C%8D%E1%8B%A5-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB%E1%8A%95-%E1%88%88%E1%88%9B%E1%88%BB%E1%88%BB%E1%88%8D.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Constitutional & Administrative",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4439,
+      4443,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/06/256-%E1%8B%A8%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D-%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5-%E1%8B%A8%E1%8C%8D%E1%8B%A5-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB%E1%8A%95-%E1%88%88%E1%88%9B%E1%88%BB%E1%88%BB%E1%88%8D.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1609-amendment-to-the-federal-procurement-process-guideline-no-25/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 870680,
+    "sha256": "cce16f26d322a67d7b59f1b49a4358c9677a233375cd198ef9f84f8858f4fc59"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1609,
+    "path": "/directives/amendment-to-the-federal-procurement-process-guideline-no-256-2013/",
+    "featured_media": 3905,
+    "modified": "2025-04-03T04:54:39"
+  },
+  "paths": {
+    "dir": "directives/2014/1609-amendment-to-the-federal-procurement-process-guideline-no-25",
+    "pdf": "directives/2014/1609-amendment-to-the-federal-procurement-process-guideline-no-25/source.pdf",
+    "metadata": "directives/2014/1609-amendment-to-the-federal-procurement-process-guideline-no-25/metadata.json",
+    "text": "directives/2014/1609-amendment-to-the-federal-procurement-process-guideline-no-25/text.txt",
+    "content": "directives/2014/1609-amendment-to-the-federal-procurement-process-guideline-no-25/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:51.645Z",
+  "content": {
+    "file": "directives/2014/1609-amendment-to-the-federal-procurement-process-guideline-no-25/content.txt",
+    "chars": 302
+  }
+}

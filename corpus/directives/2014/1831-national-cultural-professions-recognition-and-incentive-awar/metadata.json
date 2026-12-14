@@ -1,0 +1,64 @@
+{
+  "id": 1831,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "National Cultural Professions Recognition and Incentive Awards Directive No. 473/2013",
+    "am": "ሀገር አቀፍ የባህል ሙያ ዘርፎች ዕውቅና እና የማበረታቻ ሽልማት አሰጣጥ መመሪያ ቁጥር 473/2013"
+  },
+  "document_number": "473/2013",
+  "date": "2014-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/national-cultural-professions-recognition-and-incentive-awards-directive-no-473-2013/",
+    "canonical": "https://justice.gov.et/am/directives/national-cultural-professions-recognition-and-incentive-awards-directive-no-473-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/06/National-Cultural-Professions-Recognition-and-Incentive-Awards-Directive-No.-473-2013-2-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Culture & Arts"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4887,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/06/National-Cultural-Professions-Recognition-and-Incentive-Awards-Directive-No.-473-2013-2-1.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1831-national-cultural-professions-recognition-and-incentive-awar/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 188543,
+    "sha256": "76c7e6a13b0468773b54d7c637c97edf200bd8de49cf260b0983e5371dffbec2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1831,
+    "path": "/directives/national-cultural-professions-recognition-and-incentive-awards-directive-no-473-2013/",
+    "featured_media": 34551,
+    "modified": "2025-05-13T15:06:37"
+  },
+  "paths": {
+    "dir": "directives/2014/1831-national-cultural-professions-recognition-and-incentive-awar",
+    "pdf": "directives/2014/1831-national-cultural-professions-recognition-and-incentive-awar/source.pdf",
+    "metadata": "directives/2014/1831-national-cultural-professions-recognition-and-incentive-awar/metadata.json",
+    "text": "directives/2014/1831-national-cultural-professions-recognition-and-incentive-awar/text.txt",
+    "content": "directives/2014/1831-national-cultural-professions-recognition-and-incentive-awar/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:49.103Z",
+  "content": {
+    "file": "directives/2014/1831-national-cultural-professions-recognition-and-incentive-awar/content.txt",
+    "chars": 1064
+  }
+}

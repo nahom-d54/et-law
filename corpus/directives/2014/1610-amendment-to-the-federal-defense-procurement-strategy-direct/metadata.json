@@ -1,0 +1,66 @@
+{
+  "id": 1610,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment to the Federal Defense Procurement Strategy (Directive No. 257/2013)",
+    "am": "የፌዴራል መከላከያ የግዥ አፈፃፀም መመሪያን ለማሻሻል የወጣ መመሪያ ቁጥር 257/2013"
+  },
+  "document_number": "257/2013",
+  "date": "2014-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-to-the-federal-defense-procurement-strategy-directive-no-257-2013/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-to-the-federal-defense-procurement-strategy-directive-no-257-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/06/Amendment-to-the-Federal-Defense-Procurement-Strategy-Directive-No.-257-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "National Security",
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4569,
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/06/Amendment-to-the-Federal-Defense-Procurement-Strategy-Directive-No.-257-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1610-amendment-to-the-federal-defense-procurement-strategy-direct/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 533277,
+    "sha256": "e66e76ab53e5d93d6c769c5c96f5af7b3c8840460f79d248ea8dc43f474b3d79"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1610,
+    "path": "/directives/amendment-to-the-federal-defense-procurement-strategy-directive-no-257-2013/",
+    "featured_media": 24639,
+    "modified": "2025-04-11T21:31:38"
+  },
+  "paths": {
+    "dir": "directives/2014/1610-amendment-to-the-federal-defense-procurement-strategy-direct",
+    "pdf": "directives/2014/1610-amendment-to-the-federal-defense-procurement-strategy-direct/source.pdf",
+    "metadata": "directives/2014/1610-amendment-to-the-federal-defense-procurement-strategy-direct/metadata.json",
+    "text": "directives/2014/1610-amendment-to-the-federal-defense-procurement-strategy-direct/text.txt",
+    "content": "directives/2014/1610-amendment-to-the-federal-defense-procurement-strategy-direct/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:48.328Z",
+  "content": {
+    "file": "directives/2014/1610-amendment-to-the-federal-defense-procurement-strategy-direct/content.txt",
+    "chars": 69
+  }
+}

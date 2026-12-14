@@ -1,0 +1,66 @@
+{
+  "id": 1579,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Financial Performance of National Examinations Administration (Directive No. 226/2013)",
+    "am": "አገር አቀፍ የፈተናዎች አስተዳደር የፋይናንስ አፈፃፀም (መመሪያ ቁጥር 226/2013)"
+  },
+  "document_number": "226/2013",
+  "date": "2014-01-09",
+  "date_ethiopian": "ጥር 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/national-examinations-adminstration-financial-performance-directive-no-226-2013/",
+    "canonical": "https://justice.gov.et/am/directives/national-examinations-adminstration-financial-performance-directive-no-226-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/01/Financial-Performance-of-National-Examinations-Administration-Directive-No.-226-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Training",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4590,
+      4883,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/01/Financial-Performance-of-National-Examinations-Administration-Directive-No.-226-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1579-national-examinations-adminstration-financial-performance-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1210622,
+    "sha256": "8073c80e8bdec01383254afc1c0c8a3d4777fe0374d52ee26ec0433ddb443d83"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1579,
+    "path": "/directives/national-examinations-adminstration-financial-performance-directive-no-226-2013/",
+    "featured_media": 23995,
+    "modified": "2025-04-10T16:16:49"
+  },
+  "paths": {
+    "dir": "directives/2014/1579-national-examinations-adminstration-financial-performance-di",
+    "pdf": "directives/2014/1579-national-examinations-adminstration-financial-performance-di/source.pdf",
+    "metadata": "directives/2014/1579-national-examinations-adminstration-financial-performance-di/metadata.json",
+    "text": "directives/2014/1579-national-examinations-adminstration-financial-performance-di/text.txt",
+    "content": "directives/2014/1579-national-examinations-adminstration-financial-performance-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:40.041Z",
+  "content": {
+    "file": "directives/2014/1579-national-examinations-adminstration-financial-performance-di/content.txt",
+    "chars": 648
+  }
+}

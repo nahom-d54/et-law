@@ -1,0 +1,66 @@
+{
+  "id": 1204,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Health Office Training, Workshop, Meeting and Field Work Internal Procedure Guide (Directive No. 58/2013)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር ጤና ቢሮ የስልጠና፣ የአውደ ጥናት፣ የስብሰባና የመስክ ስራ የውስጥ አሰራር መመሪያ ቁጥር 58/2013"
+  },
+  "document_number": "58/2013",
+  "date": "2014-05-20",
+  "date_ethiopian": "ግንቦት 1፥ 2006",
+  "ethiopian_year": 2006,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-health-office-training-workshop-meeting-and-field-work-internal-procedure-guide-directive-no-58-2013/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-health-office-training-workshop-meeting-and-field-work-internal-procedure-guide-directive-no-58-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2014/05/Addis-Ababa-City-Administration-Health-Office-Training-Workshop-Meeting-and-Field-Work-Internal-Procedure-Guide-Directive-No.-58-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Healthcare Services",
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      36327,
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2014/05/Addis-Ababa-City-Administration-Health-Office-Training-Workshop-Meeting-and-Field-Work-Internal-Procedure-Guide-Directive-No.-58-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2014/1204-addis-ababa-city-administration-health-office-training-works/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 402466,
+    "sha256": "2e9b0ee24136d31f211b3d8aaad17ffbd30be37ca09d7cd4d3a76a8165c8e15c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1204,
+    "path": "/directives/addis-ababa-city-administration-health-office-training-workshop-meeting-and-field-work-internal-procedure-guide-directive-no-58-2013/",
+    "featured_media": 33285,
+    "modified": "2025-05-07T20:54:09"
+  },
+  "paths": {
+    "dir": "directives/2014/1204-addis-ababa-city-administration-health-office-training-works",
+    "pdf": "directives/2014/1204-addis-ababa-city-administration-health-office-training-works/source.pdf",
+    "metadata": "directives/2014/1204-addis-ababa-city-administration-health-office-training-works/metadata.json",
+    "text": "directives/2014/1204-addis-ababa-city-administration-health-office-training-works/text.txt",
+    "content": "directives/2014/1204-addis-ababa-city-administration-health-office-training-works/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:23:47.700Z",
+  "content": {
+    "file": "directives/2014/1204-addis-ababa-city-administration-health-office-training-works/content.txt",
+    "chars": 539
+  }
+}

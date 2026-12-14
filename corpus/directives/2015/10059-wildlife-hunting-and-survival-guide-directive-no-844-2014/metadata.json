@@ -1,0 +1,64 @@
+{
+  "id": 10059,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Wildlife Poaching and Trade in Live Animals (Directive No. 844/2014)",
+    "am": "የዱር እንስሳት ጠመዳና የህይወት ንግድ (መመሪያ ቁጥር 844/2014)"
+  },
+  "document_number": "844/2014",
+  "date": "2015-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2007",
+  "ethiopian_year": 2007,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/wildlife-hunting-and-survival-guide-directive-no-844-2014/",
+    "canonical": "https://justice.gov.et/am/directives/wildlife-hunting-and-survival-guide-directive-no-844-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2015/06/Wildlife-Poaching-and-Trade-in-Live-Animals-Directive-No.-844-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Forestry & Wildlife Conservation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4477,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2015/06/Wildlife-Poaching-and-Trade-in-Live-Animals-Directive-No.-844-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2015/10059-wildlife-hunting-and-survival-guide-directive-no-844-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 571474,
+    "sha256": "96dac5a3b526bd1943aa0299d651e0f68995c2ae79656fd9c98bdaf8ec1bfb8a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10059,
+    "path": "/directives/wildlife-hunting-and-survival-guide-directive-no-844-2014/",
+    "featured_media": 33902,
+    "modified": "2025-05-11T12:24:47"
+  },
+  "paths": {
+    "dir": "directives/2015/10059-wildlife-hunting-and-survival-guide-directive-no-844-2014",
+    "pdf": "directives/2015/10059-wildlife-hunting-and-survival-guide-directive-no-844-2014/source.pdf",
+    "metadata": "directives/2015/10059-wildlife-hunting-and-survival-guide-directive-no-844-2014/metadata.json",
+    "text": "directives/2015/10059-wildlife-hunting-and-survival-guide-directive-no-844-2014/text.txt",
+    "content": "directives/2015/10059-wildlife-hunting-and-survival-guide-directive-no-844-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:24:14.384Z",
+  "content": {
+    "file": "directives/2015/10059-wildlife-hunting-and-survival-guide-directive-no-844-2014/content.txt",
+    "chars": 686
+  }
+}
