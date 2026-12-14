@@ -59,9 +59,12 @@ runs, and those skips are recorded in `corpus/skipped.json`.
 
 ### Repository size warning
 
-GitHub rejects files over 100 MB. The full corpus is several GB of PDFs (check
-`du -sh corpus`). Batching keeps each push small, but the repository itself
-will still grow to the full corpus size. If that is too much:
+GitHub rejects files over 100 MB. The workflow skips any file larger than
+95 MB and records it in `corpus/large-files.json` (with its `pdf_url`); the
+Colab notebook downloads those PDFs directly from the source site. The full
+corpus is several GB of PDFs (check `du -sh corpus`). Batching keeps each push
+small, but the repository itself will still grow to the full corpus size. If
+that is too much:
 
 - set `publish: artifact` (download `law-corpus` from the run page), or
 - run one type at a time, e.g. `types: law` then `types: directives,treaty`, or
@@ -75,6 +78,7 @@ corpus/
   manifest.csv         same index, spreadsheet friendly
   failures.jsonl       documents whose PDF could not be fetched
   skipped.json         names + URLs of documents skipped in the last run
+  large-files.json     PDFs >95 MB skipped from git by the workflow (with pdf_url)
   taxonomies.json      taxonomy id → name maps (law type, sector, region)
   ocr-manifest.jsonl   one line per OCR job (chars, pages, language, status)
   README.md            auto-generated summary
@@ -130,6 +134,9 @@ The downloader:
 - downloads the PDF recorded in the catalog, falling back to the post's
   featured media when that file is missing or invalid;
 - verifies the `%PDF-` signature and records a SHA-256 checksum;
+- retries PDF downloads that return an HTML page or self-redirect (alternating
+  with a cache-busted URL and the page as `Referer`), and retries documents
+  whose PDF was previously missing on later runs;
 - writes files atomically, so an interrupted run can simply be restarted;
 - skips documents that already have a valid `metadata.json` and PDF;
 - records every selected document it skips in `corpus/skipped.json`, with

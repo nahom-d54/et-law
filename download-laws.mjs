@@ -359,29 +359,60 @@ async function fetchFeaturedMediaUrl(base, mediaId) {
 // Downloading
 // ---------------------------------------------------------------------------
 
-async function downloadPdf(url, dest) {
-  const res = await request(url, { timeout: DEFAULTS.timeout });
-  if (!res.ok) {
-    await res.body?.cancel().catch(() => {});
-    throw new Error(`HTTP ${res.status}`);
+async function downloadPdf(url, dest, headers = {}) {
+  // WordPress/Cloudflare occasionally answers a PDF URL with an HTML page or a
+  // self-redirect. Retry and alternate with a cache-busted URL before giving up.
+  const base = new URL(url);
+  const variants = [base.href];
+  const busted = new URL(base.href);
+  busted.searchParams.set('_dl', String(Date.now()));
+  variants.push(busted.href);
+
+  const maxAttempts = 4;
+  let lastError = null;
+
+  for (let attempt = 0; attempt < maxAttempts; attempt++) {
+    const target = variants[attempt % variants.length];
+    try {
+      const res = await request(target, {
+        timeout: DEFAULTS.timeout,
+        retries: 1,
+        headers: {
+          accept: 'application/pdf,application/octet-stream;q=0.9,*/*;q=0.8',
+          ...headers,
+        },
+      });
+      if (!res.ok) {
+        await res.body?.cancel().catch(() => {});
+        throw new Error(`HTTP ${res.status}`);
+      }
+      const contentType = res.headers.get('content-type') || '';
+      const buffer = Buffer.from(await res.arrayBuffer());
+
+      if (buffer.length < 1024) throw new Error(`too small (${buffer.length} bytes)`);
+      if (!buffer.subarray(0, 1024).includes('%PDF-')) {
+        throw new Error(
+          `not a PDF (content-type: ${contentType || 'unknown'}, ${buffer.length} bytes)`,
+        );
+      }
+
+      await fsp.mkdir(path.dirname(dest), { recursive: true });
+      const tmp = `${dest}.part`;
+      await fsp.writeFile(tmp, buffer);
+      await fsp.rename(tmp, dest);
+
+      return {
+        bytes: buffer.length,
+        sha256: crypto.createHash('sha256').update(buffer).digest('hex'),
+      };
+    } catch (err) {
+      lastError = err;
+      if (attempt < maxAttempts - 1) {
+        await sleep(Math.min(15_000, 1000 * 2 ** attempt));
+      }
+    }
   }
-  const contentType = res.headers.get('content-type') || '';
-  const buffer = Buffer.from(await res.arrayBuffer());
-
-  if (buffer.length < 1024) throw new Error(`too small (${buffer.length} bytes)`);
-  if (!buffer.subarray(0, 1024).includes('%PDF-')) {
-    throw new Error(`not a PDF (content-type: ${contentType || 'unknown'})`);
-  }
-
-  await fsp.mkdir(path.dirname(dest), { recursive: true });
-  const tmp = `${dest}.part`;
-  await fsp.writeFile(tmp, buffer);
-  await fsp.rename(tmp, dest);
-
-  return {
-    bytes: buffer.length,
-    sha256: crypto.createHash('sha256').update(buffer).digest('hex'),
-  };
+  throw lastError || new Error('download failed');
 }
 
 async function pool(items, concurrency, worker) {
@@ -564,11 +595,16 @@ async function main() {
     const label = `[${++completed}/${items.length}] ${type}/${id}`;
 
     // --- Resume -----------------------------------------------------------
+    // Skip only when the PDF (if one exists / is expected) is actually present.
+    // Documents that failed to fetch a PDF are retried on the next run.
     if (!opts.force && fs.existsSync(metaAbs)) {
       try {
         const existing = JSON.parse(await fsp.readFile(metaAbs, 'utf8'));
-        const pdfOk = !existing?.attachment?.file || fs.existsSync(pdfAbs);
-        if (pdfOk && existing?.text !== undefined) {
+        const hasAttachmentFile = Boolean(existing?.attachment?.file);
+        const pdfPresent = hasAttachmentFile && fs.existsSync(pdfAbs);
+        const pdfExpected = Boolean(item.f) || Boolean(existing?.source?.featured_media);
+        const ready = existing?.text !== undefined && (pdfPresent || !pdfExpected);
+        if (ready) {
           records.push(existing);
           skippedItems.push(skippedEntry(existing, 'already-downloaded'));
           skipped++;
@@ -654,9 +690,11 @@ async function main() {
     }
 
     let attachmentError = null;
+    const attachmentErrors = [];
+    const pdfHeaders = siteUrl ? { referer: siteUrl } : {};
     for (const candidate of candidates) {
       try {
-        const fileInfo = await downloadPdf(candidate.url, pdfAbs);
+        const fileInfo = await downloadPdf(candidate.url, pdfAbs, pdfHeaders);
         record.attachment = {
           url: candidate.url,
           source: candidate.source,
@@ -669,11 +707,12 @@ async function main() {
         break;
       } catch (err) {
         attachmentError = `${candidate.source}: ${err.message}`;
+        attachmentErrors.push(attachmentError);
       }
     }
 
     if (!record.attachment) {
-      record.attachment_error = attachmentError || 'no PDF available';
+      record.attachment_error = attachmentErrors.join('; ') || 'no PDF available';
     }
 
     await fsp.writeFile(metaAbs, `${JSON.stringify(record, null, 2)}\n`, 'utf8');

@@ -128,18 +128,18 @@ jobs:
             echo "| Corpus size | ${size} |"
           } >> "$GITHUB_STEP_SUMMARY"
 
-          if [ "${size_mb}" -gt 1800 ]; then
-            echo "::warning::Corpus is ${size} - GitHub may reject a push above ~2 GB. Consider publish=artifact or download one type per run."
+          if [ "${size_mb}" -gt 4000 ]; then
+            echo "::warning::Corpus is ${size}. Batched pushes stay under the push limit, but the repository will grow large; consider publish=artifact."
           fi
 
-          big=$(find corpus -type f -size +95M -printf '%s %p\n' 2>/dev/null | sort -nr | head -5 || true)
+          big=$(find corpus -type f -size +95M -printf '%s %p\n' 2>/dev/null | sort -nr | head -10 || true)
           if [ -n "${big}" ]; then
             echo ""
-            echo "**Files larger than 95 MB (GitHub rejects files over 100 MB):**"
+            echo "**Files larger than 95 MB (skipped from the repo, listed in \`corpus/large-files.json\`):**"
             echo '```'
             echo "${big}"
             echo '```'
-            echo "::warning::Files over 100 MB cannot be committed to GitHub."
+            echo "::warning::Files over 100 MB cannot be committed to GitHub; they are skipped from the commit and recorded in corpus/large-files.json."
           fi
 
       - name: Commit corpus to repository
@@ -164,11 +164,55 @@ jobs:
           LIMIT_BYTES=$((BATCH_MB * 1024 * 1024))
           echo "Batch size limit: ${BATCH_MB} MB"
 
+          # GitHub rejects individual files over 100 MiB; skip anything over 95 MiB.
+          FILE_LIMIT_MB=95
+          FILE_LIMIT_BYTES=$((FILE_LIMIT_MB * 1024 * 1024))
+
+          # Record skipped large files so nothing is silently lost.
+          if [ -f corpus/manifest.jsonl ]; then
+            FILE_LIMIT_MB="${FILE_LIMIT_MB}" node <<'NODE'
+          const fs = require('fs');
+          const limitMb = Number(process.env.FILE_LIMIT_MB);
+          const limit = limitMb * 1024 * 1024;
+          const docs = fs.readFileSync('corpus/manifest.jsonl', 'utf8')
+            .trim().split('\n').filter(Boolean).map((line) => JSON.parse(line));
+          const large = docs
+            .filter((d) => (d.bytes || 0) > limit)
+            .map((d) => ({
+              id: d.id,
+              type: d.type,
+              title_en: d.title_en,
+              title_am: d.title_am,
+              document_number: d.document_number,
+              date: d.date,
+              status: d.status,
+              path: d.path,
+              url: d.url,
+              pdf_url: d.pdf_url,
+              pdf: d.pdf,
+              bytes: d.bytes,
+              sha256: d.sha256,
+              reason: 'exceeds-github-100mb-file-limit',
+            }));
+          fs.writeFileSync(
+            'corpus/large-files.json',
+            JSON.stringify({ limit_mb: limitMb, count: large.length, items: large }, null, 2) + '\n',
+          );
+          console.log(`Large files skipped from repo: ${large.length}`);
+          NODE
+          fi
+
           push_with_retry() {
-            local attempt=1 max=4 delay=15
+            local attempt=1 max=4 delay=15 output
             while true; do
-              if git push origin "HEAD:${GITHUB_REF_NAME}"; then
+              if output=$(git push origin "HEAD:${GITHUB_REF_NAME}" 2>&1); then
+                echo "$output"
                 return 0
+              fi
+              echo "$output"
+              if grep -qE "exceeds GitHub's file size limit|GH001|pre-receive hook declined" <<<"$output"; then
+                echo "::error::GitHub rejected the push (large/blocked file); not retrying."
+                return 1
               fi
               if [ "$attempt" -ge "$max" ]; then
                 echo "::error::git push failed after ${max} attempts"
@@ -199,7 +243,7 @@ jobs:
           for f in corpus/manifest.jsonl corpus/manifest.csv \
                    corpus/taxonomies.json corpus/skipped.json \
                    corpus/README.md corpus/failures.jsonl \
-                   corpus/ocr-manifest.jsonl; do
+                   corpus/ocr-manifest.jsonl corpus/large-files.json; do
             [ -e "$f" ] && top+=("$f")
           done
           if [ "${#top[@]}" -gt 0 ]; then
@@ -227,11 +271,15 @@ jobs:
 
           while IFS= read -r -d '' file; do
             case "$file" in
-              corpus/manifest.jsonl|corpus/manifest.csv|corpus/taxonomies.json|corpus/skipped.json|corpus/README.md|corpus/failures.jsonl|corpus/ocr-manifest.jsonl)
+              corpus/manifest.jsonl|corpus/manifest.csv|corpus/taxonomies.json|corpus/skipped.json|corpus/README.md|corpus/failures.jsonl|corpus/ocr-manifest.jsonl|corpus/large-files.json)
                 continue ;;
             esac
 
             size=$(stat -c %s -- "$file" 2>/dev/null || echo 0)
+            if [ "$size" -gt "$FILE_LIMIT_BYTES" ]; then
+              echo "Skipping ${file} (${size} bytes > ${FILE_LIMIT_MB} MB GitHub file limit)"
+              continue
+            fi
             if [ "${#batch[@]}" -gt 0 ] && [ $((batch_bytes + size)) -gt "$LIMIT_BYTES" ]; then
               flush_batch
             fi
