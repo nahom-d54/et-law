@@ -1,0 +1,66 @@
+{
+  "id": 1641,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Implementation of Newly Issued Ethiopian Birr Notes (Directive No. 287/2013)",
+    "am": "አዲስ የታተሙ የኢትዮጵያ የብር ኖቶችን ሥራ ላይ ለማዋል የወጣ መመሪያ ቁጥር 287/2013"
+  },
+  "document_number": "287/2013",
+  "date": "2020-09-15",
+  "date_ethiopian": "መስከረም 5፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-implementation-of-newly-issued-ethiopian-birr-notes-directive-no-287-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-implementation-of-newly-issued-ethiopian-birr-notes-directive-no-287-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/09/Directive-on-the-Implementation-of-Newly-Issued-Ethiopian-Birr-Notes-Directive-No.-287-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Document Authenticity"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4492,
+      5481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/09/Directive-on-the-Implementation-of-Newly-Issued-Ethiopian-Birr-Notes-Directive-No.-287-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1641-directive-on-the-implementation-of-newly-issued-ethiopian-bi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 615392,
+    "sha256": "036c941605930f0d636bd34790a211decd748dfc07ddd621a524aeee3e1462af"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1641,
+    "path": "/directives/directive-on-the-implementation-of-newly-issued-ethiopian-birr-notes-directive-no-287-2013/",
+    "featured_media": 25056,
+    "modified": "2025-04-12T08:20:37"
+  },
+  "paths": {
+    "dir": "directives/2020/1641-directive-on-the-implementation-of-newly-issued-ethiopian-bi",
+    "pdf": "directives/2020/1641-directive-on-the-implementation-of-newly-issued-ethiopian-bi/source.pdf",
+    "metadata": "directives/2020/1641-directive-on-the-implementation-of-newly-issued-ethiopian-bi/metadata.json",
+    "text": "directives/2020/1641-directive-on-the-implementation-of-newly-issued-ethiopian-bi/text.txt",
+    "content": "directives/2020/1641-directive-on-the-implementation-of-newly-issued-ethiopian-bi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:10.527Z",
+  "content": {
+    "file": "directives/2020/1641-directive-on-the-implementation-of-newly-issued-ethiopian-bi/content.txt",
+    "chars": 596
+  }
+}

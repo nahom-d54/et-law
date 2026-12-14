@@ -1,0 +1,64 @@
+{
+  "id": 1673,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines on the Implementation of Cargo Transportation and Related Seaport Services (Directive No. 315/2013)",
+    "am": "የዕቃ ማስተላለፍና ተዛማጅ የባህር ወደብ አገልግሎት ስለማስፈጸም የወጣ መመሪያ ቁጥር 315/2013"
+  },
+  "document_number": "315/2013",
+  "date": "2020-12-23",
+  "date_ethiopian": "ታህሳስ 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-on-the-implementation-of-cargo-transportation-and-related-seaport-services-directive-no-315-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-on-the-implementation-of-cargo-transportation-and-related-seaport-services-directive-no-315-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-on-the-implementation-of-cargo-transportation-and-related-seaport-services-Directive-No.-3152013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Maritime Transport"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5399,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-on-the-implementation-of-cargo-transportation-and-related-seaport-services-Directive-No.-3152013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1673-guidelines-on-the-implementation-of-cargo-transportation-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 304181,
+    "sha256": "baffa991f9f5065e3bf297f6fac3b740c62006ea416e4527ffd8ab60877c7949"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1673,
+    "path": "/directives/guidelines-on-the-implementation-of-cargo-transportation-and-related-seaport-services-directive-no-315-2013/",
+    "featured_media": 34530,
+    "modified": "2025-05-13T11:17:05"
+  },
+  "paths": {
+    "dir": "directives/2020/1673-guidelines-on-the-implementation-of-cargo-transportation-and",
+    "pdf": "directives/2020/1673-guidelines-on-the-implementation-of-cargo-transportation-and/source.pdf",
+    "metadata": "directives/2020/1673-guidelines-on-the-implementation-of-cargo-transportation-and/metadata.json",
+    "text": "directives/2020/1673-guidelines-on-the-implementation-of-cargo-transportation-and/text.txt",
+    "content": "directives/2020/1673-guidelines-on-the-implementation-of-cargo-transportation-and/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:49.131Z",
+  "content": {
+    "file": "directives/2020/1673-guidelines-on-the-implementation-of-cargo-transportation-and/content.txt",
+    "chars": 2581
+  }
+}

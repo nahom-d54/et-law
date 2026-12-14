@@ -1,0 +1,60 @@
+{
+  "id": 1619,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Financial Management System for Managing Domestic and Foreign Funds to Prevent and Control the Coronavirus (COVID-19) Pandemic (Directive No. 266/2013)",
+    "am": "የኮሮና ቫይረስ ወረርሽኝ ለመከላከል እና ለመቆጣጠር ከአገር ውስጥና እና ከውጭ የተገኘ ፈንድ የሚመራበት የፋይናንስ አስተዳደር ሥርዓት መመሪያ ቁጥር 266/2013"
+  },
+  "document_number": "266/2013",
+  "date": "2020-04-09",
+  "date_ethiopian": "ሚያዝያ 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/financial-management-system-for-managing-domestic-and-foreign-funds-to-prevent-and-control-the-coronavirus-covid-19-pandemic-directive-no-266-2013/",
+    "canonical": "https://justice.gov.et/am/directives/financial-management-system-for-managing-domestic-and-foreign-funds-to-prevent-and-control-the-coronavirus-covid-19-pandemic-directive-no-266-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/04/Financial-Management-System-for-Managing-Domestic-and-Foreign-Funds-to-Prevent-and-Control-the-Coronavirus-COVID-19-Pandemic-Directive-No.-266-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Health & Crisis Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4512,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/04/Financial-Management-System-for-Managing-Domestic-and-Foreign-Funds-to-Prevent-and-Control-the-Coronavirus-COVID-19-Pandemic-Directive-No.-266-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1619-financial-management-system-for-managing-domestic-and-foreig/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 555404,
+    "sha256": "1b9a7c8a2e00d07e0b3895d6d9130eb729dbf71bf41a779f9f18d1d374a32ae9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1619,
+    "path": "/directives/financial-management-system-for-managing-domestic-and-foreign-funds-to-prevent-and-control-the-coronavirus-covid-19-pandemic-directive-no-266-2013/",
+    "featured_media": 24733,
+    "modified": "2025-04-11T22:47:18"
+  },
+  "paths": {
+    "dir": "directives/2020/1619-financial-management-system-for-managing-domestic-and-foreig",
+    "pdf": "directives/2020/1619-financial-management-system-for-managing-domestic-and-foreig/source.pdf",
+    "metadata": "directives/2020/1619-financial-management-system-for-managing-domestic-and-foreig/metadata.json",
+    "text": "directives/2020/1619-financial-management-system-for-managing-domestic-and-foreig/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:28:21.834Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1688,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Government Employees' Pension Proclamation Implementation Directive No. 330/2013",
+    "am": "የመንግስት ሰራተኞች ጡረታ አዋጅ መስፈጸሚያ መመሪያ ቁጥር 330/2013"
+  },
+  "document_number": "330/2013",
+  "date": "2020-12-21",
+  "date_ethiopian": "ታህሳስ 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/government-employees-pension-proclamation-implementation-directive-no-330-2013/",
+    "canonical": "https://justice.gov.et/am/directives/government-employees-pension-proclamation-implementation-directive-no-330-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Government-Employees-Pension-Proclamation-Implementation-Directive-No.-3302013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service Employment",
+      "Social Security & Pensions"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4566,
+      4483,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Government-Employees-Pension-Proclamation-Implementation-Directive-No.-3302013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1688-government-employees-pension-proclamation-implementation-dir/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 13784268,
+    "sha256": "be204a0a38c94d0c875d9d14920fe4545db6f2ba673c4790119c9d86fe6304a8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1688,
+    "path": "/directives/government-employees-pension-proclamation-implementation-directive-no-330-2013/",
+    "featured_media": 34569,
+    "modified": "2025-05-14T07:08:58"
+  },
+  "paths": {
+    "dir": "directives/2020/1688-government-employees-pension-proclamation-implementation-dir",
+    "pdf": "directives/2020/1688-government-employees-pension-proclamation-implementation-dir/source.pdf",
+    "metadata": "directives/2020/1688-government-employees-pension-proclamation-implementation-dir/metadata.json",
+    "text": "directives/2020/1688-government-employees-pension-proclamation-implementation-dir/text.txt",
+    "content": "directives/2020/1688-government-employees-pension-proclamation-implementation-dir/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:01.702Z",
+  "content": {
+    "file": "directives/2020/1688-government-employees-pension-proclamation-implementation-dir/content.txt",
+    "chars": 503
+  }
+}

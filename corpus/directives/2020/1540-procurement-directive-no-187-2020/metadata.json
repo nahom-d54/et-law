@@ -1,0 +1,66 @@
+{
+  "id": 1540,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Procurement Directive No. 187/2020",
+    "am": "የግዥ መመሪያ ቁጥር 187/2020"
+  },
+  "document_number": "187/2020",
+  "date": "2020-12-29",
+  "date_ethiopian": "ታህሳስ 20፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/procurement-directive-no-187-2020/",
+    "canonical": "https://justice.gov.et/am/directives/procurement-directive-no-187-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/187-Procurement-Directive-No.-1872020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4555,
+      4443,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/187-Procurement-Directive-No.-1872020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1540-procurement-directive-no-187-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1294308,
+    "sha256": "ac84903e112b19d464e64f7ba64d54533842663dd9f6ee48b94397e091a41f36"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1540,
+    "path": "/directives/procurement-directive-no-187-2020/",
+    "featured_media": 23896,
+    "modified": "2025-04-10T11:31:04"
+  },
+  "paths": {
+    "dir": "directives/2020/1540-procurement-directive-no-187-2020",
+    "pdf": "directives/2020/1540-procurement-directive-no-187-2020/source.pdf",
+    "metadata": "directives/2020/1540-procurement-directive-no-187-2020/metadata.json",
+    "text": "directives/2020/1540-procurement-directive-no-187-2020/text.txt",
+    "content": "directives/2020/1540-procurement-directive-no-187-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:14.618Z",
+  "content": {
+    "file": "directives/2020/1540-procurement-directive-no-187-2020/content.txt",
+    "chars": 899
+  }
+}

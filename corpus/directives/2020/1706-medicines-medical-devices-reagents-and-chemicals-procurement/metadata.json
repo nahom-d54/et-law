@@ -1,0 +1,66 @@
+{
+  "id": 1706,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Medicines, Medical Devices, Reagents and Chemicals Procurement Directive No. 348/2013",
+    "am": "የመድሃኒት፣ ሕክምና መሳሪያ፣ ሪኤጀንት እና ኬሚካል ግዥ መመሪያ ቁጥር 348/2013"
+  },
+  "document_number": "348/2013",
+  "date": "2020-12-23",
+  "date_ethiopian": "ታህሳስ 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/medicines-medical-devices-reagents-and-chemicals-procurement-directives-no-348-2013/",
+    "canonical": "https://justice.gov.et/am/directives/medicines-medical-devices-reagents-and-chemicals-procurement-directives-no-348-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Medicines-Medical-Devices-Reagents-and-Chemicals-Procurement-Directive-No.-348-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Medicines-Medical-Devices-Reagents-and-Chemicals-Procurement-Directive-No.-348-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1706-medicines-medical-devices-reagents-and-chemicals-procurement/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1905446,
+    "sha256": "7dea7b8167d204c3e09e0e792253169205cbc4def08e2f848fdeda2106ecf144"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1706,
+    "path": "/directives/medicines-medical-devices-reagents-and-chemicals-procurement-directives-no-348-2013/",
+    "featured_media": 25178,
+    "modified": "2025-04-12T14:04:17"
+  },
+  "paths": {
+    "dir": "directives/2020/1706-medicines-medical-devices-reagents-and-chemicals-procurement",
+    "pdf": "directives/2020/1706-medicines-medical-devices-reagents-and-chemicals-procurement/source.pdf",
+    "metadata": "directives/2020/1706-medicines-medical-devices-reagents-and-chemicals-procurement/metadata.json",
+    "text": "directives/2020/1706-medicines-medical-devices-reagents-and-chemicals-procurement/text.txt",
+    "content": "directives/2020/1706-medicines-medical-devices-reagents-and-chemicals-procurement/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:56.904Z",
+  "content": {
+    "file": "directives/2020/1706-medicines-medical-devices-reagents-and-chemicals-procurement/content.txt",
+    "chars": 436
+  }
+}

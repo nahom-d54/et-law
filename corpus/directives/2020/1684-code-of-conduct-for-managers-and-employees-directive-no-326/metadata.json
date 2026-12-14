@@ -1,0 +1,66 @@
+{
+  "id": 1684,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Code of Conduct for Managers and Employees (Directive No. 326/2013)",
+    "am": "የሥራ ኃላፊዎችና ሠራተኞች የሥነ-ምግባር መመሪያ ቁጥር 326/2013"
+  },
+  "document_number": "326/2013",
+  "date": "2020-12-21",
+  "date_ethiopian": "ታህሳስ 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/code-of-conduct-for-managers-and-employees-directive-no-326-2013/",
+    "canonical": "https://justice.gov.et/am/directives/code-of-conduct-for-managers-and-employees-directive-no-326-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Code-of-Conduct-for-Managers-and-Employees-Directive-No.-3262013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4455,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Code-of-Conduct-for-Managers-and-Employees-Directive-No.-3262013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1684-code-of-conduct-for-managers-and-employees-directive-no-326/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4347992,
+    "sha256": "8542306f81f022cabc7ec6a8f522f2b08b415f003a8f9eeee8646d77fc2fc8af"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1684,
+    "path": "/directives/code-of-conduct-for-managers-and-employees-directive-no-326-2013/",
+    "featured_media": 34543,
+    "modified": "2025-05-13T14:33:00"
+  },
+  "paths": {
+    "dir": "directives/2020/1684-code-of-conduct-for-managers-and-employees-directive-no-326",
+    "pdf": "directives/2020/1684-code-of-conduct-for-managers-and-employees-directive-no-326/source.pdf",
+    "metadata": "directives/2020/1684-code-of-conduct-for-managers-and-employees-directive-no-326/metadata.json",
+    "text": "directives/2020/1684-code-of-conduct-for-managers-and-employees-directive-no-326/text.txt",
+    "content": "directives/2020/1684-code-of-conduct-for-managers-and-employees-directive-no-326/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:59.436Z",
+  "content": {
+    "file": "directives/2020/1684-code-of-conduct-for-managers-and-employees-directive-no-326/content.txt",
+    "chars": 379
+  }
+}

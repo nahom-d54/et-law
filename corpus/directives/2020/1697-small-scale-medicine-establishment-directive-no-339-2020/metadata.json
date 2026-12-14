@@ -1,0 +1,66 @@
+{
+  "id": 1697,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Small-Scale Medicine Establishment Directive No. 339/2020",
+    "am": "የአነስተኛ ደረጃ መድሃኒት ማቋቋሚያ መመሪያ ቁጥር 339/2020"
+  },
+  "document_number": "339/2020",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታህሳስ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/small-scale-medicine-establishment-directive-no-339-2020/",
+    "canonical": "https://justice.gov.et/am/directives/small-scale-medicine-establishment-directive-no-339-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Small-Scale-Medicine-Establishment-Directive-No.-339-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4493,
+      4470,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Small-Scale-Medicine-Establishment-Directive-No.-339-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1697-small-scale-medicine-establishment-directive-no-339-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2369681,
+    "sha256": "36a8cf31dd85cf9563c67b272361cdf915cb137771647a987a1e697b7fde0bae"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1697,
+    "path": "/directives/small-scale-medicine-establishment-directive-no-339-2020/",
+    "featured_media": 25148,
+    "modified": "2025-04-12T13:13:19"
+  },
+  "paths": {
+    "dir": "directives/2020/1697-small-scale-medicine-establishment-directive-no-339-2020",
+    "pdf": "directives/2020/1697-small-scale-medicine-establishment-directive-no-339-2020/source.pdf",
+    "metadata": "directives/2020/1697-small-scale-medicine-establishment-directive-no-339-2020/metadata.json",
+    "text": "directives/2020/1697-small-scale-medicine-establishment-directive-no-339-2020/text.txt",
+    "content": "directives/2020/1697-small-scale-medicine-establishment-directive-no-339-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:34.230Z",
+  "content": {
+    "file": "directives/2020/1697-small-scale-medicine-establishment-directive-no-339-2020/content.txt",
+    "chars": 940
+  }
+}

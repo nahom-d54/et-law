@@ -1,0 +1,64 @@
+{
+  "id": 1683,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Procurement Procedure Manual (Directive No. 325/2020)",
+    "am": "የግዥ ሂደት መመሪያ (ቁጥር 325/2020)"
+  },
+  "document_number": "325/2020",
+  "date": "2020-12-23",
+  "date_ethiopian": "ታህሳስ 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/procurement-procedure-manual-directive-no-325-2020/",
+    "canonical": "https://justice.gov.et/am/directives/procurement-procedure-manual-directive-no-325-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Procurement-Procedure-Manual-Directive-No.-3252020-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4555,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Procurement-Procedure-Manual-Directive-No.-3252020-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1683-procurement-procedure-manual-directive-no-325-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2021153,
+    "sha256": "97e92ddb21fc01f1cb05bf4f77e964b1c3b7f708418094c3455e41685ef8bb13"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1683,
+    "path": "/directives/procurement-procedure-manual-directive-no-325-2020/",
+    "featured_media": 4947,
+    "modified": "2025-04-16T15:33:50"
+  },
+  "paths": {
+    "dir": "directives/2020/1683-procurement-procedure-manual-directive-no-325-2020",
+    "pdf": "directives/2020/1683-procurement-procedure-manual-directive-no-325-2020/source.pdf",
+    "metadata": "directives/2020/1683-procurement-procedure-manual-directive-no-325-2020/metadata.json",
+    "text": "directives/2020/1683-procurement-procedure-manual-directive-no-325-2020/text.txt",
+    "content": "directives/2020/1683-procurement-procedure-manual-directive-no-325-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:53.581Z",
+  "content": {
+    "file": "directives/2020/1683-procurement-procedure-manual-directive-no-325-2020/content.txt",
+    "chars": 2125
+  }
+}

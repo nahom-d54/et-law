@@ -1,0 +1,66 @@
+{
+  "id": 1700,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Providing Private Medical Services in Government Hospitals (Directive No. 342/2013)",
+    "am": "በመንግስት ሆስፒታሎች የግል ሕክምና አገልግሎት የአሰራር መመሪያ ቁጥር 342/2013"
+  },
+  "document_number": "342/2013",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታህሳስ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/private-medical-services-in-government-hospitals-operating-directive-no-342-2013/",
+    "canonical": "https://justice.gov.et/am/directives/private-medical-services-in-government-hospitals-operating-directive-no-342-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-for-Providing-Private-Medical-Services-in-Government-Hospitals-Directive-No.-342-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-for-Providing-Private-Medical-Services-in-Government-Hospitals-Directive-No.-342-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1700-private-medical-services-in-government-hospitals-operating-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1684712,
+    "sha256": "ff34d29e4268718dbdc10bf5a995e8e974b140293b63171ea0c696ba5182deed"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1700,
+    "path": "/directives/private-medical-services-in-government-hospitals-operating-directive-no-342-2013/",
+    "featured_media": 25161,
+    "modified": "2025-04-12T13:31:21"
+  },
+  "paths": {
+    "dir": "directives/2020/1700-private-medical-services-in-government-hospitals-operating-d",
+    "pdf": "directives/2020/1700-private-medical-services-in-government-hospitals-operating-d/source.pdf",
+    "metadata": "directives/2020/1700-private-medical-services-in-government-hospitals-operating-d/metadata.json",
+    "text": "directives/2020/1700-private-medical-services-in-government-hospitals-operating-d/text.txt",
+    "content": "directives/2020/1700-private-medical-services-in-government-hospitals-operating-d/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:40.997Z",
+  "content": {
+    "file": "directives/2020/1700-private-medical-services-in-government-hospitals-operating-d/content.txt",
+    "chars": 874
+  }
+}

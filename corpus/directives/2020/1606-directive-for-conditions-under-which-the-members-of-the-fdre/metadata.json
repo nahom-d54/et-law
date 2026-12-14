@@ -1,0 +1,60 @@
+{
+  "id": 1606,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines on Government Support for Investors Whose Properties Have Been Damaged Due to Natural and Man-Made Disasters (Directive No. 253/2013)",
+    "am": "በተፈጥሮና ሰው ሠራሽ አደጋ ምክንያት ንብረታቸው ለወደመባቸው ባለሀብቶች በመንግሥት ስለሚደረግ ድጋፍ የወጣ መመሪያ ቁጥር 253/2013"
+  },
+  "document_number": "253/2013",
+  "date": "2020-10-27",
+  "date_ethiopian": "ጥቅምት 17፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-conditions-under-which-the-members-of-the-fdre-ministry-of-defense-can-exercise-duty-free-privileges-guideline-no-253-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-conditions-under-which-the-members-of-the-fdre-ministry-of-defense-can-exercise-duty-free-privileges-guideline-no-253-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/10/Guidelines-on-Government-Support-for-Investors-Whose-Properties-Have-Been-Damaged-Due-to-Natural-and-Man-Made-Disasters-Directive-No.-253-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Disaster Management & Humanitarian Aid"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4788,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/10/Guidelines-on-Government-Support-for-Investors-Whose-Properties-Have-Been-Damaged-Due-to-Natural-and-Man-Made-Disasters-Directive-No.-253-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1606-directive-for-conditions-under-which-the-members-of-the-fdre/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1377742,
+    "sha256": "926da1c36feba65f252482e7add03f656947fd9c615ae6af230ab99131b71483"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1606,
+    "path": "/directives/directive-for-conditions-under-which-the-members-of-the-fdre-ministry-of-defense-can-exercise-duty-free-privileges-guideline-no-253-2013/",
+    "featured_media": 34520,
+    "modified": "2025-05-13T09:32:07"
+  },
+  "paths": {
+    "dir": "directives/2020/1606-directive-for-conditions-under-which-the-members-of-the-fdre",
+    "pdf": "directives/2020/1606-directive-for-conditions-under-which-the-members-of-the-fdre/source.pdf",
+    "metadata": "directives/2020/1606-directive-for-conditions-under-which-the-members-of-the-fdre/metadata.json",
+    "text": "directives/2020/1606-directive-for-conditions-under-which-the-members-of-the-fdre/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:29:21.615Z"
+}

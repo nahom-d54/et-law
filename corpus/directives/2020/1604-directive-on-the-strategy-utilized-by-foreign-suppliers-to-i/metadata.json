@@ -1,0 +1,62 @@
+{
+  "id": 1604,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Strategy Utilized by Foreign Suppliers to Import Goods (Directive No. 251/2013)",
+    "am": "ስለኤክሳይ ታክስ አዋጅ አፈፃፀም የወጣ መመሪያ ቁጥር 251/2013"
+  },
+  "document_number": "251/2013",
+  "date": "2020-10-16",
+  "date_ethiopian": "ጥቅምት 6፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-strategy-utilized-by-foreign-suppliers-to-import-goods-guideline-no-251-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-strategy-utilized-by-foreign-suppliers-to-import-goods-guideline-no-251-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/10/Directive-on-the-Strategy-Utilized-by-Foreign-Suppliers-to-Import-Goods-Directive-No.-251-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/10/Directive-on-the-Strategy-Utilized-by-Foreign-Suppliers-to-Import-Goods-Directive-No.-251-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1604-directive-on-the-strategy-utilized-by-foreign-suppliers-to-i/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1479866,
+    "sha256": "362aacbb6d1ef057ce87ac56312772a119185bb5f260f406d28c8ea15fe66a7d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1604,
+    "path": "/directives/directive-on-the-strategy-utilized-by-foreign-suppliers-to-import-goods-guideline-no-251-2013/",
+    "featured_media": 13702,
+    "modified": "2025-04-03T04:53:45"
+  },
+  "paths": {
+    "dir": "directives/2020/1604-directive-on-the-strategy-utilized-by-foreign-suppliers-to-i",
+    "pdf": "directives/2020/1604-directive-on-the-strategy-utilized-by-foreign-suppliers-to-i/source.pdf",
+    "metadata": "directives/2020/1604-directive-on-the-strategy-utilized-by-foreign-suppliers-to-i/metadata.json",
+    "text": "directives/2020/1604-directive-on-the-strategy-utilized-by-foreign-suppliers-to-i/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:29:18.473Z"
+}

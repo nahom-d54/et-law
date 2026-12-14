@@ -1,0 +1,66 @@
+{
+  "id": 1682,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Financial Policy (Directive No. 324/2020)",
+    "am": "የፋይናንስ ፖሊሲ (መመሪያ ቁጥር 324/2020)"
+  },
+  "document_number": "324/2020",
+  "date": "2020-12-21",
+  "date_ethiopian": "ታህሳስ 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/financial-policy-directive-no-324-2020/",
+    "canonical": "https://justice.gov.et/am/directives/financial-policy-directive-no-324-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Financial-Policy-Directive-No.-3242020-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Finance",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4582,
+      4553,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Financial-Policy-Directive-No.-3242020-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1682-financial-policy-directive-no-324-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 948618,
+    "sha256": "c69dbc404f44e1c07433c29f4e17d2220462efd996f69fbab8fef50338368417"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1682,
+    "path": "/directives/financial-policy-directive-no-324-2020/",
+    "featured_media": 4944,
+    "modified": "2025-04-16T15:28:33"
+  },
+  "paths": {
+    "dir": "directives/2020/1682-financial-policy-directive-no-324-2020",
+    "pdf": "directives/2020/1682-financial-policy-directive-no-324-2020/source.pdf",
+    "metadata": "directives/2020/1682-financial-policy-directive-no-324-2020/metadata.json",
+    "text": "directives/2020/1682-financial-policy-directive-no-324-2020/text.txt",
+    "content": "directives/2020/1682-financial-policy-directive-no-324-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:58.063Z",
+  "content": {
+    "file": "directives/2020/1682-financial-policy-directive-no-324-2020/content.txt",
+    "chars": 1831
+  }
+}

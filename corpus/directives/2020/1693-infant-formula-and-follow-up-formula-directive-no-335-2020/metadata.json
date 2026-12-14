@@ -1,0 +1,66 @@
+{
+  "id": 1693,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Infant Formula and Follow-Up Formula (Directive No. 335/2020)",
+    "am": "የሕፃናት ፎርሙላ እና ክትትል ቀመር (መመሪያ ቁጥር 335/2020)"
+  },
+  "document_number": "335/2020",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታህሳስ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/infant-formula-and-follow-up-formula-directive-no-335-2020/",
+    "canonical": "https://justice.gov.et/am/directives/infant-formula-and-follow-up-formula-directive-no-335-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Infant-Formula-and-Follow-Up-Formula-Directive-No.-335-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Food & Nutrition",
+      "Health & Safety"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4774,
+      4572,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Infant-Formula-and-Follow-Up-Formula-Directive-No.-335-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1693-infant-formula-and-follow-up-formula-directive-no-335-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 435109,
+    "sha256": "78239f9e8f01cd6d41e1c6f69c5931829574925b1eba8e6f5e839371775871ec"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1693,
+    "path": "/directives/infant-formula-and-follow-up-formula-directive-no-335-2020/",
+    "featured_media": 25135,
+    "modified": "2025-04-12T12:29:44"
+  },
+  "paths": {
+    "dir": "directives/2020/1693-infant-formula-and-follow-up-formula-directive-no-335-2020",
+    "pdf": "directives/2020/1693-infant-formula-and-follow-up-formula-directive-no-335-2020/source.pdf",
+    "metadata": "directives/2020/1693-infant-formula-and-follow-up-formula-directive-no-335-2020/metadata.json",
+    "text": "directives/2020/1693-infant-formula-and-follow-up-formula-directive-no-335-2020/text.txt",
+    "content": "directives/2020/1693-infant-formula-and-follow-up-formula-directive-no-335-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:19.325Z",
+  "content": {
+    "file": "directives/2020/1693-infant-formula-and-follow-up-formula-directive-no-335-2020/content.txt",
+    "chars": 1297
+  }
+}

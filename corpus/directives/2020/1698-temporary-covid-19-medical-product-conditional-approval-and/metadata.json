@@ -1,0 +1,66 @@
+{
+  "id": 1698,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Temporary COVID-19 Medical Product Conditional Approval and Import Permit Authorization Directive No. 340/2020",
+    "am": "ጊዜያዊ የኮቪድ-19 የህክምና ምርት ሁኔታዊ ማረጋገጫ እና የማስመጣት ፍቃድ ፍቃድ መመሪያ ቁጥር 340/2020"
+  },
+  "document_number": "340/2020",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታህሳስ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/temporary-covid-19-medical-product-conditional-approval-and-import-permit-authorization-directive-no-340-2020/",
+    "canonical": "https://justice.gov.et/am/directives/temporary-covid-19-medical-product-conditional-approval-and-import-permit-authorization-directive-no-340-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Temporary-COVID-19-Medical-Product-Conditional-Approval-and-Import-Permit-Authorization-Directive-No.-340-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Industry & Manufacturing"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4470,
+      4773,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Temporary-COVID-19-Medical-Product-Conditional-Approval-and-Import-Permit-Authorization-Directive-No.-340-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1698-temporary-covid-19-medical-product-conditional-approval-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2352005,
+    "sha256": "446030bb74fd25f289a49eb829bc4b006363104257f7794aeeeeaab1ed7f8683"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1698,
+    "path": "/directives/temporary-covid-19-medical-product-conditional-approval-and-import-permit-authorization-directive-no-340-2020/",
+    "featured_media": 25151,
+    "modified": "2025-04-12T13:14:24"
+  },
+  "paths": {
+    "dir": "directives/2020/1698-temporary-covid-19-medical-product-conditional-approval-and",
+    "pdf": "directives/2020/1698-temporary-covid-19-medical-product-conditional-approval-and/source.pdf",
+    "metadata": "directives/2020/1698-temporary-covid-19-medical-product-conditional-approval-and/metadata.json",
+    "text": "directives/2020/1698-temporary-covid-19-medical-product-conditional-approval-and/text.txt",
+    "content": "directives/2020/1698-temporary-covid-19-medical-product-conditional-approval-and/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:37.754Z",
+  "content": {
+    "file": "directives/2020/1698-temporary-covid-19-medical-product-conditional-approval-and/content.txt",
+    "chars": 1347
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1603,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued Regarding the Performance of Foreign Suppliers in Importing Goods from Abroad (Directive No. 250/2013)",
+    "am": "የውጭ አቅራቢዎች ሸቀጦችን ከውጭ ስለሚያስገቡበት አፈጻጸም የወጣ መመሪያ ቁጥር 250/2013"
+  },
+  "document_number": "250/2013",
+  "date": "2020-08-20",
+  "date_ethiopian": "ነሐሴ 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-regarding-the-performance-of-foreign-suppliers-in-importing-goods-from-abroad-directive-no-250-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-regarding-the-performance-of-foreign-suppliers-in-importing-goods-from-abroad-directive-no-250-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-Issued-To-Reduce-the-Pressure-of-the-COVID-Pandemic-on-the-Work-Activities-of-the-Taxpayer-Directive-No.-250-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Guidelines-Issued-To-Reduce-the-Pressure-of-the-COVID-Pandemic-on-the-Work-Activities-of-the-Taxpayer-Directive-No.-250-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1603-guidelines-issued-regarding-the-performance-of-foreign-suppl/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1283791,
+    "sha256": "e379125de18986aba4762366c766b44b984d44b9a4f9e29682a38a53d02baa48"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1603,
+    "path": "/directives/guidelines-issued-regarding-the-performance-of-foreign-suppliers-in-importing-goods-from-abroad-directive-no-250-2013/",
+    "featured_media": 18257,
+    "modified": "2025-04-03T04:53:45"
+  },
+  "paths": {
+    "dir": "directives/2020/1603-guidelines-issued-regarding-the-performance-of-foreign-suppl",
+    "pdf": "directives/2020/1603-guidelines-issued-regarding-the-performance-of-foreign-suppl/source.pdf",
+    "metadata": "directives/2020/1603-guidelines-issued-regarding-the-performance-of-foreign-suppl/metadata.json",
+    "text": "directives/2020/1603-guidelines-issued-regarding-the-performance-of-foreign-suppl/text.txt",
+    "content": "directives/2020/1603-guidelines-issued-regarding-the-performance-of-foreign-suppl/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:01.269Z",
+  "content": {
+    "file": "directives/2020/1603-guidelines-issued-regarding-the-performance-of-foreign-suppl/content.txt",
+    "chars": 392
+  }
+}

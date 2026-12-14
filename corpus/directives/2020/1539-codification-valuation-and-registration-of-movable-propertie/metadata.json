@@ -1,0 +1,64 @@
+{
+  "id": 1539,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Codification, Valuation and Registration of Movable Properties as Collateral for Credit (Directive No. 186/2020)",
+    "am": "የሚንቀሳቀሱ ንብረቶችን ማረጋገጥ፣ ዋጋ መስጠት እና መመዝገብ እንደ ብድር መያዣ መጠቀም (መመሪያ ቁጥር 186/2020)"
+  },
+  "document_number": "186/2020",
+  "date": "2020-12-19",
+  "date_ethiopian": "ታህሳስ 20፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/codification-valuation-and-registration-of-movable-properties-as-collateral-for-credit-directive-no-186-2020/",
+    "canonical": "https://justice.gov.et/am/directives/codification-valuation-and-registration-of-movable-properties-as-collateral-for-credit-directive-no-186-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Codification-Valuation-and-Registration-of-Movable-Properties-as-Collateral-for-Credit-Directive-No.-186-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Credit and Borrowing"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      33442,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Codification-Valuation-and-Registration-of-Movable-Properties-as-Collateral-for-Credit-Directive-No.-186-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1539-codification-valuation-and-registration-of-movable-propertie/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6725726,
+    "sha256": "2c715a1e2192f6e578cc926025e4cc86ef904d2237e1d625dbee93e1e3cd21a8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1539,
+    "path": "/directives/codification-valuation-and-registration-of-movable-properties-as-collateral-for-credit-directive-no-186-2020/",
+    "featured_media": 23891,
+    "modified": "2025-04-10T11:28:06"
+  },
+  "paths": {
+    "dir": "directives/2020/1539-codification-valuation-and-registration-of-movable-propertie",
+    "pdf": "directives/2020/1539-codification-valuation-and-registration-of-movable-propertie/source.pdf",
+    "metadata": "directives/2020/1539-codification-valuation-and-registration-of-movable-propertie/metadata.json",
+    "text": "directives/2020/1539-codification-valuation-and-registration-of-movable-propertie/text.txt",
+    "content": "directives/2020/1539-codification-valuation-and-registration-of-movable-propertie/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:54.851Z",
+  "content": {
+    "file": "directives/2020/1539-codification-valuation-and-registration-of-movable-propertie/content.txt",
+    "chars": 885
+  }
+}

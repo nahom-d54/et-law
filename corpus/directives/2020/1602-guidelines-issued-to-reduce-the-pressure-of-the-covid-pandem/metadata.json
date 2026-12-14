@@ -1,0 +1,62 @@
+{
+  "id": 1602,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued To Reduce the Pressure of the COVID Pandemic on the Work Activities of the Taxpayer (Directive No. 249/2013)",
+    "am": "የኮረና ወረርሽኝ በታክስ ከፋዩ የሥራ እንቅስቃሴ ላይ ያደረሰውን ጫና ለመቀነስ የወጣ መመሪያ ቁጥር 249/2013"
+  },
+  "document_number": "249/2013",
+  "date": "2020-12-06",
+  "date_ethiopian": "ግንቦት 10፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-reduce-the-pressure-of-the-covid-pandemic-on-the-work-activities-of-the-taxpayer-directive-no-249-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-reduce-the-pressure-of-the-covid-pandemic-on-the-work-activities-of-the-taxpayer-directive-no-249-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-Issued-To-Reduce-the-Pressure-of-the-COVID-Pandemic-on-the-Work-Activities-of-the-Taxpayer-Directive-No.-249-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Health & Crisis Management",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4512,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-Issued-To-Reduce-the-Pressure-of-the-COVID-Pandemic-on-the-Work-Activities-of-the-Taxpayer-Directive-No.-249-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1602-guidelines-issued-to-reduce-the-pressure-of-the-covid-pandem/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1387148,
+    "sha256": "88651ed34bd6bef7da8fa32729dbd0a1ef65d4b32a01d963a74cc962c90102f9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1602,
+    "path": "/directives/guidelines-issued-to-reduce-the-pressure-of-the-covid-pandemic-on-the-work-activities-of-the-taxpayer-directive-no-249-2013/",
+    "featured_media": 13700,
+    "modified": "2025-04-03T04:53:43"
+  },
+  "paths": {
+    "dir": "directives/2020/1602-guidelines-issued-to-reduce-the-pressure-of-the-covid-pandem",
+    "pdf": "directives/2020/1602-guidelines-issued-to-reduce-the-pressure-of-the-covid-pandem/source.pdf",
+    "metadata": "directives/2020/1602-guidelines-issued-to-reduce-the-pressure-of-the-covid-pandem/metadata.json",
+    "text": "directives/2020/1602-guidelines-issued-to-reduce-the-pressure-of-the-covid-pandem/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:29:45.266Z"
+}

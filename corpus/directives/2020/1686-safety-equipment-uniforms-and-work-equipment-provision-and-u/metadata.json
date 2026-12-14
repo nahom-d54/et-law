@@ -1,0 +1,64 @@
+{
+  "id": 1686,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Safety Equipment, Uniforms and Work Equipment Provision and Use (Directive No. 328/2013)",
+    "am": "የአደጋ መከላከያ መሣሪያዎች የደንብ ልብስ እና የሥራ ቁሳቁሶች አሰጣጥና አጠቃቀም (መመሪያ ቁጥር 328/2013)"
+  },
+  "document_number": "328/2013",
+  "date": "2020-12-21",
+  "date_ethiopian": "ታህሳስ 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/safety-equipment-uniforms-and-work-equipment-provision-and-use-directive-no-328-2013/",
+    "canonical": "https://justice.gov.et/am/directives/safety-equipment-uniforms-and-work-equipment-provision-and-use-directive-no-328-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Safety-Equipment-Uniforms-and-Work-Equipment-Provision-and-Use-Directive-No.-3282013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Safety-Equipment-Uniforms-and-Work-Equipment-Provision-and-Use-Directive-No.-3282013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1686-safety-equipment-uniforms-and-work-equipment-provision-and-u/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 8631784,
+    "sha256": "fa30f2b1f5a2f7d5a3f009f9eca50a3ca6deb0ee21a68c8298e17d49a1815c74"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1686,
+    "path": "/directives/safety-equipment-uniforms-and-work-equipment-provision-and-use-directive-no-328-2013/",
+    "featured_media": 34545,
+    "modified": "2025-05-13T14:48:57"
+  },
+  "paths": {
+    "dir": "directives/2020/1686-safety-equipment-uniforms-and-work-equipment-provision-and-u",
+    "pdf": "directives/2020/1686-safety-equipment-uniforms-and-work-equipment-provision-and-u/source.pdf",
+    "metadata": "directives/2020/1686-safety-equipment-uniforms-and-work-equipment-provision-and-u/metadata.json",
+    "text": "directives/2020/1686-safety-equipment-uniforms-and-work-equipment-provision-and-u/text.txt",
+    "content": "directives/2020/1686-safety-equipment-uniforms-and-work-equipment-provision-and-u/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:01.428Z",
+  "content": {
+    "file": "directives/2020/1686-safety-equipment-uniforms-and-work-equipment-provision-and-u/content.txt",
+    "chars": 942
+  }
+}

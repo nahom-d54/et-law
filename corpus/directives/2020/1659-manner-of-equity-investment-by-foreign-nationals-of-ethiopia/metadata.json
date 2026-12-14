@@ -1,0 +1,66 @@
+{
+  "id": 1659,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Manner of Equity Investment by Foreign Nationals of Ethiopia Origin or Organization in Microfinance Business (Directive No. 302/2020)",
+    "am": "የኢትዮጵያ የውጭ ሀገር ዜጎች ወይም ድርጅቶች በማይክሮፋይናንስ ንግድ ውስጥ የአክሲዮን ኢንቨስትመንት የማድረግ ዘዴ (መመሪያ ቁጥር 302/2020)"
+  },
+  "document_number": "302/2020",
+  "date": "2020-03-09",
+  "date_ethiopian": "የካቲት 30፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/manner-of-equity-investment-by-foreign-nationals-of-ethiopia-origin-or-organization-in-microfinance-businessdirective-no-302-2020/",
+    "canonical": "https://justice.gov.et/am/directives/manner-of-equity-investment-by-foreign-nationals-of-ethiopia-origin-or-organization-in-microfinance-businessdirective-no-302-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/03/Manner-of-Equity-Investment-by-Foreign-Nationals-of-Ethiopia-Origin-or-Organization-in-Microfinance-Business-Directive-No.-302-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4768,
+      4491,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/03/Manner-of-Equity-Investment-by-Foreign-Nationals-of-Ethiopia-Origin-or-Organization-in-Microfinance-Business-Directive-No.-302-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1659-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4710628,
+    "sha256": "5e50d6885771798f9d6d833daf87d62c4c12bf850ff3a39d078bd3a632384d00"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1659,
+    "path": "/directives/manner-of-equity-investment-by-foreign-nationals-of-ethiopia-origin-or-organization-in-microfinance-businessdirective-no-302-2020/",
+    "featured_media": 25109,
+    "modified": "2025-04-12T10:25:54"
+  },
+  "paths": {
+    "dir": "directives/2020/1659-manner-of-equity-investment-by-foreign-nationals-of-ethiopia",
+    "pdf": "directives/2020/1659-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/source.pdf",
+    "metadata": "directives/2020/1659-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/metadata.json",
+    "text": "directives/2020/1659-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/text.txt",
+    "content": "directives/2020/1659-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:15.343Z",
+  "content": {
+    "file": "directives/2020/1659-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/content.txt",
+    "chars": 682
+  }
+}

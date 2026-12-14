@@ -1,0 +1,64 @@
+{
+  "id": 1691,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Food Supplement Directive No. 333/2020",
+    "am": "የምግብ ማሟያ መመሪያ ቁጥር 333/2020"
+  },
+  "document_number": "333/2020",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታህሳስ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/food-supplement-directive-no-333-2020/",
+    "canonical": "https://justice.gov.et/am/directives/food-supplement-directive-no-333-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Food-Supplement-Directive-No.-3332020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Food & Nutrition"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4774,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Food-Supplement-Directive-No.-3332020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1691-food-supplement-directive-no-333-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1504676,
+    "sha256": "7da4ff1f84c65e9f2a38b4108bc78cb2dacde56625ec4940aee3d71b61d9591e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1691,
+    "path": "/directives/food-supplement-directive-no-333-2020/",
+    "featured_media": 34549,
+    "modified": "2025-05-13T14:55:18"
+  },
+  "paths": {
+    "dir": "directives/2020/1691-food-supplement-directive-no-333-2020",
+    "pdf": "directives/2020/1691-food-supplement-directive-no-333-2020/source.pdf",
+    "metadata": "directives/2020/1691-food-supplement-directive-no-333-2020/metadata.json",
+    "text": "directives/2020/1691-food-supplement-directive-no-333-2020/text.txt",
+    "content": "directives/2020/1691-food-supplement-directive-no-333-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:14.224Z",
+  "content": {
+    "file": "directives/2020/1691-food-supplement-directive-no-333-2020/content.txt",
+    "chars": 958
+  }
+}

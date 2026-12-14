@@ -1,0 +1,66 @@
+{
+  "id": 1657,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Requirements for Licensing and Renewal of Microfinance Business (Directive No. 300/2013)",
+    "am": "የማይክሮፋይናንስ ንግድ ፍቃድ ለማውጣት እና ለማደስ የሚያስፈልጉ መስፈርቶች (መመሪያ ቁጥር 300/2013)"
+  },
+  "document_number": "300/2020",
+  "date": "2020-09-15",
+  "date_ethiopian": "መስከረም 5፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/requirements-for-licensing-and-renewal-of-microfinance-business-directive-no-300-2013/",
+    "canonical": "https://justice.gov.et/am/directives/requirements-for-licensing-and-renewal-of-microfinance-business-directive-no-300-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/09/Requirements-for-Licensing-and-Renewal-of-Microfinance-Business-Directive-No.-300-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4493,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/09/Requirements-for-Licensing-and-Renewal-of-Microfinance-Business-Directive-No.-300-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1657-requirements-for-licensing-and-renewal-of-microfinance-busin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7896461,
+    "sha256": "8828c9235b8c9d3189f4966e6315302613e15c65c579c0953a6584458f86a0de"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1657,
+    "path": "/directives/requirements-for-licensing-and-renewal-of-microfinance-business-directive-no-300-2013/",
+    "featured_media": 25104,
+    "modified": "2025-04-12T10:22:25"
+  },
+  "paths": {
+    "dir": "directives/2020/1657-requirements-for-licensing-and-renewal-of-microfinance-busin",
+    "pdf": "directives/2020/1657-requirements-for-licensing-and-renewal-of-microfinance-busin/source.pdf",
+    "metadata": "directives/2020/1657-requirements-for-licensing-and-renewal-of-microfinance-busin/metadata.json",
+    "text": "directives/2020/1657-requirements-for-licensing-and-renewal-of-microfinance-busin/text.txt",
+    "content": "directives/2020/1657-requirements-for-licensing-and-renewal-of-microfinance-busin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:11.048Z",
+  "content": {
+    "file": "directives/2020/1657-requirements-for-licensing-and-renewal-of-microfinance-busin/content.txt",
+    "chars": 634
+  }
+}

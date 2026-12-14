@@ -1,0 +1,64 @@
+{
+  "id": 1702,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Organ Transplantation Between Living Relatives (Directive No. 344/2013)",
+    "am": "በህይወት ባሉ ዘመዳሞች መካከል ስለሚደረግ የአካል ክፍሎች ንቅለ-ተከላ ህክምና አሰጣጥ መመሪያ ቁጥር 344/2013"
+  },
+  "document_number": "344/2013",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታህሳስ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-organ-transplantation-between-living-relatives-directive-no-3442013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-organ-transplantation-between-living-relatives-directive-no-3442013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-for-Organ-Transplantation-Between-Living-Relatives-Directive-No.-344-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Safety"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4572,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-for-Organ-Transplantation-Between-Living-Relatives-Directive-No.-344-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1702-guidelines-for-organ-transplantation-between-living-relative/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 525396,
+    "sha256": "2fdf102f9b310527f6e94e72e3173ef34aad2e7f69864ea717024b91e316f7ed"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1702,
+    "path": "/directives/guidelines-for-organ-transplantation-between-living-relatives-directive-no-3442013/",
+    "featured_media": 25166,
+    "modified": "2025-04-12T13:43:37"
+  },
+  "paths": {
+    "dir": "directives/2020/1702-guidelines-for-organ-transplantation-between-living-relative",
+    "pdf": "directives/2020/1702-guidelines-for-organ-transplantation-between-living-relative/source.pdf",
+    "metadata": "directives/2020/1702-guidelines-for-organ-transplantation-between-living-relative/metadata.json",
+    "text": "directives/2020/1702-guidelines-for-organ-transplantation-between-living-relative/text.txt",
+    "content": "directives/2020/1702-guidelines-for-organ-transplantation-between-living-relative/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:41.562Z",
+  "content": {
+    "file": "directives/2020/1702-guidelines-for-organ-transplantation-between-living-relative/content.txt",
+    "chars": 1276
+  }
+}

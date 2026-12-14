@@ -1,0 +1,64 @@
+{
+  "id": 1620,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Amend Directive No. 201/2013 on the Implementation of Tax on Gains From the Transfer of Capital Assets (Directive No. 267/2013)",
+    "am": "የካፒታል ሀብቶችን በማስተላለፍ በሚገኝ ጥቅም ላይ ስለሚከፈል ግብር አፈጻጸም የወጣውን መመሪያ ቁጥር 201/2013 ለማማሻል የወጣ መመሪያ 267/2013"
+  },
+  "document_number": "267/2013",
+  "date": "2020-09-02",
+  "date_ethiopian": "ነሐሴ 27፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-to-amend-directive-no-201-2013-on-the-implementation-of-tax-on-gains-from-the-transfer-of-capital-assets-directive-no-267-2013/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-to-amend-directive-no-201-2013-on-the-implementation-of-tax-on-gains-from-the-transfer-of-capital-assets-directive-no-267-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/09/Directive-Issued-to-Amend-Directive-No.-201-2013-on-the-Implementation-of-Tax-on-Gains-From-the-Transfer-of-Capital-Assets-Directive-No.-267-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/09/Directive-Issued-to-Amend-Directive-No.-201-2013-on-the-Implementation-of-Tax-on-Gains-From-the-Transfer-of-Capital-Assets-Directive-No.-267-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1620-a-directive-to-amend-directive-no-201-2013-on-the-implementa/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1289601,
+    "sha256": "9ae6cac3f5d557718d2436cec40b9db8c67b46b12e1c5825ba68ad50c3d43dc2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1620,
+    "path": "/directives/a-directive-to-amend-directive-no-201-2013-on-the-implementation-of-tax-on-gains-from-the-transfer-of-capital-assets-directive-no-267-2013/",
+    "featured_media": 24749,
+    "modified": "2025-04-11T22:51:42"
+  },
+  "paths": {
+    "dir": "directives/2020/1620-a-directive-to-amend-directive-no-201-2013-on-the-implementa",
+    "pdf": "directives/2020/1620-a-directive-to-amend-directive-no-201-2013-on-the-implementa/source.pdf",
+    "metadata": "directives/2020/1620-a-directive-to-amend-directive-no-201-2013-on-the-implementa/metadata.json",
+    "text": "directives/2020/1620-a-directive-to-amend-directive-no-201-2013-on-the-implementa/text.txt",
+    "content": "directives/2020/1620-a-directive-to-amend-directive-no-201-2013-on-the-implementa/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:07.461Z",
+  "content": {
+    "file": "directives/2020/1620-a-directive-to-amend-directive-no-201-2013-on-the-implementa/content.txt",
+    "chars": 140
+  }
+}

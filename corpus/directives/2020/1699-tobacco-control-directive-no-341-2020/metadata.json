@@ -1,0 +1,64 @@
+{
+  "id": 1699,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Tobacco Control Directive No. 341/2020",
+    "am": "የትምባሆ ቁጥጥር መመሪያ ቁጥር 341/2020"
+  },
+  "document_number": "341/2020",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታህሳስ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/tobacco-control-directive-no-341-2020/",
+    "canonical": "https://justice.gov.et/am/directives/tobacco-control-directive-no-341-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Tobacco-Control-Directive-No.-341-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Safety"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4572,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Tobacco-Control-Directive-No.-341-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1699-tobacco-control-directive-no-341-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 144615,
+    "sha256": "eefbbc2b40a2caf842ed7880c3bb4d5aba1eda6b95c76defc47ad1f0f3ad132d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1699,
+    "path": "/directives/tobacco-control-directive-no-341-2020/",
+    "featured_media": 25156,
+    "modified": "2025-04-12T13:17:49"
+  },
+  "paths": {
+    "dir": "directives/2020/1699-tobacco-control-directive-no-341-2020",
+    "pdf": "directives/2020/1699-tobacco-control-directive-no-341-2020/source.pdf",
+    "metadata": "directives/2020/1699-tobacco-control-directive-no-341-2020/metadata.json",
+    "text": "directives/2020/1699-tobacco-control-directive-no-341-2020/text.txt",
+    "content": "directives/2020/1699-tobacco-control-directive-no-341-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:38.915Z",
+  "content": {
+    "file": "directives/2020/1699-tobacco-control-directive-no-341-2020/content.txt",
+    "chars": 2362
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1685,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Property Management Guide (Directive No. 327/2013)",
+    "am": "የንብረት አስተዳደር መመሪያ (ቁጥር 327/2013)"
+  },
+  "document_number": "327/2013",
+  "date": "2020-12-21",
+  "date_ethiopian": "ታህሳስ 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/property-management-guide-directiveno-327-2013property-management-guide-directive-no-327-2013/",
+    "canonical": "https://justice.gov.et/am/directives/property-management-guide-directiveno-327-2013property-management-guide-directive-no-327-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Property-Management-Guide-Directive-No.-3272013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4555,
+      4443,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Property-Management-Guide-Directive-No.-3272013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1685-property-management-guide-directiveno-327-2013property-manag/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 7292913,
+    "sha256": "43162df7281cc56c43fcba95ee76c036b45cf3d65878435ff9a9cb739c55d602"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1685,
+    "path": "/directives/property-management-guide-directiveno-327-2013property-management-guide-directive-no-327-2013/",
+    "featured_media": 34544,
+    "modified": "2025-05-13T14:37:55"
+  },
+  "paths": {
+    "dir": "directives/2020/1685-property-management-guide-directiveno-327-2013property-manag",
+    "pdf": "directives/2020/1685-property-management-guide-directiveno-327-2013property-manag/source.pdf",
+    "metadata": "directives/2020/1685-property-management-guide-directiveno-327-2013property-manag/metadata.json",
+    "text": "directives/2020/1685-property-management-guide-directiveno-327-2013property-manag/text.txt",
+    "content": "directives/2020/1685-property-management-guide-directiveno-327-2013property-manag/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:59.709Z",
+  "content": {
+    "file": "directives/2020/1685-property-management-guide-directiveno-327-2013property-manag/content.txt",
+    "chars": 606
+  }
+}

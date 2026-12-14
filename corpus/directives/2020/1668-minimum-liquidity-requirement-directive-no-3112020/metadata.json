@@ -1,0 +1,61 @@
+{
+  "id": 1668,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Minimum Liquidity Requirement (Directive No. 311/2020)",
+    "am": "ዝቅተኛ ፈሳሽነት መስፈርት (መመሪያ ቁጥር 311/2020)"
+  },
+  "document_number": "311/2020",
+  "date": "2020-12-23",
+  "date_ethiopian": "ታህሳስ 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/minimum-liquidity-requirement-directive-no-3112020/",
+    "canonical": "https://justice.gov.et/am/directives/minimum-liquidity-requirement-directive-no-3112020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Minimum-Liquidity-Requirement-Directive-No.-3112020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Minimum-Liquidity-Requirement-Directive-No.-3112020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1668-minimum-liquidity-requirement-directive-no-3112020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1343287,
+    "sha256": "e0c75be6e022666ff2751013fb1cc2358a22f68c1a89ebfa81b8db87bd415ec7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1668,
+    "path": "/directives/minimum-liquidity-requirement-directive-no-3112020/",
+    "featured_media": 3800,
+    "modified": "2025-02-09T22:34:18"
+  },
+  "paths": {
+    "dir": "directives/2020/1668-minimum-liquidity-requirement-directive-no-3112020",
+    "pdf": "directives/2020/1668-minimum-liquidity-requirement-directive-no-3112020/source.pdf",
+    "metadata": "directives/2020/1668-minimum-liquidity-requirement-directive-no-3112020/metadata.json",
+    "text": "directives/2020/1668-minimum-liquidity-requirement-directive-no-3112020/text.txt",
+    "content": "directives/2020/1668-minimum-liquidity-requirement-directive-no-3112020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:47.875Z",
+  "content": {
+    "file": "directives/2020/1668-minimum-liquidity-requirement-directive-no-3112020/content.txt",
+    "chars": 290
+  }
+}

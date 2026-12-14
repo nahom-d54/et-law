@@ -1,0 +1,66 @@
+{
+  "id": 1640,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Legal Tender Currency Notes Redemption (Directive No. 287/2020)",
+    "am": "የሕጋዊ ገንዘብ ኖቶች ተቀባይነት (መመሪያ ቁጥር 287/2020)"
+  },
+  "document_number": "287/2020",
+  "date": "2020-09-25",
+  "date_ethiopian": "መስከረም 5፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/legal-tender-currency-notes-redemption-directive-no-287-2020/",
+    "canonical": "https://justice.gov.et/am/directives/legal-tender-currency-notes-redemption-directive-no-287-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/09/Legal-Tender-Currency-Notes-Redemption-Directive-No.-287-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Document Authenticity"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      5481,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/09/Legal-Tender-Currency-Notes-Redemption-Directive-No.-287-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1640-legal-tender-currency-notes-redemption-directive-no-287-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1689101,
+    "sha256": "c0ec9223e4aee3f48f48e002d6bd6e46409bcd6330df79874765b40f9e4f870d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1640,
+    "path": "/directives/legal-tender-currency-notes-redemption-directive-no-287-2020/",
+    "featured_media": 25053,
+    "modified": "2025-04-12T08:05:23"
+  },
+  "paths": {
+    "dir": "directives/2020/1640-legal-tender-currency-notes-redemption-directive-no-287-2020",
+    "pdf": "directives/2020/1640-legal-tender-currency-notes-redemption-directive-no-287-2020/source.pdf",
+    "metadata": "directives/2020/1640-legal-tender-currency-notes-redemption-directive-no-287-2020/metadata.json",
+    "text": "directives/2020/1640-legal-tender-currency-notes-redemption-directive-no-287-2020/text.txt",
+    "content": "directives/2020/1640-legal-tender-currency-notes-redemption-directive-no-287-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:14.368Z",
+  "content": {
+    "file": "directives/2020/1640-legal-tender-currency-notes-redemption-directive-no-287-2020/content.txt",
+    "chars": 915
+  }
+}

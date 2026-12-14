@@ -1,0 +1,66 @@
+{
+  "id": 1676,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Certificate of Qualification in Freight Forwarding and Shipping Agency Service (Directive No. 318/2013)",
+    "am": "በዕቃ አስተላላፊነት እና በመርከብ ውክልና አገልግሎት የብቃት ማረጋገጫ (መመሪያ ቁጥር 318/2013)"
+  },
+  "document_number": "318/2013",
+  "date": "2020-12-21",
+  "date_ethiopian": "ታህሳስ 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/certificate-of-qualification-in-freight-forwarding-and-shipping-agency-service-directive-no-318-2013/",
+    "canonical": "https://justice.gov.et/am/directives/certificate-of-qualification-in-freight-forwarding-and-shipping-agency-service-directive-no-318-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Certificate-of-Qualification-in-Freight-Forwarding-and-Shipping-Agency-Service-Directive-No.-318-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Maritime Transport",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5399,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Certificate-of-Qualification-in-Freight-Forwarding-and-Shipping-Agency-Service-Directive-No.-318-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1676-certificate-of-qualification-in-freight-forwarding-and-shipp/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6218101,
+    "sha256": "e442b4d703cfdc0a4dec5ba9bcff8064036301975b38f572d5e59fe04b7c2e11"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1676,
+    "path": "/directives/certificate-of-qualification-in-freight-forwarding-and-shipping-agency-service-directive-no-318-2013/",
+    "featured_media": 13712,
+    "modified": "2025-04-03T05:16:48"
+  },
+  "paths": {
+    "dir": "directives/2020/1676-certificate-of-qualification-in-freight-forwarding-and-shipp",
+    "pdf": "directives/2020/1676-certificate-of-qualification-in-freight-forwarding-and-shipp/source.pdf",
+    "metadata": "directives/2020/1676-certificate-of-qualification-in-freight-forwarding-and-shipp/metadata.json",
+    "text": "directives/2020/1676-certificate-of-qualification-in-freight-forwarding-and-shipp/text.txt",
+    "content": "directives/2020/1676-certificate-of-qualification-in-freight-forwarding-and-shipp/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:55.286Z",
+  "content": {
+    "file": "directives/2020/1676-certificate-of-qualification-in-freight-forwarding-and-shipp/content.txt",
+    "chars": 161
+  }
+}

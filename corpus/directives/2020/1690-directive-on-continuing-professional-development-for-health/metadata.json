@@ -1,0 +1,66 @@
+{
+  "id": 1690,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on Continuing Professional Development for Health Professionals (Directive No. 332/2020)",
+    "am": "ለጤና ባለሙያዎች ሙያዊ እድገትን በተመለከተ መመሪያ ቁጥር 332/2020"
+  },
+  "document_number": "332/2020",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታህሳስ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-continuing-professional-development-for-health-professionals-directive-no-332-2020/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-continuing-professional-development-for-health-professionals-directive-no-332-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Directive-on-Continuing-Professional-Development-for-Health-Professionals-Directive-No.-3322020-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4470,
+      4566,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Directive-on-Continuing-Professional-Development-for-Health-Professionals-Directive-No.-3322020-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1690-directive-on-continuing-professional-development-for-health/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 243874,
+    "sha256": "225b9053394be141aa4a8baa6f388fb74dcf11652e0ea77e6d8b571807ab0d48"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1690,
+    "path": "/directives/directive-on-continuing-professional-development-for-health-professionals-directive-no-332-2020/",
+    "featured_media": 34548,
+    "modified": "2025-05-13T14:53:03"
+  },
+  "paths": {
+    "dir": "directives/2020/1690-directive-on-continuing-professional-development-for-health",
+    "pdf": "directives/2020/1690-directive-on-continuing-professional-development-for-health/source.pdf",
+    "metadata": "directives/2020/1690-directive-on-continuing-professional-development-for-health/metadata.json",
+    "text": "directives/2020/1690-directive-on-continuing-professional-development-for-health/text.txt",
+    "content": "directives/2020/1690-directive-on-continuing-professional-development-for-health/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:13.775Z",
+  "content": {
+    "file": "directives/2020/1690-directive-on-continuing-professional-development-for-health/content.txt",
+    "chars": 1299
+  }
+}

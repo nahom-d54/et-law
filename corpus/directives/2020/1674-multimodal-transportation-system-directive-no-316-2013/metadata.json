@@ -1,0 +1,64 @@
+{
+  "id": 1674,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Multimodal Transportation System (Directive No. 316/2013)",
+    "am": "የመልቲሞዳል ትራንስፖርት ሥርዓት (መመሪያ ቁጥር 316/2013)"
+  },
+  "document_number": "316/2013",
+  "date": "2020-12-23",
+  "date_ethiopian": "ታህሳስ 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/multimodal-transportation-system-directive-no-316-2013/",
+    "canonical": "https://justice.gov.et/am/directives/multimodal-transportation-system-directive-no-316-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Multimodal-Transportation-System-Directive-No.-3162013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Multimodal-Transportation-System-Directive-No.-3162013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1674-multimodal-transportation-system-directive-no-316-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6561750,
+    "sha256": "fa5149f5682e5c2c5a45352dfec0b8cb0fb2ce87447fe8522d8ea6ee222d7186"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1674,
+    "path": "/directives/multimodal-transportation-system-directive-no-316-2013/",
+    "featured_media": 34681,
+    "modified": "2025-05-14T12:01:36"
+  },
+  "paths": {
+    "dir": "directives/2020/1674-multimodal-transportation-system-directive-no-316-2013",
+    "pdf": "directives/2020/1674-multimodal-transportation-system-directive-no-316-2013/source.pdf",
+    "metadata": "directives/2020/1674-multimodal-transportation-system-directive-no-316-2013/metadata.json",
+    "text": "directives/2020/1674-multimodal-transportation-system-directive-no-316-2013/text.txt",
+    "content": "directives/2020/1674-multimodal-transportation-system-directive-no-316-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:49.781Z",
+  "content": {
+    "file": "directives/2020/1674-multimodal-transportation-system-directive-no-316-2013/content.txt",
+    "chars": 1241
+  }
+}

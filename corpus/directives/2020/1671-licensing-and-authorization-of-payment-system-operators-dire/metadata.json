@@ -1,0 +1,66 @@
+{
+  "id": 1671,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing and Authorization of Payment System Operators (Directive No. 313/2020)",
+    "am": "የክፍያ ስርዓት ኦፕሬተሮች ፍቃድ እና ፈቃድ አሰጣጥ (መመሪያ ቁጥር 313/2020)"
+  },
+  "document_number": "313/2020",
+  "date": "2020-12-23",
+  "date_ethiopian": "ታህሳስ 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-and-authorization-of-payment-system-operators-directive-no-313-2020/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-and-authorization-of-payment-system-operators-directive-no-313-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Licensing-and-Authorization-of-Payment-System-Operators-Directive-No.-313.2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Financial Services"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4493,
+      4579,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Licensing-and-Authorization-of-Payment-System-Operators-Directive-No.-313.2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1671-licensing-and-authorization-of-payment-system-operators-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 14357184,
+    "sha256": "1bd4efa717eddef24688f97f5b9e64d7312ba0ade10084d6ad0a7391fd66e81d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1671,
+    "path": "/directives/licensing-and-authorization-of-payment-system-operators-directive-no-313-2020/",
+    "featured_media": 4204,
+    "modified": "2025-04-16T15:54:54"
+  },
+  "paths": {
+    "dir": "directives/2020/1671-licensing-and-authorization-of-payment-system-operators-dire",
+    "pdf": "directives/2020/1671-licensing-and-authorization-of-payment-system-operators-dire/source.pdf",
+    "metadata": "directives/2020/1671-licensing-and-authorization-of-payment-system-operators-dire/metadata.json",
+    "text": "directives/2020/1671-licensing-and-authorization-of-payment-system-operators-dire/text.txt",
+    "content": "directives/2020/1671-licensing-and-authorization-of-payment-system-operators-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:48.287Z",
+  "content": {
+    "file": "directives/2020/1671-licensing-and-authorization-of-payment-system-operators-dire/content.txt",
+    "chars": 947
+  }
+}

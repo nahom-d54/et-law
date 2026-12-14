@@ -1,0 +1,62 @@
+{
+  "id": 1601,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Debt Remittance Issued to Reduce the Pressure Caused by the COVID Pandemic (Directive No. 248/2013)",
+    "am": "የኮረና ወረርሽኝ በታክስ ከፋዩ ላይ ያደረሰውን ጉዳት ለመቀነስ የወጣ የዕዳ ምህረት መመሪያ ቁጥር 248/2013"
+  },
+  "document_number": "248/2013",
+  "date": "2020-05-04",
+  "date_ethiopian": "ሚያዝያ 26፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/debt-remittance-issued-to-reduce-the-pressure-caused-by-the-covid-pandemic-directive-no-248-2013/",
+    "canonical": "https://justice.gov.et/am/directives/debt-remittance-issued-to-reduce-the-pressure-caused-by-the-covid-pandemic-directive-no-248-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/05/Debt-Remittance-Issued-To-Reduce-the-Pressure-Caused-by-the-COVID-Pandemic-Directive-No.-248-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Finance",
+      "Public Health & Crisis Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4582,
+      4512,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/05/Debt-Remittance-Issued-To-Reduce-the-Pressure-Caused-by-the-COVID-Pandemic-Directive-No.-248-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1601-debt-remittance-issued-to-reduce-the-pressure-caused-by-the/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 666684,
+    "sha256": "653a1774af256f5ea67997c09bfb8ee1ee6b9eedcf7adf2cb338c39acb0e88fd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1601,
+    "path": "/directives/debt-remittance-issued-to-reduce-the-pressure-caused-by-the-covid-pandemic-directive-no-248-2013/",
+    "featured_media": 13697,
+    "modified": "2025-04-03T04:53:40"
+  },
+  "paths": {
+    "dir": "directives/2020/1601-debt-remittance-issued-to-reduce-the-pressure-caused-by-the",
+    "pdf": "directives/2020/1601-debt-remittance-issued-to-reduce-the-pressure-caused-by-the/source.pdf",
+    "metadata": "directives/2020/1601-debt-remittance-issued-to-reduce-the-pressure-caused-by-the/metadata.json",
+    "text": "directives/2020/1601-debt-remittance-issued-to-reduce-the-pressure-caused-by-the/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:28:26.219Z"
+}

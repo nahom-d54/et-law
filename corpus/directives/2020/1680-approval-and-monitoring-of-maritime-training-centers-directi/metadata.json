@@ -1,0 +1,66 @@
+{
+  "id": 1680,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Approval and Monitoring of Maritime Training Centers (Directives No. 322/2020)",
+    "am": "የባህር ማሰልጠኛ ማዕከላት ማጽደቅ እና ክትትል (መመሪያ ቁጥር 322/2020)"
+  },
+  "document_number": "322/2020",
+  "date": "2020-12-21",
+  "date_ethiopian": "ታህሳስ 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/approval-and-monitoring-of-maritime-training-centers-directives-no-322-2020/",
+    "canonical": "https://justice.gov.et/am/directives/approval-and-monitoring-of-maritime-training-centers-directives-no-322-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Approval-and-Monitoring-of-Maritime-Training-Centers-Directives-No.-3222020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Training",
+      "Maritime Transport"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4590,
+      5399,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Approval-and-Monitoring-of-Maritime-Training-Centers-Directives-No.-3222020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1680-approval-and-monitoring-of-maritime-training-centers-directi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 447769,
+    "sha256": "35a6f103aa42c07c887fad86162903cef4045ed7b0419068e70b86f06829d9d6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1680,
+    "path": "/directives/approval-and-monitoring-of-maritime-training-centers-directives-no-322-2020/",
+    "featured_media": 34542,
+    "modified": "2025-05-13T11:25:57"
+  },
+  "paths": {
+    "dir": "directives/2020/1680-approval-and-monitoring-of-maritime-training-centers-directi",
+    "pdf": "directives/2020/1680-approval-and-monitoring-of-maritime-training-centers-directi/source.pdf",
+    "metadata": "directives/2020/1680-approval-and-monitoring-of-maritime-training-centers-directi/metadata.json",
+    "text": "directives/2020/1680-approval-and-monitoring-of-maritime-training-centers-directi/text.txt",
+    "content": "directives/2020/1680-approval-and-monitoring-of-maritime-training-centers-directi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:57.447Z",
+  "content": {
+    "file": "directives/2020/1680-approval-and-monitoring-of-maritime-training-centers-directi/content.txt",
+    "chars": 697
+  }
+}

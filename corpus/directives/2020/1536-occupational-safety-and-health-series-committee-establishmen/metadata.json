@@ -1,0 +1,64 @@
+{
+  "id": 1536,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Occupational Safety and Health Series Committee Establishment Guide (Directive No. 183/2013)",
+    "am": "የሙያ ደህንነትና ጤንነት ተከታታይ ኮሚቴ ማቋቋሚያ መመሪያ ቁጥር 183/2013"
+  },
+  "document_number": "183/2013",
+  "date": "2020-12-29",
+  "date_ethiopian": "ታህሳስ 20፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/occupational-safety-and-health-series-committee-establishment-guide-directive-no-183-2013/",
+    "canonical": "https://justice.gov.et/am/directives/occupational-safety-and-health-series-committee-establishment-guide-directive-no-183-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Occupational-Safety-and-Health-Series-Committee-Establishment-Guide-Directive-No.-183-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Workplace Safety & Occupational Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4481,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Occupational-Safety-and-Health-Series-Committee-Establishment-Guide-Directive-No.-183-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1536-occupational-safety-and-health-series-committee-establishmen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1191416,
+    "sha256": "b781b6c99cc50911ca9da401dc82af66ded309f57fad7bdca8b1a7a43b690ae5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1536,
+    "path": "/directives/occupational-safety-and-health-series-committee-establishment-guide-directive-no-183-2013/",
+    "featured_media": 23880,
+    "modified": "2025-04-10T10:59:11"
+  },
+  "paths": {
+    "dir": "directives/2020/1536-occupational-safety-and-health-series-committee-establishmen",
+    "pdf": "directives/2020/1536-occupational-safety-and-health-series-committee-establishmen/source.pdf",
+    "metadata": "directives/2020/1536-occupational-safety-and-health-series-committee-establishmen/metadata.json",
+    "text": "directives/2020/1536-occupational-safety-and-health-series-committee-establishmen/text.txt",
+    "content": "directives/2020/1536-occupational-safety-and-health-series-committee-establishmen/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:13.793Z",
+  "content": {
+    "file": "directives/2020/1536-occupational-safety-and-health-series-committee-establishmen/content.txt",
+    "chars": 140
+  }
+}

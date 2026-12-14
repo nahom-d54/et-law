@@ -1,0 +1,64 @@
+{
+  "id": 1651,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Use of Agent (Directive No. 294/2020)",
+    "am": "የወኪል አጠቃቀም (መመሪያ ቁጥር 294/2020)"
+  },
+  "document_number": "294/2020",
+  "date": "2020-03-31",
+  "date_ethiopian": "መጋቢት 22፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/use-of-agent-directive-no-294-2020/",
+    "canonical": "https://justice.gov.et/am/directives/use-of-agent-directive-no-294-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/03/Use-of-Agent-Directive-No.-294-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/03/Use-of-Agent-Directive-No.-294-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1651-use-of-agent-directive-no-294-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 15736733,
+    "sha256": "4dc4a9e79c9a5851521ad9494d8594112bb62e92e116bf4b1c2291cdc2245e4d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1651,
+    "path": "/directives/use-of-agent-directive-no-294-2020/",
+    "featured_media": 25086,
+    "modified": "2025-04-12T09:27:05"
+  },
+  "paths": {
+    "dir": "directives/2020/1651-use-of-agent-directive-no-294-2020",
+    "pdf": "directives/2020/1651-use-of-agent-directive-no-294-2020/source.pdf",
+    "metadata": "directives/2020/1651-use-of-agent-directive-no-294-2020/metadata.json",
+    "text": "directives/2020/1651-use-of-agent-directive-no-294-2020/text.txt",
+    "content": "directives/2020/1651-use-of-agent-directive-no-294-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:21.631Z",
+  "content": {
+    "file": "directives/2020/1651-use-of-agent-directive-no-294-2020/content.txt",
+    "chars": 1413
+  }
+}

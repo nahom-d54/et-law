@@ -1,0 +1,62 @@
+{
+  "id": 1600,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Financial Management of Domestic and Foreign Funds to Prevent and Control the COVID Pandemic Management System (Directive No. 247/2013)",
+    "am": "የኮሮና ቫይረስ ወረርሽኝ ለመከላከል እና ለመቆጣጠር ከአገር ውስጥና እና ከውጭ የተገኘ ፈንድ የሚመራበት የፋይናንስ አስተዳደር ሥርዓት (መመሪያ ቁጥር 247/2013)"
+  },
+  "document_number": "248/2013",
+  "date": "2020-04-23",
+  "date_ethiopian": "ሚያዝያ 15፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/financial-management-of-domestic-and-foreign-funds-to-prevent-and-control-the-covid-pandemic-management-system-directive-no-247-2013/",
+    "canonical": "https://justice.gov.et/am/directives/financial-management-of-domestic-and-foreign-funds-to-prevent-and-control-the-covid-pandemic-management-system-directive-no-247-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/04/Financial-Management-of-Domestic-and-Foreign-Funds-To-Prevent-and-Control-the-COVID-Pandemic-Management-System-Directive-No.-247-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Finance & Budgeting",
+      "Public Health & Crisis Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4510,
+      4512,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/04/Financial-Management-of-Domestic-and-Foreign-Funds-To-Prevent-and-Control-the-COVID-Pandemic-Management-System-Directive-No.-247-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1600-financial-management-of-domestic-and-foreign-funds-to-preven/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 559208,
+    "sha256": "59ec3f119b2846b9263fad8c09dbc501f824efc29f3dc021d641ac80388163af"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1600,
+    "path": "/directives/financial-management-of-domestic-and-foreign-funds-to-prevent-and-control-the-covid-pandemic-management-system-directive-no-247-2013/",
+    "featured_media": 13695,
+    "modified": "2025-04-03T04:53:39"
+  },
+  "paths": {
+    "dir": "directives/2020/1600-financial-management-of-domestic-and-foreign-funds-to-preven",
+    "pdf": "directives/2020/1600-financial-management-of-domestic-and-foreign-funds-to-preven/source.pdf",
+    "metadata": "directives/2020/1600-financial-management-of-domestic-and-foreign-funds-to-preven/metadata.json",
+    "text": "directives/2020/1600-financial-management-of-domestic-and-foreign-funds-to-preven/text.txt",
+    "content": "directives/2020/1600-financial-management-of-domestic-and-foreign-funds-to-preven/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:24.048Z"
+}

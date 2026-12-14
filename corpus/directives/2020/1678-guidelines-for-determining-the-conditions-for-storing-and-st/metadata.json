@@ -1,0 +1,64 @@
+{
+  "id": 1678,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Determining the Conditions for Storing and Storing Cargo in Dry Port Terminals (Directive No. 320/2013)",
+    "am": "በደረቅ ወደብ ተርሚናል ውስጥ ዕቃ የሚቀመጥበትን እና የሚቆይበትን ሀኔታ ለመወሰን የወጣ መመሪያ ቁጥር 320/2013"
+  },
+  "document_number": "320/2013",
+  "date": "2020-12-21",
+  "date_ethiopian": "ታህሳስ 12፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-determining-the-conditions-for-storing-and-storing-cargo-in-dry-port-terminals-directive-no-320-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-determining-the-conditions-for-storing-and-storing-cargo-in-dry-port-terminals-directive-no-320-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-for-Determining-the-Conditions-for-Storing-and-Storing-Cargo-in-Dry-Port-Terminals-Directive-No.-320-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Guidelines-for-Determining-the-Conditions-for-Storing-and-Storing-Cargo-in-Dry-Port-Terminals-Directive-No.-320-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1678-guidelines-for-determining-the-conditions-for-storing-and-st/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 261260,
+    "sha256": "b5dc556ab69c67954404881b4ac4f42dd5cb6f4442748c819169f3238a39f07c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1678,
+    "path": "/directives/guidelines-for-determining-the-conditions-for-storing-and-storing-cargo-in-dry-port-terminals-directive-no-320-2013/",
+    "featured_media": 13716,
+    "modified": "2025-04-03T05:16:49"
+  },
+  "paths": {
+    "dir": "directives/2020/1678-guidelines-for-determining-the-conditions-for-storing-and-st",
+    "pdf": "directives/2020/1678-guidelines-for-determining-the-conditions-for-storing-and-st/source.pdf",
+    "metadata": "directives/2020/1678-guidelines-for-determining-the-conditions-for-storing-and-st/metadata.json",
+    "text": "directives/2020/1678-guidelines-for-determining-the-conditions-for-storing-and-st/text.txt",
+    "content": "directives/2020/1678-guidelines-for-determining-the-conditions-for-storing-and-st/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:55.501Z",
+  "content": {
+    "file": "directives/2020/1678-guidelines-for-determining-the-conditions-for-storing-and-st/content.txt",
+    "chars": 1651
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1648,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Financial Consumer Protection (Directive No. 292/2021)",
+    "am": "የሸማቾች ፋይናንስ ጥበቃ (መመሪያ ቁጥር 292/2021)"
+  },
+  "document_number": "292/2021",
+  "date": "2020-08-25",
+  "date_ethiopian": "ነሐሴ 19፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/financial-consumer-protection-directive-no-292-2021/",
+    "canonical": "https://justice.gov.et/am/directives/financial-consumer-protection-directive-no-292-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Financial-Consumer-Protection-Directive-No.-292-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4561,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Financial-Consumer-Protection-Directive-No.-292-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1648-financial-consumer-protection-directive-no-292-2021/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1018433,
+    "sha256": "acca6c68470662fef92de7a0fbaa22409734ffd61a247998501024c318bf6a13"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1648,
+    "path": "/directives/financial-consumer-protection-directive-no-292-2021/",
+    "featured_media": 25079,
+    "modified": "2025-04-12T09:16:23"
+  },
+  "paths": {
+    "dir": "directives/2020/1648-financial-consumer-protection-directive-no-292-2021",
+    "pdf": "directives/2020/1648-financial-consumer-protection-directive-no-292-2021/source.pdf",
+    "metadata": "directives/2020/1648-financial-consumer-protection-directive-no-292-2021/metadata.json",
+    "text": "directives/2020/1648-financial-consumer-protection-directive-no-292-2021/text.txt",
+    "content": "directives/2020/1648-financial-consumer-protection-directive-no-292-2021/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:04.046Z",
+  "content": {
+    "file": "directives/2020/1648-financial-consumer-protection-directive-no-292-2021/content.txt",
+    "chars": 1317
+  }
+}

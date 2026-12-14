@@ -1,0 +1,66 @@
+{
+  "id": 1703,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guideline on Administrative Action and Complaint Submission (Directive No. 345/2013)",
+    "am": "አስተዳደራዊ እርምጃ አወሳሰድና ቅሬታ አቀራረብ መመሪያ ቁጥር 345/2013"
+  },
+  "document_number": "345/2013",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታህሳስ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guideline-on-administrative-action-and-complaint-submission-directive-no-345-2013/",
+    "canonical": "https://justice.gov.et/am/directives/guideline-on-administrative-action-and-complaint-submission-directive-no-345-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Guideline-on-Administrative-Action-and-Complaint-Submission-Directive-No.-345-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4442,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Guideline-on-Administrative-Action-and-Complaint-Submission-Directive-No.-345-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1703-guideline-on-administrative-action-and-complaint-submission/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 910936,
+    "sha256": "73554837be5cc482fb22026f70215f8321f24dd8b5773252f01dd690004a7db8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1703,
+    "path": "/directives/guideline-on-administrative-action-and-complaint-submission-directive-no-345-2013/",
+    "featured_media": 25169,
+    "modified": "2025-04-12T13:48:09"
+  },
+  "paths": {
+    "dir": "directives/2020/1703-guideline-on-administrative-action-and-complaint-submission",
+    "pdf": "directives/2020/1703-guideline-on-administrative-action-and-complaint-submission/source.pdf",
+    "metadata": "directives/2020/1703-guideline-on-administrative-action-and-complaint-submission/metadata.json",
+    "text": "directives/2020/1703-guideline-on-administrative-action-and-complaint-submission/text.txt",
+    "content": "directives/2020/1703-guideline-on-administrative-action-and-complaint-submission/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:42.318Z",
+  "content": {
+    "file": "directives/2020/1703-guideline-on-administrative-action-and-complaint-submission/content.txt",
+    "chars": 329
+  }
+}

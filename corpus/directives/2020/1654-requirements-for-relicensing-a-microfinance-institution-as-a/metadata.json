@@ -1,0 +1,66 @@
+{
+  "id": 1654,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Requirements for Relicensing a Microfinance Institution as a Bank (Directive No. 297/2020)",
+    "am": "ማይክሮፋይናንስ ተቋምን እንደ ባንክ ፈቃድ ለመስጠት የሚያስፈልጉ መስፈርቶች"
+  },
+  "document_number": "297/2020",
+  "date": "2020-08-15",
+  "date_ethiopian": "ነሐሴ 9፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/requirements-for-relicensing-a-microfinance-institution-as-a-bank-directive-no-297-2020/",
+    "canonical": "https://justice.gov.et/am/directives/requirements-for-relicensing-a-microfinance-institution-as-a-bank-directive-no-297-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/08/Requirements-for-Relicensing-a-Microfinance-Institution-as-a-Bank-Directive-No.-297-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4493,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/08/Requirements-for-Relicensing-a-Microfinance-Institution-as-a-Bank-Directive-No.-297-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1654-requirements-for-relicensing-a-microfinance-institution-as-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2105085,
+    "sha256": "dce5d8ddefb59b093f36f7ee15a58940dbcf78826ab881b8de563acc2108029f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1654,
+    "path": "/directives/requirements-for-relicensing-a-microfinance-institution-as-a-bank-directive-no-297-2020/",
+    "featured_media": 25093,
+    "modified": "2025-04-12T09:50:16"
+  },
+  "paths": {
+    "dir": "directives/2020/1654-requirements-for-relicensing-a-microfinance-institution-as-a",
+    "pdf": "directives/2020/1654-requirements-for-relicensing-a-microfinance-institution-as-a/source.pdf",
+    "metadata": "directives/2020/1654-requirements-for-relicensing-a-microfinance-institution-as-a/metadata.json",
+    "text": "directives/2020/1654-requirements-for-relicensing-a-microfinance-institution-as-a/text.txt",
+    "content": "directives/2020/1654-requirements-for-relicensing-a-microfinance-institution-as-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:00.867Z",
+  "content": {
+    "file": "directives/2020/1654-requirements-for-relicensing-a-microfinance-institution-as-a/content.txt",
+    "chars": 674
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1701,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Temporary Administrative Guide Issued Regarding the Importation of Supplies for the Coronavirus Pandemic (Directive No. 343/2013)",
+    "am": "ለኮሮና ቫይረስ ወረርሽኝ የሚውሉ ግብዓቶችን ወደ ሀገር ውስጥ ስለማስገባት የወጣ ጊዜያዊ የአስተዳደር መመሪያ ቁጥር 343/2013"
+  },
+  "document_number": "343/2013",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታህሳስ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/temporary-administrative-guide-issued-regarding-the-importation-of-supplies-for-the-coronavirus-pandemic-directive-no-3432013/",
+    "canonical": "https://justice.gov.et/am/directives/temporary-administrative-guide-issued-regarding-the-importation-of-supplies-for-the-coronavirus-pandemic-directive-no-3432013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Temporary-Administrative-Guide-Issued-Regarding-the-Importation-of-Supplies-for-the-Coronavirus-Pandemic-Directive-No.-343-2013-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Public Health & Crisis Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4512,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Temporary-Administrative-Guide-Issued-Regarding-the-Importation-of-Supplies-for-the-Coronavirus-Pandemic-Directive-No.-343-2013-1.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1701-temporary-administrative-guide-issued-regarding-the-importat/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1873559,
+    "sha256": "c16a304cd19de82efcfb13f1fb07e5aed062f3345c752577ea7796119a2ae0aa"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1701,
+    "path": "/directives/temporary-administrative-guide-issued-regarding-the-importation-of-supplies-for-the-coronavirus-pandemic-directive-no-3432013/",
+    "featured_media": 25163,
+    "modified": "2025-04-12T13:37:23"
+  },
+  "paths": {
+    "dir": "directives/2020/1701-temporary-administrative-guide-issued-regarding-the-importat",
+    "pdf": "directives/2020/1701-temporary-administrative-guide-issued-regarding-the-importat/source.pdf",
+    "metadata": "directives/2020/1701-temporary-administrative-guide-issued-regarding-the-importat/metadata.json",
+    "text": "directives/2020/1701-temporary-administrative-guide-issued-regarding-the-importat/text.txt",
+    "content": "directives/2020/1701-temporary-administrative-guide-issued-regarding-the-importat/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:41.516Z",
+  "content": {
+    "file": "directives/2020/1701-temporary-administrative-guide-issued-regarding-the-importat/content.txt",
+    "chars": 563
+  }
+}

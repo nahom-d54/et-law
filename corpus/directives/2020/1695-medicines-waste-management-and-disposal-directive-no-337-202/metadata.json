@@ -1,0 +1,64 @@
+{
+  "id": 1695,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Medicines Waste Management and Disposal (Directive No. 337/2020)",
+    "am": "የመድኃኒት ቆሻሻ አስተዳደርና አወጋገድ መመሪያ ቁጥር 337/2020"
+  },
+  "document_number": "337/2020",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታህሳስ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/medicines-waste-management-and-disposal-directive-no-337-2020/",
+    "canonical": "https://justice.gov.et/am/directives/medicines-waste-management-and-disposal-directive-no-337-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Medicines-Waste-Management-and-Disposal-Directive-No.-337-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Medicines-Waste-Management-and-Disposal-Directive-No.-337-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1695-medicines-waste-management-and-disposal-directive-no-337-202/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1045127,
+    "sha256": "e0b5785d9ede67b81391ec4a363f638555b0850711cd393b4674d8a9c025a7ec"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1695,
+    "path": "/directives/medicines-waste-management-and-disposal-directive-no-337-2020/",
+    "featured_media": 25141,
+    "modified": "2025-04-12T12:47:49"
+  },
+  "paths": {
+    "dir": "directives/2020/1695-medicines-waste-management-and-disposal-directive-no-337-202",
+    "pdf": "directives/2020/1695-medicines-waste-management-and-disposal-directive-no-337-202/source.pdf",
+    "metadata": "directives/2020/1695-medicines-waste-management-and-disposal-directive-no-337-202/metadata.json",
+    "text": "directives/2020/1695-medicines-waste-management-and-disposal-directive-no-337-202/text.txt",
+    "content": "directives/2020/1695-medicines-waste-management-and-disposal-directive-no-337-202/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:31.038Z",
+  "content": {
+    "file": "directives/2020/1695-medicines-waste-management-and-disposal-directive-no-337-202/content.txt",
+    "chars": 1057
+  }
+}

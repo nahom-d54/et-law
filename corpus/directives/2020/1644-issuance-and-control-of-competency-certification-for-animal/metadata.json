@@ -1,0 +1,66 @@
+{
+  "id": 1644,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Issuance and Control of Competency Certification for Animal Medicine Manufacturing Organizations (Directive No. 289/2013)",
+    "am": "የእንስሳት መድኃኒት አምራች ድርጅት የብቃት ማረጋገጫ ምስክር ወረቀት አሰጣጥና ቁጥጥር መመሪያ ቁጥር 289/2013"
+  },
+  "document_number": "289/2013",
+  "date": "2020-01-10",
+  "date_ethiopian": "ጥር 1፥ 2012",
+  "ethiopian_year": 2012,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issuance-and-control-of-competency-certification-for-animal-medicine-manufacturing-organizations-directive-no-289-2013/",
+    "canonical": "https://justice.gov.et/am/directives/issuance-and-control-of-competency-certification-for-animal-medicine-manufacturing-organizations-directive-no-289-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/01/Issuance-and-Control-of-Competency-Certification-for-Animal-Medicine-Manufacturing-Organizations-Directive-No.-289-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4493,
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/01/Issuance-and-Control-of-Competency-Certification-for-Animal-Medicine-Manufacturing-Organizations-Directive-No.-289-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1644-issuance-and-control-of-competency-certification-for-animal/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 435113,
+    "sha256": "66140278baaa20f2c425dee6ce5e06026856dc764f42a8927847028136dfb5dd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1644,
+    "path": "/directives/issuance-and-control-of-competency-certification-for-animal-medicine-manufacturing-organizations-directive-no-289-2013/",
+    "featured_media": 25068,
+    "modified": "2025-04-12T08:54:19"
+  },
+  "paths": {
+    "dir": "directives/2020/1644-issuance-and-control-of-competency-certification-for-animal",
+    "pdf": "directives/2020/1644-issuance-and-control-of-competency-certification-for-animal/source.pdf",
+    "metadata": "directives/2020/1644-issuance-and-control-of-competency-certification-for-animal/metadata.json",
+    "text": "directives/2020/1644-issuance-and-control-of-competency-certification-for-animal/text.txt",
+    "content": "directives/2020/1644-issuance-and-control-of-competency-certification-for-animal/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:28:08.002Z",
+  "content": {
+    "file": "directives/2020/1644-issuance-and-control-of-competency-certification-for-animal/content.txt",
+    "chars": 861
+  }
+}

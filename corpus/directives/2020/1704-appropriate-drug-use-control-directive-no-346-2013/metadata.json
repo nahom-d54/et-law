@@ -1,0 +1,64 @@
+{
+  "id": 1704,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Appropriate Drug Use Control (Directive No. 346/2013)",
+    "am": "አግባባዊ የመድኃኒት አጠቃቀም ቁጥጥር መመሪያ ቁጥር 346/2013"
+  },
+  "document_number": "346/2013",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታህሳስ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/appropriate-drug-use-control-directive-no-346-2013/",
+    "canonical": "https://justice.gov.et/am/directives/appropriate-drug-use-control-directive-no-346-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Appropriate-Drug-Use-Control-Directive-No.-346-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Appropriate-Drug-Use-Control-Directive-No.-346-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1704-appropriate-drug-use-control-directive-no-346-2013/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 592877,
+    "sha256": "fdfea5fddbe5e96513cc5aaf484b9ff433f14334b5664b27fa55a61b889f6cf0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1704,
+    "path": "/directives/appropriate-drug-use-control-directive-no-346-2013/",
+    "featured_media": 25172,
+    "modified": "2025-04-12T13:51:11"
+  },
+  "paths": {
+    "dir": "directives/2020/1704-appropriate-drug-use-control-directive-no-346-2013",
+    "pdf": "directives/2020/1704-appropriate-drug-use-control-directive-no-346-2013/source.pdf",
+    "metadata": "directives/2020/1704-appropriate-drug-use-control-directive-no-346-2013/metadata.json",
+    "text": "directives/2020/1704-appropriate-drug-use-control-directive-no-346-2013/text.txt",
+    "content": "directives/2020/1704-appropriate-drug-use-control-directive-no-346-2013/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:44.597Z",
+  "content": {
+    "file": "directives/2020/1704-appropriate-drug-use-control-directive-no-346-2013/content.txt",
+    "chars": 751
+  }
+}

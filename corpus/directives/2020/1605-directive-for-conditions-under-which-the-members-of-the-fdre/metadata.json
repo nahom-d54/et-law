@@ -1,0 +1,62 @@
+{
+  "id": 1605,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for Conditions Under Which the Members of the FDRE Ministry of Defense Can Exercise Duty Free Privileges (Directive No. 252/2013)",
+    "am": "የኢ.ፌ.ዲ.ሪ መከላከያ ሚኒስቴር አባላት ለግል መጠቀሚያ የሚውል ተሽከርካሪ ከቀረጥና ታክስ ነፃ የሚያስገቡበትን ሁኔታ ለመወሰን የወጣ መመሪያ ቁጥር 252/2013"
+  },
+  "document_number": "252/2013",
+  "date": "2020-10-20",
+  "date_ethiopian": "ጥቅምት 10፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-conditions-under-which-the-members-of-the-fdre-ministry-of-defense-can-exercise-duty-free-privileges-directive-no-252-2013/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-conditions-under-which-the-members-of-the-fdre-ministry-of-defense-can-exercise-duty-free-privileges-directive-no-252-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/252-%E1%8B%A8%E1%8A%A2.%E1%8D%8C.%E1%8B%B2.%E1%88%AA-%E1%88%98%E1%8A%A8%E1%88%8B%E1%8A%A8%E1%8B%AB-%E1%88%9A%E1%8A%92%E1%88%B5%E1%89%B4%E1%88%AD-%E1%8A%A0%E1%89%A3%E1%88%8B%E1%89%B5-%E1%88%88%E1%8C%8D%E1%88%8D-%E1%88%98%E1%8C%A0%E1%89%80%E1%88%9A%E1%8B%AB-%E1%8B%A8%E1%88%9A%E1%8B%8D%E1%88%8D-%E1%89%B0%E1%88%BD%E1%8A%A8%E1%88%AD%E1%8A%AB%E1%88%AA-%E1%8A%A8%E1%89%80%E1%88%A8%E1%8C%A5%E1%8A%93-%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%8A%90%E1%8D%83-%E1%8B%A8%E1%88%9A%E1%8B%AB%E1%88%B5%E1%8C%88%E1%89%A1%E1%89%A0%E1%89%B5%E1%8A%95-%E1%88%81%E1%8A%94%E1%89%B3-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-252-.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations",
+      "National Security"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4598,
+      4569,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/252-%E1%8B%A8%E1%8A%A2.%E1%8D%8C.%E1%8B%B2.%E1%88%AA-%E1%88%98%E1%8A%A8%E1%88%8B%E1%8A%A8%E1%8B%AB-%E1%88%9A%E1%8A%92%E1%88%B5%E1%89%B4%E1%88%AD-%E1%8A%A0%E1%89%A3%E1%88%8B%E1%89%B5-%E1%88%88%E1%8C%8D%E1%88%8D-%E1%88%98%E1%8C%A0%E1%89%80%E1%88%9A%E1%8B%AB-%E1%8B%A8%E1%88%9A%E1%8B%8D%E1%88%8D-%E1%89%B0%E1%88%BD%E1%8A%A8%E1%88%AD%E1%8A%AB%E1%88%AA-%E1%8A%A8%E1%89%80%E1%88%A8%E1%8C%A5%E1%8A%93-%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%8A%90%E1%8D%83-%E1%8B%A8%E1%88%9A%E1%8B%AB%E1%88%B5%E1%8C%88%E1%89%A1%E1%89%A0%E1%89%B5%E1%8A%95-%E1%88%81%E1%8A%94%E1%89%B3-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-252-.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1605-directive-for-conditions-under-which-the-members-of-the-fdre/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1233301,
+    "sha256": "ac00fbf25b32253a70163fd00ecf4b738ccdab21eec9e533bf5301b4d499ae47"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1605,
+    "path": "/directives/directive-for-conditions-under-which-the-members-of-the-fdre-ministry-of-defense-can-exercise-duty-free-privileges-directive-no-252-2013/",
+    "featured_media": 13704,
+    "modified": "2025-04-03T04:53:48"
+  },
+  "paths": {
+    "dir": "directives/2020/1605-directive-for-conditions-under-which-the-members-of-the-fdre",
+    "pdf": "directives/2020/1605-directive-for-conditions-under-which-the-members-of-the-fdre/source.pdf",
+    "metadata": "directives/2020/1605-directive-for-conditions-under-which-the-members-of-the-fdre/metadata.json",
+    "text": "directives/2020/1605-directive-for-conditions-under-which-the-members-of-the-fdre/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:29:21.342Z"
+}

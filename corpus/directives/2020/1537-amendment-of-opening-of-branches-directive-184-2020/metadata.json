@@ -1,0 +1,64 @@
+{
+  "id": 1537,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amendment of Opening of Branches (Directive 184/2020)",
+    "am": "የቅርንጫፎች መከፈት ማሻሻያ መመሪያ ቁጥር 184/2020"
+  },
+  "document_number": "184/2020",
+  "date": "2020-12-29",
+  "date_ethiopian": "ታህሳስ 20፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amendment-of-opening-of-branches-directive-184-2020/",
+    "canonical": "https://justice.gov.et/am/directives/amendment-of-opening-of-branches-directive-184-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Amendment-of-Opening-of-Branches-Directive-184-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Amendment-of-Opening-of-Branches-Directive-184-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1537-amendment-of-opening-of-branches-directive-184-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 157652,
+    "sha256": "12def2ca0df8f13348487c1dfc8a424bd8aaa27e1e6c66bc2eb81a84325cfae1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1537,
+    "path": "/directives/amendment-of-opening-of-branches-directive-184-2020/",
+    "featured_media": 23885,
+    "modified": "2025-04-10T11:16:15"
+  },
+  "paths": {
+    "dir": "directives/2020/1537-amendment-of-opening-of-branches-directive-184-2020",
+    "pdf": "directives/2020/1537-amendment-of-opening-of-branches-directive-184-2020/source.pdf",
+    "metadata": "directives/2020/1537-amendment-of-opening-of-branches-directive-184-2020/metadata.json",
+    "text": "directives/2020/1537-amendment-of-opening-of-branches-directive-184-2020/text.txt",
+    "content": "directives/2020/1537-amendment-of-opening-of-branches-directive-184-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:31:14.274Z",
+  "content": {
+    "file": "directives/2020/1537-amendment-of-opening-of-branches-directive-184-2020/content.txt",
+    "chars": 368
+  }
+}

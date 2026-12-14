@@ -1,0 +1,66 @@
+{
+  "id": 1675,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Import Goods Transit Transport System (Directive No. 317/2005)",
+    "am": "የገቢ ዕቃዎች የትራንዚት ትራንስፖርት ሥርዓት (መመሪያ ቁጥር 317/2005)"
+  },
+  "document_number": "317/2005",
+  "date": "2020-12-23",
+  "date_ethiopian": "ታህሳስ 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/import-goods-transit-transport-system-directive-no-3172005/",
+    "canonical": "https://justice.gov.et/am/directives/import-goods-transit-transport-system-directive-no-3172005/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Import-Goods-Transit-Transport-System-Directive-No.-317-2005.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Import Regulations",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4603,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Import-Goods-Transit-Transport-System-Directive-No.-317-2005.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1675-import-goods-transit-transport-system-directive-no-3172005/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 267547,
+    "sha256": "6aa7d0433fd11d1988f34eaca6b2a7ad8e1e6f8bbffe096cb7ea4ae37ce8c069"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1675,
+    "path": "/directives/import-goods-transit-transport-system-directive-no-3172005/",
+    "featured_media": 13710,
+    "modified": "2025-04-03T05:16:45"
+  },
+  "paths": {
+    "dir": "directives/2020/1675-import-goods-transit-transport-system-directive-no-3172005",
+    "pdf": "directives/2020/1675-import-goods-transit-transport-system-directive-no-3172005/source.pdf",
+    "metadata": "directives/2020/1675-import-goods-transit-transport-system-directive-no-3172005/metadata.json",
+    "text": "directives/2020/1675-import-goods-transit-transport-system-directive-no-3172005/text.txt",
+    "content": "directives/2020/1675-import-goods-transit-transport-system-directive-no-3172005/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:51.448Z",
+  "content": {
+    "file": "directives/2020/1675-import-goods-transit-transport-system-directive-no-3172005/content.txt",
+    "chars": 2067
+  }
+}

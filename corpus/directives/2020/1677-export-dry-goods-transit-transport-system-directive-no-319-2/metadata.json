@@ -1,0 +1,66 @@
+{
+  "id": 1677,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Export Dry Goods Transit Transport System (Directive No. 319/2013)",
+    "am": "የወጪ ደረቅ ዕቃዎች የትራንዚት ትራንስፖርት ሥርዓት (መመሪያ ቁጥር 319/2013)"
+  },
+  "document_number": "319/2013",
+  "date": "2020-12-23",
+  "date_ethiopian": "ታህሳስ 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/export-dry-goods-transit-transport-system-directive-no-319-2013/",
+    "canonical": "https://justice.gov.et/am/directives/export-dry-goods-transit-transport-system-directive-no-319-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Export-Dry-Goods-Transit-Transport-System-Directive-No.-319-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export Regulations",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4604,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Export-Dry-Goods-Transit-Transport-System-Directive-No.-319-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1677-export-dry-goods-transit-transport-system-directive-no-319-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 232374,
+    "sha256": "b9b2be4b5c436b0a39717efe543b0a083c2a2c5b555c8c7b0d74ee4015354a77"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1677,
+    "path": "/directives/export-dry-goods-transit-transport-system-directive-no-319-2013/",
+    "featured_media": 13714,
+    "modified": "2025-04-03T05:16:47"
+  },
+  "paths": {
+    "dir": "directives/2020/1677-export-dry-goods-transit-transport-system-directive-no-319-2",
+    "pdf": "directives/2020/1677-export-dry-goods-transit-transport-system-directive-no-319-2/source.pdf",
+    "metadata": "directives/2020/1677-export-dry-goods-transit-transport-system-directive-no-319-2/metadata.json",
+    "text": "directives/2020/1677-export-dry-goods-transit-transport-system-directive-no-319-2/text.txt",
+    "content": "directives/2020/1677-export-dry-goods-transit-transport-system-directive-no-319-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:51.868Z",
+  "content": {
+    "file": "directives/2020/1677-export-dry-goods-transit-transport-system-directive-no-319-2/content.txt",
+    "chars": 1523
+  }
+}

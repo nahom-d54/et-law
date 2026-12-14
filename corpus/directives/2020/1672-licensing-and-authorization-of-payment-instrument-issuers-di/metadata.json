@@ -1,0 +1,64 @@
+{
+  "id": 1672,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing and Authorization of Payment Instrument Issuers (Directives No. 314/2020)",
+    "am": "የክፍያ መሳሪያዎች አሳታሚዎች ፍቃድ እና ፈቃድ መስጠት (መመሪያ ቁጥር 314/2020)"
+  },
+  "document_number": "314/2020",
+  "date": "2020-12-23",
+  "date_ethiopian": "ታህሳስ 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-and-authorization-of-payment-instrument-issuers-directives-no-314-2020/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-and-authorization-of-payment-instrument-issuers-directives-no-314-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Licensing-and-Authorization-of-Payment-Instrument-Issuers-Directives-No.-3142020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Licensing-and-Authorization-of-Payment-Instrument-Issuers-Directives-No.-3142020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1672-licensing-and-authorization-of-payment-instrument-issuers-di/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 10176824,
+    "sha256": "fb5ab87d64a3b00b591a29811a9c39c789da3e099d276e513c9d08e29b0f4332"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1672,
+    "path": "/directives/licensing-and-authorization-of-payment-instrument-issuers-directives-no-314-2020/",
+    "featured_media": 4213,
+    "modified": "2025-04-03T05:16:42"
+  },
+  "paths": {
+    "dir": "directives/2020/1672-licensing-and-authorization-of-payment-instrument-issuers-di",
+    "pdf": "directives/2020/1672-licensing-and-authorization-of-payment-instrument-issuers-di/source.pdf",
+    "metadata": "directives/2020/1672-licensing-and-authorization-of-payment-instrument-issuers-di/metadata.json",
+    "text": "directives/2020/1672-licensing-and-authorization-of-payment-instrument-issuers-di/text.txt",
+    "content": "directives/2020/1672-licensing-and-authorization-of-payment-instrument-issuers-di/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:48.432Z",
+  "content": {
+    "file": "directives/2020/1672-licensing-and-authorization-of-payment-instrument-issuers-di/content.txt",
+    "chars": 750
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1694,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Medical Equipment Donation Directive No. 336/2020",
+    "am": "የሕክምና መሳሪያዎች ልገሳ መመሪያ ቁጥር 336/2020"
+  },
+  "document_number": "336/2020",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታህሳስ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/medical-equipment-donation-directive-no-336-2020/",
+    "canonical": "https://justice.gov.et/am/directives/medical-equipment-donation-directive-no-336-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Medical-Equipment-Donation-Directive-No.-336-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Medical-Equipment-Donation-Directive-No.-336-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1694-medical-equipment-donation-directive-no-336-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 109120,
+    "sha256": "c0d39b8eda4837782094435c969255b75230249ccb4490fafad372f4a218fe5b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1694,
+    "path": "/directives/medical-equipment-donation-directive-no-336-2020/",
+    "featured_media": 25138,
+    "modified": "2025-04-12T12:44:27"
+  },
+  "paths": {
+    "dir": "directives/2020/1694-medical-equipment-donation-directive-no-336-2020",
+    "pdf": "directives/2020/1694-medical-equipment-donation-directive-no-336-2020/source.pdf",
+    "metadata": "directives/2020/1694-medical-equipment-donation-directive-no-336-2020/metadata.json",
+    "text": "directives/2020/1694-medical-equipment-donation-directive-no-336-2020/text.txt",
+    "content": "directives/2020/1694-medical-equipment-donation-directive-no-336-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:24.446Z",
+  "content": {
+    "file": "directives/2020/1694-medical-equipment-donation-directive-no-336-2020/content.txt",
+    "chars": 871
+  }
+}

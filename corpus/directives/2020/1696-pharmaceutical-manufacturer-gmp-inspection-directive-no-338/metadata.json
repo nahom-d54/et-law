@@ -1,0 +1,66 @@
+{
+  "id": 1696,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Pharmaceutical Manufacturer GMP Inspection (Directive No. 338/2020)",
+    "am": "የፋርማሲዩቲካል አምራች GMP ምርመራ መመሪያ ቁጥር 338/2020"
+  },
+  "document_number": "338/2020",
+  "date": "2020-12-22",
+  "date_ethiopian": "ታህሳስ 13፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/pharmaceutical-manufacturer-gmp-inspection-directive-no-338-2020/",
+    "canonical": "https://justice.gov.et/am/directives/pharmaceutical-manufacturer-gmp-inspection-directive-no-338-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Pharmaceutical-Manufacturer-GMP-Inspection-Directive-No.-338-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4470,
+      5398,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Pharmaceutical-Manufacturer-GMP-Inspection-Directive-No.-338-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1696-pharmaceutical-manufacturer-gmp-inspection-directive-no-338/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2010253,
+    "sha256": "25fa37ec7fd9e10af687645a14c90a2f717c34d644bc20277267fc4edc7b47e0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1696,
+    "path": "/directives/pharmaceutical-manufacturer-gmp-inspection-directive-no-338-2020/",
+    "featured_media": 25144,
+    "modified": "2025-04-12T13:06:05"
+  },
+  "paths": {
+    "dir": "directives/2020/1696-pharmaceutical-manufacturer-gmp-inspection-directive-no-338",
+    "pdf": "directives/2020/1696-pharmaceutical-manufacturer-gmp-inspection-directive-no-338/source.pdf",
+    "metadata": "directives/2020/1696-pharmaceutical-manufacturer-gmp-inspection-directive-no-338/metadata.json",
+    "text": "directives/2020/1696-pharmaceutical-manufacturer-gmp-inspection-directive-no-338/text.txt",
+    "content": "directives/2020/1696-pharmaceutical-manufacturer-gmp-inspection-directive-no-338/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:31.479Z",
+  "content": {
+    "file": "directives/2020/1696-pharmaceutical-manufacturer-gmp-inspection-directive-no-338/content.txt",
+    "chars": 1825
+  }
+}

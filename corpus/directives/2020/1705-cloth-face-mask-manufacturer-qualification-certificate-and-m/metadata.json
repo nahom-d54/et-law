@@ -1,0 +1,66 @@
+{
+  "id": 1705,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Cloth Face Mask Manufacturer Qualification Certificate and Market Authorization (Directive No. 347/2013)",
+    "am": "ከጨርቅ የተሰራ የፊት መሸፈኛ ጭንብል አምራች የብቃት ማረጋገጫ የምስክር ወረቀት እና የገበያ ፍቃድ አሰጣጥ መመሪያ ቁጥር 347/2013"
+  },
+  "document_number": "347/2013",
+  "date": "2020-12-23",
+  "date_ethiopian": "ታህሳስ 14፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/cloth-face-mask-manufacturer-qualification-certificate-and-market-authorization-directive-no-347-2013/",
+    "canonical": "https://justice.gov.et/am/directives/cloth-face-mask-manufacturer-qualification-certificate-and-market-authorization-directive-no-347-2013/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/12/Cloth-Face-Mask-Manufacturer-Qualification-Certificate-and-Market-Authorization-Directive-No.-347-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Health & Crisis Management",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4512,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/12/Cloth-Face-Mask-Manufacturer-Qualification-Certificate-and-Market-Authorization-Directive-No.-347-2013.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1705-cloth-face-mask-manufacturer-qualification-certificate-and-m/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1252558,
+    "sha256": "b5b45e6b67bdfb526fec6f9982189e59ff2cfddd3c28698564d23bfd1536ae9d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1705,
+    "path": "/directives/cloth-face-mask-manufacturer-qualification-certificate-and-market-authorization-directive-no-347-2013/",
+    "featured_media": 25175,
+    "modified": "2025-04-12T13:56:07"
+  },
+  "paths": {
+    "dir": "directives/2020/1705-cloth-face-mask-manufacturer-qualification-certificate-and-m",
+    "pdf": "directives/2020/1705-cloth-face-mask-manufacturer-qualification-certificate-and-m/source.pdf",
+    "metadata": "directives/2020/1705-cloth-face-mask-manufacturer-qualification-certificate-and-m/metadata.json",
+    "text": "directives/2020/1705-cloth-face-mask-manufacturer-qualification-certificate-and-m/text.txt",
+    "content": "directives/2020/1705-cloth-face-mask-manufacturer-qualification-certificate-and-m/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:30:54.998Z",
+  "content": {
+    "file": "directives/2020/1705-cloth-face-mask-manufacturer-qualification-certificate-and-m/content.txt",
+    "chars": 705
+  }
+}

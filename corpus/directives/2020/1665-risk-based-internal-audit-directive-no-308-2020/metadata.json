@@ -1,0 +1,66 @@
+{
+  "id": 1665,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Risk-Based Internal Audit (Directive No. 308/2020)",
+    "am": "በአደጋ ላይ የተመሰረተ የውስጣዊ ኦዲት (መመሪያ ቁጥር 308/2020)"
+  },
+  "document_number": "308/2020",
+  "date": "2020-09-16",
+  "date_ethiopian": "መስከረም 6፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/risk-based-internal-audit-directive-no-308-2020/",
+    "canonical": "https://justice.gov.et/am/directives/risk-based-internal-audit-directive-no-308-2020/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2020/09/Risk-Based-Internal-Audit-Directive-No.-308-2020.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4770,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2020/09/Risk-Based-Internal-Audit-Directive-No.-308-2020.pdf",
+    "source": "catalog",
+    "file": "directives/2020/1665-risk-based-internal-audit-directive-no-308-2020/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4766802,
+    "sha256": "039e2e291bfacc1b2bc8433f9494587d5fb53762118b688f0cac2f74adb6e062"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1665,
+    "path": "/directives/risk-based-internal-audit-directive-no-308-2020/",
+    "featured_media": 25126,
+    "modified": "2025-04-12T11:17:06"
+  },
+  "paths": {
+    "dir": "directives/2020/1665-risk-based-internal-audit-directive-no-308-2020",
+    "pdf": "directives/2020/1665-risk-based-internal-audit-directive-no-308-2020/source.pdf",
+    "metadata": "directives/2020/1665-risk-based-internal-audit-directive-no-308-2020/metadata.json",
+    "text": "directives/2020/1665-risk-based-internal-audit-directive-no-308-2020/text.txt",
+    "content": "directives/2020/1665-risk-based-internal-audit-directive-no-308-2020/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:29:11.178Z",
+  "content": {
+    "file": "directives/2020/1665-risk-based-internal-audit-directive-no-308-2020/content.txt",
+    "chars": 915
+  }
+}
