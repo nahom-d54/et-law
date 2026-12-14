@@ -1,0 +1,66 @@
+{
+  "id": 10319,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Fertilizer Demand, Procurement, and Distribution Performance Directive No. 977/2016",
+    "am": "የአፈር ማዳበሪያ ፍላጎት፣ ግዥ እና ሥርጭት አፈፃፀም መመሪያ ቁጥር 977/2016"
+  },
+  "document_number": "977/2016",
+  "date": "2023-10-16",
+  "date_ethiopian": "ጥቅምት 5፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/fertilizer-demand-procurement-and-distribution-performance-directive-no-977-2016/",
+    "canonical": "https://justice.gov.et/am/directives/fertilizer-demand-procurement-and-distribution-performance-directive-no-977-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/10/Fertilizer-Demand-Procurement-and-Distribution-Performance-Directive-No.-977-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/10/Fertilizer-Demand-Procurement-and-Distribution-Performance-Directive-No.-977-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2023/10319-fertilizer-demand-procurement-and-distribution-performance-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 432615,
+    "sha256": "070ea0b1653862f6a3c5fc18f2426e9439bab6d2591f641b721ff77c6bd5209c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10319,
+    "path": "/directives/fertilizer-demand-procurement-and-distribution-performance-directive-no-977-2016/",
+    "featured_media": 17866,
+    "modified": "2025-04-04T03:49:34"
+  },
+  "paths": {
+    "dir": "directives/2023/10319-fertilizer-demand-procurement-and-distribution-performance-d",
+    "pdf": "directives/2023/10319-fertilizer-demand-procurement-and-distribution-performance-d/source.pdf",
+    "metadata": "directives/2023/10319-fertilizer-demand-procurement-and-distribution-performance-d/metadata.json",
+    "text": "directives/2023/10319-fertilizer-demand-procurement-and-distribution-performance-d/text.txt",
+    "content": "directives/2023/10319-fertilizer-demand-procurement-and-distribution-performance-d/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:00.521Z",
+  "content": {
+    "file": "directives/2023/10319-fertilizer-demand-procurement-and-distribution-performance-d/content.txt",
+    "chars": 401
+  }
+}

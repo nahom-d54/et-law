@@ -1,0 +1,64 @@
+{
+  "id": 9178,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Amend the Directive on Government Support for Property Owners Affected by Natural and Man-Made Disasters (Directive No. 967/2015)",
+    "am": "በተፈጥሮና ሰው ሠራሽ አደጋ ምክንያት ንብረታቸው ለወደመባቸው ባለሀብቶች በመንግሥት ስለሚደረግ ድጋፍ የወጣውን መመሪያ ለመሻር የወጣ መመሪያ ቁጥር 967/2015"
+  },
+  "document_number": "967/2015",
+  "date": "2023-05-29",
+  "date_ethiopian": "ግንቦት 21፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issued-to-amend-the-directive-on-government-support-for-property-owners-affected-by-natural-and-man-made-disasters-directive-no-967-2015/",
+    "canonical": "https://justice.gov.et/am/directives/issued-to-amend-the-directive-on-government-support-for-property-owners-affected-by-natural-and-man-made-disasters-directive-no-967-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/05/Directive-Issued-to-Amend-the-Directive-on-Government-Support-for-Property-Owners-Affected-by-Natural-and-Man-Made-Disasters-Directive-No.-967-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Disaster Management & Humanitarian Aid"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4788,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/05/Directive-Issued-to-Amend-the-Directive-on-Government-Support-for-Property-Owners-Affected-by-Natural-and-Man-Made-Disasters-Directive-No.-967-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/9178-issued-to-amend-the-directive-on-government-support-for-prop/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 185344,
+    "sha256": "d8b13f38bddae355b8d3249e878a1669eb49d157ab60b55184e830e99012cf58"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9178,
+    "path": "/directives/issued-to-amend-the-directive-on-government-support-for-property-owners-affected-by-natural-and-man-made-disasters-directive-no-967-2015/",
+    "featured_media": 17833,
+    "modified": "2025-04-04T03:48:48"
+  },
+  "paths": {
+    "dir": "directives/2023/9178-issued-to-amend-the-directive-on-government-support-for-prop",
+    "pdf": "directives/2023/9178-issued-to-amend-the-directive-on-government-support-for-prop/source.pdf",
+    "metadata": "directives/2023/9178-issued-to-amend-the-directive-on-government-support-for-prop/metadata.json",
+    "text": "directives/2023/9178-issued-to-amend-the-directive-on-government-support-for-prop/text.txt",
+    "content": "directives/2023/9178-issued-to-amend-the-directive-on-government-support-for-prop/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:57.853Z",
+  "content": {
+    "file": "directives/2023/9178-issued-to-amend-the-directive-on-government-support-for-prop/content.txt",
+    "chars": 106
+  }
+}

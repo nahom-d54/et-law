@@ -1,0 +1,64 @@
+{
+  "id": 11209,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directives Issued for the 2005 E.C. 20/80 and 40/60 Housing Program Subscribers to Benefit from a Housing Cooperative Society in a Shared Building (Directive No. 139/2015)",
+    "am": "የ2005 ዓ.ም. የ20/80 እና 40/60 የቤት ፕሮግራም ተመዝጋቢዎች በጋራ ህንጻ መኖሪያ ቤት የህብረት ሥራ ማህበር ተጠቃሚ ለማድረግ የወጣ መመሪያ ቁጥር 139/2015"
+  },
+  "document_number": "139/2015",
+  "date": "2023-01-26",
+  "date_ethiopian": "ጥር 18፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directives-issued-for-the-2005-e-c-20-80-and-40-60-housing-program-subscribers-to-benefit-from-a-housing-cooperative-society-in-a-shared-building-directive/",
+    "canonical": "https://justice.gov.et/am/directives/directives-issued-for-the-2005-e-c-20-80-and-40-60-housing-program-subscribers-to-benefit-from-a-housing-cooperative-society-in-a-shared-building-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/01/139_%E1%8B%A82005_%E1%8B%93_%E1%88%9D_%E1%8B%A82080_%E1%8A%A5%E1%8A%93_4060_%E1%8B%A8%E1%89%A4%E1%89%B5_%E1%8D%95%E1%88%AE%E1%8C%8D%E1%88%AB%E1%88%9D_%E1%89%B0%E1%88%98%E1%8B%9D%E1%8C%8B%E1%89%A2%E1%8B%8E%E1%89%BD_%E1%89%A0%E1%8C%8B%E1%88%AB_%E1%88%85%E1%8A%95%E1%8C%BB_%E1%88%98%E1%8A%96%E1%88%AA%E1%8B%AB_%E1%89%A4%E1%89%B5_%E1%8B%A8%E1%88%85%E1%89%A5%E1%88%A8%E1%89%B5.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Housing and Tenancy"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      38253,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/01/139_%E1%8B%A82005_%E1%8B%93_%E1%88%9D_%E1%8B%A82080_%E1%8A%A5%E1%8A%93_4060_%E1%8B%A8%E1%89%A4%E1%89%B5_%E1%8D%95%E1%88%AE%E1%8C%8D%E1%88%AB%E1%88%9D_%E1%89%B0%E1%88%98%E1%8B%9D%E1%8C%8B%E1%89%A2%E1%8B%8E%E1%89%BD_%E1%89%A0%E1%8C%8B%E1%88%AB_%E1%88%85%E1%8A%95%E1%8C%BB_%E1%88%98%E1%8A%96%E1%88%AA%E1%8B%AB_%E1%89%A4%E1%89%B5_%E1%8B%A8%E1%88%85%E1%89%A5%E1%88%A8%E1%89%B5.pdf",
+    "source": "catalog",
+    "file": "directives/2023/11209-directives-issued-for-the-2005-e-c-20-80-and-40-60-housing-p/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 301254,
+    "sha256": "3a859df75092a6844a74bba900f1b5580092684852c0331736d9ac3c5e6ee85d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11209,
+    "path": "/directives/directives-issued-for-the-2005-e-c-20-80-and-40-60-housing-program-subscribers-to-benefit-from-a-housing-cooperative-society-in-a-shared-building-directive/",
+    "featured_media": 11211,
+    "modified": "2026-10-22T16:29:29"
+  },
+  "paths": {
+    "dir": "directives/2023/11209-directives-issued-for-the-2005-e-c-20-80-and-40-60-housing-p",
+    "pdf": "directives/2023/11209-directives-issued-for-the-2005-e-c-20-80-and-40-60-housing-p/source.pdf",
+    "metadata": "directives/2023/11209-directives-issued-for-the-2005-e-c-20-80-and-40-60-housing-p/metadata.json",
+    "text": "directives/2023/11209-directives-issued-for-the-2005-e-c-20-80-and-40-60-housing-p/text.txt",
+    "content": "directives/2023/11209-directives-issued-for-the-2005-e-c-20-80-and-40-60-housing-p/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:50.593Z",
+  "content": {
+    "file": "directives/2023/11209-directives-issued-for-the-2005-e-c-20-80-and-40-60-housing-p/content.txt",
+    "chars": 519
+  }
+}

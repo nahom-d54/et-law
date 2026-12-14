@@ -1,0 +1,66 @@
+{
+  "id": 9123,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Repeal the Directive Issued to Make Vehicles that Provide Taxi Transport Services Tax-Free (Directive No. 961/2015)",
+    "am": "ለታክሲ ትራንስፖርት አገልግሎት የሚሰጡ ተሽከርካሪዎች ከቀረጥና ታክስ ነጻ እንዲሆኑ ለማድረግ የወጣውን መመሪያ ለመሻር የወጣ መመሪያ ቁጥር 961/2015"
+  },
+  "document_number": "961/2015",
+  "date": "2023-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issued-to-repeal-the-directive-issued-to-make-vehicles-that-provide-taxi-transport-services-tax-free-directive-no-961-2015/",
+    "canonical": "https://justice.gov.et/am/directives/issued-to-repeal-the-directive-issued-to-make-vehicles-that-provide-taxi-transport-services-tax-free-directive-no-961-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/03/Directive-Issued-to-Repeal-the-Directive-Issued-to-Make-Vehicles-That-Provide-Taxi-Transport-Services-Tax-Free-Directive-No.-961-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Import Regulations",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4603,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/03/Directive-Issued-to-Repeal-the-Directive-Issued-to-Make-Vehicles-That-Provide-Taxi-Transport-Services-Tax-Free-Directive-No.-961-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/9123-issued-to-repeal-the-directive-issued-to-make-vehicles-that/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 323099,
+    "sha256": "404de9b0e37aa1eba5d23d769e8fac824b6d92bc4e9a4230e41d4b6175315358"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9123,
+    "path": "/directives/issued-to-repeal-the-directive-issued-to-make-vehicles-that-provide-taxi-transport-services-tax-free-directive-no-961-2015/",
+    "featured_media": 17800,
+    "modified": "2025-04-04T03:47:35"
+  },
+  "paths": {
+    "dir": "directives/2023/9123-issued-to-repeal-the-directive-issued-to-make-vehicles-that",
+    "pdf": "directives/2023/9123-issued-to-repeal-the-directive-issued-to-make-vehicles-that/source.pdf",
+    "metadata": "directives/2023/9123-issued-to-repeal-the-directive-issued-to-make-vehicles-that/metadata.json",
+    "text": "directives/2023/9123-issued-to-repeal-the-directive-issued-to-make-vehicles-that/text.txt",
+    "content": "directives/2023/9123-issued-to-repeal-the-directive-issued-to-make-vehicles-that/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:52.227Z",
+  "content": {
+    "file": "directives/2023/9123-issued-to-repeal-the-directive-issued-to-make-vehicles-that/content.txt",
+    "chars": 139
+  }
+}

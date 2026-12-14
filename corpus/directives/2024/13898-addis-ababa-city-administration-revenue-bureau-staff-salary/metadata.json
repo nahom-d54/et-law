@@ -1,0 +1,66 @@
+{
+  "id": 13898,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Revenue Bureau Staff Salary Increase and Special Benefit Allowance Implementation Guideline (Amendment) (Directive No. 160/2016)",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር ገቢዎች ቢሮ የሰራተኞች የደመወዝ እርከን ጭማሪ እና ልዩ ልዩ ጥቅማ ጥቅም አበል ማሻሻያ አፈፃፀም መመሪያ (ማሻሻያ) (መመሪያ ቁጥር 160/2016)"
+  },
+  "document_number": "160/2016",
+  "date": "2024-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-revenue-bureau-staff-salary-increase-and-special-benefit-allowance-implementation-guideline-amendment-directive-no-160-2016/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-revenue-bureau-staff-salary-increase-and-special-benefit-allowance-implementation-guideline-amendment-directive-no-160-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/Addis-Ababa-City-Administration-Revenue-Bureau-Staff-Salary-Increase-and-Special-Benefit-Allowance-Implementation-Guideline-Amendment-Directive-No.-160-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/Addis-Ababa-City-Administration-Revenue-Bureau-Staff-Salary-Increase-and-Special-Benefit-Allowance-Implementation-Guideline-Amendment-Directive-No.-160-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/13898-addis-ababa-city-administration-revenue-bureau-staff-salary/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 529378,
+    "sha256": "d3fd3b01e5aaf9e90384775823a800da7236865fc48bb7d52d110defc10de784"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13898,
+    "path": "/directives/addis-ababa-city-administration-revenue-bureau-staff-salary-increase-and-special-benefit-allowance-implementation-guideline-amendment-directive-no-160-2016/",
+    "featured_media": 13899,
+    "modified": "2025-04-29T00:56:15"
+  },
+  "paths": {
+    "dir": "directives/2024/13898-addis-ababa-city-administration-revenue-bureau-staff-salary",
+    "pdf": "directives/2024/13898-addis-ababa-city-administration-revenue-bureau-staff-salary/source.pdf",
+    "metadata": "directives/2024/13898-addis-ababa-city-administration-revenue-bureau-staff-salary/metadata.json",
+    "text": "directives/2024/13898-addis-ababa-city-administration-revenue-bureau-staff-salary/text.txt",
+    "content": "directives/2024/13898-addis-ababa-city-administration-revenue-bureau-staff-salary/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:09.202Z",
+  "content": {
+    "file": "directives/2024/13898-addis-ababa-city-administration-revenue-bureau-staff-salary/content.txt",
+    "chars": 418
+  }
+}

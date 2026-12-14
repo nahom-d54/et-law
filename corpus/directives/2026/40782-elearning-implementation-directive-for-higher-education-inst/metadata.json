@@ -1,0 +1,62 @@
+{
+  "id": 40782,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "eLearning Implementation Directive for Higher Education Institutions",
+    "am": "የከፍተኛ ትምህርት ተቋማት የኢሌክትሮኒክ ትምህርት ማስተግበሪያ መመሪያ"
+  },
+  "document_number": "Directive No.1044/2025",
+  "date": "2026-01-21",
+  "date_ethiopian": "የካቲት 10፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/elearning-implementation-directive-for-higher-education-institutions-1044-2025/",
+    "canonical": "https://justice.gov.et/am/directives/elearning-implementation-directive-for-higher-education-institutions-1044-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/1044-Higher-Education-Institutions-Electronic-Learning-Implementation-Directive-1044-2025-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education",
+      "Information and Communication Technology (ICT)"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4205,
+      4762,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/1044-Higher-Education-Institutions-Electronic-Learning-Implementation-Directive-1044-2025-1.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40782-elearning-implementation-directive-for-higher-education-inst/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 204785,
+    "sha256": "ed74b286c865ac88528d8ba4e7c8c864c6b4a860c05a11091dfb422e02a1d3a4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40782,
+    "path": "/directives/elearning-implementation-directive-for-higher-education-institutions-1044-2025/",
+    "featured_media": 40785,
+    "modified": "2026-01-21T14:25:20"
+  },
+  "paths": {
+    "dir": "directives/2026/40782-elearning-implementation-directive-for-higher-education-inst",
+    "pdf": "directives/2026/40782-elearning-implementation-directive-for-higher-education-inst/source.pdf",
+    "metadata": "directives/2026/40782-elearning-implementation-directive-for-higher-education-inst/metadata.json",
+    "text": "directives/2026/40782-elearning-implementation-directive-for-higher-education-inst/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:05.921Z"
+}

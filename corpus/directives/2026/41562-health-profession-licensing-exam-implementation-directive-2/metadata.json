@@ -1,0 +1,60 @@
+{
+  "id": 41562,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Health Profession Licensing Exam Implementation Directive",
+    "am": "የጤና ሙያ ፈቃድ ፈተና አተገባበር መመሪያ"
+  },
+  "document_number": "Directive No. 1124/2026",
+  "date": "2026-03-05",
+  "date_ethiopian": "የካቲት 25 ፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/health-profession-licensing-exam-implementation-directive-2/",
+    "canonical": "https://justice.gov.et/am/directives/health-profession-licensing-exam-implementation-directive-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1124_2026_Health_Profession_Licensing_Exam_Implementation_Directive.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4219,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1124_2026_Health_Profession_Licensing_Exam_Implementation_Directive.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41562-health-profession-licensing-exam-implementation-directive-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 289278,
+    "sha256": "520c7079256680c55a52c63f891960ed0d5edd6dcc07b5b2fc3a6dcc47207d49"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41562,
+    "path": "/directives/health-profession-licensing-exam-implementation-directive-2/",
+    "featured_media": 41567,
+    "modified": "2026-03-05T09:31:16"
+  },
+  "paths": {
+    "dir": "directives/2026/41562-health-profession-licensing-exam-implementation-directive-2",
+    "pdf": "directives/2026/41562-health-profession-licensing-exam-implementation-directive-2/source.pdf",
+    "metadata": "directives/2026/41562-health-profession-licensing-exam-implementation-directive-2/metadata.json",
+    "text": "directives/2026/41562-health-profession-licensing-exam-implementation-directive-2/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:15.874Z"
+}

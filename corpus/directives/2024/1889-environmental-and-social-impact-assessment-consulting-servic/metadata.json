@@ -1,0 +1,66 @@
+{
+  "id": 1889,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Environmental and Social Impact Assessment Consulting Service Qualification Certification (Directive No. 1005/2016)",
+    "am": "በአካባቢና ማህበራዊ ተፅዕኖ ግምገማ የማማከር አገልግሎት የብቃት ማረጋገጫ አሰጣጥ መመሪያ ቁጥር 1005/2016"
+  },
+  "document_number": "1005/2016",
+  "date": "2024-06-12",
+  "date_ethiopian": "ሰኔ 5፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/environmental-and-social-impact-assessment-consulting-service-qualification-certification-directive-no-1005-2016/",
+    "canonical": "https://justice.gov.et/am/directives/environmental-and-social-impact-assessment-consulting-service-qualification-certification-directive-no-1005-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/06/Environmental-and-Social-Impact-Assessment-Consulting-Service-Qualification-Certification-Directive-No.-10052016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environmental Protection & Sustainability",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4476,
+      37616,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/06/Environmental-and-Social-Impact-Assessment-Consulting-Service-Qualification-Certification-Directive-No.-10052016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1889-environmental-and-social-impact-assessment-consulting-servic/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 348230,
+    "sha256": "8b3d35cc69d01c774bdbd5130b00319ef94e5bfdc3388f2de94be6603485e37d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1889,
+    "path": "/directives/environmental-and-social-impact-assessment-consulting-service-qualification-certification-directive-no-1005-2016/",
+    "featured_media": 33896,
+    "modified": "2025-05-11T12:16:19"
+  },
+  "paths": {
+    "dir": "directives/2024/1889-environmental-and-social-impact-assessment-consulting-servic",
+    "pdf": "directives/2024/1889-environmental-and-social-impact-assessment-consulting-servic/source.pdf",
+    "metadata": "directives/2024/1889-environmental-and-social-impact-assessment-consulting-servic/metadata.json",
+    "text": "directives/2024/1889-environmental-and-social-impact-assessment-consulting-servic/text.txt",
+    "content": "directives/2024/1889-environmental-and-social-impact-assessment-consulting-servic/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:08.056Z",
+  "content": {
+    "file": "directives/2024/1889-environmental-and-social-impact-assessment-consulting-servic/content.txt",
+    "chars": 647
+  }
+}

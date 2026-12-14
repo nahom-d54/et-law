@@ -1,0 +1,64 @@
+{
+  "id": 11240,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation Guide for Employee Salary Increase and Miscellaneous Benefit Allowance Improvement (Directive No. 146/2015)",
+    "am": "የሠራተኞች የደመወዝ እርከን ጭማሪ እና ልዩ ልዩ ጥቅማ-ጥቅም አበል ማሻሻያ አፈጻጸም መመሪያ ቁጥር 146/2015"
+  },
+  "document_number": "146/2015",
+  "date": "2023-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-guide-for-employee-salary-increase-and-miscellaneous-benefit-allowance-improvement-directive-no-146-2015/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-guide-for-employee-salary-increase-and-miscellaneous-benefit-allowance-improvement-directive-no-146-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Implementation-Guide-for-Employee-Salary-Increase-and-Miscellaneous-Benefit-Allowance-Improvement-Directive-No.-146-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Implementation-Guide-for-Employee-Salary-Increase-and-Miscellaneous-Benefit-Allowance-Improvement-Directive-No.-146-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/11240-implementation-guide-for-employee-salary-increase-and-miscel/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 202064,
+    "sha256": "31b1cd6af8b1a1ac89f4e778d357744d8ed81f95f9ac8a5f0a0627fae06a6847"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11240,
+    "path": "/directives/implementation-guide-for-employee-salary-increase-and-miscellaneous-benefit-allowance-improvement-directive-no-146-2015/",
+    "featured_media": 11243,
+    "modified": "2025-04-29T00:41:46"
+  },
+  "paths": {
+    "dir": "directives/2023/11240-implementation-guide-for-employee-salary-increase-and-miscel",
+    "pdf": "directives/2023/11240-implementation-guide-for-employee-salary-increase-and-miscel/source.pdf",
+    "metadata": "directives/2023/11240-implementation-guide-for-employee-salary-increase-and-miscel/metadata.json",
+    "text": "directives/2023/11240-implementation-guide-for-employee-salary-increase-and-miscel/text.txt",
+    "content": "directives/2023/11240-implementation-guide-for-employee-salary-increase-and-miscel/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:58.368Z",
+  "content": {
+    "file": "directives/2023/11240-implementation-guide-for-employee-salary-increase-and-miscel/content.txt",
+    "chars": 540
+  }
+}

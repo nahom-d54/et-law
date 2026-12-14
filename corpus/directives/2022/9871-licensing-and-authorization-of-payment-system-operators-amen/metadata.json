@@ -1,0 +1,66 @@
+{
+  "id": 9871,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing and Authorization of Payment System Operators (Amendment) (Directive No. 868/2022)",
+    "am": "የክፍያ ስርዓት ኦፕሬተሮች ፈቃድ እና ፍቃድ (ማሻሻያ) (መመሪያ ቁጥር 868/2022)"
+  },
+  "document_number": "867/2022",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-and-authorization-of-payment-system-operators-amendment-directive-no-868-2022/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-and-authorization-of-payment-system-operators-amendment-directive-no-868-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Licensing-and-Authorization-of-Payment-System-Operators-Amendment-Directive-No.-868-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Services",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4579,
+      37616,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Licensing-and-Authorization-of-Payment-System-Operators-Amendment-Directive-No.-868-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9871-licensing-and-authorization-of-payment-system-operators-amen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 269230,
+    "sha256": "b8be265a6edd2d9e5302100d1192866b2ebaa1b7251eecd1e1f38f737ef6ad81"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9871,
+    "path": "/directives/licensing-and-authorization-of-payment-system-operators-amendment-directive-no-868-2022/",
+    "featured_media": 31860,
+    "modified": "2025-05-04T22:58:20"
+  },
+  "paths": {
+    "dir": "directives/2022/9871-licensing-and-authorization-of-payment-system-operators-amen",
+    "pdf": "directives/2022/9871-licensing-and-authorization-of-payment-system-operators-amen/source.pdf",
+    "metadata": "directives/2022/9871-licensing-and-authorization-of-payment-system-operators-amen/metadata.json",
+    "text": "directives/2022/9871-licensing-and-authorization-of-payment-system-operators-amen/text.txt",
+    "content": "directives/2022/9871-licensing-and-authorization-of-payment-system-operators-amen/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:26.779Z",
+  "content": {
+    "file": "directives/2022/9871-licensing-and-authorization-of-payment-system-operators-amen/content.txt",
+    "chars": 423
+  }
+}

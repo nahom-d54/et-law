@@ -1,0 +1,64 @@
+{
+  "id": 11235,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Resident Registration and Resident Service Provision Directive No. 145/2015",
+    "am": "የአዲስ አበባ ከተማ ነዋሪነት ምዝገባ እና የነዋሪነት አገልግሎት አሰጣጥ መመሪያ ቁጥር 145/2015"
+  },
+  "document_number": "145/2015",
+  "date": "2024-05-29",
+  "date_ethiopian": "ግንቦት 21፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-resident-registration-and-resident-service-provision-directive-no-145-2015/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-resident-registration-and-resident-service-provision-directive-no-145-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Addis-Ababa-City-Resident-Registration-and-Resident-Service-Provision-Directive-No.-145-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Addis-Ababa-City-Resident-Registration-and-Resident-Service-Provision-Directive-No.-145-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2024/11235-addis-ababa-city-resident-registration-and-resident-service/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1121446,
+    "sha256": "f75d9a785781e15bf609f72101dfea673cb43070dd88a620c5c81313cea6d8c3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11235,
+    "path": "/directives/addis-ababa-city-resident-registration-and-resident-service-provision-directive-no-145-2015/",
+    "featured_media": 11239,
+    "modified": "2025-04-29T00:41:22"
+  },
+  "paths": {
+    "dir": "directives/2024/11235-addis-ababa-city-resident-registration-and-resident-service",
+    "pdf": "directives/2024/11235-addis-ababa-city-resident-registration-and-resident-service/source.pdf",
+    "metadata": "directives/2024/11235-addis-ababa-city-resident-registration-and-resident-service/metadata.json",
+    "text": "directives/2024/11235-addis-ababa-city-resident-registration-and-resident-service/text.txt",
+    "content": "directives/2024/11235-addis-ababa-city-resident-registration-and-resident-service/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:07.590Z",
+  "content": {
+    "file": "directives/2024/11235-addis-ababa-city-resident-registration-and-resident-service/content.txt",
+    "chars": 173
+  }
+}

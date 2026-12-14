@@ -1,0 +1,60 @@
+{
+  "id": 40538,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Exterior Lighting Installation Standard Directive",
+    "am": "የውጭ መብራት ተከላ ስታንዳርድ መመሪያ"
+  },
+  "document_number": "Directive No.185 /2025",
+  "date": "2026-01-14",
+  "date_ethiopian": "ኅዳር 18፥ 2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/exterior-lighting-installation-standard-directive-no-185-2025/",
+    "canonical": "https://justice.gov.et/am/directives/exterior-lighting-installation-standard-directive-no-185-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/185_2025_Exterior_Lighting_Installation_Standard_Directive_Number.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4517,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/185_2025_Exterior_Lighting_Installation_Standard_Directive_Number.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40538-exterior-lighting-installation-standard-directive-no-185-202/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 106552,
+    "sha256": "6ff61de6aa80ba4a2fd54d4ce610706ccc712999914043234caba7a0f1e95ad2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40538,
+    "path": "/directives/exterior-lighting-installation-standard-directive-no-185-2025/",
+    "featured_media": 40547,
+    "modified": "2026-01-14T16:56:48"
+  },
+  "paths": {
+    "dir": "directives/2026/40538-exterior-lighting-installation-standard-directive-no-185-202",
+    "pdf": "directives/2026/40538-exterior-lighting-installation-standard-directive-no-185-202/source.pdf",
+    "metadata": "directives/2026/40538-exterior-lighting-installation-standard-directive-no-185-202/metadata.json",
+    "text": "directives/2026/40538-exterior-lighting-installation-standard-directive-no-185-202/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:59.697Z"
+}

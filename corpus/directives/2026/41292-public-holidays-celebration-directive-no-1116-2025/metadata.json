@@ -1,0 +1,64 @@
+{
+  "id": 41292,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Public Holidays Celebration",
+    "am": "የህዝብ በዓላት አከባበር መመሪያ"
+  },
+  "document_number": "Directive No. 1116/2025",
+  "date": "2026-02-06",
+  "date_ethiopian": "ህዳር 17÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/public-holidays-celebration-directive-no-1116-2025/",
+    "canonical": "https://justice.gov.et/am/directives/public-holidays-celebration-directive-no-1116-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1116-Public-Holidays-Celebration-Directive-Number-1116-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Cultural Affairs",
+      "Culture & Arts",
+      "Culture, Sports & Recreation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4565,
+      4887,
+      4574,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1116-Public-Holidays-Celebration-Directive-Number-1116-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41292-public-holidays-celebration-directive-no-1116-2025/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 138391,
+    "sha256": "470a3d298fb88bccd41a13e8a4ab6d0acdf24d24b43d5204100027ac33c7564a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41292,
+    "path": "/directives/public-holidays-celebration-directive-no-1116-2025/",
+    "featured_media": 41300,
+    "modified": "2026-02-06T09:24:03"
+  },
+  "paths": {
+    "dir": "directives/2026/41292-public-holidays-celebration-directive-no-1116-2025",
+    "pdf": "directives/2026/41292-public-holidays-celebration-directive-no-1116-2025/source.pdf",
+    "metadata": "directives/2026/41292-public-holidays-celebration-directive-no-1116-2025/metadata.json",
+    "text": "directives/2026/41292-public-holidays-celebration-directive-no-1116-2025/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:32.722Z"
+}

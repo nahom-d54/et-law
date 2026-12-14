@@ -1,0 +1,59 @@
+{
+  "id": 40280,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Public Enterprises' Risk Management Directive",
+    "am": "የመንግስት የልማት ድርጅቶች የስጋት ሥራ አመራር መመሪያ"
+  },
+  "document_number": "Directive No.169/2025",
+  "date": "2026-01-12",
+  "date_ethiopian": "መጋቢት 23 ፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/public-enterprises-risk-management-directive-no-169-2025/",
+    "canonical": "https://justice.gov.et/am/directives/public-enterprises-risk-management-directive-no-169-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/169-2017-%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%A5%E1%89%B5-%E1%8B%A8%E1%88%8D%E1%88%9B%E1%89%B5-%E1%8B%B5%E1%88%AD%E1%8C%85%E1%89%B6%E1%89%BD-%E1%8B%A8%E1%88%B5%E1%8C%8B%E1%89%B5-%E1%88%A5%E1%88%AB-%E1%8A%A0%E1%88%98%E1%88%AB%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-169-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [],
+    "ids": [
+      4442,
+      4443,
+      4537
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/169-2017-%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%A5%E1%89%B5-%E1%8B%A8%E1%88%8D%E1%88%9B%E1%89%B5-%E1%8B%B5%E1%88%AD%E1%8C%85%E1%89%B6%E1%89%BD-%E1%8B%A8%E1%88%B5%E1%8C%8B%E1%89%B5-%E1%88%A5%E1%88%AB-%E1%8A%A0%E1%88%98%E1%88%AB%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-169-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40280-public-enterprises-risk-management-directive-no-169-2025/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 386589,
+    "sha256": "2cf7fe6956cb808106304c4b018d98c1a06ca38ae623e78ff7fcb64d7d99eccd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40280,
+    "path": "/directives/public-enterprises-risk-management-directive-no-169-2025/",
+    "featured_media": 40282,
+    "modified": "2026-01-13T13:36:56"
+  },
+  "paths": {
+    "dir": "directives/2026/40280-public-enterprises-risk-management-directive-no-169-2025",
+    "pdf": "directives/2026/40280-public-enterprises-risk-management-directive-no-169-2025/source.pdf",
+    "metadata": "directives/2026/40280-public-enterprises-risk-management-directive-no-169-2025/metadata.json",
+    "text": "directives/2026/40280-public-enterprises-risk-management-directive-no-169-2025/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:44.774Z"
+}

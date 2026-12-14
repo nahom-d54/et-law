@@ -1,0 +1,62 @@
+{
+  "id": 41483,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Private Organizations Employees' Pension Implementation Directive",
+    "am": "የግል  ድርጅቶች ሠራተኞች ጡረታ አፈጻጸም መመሪያ"
+  },
+  "document_number": "Directive No.1085/2025",
+  "date": "2026-02-10",
+  "date_ethiopian": "ግንቦት 25፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/private-organizations-employees-pension-implementation-directive-2/",
+    "canonical": "https://justice.gov.et/am/directives/private-organizations-employees-pension-implementation-directive-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1085-Private-Organizations-Employees-Pension-Implementation-Directive-No.-1085-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment",
+      "Social Security & Pensions"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4455,
+      4483,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1085-Private-Organizations-Employees-Pension-Implementation-Directive-No.-1085-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41483-private-organizations-employees-pension-implementation-direc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 322939,
+    "sha256": "50b7abf7bddfdd2b0c1aaa8a8b478aa9bdac8571d364fa74abf1f982668dd553"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41483,
+    "path": "/directives/private-organizations-employees-pension-implementation-directive-2/",
+    "featured_media": 41488,
+    "modified": "2026-03-10T11:18:34"
+  },
+  "paths": {
+    "dir": "directives/2026/41483-private-organizations-employees-pension-implementation-direc",
+    "pdf": "directives/2026/41483-private-organizations-employees-pension-implementation-direc/source.pdf",
+    "metadata": "directives/2026/41483-private-organizations-employees-pension-implementation-direc/metadata.json",
+    "text": "directives/2026/41483-private-organizations-employees-pension-implementation-direc/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:06.602Z"
+}

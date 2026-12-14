@@ -1,0 +1,66 @@
+{
+  "id": 11164,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Leaders for Hospital and Health Centers Assignment Implementation Directive No. 135/2022",
+    "am": "የሆስፒታልና የጤና ጣቢያ አመራሮች የምደባ አፈጻጸም መመሪያ ቁጥር 135/2022"
+  },
+  "document_number": "135/2022",
+  "date": "2023-01-26",
+  "date_ethiopian": "ጥር 18፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/leaders-for-hospital-and-health-centers-assignment-implementation-directive-no-135-2022/",
+    "canonical": "https://justice.gov.et/am/directives/leaders-for-hospital-and-health-centers-assignment-implementation-directive-no-135-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Leaders-for-Hospital-and-Health-Centers-Assignment-Implementation-Directive-No.-135-2022-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Healthcare Services",
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      36327,
+      4552,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Leaders-for-Hospital-and-Health-Centers-Assignment-Implementation-Directive-No.-135-2022-1.pdf",
+    "source": "featured_media",
+    "file": "directives/2023/11164-leaders-for-hospital-and-health-centers-assignment-implement/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 346251,
+    "sha256": "23f2e9d7f47da89e65481f6b87c307f3f8abed79e4066828cb70fc57f3bf63fe"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11164,
+    "path": "/directives/leaders-for-hospital-and-health-centers-assignment-implementation-directive-no-135-2022/",
+    "featured_media": 11176,
+    "modified": "2025-04-29T00:34:05"
+  },
+  "paths": {
+    "dir": "directives/2023/11164-leaders-for-hospital-and-health-centers-assignment-implement",
+    "pdf": "directives/2023/11164-leaders-for-hospital-and-health-centers-assignment-implement/source.pdf",
+    "metadata": "directives/2023/11164-leaders-for-hospital-and-health-centers-assignment-implement/metadata.json",
+    "text": "directives/2023/11164-leaders-for-hospital-and-health-centers-assignment-implement/text.txt",
+    "content": "directives/2023/11164-leaders-for-hospital-and-health-centers-assignment-implement/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:45.939Z",
+  "content": {
+    "file": "directives/2023/11164-leaders-for-hospital-and-health-centers-assignment-implement/content.txt",
+    "chars": 1176
+  }
+}

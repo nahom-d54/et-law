@@ -1,0 +1,66 @@
+{
+  "id": 11215,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "An Implementation Directive Issued to Determine the Conditions Under Which Workplaces Built for the Use of Enterprises and Manufacturing Industries Will Be Brought Into Legal Operation (Directive No. 141/2015)",
+    "am": "ለኢንተርፕራይዞችና አምራች ኢንዱስትሪዎች አገልግሎት እንዲውሉ የተገነቡ መስሪያ ቦታዎች ወደ ሕጋዊ አሰራር የሚመጡበትን ሁኔታ ለመወሰን የወጣ የአፈጻጸም መመሪያ ቁጥር 141/2015"
+  },
+  "document_number": "141/2015",
+  "date": "2023-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/an-implementation-directive-issued-to-determine-the-conditions-under-which-workplaces-built-for-the-use-of-enterprises-and-manufacturing-industries-will-be-brought-into-legal-operation-directive-no-14/",
+    "canonical": "https://justice.gov.et/am/directives/an-implementation-directive-issued-to-determine-the-conditions-under-which-workplaces-built-for-the-use-of-enterprises-and-manufacturing-industries-will-be-brought-into-legal-operation-directive-no-14/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Directive-Issued-to-Determine-the-Conditions-for-the-Use-of-Enterprises-and-Manufacturing-Industries-Will-Be-Brought-Into-Legal-Operation-Directive-No.-141-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Industry & Manufacturing",
+      "Property & Ownership"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4773,
+      4449,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Directive-Issued-to-Determine-the-Conditions-for-the-Use-of-Enterprises-and-Manufacturing-Industries-Will-Be-Brought-Into-Legal-Operation-Directive-No.-141-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/11215-an-implementation-directive-issued-to-determine-the-conditio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 546256,
+    "sha256": "3e2a6e5220f47db99f0c2eb89fd5fabf9a6b187be568c6e50a380ae382375c78"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11215,
+    "path": "/directives/an-implementation-directive-issued-to-determine-the-conditions-under-which-workplaces-built-for-the-use-of-enterprises-and-manufacturing-industries-will-be-brought-into-legal-operation-directive-no-14/",
+    "featured_media": 11219,
+    "modified": "2025-04-29T00:39:50"
+  },
+  "paths": {
+    "dir": "directives/2023/11215-an-implementation-directive-issued-to-determine-the-conditio",
+    "pdf": "directives/2023/11215-an-implementation-directive-issued-to-determine-the-conditio/source.pdf",
+    "metadata": "directives/2023/11215-an-implementation-directive-issued-to-determine-the-conditio/metadata.json",
+    "text": "directives/2023/11215-an-implementation-directive-issued-to-determine-the-conditio/text.txt",
+    "content": "directives/2023/11215-an-implementation-directive-issued-to-determine-the-conditio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:52.691Z",
+  "content": {
+    "file": "directives/2023/11215-an-implementation-directive-issued-to-determine-the-conditio/content.txt",
+    "chars": 954
+  }
+}

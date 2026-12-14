@@ -1,0 +1,64 @@
+{
+  "id": 2006,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Agricultural Producer and Distributor Relations Directive No. 1027/2017",
+    "am": "የግብርና ምርት አምራችና አስመራች ግንኙነት መመሪያ ቁጥር 1027/2017"
+  },
+  "document_number": "1027/2017",
+  "date": "2024-10-08",
+  "date_ethiopian": "መስከረም 28፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/agricultural-producer-and-distributor-relations-directive-no-1027-2017/",
+    "canonical": "https://justice.gov.et/am/directives/agricultural-producer-and-distributor-relations-directive-no-1027-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/10/Agricultural-Producer-and-Distributor-Relations-Directive-No.-1027-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4217,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/10/Agricultural-Producer-and-Distributor-Relations-Directive-No.-1027-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2024/2006-agricultural-producer-and-distributor-relations-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 195327,
+    "sha256": "e83c48cbdc7a7153ff46781e08163f75b8e0b7d32c8acf011f34667a6abefe0d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 2006,
+    "path": "/directives/agricultural-producer-and-distributor-relations-directive-no-1027-2017/",
+    "featured_media": 13489,
+    "modified": "2025-04-04T03:22:53"
+  },
+  "paths": {
+    "dir": "directives/2024/2006-agricultural-producer-and-distributor-relations-directive-no",
+    "pdf": "directives/2024/2006-agricultural-producer-and-distributor-relations-directive-no/source.pdf",
+    "metadata": "directives/2024/2006-agricultural-producer-and-distributor-relations-directive-no/metadata.json",
+    "text": "directives/2024/2006-agricultural-producer-and-distributor-relations-directive-no/text.txt",
+    "content": "directives/2024/2006-agricultural-producer-and-distributor-relations-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:20.791Z",
+  "content": {
+    "file": "directives/2024/2006-agricultural-producer-and-distributor-relations-directive-no/content.txt",
+    "chars": 186
+  }
+}

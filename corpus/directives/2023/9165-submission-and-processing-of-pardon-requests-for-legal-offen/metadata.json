@@ -1,0 +1,64 @@
+{
+  "id": 9165,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Submission and Processing of Pardon Requests for Legal Offenders Reviewed by the Federal Pardon Board (Directive No. 966/2015)",
+    "am": "በፌደራል ይቅርታ ቦርድ የሚታዩ የሕግ ታራሚዎች የይቅርታ ጥያቄ አቀራረብ እና አሰጣጥ መመሪያ ቁጥር 966/2015"
+  },
+  "document_number": "966/2015",
+  "date": "2023-05-26",
+  "date_ethiopian": "ግንቦት 18፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/submission-and-processing-of-pardon-requests-for-legal-offenders-reviewed-by-the-federal-pardon-board-directive-no-966-2015/",
+    "canonical": "https://justice.gov.et/am/directives/submission-and-processing-of-pardon-requests-for-legal-offenders-reviewed-by-the-federal-pardon-board-directive-no-966-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/05/Submission-and-Processing-of-Pardon-Requests-for-Legal-Offenders-Reviewed-by-the-Federal-Pardon-Board-Directive-No.-966-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corrections & Prisons"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4780,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/05/Submission-and-Processing-of-Pardon-Requests-for-Legal-Offenders-Reviewed-by-the-Federal-Pardon-Board-Directive-No.-966-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/9165-submission-and-processing-of-pardon-requests-for-legal-offen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 109621,
+    "sha256": "8c9eb52e3af820924c9ea10005c5a816917d097f31100268da07e24d8d241366"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9165,
+    "path": "/directives/submission-and-processing-of-pardon-requests-for-legal-offenders-reviewed-by-the-federal-pardon-board-directive-no-966-2015/",
+    "featured_media": 17827,
+    "modified": "2025-04-04T03:48:43"
+  },
+  "paths": {
+    "dir": "directives/2023/9165-submission-and-processing-of-pardon-requests-for-legal-offen",
+    "pdf": "directives/2023/9165-submission-and-processing-of-pardon-requests-for-legal-offen/source.pdf",
+    "metadata": "directives/2023/9165-submission-and-processing-of-pardon-requests-for-legal-offen/metadata.json",
+    "text": "directives/2023/9165-submission-and-processing-of-pardon-requests-for-legal-offen/text.txt",
+    "content": "directives/2023/9165-submission-and-processing-of-pardon-requests-for-legal-offen/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:56.849Z",
+  "content": {
+    "file": "directives/2023/9165-submission-and-processing-of-pardon-requests-for-legal-offen/content.txt",
+    "chars": 459
+  }
+}

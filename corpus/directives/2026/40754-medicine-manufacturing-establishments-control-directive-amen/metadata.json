@@ -1,0 +1,59 @@
+{
+  "id": 40754,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Medicine Manufacturing Establishments Control Directive (Amendment)",
+    "am": "የመድኃኒት ማምረቻ ተቋማት ቁጥጥር መመሪያ (ማሻሻያ)"
+  },
+  "document_number": "Directive (Amendment) No. 1040/2025",
+  "date": "2026-01-20",
+  "date_ethiopian": "ጥር 23፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/medicine-manufacturing-establishments-control-directive-amendment-no-1040-2025/",
+    "canonical": "https://justice.gov.et/am/directives/medicine-manufacturing-establishments-control-directive-amendment-no-1040-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/1040-Medicine-Manufacturing-Establishments-Control-Amendment-Directive-No.-1040-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health",
+      "Industry & Manufacturing"
+    ],
+    "regions": [],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4219,
+      4773,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/1040-Medicine-Manufacturing-Establishments-Control-Amendment-Directive-No.-1040-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40754-medicine-manufacturing-establishments-control-directive-amen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 221594,
+    "sha256": "2aa10b9b8aeb21a337cada7bf883c433afc5d3e281c6925e35bfc32c226514d6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40754,
+    "path": "/directives/medicine-manufacturing-establishments-control-directive-amendment-no-1040-2025/",
+    "featured_media": 40759,
+    "modified": "2026-01-20T13:18:29"
+  },
+  "paths": {
+    "dir": "directives/2026/40754-medicine-manufacturing-establishments-control-directive-amen",
+    "pdf": "directives/2026/40754-medicine-manufacturing-establishments-control-directive-amen/source.pdf",
+    "metadata": "directives/2026/40754-medicine-manufacturing-establishments-control-directive-amen/metadata.json",
+    "text": "directives/2026/40754-medicine-manufacturing-establishments-control-directive-amen/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:01.534Z"
+}

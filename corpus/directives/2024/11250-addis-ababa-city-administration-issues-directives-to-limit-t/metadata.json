@@ -1,0 +1,64 @@
+{
+  "id": 11250,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Issues Directives to Limit the Movement of Trucks, Machinery, and Similar Vehicles (Directive No. 149/2016)",
+    "am": "በአዲስ አበባ ከተማ አስተዳደር የጭነት፤ ማሽነሪዎችን እና መሰል ተሽከርካሪዎችን እንቅስቃሴ ለመወሰን የወጣ መመሪያ ቁጥር 149/2016"
+  },
+  "document_number": "149/2016",
+  "date": "2024-02-26",
+  "date_ethiopian": "የካቲት 18፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-issues-directives-to-limit-the-movement-of-trucks-machinery-and-similar-vehicles-directive-no-149-2016/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-issues-directives-to-limit-the-movement-of-trucks-machinery-and-similar-vehicles-directive-no-149-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Addis-Ababa-City-Administration-Issues-Directives-to-Limit-the-Movement-of-Trucks-Machinery-and-Similar-Vehicles-Directive-No.-149-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4553,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Addis-Ababa-City-Administration-Issues-Directives-to-Limit-the-Movement-of-Trucks-Machinery-and-Similar-Vehicles-Directive-No.-149-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/11250-addis-ababa-city-administration-issues-directives-to-limit-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 111164,
+    "sha256": "4cbaeb6dee71cdeb8b2b109844b641509a5e2be2c0da7365ad901c986a107a94"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11250,
+    "path": "/directives/addis-ababa-city-administration-issues-directives-to-limit-the-movement-of-trucks-machinery-and-similar-vehicles-directive-no-149-2016/",
+    "featured_media": 11254,
+    "modified": "2025-04-29T00:42:40"
+  },
+  "paths": {
+    "dir": "directives/2024/11250-addis-ababa-city-administration-issues-directives-to-limit-t",
+    "pdf": "directives/2024/11250-addis-ababa-city-administration-issues-directives-to-limit-t/source.pdf",
+    "metadata": "directives/2024/11250-addis-ababa-city-administration-issues-directives-to-limit-t/metadata.json",
+    "text": "directives/2024/11250-addis-ababa-city-administration-issues-directives-to-limit-t/text.txt",
+    "content": "directives/2024/11250-addis-ababa-city-administration-issues-directives-to-limit-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:31.112Z",
+  "content": {
+    "file": "directives/2024/11250-addis-ababa-city-administration-issues-directives-to-limit-t/content.txt",
+    "chars": 692
+  }
+}

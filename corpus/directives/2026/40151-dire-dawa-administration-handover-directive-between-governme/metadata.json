@@ -1,0 +1,59 @@
+{
+  "id": 40151,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Dire Dawa Administration Handover Directive Between Government Offices",
+    "am": "በድሬዳዋ አስተዳደር በመንግስት መስሪያ ቤቶች መካከል የሚፈፀም ርክክብ መመሪያ"
+  },
+  "document_number": "Directive No.08/2025",
+  "date": "2026-01-09",
+  "date_ethiopian": "ግንቦት 12፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/dire-dawa-administration-handover-directive-between-government-offices-no-08-2025/",
+    "canonical": "https://justice.gov.et/am/directives/dire-dawa-administration-handover-directive-between-government-offices-no-08-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/08_2017_%E1%89%A0%E1%8B%B5%E1%88%AC%E1%8B%B0%E1%8B%8B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%89%A0%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5_%E1%88%98%E1%88%B5%E1%88%AA%E1%8B%AB_%E1%89%A4%E1%89%B6%E1%89%BD_%E1%88%98%E1%8A%AB%E1%8A%A8%E1%88%8D_%E1%8B%A8%E1%88%9A%E1%8D%88%E1%8D%80%E1%88%9D_%E1%88%AD%E1%8A%AD%E1%8A%AD%E1%89%A5_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_08.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Dire Dawa"
+    ],
+    "other": [],
+    "ids": [
+      4555,
+      4443,
+      4549
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/08_2017_%E1%89%A0%E1%8B%B5%E1%88%AC%E1%8B%B0%E1%8B%8B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%89%A0%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5_%E1%88%98%E1%88%B5%E1%88%AA%E1%8B%AB_%E1%89%A4%E1%89%B6%E1%89%BD_%E1%88%98%E1%8A%AB%E1%8A%A8%E1%88%8D_%E1%8B%A8%E1%88%9A%E1%8D%88%E1%8D%80%E1%88%9D_%E1%88%AD%E1%8A%AD%E1%8A%AD%E1%89%A5_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_08.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40151-dire-dawa-administration-handover-directive-between-governme/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 388955,
+    "sha256": "1a41f147cb1d3d49ad948b317976b2a2c8ec8368e2c493bb46c0c500674fbab8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40151,
+    "path": "/directives/dire-dawa-administration-handover-directive-between-government-offices-no-08-2025/",
+    "featured_media": 40193,
+    "modified": "2026-01-09T13:44:54"
+  },
+  "paths": {
+    "dir": "directives/2026/40151-dire-dawa-administration-handover-directive-between-governme",
+    "pdf": "directives/2026/40151-dire-dawa-administration-handover-directive-between-governme/source.pdf",
+    "metadata": "directives/2026/40151-dire-dawa-administration-handover-directive-between-governme/metadata.json",
+    "text": "directives/2026/40151-dire-dawa-administration-handover-directive-between-governme/text.txt",
+    "content": "directives/2026/40151-dire-dawa-administration-handover-directive-between-governme/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:36.738Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1896,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Foreign Exchange Directive No. 1011/2024",
+    "am": "የውጭ ምንዛሪ መመሪያ ቁጥር 1011/2024"
+  },
+  "document_number": "1011/2024",
+  "date": "2024-08-05",
+  "date_ethiopian": "ህምሌ 29፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-foreign-exchange-directive-no-1011-2024/",
+    "canonical": "https://justice.gov.et/am/directives/the-foreign-exchange-directive-no-1011-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/08/The-Foreign-Exchange-Directive-No.-1011-2024-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/08/The-Foreign-Exchange-Directive-No.-1011-2024-1.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1896-the-foreign-exchange-directive-no-1011-2024/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 948890,
+    "sha256": "07e42403722a57404a78da655f54d84b1fcffbf704b65a772885466fcf6e4b1a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1896,
+    "path": "/directives/the-foreign-exchange-directive-no-1011-2024/",
+    "featured_media": 13523,
+    "modified": "2025-04-04T03:33:23"
+  },
+  "paths": {
+    "dir": "directives/2024/1896-the-foreign-exchange-directive-no-1011-2024",
+    "pdf": "directives/2024/1896-the-foreign-exchange-directive-no-1011-2024/source.pdf",
+    "metadata": "directives/2024/1896-the-foreign-exchange-directive-no-1011-2024/metadata.json",
+    "text": "directives/2024/1896-the-foreign-exchange-directive-no-1011-2024/text.txt",
+    "content": "directives/2024/1896-the-foreign-exchange-directive-no-1011-2024/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:12.376Z",
+  "content": {
+    "file": "directives/2024/1896-the-foreign-exchange-directive-no-1011-2024/content.txt",
+    "chars": 817
+  }
+}

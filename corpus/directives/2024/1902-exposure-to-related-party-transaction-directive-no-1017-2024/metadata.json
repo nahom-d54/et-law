@@ -1,0 +1,66 @@
+{
+  "id": 1902,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Exposure To Related Party Transaction (Directive No. 1017/2024)",
+    "am": "ለተዛማጅ አካል ግብይት መጋለጥ (መመሪያ ቁጥር 1017/2024)"
+  },
+  "document_number": "1017/2024",
+  "date": "2024-08-05",
+  "date_ethiopian": "ሐምሌ 29፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/exposure-to-related-party-transaction-directive-no-1017-2024/",
+    "canonical": "https://justice.gov.et/am/directives/exposure-to-related-party-transaction-directive-no-1017-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/08/Exposure-To-Related-Party-Transaction-Directive-No.-1017-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Criminal Code"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4484,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/08/Exposure-To-Related-Party-Transaction-Directive-No.-1017-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1902-exposure-to-related-party-transaction-directive-no-1017-2024/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 490432,
+    "sha256": "d21155916951feb9451c4eb7b77e4f008d187c8dd27275d0f0026d9a20bca4dd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1902,
+    "path": "/directives/exposure-to-related-party-transaction-directive-no-1017-2024/",
+    "featured_media": 13511,
+    "modified": "2025-04-04T03:33:35"
+  },
+  "paths": {
+    "dir": "directives/2024/1902-exposure-to-related-party-transaction-directive-no-1017-2024",
+    "pdf": "directives/2024/1902-exposure-to-related-party-transaction-directive-no-1017-2024/source.pdf",
+    "metadata": "directives/2024/1902-exposure-to-related-party-transaction-directive-no-1017-2024/metadata.json",
+    "text": "directives/2024/1902-exposure-to-related-party-transaction-directive-no-1017-2024/text.txt",
+    "content": "directives/2024/1902-exposure-to-related-party-transaction-directive-no-1017-2024/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:16.143Z",
+  "content": {
+    "file": "directives/2024/1902-exposure-to-related-party-transaction-directive-no-1017-2024/content.txt",
+    "chars": 860
+  }
+}

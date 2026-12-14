@@ -1,0 +1,64 @@
+{
+  "id": 9316,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing Guidelines for Establishments That Use Fuel Directly from Companies (Directive No. 905/2014)",
+    "am": "ነዳጅን ከኩባንያዎች በቀጥታ በመግዛት ለሚጠቀሙ ተቋማት የፈቃድ አሰጣጥ መመሪያ ቁጥር 905/2014"
+  },
+  "document_number": "905/2014",
+  "date": "2022-06-15",
+  "date_ethiopian": "ሰኔ 8፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-guidelines-for-establishments-that-use-fuel-directly-from-companies-directive-no-905-2014/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-guidelines-for-establishments-that-use-fuel-directly-from-companies-directive-no-905-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/06/Licensing-Guidelines-for-Establishments-That-Use-Fuel-Directly-from-Companies-Directive-No.-905-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/06/Licensing-Guidelines-for-Establishments-That-Use-Fuel-Directly-from-Companies-Directive-No.-905-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9316-licensing-guidelines-for-establishments-that-use-fuel-direct/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 334032,
+    "sha256": "d9768761a11207464b930aed30ee93229630892d16a972515593b1b52f4662f4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9316,
+    "path": "/directives/licensing-guidelines-for-establishments-that-use-fuel-directly-from-companies-directive-no-905-2014/",
+    "featured_media": 33394,
+    "modified": "2025-05-08T10:05:46"
+  },
+  "paths": {
+    "dir": "directives/2022/9316-licensing-guidelines-for-establishments-that-use-fuel-direct",
+    "pdf": "directives/2022/9316-licensing-guidelines-for-establishments-that-use-fuel-direct/source.pdf",
+    "metadata": "directives/2022/9316-licensing-guidelines-for-establishments-that-use-fuel-direct/metadata.json",
+    "text": "directives/2022/9316-licensing-guidelines-for-establishments-that-use-fuel-direct/text.txt",
+    "content": "directives/2022/9316-licensing-guidelines-for-establishments-that-use-fuel-direct/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:49.798Z",
+  "content": {
+    "file": "directives/2022/9316-licensing-guidelines-for-establishments-that-use-fuel-direct/content.txt",
+    "chars": 119
+  }
+}

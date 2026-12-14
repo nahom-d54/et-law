@@ -1,0 +1,57 @@
+{
+  "id": 40342,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Public Enterprises Administration Public Enterprises’ Surplus Shares Use Directive",
+    "am": "የልማት ድርጅቶች አስተዳደር የትርፍ ድርሻ አጠቃቀም መመሪያ"
+  },
+  "document_number": "Directive No. 173/2025",
+  "date": "2026-01-13",
+  "date_ethiopian": "መጋቢት 26 ፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/public-enterprises-administration-public-enterprises-surplus-shares-use-directive-no-173-2025-2/",
+    "canonical": "https://justice.gov.et/am/directives/public-enterprises-administration-public-enterprises-surplus-shares-use-directive-no-173-2025-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/173-2025-public-enterprises-administration-Public-Enterprises-Surplus-Shares-use-directive-number-173-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Finance"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [],
+    "ids": [
+      4582,
+      4537
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/173-2025-public-enterprises-administration-Public-Enterprises-Surplus-Shares-use-directive-number-173-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40342-public-enterprises-administration-public-enterprises-surplus/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 148512,
+    "sha256": "dec7c226be99995eba77cda9a82353a08eba571fb8772e908e67ccd40a5baadf"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40342,
+    "path": "/directives/public-enterprises-administration-public-enterprises-surplus-shares-use-directive-no-173-2025-2/",
+    "featured_media": 40344,
+    "modified": "2026-01-13T10:54:13"
+  },
+  "paths": {
+    "dir": "directives/2026/40342-public-enterprises-administration-public-enterprises-surplus",
+    "pdf": "directives/2026/40342-public-enterprises-administration-public-enterprises-surplus/source.pdf",
+    "metadata": "directives/2026/40342-public-enterprises-administration-public-enterprises-surplus/metadata.json",
+    "text": "directives/2026/40342-public-enterprises-administration-public-enterprises-surplus/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:49.554Z"
+}

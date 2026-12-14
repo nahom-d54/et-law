@@ -1,0 +1,64 @@
+{
+  "id": 1913,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Bee Resource Development and Protection Implementation Directive No. 1028/2017",
+    "am": "የንብ ሀብት ልማትና ጥበቃ ማስፈፀሚያ መመሪያ ቁጥር 1028/2017"
+  },
+  "document_number": "1028/2017",
+  "date": "2024-10-08",
+  "date_ethiopian": "መስከረም 28፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/bee-resource-development-and-protection-implementation-directive-no-1028-2017/",
+    "canonical": "https://justice.gov.et/am/directives/bee-resource-development-and-protection-implementation-directive-no-1028-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/10/Bee-Resource-Development-and-Protection-Implementation-Directive-No.-1028-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environmental Protection & Sustainability"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4476,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/10/Bee-Resource-Development-and-Protection-Implementation-Directive-No.-1028-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1913-bee-resource-development-and-protection-implementation-direc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 467997,
+    "sha256": "49af91f3ae77fc5a9ad2f780122746cd42a93dacdb5486272a56f8f7b56e6154"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1913,
+    "path": "/directives/bee-resource-development-and-protection-implementation-directive-no-1028-2017/",
+    "featured_media": 13487,
+    "modified": "2025-04-04T03:23:02"
+  },
+  "paths": {
+    "dir": "directives/2024/1913-bee-resource-development-and-protection-implementation-direc",
+    "pdf": "directives/2024/1913-bee-resource-development-and-protection-implementation-direc/source.pdf",
+    "metadata": "directives/2024/1913-bee-resource-development-and-protection-implementation-direc/metadata.json",
+    "text": "directives/2024/1913-bee-resource-development-and-protection-implementation-direc/text.txt",
+    "content": "directives/2024/1913-bee-resource-development-and-protection-implementation-direc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:20.120Z",
+  "content": {
+    "file": "directives/2024/1913-bee-resource-development-and-protection-implementation-direc/content.txt",
+    "chars": 105
+  }
+}

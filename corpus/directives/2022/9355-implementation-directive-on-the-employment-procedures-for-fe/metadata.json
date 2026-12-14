@@ -1,0 +1,66 @@
+{
+  "id": 9355,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation Directive on the Employment Procedures for Federal Government Office Workers Who Have Not Passed the Competitive Selection Process (Directive No. 909/2014 )",
+    "am": "በፌዴራል መንግስት መስሪያ ቤቶች በድልድል ያልታቀፉ ሠራተኞች የሚስተናገዱበት አፈጻጸም መመሪያ ቁጥር 909/2014"
+  },
+  "document_number": "909/2014",
+  "date": "2022-06-17",
+  "date_ethiopian": "ሰኔ 10፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-directive-on-the-employment-procedures-for-federal-government-office-workers-who-have-not-passed-the-competitive-selection-process-directive-no-909-2014/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-directive-on-the-employment-procedures-for-federal-government-office-workers-who-have-not-passed-the-competitive-selection-process-directive-no-909-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/06/Implementation-Directive-on-the-Employment-Procedures-for-Federal-Government-Office-Workers-Who-Have-Not-Passed-the-Competitive-Selection-Process-Directive-No.-909-2014-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/06/Implementation-Directive-on-the-Employment-Procedures-for-Federal-Government-Office-Workers-Who-Have-Not-Passed-the-Competitive-Selection-Process-Directive-No.-909-2014-1.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9355-implementation-directive-on-the-employment-procedures-for-fe/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 684820,
+    "sha256": "4d80534d377ea34bbc7a68e8e672d68dd8a9c0b71d0f4ff7c61cc18212894791"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9355,
+    "path": "/directives/implementation-directive-on-the-employment-procedures-for-federal-government-office-workers-who-have-not-passed-the-competitive-selection-process-directive-no-909-2014/",
+    "featured_media": 33401,
+    "modified": "2025-05-08T10:14:04"
+  },
+  "paths": {
+    "dir": "directives/2022/9355-implementation-directive-on-the-employment-procedures-for-fe",
+    "pdf": "directives/2022/9355-implementation-directive-on-the-employment-procedures-for-fe/source.pdf",
+    "metadata": "directives/2022/9355-implementation-directive-on-the-employment-procedures-for-fe/metadata.json",
+    "text": "directives/2022/9355-implementation-directive-on-the-employment-procedures-for-fe/text.txt",
+    "content": "directives/2022/9355-implementation-directive-on-the-employment-procedures-for-fe/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:50.103Z",
+  "content": {
+    "file": "directives/2022/9355-implementation-directive-on-the-employment-procedures-for-fe/content.txt",
+    "chars": 1001
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 40330,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Public Enterprises’ Board Of Director’s Evaluation and Incentive Payment Directive",
+    "am": "የልማት ድርጅቶች ቦርድ መገምገሚያ እና የማበረታቻ ክፍያ መመሪያ"
+  },
+  "document_number": "Directive No. 175/2025",
+  "date": "2026-01-13",
+  "date_ethiopian": "መጋቢት 30፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/public-enterprises-board-of-directors-evaluation-and-incentive-payment-directive-no-175-2025-2/",
+    "canonical": "https://justice.gov.et/am/directives/public-enterprises-board-of-directors-evaluation-and-incentive-payment-directive-no-175-2025-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/175-2025-public-enterprises-board-of-directors-evaluation-and-incentive-payment-directive-number-175-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Financial Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4442,
+      4883,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/175-2025-public-enterprises-board-of-directors-evaluation-and-incentive-payment-directive-number-175-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40330-public-enterprises-board-of-directors-evaluation-and-incenti/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 364589,
+    "sha256": "4c25226b25e8431ed0d77868bc1c500c5ba96528938e701f19a77a72b45a2c5e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40330,
+    "path": "/directives/public-enterprises-board-of-directors-evaluation-and-incentive-payment-directive-no-175-2025-2/",
+    "featured_media": 40335,
+    "modified": "2026-01-13T10:36:04"
+  },
+  "paths": {
+    "dir": "directives/2026/40330-public-enterprises-board-of-directors-evaluation-and-incenti",
+    "pdf": "directives/2026/40330-public-enterprises-board-of-directors-evaluation-and-incenti/source.pdf",
+    "metadata": "directives/2026/40330-public-enterprises-board-of-directors-evaluation-and-incenti/metadata.json",
+    "text": "directives/2026/40330-public-enterprises-board-of-directors-evaluation-and-incenti/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:49.545Z"
+}

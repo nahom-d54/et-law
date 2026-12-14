@@ -1,0 +1,66 @@
+{
+  "id": 10357,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Savings And Credit Cooperative Societies Financial Service Provision Directive No. 982/2016",
+    "am": "የቁጠባና ብድር ኅብረት ሥራ ማህበራት የፋይናንስ አገልግሎት አሰጣጥ መመሪያ ቁጥር 982/2016"
+  },
+  "document_number": "982/2016",
+  "date": "2024-01-30",
+  "date_ethiopian": "ጥር 21፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/savings-and-credit-cooperative-societies-financial-service-provision-directive-no-982-2016/",
+    "canonical": "https://justice.gov.et/am/directives/savings-and-credit-cooperative-societies-financial-service-provision-directive-no-982-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/01/Savings-and-Credit-Cooperative-Societies-Financial-Service-Provision-Directive-No.-982-2016-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Credit and Borrowing",
+      "Financial Services"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      33442,
+      4579,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/01/Savings-and-Credit-Cooperative-Societies-Financial-Service-Provision-Directive-No.-982-2016-1.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10357-savings-and-credit-cooperative-societies-financial-service-p/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 350478,
+    "sha256": "e32f9baa1579d5b62043aa6d354e5b06854fba1c3560cab9fa8a1e03ce1a0b05"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10357,
+    "path": "/directives/savings-and-credit-cooperative-societies-financial-service-provision-directive-no-982-2016/",
+    "featured_media": 33462,
+    "modified": "2025-05-09T10:07:30"
+  },
+  "paths": {
+    "dir": "directives/2024/10357-savings-and-credit-cooperative-societies-financial-service-p",
+    "pdf": "directives/2024/10357-savings-and-credit-cooperative-societies-financial-service-p/source.pdf",
+    "metadata": "directives/2024/10357-savings-and-credit-cooperative-societies-financial-service-p/metadata.json",
+    "text": "directives/2024/10357-savings-and-credit-cooperative-societies-financial-service-p/text.txt",
+    "content": "directives/2024/10357-savings-and-credit-cooperative-societies-financial-service-p/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:16.535Z",
+  "content": {
+    "file": "directives/2024/10357-savings-and-credit-cooperative-societies-financial-service-p/content.txt",
+    "chars": 870
+  }
+}

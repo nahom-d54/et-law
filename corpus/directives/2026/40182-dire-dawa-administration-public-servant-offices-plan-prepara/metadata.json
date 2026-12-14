@@ -1,0 +1,59 @@
+{
+  "id": 40182,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Dire Dawa Administration Public Servant offices plan preparation, Application and public servants balanced score card performance Evaluation Directive",
+    "am": "የድሬዳዋ አስተዳደር የመንግስት መሥሪያ ቤቶች  የእቅድ ዝግጅት፣ትግበራ እና  የመንግስት ሰራተኞች የውጤት ተኮር  የአፈጻጸም ምዘና መመሪያ"
+  },
+  "document_number": "Directive No. 01/2023",
+  "date": "2026-01-09",
+  "date_ethiopian": "ጥር 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/dire-dawa-administration-public-servant-offices-plan-preparation-application-and-public-servants-balanced-score-card-performance-evaluation-directive-no-01-2023-2/",
+    "canonical": "https://justice.gov.et/am/directives/dire-dawa-administration-public-servant-offices-plan-preparation-application-and-public-servants-balanced-score-card-performance-evaluation-directive-no-01-2023-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/01_%E1%8B%A8%E1%8B%B5%E1%88%AC%E1%8B%B3%E1%8B%8B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5_%E1%88%98%E1%88%B5%E1%88%AA%E1%8B%AB_%E1%89%A4%E1%89%B6%E1%89%BD_%E1%8B%A8%E1%8A%A5%E1%89%85%E1%8B%B5_%E1%8B%9D%E1%8C%8D%E1%8C%85%E1%89%B5%E1%8D%A3%E1%89%B5%E1%8C%8D%E1%89%A0%E1%88%AB_%E1%8A%A5%E1%8A%93_%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5_%E1%88%B0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD_%E1%8B%A8%E1%8B%8D%E1%8C%A4%E1%89%B5-3.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Dire Dawa"
+    ],
+    "other": [],
+    "ids": [
+      4443,
+      4566,
+      4549
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/01_%E1%8B%A8%E1%8B%B5%E1%88%AC%E1%8B%B3%E1%8B%8B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5_%E1%88%98%E1%88%B5%E1%88%AA%E1%8B%AB_%E1%89%A4%E1%89%B6%E1%89%BD_%E1%8B%A8%E1%8A%A5%E1%89%85%E1%8B%B5_%E1%8B%9D%E1%8C%8D%E1%8C%85%E1%89%B5%E1%8D%A3%E1%89%B5%E1%8C%8D%E1%89%A0%E1%88%AB_%E1%8A%A5%E1%8A%93_%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5_%E1%88%B0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD_%E1%8B%A8%E1%8B%8D%E1%8C%A4%E1%89%B5-3.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40182-dire-dawa-administration-public-servant-offices-plan-prepara/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 327230,
+    "sha256": "b7f53c03138a9c214b6fe7aabc4840fd8ae889664392d5d0164726b34d735ece"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40182,
+    "path": "/directives/dire-dawa-administration-public-servant-offices-plan-preparation-application-and-public-servants-balanced-score-card-performance-evaluation-directive-no-01-2023-2/",
+    "featured_media": 40184,
+    "modified": "2026-01-09T13:31:19"
+  },
+  "paths": {
+    "dir": "directives/2026/40182-dire-dawa-administration-public-servant-offices-plan-prepara",
+    "pdf": "directives/2026/40182-dire-dawa-administration-public-servant-offices-plan-prepara/source.pdf",
+    "metadata": "directives/2026/40182-dire-dawa-administration-public-servant-offices-plan-prepara/metadata.json",
+    "text": "directives/2026/40182-dire-dawa-administration-public-servant-offices-plan-prepara/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:38.454Z"
+}

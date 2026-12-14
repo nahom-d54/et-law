@@ -1,0 +1,66 @@
+{
+  "id": 1900,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Large Exposures to Counterparty or Group of Connected Counterparties (Directive No. 1015/2024)",
+    "am": "ለአንድ ወገን ወይም በቡድን ከተገናኙ ተቃዋሚዎች ትልቅ ተጋላጭነት (መመሪያ ቁጥር 1015/2024)"
+  },
+  "document_number": "1015/2024",
+  "date": "2023-12-09",
+  "date_ethiopian": "ሐምሌ 29፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/large-exposures-to-counterparty-or-group-of-connected-counterparties-directive-no-1015-2024/",
+    "canonical": "https://justice.gov.et/am/directives/large-exposures-to-counterparty-or-group-of-connected-counterparties-directive-no-1015-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/12/Large-Exposures-to-Counterparty-or-Group-of-Connected-Counterparties-Directive-No.-1015-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4770,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/12/Large-Exposures-to-Counterparty-or-Group-of-Connected-Counterparties-Directive-No.-1015-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2023/1900-large-exposures-to-counterparty-or-group-of-connected-counte/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 580921,
+    "sha256": "c5c6b88e7339ee475f171494620ee9166d53b13473aaa0f95084e58e091926ff"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1900,
+    "path": "/directives/large-exposures-to-counterparty-or-group-of-connected-counterparties-directive-no-1015-2024/",
+    "featured_media": 13514,
+    "modified": "2025-04-04T03:33:32"
+  },
+  "paths": {
+    "dir": "directives/2023/1900-large-exposures-to-counterparty-or-group-of-connected-counte",
+    "pdf": "directives/2023/1900-large-exposures-to-counterparty-or-group-of-connected-counte/source.pdf",
+    "metadata": "directives/2023/1900-large-exposures-to-counterparty-or-group-of-connected-counte/metadata.json",
+    "text": "directives/2023/1900-large-exposures-to-counterparty-or-group-of-connected-counte/text.txt",
+    "content": "directives/2023/1900-large-exposures-to-counterparty-or-group-of-connected-counte/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:00.534Z",
+  "content": {
+    "file": "directives/2023/1900-large-exposures-to-counterparty-or-group-of-connected-counte/content.txt",
+    "chars": 632
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 13905,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Disaster Prevention, Control, Inspection and Qualification System Directive No. 163/2017",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር የአደጋ መከላከል፣ ቁጥጥር፣ ፍተሻና ብቃት ማረጋገጥ ሥርዓት መመሪያ ቁጥር 163/2017"
+  },
+  "document_number": "163/2017",
+  "date": "2025-03-11",
+  "date_ethiopian": "ኅዳር 1፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-disaster-prevention-control-inspection-and-qualification-system-directive-no-163-2017/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-disaster-prevention-control-inspection-and-qualification-system-directive-no-163-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/Addis-Ababa-City-Administration-Disaster-Prevention-Control-Inspection-and-Qualification-System-Directive-No.-163-2017-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Disaster Management & Humanitarian Aid",
+      "Public Safety & Security"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4788,
+      4556,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/Addis-Ababa-City-Administration-Disaster-Prevention-Control-Inspection-and-Qualification-System-Directive-No.-163-2017-1.pdf",
+    "source": "catalog",
+    "file": "directives/2025/13905-addis-ababa-city-administration-disaster-prevention-control/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 705737,
+    "sha256": "b0a9b5b4cc395ace888674b84eae167d7ddf542e9759087737320708e091eab9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13905,
+    "path": "/directives/addis-ababa-city-administration-disaster-prevention-control-inspection-and-qualification-system-directive-no-163-2017/",
+    "featured_media": 13911,
+    "modified": "2025-04-29T00:58:17"
+  },
+  "paths": {
+    "dir": "directives/2025/13905-addis-ababa-city-administration-disaster-prevention-control",
+    "pdf": "directives/2025/13905-addis-ababa-city-administration-disaster-prevention-control/source.pdf",
+    "metadata": "directives/2025/13905-addis-ababa-city-administration-disaster-prevention-control/metadata.json",
+    "text": "directives/2025/13905-addis-ababa-city-administration-disaster-prevention-control/text.txt",
+    "content": "directives/2025/13905-addis-ababa-city-administration-disaster-prevention-control/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:34.490Z",
+  "content": {
+    "file": "directives/2025/13905-addis-ababa-city-administration-disaster-prevention-control/content.txt",
+    "chars": 611
+  }
+}

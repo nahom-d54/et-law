@@ -1,0 +1,66 @@
+{
+  "id": 10482,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Spice Production Quality Control and Trade Directive No. 994/2016",
+    "am": "የቅመማ ቅመም ምርት ጥራት ቁጥጥር እና ግብይት መመሪያ ቁጥር 994/2016"
+  },
+  "document_number": "994/2016",
+  "date": "2024-03-18",
+  "date_ethiopian": "መጋቢት 9፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/spice-production-quality-control-and-trade-directive-directive-no-994-2016/",
+    "canonical": "https://justice.gov.et/am/directives/spice-production-quality-control-and-trade-directive-directive-no-994-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/03/Spice-Production-Quality-Control-and-Trade-Directive-No.-994-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/03/Spice-Production-Quality-Control-and-Trade-Directive-No.-994-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10482-spice-production-quality-control-and-trade-directive-directi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1167562,
+    "sha256": "247480da265c458038452fd6a664745eb4118f2c9167fe25afbda47b55238aa6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10482,
+    "path": "/directives/spice-production-quality-control-and-trade-directive-directive-no-994-2016/",
+    "featured_media": 33870,
+    "modified": "2025-05-11T11:42:07"
+  },
+  "paths": {
+    "dir": "directives/2024/10482-spice-production-quality-control-and-trade-directive-directi",
+    "pdf": "directives/2024/10482-spice-production-quality-control-and-trade-directive-directi/source.pdf",
+    "metadata": "directives/2024/10482-spice-production-quality-control-and-trade-directive-directi/metadata.json",
+    "text": "directives/2024/10482-spice-production-quality-control-and-trade-directive-directi/text.txt",
+    "content": "directives/2024/10482-spice-production-quality-control-and-trade-directive-directi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:57.384Z",
+  "content": {
+    "file": "directives/2024/10482-spice-production-quality-control-and-trade-directive-directi/content.txt",
+    "chars": 428
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 10969,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Veterinary Drugs Registration Directive No. 1036/2017",
+    "am": "የእንስሳት መድኃኒት ምዝገባ መመሪያ ቁጥር 1036/2017"
+  },
+  "document_number": "1036/2017",
+  "date": "2025-01-13",
+  "date_ethiopian": "ጥር 5፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/veterinary-drugs-registration-directive-no-1036-2017/",
+    "canonical": "https://justice.gov.et/am/directives/veterinary-drugs-registration-directive-no-1036-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Veterinary-Drugs-Registration-Directive-No.-10362025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Veterinary-Drugs-Registration-Directive-No.-10362025.pdf",
+    "source": "catalog",
+    "file": "directives/2025/10969-veterinary-drugs-registration-directive-no-1036-2017/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 570695,
+    "sha256": "7cab616aa73f33f6a5c2924d4bc605108fa5f9005e567e24ab55c68411d17694"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10969,
+    "path": "/directives/veterinary-drugs-registration-directive-no-1036-2017/",
+    "featured_media": 10976,
+    "modified": "2025-04-04T03:24:54"
+  },
+  "paths": {
+    "dir": "directives/2025/10969-veterinary-drugs-registration-directive-no-1036-2017",
+    "pdf": "directives/2025/10969-veterinary-drugs-registration-directive-no-1036-2017/source.pdf",
+    "metadata": "directives/2025/10969-veterinary-drugs-registration-directive-no-1036-2017/metadata.json",
+    "text": "directives/2025/10969-veterinary-drugs-registration-directive-no-1036-2017/text.txt",
+    "content": "directives/2025/10969-veterinary-drugs-registration-directive-no-1036-2017/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:29.051Z",
+  "content": {
+    "file": "directives/2025/10969-veterinary-drugs-registration-directive-no-1036-2017/content.txt",
+    "chars": 1263
+  }
+}

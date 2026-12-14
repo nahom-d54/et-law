@@ -1,0 +1,64 @@
+{
+  "id": 9802,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Code of Conduct for Trainees (Directive No. 864/2014)",
+    "am": "የሠልጣኞች የሥነ-ምግባር መመሪያ ቁጥር 864/2014"
+  },
+  "document_number": "864/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/code-of-conduct-for-trainees-directive-no-864-2014/",
+    "canonical": "https://justice.gov.et/am/directives/code-of-conduct-for-trainees-directive-no-864-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Code-of-Conduct-for-Trainees-Directive-No.-864-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Code-of-Conduct-for-Trainees-Directive-No.-864-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9802-code-of-conduct-for-trainees-directive-no-864-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 388917,
+    "sha256": "1c0706bfe272949dfe98631311680837ec5cf29790df4689fd7d3fee5b421f25"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9802,
+    "path": "/directives/code-of-conduct-for-trainees-directive-no-864-2014/",
+    "featured_media": 31843,
+    "modified": "2025-05-04T22:44:02"
+  },
+  "paths": {
+    "dir": "directives/2022/9802-code-of-conduct-for-trainees-directive-no-864-2014",
+    "pdf": "directives/2022/9802-code-of-conduct-for-trainees-directive-no-864-2014/source.pdf",
+    "metadata": "directives/2022/9802-code-of-conduct-for-trainees-directive-no-864-2014/metadata.json",
+    "text": "directives/2022/9802-code-of-conduct-for-trainees-directive-no-864-2014/text.txt",
+    "content": "directives/2022/9802-code-of-conduct-for-trainees-directive-no-864-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:25.171Z",
+  "content": {
+    "file": "directives/2022/9802-code-of-conduct-for-trainees-directive-no-864-2014/content.txt",
+    "chars": 1228
+  }
+}

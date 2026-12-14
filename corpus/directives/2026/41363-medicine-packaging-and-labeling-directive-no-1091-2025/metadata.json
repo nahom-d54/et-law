@@ -1,0 +1,64 @@
+{
+  "id": 41363,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Medicine Packaging and Labeling",
+    "am": "መድኃኒት ማሸግ እና ገላጭ ጽሁፍ ማድረግ መመሪያ"
+  },
+  "document_number": "Directive No. 1091/2025",
+  "date": "2026-02-06",
+  "date_ethiopian": "ሰኔ 02÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/medicine-packaging-and-labeling-directive-no-1091-2025/",
+    "canonical": "https://justice.gov.et/am/directives/medicine-packaging-and-labeling-directive-no-1091-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1091-%E1%88%98%E1%8B%B5%E1%8A%83%E1%8A%92%E1%89%B5-%E1%88%9B%E1%88%B8%E1%8C%8D-%E1%8A%A5%E1%8A%93-%E1%8C%88%E1%88%8B%E1%8C%AD-%E1%8C%BD%E1%88%81%E1%8D%8D-%E1%88%9B%E1%8B%B5%E1%88%A8%E1%8C%8D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1091-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Health & Safety",
+      "Healthcare Services"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4470,
+      4572,
+      36327,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1091-%E1%88%98%E1%8B%B5%E1%8A%83%E1%8A%92%E1%89%B5-%E1%88%9B%E1%88%B8%E1%8C%8D-%E1%8A%A5%E1%8A%93-%E1%8C%88%E1%88%8B%E1%8C%AD-%E1%8C%BD%E1%88%81%E1%8D%8D-%E1%88%9B%E1%8B%B5%E1%88%A8%E1%8C%8D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1091-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41363-medicine-packaging-and-labeling-directive-no-1091-2025/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 996473,
+    "sha256": "4a0696d6b8fa4179e7cd3aca652df32cf808c8347fd6bbe632a25b6376801f09"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41363,
+    "path": "/directives/medicine-packaging-and-labeling-directive-no-1091-2025/",
+    "featured_media": 41365,
+    "modified": "2026-02-06T14:51:06"
+  },
+  "paths": {
+    "dir": "directives/2026/41363-medicine-packaging-and-labeling-directive-no-1091-2025",
+    "pdf": "directives/2026/41363-medicine-packaging-and-labeling-directive-no-1091-2025/source.pdf",
+    "metadata": "directives/2026/41363-medicine-packaging-and-labeling-directive-no-1091-2025/metadata.json",
+    "text": "directives/2026/41363-medicine-packaging-and-labeling-directive-no-1091-2025/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:37.928Z"
+}

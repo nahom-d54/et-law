@@ -1,0 +1,66 @@
+{
+  "id": 13887,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Groundwater Well-Drilling and Use Licensing and Implementation Directive No. 156/2016",
+    "am": "የከርሰ ምድር ውሃ ጉድጓድ ቁፋሮና አጠቃቀም ፈቃድ አሰጣጥ እና አፈጻጸም  መመሪያ ቁጥር 156/2016"
+  },
+  "document_number": "156/2016",
+  "date": "2025-03-11",
+  "date_ethiopian": "መጋቢት 17፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/groundwater-well-drilling-and-use-licensing-and-implementation-directive-no-156-2016/",
+    "canonical": "https://justice.gov.et/am/directives/groundwater-well-drilling-and-use-licensing-and-implementation-directive-no-156-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/Groundwater-Well-Drilling-and-Use-Licensing-and-Implementation-Directive-No.-156-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Land & Environment",
+      "Water & Natural Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4456,
+      4478,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/Groundwater-Well-Drilling-and-Use-Licensing-and-Implementation-Directive-No.-156-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2025/13887-groundwater-well-drilling-and-use-licensing-and-implementati/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 469761,
+    "sha256": "65d6c176b5e5cf01b3cd790f413120696f7eef376c3cc3c5247a71b6b72cbbfc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13887,
+    "path": "/directives/groundwater-well-drilling-and-use-licensing-and-implementation-directive-no-156-2016/",
+    "featured_media": 13889,
+    "modified": "2025-04-29T00:52:29"
+  },
+  "paths": {
+    "dir": "directives/2025/13887-groundwater-well-drilling-and-use-licensing-and-implementati",
+    "pdf": "directives/2025/13887-groundwater-well-drilling-and-use-licensing-and-implementati/source.pdf",
+    "metadata": "directives/2025/13887-groundwater-well-drilling-and-use-licensing-and-implementati/metadata.json",
+    "text": "directives/2025/13887-groundwater-well-drilling-and-use-licensing-and-implementati/text.txt",
+    "content": "directives/2025/13887-groundwater-well-drilling-and-use-licensing-and-implementati/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:33.697Z",
+  "content": {
+    "file": "directives/2025/13887-groundwater-well-drilling-and-use-licensing-and-implementati/content.txt",
+    "chars": 619
+  }
+}

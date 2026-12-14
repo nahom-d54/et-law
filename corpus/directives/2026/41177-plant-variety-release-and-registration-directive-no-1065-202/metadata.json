@@ -1,0 +1,60 @@
+{
+  "id": 41177,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Plant Variety Release and Registration Directive",
+    "am": "የዕፅዋት ዝርያ ለቀቃ እና ምዝገባ መመሪያ"
+  },
+  "document_number": "Directive No. 1065/2025",
+  "date": "2026-02-03",
+  "date_ethiopian": "ግንቦት 18፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/plant-variety-release-and-registration-directive-no-1065-2025/",
+    "canonical": "https://justice.gov.et/am/directives/plant-variety-release-and-registration-directive-no-1065-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1065-%E1%8B%A8%E1%8B%95%E1%8C%BD%E1%8B%8B%E1%89%B5-%E1%8B%9D%E1%88%AD%E1%8B%AB-%E1%88%88%E1%89%80%E1%89%83-%E1%8A%A5%E1%8A%93-%E1%88%9D%E1%8B%9D%E1%8C%88%E1%89%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1065-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4217,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1065-%E1%8B%A8%E1%8B%95%E1%8C%BD%E1%8B%8B%E1%89%B5-%E1%8B%9D%E1%88%AD%E1%8B%AB-%E1%88%88%E1%89%80%E1%89%83-%E1%8A%A5%E1%8A%93-%E1%88%9D%E1%8B%9D%E1%8C%88%E1%89%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1065-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41177-plant-variety-release-and-registration-directive-no-1065-202/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 541076,
+    "sha256": "09ff585510226c8623e34f91f25d935f3e52bb3f341f59e3fb0191df408a0acd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41177,
+    "path": "/directives/plant-variety-release-and-registration-directive-no-1065-2025/",
+    "featured_media": 41183,
+    "modified": "2026-03-09T10:40:09"
+  },
+  "paths": {
+    "dir": "directives/2026/41177-plant-variety-release-and-registration-directive-no-1065-202",
+    "pdf": "directives/2026/41177-plant-variety-release-and-registration-directive-no-1065-202/source.pdf",
+    "metadata": "directives/2026/41177-plant-variety-release-and-registration-directive-no-1065-202/metadata.json",
+    "text": "directives/2026/41177-plant-variety-release-and-registration-directive-no-1065-202/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:21.361Z"
+}

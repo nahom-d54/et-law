@@ -1,0 +1,64 @@
+{
+  "id": 2007,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Food Additives Control Directive No. 1020/2024",
+    "am": "የምግብ ጭማሪ ቁጥጥር መመሪያ ቁጥር 1020/2016"
+  },
+  "document_number": "1020/2024",
+  "date": "2024-08-20",
+  "date_ethiopian": "ነሐሴ 14፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/food-additives-control-directive-no-1020-2016/",
+    "canonical": "https://justice.gov.et/am/directives/food-additives-control-directive-no-1020-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/08/Food-Additives-Control-Directive-No.-1020-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/08/Food-Additives-Control-Directive-No.-1020-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/2007-food-additives-control-directive-no-1020-2016/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1280747,
+    "sha256": "7a56089ca0c273160433157dc73e3b132fee10fcdba731c6f0791250dfc85dd7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 2007,
+    "path": "/directives/food-additives-control-directive-no-1020-2016/",
+    "featured_media": 13502,
+    "modified": "2025-04-04T03:33:44"
+  },
+  "paths": {
+    "dir": "directives/2024/2007-food-additives-control-directive-no-1020-2016",
+    "pdf": "directives/2024/2007-food-additives-control-directive-no-1020-2016/source.pdf",
+    "metadata": "directives/2024/2007-food-additives-control-directive-no-1020-2016/metadata.json",
+    "text": "directives/2024/2007-food-additives-control-directive-no-1020-2016/text.txt",
+    "content": "directives/2024/2007-food-additives-control-directive-no-1020-2016/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:18.204Z",
+  "content": {
+    "file": "directives/2024/2007-food-additives-control-directive-no-1020-2016/content.txt",
+    "chars": 885
+  }
+}

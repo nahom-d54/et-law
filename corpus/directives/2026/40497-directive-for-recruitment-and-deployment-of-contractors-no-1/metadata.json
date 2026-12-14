@@ -1,0 +1,62 @@
+{
+  "id": 40497,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for Recruitment and Deployment of Contractors",
+    "am": "የሥራ ተቋራጮች መመልመያና የሥራ ስምሪት መመሪያ"
+  },
+  "document_number": "Directive No.180/2025",
+  "date": "2026-01-14",
+  "date_ethiopian": "ግንቦት 26፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-recruitment-and-deployment-of-contractors-no-180-2025/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-recruitment-and-deployment-of-contractors-no-180-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/180-Directive-for-Recruitment-and-Deployment-of-Contractors-No.-180-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction",
+      "Infrastructure & Construction"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4430,
+      4771,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/180-Directive-for-Recruitment-and-Deployment-of-Contractors-No.-180-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40497-directive-for-recruitment-and-deployment-of-contractors-no-1/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 312482,
+    "sha256": "f9ccb5f0fb9619543e13df55fbdb54f07d58c661d70108d3a516e95443ebc510"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40497,
+    "path": "/directives/directive-for-recruitment-and-deployment-of-contractors-no-180-2025/",
+    "featured_media": 40503,
+    "modified": "2026-01-14T11:44:11"
+  },
+  "paths": {
+    "dir": "directives/2026/40497-directive-for-recruitment-and-deployment-of-contractors-no-1",
+    "pdf": "directives/2026/40497-directive-for-recruitment-and-deployment-of-contractors-no-1/source.pdf",
+    "metadata": "directives/2026/40497-directive-for-recruitment-and-deployment-of-contractors-no-1/metadata.json",
+    "text": "directives/2026/40497-directive-for-recruitment-and-deployment-of-contractors-no-1/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:57.609Z"
+}

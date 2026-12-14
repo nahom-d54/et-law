@@ -1,0 +1,60 @@
+{
+  "id": 41223,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Procurement Execution Directive for Government Development Enterprises Owned by the Federal Government,",
+    "am": "በፌዴራል መንግስት ባለቤትነት የተያዙ የመንግሥት የልማት ድርጅቶች የግዥ አፈፃፀም መመሪያ"
+  },
+  "document_number": "Directive No. 1070/2025",
+  "date": "2026-02-04",
+  "date_ethiopian": "ግንቦት 18፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/procurement-execution-directive-for-government-development-enterprises-owned-by-the-federal-government-no-1070-2025/",
+    "canonical": "https://justice.gov.et/am/directives/procurement-execution-directive-for-government-development-enterprises-owned-by-the-federal-government-no-1070-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1070-%E1%89%A0%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D-%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%A5%E1%89%B5-%E1%89%A3%E1%88%88%E1%89%A4%E1%89%B5%E1%8A%90%E1%89%B5-%E1%8B%A8%E1%89%B0%E1%8B%AB%E1%8B%99-%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%A5%E1%89%B5-%E1%8B%A8%E1%88%8D%E1%88%9B%E1%89%B5-%E1%8B%B5%E1%88%AD%E1%8C%85%E1%89%B6%E1%89%BD-%E1%8B%A8%E1%8C%8D%E1%8B%A5-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1070-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4555,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1070-%E1%89%A0%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D-%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%A5%E1%89%B5-%E1%89%A3%E1%88%88%E1%89%A4%E1%89%B5%E1%8A%90%E1%89%B5-%E1%8B%A8%E1%89%B0%E1%8B%AB%E1%8B%99-%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%A5%E1%89%B5-%E1%8B%A8%E1%88%8D%E1%88%9B%E1%89%B5-%E1%8B%B5%E1%88%AD%E1%8C%85%E1%89%B6%E1%89%BD-%E1%8B%A8%E1%8C%8D%E1%8B%A5-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1070-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41223-procurement-execution-directive-for-government-development-e/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1643005,
+    "sha256": "1b6eff6a79f58e4b4d84a587a099172c7894c18c911d3240a4aa41d011c324fe"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41223,
+    "path": "/directives/procurement-execution-directive-for-government-development-enterprises-owned-by-the-federal-government-no-1070-2025/",
+    "featured_media": 41233,
+    "modified": "2026-03-09T11:54:52"
+  },
+  "paths": {
+    "dir": "directives/2026/41223-procurement-execution-directive-for-government-development-e",
+    "pdf": "directives/2026/41223-procurement-execution-directive-for-government-development-e/source.pdf",
+    "metadata": "directives/2026/41223-procurement-execution-directive-for-government-development-e/metadata.json",
+    "text": "directives/2026/41223-procurement-execution-directive-for-government-development-e/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:25.212Z"
+}

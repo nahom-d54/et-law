@@ -1,0 +1,66 @@
+{
+  "id": 40479,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Local Street Study Directive",
+    "am": "የውስጥ ለውስጥ መንገድ ጥናት መመሪያ"
+  },
+  "document_number": "Directive No.178/2025",
+  "date": "2026-01-14",
+  "date_ethiopian": "ግንቦት 12፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/local-street-study-directive/",
+    "canonical": "https://justice.gov.et/am/directives/local-street-study-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/178-2025-Local-Street-Study-Directive-Number-178-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction",
+      "Construction & Urban Development",
+      "Construction & Urban Planning",
+      "Infrastructure & Construction"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4430,
+      4560,
+      4551,
+      4771,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/178-2025-Local-Street-Study-Directive-Number-178-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40479-local-street-study-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 253164,
+    "sha256": "d10873f935d8feb8aab5729d32b5ea495d6bf96e9342c8bcc0bb6bea9407ed14"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40479,
+    "path": "/directives/local-street-study-directive/",
+    "featured_media": 40484,
+    "modified": "2026-10-22T12:28:08"
+  },
+  "paths": {
+    "dir": "directives/2026/40479-local-street-study-directive",
+    "pdf": "directives/2026/40479-local-street-study-directive/source.pdf",
+    "metadata": "directives/2026/40479-local-street-study-directive/metadata.json",
+    "text": "directives/2026/40479-local-street-study-directive/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:55.366Z"
+}

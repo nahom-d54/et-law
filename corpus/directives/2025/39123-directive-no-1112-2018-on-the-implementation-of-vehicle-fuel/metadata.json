@@ -1,0 +1,66 @@
+{
+  "id": 39123,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No. 1112/2018 on the Implementation of Vehicle, Fuel, Mobile and Internet Allowances for Government Officials in Federal Government Offices",
+    "am": "በፌዴራል መንግስት መስሪያ ቤቶች የመንግስት ሥራ መሪዎች የተሽከሪካሪ፣ የነዳጅ፣ የሞባይልና የኢንተርኔት አበል አፈፃፀም መመሪያ ቁጥር 1112/2018"
+  },
+  "document_number": "1112/2018",
+  "date": "2025-10-01",
+  "date_ethiopian": "መስከረም ፥ 2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-no-1112-2018-on-the-implementation-of-vehicle-fuel-mobile-and-internet-allowances-for-government-officials-in-federal-government-offices/",
+    "canonical": "https://justice.gov.et/am/directives/directive-no-1112-2018-on-the-implementation-of-vehicle-fuel-mobile-and-internet-allowances-for-government-officials-in-federal-government-offices/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/10/1112-%E1%89%A0%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D-%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5-%E1%88%98%E1%88%B5%E1%88%AA%E1%8B%AB-%E1%89%A4%E1%89%B6%E1%89%BD-%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5-%E1%88%A5%E1%88%AB-%E1%88%98%E1%88%AA%E1%8B%8E%E1%89%BD-%E1%8B%A8%E1%89%B0%E1%88%BD%E1%8A%A8%E1%88%AA%E1%8A%AB%E1%88%AA_251001_181928.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/10/1112-%E1%89%A0%E1%8D%8C%E1%8B%B4%E1%88%AB%E1%88%8D-%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5-%E1%88%98%E1%88%B5%E1%88%AA%E1%8B%AB-%E1%89%A4%E1%89%B6%E1%89%BD-%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5-%E1%88%A5%E1%88%AB-%E1%88%98%E1%88%AA%E1%8B%8E%E1%89%BD-%E1%8B%A8%E1%89%B0%E1%88%BD%E1%8A%A8%E1%88%AA%E1%8A%AB%E1%88%AA_251001_181928.pdf",
+    "source": "catalog",
+    "file": "directives/2025/39123-directive-no-1112-2018-on-the-implementation-of-vehicle-fuel/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 201837,
+    "sha256": "9836e9d086e2a76eecb8e27fe5ab36ff7c462b836b46352417b82651f278864b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 39123,
+    "path": "/directives/directive-no-1112-2018-on-the-implementation-of-vehicle-fuel-mobile-and-internet-allowances-for-government-officials-in-federal-government-offices/",
+    "featured_media": 39124,
+    "modified": "2025-10-01T18:57:33"
+  },
+  "paths": {
+    "dir": "directives/2025/39123-directive-no-1112-2018-on-the-implementation-of-vehicle-fuel",
+    "pdf": "directives/2025/39123-directive-no-1112-2018-on-the-implementation-of-vehicle-fuel/source.pdf",
+    "metadata": "directives/2025/39123-directive-no-1112-2018-on-the-implementation-of-vehicle-fuel/metadata.json",
+    "text": "directives/2025/39123-directive-no-1112-2018-on-the-implementation-of-vehicle-fuel/text.txt",
+    "content": "directives/2025/39123-directive-no-1112-2018-on-the-implementation-of-vehicle-fuel/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:36.032Z",
+  "content": {
+    "file": "directives/2025/39123-directive-no-1112-2018-on-the-implementation-of-vehicle-fuel/content.txt",
+    "chars": 571
+  }
+}

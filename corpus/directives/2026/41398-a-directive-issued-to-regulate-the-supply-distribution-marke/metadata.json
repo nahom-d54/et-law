@@ -1,0 +1,60 @@
+{
+  "id": 41398,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A DIRECTIVE ISSUED TO REGULATE THE SUPPLY, DISTRIBUTION, MARKETING AND UTILIZATION OF PETROLEUM PRODUCTS",
+    "am": "የነዳጅ አቅርቦት፣ ሥርጭት፣ ግብይት እና አጠቃቀምን ለመቆጣጠር የወጣ መመሪያ"
+  },
+  "document_number": "DIRECTIVE NO.1094/2017",
+  "date": "2026-02-09",
+  "date_ethiopian": "ሰኔ 25÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-issued-to-regulate-the-supply-distribution-marketing-and-utilization-of-petroleum-products-directive-no-1094-2017/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-issued-to-regulate-the-supply-distribution-marketing-and-utilization-of-petroleum-products-directive-no-1094-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1094-A-DIRECTIVE-ISSUED-TO-REGULATE-THE-SUPPLY-DISTRIBUTION-MARKETING-AND-UTILIZATION-OF-PETROLEUM-PRODUCTS-No.-1094-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1094-A-DIRECTIVE-ISSUED-TO-REGULATE-THE-SUPPLY-DISTRIBUTION-MARKETING-AND-UTILIZATION-OF-PETROLEUM-PRODUCTS-No.-1094-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41398-a-directive-issued-to-regulate-the-supply-distribution-marke/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 278863,
+    "sha256": "afb23de8de74dc186a350586605eac030395345aa9caecb734ddc95e6bad2524"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41398,
+    "path": "/directives/a-directive-issued-to-regulate-the-supply-distribution-marketing-and-utilization-of-petroleum-products-directive-no-1094-2017/",
+    "featured_media": 41400,
+    "modified": "2026-02-09T09:54:12"
+  },
+  "paths": {
+    "dir": "directives/2026/41398-a-directive-issued-to-regulate-the-supply-distribution-marke",
+    "pdf": "directives/2026/41398-a-directive-issued-to-regulate-the-supply-distribution-marke/source.pdf",
+    "metadata": "directives/2026/41398-a-directive-issued-to-regulate-the-supply-distribution-marke/metadata.json",
+    "text": "directives/2026/41398-a-directive-issued-to-regulate-the-supply-distribution-marke/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:44.268Z"
+}

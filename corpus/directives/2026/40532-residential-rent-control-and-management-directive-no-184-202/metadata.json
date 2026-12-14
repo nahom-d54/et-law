@@ -1,0 +1,60 @@
+{
+  "id": 40532,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Residential Rent Control and Management Directive",
+    "am": "የመኖሪያ ቤት ኪራይ ቁጥጥር እና አስተዳደር መመሪያ"
+  },
+  "document_number": "Directive No. 184/2025",
+  "date": "2026-01-14",
+  "date_ethiopian": "ጥቅምት 18፥ 2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/residential-rent-control-and-management-directive-no-184-2025-2/",
+    "canonical": "https://justice.gov.et/am/directives/residential-rent-control-and-management-directive-no-184-2025-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/184-Residential-Rent-Control-and-Management-Directive-No.-184-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Social & Welfare"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4576,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/184-Residential-Rent-Control-and-Management-Directive-No.-184-2018.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40532-residential-rent-control-and-management-directive-no-184-202/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 199193,
+    "sha256": "0e8e64c9be5aece4f636723fbeef056f234eec0545ad1311eb05fd00d33e43e4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40532,
+    "path": "/directives/residential-rent-control-and-management-directive-no-184-2025-2/",
+    "featured_media": 40534,
+    "modified": "2026-01-14T15:50:52"
+  },
+  "paths": {
+    "dir": "directives/2026/40532-residential-rent-control-and-management-directive-no-184-202",
+    "pdf": "directives/2026/40532-residential-rent-control-and-management-directive-no-184-202/source.pdf",
+    "metadata": "directives/2026/40532-residential-rent-control-and-management-directive-no-184-202/metadata.json",
+    "text": "directives/2026/40532-residential-rent-control-and-management-directive-no-184-202/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:59.189Z"
+}

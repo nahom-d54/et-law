@@ -1,0 +1,64 @@
+{
+  "id": 41256,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "DIRECTIVE FOR THE BESTOWAL OF HONORARY DOCTORATE DEGREES IN ETHIOPIAN HIGHER EDUCATION INSTITUTIONS",
+    "am": "የከፍተኛ ትምህርት ተቋማት፣ የክብር ዶክትሬት ዲግሪ አሰጣጥ መመሪያ"
+  },
+  "document_number": "Directive No. 1114/2025",
+  "date": "2026-02-04",
+  "date_ethiopian": "ጥቅምት 19÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-the-bestowal-of-honorary-doctorate-degrees-in-ethiopian-higher-education-institutions-directive-no-1114-2025/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-the-bestowal-of-honorary-doctorate-degrees-in-ethiopian-higher-education-institutions-directive-no-1114-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1114-%E1%8B%A8%E1%8A%A8%E1%8D%8D%E1%89%B0%E1%8A%9B-%E1%89%B5%E1%88%9D%E1%88%85%E1%88%AD%E1%89%B5-%E1%89%B0%E1%89%8B%E1%88%9B%E1%89%B5%E1%8D%A3-%E1%8B%A8%E1%8A%AD%E1%89%A5%E1%88%AD-%E1%8B%B6%E1%8A%AD%E1%89%B5%E1%88%AC%E1%89%B5-%E1%8B%B2%E1%8C%8D%E1%88%AA-%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1114-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education",
+      "Education & Academic Regulations",
+      "Education & Training"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4205,
+      4471,
+      4590,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1114-%E1%8B%A8%E1%8A%A8%E1%8D%8D%E1%89%B0%E1%8A%9B-%E1%89%B5%E1%88%9D%E1%88%85%E1%88%AD%E1%89%B5-%E1%89%B0%E1%89%8B%E1%88%9B%E1%89%B5%E1%8D%A3-%E1%8B%A8%E1%8A%AD%E1%89%A5%E1%88%AD-%E1%8B%B6%E1%8A%AD%E1%89%B5%E1%88%AC%E1%89%B5-%E1%8B%B2%E1%8C%8D%E1%88%AA-%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1114-2018.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41256-directive-for-the-bestowal-of-honorary-doctorate-degrees-in/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 726561,
+    "sha256": "e6d27f4da034ff2272205dc6b383ed4d6a99e938a3b7f8b04c9cc0bbb23c407c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41256,
+    "path": "/directives/directive-for-the-bestowal-of-honorary-doctorate-degrees-in-ethiopian-higher-education-institutions-directive-no-1114-2025/",
+    "featured_media": 41260,
+    "modified": "2026-02-04T14:29:27"
+  },
+  "paths": {
+    "dir": "directives/2026/41256-directive-for-the-bestowal-of-honorary-doctorate-degrees-in",
+    "pdf": "directives/2026/41256-directive-for-the-bestowal-of-honorary-doctorate-degrees-in/source.pdf",
+    "metadata": "directives/2026/41256-directive-for-the-bestowal-of-honorary-doctorate-degrees-in/metadata.json",
+    "text": "directives/2026/41256-directive-for-the-bestowal-of-honorary-doctorate-degrees-in/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:29.713Z"
+}

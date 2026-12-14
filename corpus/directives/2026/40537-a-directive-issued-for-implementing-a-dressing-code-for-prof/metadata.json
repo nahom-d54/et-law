@@ -1,0 +1,64 @@
+{
+  "id": 40537,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive Issued for Implementing a Dressing Code for Professionals of Institutions Rendering Hotel and Related Services in the Addis Ababa City Government",
+    "am": "የአዲስ አበባ ከተማ አስተዳደር የሆቴልና መሰል አገልግሎት ሰጪ ተቋማት ባለሙያዎችን የደንብ ልብስ አለባበስ ደንብ ለማስፈጸም የወጣ መመሪያ"
+  },
+  "document_number": "Directive No. 181/2025",
+  "date": "2026-01-14",
+  "date_ethiopian": "ሰኔ 5፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-issued-for-implementing-a-dressing-code-for-professionals-of-institutions-rendering-hotel-and-related-services-in-the-addis-ababa-city-government-no-181-2025/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-issued-for-implementing-a-dressing-code-for-professionals-of-institutions-rendering-hotel-and-related-services-in-the-addis-ababa-city-government-no-181-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/181_%E1%8B%A8%E1%8A%A0%E1%8B%B2%E1%88%B5_%E1%8A%A0%E1%89%A0%E1%89%A3_%E1%8A%A8%E1%89%B0%E1%88%9B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%8B%A8%E1%88%86%E1%89%B4%E1%88%8D%E1%8A%93_%E1%88%98%E1%88%B0%E1%88%8D_%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B5_%E1%88%B0%E1%8C%AA_%E1%89%B0%E1%89%8B%E1%88%9B%E1%89%B5_%E1%89%A3%E1%88%88%E1%88%99%E1%8B%AB%E1%8B%8E%E1%89%BD%E1%8A%95_%E1%8B%A8%E1%8B%B0%E1%8A%95%E1%89%A5_%E1%88%8D%E1%89%A5%E1%88%B5-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Commercial & Business",
+      "Tourism and Hospitality"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4453,
+      4554,
+      4537,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/181_%E1%8B%A8%E1%8A%A0%E1%8B%B2%E1%88%B5_%E1%8A%A0%E1%89%A0%E1%89%A3_%E1%8A%A8%E1%89%B0%E1%88%9B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%8B%A8%E1%88%86%E1%89%B4%E1%88%8D%E1%8A%93_%E1%88%98%E1%88%B0%E1%88%8D_%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B5_%E1%88%B0%E1%8C%AA_%E1%89%B0%E1%89%8B%E1%88%9B%E1%89%B5_%E1%89%A3%E1%88%88%E1%88%99%E1%8B%AB%E1%8B%8E%E1%89%BD%E1%8A%95_%E1%8B%A8%E1%8B%B0%E1%8A%95%E1%89%A5_%E1%88%8D%E1%89%A5%E1%88%B5-2.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40537-a-directive-issued-for-implementing-a-dressing-code-for-prof/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1445384,
+    "sha256": "1a2a5bda326bb5338b1a5fe9b2eeefbc049f2f9c45ee20f5e5f6d59b41ca59c3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40537,
+    "path": "/directives/a-directive-issued-for-implementing-a-dressing-code-for-professionals-of-institutions-rendering-hotel-and-related-services-in-the-addis-ababa-city-government-no-181-2025/",
+    "featured_media": 40540,
+    "modified": "2026-03-13T11:32:13"
+  },
+  "paths": {
+    "dir": "directives/2026/40537-a-directive-issued-for-implementing-a-dressing-code-for-prof",
+    "pdf": "directives/2026/40537-a-directive-issued-for-implementing-a-dressing-code-for-prof/source.pdf",
+    "metadata": "directives/2026/40537-a-directive-issued-for-implementing-a-dressing-code-for-prof/metadata.json",
+    "text": "directives/2026/40537-a-directive-issued-for-implementing-a-dressing-code-for-prof/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:59.472Z"
+}

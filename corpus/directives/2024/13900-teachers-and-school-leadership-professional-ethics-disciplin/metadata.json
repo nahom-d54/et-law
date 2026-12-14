@@ -1,0 +1,66 @@
+{
+  "id": 13900,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Teachers and School Leadership Professional Ethics, Disciplinary Procedures and Complaints Procedures (Directive No. 161/2016)",
+    "am": "የመምህራንና የትምህርት ቤት አመራር ሙያዊ የስነ-ምግባር፣ የዲሲፕሊን አፈጻጸምና ቅሬታ አቀራረብ መመሪያ ቁጥር 161/2016"
+  },
+  "document_number": "161/2016",
+  "date": "2024-08-07",
+  "date_ethiopian": "ነሐሴ 1፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/teachers-and-school-leadership-professional-ethics-disciplinary-procedures-and-complaints-procedures-directive-no-161-2016/",
+    "canonical": "https://justice.gov.et/am/directives/teachers-and-school-leadership-professional-ethics-disciplinary-procedures-and-complaints-procedures-directive-no-161-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/Teachers-and-School-Leadership-Professional-Ethics-Disciplinary-Procedures-and-Complaints-Procedures-Directive-No.-161-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/Teachers-and-School-Leadership-Professional-Ethics-Disciplinary-Procedures-and-Complaints-Procedures-Directive-No.-161-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/13900-teachers-and-school-leadership-professional-ethics-disciplin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 364134,
+    "sha256": "a5fad1c9b64ab05e1590d2763084eebdae2bafa6272db5ee47cc592d13b21301"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13900,
+    "path": "/directives/teachers-and-school-leadership-professional-ethics-disciplinary-procedures-and-complaints-procedures-directive-no-161-2016/",
+    "featured_media": 13901,
+    "modified": "2025-04-29T00:56:46"
+  },
+  "paths": {
+    "dir": "directives/2024/13900-teachers-and-school-leadership-professional-ethics-disciplin",
+    "pdf": "directives/2024/13900-teachers-and-school-leadership-professional-ethics-disciplin/source.pdf",
+    "metadata": "directives/2024/13900-teachers-and-school-leadership-professional-ethics-disciplin/metadata.json",
+    "text": "directives/2024/13900-teachers-and-school-leadership-professional-ethics-disciplin/text.txt",
+    "content": "directives/2024/13900-teachers-and-school-leadership-professional-ethics-disciplin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:16.430Z",
+  "content": {
+    "file": "directives/2024/13900-teachers-and-school-leadership-professional-ethics-disciplin/content.txt",
+    "chars": 730
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 41632,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1056/2025 Issued on for the Evaluation and Granting of Licenses by Evaluating the Competency of Trademark Agents",
+    "am": "በንግድ ምልክት ወኪሎችን ብቃት በመመዘን ፈቃድ መስጠት ረቂቅ መመሪያ ቁጥር 1056/2017 መመሪያ ላይ የቀረበ አጭር መግለጫ"
+  },
+  "document_number": "Directive No.1056/2025",
+  "date": "2026-03-06",
+  "date_ethiopian": "ሚያዚያ 8፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%89%a0%e1%8a%95%e1%8c%8d%e1%8b%b5-%e1%88%9d%e1%88%8d%e1%8a%ad%e1%89%b5-%e1%8b%88%e1%8a%aa%e1%88%8e%e1%89%bd%e1%8a%95-%e1%89%a5%e1%89%83%e1%89%b5-%e1%89%a0%e1%88%98%e1%88%98%e1%8b%98%e1%8a%95/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%89%a0%e1%8a%95%e1%8c%8d%e1%8b%b5-%e1%88%9d%e1%88%8d%e1%8a%ad%e1%89%b5-%e1%8b%88%e1%8a%aa%e1%88%8e%e1%89%bd%e1%8a%95-%e1%89%a5%e1%89%83%e1%89%b5-%e1%89%a0%e1%88%98%e1%88%98%e1%8b%98%e1%8a%95/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1056-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%8A%95%E1%8C%8D%E1%8B%B5-%E1%88%9D%E1%88%8D%E1%8A%AD%E1%89%B5-%E1%8B%88%E1%8A%AA%E1%88%8E%E1%89%BD%E1%8A%95-%E1%89%A5%E1%89%83%E1%89%B5-%E1%89%A0%E1%88%98%E1%88%98%E1%8B%98%E1%8A%95-%E1%8D%88%E1%89%83%E1%8B%B5-%E1%88%98%E1%88%B5%E1%8C%A0%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Intellectual Property (Patents, Trademarks, Copyrights)",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4489,
+      37616,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1056-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%8A%95%E1%8C%8D%E1%8B%B5-%E1%88%9D%E1%88%8D%E1%8A%AD%E1%89%B5-%E1%8B%88%E1%8A%AA%E1%88%8E%E1%89%BD%E1%8A%95-%E1%89%A5%E1%89%83%E1%89%B5-%E1%89%A0%E1%88%98%E1%88%98%E1%8B%98%E1%8A%95-%E1%8D%88%E1%89%83%E1%8B%B5-%E1%88%98%E1%88%B5%E1%8C%A0%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-1.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41632-doc-41632/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 80372,
+    "sha256": "36429ba789c018fe4cadfd75129547d779c52985ef4e99a6115b0d56a772d855"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41632,
+    "path": "/directives/%e1%89%a0%e1%8a%95%e1%8c%8d%e1%8b%b5-%e1%88%9d%e1%88%8d%e1%8a%ad%e1%89%b5-%e1%8b%88%e1%8a%aa%e1%88%8e%e1%89%bd%e1%8a%95-%e1%89%a5%e1%89%83%e1%89%b5-%e1%89%a0%e1%88%98%e1%88%98%e1%8b%98%e1%8a%95/",
+    "featured_media": 41635,
+    "modified": "2026-03-06T14:22:47"
+  },
+  "paths": {
+    "dir": "directives/2026/41632-doc-41632",
+    "pdf": "directives/2026/41632-doc-41632/source.pdf",
+    "metadata": "directives/2026/41632-doc-41632/metadata.json",
+    "text": "directives/2026/41632-doc-41632/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:23.389Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 41672,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1068/2025 Issued on Public Participation for Environmental and Social Impact Assessment",
+    "am": "በአካባቢና ማህበራዊ ተፅእኖ ግምገማ የሕዝብ ተሳትፎ መመሪያ ቁጥር 1068/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No.1068/2025",
+  "date": "2026-03-09",
+  "date_ethiopian": "ግንቦት 18፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%89%a0%e1%8a%a0%e1%8a%ab%e1%89%a3%e1%89%a2%e1%8a%93-%e1%88%9b%e1%88%85%e1%89%a0%e1%88%ab%e1%8b%8a-%e1%89%b0%e1%8d%85%e1%8a%a5%e1%8a%96-%e1%8c%8d%e1%88%9d%e1%8c%88%e1%88%9b-%e1%8b%a8%e1%88%95/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%89%a0%e1%8a%a0%e1%8a%ab%e1%89%a3%e1%89%a2%e1%8a%93-%e1%88%9b%e1%88%85%e1%89%a0%e1%88%ab%e1%8b%8a-%e1%89%b0%e1%8d%85%e1%8a%a5%e1%8a%96-%e1%8c%8d%e1%88%9d%e1%8c%88%e1%88%9b-%e1%8b%a8%e1%88%95/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1068-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%89%A0%E1%8A%A0%E1%8A%AB%E1%89%A3%E1%89%A2%E1%8A%93-%E1%88%9B%E1%88%85%E1%89%A0%E1%88%A8%E1%88%B0%E1%89%A5-%E1%89%B0%E1%8D%85%E1%8B%95%E1%8A%96-%E1%8C%8D%E1%88%9D%E1%8C%88%E1%88%9B-%E1%8B%A8%E1%88%95%E1%8B%9D%E1%89%A5-%E1%89%B0%E1%88%B3%E1%89%B5%E1%8D%8E-%E1%88%A5%E1%8A%90-%E1%88%A5%E1%88%AD%E1%8B%93%E1%89%B5-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%A8%E1%89%82%E1%89%85-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%98%E1%8C%8D%E1%88%88%E1%8C%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environment",
+      "Environmental Management",
+      "Environmental Protection & Sustainability"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4202,
+      4957,
+      4476,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1068-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%89%A0%E1%8A%A0%E1%8A%AB%E1%89%A3%E1%89%A2%E1%8A%93-%E1%88%9B%E1%88%85%E1%89%A0%E1%88%A8%E1%88%B0%E1%89%A5-%E1%89%B0%E1%8D%85%E1%8B%95%E1%8A%96-%E1%8C%8D%E1%88%9D%E1%8C%88%E1%88%9B-%E1%8B%A8%E1%88%95%E1%8B%9D%E1%89%A5-%E1%89%B0%E1%88%B3%E1%89%B5%E1%8D%8E-%E1%88%A5%E1%8A%90-%E1%88%A5%E1%88%AD%E1%8B%93%E1%89%B5-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%A8%E1%89%82%E1%89%85-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%98%E1%8C%8D%E1%88%88%E1%8C%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41672-doc-41672/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 72134,
+    "sha256": "8343e5acf232055a3df7237ac247bf62de35803cc658bed61371713e578f0d58"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41672,
+    "path": "/directives/%e1%89%a0%e1%8a%a0%e1%8a%ab%e1%89%a3%e1%89%a2%e1%8a%93-%e1%88%9b%e1%88%85%e1%89%a0%e1%88%ab%e1%8b%8a-%e1%89%b0%e1%8d%85%e1%8a%a5%e1%8a%96-%e1%8c%8d%e1%88%9d%e1%8c%88%e1%88%9b-%e1%8b%a8%e1%88%95/",
+    "featured_media": 41674,
+    "modified": "2026-03-09T10:58:50"
+  },
+  "paths": {
+    "dir": "directives/2026/41672-doc-41672",
+    "pdf": "directives/2026/41672-doc-41672/source.pdf",
+    "metadata": "directives/2026/41672-doc-41672/metadata.json",
+    "text": "directives/2026/41672-doc-41672/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:30.294Z"
+}

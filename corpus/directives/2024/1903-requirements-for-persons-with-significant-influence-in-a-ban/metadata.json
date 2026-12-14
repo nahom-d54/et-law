@@ -1,0 +1,64 @@
+{
+  "id": 1903,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Requirements for Persons with Significant Influence in a Bank (Directive No. 1018/2024)",
+    "am": "በባንክ ውስጥ ከፍተኛ ተጽዕኖ ላላቸው ሰዎች የሚያስፈልጉ መስፈርቶች (መመሪያ ቁጥር 1018/2024)"
+  },
+  "document_number": "1018/2024",
+  "date": "2024-08-05",
+  "date_ethiopian": "ህምሌ 29፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/requirements-for-persons-with-significant-influence-in-a-bank-directive-no-1018-2024/",
+    "canonical": "https://justice.gov.et/am/directives/requirements-for-persons-with-significant-influence-in-a-bank-directive-no-1018-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/08/Requirements-for-Persons-with-Significant-Influence-in-a-Bank-Directive-No.-1018-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4492,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/08/Requirements-for-Persons-with-Significant-Influence-in-a-Bank-Directive-No.-1018-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1903-requirements-for-persons-with-significant-influence-in-a-ban/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 501342,
+    "sha256": "41a6276744b77baccdbf61ac3e91f56f545b3648e87635ba7ba386a66be18137"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1903,
+    "path": "/directives/requirements-for-persons-with-significant-influence-in-a-bank-directive-no-1018-2024/",
+    "featured_media": 18079,
+    "modified": "2025-04-04T03:33:39"
+  },
+  "paths": {
+    "dir": "directives/2024/1903-requirements-for-persons-with-significant-influence-in-a-ban",
+    "pdf": "directives/2024/1903-requirements-for-persons-with-significant-influence-in-a-ban/source.pdf",
+    "metadata": "directives/2024/1903-requirements-for-persons-with-significant-influence-in-a-ban/metadata.json",
+    "text": "directives/2024/1903-requirements-for-persons-with-significant-influence-in-a-ban/text.txt",
+    "content": "directives/2024/1903-requirements-for-persons-with-significant-influence-in-a-ban/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:16.320Z",
+  "content": {
+    "file": "directives/2024/1903-requirements-for-persons-with-significant-influence-in-a-ban/content.txt",
+    "chars": 840
+  }
+}

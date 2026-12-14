@@ -1,0 +1,66 @@
+{
+  "id": 13876,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directives for the Transfer and Management of Commercial Properties Located in Government-Built Shopping Malls (Directive No. 153/2016)",
+    "am": "በመንግስት በተገነቡ የገበያ ማዕከላት የሚገኙ የንግድ ቤቶችን  ለማስተላለፍ እና ለማስተዳደር የወጣ መመሪያ ቁጥር 153/2016"
+  },
+  "document_number": "153/2016",
+  "date": "2024-03-26",
+  "date_ethiopian": "መጋቢት 17፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directives-for-the-transfer-and-management-of-commercial-properties-located-in-government-built-shopping-malls-directive-no-153-2016/",
+    "canonical": "https://justice.gov.et/am/directives/directives-for-the-transfer-and-management-of-commercial-properties-located-in-government-built-shopping-malls-directive-no-153-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/Directives-for-the-Transfer-and-Management-of-Commercial-Properties-Located-in-Government-Built-Shopping-Malls-Directive-No.-153-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Planning",
+      "Public Housing and Tenancy"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4551,
+      38253,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/Directives-for-the-Transfer-and-Management-of-Commercial-Properties-Located-in-Government-Built-Shopping-Malls-Directive-No.-153-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/13876-directives-for-the-transfer-and-management-of-commercial-pro/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 367804,
+    "sha256": "1fac10f705c146e61d104f864b5f7b21dca66091e5f6b3688059ed5f3fd7cbf3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13876,
+    "path": "/directives/directives-for-the-transfer-and-management-of-commercial-properties-located-in-government-built-shopping-malls-directive-no-153-2016/",
+    "featured_media": 13877,
+    "modified": "2025-04-29T00:49:54"
+  },
+  "paths": {
+    "dir": "directives/2024/13876-directives-for-the-transfer-and-management-of-commercial-pro",
+    "pdf": "directives/2024/13876-directives-for-the-transfer-and-management-of-commercial-pro/source.pdf",
+    "metadata": "directives/2024/13876-directives-for-the-transfer-and-management-of-commercial-pro/metadata.json",
+    "text": "directives/2024/13876-directives-for-the-transfer-and-management-of-commercial-pro/text.txt",
+    "content": "directives/2024/13876-directives-for-the-transfer-and-management-of-commercial-pro/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:58.757Z",
+  "content": {
+    "file": "directives/2024/13876-directives-for-the-transfer-and-management-of-commercial-pro/content.txt",
+    "chars": 670
+  }
+}

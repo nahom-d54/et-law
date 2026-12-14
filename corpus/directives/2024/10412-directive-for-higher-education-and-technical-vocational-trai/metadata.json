@@ -1,0 +1,68 @@
+{
+  "id": 10412,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for Higher Education and Technical & Vocational Training Licensing and Renewal of License (Directive No. 988/2024)",
+    "am": "የከፍተኛ ትምህርት እና የቴክኒክና ሙያ ስልጠና ፈቃድ እና ፈቃድ እድሳት አሰጣጥ መመሪያ ቁጥር 988/2016"
+  },
+  "document_number": "988/2016",
+  "date": "2024-02-27",
+  "date_ethiopian": "የካቲት 19፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-higher-education-and-technical-vocational-training-licensing-and-renewal-of-license-directive-no-988-2024/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-higher-education-and-technical-vocational-training-licensing-and-renewal-of-license-directive-no-988-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/02/Directive-for-Higher-Education-and-Technical-Vocational-Training-Licensing-and-Renewal-of-License-Directive-No.-988-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Training",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4590,
+      37616,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/02/Directive-for-Higher-Education-and-Technical-Vocational-Training-Licensing-and-Renewal-of-License-Directive-No.-988-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10412-directive-for-higher-education-and-technical-vocational-trai/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1205618,
+    "sha256": "4d2e0d8c1133a1bad1e37ae8d0f4f2922c9d1a13f5009770bca6a7e14771b241"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10412,
+    "path": "/directives/directive-for-higher-education-and-technical-vocational-training-licensing-and-renewal-of-license-directive-no-988-2024/",
+    "featured_media": 33473,
+    "modified": "2025-05-09T11:47:31"
+  },
+  "paths": {
+    "dir": "directives/2024/10412-directive-for-higher-education-and-technical-vocational-trai",
+    "pdf": "directives/2024/10412-directive-for-higher-education-and-technical-vocational-trai/source.pdf",
+    "metadata": "directives/2024/10412-directive-for-higher-education-and-technical-vocational-trai/metadata.json",
+    "text": "directives/2024/10412-directive-for-higher-education-and-technical-vocational-trai/text.txt",
+    "content": "directives/2024/10412-directive-for-higher-education-and-technical-vocational-trai/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:43.330Z",
+  "content": {
+    "file": "directives/2024/10412-directive-for-higher-education-and-technical-vocational-trai/content.txt",
+    "chars": 307
+  }
+}

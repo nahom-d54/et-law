@@ -1,0 +1,60 @@
+{
+  "id": 41443,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Excise Tax Control System Directive",
+    "am": "የኤክሳይዝ ታክስ ቁጥጥር ስርዓት መመሪያ"
+  },
+  "document_number": "Directive No. 1079/2025",
+  "date": "2026-02-09",
+  "date_ethiopian": "ግንቦት 21፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/excise-tax-control-system-directive-no/",
+    "canonical": "https://justice.gov.et/am/directives/excise-tax-control-system-directive-no/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1079-2017-%E1%8B%A8%E1%8A%A4%E1%8A%AD%E1%88%B3%E1%8B%AD%E1%8B%9D-%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%89%81%E1%8C%A5%E1%8C%A5%E1%88%AD-%E1%88%B5%E1%88%AD%E1%8B%93%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1079-2017-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1079-2017-%E1%8B%A8%E1%8A%A4%E1%8A%AD%E1%88%B3%E1%8B%AD%E1%8B%9D-%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%89%81%E1%8C%A5%E1%8C%A5%E1%88%AD-%E1%88%B5%E1%88%AD%E1%8B%93%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1079-2017-2.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41443-excise-tax-control-system-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 234984,
+    "sha256": "b919ae8686d0f75672e2ae8529bbd6e9d760629b8a164e0a39493e06a4f8f018"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41443,
+    "path": "/directives/excise-tax-control-system-directive-no/",
+    "featured_media": 41445,
+    "modified": "2026-02-09T16:02:41"
+  },
+  "paths": {
+    "dir": "directives/2026/41443-excise-tax-control-system-directive-no",
+    "pdf": "directives/2026/41443-excise-tax-control-system-directive-no/source.pdf",
+    "metadata": "directives/2026/41443-excise-tax-control-system-directive-no/metadata.json",
+    "text": "directives/2026/41443-excise-tax-control-system-directive-no/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:55.132Z"
+}

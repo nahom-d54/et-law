@@ -1,0 +1,62 @@
+{
+  "id": 9434,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Federal and University Hospitals User Fee Implementation Directive No. 920/2022",
+    "am": "የፌደራል እና የዩኒቨርሲቲ ሆስፒታሎች የጤና አገልግሎት ክፍያ አተገባበር መመሪያ ቁጥር 920/2014"
+  },
+  "document_number": "920/2014",
+  "date": "2022-07-19",
+  "date_ethiopian": "ሐምሌ 12፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/federal-and-university-hospitals-user-fee-implementation-directive-no-920-2022/",
+    "canonical": "https://justice.gov.et/am/directives/federal-and-university-hospitals-user-fee-implementation-directive-no-920-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/07/Federal-and-University-Hospitals-User-Fee-Implementation-Directive-No.-920-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Healthcare Services"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      36327,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/07/Federal-and-University-Hospitals-User-Fee-Implementation-Directive-No.-920-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9434-federal-and-university-hospitals-user-fee-implementation-dir/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 667234,
+    "sha256": "76ea22b099039b386f5aed645192d97287f74db0d7ee1ba8b5b7e4dde433f9d5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9434,
+    "path": "/directives/federal-and-university-hospitals-user-fee-implementation-directive-no-920-2022/",
+    "featured_media": 33414,
+    "modified": "2025-05-08T13:56:51"
+  },
+  "paths": {
+    "dir": "directives/2022/9434-federal-and-university-hospitals-user-fee-implementation-dir",
+    "pdf": "directives/2022/9434-federal-and-university-hospitals-user-fee-implementation-dir/source.pdf",
+    "metadata": "directives/2022/9434-federal-and-university-hospitals-user-fee-implementation-dir/metadata.json",
+    "text": "directives/2022/9434-federal-and-university-hospitals-user-fee-implementation-dir/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:33:57.069Z"
+}

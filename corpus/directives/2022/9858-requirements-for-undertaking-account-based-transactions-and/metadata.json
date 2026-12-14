@@ -1,0 +1,64 @@
+{
+  "id": 9858,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Requirements for Undertaking Account Based Transactions and Ensuring of Regulatory Limits (Directive No. 867/2022)",
+    "am": "መለያ ላይ የተመሰረቱ ግብይቶችን ለማካሄድ እና የቁጥጥር ገደቦችን ለማረጋገጥ የሚያስፈልጉ መስፈርቶች (መመሪያ ቁጥር 867/2022)"
+  },
+  "document_number": "867/2022",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/requirements-for-undertaking-account-based-transactions-and-ensuring-of-regulatory-limits-directive-no-867-2022/",
+    "canonical": "https://justice.gov.et/am/directives/requirements-for-undertaking-account-based-transactions-and-ensuring-of-regulatory-limits-directive-no-867-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Requirements-for-Undertaking-Account-Based-Transactions-and-Ensuring-of-Regulatory-Limits-Directive-No.-867-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Requirements-for-Undertaking-Account-Based-Transactions-and-Ensuring-of-Regulatory-Limits-Directive-No.-867-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9858-requirements-for-undertaking-account-based-transactions-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 896846,
+    "sha256": "e314a62d2b96ff9d5cf3eed909ae5cdedf13ef70e605c9c5a46d8b030bceec89"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9858,
+    "path": "/directives/requirements-for-undertaking-account-based-transactions-and-ensuring-of-regulatory-limits-directive-no-867-2022/",
+    "featured_media": 9869,
+    "modified": "2025-04-23T07:55:09"
+  },
+  "paths": {
+    "dir": "directives/2022/9858-requirements-for-undertaking-account-based-transactions-and",
+    "pdf": "directives/2022/9858-requirements-for-undertaking-account-based-transactions-and/source.pdf",
+    "metadata": "directives/2022/9858-requirements-for-undertaking-account-based-transactions-and/metadata.json",
+    "text": "directives/2022/9858-requirements-for-undertaking-account-based-transactions-and/text.txt",
+    "content": "directives/2022/9858-requirements-for-undertaking-account-based-transactions-and/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:26.500Z",
+  "content": {
+    "file": "directives/2022/9858-requirements-for-undertaking-account-based-transactions-and/content.txt",
+    "chars": 1012
+  }
+}

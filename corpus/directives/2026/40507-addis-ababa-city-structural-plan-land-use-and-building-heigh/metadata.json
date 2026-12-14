@@ -1,0 +1,62 @@
+{
+  "id": 40507,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Structural Plan Land Use and Building Height Implementation Directive",
+    "am": "የአዲስ አበባ ከተማ መዋቅራዊ ፕላን መሬት አጠቃቀም እና የህንፃ ከፍታ አፈጻጸም መመሪያ"
+  },
+  "document_number": "Directive No. 182/2025",
+  "date": "2026-01-14",
+  "date_ethiopian": "ሰኔ 17፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-structural-plan-land-use-and-building-height-implementation-directive-no-182-2025/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-structural-plan-land-use-and-building-height-implementation-directive-no-182-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/182-Addis-Ababa-City-Structural-Plan-Land-Use-and-Building-Height-ImplementationNo.-182-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Planning",
+      "Land Use & Planning"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4551,
+      4570,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/182-Addis-Ababa-City-Structural-Plan-Land-Use-and-Building-Height-ImplementationNo.-182-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40507-addis-ababa-city-structural-plan-land-use-and-building-heigh/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 589702,
+    "sha256": "e403d1ca91251a72216a2d8efb14dc5a0d3392f74317984bcb93b35a35d1745b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40507,
+    "path": "/directives/addis-ababa-city-structural-plan-land-use-and-building-height-implementation-directive-no-182-2025/",
+    "featured_media": null,
+    "modified": "2026-01-14T12:47:20"
+  },
+  "paths": {
+    "dir": "directives/2026/40507-addis-ababa-city-structural-plan-land-use-and-building-heigh",
+    "pdf": "directives/2026/40507-addis-ababa-city-structural-plan-land-use-and-building-heigh/source.pdf",
+    "metadata": "directives/2026/40507-addis-ababa-city-structural-plan-land-use-and-building-heigh/metadata.json",
+    "text": "directives/2026/40507-addis-ababa-city-structural-plan-land-use-and-building-heigh/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:57.874Z"
+}

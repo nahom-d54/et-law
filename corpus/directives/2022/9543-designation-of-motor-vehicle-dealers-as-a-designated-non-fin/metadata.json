@@ -1,0 +1,64 @@
+{
+  "id": 9543,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Designation of Motor Vehicle Dealers as a Designated Non-Financial Businesses and Professions (Directive No. 934/2015)",
+    "am": "የባለሞተር ተሸከርካሪ ነጋዴዎችን እንደ ፋይናንስ ነክ ያልሆኑ የተሰየሙ የንግድና የሙያ ሥራዎች መሰየሚያ መመሪያ ቁጥር 934/2015"
+  },
+  "document_number": "934/2015",
+  "date": "2022-11-10",
+  "date_ethiopian": "ኅዳር 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/designation-of-motor-vehicle-dealers-as-a-designated-non-financial-business-and-professions-directive-no-934-2015-2/",
+    "canonical": "https://justice.gov.et/am/directives/designation-of-motor-vehicle-dealers-as-a-designated-non-financial-business-and-professions-directive-no-934-2015-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/11/Designation-of-Motor-Vehicle-Dealers-as-a-Designated-Non-Financial-Business-and-Professions-Directive-No.-934-2015-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/11/Designation-of-Motor-Vehicle-Dealers-as-a-Designated-Non-Financial-Business-and-Professions-Directive-No.-934-2015-1.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9543-designation-of-motor-vehicle-dealers-as-a-designated-non-fin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 323198,
+    "sha256": "31e115c0d51ade20041a38c248598968fe946c49790d6223559ce91ab1e3635b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9543,
+    "path": "/directives/designation-of-motor-vehicle-dealers-as-a-designated-non-financial-business-and-professions-directive-no-934-2015-2/",
+    "featured_media": 33901,
+    "modified": "2025-05-11T12:20:41"
+  },
+  "paths": {
+    "dir": "directives/2022/9543-designation-of-motor-vehicle-dealers-as-a-designated-non-fin",
+    "pdf": "directives/2022/9543-designation-of-motor-vehicle-dealers-as-a-designated-non-fin/source.pdf",
+    "metadata": "directives/2022/9543-designation-of-motor-vehicle-dealers-as-a-designated-non-fin/metadata.json",
+    "text": "directives/2022/9543-designation-of-motor-vehicle-dealers-as-a-designated-non-fin/text.txt",
+    "content": "directives/2022/9543-designation-of-motor-vehicle-dealers-as-a-designated-non-fin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:11.458Z",
+  "content": {
+    "file": "directives/2022/9543-designation-of-motor-vehicle-dealers-as-a-designated-non-fin/content.txt",
+    "chars": 836
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 41151,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Refugees and Returnees Service Project Planning, Monitoring & Evaluation and Implementing Partners Selection Implementation Guideline",
+    "am": "የስደተኞችና ተመላሾች አገልግሎት የፕሮጀክት አቀራረብ፣ ክትትልና ግምገማ እና የፈፃሚ አጋር አካላት መረጣ አፈፃፀም መመሪያ"
+  },
+  "document_number": "Guideline No. 1103/2025",
+  "date": "2026-02-03",
+  "date_ethiopian": "ነሐሴ 21÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/refugees-and-returnees-service-project-planning-monitoring-evaluation-and-implementing-partners-selection-implementation-guideline-no-1103-202/",
+    "canonical": "https://justice.gov.et/am/directives/refugees-and-returnees-service-project-planning-monitoring-evaluation-and-implementing-partners-selection-implementation-guideline-no-1103-202/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1103-%E1%8B%A8%E1%8D%95%E1%88%AE%E1%8C%80%E1%8A%AD%E1%89%B5-%E1%8A%A0%E1%89%80%E1%88%AB%E1%88%A8%E1%89%A5%E1%8D%A3-%E1%8A%AD%E1%89%B5%E1%89%B5%E1%88%8D%E1%8A%93-%E1%8C%8D%E1%88%9D%E1%8C%88%E1%88%9B-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%8D%88%E1%8D%83%E1%88%9A-%E1%8A%A0%E1%8C%8B%E1%88%AD-%E1%8A%A0%E1%8A%AB%E1%88%8B%E1%89%B5-%E1%88%98%E1%88%A8%E1%8C%A3-%E1%8A%A0%E1%8D%88%E1%8D%83%E1%8D%80%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1103-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Refugee & Immigration Policies",
+      "Refugees"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4462,
+      4290,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1103-%E1%8B%A8%E1%8D%95%E1%88%AE%E1%8C%80%E1%8A%AD%E1%89%B5-%E1%8A%A0%E1%89%80%E1%88%AB%E1%88%A8%E1%89%A5%E1%8D%A3-%E1%8A%AD%E1%89%B5%E1%89%B5%E1%88%8D%E1%8A%93-%E1%8C%8D%E1%88%9D%E1%8C%88%E1%88%9B-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%8D%88%E1%8D%83%E1%88%9A-%E1%8A%A0%E1%8C%8B%E1%88%AD-%E1%8A%A0%E1%8A%AB%E1%88%8B%E1%89%B5-%E1%88%98%E1%88%A8%E1%8C%A3-%E1%8A%A0%E1%8D%88%E1%8D%83%E1%8D%80%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1103-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41151-refugees-and-returnees-service-project-planning-monitoring-e/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 709404,
+    "sha256": "87ef842f0dbdf4861ac03a417887ffcb1f54d7487d4126009d1c244982535341"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41151,
+    "path": "/directives/refugees-and-returnees-service-project-planning-monitoring-evaluation-and-implementing-partners-selection-implementation-guideline-no-1103-202/",
+    "featured_media": 41154,
+    "modified": "2026-02-03T14:56:17"
+  },
+  "paths": {
+    "dir": "directives/2026/41151-refugees-and-returnees-service-project-planning-monitoring-e",
+    "pdf": "directives/2026/41151-refugees-and-returnees-service-project-planning-monitoring-e/source.pdf",
+    "metadata": "directives/2026/41151-refugees-and-returnees-service-project-planning-monitoring-e/metadata.json",
+    "text": "directives/2026/41151-refugees-and-returnees-service-project-planning-monitoring-e/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:19.298Z"
+}

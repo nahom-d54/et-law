@@ -1,0 +1,64 @@
+{
+  "id": 9300,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Periodic Publication of Print Media Directive No. 903/2014",
+    "am": "በየጊዜው የሚወጣ የህትመት መገናኛ ብዙኃን መመሪያ ቁጥር 903/2014"
+  },
+  "document_number": "903/2014",
+  "date": "2022-05-17",
+  "date_ethiopian": "ግንቦት 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/periodic-publication-of-print-media-directive-no-903-2014/",
+    "canonical": "https://justice.gov.et/am/directives/periodic-publication-of-print-media-directive-no-903-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/05/Periodic-Publication-of-Print-Media-Directive-No.-903-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4469,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/05/Periodic-Publication-of-Print-Media-Directive-No.-903-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9300-periodic-publication-of-print-media-directive-no-903-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 151006,
+    "sha256": "6616c50638e2e1cd334c0d9e5be7f5db99c332d31b3eec277c101683ef386138"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9300,
+    "path": "/directives/periodic-publication-of-print-media-directive-no-903-2014/",
+    "featured_media": 33392,
+    "modified": "2025-05-08T09:59:19"
+  },
+  "paths": {
+    "dir": "directives/2022/9300-periodic-publication-of-print-media-directive-no-903-2014",
+    "pdf": "directives/2022/9300-periodic-publication-of-print-media-directive-no-903-2014/source.pdf",
+    "metadata": "directives/2022/9300-periodic-publication-of-print-media-directive-no-903-2014/metadata.json",
+    "text": "directives/2022/9300-periodic-publication-of-print-media-directive-no-903-2014/text.txt",
+    "content": "directives/2022/9300-periodic-publication-of-print-media-directive-no-903-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:44.322Z",
+  "content": {
+    "file": "directives/2022/9300-periodic-publication-of-print-media-directive-no-903-2014/content.txt",
+    "chars": 675
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 9374,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Organization and Investigation Process for Documents Submitted to the Ministry of Justice for Investigation (Directive No. 910/2014)",
+    "am": "ለፍትሕ ሚኒስቴር ለምርመራ የሚላኩ ረቂቅ ሕጎች የአቀራረብ እና የምርመራ ሥርዓት መመሪያ ቁጥር 910/2014"
+  },
+  "document_number": "910/2014",
+  "date": "2022-06-21",
+  "date_ethiopian": "ሰኔ 14፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-organization-and-investigation-process-for-documents-submitted-to-the-ministry-of-justice-for-investigation-directive-no-910-2014/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-organization-and-investigation-process-for-documents-submitted-to-the-ministry-of-justice-for-investigation-directive-no-910-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/06/Directive-on-the-Organization-and-Investigation-Process-for-Documents-Submitted-to-the-Ministry-of-Justice-for-Investigation-Directive-No.-910-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Judicial Administration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4785,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/06/Directive-on-the-Organization-and-Investigation-Process-for-Documents-Submitted-to-the-Ministry-of-Justice-for-Investigation-Directive-No.-910-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9374-directive-on-the-organization-and-investigation-process-for/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 396543,
+    "sha256": "68b8c8e316d142c87a9f4ef8ca09dc9277286513614b2108c04dab6aa154c960"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9374,
+    "path": "/directives/directive-on-the-organization-and-investigation-process-for-documents-submitted-to-the-ministry-of-justice-for-investigation-directive-no-910-2014/",
+    "featured_media": 33403,
+    "modified": "2025-05-08T10:15:59"
+  },
+  "paths": {
+    "dir": "directives/2022/9374-directive-on-the-organization-and-investigation-process-for",
+    "pdf": "directives/2022/9374-directive-on-the-organization-and-investigation-process-for/source.pdf",
+    "metadata": "directives/2022/9374-directive-on-the-organization-and-investigation-process-for/metadata.json",
+    "text": "directives/2022/9374-directive-on-the-organization-and-investigation-process-for/text.txt",
+    "content": "directives/2022/9374-directive-on-the-organization-and-investigation-process-for/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:50.292Z",
+  "content": {
+    "file": "directives/2022/9374-directive-on-the-organization-and-investigation-process-for/content.txt",
+    "chars": 638
+  }
+}

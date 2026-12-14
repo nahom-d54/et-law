@@ -1,0 +1,60 @@
+{
+  "id": 41321,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Pharmaceutical and Supply Service Pharmaceutical Committed Demand and Supply System",
+    "am": "በኢትዮጵያ መድኃኒት አቅራቢ አገልግሎት የቅድሚያ ውል የሚገባበት የመድኃኒት አቅርቦት ሥርዓት አፈጻጸም መመሪያ"
+  },
+  "document_number": "Directive No 1120/2025",
+  "date": "2026-02-06",
+  "date_ethiopian": "ታህሳስ 10÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-pharmaceutical-and-supply-service-pharmaceutical-committed-demand-and-supply-sytem-directive-no-1120-2025/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-pharmaceutical-and-supply-service-pharmaceutical-committed-demand-and-supply-sytem-directive-no-1120-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1120_Pharmaceutical_Committed_Demand_and_Supply_Sytem_Directive.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1120_Pharmaceutical_Committed_Demand_and_Supply_Sytem_Directive.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41321-ethiopian-pharmaceutical-and-supply-service-pharmaceutical-c/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 245670,
+    "sha256": "1e8a21a87718be5b73fb83e38378ad71b19e09a0d1044aa5ac231fc738851e1e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41321,
+    "path": "/directives/ethiopian-pharmaceutical-and-supply-service-pharmaceutical-committed-demand-and-supply-sytem-directive-no-1120-2025/",
+    "featured_media": 41333,
+    "modified": "2026-02-06T10:57:55"
+  },
+  "paths": {
+    "dir": "directives/2026/41321-ethiopian-pharmaceutical-and-supply-service-pharmaceutical-c",
+    "pdf": "directives/2026/41321-ethiopian-pharmaceutical-and-supply-service-pharmaceutical-c/source.pdf",
+    "metadata": "directives/2026/41321-ethiopian-pharmaceutical-and-supply-service-pharmaceutical-c/metadata.json",
+    "text": "directives/2026/41321-ethiopian-pharmaceutical-and-supply-service-pharmaceutical-c/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:33.914Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 40266,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Certification of Competence and Work Permit Issued to entities engaged in providing Solid Waste Service Directive",
+    "am": "በአዲስ አበባ ከተማ አስተዳደር የደረቅ ቆሻሻ አገልግሎት ሰጪ አካላት የብቃት ማረጋገጫ እና የስራ ፈቃድ አሰጣጥ አፈጻጸም መመሪያ"
+  },
+  "document_number": "Directive No.167/2025",
+  "date": "2026-01-12",
+  "date_ethiopian": "መጋቢት 19 ፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-certification-of-competence-and-work-permit-issued-to-entities-engaged-in-providing-solid-waste-service-directive-no-167-2025/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-certification-of-competence-and-work-permit-issued-to-entities-engaged-in-providing-solid-waste-service-directive-no-167-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/167_2017_%E1%89%A0%E1%8A%A0%E1%8B%B2%E1%88%B5_%E1%8A%A0%E1%89%A0%E1%89%A3_%E1%8A%A8%E1%89%B0%E1%88%9B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%8B%A8%E1%8B%B0%E1%88%A8%E1%89%85_%E1%89%86%E1%88%BB%E1%88%BB_%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B5_%E1%88%B0%E1%8C%AA_%E1%8A%A0%E1%8A%AB%E1%88%8B%E1%89%B5_%E1%8B%A8%E1%89%A5%E1%89%83%E1%89%B5_%E1%88%9B%E1%88%A8%E1%8C%8B%E1%8C%88%E1%8C%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environmental Law & Regulations",
+      "Environmental Management",
+      "Environmental Protection & Sustainability"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4580,
+      4957,
+      4476,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/167_2017_%E1%89%A0%E1%8A%A0%E1%8B%B2%E1%88%B5_%E1%8A%A0%E1%89%A0%E1%89%A3_%E1%8A%A8%E1%89%B0%E1%88%9B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%8B%A8%E1%8B%B0%E1%88%A8%E1%89%85_%E1%89%86%E1%88%BB%E1%88%BB_%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B5_%E1%88%B0%E1%8C%AA_%E1%8A%A0%E1%8A%AB%E1%88%8B%E1%89%B5_%E1%8B%A8%E1%89%A5%E1%89%83%E1%89%B5_%E1%88%9B%E1%88%A8%E1%8C%8B%E1%8C%88%E1%8C%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40266-addis-ababa-city-administration-certification-of-competence/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 159448,
+    "sha256": "d7962c6b1cea5c3531eda04e184d70984fe407ab29c5d84c3c50c659d97fb8e4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40266,
+    "path": "/directives/addis-ababa-city-administration-certification-of-competence-and-work-permit-issued-to-entities-engaged-in-providing-solid-waste-service-directive-no-167-2025/",
+    "featured_media": 40270,
+    "modified": "2026-10-01T17:07:37"
+  },
+  "paths": {
+    "dir": "directives/2026/40266-addis-ababa-city-administration-certification-of-competence",
+    "pdf": "directives/2026/40266-addis-ababa-city-administration-certification-of-competence/source.pdf",
+    "metadata": "directives/2026/40266-addis-ababa-city-administration-certification-of-competence/metadata.json",
+    "text": "directives/2026/40266-addis-ababa-city-administration-certification-of-competence/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:44.473Z"
+}

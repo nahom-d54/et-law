@@ -1,0 +1,66 @@
+{
+  "id": 1910,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing and Management of User Rights of Plant Species Registered by Government Research Institutions (Directive No. 1025/2017)",
+    "am": "በመንግስት የምርምር ተቋማት የተመዘገቡ የዕፅዋት ዝርያዎች የተጠቃሚነት መብት ፈቃድ አሰጣጥና አስተዳደር መመሪያ ቁጥር 1025/2017"
+  },
+  "document_number": "1025/2017",
+  "date": "2024-10-08",
+  "date_ethiopian": "መስከረም 28፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-and-management-of-user-rights-of-plant-species-registered-by-government-research-institutions-directive-no-1025-2017/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-and-management-of-user-rights-of-plant-species-registered-by-government-research-institutions-directive-no-1025-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/10/Licensing-and-Management-of-User-Rights-of-Plant-Species-Registered-by-Government-Research-Institutions-Directive-No.-1025-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture",
+      "Intellectual Property (Patents, Trademarks, Copyrights)"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4217,
+      4489,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/10/Licensing-and-Management-of-User-Rights-of-Plant-Species-Registered-by-Government-Research-Institutions-Directive-No.-1025-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1910-licensing-and-management-of-user-rights-of-plant-species-reg/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 139843,
+    "sha256": "b45a878835ffe31d127ab536043dd21db61d7ba1829ee8a4a2016e3b92e193c8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1910,
+    "path": "/directives/licensing-and-management-of-user-rights-of-plant-species-registered-by-government-research-institutions-directive-no-1025-2017/",
+    "featured_media": 13493,
+    "modified": "2025-04-04T03:22:34"
+  },
+  "paths": {
+    "dir": "directives/2024/1910-licensing-and-management-of-user-rights-of-plant-species-reg",
+    "pdf": "directives/2024/1910-licensing-and-management-of-user-rights-of-plant-species-reg/source.pdf",
+    "metadata": "directives/2024/1910-licensing-and-management-of-user-rights-of-plant-species-reg/metadata.json",
+    "text": "directives/2024/1910-licensing-and-management-of-user-rights-of-plant-species-reg/text.txt",
+    "content": "directives/2024/1910-licensing-and-management-of-user-rights-of-plant-species-reg/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:20.000Z",
+  "content": {
+    "file": "directives/2024/1910-licensing-and-management-of-user-rights-of-plant-species-reg/content.txt",
+    "chars": 529
+  }
+}

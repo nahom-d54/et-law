@@ -1,0 +1,62 @@
+{
+  "id": 41286,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Internship Directive for the Higher Education, Technical and Vocational Training, Research Institutions, and Industry Linkage",
+    "am": "የከፍተኛ ትምህርት፣ የቴክኒክና ሙያ ሥልጠና፣ የምርምር ተቋማት እና የኢንደስትሪ ትስስር የኢንተርንሸፕ መመሪያ"
+  },
+  "document_number": "Directive No. 1076/2025",
+  "date": "2026-02-04",
+  "date_ethiopian": "ግንቦት 21፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/internship-directive-for-the-higher-education-technical-and-vocational-training-research-institutions-and-industry-linkage/",
+    "canonical": "https://justice.gov.et/am/directives/internship-directive-for-the-higher-education-technical-and-vocational-training-research-institutions-and-industry-linkage/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1076-%E1%8B%A8%E1%8A%A8%E1%8D%8D%E1%89%B0%E1%8A%9B-%E1%89%B5%E1%88%9D%E1%88%85%E1%88%AD%E1%89%B5%E1%8D%A3-%E1%8B%A8%E1%89%B4%E1%8A%AD%E1%8A%92%E1%8A%AD%E1%8A%93-%E1%88%99%E1%8B%AB-%E1%88%A5%E1%88%8D%E1%8C%A0%E1%8A%93%E1%8D%A3-%E1%8B%A8%E1%88%9D%E1%88%AD%E1%88%9D%E1%88%AD-%E1%89%B0%E1%89%8B%E1%88%9B%E1%89%B5-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%8A%A2%E1%8A%95%E1%8B%B1%E1%88%B5%E1%89%B5%E1%88%AA-%E1%89%B5%E1%88%B5%E1%88%B5%E1%88%AD-%E1%8B%A8%E1%8A%A2%E1%8A%95%E1%89%B0%E1%88%AD%E1%8A%95%E1%88%BD%E1%8D%95-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1076-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education",
+      "Education & Training"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4205,
+      4590,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1076-%E1%8B%A8%E1%8A%A8%E1%8D%8D%E1%89%B0%E1%8A%9B-%E1%89%B5%E1%88%9D%E1%88%85%E1%88%AD%E1%89%B5%E1%8D%A3-%E1%8B%A8%E1%89%B4%E1%8A%AD%E1%8A%92%E1%8A%AD%E1%8A%93-%E1%88%99%E1%8B%AB-%E1%88%A5%E1%88%8D%E1%8C%A0%E1%8A%93%E1%8D%A3-%E1%8B%A8%E1%88%9D%E1%88%AD%E1%88%9D%E1%88%AD-%E1%89%B0%E1%89%8B%E1%88%9B%E1%89%B5-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%8A%A2%E1%8A%95%E1%8B%B1%E1%88%B5%E1%89%B5%E1%88%AA-%E1%89%B5%E1%88%B5%E1%88%B5%E1%88%AD-%E1%8B%A8%E1%8A%A2%E1%8A%95%E1%89%B0%E1%88%AD%E1%8A%95%E1%88%BD%E1%8D%95-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1076-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41286-internship-directive-for-the-higher-education-technical-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1216448,
+    "sha256": "1bbe984369d6bb5e872ae5a32fa0d979ed489bf7bda56841a1dd12f5cb4387ee"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41286,
+    "path": "/directives/internship-directive-for-the-higher-education-technical-and-vocational-training-research-institutions-and-industry-linkage/",
+    "featured_media": 41288,
+    "modified": "2026-03-10T09:25:51"
+  },
+  "paths": {
+    "dir": "directives/2026/41286-internship-directive-for-the-higher-education-technical-and",
+    "pdf": "directives/2026/41286-internship-directive-for-the-higher-education-technical-and/source.pdf",
+    "metadata": "directives/2026/41286-internship-directive-for-the-higher-education-technical-and/metadata.json",
+    "text": "directives/2026/41286-internship-directive-for-the-higher-education-technical-and/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:31.805Z"
+}

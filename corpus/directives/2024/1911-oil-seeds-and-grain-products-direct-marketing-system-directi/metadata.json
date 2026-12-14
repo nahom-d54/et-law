@@ -1,0 +1,64 @@
+{
+  "id": 1911,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Oil-seeds and Grain Products Direct Marketing System Directive No. 1026/2017",
+    "am": "የቅባት እህሎች እና የጥራጥሬ ምርቶች የቀጥታ ግብይት ለመወሰን የወጣ መመሪያ ቁጥር 1026/2017"
+  },
+  "document_number": "1026/2017",
+  "date": "2024-10-09",
+  "date_ethiopian": "መስከረም 29፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/oil-seeds-and-grain-products-direct-marketing-system-directive-no-1026-2017/",
+    "canonical": "https://justice.gov.et/am/directives/oil-seeds-and-grain-products-direct-marketing-system-directive-no-1026-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/10/Oil-seeds-and-Grain-Products-Direct-Marketing-System-Directive-No.-1026-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/10/Oil-seeds-and-Grain-Products-Direct-Marketing-System-Directive-No.-1026-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1911-oil-seeds-and-grain-products-direct-marketing-system-directi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 448201,
+    "sha256": "24e6b5f1631fe0163b0b51b6898ba3c7773379245d71839272cd1e85d56ba6c9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1911,
+    "path": "/directives/oil-seeds-and-grain-products-direct-marketing-system-directive-no-1026-2017/",
+    "featured_media": 13491,
+    "modified": "2025-04-04T03:22:42"
+  },
+  "paths": {
+    "dir": "directives/2024/1911-oil-seeds-and-grain-products-direct-marketing-system-directi",
+    "pdf": "directives/2024/1911-oil-seeds-and-grain-products-direct-marketing-system-directi/source.pdf",
+    "metadata": "directives/2024/1911-oil-seeds-and-grain-products-direct-marketing-system-directi/metadata.json",
+    "text": "directives/2024/1911-oil-seeds-and-grain-products-direct-marketing-system-directi/text.txt",
+    "content": "directives/2024/1911-oil-seeds-and-grain-products-direct-marketing-system-directi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:21.347Z",
+  "content": {
+    "file": "directives/2024/1911-oil-seeds-and-grain-products-direct-marketing-system-directi/content.txt",
+    "chars": 476
+  }
+}

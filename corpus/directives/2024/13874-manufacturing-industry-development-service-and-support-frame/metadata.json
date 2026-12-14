@@ -1,0 +1,64 @@
+{
+  "id": 13874,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Manufacturing Industry Development Service and Support Framework Directive No. 152/2016",
+    "am": "የአምራች ኢንዱስትሪ ልማት የአገልግሎትና ድጋፍ ማዕቀፍ መመሪያ ቁጥር 152 /2016"
+  },
+  "document_number": "152/2016",
+  "date": "2024-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/manufacturing-industry-development-service-and-support-framework-directive-no-152-2016/",
+    "canonical": "https://justice.gov.et/am/directives/manufacturing-industry-development-service-and-support-framework-directive-no-152-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/Manufacturing-Industry-Development-Service-and-Support-Framework-Directive-No.-152-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Industry & Manufacturing"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4773,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/Manufacturing-Industry-Development-Service-and-Support-Framework-Directive-No.-152-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/13874-manufacturing-industry-development-service-and-support-frame/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 575356,
+    "sha256": "d12bb60bbf2627f16e9dd5dc13bb545123943e15a3fcab1da27255f0d42df3a9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13874,
+    "path": "/directives/manufacturing-industry-development-service-and-support-framework-directive-no-152-2016/",
+    "featured_media": 13875,
+    "modified": "2025-04-29T00:49:14"
+  },
+  "paths": {
+    "dir": "directives/2024/13874-manufacturing-industry-development-service-and-support-frame",
+    "pdf": "directives/2024/13874-manufacturing-industry-development-service-and-support-frame/source.pdf",
+    "metadata": "directives/2024/13874-manufacturing-industry-development-service-and-support-frame/metadata.json",
+    "text": "directives/2024/13874-manufacturing-industry-development-service-and-support-frame/text.txt",
+    "content": "directives/2024/13874-manufacturing-industry-development-service-and-support-frame/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:57.144Z",
+  "content": {
+    "file": "directives/2024/13874-manufacturing-industry-development-service-and-support-frame/content.txt",
+    "chars": 1081
+  }
+}

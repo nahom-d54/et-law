@@ -1,0 +1,64 @@
+{
+  "id": 9425,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Institutional, Management and Academic Staff Performance Evaluation Directive No. 918/2014",
+    "am": "የተቋማት፣ የአመራር እና የአካዳሚክ ሠራተኞች የሥራ አፈፃፀም ምዘና መመሪያ ቁጥር 918/2014"
+  },
+  "document_number": "918/2014",
+  "date": "2022-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/institutional-management-and-academic-staff-performance-evaluation-directive-no-918-2014/",
+    "canonical": "https://justice.gov.et/am/directives/institutional-management-and-academic-staff-performance-evaluation-directive-no-918-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/07/Institutional-Management-and-Academic-Staff-Performance-Evaluation-Directive-No.-918-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/07/Institutional-Management-and-Academic-Staff-Performance-Evaluation-Directive-No.-918-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9425-institutional-management-and-academic-staff-performance-eval/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1084000,
+    "sha256": "7b82759fe3a2feb5019b1d69a07c7e82f42bea5d8fbf49e8cae19eafc5918b26"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9425,
+    "path": "/directives/institutional-management-and-academic-staff-performance-evaluation-directive-no-918-2014/",
+    "featured_media": 33411,
+    "modified": "2025-05-08T13:46:43"
+  },
+  "paths": {
+    "dir": "directives/2022/9425-institutional-management-and-academic-staff-performance-eval",
+    "pdf": "directives/2022/9425-institutional-management-and-academic-staff-performance-eval/source.pdf",
+    "metadata": "directives/2022/9425-institutional-management-and-academic-staff-performance-eval/metadata.json",
+    "text": "directives/2022/9425-institutional-management-and-academic-staff-performance-eval/text.txt",
+    "content": "directives/2022/9425-institutional-management-and-academic-staff-performance-eval/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:54.172Z",
+  "content": {
+    "file": "directives/2022/9425-institutional-management-and-academic-staff-performance-eval/content.txt",
+    "chars": 893
+  }
+}

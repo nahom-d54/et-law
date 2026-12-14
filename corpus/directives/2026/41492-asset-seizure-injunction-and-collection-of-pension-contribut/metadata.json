@@ -1,0 +1,62 @@
+{
+  "id": 41492,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Asset seizure, injunction and collection of pension contribution debt from private organizations that failed to pay pension contribution Directive",
+    "am": "የጡረታ መዋጮ የመክፈል ግዴታቸውን ያልተወጡ የግል ድርጅቶች ሀብት የሚከበርበት፣የሚያዝበት እና ዕዳ የሚሰበሰብበት አፈጻጸም መመሪያ"
+  },
+  "document_number": "Directive No. 1086/2025",
+  "date": "2026-02-10",
+  "date_ethiopian": "ግንቦት 25፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/asset-seizure-injunction-and-collection-of-pension-contribution-debt-from-private-organizations-that-failed-to-pay-pension-contribution-directive-2/",
+    "canonical": "https://justice.gov.et/am/directives/asset-seizure-injunction-and-collection-of-pension-contribution-debt-from-private-organizations-that-failed-to-pay-pension-contribution-directive-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1086-Directive-for-Asset-seizure-injunction-and-collection-of-pension-contribution-debt-from-private-organizations-No.-1086-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment",
+      "Social Security & Pensions"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4455,
+      4483,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1086-Directive-for-Asset-seizure-injunction-and-collection-of-pension-contribution-debt-from-private-organizations-No.-1086-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41492-asset-seizure-injunction-and-collection-of-pension-contribut/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 422616,
+    "sha256": "7a72fbd9fe201278aaea5726ddc432ab6b780647c312d793f075831558301815"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41492,
+    "path": "/directives/asset-seizure-injunction-and-collection-of-pension-contribution-debt-from-private-organizations-that-failed-to-pay-pension-contribution-directive-2/",
+    "featured_media": 41502,
+    "modified": "2026-03-10T11:47:28"
+  },
+  "paths": {
+    "dir": "directives/2026/41492-asset-seizure-injunction-and-collection-of-pension-contribut",
+    "pdf": "directives/2026/41492-asset-seizure-injunction-and-collection-of-pension-contribut/source.pdf",
+    "metadata": "directives/2026/41492-asset-seizure-injunction-and-collection-of-pension-contribut/metadata.json",
+    "text": "directives/2026/41492-asset-seizure-injunction-and-collection-of-pension-contribut/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:07.732Z"
+}

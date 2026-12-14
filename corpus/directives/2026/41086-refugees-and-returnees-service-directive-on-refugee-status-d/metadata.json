@@ -1,0 +1,57 @@
+{
+  "id": 41086,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Refugees and Returnees Service Directive on Refugee Status Determination",
+    "am": "የስደተኞችና ተመላሾች አገልግሎት የስደተኝነት እውቅና አወሳሰን መመሪያ"
+  },
+  "document_number": "Directive No 1101/2025",
+  "date": "2026-02-03",
+  "date_ethiopian": "ነሐሴ 08÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/refugees-and-returnees-service-directive-on-refugee-status-determination-no-1101-2025/",
+    "canonical": "https://justice.gov.et/am/directives/refugees-and-returnees-service-directive-on-refugee-status-determination-no-1101-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1101-__Refugee_Status_Determination_Directive_No._1101-20251.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1101-__Refugee_Status_Determination_Directive_No._1101-20251.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41086-refugees-and-returnees-service-directive-on-refugee-status-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 270200,
+    "sha256": "77868ac59c89a14b7068d483cd86d0a6eca10723b1b4e1d95449bd1b9d1d37ac"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41086,
+    "path": "/directives/refugees-and-returnees-service-directive-on-refugee-status-determination-no-1101-2025/",
+    "featured_media": 41095,
+    "modified": "2026-02-03T11:14:32"
+  },
+  "paths": {
+    "dir": "directives/2026/41086-refugees-and-returnees-service-directive-on-refugee-status-d",
+    "pdf": "directives/2026/41086-refugees-and-returnees-service-directive-on-refugee-status-d/source.pdf",
+    "metadata": "directives/2026/41086-refugees-and-returnees-service-directive-on-refugee-status-d/metadata.json",
+    "text": "directives/2026/41086-refugees-and-returnees-service-directive-on-refugee-status-d/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:14.833Z"
+}

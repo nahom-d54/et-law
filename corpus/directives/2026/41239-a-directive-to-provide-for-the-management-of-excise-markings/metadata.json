@@ -1,0 +1,62 @@
+{
+  "id": 41239,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive To Provide For The Management Of Excise Markings",
+    "am": "የኤክሳይዝ ምልክቶች አስተዳደርን ለመደንገግ የወጣ መመሪያ"
+  },
+  "document_number": "Directive No.1072/2025",
+  "date": "2026-02-04",
+  "date_ethiopian": "ግንቦት 18፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-to-provide-for-the-management-of-excise-markings-no-1072-2025/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-to-provide-for-the-management-of-excise-markings-no-1072-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1072-A-directive-to-provide-for-the-management-of-excise-No.-1072-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Intellectual Property (Patents, Trademarks, Copyrights)",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4489,
+      4490,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1072-A-directive-to-provide-for-the-management-of-excise-No.-1072-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41239-a-directive-to-provide-for-the-management-of-excise-markings/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 289419,
+    "sha256": "fc09724794c11650bbf7d9131531ffb76d421c4d0e1100474e5db907c2266d1e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41239,
+    "path": "/directives/a-directive-to-provide-for-the-management-of-excise-markings-no-1072-2025/",
+    "featured_media": 41241,
+    "modified": "2026-02-04T11:46:54"
+  },
+  "paths": {
+    "dir": "directives/2026/41239-a-directive-to-provide-for-the-management-of-excise-markings",
+    "pdf": "directives/2026/41239-a-directive-to-provide-for-the-management-of-excise-markings/source.pdf",
+    "metadata": "directives/2026/41239-a-directive-to-provide-for-the-management-of-excise-markings/metadata.json",
+    "text": "directives/2026/41239-a-directive-to-provide-for-the-management-of-excise-markings/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:28.321Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": 40514,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Workplace Development and Management Implementation System Directive",
+    "am": "የመስሪያ ቦታዎች ልማትና አስተዳደር የአፈጻጸም መመሪያ"
+  },
+  "document_number": "Directive No. 183/2025",
+  "date": "2026-01-14",
+  "date_ethiopian": "ጥቅምት 3፥ 2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/workplace-development-and-management-implementation-system-directive-no-183-2025-2/",
+    "canonical": "https://justice.gov.et/am/directives/workplace-development-and-management-implementation-system-directive-no-183-2025-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/183-%E1%8B%A8%E1%88%98%E1%88%A5%E1%88%AA%E1%8B%AB-%E1%89%A6%E1%89%B3-%E1%88%8D%E1%88%9B%E1%89%B5%E1%8A%93-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-183-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Land Use & Planning"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4570,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/183-%E1%8B%A8%E1%88%98%E1%88%A5%E1%88%AA%E1%8B%AB-%E1%89%A6%E1%89%B3-%E1%88%8D%E1%88%9B%E1%89%B5%E1%8A%93-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-183-2018.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40514-workplace-development-and-management-implementation-system-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 324082,
+    "sha256": "3cbd78f66859e6e794c0184c19674ab7e14c09385bbec2f94bc861a9bca8436a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40514,
+    "path": "/directives/workplace-development-and-management-implementation-system-directive-no-183-2025-2/",
+    "featured_media": 40519,
+    "modified": "2026-03-04T15:46:10"
+  },
+  "paths": {
+    "dir": "directives/2026/40514-workplace-development-and-management-implementation-system-d",
+    "pdf": "directives/2026/40514-workplace-development-and-management-implementation-system-d/source.pdf",
+    "metadata": "directives/2026/40514-workplace-development-and-management-implementation-system-d/metadata.json",
+    "text": "directives/2026/40514-workplace-development-and-management-implementation-system-d/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:58.045Z"
+}

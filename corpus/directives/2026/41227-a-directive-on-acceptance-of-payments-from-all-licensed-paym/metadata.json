@@ -1,0 +1,60 @@
+{
+  "id": 41227,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive on Acceptance of Payments from all Licensed Payment Service Providers by Federal Public Bodies",
+    "am": "የመንግስት መስርያ ቤቶች ፈቃድ ከተሰጣቸው የክፍያ አገልግሎት ሰጪዎች ክፍያ የሚቀበሉበትን ሁኔታ ለመወሰን የወጣ መመሪያ"
+  },
+  "document_number": "Directive No. 1069/2025",
+  "date": "2026-02-04",
+  "date_ethiopian": "ግንቦት 18፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-on-acceptance-of-payments-from-all-licensed-payment-service-providers-by-federal-public-bodies-no-1069-2025/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-on-acceptance-of-payments-from-all-licensed-payment-service-providers-by-federal-public-bodies-no-1069-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1069-%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5-%E1%88%98%E1%88%B5%E1%88%AA%E1%8B%AB-%E1%89%A4%E1%89%B6%E1%89%BD-%E1%8D%88%E1%89%83%E1%8B%B5-%E1%8A%A8%E1%89%B0%E1%88%B0%E1%8C%A3%E1%89%B8%E1%8B%8D-%E1%8B%A8%E1%8A%AD%E1%8D%8D%E1%8B%AB-%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B5-%E1%88%B0%E1%8C%AA%E1%8B%8E%E1%89%BD-%E1%8A%AD%E1%8D%8D%E1%8B%AB-%E1%88%98%E1%89%80%E1%89%A0%E1%88%8D-%E1%8A%A5%E1%8A%95%E1%8B%B2%E1%89%BD%E1%88%89-%E1%88%88%E1%88%9B%E1%8B%B5%E1%88%A8%E1%8C%8D-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1069-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4492,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1069-%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5-%E1%88%98%E1%88%B5%E1%88%AA%E1%8B%AB-%E1%89%A4%E1%89%B6%E1%89%BD-%E1%8D%88%E1%89%83%E1%8B%B5-%E1%8A%A8%E1%89%B0%E1%88%B0%E1%8C%A3%E1%89%B8%E1%8B%8D-%E1%8B%A8%E1%8A%AD%E1%8D%8D%E1%8B%AB-%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B5-%E1%88%B0%E1%8C%AA%E1%8B%8E%E1%89%BD-%E1%8A%AD%E1%8D%8D%E1%8B%AB-%E1%88%98%E1%89%80%E1%89%A0%E1%88%8D-%E1%8A%A5%E1%8A%95%E1%8B%B2%E1%89%BD%E1%88%89-%E1%88%88%E1%88%9B%E1%8B%B5%E1%88%A8%E1%8C%8D-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1069-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41227-a-directive-on-acceptance-of-payments-from-all-licensed-paym/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 245920,
+    "sha256": "5082ac1c924dcbac7726fa56b47582c86c033bb2c8e5e6569e52e606fdcfb218"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41227,
+    "path": "/directives/a-directive-on-acceptance-of-payments-from-all-licensed-payment-service-providers-by-federal-public-bodies-no-1069-2025/",
+    "featured_media": 41229,
+    "modified": "2026-02-04T11:12:55"
+  },
+  "paths": {
+    "dir": "directives/2026/41227-a-directive-on-acceptance-of-payments-from-all-licensed-paym",
+    "pdf": "directives/2026/41227-a-directive-on-acceptance-of-payments-from-all-licensed-paym/source.pdf",
+    "metadata": "directives/2026/41227-a-directive-on-acceptance-of-payments-from-all-licensed-paym/metadata.json",
+    "text": "directives/2026/41227-a-directive-on-acceptance-of-payments-from-all-licensed-paym/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:25.717Z"
+}

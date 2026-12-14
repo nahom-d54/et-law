@@ -1,0 +1,66 @@
+{
+  "id": 1897,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Interbank Money Market Directive (Amended) (Directive No. 1012/2024)",
+    "am": "የኢንተርባንክ ገንዘብ ገበያ መመሪያ (የተሻሻለ) (መመሪያ ቁጥር 1012/2024)"
+  },
+  "document_number": "1012/2024",
+  "date": "2024-08-05",
+  "date_ethiopian": "ህምሌ 29፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/interbank-money-market-directive-amended-directive-no-1012-2024/",
+    "canonical": "https://justice.gov.et/am/directives/interbank-money-market-directive-amended-directive-no-1012-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/08/Interbank-Money-Market-Directive-Amended-Directive-No.-1012-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Financial Markets"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4581,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/08/Interbank-Money-Market-Directive-Amended-Directive-No.-1012-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1897-interbank-money-market-directive-amended-directive-no-1012-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 546920,
+    "sha256": "a461f7f4508723e34fdcfdc0d47ee6688b6e686de707aef62e2e4e01433e84d2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1897,
+    "path": "/directives/interbank-money-market-directive-amended-directive-no-1012-2024/",
+    "featured_media": 13520,
+    "modified": "2025-04-04T03:33:26"
+  },
+  "paths": {
+    "dir": "directives/2024/1897-interbank-money-market-directive-amended-directive-no-1012-2",
+    "pdf": "directives/2024/1897-interbank-money-market-directive-amended-directive-no-1012-2/source.pdf",
+    "metadata": "directives/2024/1897-interbank-money-market-directive-amended-directive-no-1012-2/metadata.json",
+    "text": "directives/2024/1897-interbank-money-market-directive-amended-directive-no-1012-2/text.txt",
+    "content": "directives/2024/1897-interbank-money-market-directive-amended-directive-no-1012-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:13.909Z",
+  "content": {
+    "file": "directives/2024/1897-interbank-money-market-directive-amended-directive-no-1012-2/content.txt",
+    "chars": 1102
+  }
+}

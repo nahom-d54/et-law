@@ -1,0 +1,66 @@
+{
+  "id": 9741,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Manner of Equity Investment by Foreign Nationals of Ethiopian Origin and Organizations in Payment Instrument Issuance & Payment System Operator (Directive No. 860/2021)",
+    "am": "ትውልደ ኢትዮጵያዊ የውጭ ሀገር ዜጎች እና ድርጅቶች በክፍያ መሳሪያ አቅርቦት እና የክፍያ ስርዓት ኦፕሬተር የፍትሃዊነት ኢንቨስትመንት መንገድ (መመሪያ ቁጥር 860/2014)"
+  },
+  "document_number": "860/2021",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/manner-of-equity-investment-by-foreign-nationals-of-ethiopian-origin-and-organizations-in-payment-instrument-issuance-payment-system-operator-directive-no-860-2021/",
+    "canonical": "https://justice.gov.et/am/directives/manner-of-equity-investment-by-foreign-nationals-of-ethiopian-origin-and-organizations-in-payment-instrument-issuance-payment-system-operator-directive-no-860-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Manner-of-Equity-Investment-by-Foreign-Nationals-of-Ethiopian-Origin-and-Organizations-in-Payment-Instrument-Issuance-Payment-System-Operator-Directive-No-860-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Financial Technology (FinTech)"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4768,
+      4567,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Manner-of-Equity-Investment-by-Foreign-Nationals-of-Ethiopian-Origin-and-Organizations-in-Payment-Instrument-Issuance-Payment-System-Operator-Directive-No-860-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9741-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 723950,
+    "sha256": "151e828871d9cb8b46356eee7ae7c649924269d12173bec8716160e7c59df0ef"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9741,
+    "path": "/directives/manner-of-equity-investment-by-foreign-nationals-of-ethiopian-origin-and-organizations-in-payment-instrument-issuance-payment-system-operator-directive-no-860-2021/",
+    "featured_media": 31834,
+    "modified": "2025-05-04T22:31:52"
+  },
+  "paths": {
+    "dir": "directives/2022/9741-manner-of-equity-investment-by-foreign-nationals-of-ethiopia",
+    "pdf": "directives/2022/9741-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/source.pdf",
+    "metadata": "directives/2022/9741-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/metadata.json",
+    "text": "directives/2022/9741-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/text.txt",
+    "content": "directives/2022/9741-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:23.392Z",
+  "content": {
+    "file": "directives/2022/9741-manner-of-equity-investment-by-foreign-nationals-of-ethiopia/content.txt",
+    "chars": 772
+  }
+}

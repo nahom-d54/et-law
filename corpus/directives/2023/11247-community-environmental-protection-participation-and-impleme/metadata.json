@@ -1,0 +1,64 @@
+{
+  "id": 11247,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Community Environmental Protection Participation and Implementation Directive No. 148/2016",
+    "am": "የህብረተሰብ የአካባቢ ጥበቃ ተሳትፎ እና ስምሪት አፈፃፀም መመሪያ ቁጥር 148/2016"
+  },
+  "document_number": "148/2015",
+  "date": "2023-12-11",
+  "date_ethiopian": "ታህሳስ 1፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/community-environmental-protection-participation-and-implementation-directive-no-148-2016/",
+    "canonical": "https://justice.gov.et/am/directives/community-environmental-protection-participation-and-implementation-directive-no-148-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/12/Community-Environmental-Protection-Participation-and-Implementation-Directive-No.-148-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Safety & Security"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4556,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/12/Community-Environmental-Protection-Participation-and-Implementation-Directive-No.-148-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/11247-community-environmental-protection-participation-and-impleme/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 702677,
+    "sha256": "123d4cfe3567a9c5d5b5bf685c77ba861580119b4238258958e8579ff714c3b3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11247,
+    "path": "/directives/community-environmental-protection-participation-and-implementation-directive-no-148-2016/",
+    "featured_media": 11251,
+    "modified": "2025-04-29T00:42:24"
+  },
+  "paths": {
+    "dir": "directives/2023/11247-community-environmental-protection-participation-and-impleme",
+    "pdf": "directives/2023/11247-community-environmental-protection-participation-and-impleme/source.pdf",
+    "metadata": "directives/2023/11247-community-environmental-protection-participation-and-impleme/metadata.json",
+    "text": "directives/2023/11247-community-environmental-protection-participation-and-impleme/text.txt",
+    "content": "directives/2023/11247-community-environmental-protection-participation-and-impleme/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:00.547Z",
+  "content": {
+    "file": "directives/2023/11247-community-environmental-protection-participation-and-impleme/content.txt",
+    "chars": 486
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": 41231,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Excise Tax Management System Directive",
+    "am": "የኤክሳይዝ ታክስ አስተዳደር ስርዓት መመሪያ"
+  },
+  "document_number": "Directive No. 1071/2025",
+  "date": "2026-02-04",
+  "date_ethiopian": "ግንቦት 18፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/excise-tax-management-system-directive-no-1071-2025/",
+    "canonical": "https://justice.gov.et/am/directives/excise-tax-management-system-directive-no-1071-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1071-%E1%8B%A8%E1%8A%A4%E1%8A%AD%E1%88%B3%E1%8B%AD%E1%8B%9D-%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD-%E1%88%B5%E1%88%AD%E1%8A%A0%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1071-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4490,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1071-%E1%8B%A8%E1%8A%A4%E1%8A%AD%E1%88%B3%E1%8B%AD%E1%8B%9D-%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD-%E1%88%B5%E1%88%AD%E1%8A%A0%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1071-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41231-excise-tax-management-system-directive-no-1071-2025/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 691187,
+    "sha256": "44d432676fa294caa78ba53ad9f8ef8ccc9c75cc8af802081b158eebcaad6c8c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41231,
+    "path": "/directives/excise-tax-management-system-directive-no-1071-2025/",
+    "featured_media": 41236,
+    "modified": "2026-02-04T11:31:06"
+  },
+  "paths": {
+    "dir": "directives/2026/41231-excise-tax-management-system-directive-no-1071-2025",
+    "pdf": "directives/2026/41231-excise-tax-management-system-directive-no-1071-2025/source.pdf",
+    "metadata": "directives/2026/41231-excise-tax-management-system-directive-no-1071-2025/metadata.json",
+    "text": "directives/2026/41231-excise-tax-management-system-directive-no-1071-2025/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:27.220Z"
+}

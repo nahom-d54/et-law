@@ -1,0 +1,66 @@
+{
+  "id": 10481,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "General Education Sector School Parent, Student, Teacher Association Organization and Operation Directive No. 993/2016",
+    "am": "የአጠቃላይ ትምህርት ዘርፍ ትምህርት ቤቶች የወላጅ፣ ተማሪ፣ መምህር ህብረት አደረጃጀትና አሰራር መመሪያ ቁጥር 993/2016"
+  },
+  "document_number": "993/2016",
+  "date": "2024-03-08",
+  "date_ethiopian": "የካቲት 29፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/general-education-sector-school-parent-student-teacher-association-organization-and-operation-directive-no-993-2016/",
+    "canonical": "https://justice.gov.et/am/directives/general-education-sector-school-parent-student-teacher-association-organization-and-operation-directive-no-993-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/03/General-Education-Sector-School-Parent-Student-Teacher-Association-Organization-and-Operation-Directive-No.-993-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/03/General-Education-Sector-School-Parent-Student-Teacher-Association-Organization-and-Operation-Directive-No.-993-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10481-general-education-sector-school-parent-student-teacher-assoc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 388604,
+    "sha256": "f05c67c9cefc332eca2d0668ecb950cb7713497182e4d9b0099de1736df3d5a1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10481,
+    "path": "/directives/general-education-sector-school-parent-student-teacher-association-organization-and-operation-directive-no-993-2016/",
+    "featured_media": 33868,
+    "modified": "2025-05-11T11:38:53"
+  },
+  "paths": {
+    "dir": "directives/2024/10481-general-education-sector-school-parent-student-teacher-assoc",
+    "pdf": "directives/2024/10481-general-education-sector-school-parent-student-teacher-assoc/source.pdf",
+    "metadata": "directives/2024/10481-general-education-sector-school-parent-student-teacher-assoc/metadata.json",
+    "text": "directives/2024/10481-general-education-sector-school-parent-student-teacher-assoc/text.txt",
+    "content": "directives/2024/10481-general-education-sector-school-parent-student-teacher-assoc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:54.915Z",
+  "content": {
+    "file": "directives/2024/10481-general-education-sector-school-parent-student-teacher-assoc/content.txt",
+    "chars": 874
+  }
+}

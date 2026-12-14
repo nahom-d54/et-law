@@ -1,0 +1,66 @@
+{
+  "id": 1894,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing, Procedures and Controls of Documentary Investors, Related Contracts and Decentralized Tabletop Markets (Directive No. 1009/2016)",
+    "am": "የሰነደ-ሙዓለ ንዋዮች፣ የተዛማጅ ውሎች እና ያልተማከለ የጠረጴዛ ዙሪያ ገበያዎች የፈቃድ አሰጣጥ፣ የአሰራር እና የቁጥጥር መመሪያ ቁጥር 1009/2016"
+  },
+  "document_number": "1009/2016",
+  "date": "2024-07-12",
+  "date_ethiopian": "ሐምሌ 5፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-procedures-and-controls-of-documentary-investors-related-contracts-and-decentralized-tabletop-markets-directive-no-1009-2016/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-procedures-and-controls-of-documentary-investors-related-contracts-and-decentralized-tabletop-markets-directive-no-1009-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/07/Licensing-Procedures-and-Controls-of-Documentary-Investors-Related-Contracts-and-Decentralized-Tabletop-Markets-Directive-No.-1009-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Markets",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4581,
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/07/Licensing-Procedures-and-Controls-of-Documentary-Investors-Related-Contracts-and-Decentralized-Tabletop-Markets-Directive-No.-1009-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1894-licensing-procedures-and-controls-of-documentary-investors-r/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 456729,
+    "sha256": "e4a51637001d3bb473cb7ba4a07d1f11b85a0d40fc7d272d0fbe5788dfec535b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1894,
+    "path": "/directives/licensing-procedures-and-controls-of-documentary-investors-related-contracts-and-decentralized-tabletop-markets-directive-no-1009-2016/",
+    "featured_media": 13532,
+    "modified": "2025-04-22T15:45:42"
+  },
+  "paths": {
+    "dir": "directives/2024/1894-licensing-procedures-and-controls-of-documentary-investors-r",
+    "pdf": "directives/2024/1894-licensing-procedures-and-controls-of-documentary-investors-r/source.pdf",
+    "metadata": "directives/2024/1894-licensing-procedures-and-controls-of-documentary-investors-r/metadata.json",
+    "text": "directives/2024/1894-licensing-procedures-and-controls-of-documentary-investors-r/text.txt",
+    "content": "directives/2024/1894-licensing-procedures-and-controls-of-documentary-investors-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:11.043Z",
+  "content": {
+    "file": "directives/2024/1894-licensing-procedures-and-controls-of-documentary-investors-r/content.txt",
+    "chars": 501
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 9492,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for Licensing Service Providers Established in Wildlife Sanctuaries (Directive No. 854/2014)",
+    "am": "በዱር እንስሳት ጥበቃ ቦታዎች የሚቋቋሙ አገልግሎት ሰጪ ተቋማት ፈቃድ አሰጣጥ መመሪያ ቁጥር 854/2014"
+  },
+  "document_number": "854/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-licensing-service-providers-established-in-wildlife-sanctuaries-directive-no-854-2014/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-licensing-service-providers-established-in-wildlife-sanctuaries-directive-no-854-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Guidelines-for-Licensing-Service-Providers-Established-in-Wildlife-Sanctuaries-Directive-No.-854-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Forestry & Wildlife Conservation",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4477,
+      37616,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Guidelines-for-Licensing-Service-Providers-Established-in-Wildlife-Sanctuaries-Directive-No.-854-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9492-guidelines-for-licensing-service-providers-established-in-wi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 720858,
+    "sha256": "c481dfbbde8aaa31543318b7bcfe93123250142f2e98cbe27d384881fad51e52"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9492,
+    "path": "/directives/guidelines-for-licensing-service-providers-established-in-wildlife-sanctuaries-directive-no-854-2014/",
+    "featured_media": 31822,
+    "modified": "2025-05-04T22:15:52"
+  },
+  "paths": {
+    "dir": "directives/2022/9492-guidelines-for-licensing-service-providers-established-in-wi",
+    "pdf": "directives/2022/9492-guidelines-for-licensing-service-providers-established-in-wi/source.pdf",
+    "metadata": "directives/2022/9492-guidelines-for-licensing-service-providers-established-in-wi/metadata.json",
+    "text": "directives/2022/9492-guidelines-for-licensing-service-providers-established-in-wi/text.txt",
+    "content": "directives/2022/9492-guidelines-for-licensing-service-providers-established-in-wi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:19.319Z",
+  "content": {
+    "file": "directives/2022/9492-guidelines-for-licensing-service-providers-established-in-wi/content.txt",
+    "chars": 688
+  }
+}

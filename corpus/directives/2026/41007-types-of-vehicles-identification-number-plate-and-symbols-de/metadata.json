@@ -1,0 +1,64 @@
+{
+  "id": 41007,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Types of Vehicles Identification Number Plate and Symbols Determination and Service Delivery Directive",
+    "am": "የተሽከርካሪዎች የመለያ ቁጥር ሠሌዳ ዓይነቶችና ምልክቶች መወሰኛ እና የአገልግሎት አሰጣጥ መመሪያ"
+  },
+  "document_number": "Directive No. 1050/2025",
+  "date": "2026-01-28",
+  "date_ethiopian": "መጋቢት 22፥ 2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/types-of-vehicles-identification-number-plate-and-symbols-determination-and-service-delivery-directive-no-1050-2025/",
+    "canonical": "https://justice.gov.et/am/directives/types-of-vehicles-identification-number-plate-and-symbols-determination-and-service-delivery-directive-no-1050-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/1050-%E1%8B%A8%E1%89%B0%E1%88%BD%E1%8A%A8%E1%88%AD%E1%8A%AB%E1%88%AA%E1%8B%8E%E1%89%BD-%E1%8B%A8%E1%88%98%E1%88%88%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-%E1%88%A0%E1%88%8C%E1%8B%B3-%E1%8B%93%E1%8B%AD%E1%8A%90%E1%89%B6%E1%89%BD%E1%8A%93-%E1%88%9D%E1%88%8D%E1%8A%AD%E1%89%B6%E1%89%BD-%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%9B-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B5-%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1050-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public and Private Transportation",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      37520,
+      4553,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/1050-%E1%8B%A8%E1%89%B0%E1%88%BD%E1%8A%A8%E1%88%AD%E1%8A%AB%E1%88%AA%E1%8B%8E%E1%89%BD-%E1%8B%A8%E1%88%98%E1%88%88%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-%E1%88%A0%E1%88%8C%E1%8B%B3-%E1%8B%93%E1%8B%AD%E1%8A%90%E1%89%B6%E1%89%BD%E1%8A%93-%E1%88%9D%E1%88%8D%E1%8A%AD%E1%89%B6%E1%89%BD-%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%9B-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B5-%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1050-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41007-types-of-vehicles-identification-number-plate-and-symbols-de/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 514761,
+    "sha256": "ea2ec259a1a409811c9ba6288cf54b515a7a49c4d793157539df4afae8b631a7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41007,
+    "path": "/directives/types-of-vehicles-identification-number-plate-and-symbols-determination-and-service-delivery-directive-no-1050-2025/",
+    "featured_media": 41010,
+    "modified": "2026-03-06T11:02:26"
+  },
+  "paths": {
+    "dir": "directives/2026/41007-types-of-vehicles-identification-number-plate-and-symbols-de",
+    "pdf": "directives/2026/41007-types-of-vehicles-identification-number-plate-and-symbols-de/source.pdf",
+    "metadata": "directives/2026/41007-types-of-vehicles-identification-number-plate-and-symbols-de/metadata.json",
+    "text": "directives/2026/41007-types-of-vehicles-identification-number-plate-and-symbols-de/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:09.186Z"
+}

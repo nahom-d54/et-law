@@ -1,0 +1,57 @@
+{
+  "id": 40238,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Dire Dawa Administration Public Servants' Guarantee Provision System Directive",
+    "am": "የድሬዳዋ አስተዳደር የመንግስት ሰራተኞች ዋስትና አሰጣጥ ሥርዓት መመሪያ"
+  },
+  "document_number": "Directive No. 16/2025",
+  "date": "2026-01-12",
+  "date_ethiopian": "ግንቦት 12 ፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/dire-dawa-administration-public-servants-guarantee-provision-system-directive-no-16-2025/",
+    "canonical": "https://justice.gov.et/am/directives/dire-dawa-administration-public-servants-guarantee-provision-system-directive-no-16-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/16_2017_%E1%8B%A8%E1%8B%B5%E1%88%AC%E1%8B%B0%E1%8B%8B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5_%E1%88%A0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD_%E1%8B%A8%E1%8B%8B%E1%88%B5%E1%89%B5%E1%8A%93_%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5_%E1%88%A5%E1%88%AD%E1%8B%93%E1%89%B5_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_16_2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Dire Dawa"
+    ],
+    "other": [],
+    "ids": [
+      4566,
+      4549
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/16_2017_%E1%8B%A8%E1%8B%B5%E1%88%AC%E1%8B%B0%E1%8B%8B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5_%E1%88%A0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD_%E1%8B%A8%E1%8B%8B%E1%88%B5%E1%89%B5%E1%8A%93_%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5_%E1%88%A5%E1%88%AD%E1%8B%93%E1%89%B5_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_16_2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40238-dire-dawa-administration-public-servants-guarantee-provision/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 293491,
+    "sha256": "722d508f906dba6cd3cb529aa3236a6e90061ceb42bda5701d0637c1338323e8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40238,
+    "path": "/directives/dire-dawa-administration-public-servants-guarantee-provision-system-directive-no-16-2025/",
+    "featured_media": 40241,
+    "modified": "2026-01-12T10:31:49"
+  },
+  "paths": {
+    "dir": "directives/2026/40238-dire-dawa-administration-public-servants-guarantee-provision",
+    "pdf": "directives/2026/40238-dire-dawa-administration-public-servants-guarantee-provision/source.pdf",
+    "metadata": "directives/2026/40238-dire-dawa-administration-public-servants-guarantee-provision/metadata.json",
+    "text": "directives/2026/40238-dire-dawa-administration-public-servants-guarantee-provision/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:42.193Z"
+}

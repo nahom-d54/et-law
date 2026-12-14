@@ -1,0 +1,66 @@
+{
+  "id": 9513,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Sports Betting Lottery Licensing Directive No. 856/2014",
+    "am": "የስፖርት ውርርድ ሎተሪ ፈቃድ አሰጣጥ መመሪያ ቁጥር 856/2014"
+  },
+  "document_number": "856/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/sports-betting-lottery-licensing-directive-no-856-2014/",
+    "canonical": "https://justice.gov.et/am/directives/sports-betting-lottery-licensing-directive-no-856-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Sports-Betting-Lottery-Licensing-Directive-No.-856-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Licensing & Permits",
+      "Sports & Recreation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37616,
+      4562,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Sports-Betting-Lottery-Licensing-Directive-No.-856-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9513-sports-betting-lottery-licensing-directive-no-856-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 4011331,
+    "sha256": "8ebb37a51b2de2b9239ce3ecc423be5607e05ad3cd0efb92e6438af1112ddc24"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9513,
+    "path": "/directives/sports-betting-lottery-licensing-directive-no-856-2014/",
+    "featured_media": 13856,
+    "modified": "2025-05-04T22:20:56"
+  },
+  "paths": {
+    "dir": "directives/2022/9513-sports-betting-lottery-licensing-directive-no-856-2014",
+    "pdf": "directives/2022/9513-sports-betting-lottery-licensing-directive-no-856-2014/source.pdf",
+    "metadata": "directives/2022/9513-sports-betting-lottery-licensing-directive-no-856-2014/metadata.json",
+    "text": "directives/2022/9513-sports-betting-lottery-licensing-directive-no-856-2014/text.txt",
+    "content": "directives/2022/9513-sports-betting-lottery-licensing-directive-no-856-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:20.977Z",
+  "content": {
+    "file": "directives/2022/9513-sports-betting-lottery-licensing-directive-no-856-2014/content.txt",
+    "chars": 466
+  }
+}

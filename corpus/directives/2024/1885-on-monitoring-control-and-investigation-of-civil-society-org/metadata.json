@@ -1,0 +1,68 @@
+{
+  "id": 1885,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Monitoring, Control, and Investigation of Civil Society Organization (Directive No. 1002/2024)",
+    "am": "ስለሲቪል ማህበረሰብ ድርጅቶች ክትትል፣ ቁጥጥር እና ምርመራ የወጣ መመሪያ ቁጥር 1002/2016"
+  },
+  "document_number": "1002/2016",
+  "date": "2024-04-14",
+  "date_ethiopian": "ሚያዝያ 7፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/on-monitoring-control-and-investigation-of-civil-society-organizations-directive-no-1002-2016/",
+    "canonical": "https://justice.gov.et/am/directives/on-monitoring-control-and-investigation-of-civil-society-organizations-directive-no-1002-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/04/Monitoring-Control-and-Investigation-of-Civil-Society-Organization-Directive-No.-10022024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Civil Society",
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      5049,
+      4770,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/04/Monitoring-Control-and-Investigation-of-Civil-Society-Organization-Directive-No.-10022024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1885-on-monitoring-control-and-investigation-of-civil-society-org/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 443345,
+    "sha256": "429160f401ca767efb09f07cf225813a9ecafda3bd540c07463593b44b7204fe"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1885,
+    "path": "/directives/on-monitoring-control-and-investigation-of-civil-society-organizations-directive-no-1002-2016/",
+    "featured_media": 33882,
+    "modified": "2025-05-11T12:03:57"
+  },
+  "paths": {
+    "dir": "directives/2024/1885-on-monitoring-control-and-investigation-of-civil-society-org",
+    "pdf": "directives/2024/1885-on-monitoring-control-and-investigation-of-civil-society-org/source.pdf",
+    "metadata": "directives/2024/1885-on-monitoring-control-and-investigation-of-civil-society-org/metadata.json",
+    "text": "directives/2024/1885-on-monitoring-control-and-investigation-of-civil-society-org/text.txt",
+    "content": "directives/2024/1885-on-monitoring-control-and-investigation-of-civil-society-org/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:04.861Z",
+  "content": {
+    "file": "directives/2024/1885-on-monitoring-control-and-investigation-of-civil-society-org/content.txt",
+    "chars": 1747
+  }
+}

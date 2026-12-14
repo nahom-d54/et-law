@@ -1,0 +1,66 @@
+{
+  "id": 10191,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive to Provide for the Type and Quantity of Vehicles Allowed to Be Imported Duty-Free for Development Projects (Directive No. 942/2015)",
+    "am": "ለልማት ፕሮጀክቶች እንዲውሉ ከቀረጥ ነፃ ወደ ሀገር የሚገቡ ተሽከርካሪዎችን ዓይነትና ብዛት ለመወሰን የወጣ መመሪያ ቁጥር 942/2015"
+  },
+  "document_number": "942/2015",
+  "date": "2023-01-17",
+  "date_ethiopian": "ጥር 9፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-to-provide-for-the-type-and-quantity-of-vehicles-allowed-to-be-imported-duty-free-for-development-projects-directive-no-942-2015/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-to-provide-for-the-type-and-quantity-of-vehicles-allowed-to-be-imported-duty-free-for-development-projects-directive-no-942-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/01/A-Directive-to-provide-for-the-Type-and-Quantity-of-Vehicles-allowed-to-be-Imported-Duty-Free-for-Development-Projects-Directive-No.-942-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction & Urban Development",
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4560,
+      4598,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/01/A-Directive-to-provide-for-the-Type-and-Quantity-of-Vehicles-allowed-to-be-Imported-Duty-Free-for-Development-Projects-Directive-No.-942-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/10191-a-directive-to-provide-for-the-type-and-quantity-of-vehicles/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 893159,
+    "sha256": "ab9248a7d843364a99ff17e415aa73fe10204f33015a97990a4eb561a17d57c5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10191,
+    "path": "/directives/a-directive-to-provide-for-the-type-and-quantity-of-vehicles-allowed-to-be-imported-duty-free-for-development-projects-directive-no-942-2015/",
+    "featured_media": 33448,
+    "modified": "2025-05-09T09:30:44"
+  },
+  "paths": {
+    "dir": "directives/2023/10191-a-directive-to-provide-for-the-type-and-quantity-of-vehicles",
+    "pdf": "directives/2023/10191-a-directive-to-provide-for-the-type-and-quantity-of-vehicles/source.pdf",
+    "metadata": "directives/2023/10191-a-directive-to-provide-for-the-type-and-quantity-of-vehicles/metadata.json",
+    "text": "directives/2023/10191-a-directive-to-provide-for-the-type-and-quantity-of-vehicles/text.txt",
+    "content": "directives/2023/10191-a-directive-to-provide-for-the-type-and-quantity-of-vehicles/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:44.400Z",
+  "content": {
+    "file": "directives/2023/10191-a-directive-to-provide-for-the-type-and-quantity-of-vehicles/content.txt",
+    "chars": 150
+  }
+}

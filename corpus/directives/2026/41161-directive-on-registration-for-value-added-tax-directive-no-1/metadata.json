@@ -1,0 +1,62 @@
+{
+  "id": 41161,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on Registration for Value Added Tax",
+    "am": "ለተጨማሪ እሴት ታክስ ስለመመዝገብ የወጣ መመሪያ"
+  },
+  "document_number": "DIRECTIVE No. 1104/202",
+  "date": "2026-02-03",
+  "date_ethiopian": "ነሐሴ 27÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-registration-for-value-added-tax-directive-no-1104-202/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-registration-for-value-added-tax-directive-no-1104-202/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1104-%E1%88%88%E1%89%B0%E1%8C%A8%E1%88%9B%E1%88%AA-%E1%8A%A5%E1%88%B4%E1%89%B5-%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%88%B5%E1%88%88%E1%88%98%E1%88%98%E1%8B%9D%E1%8C%88%E1%89%A5-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1104-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Commercial & Business",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4453,
+      4490,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1104-%E1%88%88%E1%89%B0%E1%8C%A8%E1%88%9B%E1%88%AA-%E1%8A%A5%E1%88%B4%E1%89%B5-%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%88%B5%E1%88%88%E1%88%98%E1%88%98%E1%8B%9D%E1%8C%88%E1%89%A5-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1104-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41161-directive-on-registration-for-value-added-tax-directive-no-1/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 265844,
+    "sha256": "96911962536e2660f8dda01647ba83bf9d76152f05e8d13ac53cdcb9d201f1f5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41161,
+    "path": "/directives/directive-on-registration-for-value-added-tax-directive-no-1104-202/",
+    "featured_media": 41163,
+    "modified": "2026-02-03T15:13:54"
+  },
+  "paths": {
+    "dir": "directives/2026/41161-directive-on-registration-for-value-added-tax-directive-no-1",
+    "pdf": "directives/2026/41161-directive-on-registration-for-value-added-tax-directive-no-1/source.pdf",
+    "metadata": "directives/2026/41161-directive-on-registration-for-value-added-tax-directive-no-1/metadata.json",
+    "text": "directives/2026/41161-directive-on-registration-for-value-added-tax-directive-no-1/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:19.375Z"
+}

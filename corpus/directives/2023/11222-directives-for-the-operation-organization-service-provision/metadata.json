@@ -1,0 +1,64 @@
+{
+  "id": 11222,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directives for the Operation, Organization, Service Provision, and Discipline of Three- and Four-Wheeled Motor Vehicles (Commonly Known as Bajajs) (Directive No. 142/2015)",
+    "am": "የባስሦስት እና ባስአራት እግር ባስሞተር ተሽከርካሪዎች (በተለምዶ ባጃጅ ተብሰው የሚጠሩ) የአሠራር፣ የአደረጃጀት፣ የአገልግሎት አሰጣጥና የዲሲፕሲን አፈፃፀም መመሪያ ቁጥር 142/2015"
+  },
+  "document_number": "142/2015",
+  "date": "2023-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directives-for-the-operation-organization-service-provision-and-discipline-of-three-and-four-wheeled-motor-vehicles-commonly-known-as-bajajs-directive-no-142-2015/",
+    "canonical": "https://justice.gov.et/am/directives/directives-for-the-operation-organization-service-provision-and-discipline-of-three-and-four-wheeled-motor-vehicles-commonly-known-as-bajajs-directive-no-142-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Directives-for-the-Operation-Organization-Service-Provision-and-Discipline-of-Three-and-Four-Wheeled-Motor-Vehicles-Commonly-Known-as-Bajajs-Directive-No.-142-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37520,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Directives-for-the-Operation-Organization-Service-Provision-and-Discipline-of-Three-and-Four-Wheeled-Motor-Vehicles-Commonly-Known-as-Bajajs-Directive-No.-142-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/11222-directives-for-the-operation-organization-service-provision/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 589608,
+    "sha256": "695246990b95c81b27a6ffb9575b0518b7169d8744e688678b3edd96ceac7905"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11222,
+    "path": "/directives/directives-for-the-operation-organization-service-provision-and-discipline-of-three-and-four-wheeled-motor-vehicles-commonly-known-as-bajajs-directive-no-142-2015/",
+    "featured_media": 11224,
+    "modified": "2025-04-29T00:40:16"
+  },
+  "paths": {
+    "dir": "directives/2023/11222-directives-for-the-operation-organization-service-provision",
+    "pdf": "directives/2023/11222-directives-for-the-operation-organization-service-provision/source.pdf",
+    "metadata": "directives/2023/11222-directives-for-the-operation-organization-service-provision/metadata.json",
+    "text": "directives/2023/11222-directives-for-the-operation-organization-service-provision/text.txt",
+    "content": "directives/2023/11222-directives-for-the-operation-organization-service-provision/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:53.381Z",
+  "content": {
+    "file": "directives/2023/11222-directives-for-the-operation-organization-service-provision/content.txt",
+    "chars": 662
+  }
+}

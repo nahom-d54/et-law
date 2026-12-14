@@ -1,0 +1,66 @@
+{
+  "id": 10478,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Licensing and Renewal of Schools in the General Education Sector (Directive No. 992/2016)",
+    "am": "በአጠቃላይ ትምህርት ዘርፍ የትምህርት ቤቶች ፈቃድ እና እድሳት መመሪያ ቁጥር 992/2016"
+  },
+  "document_number": "992/2016",
+  "date": "2024-03-19",
+  "date_ethiopian": "መጋቢት 10፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/licensing-and-renewal-of-schools-in-the-general-education-sector-directive-no-992-2016/",
+    "canonical": "https://justice.gov.et/am/directives/licensing-and-renewal-of-schools-in-the-general-education-sector-directive-no-992-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/03/992-Licensing-And-Renewal-Of-Schools-In-The-General-Education-Sector-Directive-No.-992.2016-1-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4471,
+      37616,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/03/992-Licensing-And-Renewal-Of-Schools-In-The-General-Education-Sector-Directive-No.-992.2016-1-1.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10478-licensing-and-renewal-of-schools-in-the-general-education-se/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 557004,
+    "sha256": "70c5a6b6d8376afd2254e5c20d33ae8a86b4aceabb66fdb02274c51d56be3e8e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10478,
+    "path": "/directives/licensing-and-renewal-of-schools-in-the-general-education-sector-directive-no-992-2016/",
+    "featured_media": 33865,
+    "modified": "2025-05-11T11:28:36"
+  },
+  "paths": {
+    "dir": "directives/2024/10478-licensing-and-renewal-of-schools-in-the-general-education-se",
+    "pdf": "directives/2024/10478-licensing-and-renewal-of-schools-in-the-general-education-se/source.pdf",
+    "metadata": "directives/2024/10478-licensing-and-renewal-of-schools-in-the-general-education-se/metadata.json",
+    "text": "directives/2024/10478-licensing-and-renewal-of-schools-in-the-general-education-se/text.txt",
+    "content": "directives/2024/10478-licensing-and-renewal-of-schools-in-the-general-education-se/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:57.902Z",
+  "content": {
+    "file": "directives/2024/10478-licensing-and-renewal-of-schools-in-the-general-education-se/content.txt",
+    "chars": 824
+  }
+}

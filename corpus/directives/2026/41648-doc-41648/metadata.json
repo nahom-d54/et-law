@@ -1,0 +1,60 @@
+{
+  "id": 41648,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1060/2025 Issued on for Exemption from Penalty Payments",
+    "am": "የቅጣት ክፍያን ቀሪ ለማድረግ የወጣ መመሪያ ቁጥር 1060/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "1060/2025",
+  "date": "2026-03-08",
+  "date_ethiopian": "ግንቦት 5፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%89%85%e1%8c%a3%e1%89%b5-%e1%8a%ad%e1%8d%8d%e1%8b%ab%e1%8a%95-%e1%89%80%e1%88%aa-%e1%88%88%e1%88%9b%e1%8b%b5%e1%88%a8%e1%8c%8d-%e1%8b%a8%e1%8b%88%e1%8c%a3-%e1%88%98%e1%88%98%e1%88%aa/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%89%85%e1%8c%a3%e1%89%b5-%e1%8a%ad%e1%8d%8d%e1%8b%ab%e1%8a%95-%e1%89%80%e1%88%aa-%e1%88%88%e1%88%9b%e1%8b%b5%e1%88%a8%e1%8c%8d-%e1%8b%a8%e1%8b%88%e1%8c%a3-%e1%88%98%e1%88%98%e1%88%aa/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1060-2017-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%89%85%E1%8C%A3%E1%89%B5-%E1%8A%AD%E1%8D%8D%E1%8B%AB%E1%8A%95-%E1%89%80%E1%88%AA-%E1%88%88%E1%88%9B%E1%8B%B5%E1%88%A8%E1%8C%8D-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1060-2017-.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Citizenship & Immigration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4768,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1060-2017-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%89%85%E1%8C%A3%E1%89%B5-%E1%8A%AD%E1%8D%8D%E1%8B%AB%E1%8A%95-%E1%89%80%E1%88%AA-%E1%88%88%E1%88%9B%E1%8B%B5%E1%88%A8%E1%8C%8D-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1060-2017-.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41648-doc-41648/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 103005,
+    "sha256": "b5c7c948ed45a58a0ae7f8c61a209a218632a2b33d8e3e2a5fb1728131589144"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41648,
+    "path": "/directives/%e1%8b%a8%e1%89%85%e1%8c%a3%e1%89%b5-%e1%8a%ad%e1%8d%8d%e1%8b%ab%e1%8a%95-%e1%89%80%e1%88%aa-%e1%88%88%e1%88%9b%e1%8b%b5%e1%88%a8%e1%8c%8d-%e1%8b%a8%e1%8b%88%e1%8c%a3-%e1%88%98%e1%88%98%e1%88%aa/",
+    "featured_media": 41651,
+    "modified": "2026-03-08T00:06:00"
+  },
+  "paths": {
+    "dir": "directives/2026/41648-doc-41648",
+    "pdf": "directives/2026/41648-doc-41648/source.pdf",
+    "metadata": "directives/2026/41648-doc-41648/metadata.json",
+    "text": "directives/2026/41648-doc-41648/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:25.741Z"
+}

@@ -1,0 +1,66 @@
+{
+  "id": 9309,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Petroleum Products Distribution, Delivery and Sales Performance Directive No. 904/2014",
+    "am": "የነዳጅ ውጤቶች የሥርጭት፣ የርክክብና የሽያጭ አፈጻጸም መመሪያ ቁጥር 904/2014"
+  },
+  "document_number": "904/2014",
+  "date": "2022-06-15",
+  "date_ethiopian": "ሰኔ 8፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/petroleum-products-distribution-delivery-and-sales-performance-directive-no-904-2014/",
+    "canonical": "https://justice.gov.et/am/directives/petroleum-products-distribution-delivery-and-sales-performance-directive-no-904-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/06/Petroleum-Products-Distribution-Delivery-and-Sales-Performance-Directive-No.-904-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4517,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/06/Petroleum-Products-Distribution-Delivery-and-Sales-Performance-Directive-No.-904-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9309-petroleum-products-distribution-delivery-and-sales-performan/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 379193,
+    "sha256": "6ba54b45b670e05c02c88d968ce243379df54dcea14087350f10ca6cf29a0aa4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9309,
+    "path": "/directives/petroleum-products-distribution-delivery-and-sales-performance-directive-no-904-2014/",
+    "featured_media": 33393,
+    "modified": "2025-05-08T10:03:41"
+  },
+  "paths": {
+    "dir": "directives/2022/9309-petroleum-products-distribution-delivery-and-sales-performan",
+    "pdf": "directives/2022/9309-petroleum-products-distribution-delivery-and-sales-performan/source.pdf",
+    "metadata": "directives/2022/9309-petroleum-products-distribution-delivery-and-sales-performan/metadata.json",
+    "text": "directives/2022/9309-petroleum-products-distribution-delivery-and-sales-performan/text.txt",
+    "content": "directives/2022/9309-petroleum-products-distribution-delivery-and-sales-performan/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:47.689Z",
+  "content": {
+    "file": "directives/2022/9309-petroleum-products-distribution-delivery-and-sales-performan/content.txt",
+    "chars": 119
+  }
+}

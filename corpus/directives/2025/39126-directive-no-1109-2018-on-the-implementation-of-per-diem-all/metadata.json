@@ -1,0 +1,66 @@
+{
+  "id": 39126,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive No. 1109/2018 on the Implementation of Per Diem Allowance Payment for Government Officials",
+    "am": "የመንግስት ተሿሚዎች የቀን ውሎ አበል ክፍያ አፈፃፀም መመሪያ ቁጥር 1109/2018"
+  },
+  "document_number": "1109/2018",
+  "date": "2025-10-01",
+  "date_ethiopian": "መስከረም ፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-no-1109-2018-on-the-implementation-of-per-diem-allowance-payment-for-government-officials/",
+    "canonical": "https://justice.gov.et/am/directives/directive-no-1109-2018-on-the-implementation-of-per-diem-allowance-payment-for-government-officials/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/10/1109-%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5-%E1%89%B0%E1%88%BF%E1%88%9A%E1%8B%8E%E1%89%BD-%E1%8B%A8%E1%89%80%E1%8A%95-%E1%8B%8D%E1%88%8E-%E1%8A%A0%E1%89%A0%E1%88%8D-%E1%8A%AD%E1%8D%8D%E1%8B%AB-%E1%8A%A0%E1%8D%88%E1%8D%83%E1%8D%80%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-_251001_181903.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/10/1109-%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5-%E1%89%B0%E1%88%BF%E1%88%9A%E1%8B%8E%E1%89%BD-%E1%8B%A8%E1%89%80%E1%8A%95-%E1%8B%8D%E1%88%8E-%E1%8A%A0%E1%89%A0%E1%88%8D-%E1%8A%AD%E1%8D%8D%E1%8B%AB-%E1%8A%A0%E1%8D%88%E1%8D%83%E1%8D%80%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-_251001_181903.pdf",
+    "source": "catalog",
+    "file": "directives/2025/39126-directive-no-1109-2018-on-the-implementation-of-per-diem-all/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 284670,
+    "sha256": "b2feaa601277786962dd6eda862739e3aeeb578791877eeb10840ea5b5645226"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 39126,
+    "path": "/directives/directive-no-1109-2018-on-the-implementation-of-per-diem-allowance-payment-for-government-officials/",
+    "featured_media": 39128,
+    "modified": "2025-10-02T15:09:24"
+  },
+  "paths": {
+    "dir": "directives/2025/39126-directive-no-1109-2018-on-the-implementation-of-per-diem-all",
+    "pdf": "directives/2025/39126-directive-no-1109-2018-on-the-implementation-of-per-diem-all/source.pdf",
+    "metadata": "directives/2025/39126-directive-no-1109-2018-on-the-implementation-of-per-diem-all/metadata.json",
+    "text": "directives/2025/39126-directive-no-1109-2018-on-the-implementation-of-per-diem-all/text.txt",
+    "content": "directives/2025/39126-directive-no-1109-2018-on-the-implementation-of-per-diem-all/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:36.724Z",
+  "content": {
+    "file": "directives/2025/39126-directive-no-1109-2018-on-the-implementation-of-per-diem-all/content.txt",
+    "chars": 517
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 41461,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Investment Board - Special Economic Zone Designation, Land Allocation and Utilization Directive",
+    "am": "የልዩ ኢኮኖሚ ዞን አሰያየም፡ የመሬት አመዳደብ እና አጠቃቀም ስርአትን ለመወሰን የወጣ የኢትዮጵያ ኢንቨስትመንት ቦርድ መመርያ"
+  },
+  "document_number": "Directive No. 1083/2025",
+  "date": "2026-02-09",
+  "date_ethiopian": "ግንቦት 22፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-investment-board-special-economic-zone-designation-land-allocation-and-utilization-directive/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-investment-board-special-economic-zone-designation-land-allocation-and-utilization-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1083-2017-%E1%8B%A8%E1%88%8D%E1%8B%A9-%E1%8A%A2%E1%8A%AE%E1%8A%96%E1%88%9A-%E1%8B%9E%E1%8A%95-%E1%8A%A0%E1%88%B0%E1%8B%AB%E1%8B%A8%E1%88%9D%E1%8D%A1-%E1%8B%A8%E1%88%98%E1%88%AC%E1%89%B5-%E1%8A%A0%E1%88%98%E1%8B%B3%E1%8B%B0%E1%89%A5-%E1%8A%A5%E1%8A%93-%E1%8A%A0%E1%8C%A0%E1%89%83%E1%89%80%E1%88%9D-%E1%88%B5%E1%88%AD%E1%8A%A0%E1%89%B5%E1%8A%95-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB-%E1%8A%A2%E1%8A%95%E1%89%A8%E1%88%B5%E1%89%B5%E1%88%98%E1%8A%95%E1%89%B5-%E1%89%A6%E1%88%AD%E1%8B%B5-%E1%88%98%E1%88%98%E1%88%AD%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1083-2017-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4506,
+      4491,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1083-2017-%E1%8B%A8%E1%88%8D%E1%8B%A9-%E1%8A%A2%E1%8A%AE%E1%8A%96%E1%88%9A-%E1%8B%9E%E1%8A%95-%E1%8A%A0%E1%88%B0%E1%8B%AB%E1%8B%A8%E1%88%9D%E1%8D%A1-%E1%8B%A8%E1%88%98%E1%88%AC%E1%89%B5-%E1%8A%A0%E1%88%98%E1%8B%B3%E1%8B%B0%E1%89%A5-%E1%8A%A5%E1%8A%93-%E1%8A%A0%E1%8C%A0%E1%89%83%E1%89%80%E1%88%9D-%E1%88%B5%E1%88%AD%E1%8A%A0%E1%89%B5%E1%8A%95-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB-%E1%8A%A2%E1%8A%95%E1%89%A8%E1%88%B5%E1%89%B5%E1%88%98%E1%8A%95%E1%89%B5-%E1%89%A6%E1%88%AD%E1%8B%B5-%E1%88%98%E1%88%98%E1%88%AD%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1083-2017-2.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41461-ethiopian-investment-board-special-economic-zone-designation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 472704,
+    "sha256": "73e429a6182241415c9eb831371c393dcd88edcdafc18c2b60e52fb6a9a1d557"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41461,
+    "path": "/directives/ethiopian-investment-board-special-economic-zone-designation-land-allocation-and-utilization-directive/",
+    "featured_media": 41465,
+    "modified": "2026-03-10T10:45:29"
+  },
+  "paths": {
+    "dir": "directives/2026/41461-ethiopian-investment-board-special-economic-zone-designation",
+    "pdf": "directives/2026/41461-ethiopian-investment-board-special-economic-zone-designation/source.pdf",
+    "metadata": "directives/2026/41461-ethiopian-investment-board-special-economic-zone-designation/metadata.json",
+    "text": "directives/2026/41461-ethiopian-investment-board-special-economic-zone-designation/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:59.210Z"
+}

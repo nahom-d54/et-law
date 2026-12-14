@@ -1,0 +1,60 @@
+{
+  "id": 40744,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Seqota Declaration Financial Administration Directive",
+    "am": "የሰቆጣ ቃሌኪዳን ፋይናንስ አስተዳደር መመሪያ"
+  },
+  "document_number": "Directive No. 1039/2025",
+  "date": "2026-01-20",
+  "date_ethiopian": "ጥር 16፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/seqota-declaration-financial-administration-directive-no-1039-2025-2/",
+    "canonical": "https://justice.gov.et/am/directives/seqota-declaration-financial-administration-directive-no-1039-2025-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/1039-%E1%8B%A8%E1%88%B0%E1%89%86%E1%8C%A3-%E1%89%83%E1%88%8D%E1%8A%AA%E1%8B%B3%E1%8A%95-%E1%8D%8B%E1%8B%AD%E1%8A%93%E1%8A%95%E1%88%B5-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1039-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4883,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/1039-%E1%8B%A8%E1%88%B0%E1%89%86%E1%8C%A3-%E1%89%83%E1%88%8D%E1%8A%AA%E1%8B%B3%E1%8A%95-%E1%8D%8B%E1%8B%AD%E1%8A%93%E1%8A%95%E1%88%B5-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1039-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40744-seqota-declaration-financial-administration-directive-no-103/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 730784,
+    "sha256": "40de3f48b6f0612f8c0cb48493dc52cfb1de2ca87e911cb8dbadfe529f78a36f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40744,
+    "path": "/directives/seqota-declaration-financial-administration-directive-no-1039-2025-2/",
+    "featured_media": 40746,
+    "modified": "2026-01-20T12:58:27"
+  },
+  "paths": {
+    "dir": "directives/2026/40744-seqota-declaration-financial-administration-directive-no-103",
+    "pdf": "directives/2026/40744-seqota-declaration-financial-administration-directive-no-103/source.pdf",
+    "metadata": "directives/2026/40744-seqota-declaration-financial-administration-directive-no-103/metadata.json",
+    "text": "directives/2026/40744-seqota-declaration-financial-administration-directive-no-103/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:00.364Z"
+}

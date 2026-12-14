@@ -1,0 +1,62 @@
+{
+  "id": 9839,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian National Electricity Distribution Code (Directive No. 866/2022)",
+    "am": "የኢትዮጵያ ብሔራዊ የኤሌክትሪክ ማከፋፈያ ኮድ (መመሪያ ቁጥር 866/2014)"
+  },
+  "document_number": "866/2022",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-national-electricity-distribution-code-directive-no-866-2022/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-national-electricity-distribution-code-directive-no-866-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Ethiopian-National-Electricity-Distribution-Code-Directive-No.-866-2022-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Energy & Utilities"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4442,
+      4517,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Ethiopian-National-Electricity-Distribution-Code-Directive-No.-866-2022-1.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9839-ethiopian-national-electricity-distribution-code-directive-n/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3151890,
+    "sha256": "d525f0719986a80b5bf83738e7b3a01173fb97b05b437520c76d67ef84774398"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9839,
+    "path": "/directives/ethiopian-national-electricity-distribution-code-directive-no-866-2022/",
+    "featured_media": 31856,
+    "modified": "2025-05-04T22:53:10"
+  },
+  "paths": {
+    "dir": "directives/2022/9839-ethiopian-national-electricity-distribution-code-directive-n",
+    "pdf": "directives/2022/9839-ethiopian-national-electricity-distribution-code-directive-n/source.pdf",
+    "metadata": "directives/2022/9839-ethiopian-national-electricity-distribution-code-directive-n/metadata.json",
+    "text": "directives/2022/9839-ethiopian-national-electricity-distribution-code-directive-n/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:34:26.325Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 11154,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directives for the Implementation of Private Medical Services at Health Centers or Hospitals (Directive No. 134/2015)",
+    "am": "በጤና ጣቢያ ወይም በሆስፒታሎች የግል ህክምና አገልግሎት የአፈጻጸም መመሪያ ቁጥር 134/2015"
+  },
+  "document_number": "134/2015",
+  "date": "2023-01-26",
+  "date_ethiopian": "ጥር 18፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directives-for-the-implementation-of-private-medical-services-at-health-centers-or-hospitals-directive-no-134-2015/",
+    "canonical": "https://justice.gov.et/am/directives/directives-for-the-implementation-of-private-medical-services-at-health-centers-or-hospitals-directive-no-134-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Directives-for-the-Implementation-of-Private-Medical-Services-at-Health-Centers-or-Hospitals-Directive-No.-134-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Healthcare Services"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      36327,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Directives-for-the-Implementation-of-Private-Medical-Services-at-Health-Centers-or-Hospitals-Directive-No.-134-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/11154-directives-for-the-implementation-of-private-medical-service/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 169186,
+    "sha256": "1f898443f7bc61eb3307effc99cb2cf3c66ecca773881a9e7f5cf7840b8baca1"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11154,
+    "path": "/directives/directives-for-the-implementation-of-private-medical-services-at-health-centers-or-hospitals-directive-no-134-2015/",
+    "featured_media": 11156,
+    "modified": "2025-04-29T00:30:18"
+  },
+  "paths": {
+    "dir": "directives/2023/11154-directives-for-the-implementation-of-private-medical-service",
+    "pdf": "directives/2023/11154-directives-for-the-implementation-of-private-medical-service/source.pdf",
+    "metadata": "directives/2023/11154-directives-for-the-implementation-of-private-medical-service/metadata.json",
+    "text": "directives/2023/11154-directives-for-the-implementation-of-private-medical-service/text.txt",
+    "content": "directives/2023/11154-directives-for-the-implementation-of-private-medical-service/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:44.919Z",
+  "content": {
+    "file": "directives/2023/11154-directives-for-the-implementation-of-private-medical-service/content.txt",
+    "chars": 1019
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": 9088,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Traditional Medicinal Products Manufacturing Certificate of Competence and Market Authorization Directive No. 957/2023",
+    "am": "የባህል መድኃኒት ምርት የብቃት ማረጋገጫ የምስክር ወረቀት እና የገበያ ፈቃድ መመርያ ቁጥር 957/2015"
+  },
+  "document_number": "957/2015",
+  "date": "2023-01-09",
+  "date_ethiopian": "ጥር 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/traditional-medicinal-products-manufacturing-certificate-of-competence-and-market-authorization-directive-no-957-2023/",
+    "canonical": "https://justice.gov.et/am/directives/traditional-medicinal-products-manufacturing-certificate-of-competence-and-market-authorization-directive-no-957-2023/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/01/Traditional-Medicinal-Products-Manufacturing-Certificate-of-Competence-and-Market-Authorization-Directive-No.-957-2023.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4470,
+      5398,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/01/Traditional-Medicinal-Products-Manufacturing-Certificate-of-Competence-and-Market-Authorization-Directive-No.-957-2023.pdf",
+    "source": "catalog",
+    "file": "directives/2023/9088-traditional-medicinal-products-manufacturing-certificate-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 543905,
+    "sha256": "0ba29e823d8987e83b2925aeff6d79878b4f907c7138ae3b73d8dbb498086cd3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9088,
+    "path": "/directives/traditional-medicinal-products-manufacturing-certificate-of-competence-and-market-authorization-directive-no-957-2023/",
+    "featured_media": 17768,
+    "modified": "2025-04-04T03:47:01"
+  },
+  "paths": {
+    "dir": "directives/2023/9088-traditional-medicinal-products-manufacturing-certificate-of",
+    "pdf": "directives/2023/9088-traditional-medicinal-products-manufacturing-certificate-of/source.pdf",
+    "metadata": "directives/2023/9088-traditional-medicinal-products-manufacturing-certificate-of/metadata.json",
+    "text": "directives/2023/9088-traditional-medicinal-products-manufacturing-certificate-of/text.txt",
+    "content": "directives/2023/9088-traditional-medicinal-products-manufacturing-certificate-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:42.509Z",
+  "content": {
+    "file": "directives/2023/9088-traditional-medicinal-products-manufacturing-certificate-of/content.txt",
+    "chars": 1191
+  }
+}

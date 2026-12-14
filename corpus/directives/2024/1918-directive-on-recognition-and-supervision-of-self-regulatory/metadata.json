@@ -1,0 +1,64 @@
+{
+  "id": 1918,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on Recognition and Supervision of Self-Regulatory Organizations (Directive No. 1031/2017)",
+    "am": "ራሳቸውን በራሳቸው የሚቆጣጠሩ ድርጅቶች እውቅና አሰጣጥ እና ቁጥጥር መመሪያ ቁጥር 1031/2017"
+  },
+  "document_number": "1031/2017",
+  "date": "2024-11-13",
+  "date_ethiopian": "ኅዳር 4፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-recognition-and-supervision-of-self-regulatory-organizations-directive-no-1031-2017/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-recognition-and-supervision-of-self-regulatory-organizations-directive-no-1031-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/11/Directive-on-Recognition-and-Supervision-of-Self-Regulatory-Organizations-Directive-No.-1031-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/11/Directive-on-Recognition-and-Supervision-of-Self-Regulatory-Organizations-Directive-No.-1031-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1918-directive-on-recognition-and-supervision-of-self-regulatory/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 396138,
+    "sha256": "47e0a2783bb4725d3e0988493c2ff7abe464519a6a747468bdd672443e5ec69e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1918,
+    "path": "/directives/directive-on-recognition-and-supervision-of-self-regulatory-organizations-directive-no-1031-2017/",
+    "featured_media": 13473,
+    "modified": "2025-04-04T03:24:06"
+  },
+  "paths": {
+    "dir": "directives/2024/1918-directive-on-recognition-and-supervision-of-self-regulatory",
+    "pdf": "directives/2024/1918-directive-on-recognition-and-supervision-of-self-regulatory/source.pdf",
+    "metadata": "directives/2024/1918-directive-on-recognition-and-supervision-of-self-regulatory/metadata.json",
+    "text": "directives/2024/1918-directive-on-recognition-and-supervision-of-self-regulatory/text.txt",
+    "content": "directives/2024/1918-directive-on-recognition-and-supervision-of-self-regulatory/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:24.051Z",
+  "content": {
+    "file": "directives/2024/1918-directive-on-recognition-and-supervision-of-self-regulatory/content.txt",
+    "chars": 411
+  }
+}

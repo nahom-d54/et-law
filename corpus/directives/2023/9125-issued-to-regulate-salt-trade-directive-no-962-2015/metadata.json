@@ -1,0 +1,64 @@
+{
+  "id": 9125,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Regulate Salt Trade (Directive No. 962/2015)",
+    "am": "የጨው ግብይትን ለመቆጣጠር የወጣ መመሪያ ቁጥር 962/2015"
+  },
+  "document_number": "962/2015",
+  "date": "2023-03-27",
+  "date_ethiopian": "መጋቢት 18፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issued-to-regulate-salt-trade-directive-no-962-2015/",
+    "canonical": "https://justice.gov.et/am/directives/issued-to-regulate-salt-trade-directive-no-962-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/03/Directive-Issued-to-Regulate-Salt-Trade-Directive-No.-962-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/03/Directive-Issued-to-Regulate-Salt-Trade-Directive-No.-962-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/9125-issued-to-regulate-salt-trade-directive-no-962-2015/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 461794,
+    "sha256": "f5232b835e232652b20fecfebd788bfd807dc1dd770430b96f2d9df5d39e13ee"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9125,
+    "path": "/directives/issued-to-regulate-salt-trade-directive-no-962-2015/",
+    "featured_media": 17813,
+    "modified": "2025-04-04T03:47:49"
+  },
+  "paths": {
+    "dir": "directives/2023/9125-issued-to-regulate-salt-trade-directive-no-962-2015",
+    "pdf": "directives/2023/9125-issued-to-regulate-salt-trade-directive-no-962-2015/source.pdf",
+    "metadata": "directives/2023/9125-issued-to-regulate-salt-trade-directive-no-962-2015/metadata.json",
+    "text": "directives/2023/9125-issued-to-regulate-salt-trade-directive-no-962-2015/text.txt",
+    "content": "directives/2023/9125-issued-to-regulate-salt-trade-directive-no-962-2015/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:53.457Z",
+  "content": {
+    "file": "directives/2023/9125-issued-to-regulate-salt-trade-directive-no-962-2015/content.txt",
+    "chars": 577
+  }
+}

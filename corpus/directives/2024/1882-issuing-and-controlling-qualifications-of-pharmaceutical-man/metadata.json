@@ -1,0 +1,68 @@
+{
+  "id": 1882,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Issuing and Controlling Qualifications of Pharmaceutical Manufacturing Facilities Directive No. 1000/2016",
+    "am": "የመድኃኒት ማምረቻ ተቋማት የብቃት ማረጋገጫ አሰጣጥ እና ቁጥጥር መመሪያ ቁጥር 1000/2016"
+  },
+  "document_number": "1000/2016",
+  "date": "2024-04-03",
+  "date_ethiopian": "መጋቢት 25፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issuing-and-controlling-qualifications-of-pharmaceutical-manufacturing-facilities-directive-no-1000-2016/",
+    "canonical": "https://justice.gov.et/am/directives/issuing-and-controlling-qualifications-of-pharmaceutical-manufacturing-facilities-directive-no-1000-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/04/Issuing-and-Controlling-Qualifications-of-Pharmaceutical-Manufacturing-Facilities-Directive-No.-1000-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4470,
+      5398,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/04/Issuing-and-Controlling-Qualifications-of-Pharmaceutical-Manufacturing-Facilities-Directive-No.-1000-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1882-issuing-and-controlling-qualifications-of-pharmaceutical-man/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 135168,
+    "sha256": "ec6d3b4ccafc0d0c36e09ac9b9b70b4e2888869b844f1f3a3f491640d40ca632"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1882,
+    "path": "/directives/issuing-and-controlling-qualifications-of-pharmaceutical-manufacturing-facilities-directive-no-1000-2016/",
+    "featured_media": 33880,
+    "modified": "2025-05-11T11:58:52"
+  },
+  "paths": {
+    "dir": "directives/2024/1882-issuing-and-controlling-qualifications-of-pharmaceutical-man",
+    "pdf": "directives/2024/1882-issuing-and-controlling-qualifications-of-pharmaceutical-man/source.pdf",
+    "metadata": "directives/2024/1882-issuing-and-controlling-qualifications-of-pharmaceutical-man/metadata.json",
+    "text": "directives/2024/1882-issuing-and-controlling-qualifications-of-pharmaceutical-man/text.txt",
+    "content": "directives/2024/1882-issuing-and-controlling-qualifications-of-pharmaceutical-man/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:03.659Z",
+  "content": {
+    "file": "directives/2024/1882-issuing-and-controlling-qualifications-of-pharmaceutical-man/content.txt",
+    "chars": 1217
+  }
+}

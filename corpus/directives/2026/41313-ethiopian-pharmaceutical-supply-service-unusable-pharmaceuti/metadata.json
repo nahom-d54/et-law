@@ -1,0 +1,60 @@
+{
+  "id": 41313,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Pharmaceutical Supply Service Unusable Pharmaceuticals Waste Disposal Directive",
+    "am": "ጥቅም ላይ የማይውሉ መድኃኒቶች አወጋገድ መመሪያ"
+  },
+  "document_number": "Directive No 1117/2025",
+  "date": "2026-02-06",
+  "date_ethiopian": "ህዳር 25÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-pharmaceutical-supply-service-unusable-pharmaceuticals-waste-disposal-directive-no-1117-2025/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-pharmaceutical-supply-service-unusable-pharmaceuticals-waste-disposal-directive-no-1117-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1117_Unusable_Pharmaceuticals_Waste_Disposal_Directive_No_1117_2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4470,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1117_Unusable_Pharmaceuticals_Waste_Disposal_Directive_No_1117_2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41313-ethiopian-pharmaceutical-supply-service-unusable-pharmaceuti/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 250459,
+    "sha256": "e31a43ecde3711b0ac28298c2d38ebb7320b4b9e5b67d8e8ca0b650069886321"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41313,
+    "path": "/directives/ethiopian-pharmaceutical-supply-service-unusable-pharmaceuticals-waste-disposal-directive-no-1117-2025/",
+    "featured_media": 41317,
+    "modified": "2026-02-06T09:44:35"
+  },
+  "paths": {
+    "dir": "directives/2026/41313-ethiopian-pharmaceutical-supply-service-unusable-pharmaceuti",
+    "pdf": "directives/2026/41313-ethiopian-pharmaceutical-supply-service-unusable-pharmaceuti/source.pdf",
+    "metadata": "directives/2026/41313-ethiopian-pharmaceutical-supply-service-unusable-pharmaceuti/metadata.json",
+    "text": "directives/2026/41313-ethiopian-pharmaceutical-supply-service-unusable-pharmaceuti/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:33.064Z"
+}

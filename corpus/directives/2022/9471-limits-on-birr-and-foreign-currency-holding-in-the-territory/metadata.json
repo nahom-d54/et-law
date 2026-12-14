@@ -1,0 +1,64 @@
+{
+  "id": 9471,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Limits on Birr and Foreign Currency Holding in the Territory of Ethiopia (Directive No. 927/2022)",
+    "am": "በኢትዮጵያ ግዛት ውስጥ ያለው የብር እና የውጭ ምንዛሬ የገደብ መመሪያ ቁጥር 927/2022"
+  },
+  "document_number": "927/2022",
+  "date": "2022-09-05",
+  "date_ethiopian": "ነሐሴ 30፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/limits-on-birr-and-foreign-currency-holding-in-the-territory-of-ethiopia-directive-no-927-2022/",
+    "canonical": "https://justice.gov.et/am/directives/limits-on-birr-and-foreign-currency-holding-in-the-territory-of-ethiopia-directive-no-927-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/09/Limits-on-Birr-and-Foreign-Currency-Holding-in-the-Territory-of-Ethiopia-Directive-No.-927-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Foreign Exchange Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4607,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/09/Limits-on-Birr-and-Foreign-Currency-Holding-in-the-Territory-of-Ethiopia-Directive-No.-927-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9471-limits-on-birr-and-foreign-currency-holding-in-the-territory/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 463333,
+    "sha256": "6f7980350d35e52b6f63f334747b04b9c69d9a97e780079112b841dfc4d3db54"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9471,
+    "path": "/directives/limits-on-birr-and-foreign-currency-holding-in-the-territory-of-ethiopia-directive-no-927-2022/",
+    "featured_media": 33424,
+    "modified": "2025-05-08T14:14:17"
+  },
+  "paths": {
+    "dir": "directives/2022/9471-limits-on-birr-and-foreign-currency-holding-in-the-territory",
+    "pdf": "directives/2022/9471-limits-on-birr-and-foreign-currency-holding-in-the-territory/source.pdf",
+    "metadata": "directives/2022/9471-limits-on-birr-and-foreign-currency-holding-in-the-territory/metadata.json",
+    "text": "directives/2022/9471-limits-on-birr-and-foreign-currency-holding-in-the-territory/text.txt",
+    "content": "directives/2022/9471-limits-on-birr-and-foreign-currency-holding-in-the-territory/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:57.386Z",
+  "content": {
+    "file": "directives/2022/9471-limits-on-birr-and-foreign-currency-holding-in-the-territory/content.txt",
+    "chars": 552
+  }
+}

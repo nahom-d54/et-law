@@ -1,0 +1,66 @@
+{
+  "id": 39174,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive to Provide for the Management of Excise Stamp No. 1004/2024",
+    "am": "የኤክሳይዝ ማህተም አስተዳደርን ለመደንገግ የወጣ መመሪያ 1004/2017"
+  },
+  "document_number": "1004/2024",
+  "date": "2025-05-15",
+  "date_ethiopian": "ግንቦት 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-to-provide-for-the-management-of-excise-stamp-no-1004-2024/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-to-provide-for-the-management-of-excise-stamp-no-1004-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/11/1004-the-Excise-Stamp-Management-Directive-Number-1004-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4598,
+      4490,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/11/1004-the-Excise-Stamp-Management-Directive-Number-1004-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2025/39174-a-directive-to-provide-for-the-management-of-excise-stamp-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 303004,
+    "sha256": "ab3e42a24e3cc51b89289523fb89db15a381af4db23b196fd66e7fdc72243803"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 39174,
+    "path": "/directives/a-directive-to-provide-for-the-management-of-excise-stamp-no-1004-2024/",
+    "featured_media": 39179,
+    "modified": "2026-10-23T04:50:39"
+  },
+  "paths": {
+    "dir": "directives/2025/39174-a-directive-to-provide-for-the-management-of-excise-stamp-no",
+    "pdf": "directives/2025/39174-a-directive-to-provide-for-the-management-of-excise-stamp-no/source.pdf",
+    "metadata": "directives/2025/39174-a-directive-to-provide-for-the-management-of-excise-stamp-no/metadata.json",
+    "text": "directives/2025/39174-a-directive-to-provide-for-the-management-of-excise-stamp-no/text.txt",
+    "content": "directives/2025/39174-a-directive-to-provide-for-the-management-of-excise-stamp-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:35.213Z",
+  "content": {
+    "file": "directives/2025/39174-a-directive-to-provide-for-the-management-of-excise-stamp-no/content.txt",
+    "chars": 651
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 9476,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "External Loan and Supplier’s Credit (as Amended) (Directive No. 928 /2022)",
+    "am": "የውጭ ብድር እና የአቅራቢ ብድር (እንደተሻሻለው) (መመሪያ ቁጥር 928/2022)"
+  },
+  "document_number": "928/2022",
+  "date": "2022-09-07",
+  "date_ethiopian": "ጳጉሜ 2፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/external-loan-and-suppliers-credit-as-amended-directive-no-928-2022/",
+    "canonical": "https://justice.gov.et/am/directives/external-loan-and-suppliers-credit-as-amended-directive-no-928-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/09/External-Loan-and-Suppliers-Credit-as-Amended-Directive-No.-928-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Loan and Development Programs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      26026,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/09/External-Loan-and-Suppliers-Credit-as-Amended-Directive-No.-928-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9476-external-loan-and-suppliers-credit-as-amended-directive-no-9/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 484712,
+    "sha256": "ed0f00aa5cdf00c2682c3a919677e48112332d184b6119096f7e776ce0896ff3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9476,
+    "path": "/directives/external-loan-and-suppliers-credit-as-amended-directive-no-928-2022/",
+    "featured_media": 33426,
+    "modified": "2025-05-08T14:18:13"
+  },
+  "paths": {
+    "dir": "directives/2022/9476-external-loan-and-suppliers-credit-as-amended-directive-no-9",
+    "pdf": "directives/2022/9476-external-loan-and-suppliers-credit-as-amended-directive-no-9/source.pdf",
+    "metadata": "directives/2022/9476-external-loan-and-suppliers-credit-as-amended-directive-no-9/metadata.json",
+    "text": "directives/2022/9476-external-loan-and-suppliers-credit-as-amended-directive-no-9/text.txt",
+    "content": "directives/2022/9476-external-loan-and-suppliers-credit-as-amended-directive-no-9/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:58.872Z",
+  "content": {
+    "file": "directives/2022/9476-external-loan-and-suppliers-credit-as-amended-directive-no-9/content.txt",
+    "chars": 765
+  }
+}

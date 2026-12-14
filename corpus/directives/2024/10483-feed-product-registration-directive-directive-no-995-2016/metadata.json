@@ -1,0 +1,64 @@
+{
+  "id": 10483,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Feed Product Registration Directive No. 995/2016",
+    "am": "የመኖ ምርት ምዝገባ መመሪያ ቁጥር 995/2016"
+  },
+  "document_number": "995/2016",
+  "date": "2024-03-28",
+  "date_ethiopian": "መጋቢት 19፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/feed-product-registration-directive-directive-no-995-2016/",
+    "canonical": "https://justice.gov.et/am/directives/feed-product-registration-directive-directive-no-995-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/03/Feed-Product-Registration-Directive-No.-995-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/03/Feed-Product-Registration-Directive-No.-995-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10483-feed-product-registration-directive-directive-no-995-2016/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 399977,
+    "sha256": "0f162763a3ccdca96cec51f0fda83cb9f9c31dd35cba05efb5a950814cec6ea5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10483,
+    "path": "/directives/feed-product-registration-directive-directive-no-995-2016/",
+    "featured_media": 33871,
+    "modified": "2025-05-11T11:43:49"
+  },
+  "paths": {
+    "dir": "directives/2024/10483-feed-product-registration-directive-directive-no-995-2016",
+    "pdf": "directives/2024/10483-feed-product-registration-directive-directive-no-995-2016/source.pdf",
+    "metadata": "directives/2024/10483-feed-product-registration-directive-directive-no-995-2016/metadata.json",
+    "text": "directives/2024/10483-feed-product-registration-directive-directive-no-995-2016/text.txt",
+    "content": "directives/2024/10483-feed-product-registration-directive-directive-no-995-2016/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:59.979Z",
+  "content": {
+    "file": "directives/2024/10483-feed-product-registration-directive-directive-no-995-2016/content.txt",
+    "chars": 369
+  }
+}

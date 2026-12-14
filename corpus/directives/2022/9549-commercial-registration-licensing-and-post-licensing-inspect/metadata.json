@@ -1,0 +1,68 @@
+{
+  "id": 9549,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Commercial Registration, Licensing, and Post-Licensing Inspection Directive No. 935/2022",
+    "am": "የንግድ ምዝገባ፣ ፈቃድ እና ድኅረ ፈቃድ ኢንስፔክሽን መመሪያ ቁጥር 935/2015"
+  },
+  "document_number": "935/2015",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/commercial-registration-licensing-and-post-licensing-inspection-directive-no-935-2022/",
+    "canonical": "https://justice.gov.et/am/directives/commercial-registration-licensing-and-post-licensing-inspection-directive-no-935-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Commercial-Registration-Licensing-and-Post-Licensing-Inspection-Directive-No.-935-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4493,
+      5398,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Commercial-Registration-Licensing-and-Post-Licensing-Inspection-Directive-No.-935-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9549-commercial-registration-licensing-and-post-licensing-inspect/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1005345,
+    "sha256": "926f2ae933b06eac1f57958f6121464656c473179121fdd0e1764ed6bee5cf25"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9549,
+    "path": "/directives/commercial-registration-licensing-and-post-licensing-inspection-directive-no-935-2022/",
+    "featured_media": 33434,
+    "modified": "2025-05-09T09:03:14"
+  },
+  "paths": {
+    "dir": "directives/2022/9549-commercial-registration-licensing-and-post-licensing-inspect",
+    "pdf": "directives/2022/9549-commercial-registration-licensing-and-post-licensing-inspect/source.pdf",
+    "metadata": "directives/2022/9549-commercial-registration-licensing-and-post-licensing-inspect/metadata.json",
+    "text": "directives/2022/9549-commercial-registration-licensing-and-post-licensing-inspect/text.txt",
+    "content": "directives/2022/9549-commercial-registration-licensing-and-post-licensing-inspect/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:21.642Z",
+  "content": {
+    "file": "directives/2022/9549-commercial-registration-licensing-and-post-licensing-inspect/content.txt",
+    "chars": 1398
+  }
+}

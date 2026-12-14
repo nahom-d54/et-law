@@ -1,0 +1,64 @@
+{
+  "id": 1884,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Foreign Investors Investment Participation in Restricted Expenditures, Revenues, Wholesale and Retail Businesses (Directive No. 1001/2016)",
+    "am": "በተከለሉ የወጪ፣ ገቢ፣ ጅምላ እና ችርቻሮ ንግድ ስራዎች የውጭ ባለሀብቶች ኢንቨስትመንት ተሳትፎ አፈፃፀም መመሪያ ቁጥር 1001/2016"
+  },
+  "document_number": "1001/2016",
+  "date": "2024-03-10",
+  "date_ethiopian": "መጋቢት 1፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-foreign-investors-investment-participation-in-restricted-expenditures-revenues-wholesale-and-retail-businesses-no-1001-2016/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-foreign-investors-investment-participation-in-restricted-expenditures-revenues-wholesale-and-retail-businesses-no-1001-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/03/Foreign-Investors-Investment-Participation-in-Restricted-Expenditures-Revenues-Wholesale-and-Retail-Businesses-Directive-No.-10012016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4491,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/03/Foreign-Investors-Investment-Participation-in-Restricted-Expenditures-Revenues-Wholesale-and-Retail-Businesses-Directive-No.-10012016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1884-directive-for-foreign-investors-investment-participation-in/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 402766,
+    "sha256": "377eb09394543955e552e9d884b70fff596b584f42ca1d254248fa8e377076af"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1884,
+    "path": "/directives/directive-for-foreign-investors-investment-participation-in-restricted-expenditures-revenues-wholesale-and-retail-businesses-no-1001-2016/",
+    "featured_media": 33881,
+    "modified": "2025-05-11T12:01:31"
+  },
+  "paths": {
+    "dir": "directives/2024/1884-directive-for-foreign-investors-investment-participation-in",
+    "pdf": "directives/2024/1884-directive-for-foreign-investors-investment-participation-in/source.pdf",
+    "metadata": "directives/2024/1884-directive-for-foreign-investors-investment-participation-in/metadata.json",
+    "text": "directives/2024/1884-directive-for-foreign-investors-investment-participation-in/text.txt",
+    "content": "directives/2024/1884-directive-for-foreign-investors-investment-participation-in/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:55.332Z",
+  "content": {
+    "file": "directives/2024/1884-directive-for-foreign-investors-investment-participation-in/content.txt",
+    "chars": 974
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": 40317,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Public Enterprises’ Internal Audit Directive",
+    "am": "የልማት ድርጅቶች የውስጥ ኦዲት መመሪያ"
+  },
+  "document_number": "Directive No.174/2025",
+  "date": "2026-01-12",
+  "date_ethiopian": "መጋቢት 29 ፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/public-enterprises-internal-audit-directive-no-174-2025/",
+    "canonical": "https://justice.gov.et/am/directives/public-enterprises-internal-audit-directive-no-174-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/174-2017%E1%8B%A8%E1%88%8D%E1%88%9B%E1%89%B5-%E1%8B%B5%E1%88%AD%E1%8C%85%E1%89%B6%E1%89%BD-%E1%8B%A8%E1%8B%8D%E1%88%B5%E1%8C%A5-%E1%8A%A6%E1%8B%B2%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-174-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4883,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/174-2017%E1%8B%A8%E1%88%8D%E1%88%9B%E1%89%B5-%E1%8B%B5%E1%88%AD%E1%8C%85%E1%89%B6%E1%89%BD-%E1%8B%A8%E1%8B%8D%E1%88%B5%E1%8C%A5-%E1%8A%A6%E1%8B%B2%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-174-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40317-public-enterprises-internal-audit-directive-no-174-2025/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 208888,
+    "sha256": "a1d572da61cce0f42f73f74c373770280b683f63bcdedda1277c4b5e804898f8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40317,
+    "path": "/directives/public-enterprises-internal-audit-directive-no-174-2025/",
+    "featured_media": 40319,
+    "modified": "2026-01-13T10:47:08"
+  },
+  "paths": {
+    "dir": "directives/2026/40317-public-enterprises-internal-audit-directive-no-174-2025",
+    "pdf": "directives/2026/40317-public-enterprises-internal-audit-directive-no-174-2025/source.pdf",
+    "metadata": "directives/2026/40317-public-enterprises-internal-audit-directive-no-174-2025/metadata.json",
+    "text": "directives/2026/40317-public-enterprises-internal-audit-directive-no-174-2025/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:47.292Z"
+}

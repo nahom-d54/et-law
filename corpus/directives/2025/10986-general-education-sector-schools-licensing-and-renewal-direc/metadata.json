@@ -1,0 +1,64 @@
+{
+  "id": 10986,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "General Education Sector Schools Licensing and renewal Directive (Amendment) (Directive No. 1037/2025)",
+    "am": "የአጠቃላይ ትምህርት ዘርፍ የትምህርት ቤቶች ፈቃድ አሰጣጥ እና ዕድሳት መመሪያ ለማሻሻል የወጣ መመሪያ ቁጥር 1037/2025"
+  },
+  "document_number": "1037/2025",
+  "date": "2025-01-17",
+  "date_ethiopian": "ጥር 9፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/general-education-sector-schools-licensing-and-renewal-directive-amendment-directive-no-1037-2025/",
+    "canonical": "https://justice.gov.et/am/directives/general-education-sector-schools-licensing-and-renewal-directive-amendment-directive-no-1037-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/General-Education-Sector-Schools-Licensing-and-renewal-Directive-Amendment-Directive-No.-1037-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/General-Education-Sector-Schools-Licensing-and-renewal-Directive-Amendment-Directive-No.-1037-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2025/10986-general-education-sector-schools-licensing-and-renewal-direc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 129161,
+    "sha256": "ad19f4edf52f754d40907fc615f6cbc8bc99a27dd1f7548d72ae5cdc3fd589b0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10986,
+    "path": "/directives/general-education-sector-schools-licensing-and-renewal-directive-amendment-directive-no-1037-2025/",
+    "featured_media": 13417,
+    "modified": "2025-04-04T03:25:01"
+  },
+  "paths": {
+    "dir": "directives/2025/10986-general-education-sector-schools-licensing-and-renewal-direc",
+    "pdf": "directives/2025/10986-general-education-sector-schools-licensing-and-renewal-direc/source.pdf",
+    "metadata": "directives/2025/10986-general-education-sector-schools-licensing-and-renewal-direc/metadata.json",
+    "text": "directives/2025/10986-general-education-sector-schools-licensing-and-renewal-direc/text.txt",
+    "content": "directives/2025/10986-general-education-sector-schools-licensing-and-renewal-direc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:31.148Z",
+  "content": {
+    "file": "directives/2025/10986-general-education-sector-schools-licensing-and-renewal-direc/content.txt",
+    "chars": 450
+  }
+}

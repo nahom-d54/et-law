@@ -1,0 +1,64 @@
+{
+  "id": 41356,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Energy Auditors, Energy Managers and Energy Service Companies licensing",
+    "am": "የኢነርጂ አገልግሎት ሰጪ ኩባንያዎች፣ ማኔጀሮች እና የኢነርጂ ኦዲተሮች ፈቃድ አሰጣጥ ለመወሰን የወጣ መመሪያ"
+  },
+  "document_number": "Directive No 1090/2025",
+  "date": "2026-02-06",
+  "date_ethiopian": "ግንቦት 27÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/energy-auditors-energy-managers-and-energy-service-companies-licensing-directive-no-1090-2025/",
+    "canonical": "https://justice.gov.et/am/directives/energy-auditors-energy-managers-and-energy-service-companies-licensing-directive-no-1090-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1090-Energy-Auditors-Energy-Managers-And-Energy-Service-Companies-licensing-directive-No.-1090-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy",
+      "Energy & Mining",
+      "Energy & Utilities"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4218,
+      4473,
+      4517,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1090-Energy-Auditors-Energy-Managers-And-Energy-Service-Companies-licensing-directive-No.-1090-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41356-energy-auditors-energy-managers-and-energy-service-companies/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 288993,
+    "sha256": "b259f532d668eae0c0b295e3a9f912d726d7024aab3d9c69d3f48c758f43478e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41356,
+    "path": "/directives/energy-auditors-energy-managers-and-energy-service-companies-licensing-directive-no-1090-2025/",
+    "featured_media": 41360,
+    "modified": "2026-02-06T13:44:19"
+  },
+  "paths": {
+    "dir": "directives/2026/41356-energy-auditors-energy-managers-and-energy-service-companies",
+    "pdf": "directives/2026/41356-energy-auditors-energy-managers-and-energy-service-companies/source.pdf",
+    "metadata": "directives/2026/41356-energy-auditors-energy-managers-and-energy-service-companies/metadata.json",
+    "text": "directives/2026/41356-energy-auditors-energy-managers-and-energy-service-companies/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:37.709Z"
+}

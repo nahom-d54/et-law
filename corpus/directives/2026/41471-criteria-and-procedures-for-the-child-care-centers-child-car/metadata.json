@@ -1,0 +1,60 @@
+{
+  "id": 41471,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Criteria and Procedures for the Child care centers Child care centers Directive",
+    "am": "የህጻናት ማቆያና መንከባከቢያ ማዕከላት መመሪያ"
+  },
+  "document_number": "Directive No. 1084/2025",
+  "date": "2026-02-10",
+  "date_ethiopian": "ግንቦት 22፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/criteria-and-procedures-for-the-child-care-centers-child-care-centers-directive/",
+    "canonical": "https://justice.gov.et/am/directives/criteria-and-procedures-for-the-child-care-centers-child-care-centers-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1084-2017-%E1%8B%A8%E1%88%85%E1%8C%BB%E1%8A%93%E1%89%B5-%E1%88%9B%E1%89%86%E1%8B%AB%E1%8A%93-%E1%88%98%E1%8A%95%E1%8A%A8%E1%89%A3%E1%8A%A8%E1%89%A2%E1%8B%AB-%E1%88%9B%E1%8B%95%E1%8A%A8%E1%88%8B%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1084-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Social & Welfare"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4576,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1084-2017-%E1%8B%A8%E1%88%85%E1%8C%BB%E1%8A%93%E1%89%B5-%E1%88%9B%E1%89%86%E1%8B%AB%E1%8A%93-%E1%88%98%E1%8A%95%E1%8A%A8%E1%89%A3%E1%8A%A8%E1%89%A2%E1%8B%AB-%E1%88%9B%E1%8B%95%E1%8A%A8%E1%88%8B%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1084-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41471-criteria-and-procedures-for-the-child-care-centers-child-car/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 227835,
+    "sha256": "971add4d80279853bde3c84c4a33a1c5aac8559a8ff2ae780372c17616e0c1df"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41471,
+    "path": "/directives/criteria-and-procedures-for-the-child-care-centers-child-care-centers-directive/",
+    "featured_media": 41473,
+    "modified": "2026-03-10T10:59:22"
+  },
+  "paths": {
+    "dir": "directives/2026/41471-criteria-and-procedures-for-the-child-care-centers-child-car",
+    "pdf": "directives/2026/41471-criteria-and-procedures-for-the-child-care-centers-child-car/source.pdf",
+    "metadata": "directives/2026/41471-criteria-and-procedures-for-the-child-care-centers-child-car/metadata.json",
+    "text": "directives/2026/41471-criteria-and-procedures-for-the-child-care-centers-child-car/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:00.195Z"
+}

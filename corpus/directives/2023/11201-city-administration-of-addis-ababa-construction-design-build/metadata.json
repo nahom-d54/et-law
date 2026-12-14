@@ -1,0 +1,64 @@
+{
+  "id": 11201,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "City Administration of Addis Ababa Construction Design, Building and Consultation Enterprise Human Resource Placement Directive No.138/2023",
+    "am": "በአዲስ አበባ ከተማ አስተዳዳርየኮንስትራክሽን ዲዛይን፣ ግንባታና ማማከር ድርጅት የሰው ሀብት ምደባ አፈጻጸም መመሪያ ቁጥር 138/2015"
+  },
+  "document_number": "138/2013",
+  "date": "2023-01-26",
+  "date_ethiopian": "ጥር 18፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/city-administration-of-addis-ababa-construction-design-building-and-consultation-enterprise-human-resource-placement-directive-number-138-2023/",
+    "canonical": "https://justice.gov.et/am/directives/city-administration-of-addis-ababa-construction-design-building-and-consultation-enterprise-human-resource-placement-directive-number-138-2023/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/City-Administration-of-Addis-Ababa-Construction-Design-Building-and-Consultation-Enterprise-Human-Resource-Placement-Directive-No.-138-2023.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4455,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/City-Administration-of-Addis-Ababa-Construction-Design-Building-and-Consultation-Enterprise-Human-Resource-Placement-Directive-No.-138-2023.pdf",
+    "source": "catalog",
+    "file": "directives/2023/11201-city-administration-of-addis-ababa-construction-design-build/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1604246,
+    "sha256": "a79f3fdf0ae29e21b2f1d74cb8e05165332e3893470a1a7a2d987b827b13658b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11201,
+    "path": "/directives/city-administration-of-addis-ababa-construction-design-building-and-consultation-enterprise-human-resource-placement-directive-number-138-2023/",
+    "featured_media": 11207,
+    "modified": "2025-02-21T13:06:29"
+  },
+  "paths": {
+    "dir": "directives/2023/11201-city-administration-of-addis-ababa-construction-design-build",
+    "pdf": "directives/2023/11201-city-administration-of-addis-ababa-construction-design-build/source.pdf",
+    "metadata": "directives/2023/11201-city-administration-of-addis-ababa-construction-design-build/metadata.json",
+    "text": "directives/2023/11201-city-administration-of-addis-ababa-construction-design-build/text.txt",
+    "content": "directives/2023/11201-city-administration-of-addis-ababa-construction-design-build/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:49.422Z",
+  "content": {
+    "file": "directives/2023/11201-city-administration-of-addis-ababa-construction-design-build/content.txt",
+    "chars": 1992
+  }
+}

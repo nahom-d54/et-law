@@ -1,0 +1,68 @@
+{
+  "id": 10477,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for Higher Education Institutions' Institutional and Program Accreditation (Directive No. 991/2024)",
+    "am": "የከፍተኛ ትምህርት ተቋማት የተቋም እና የፕሮግራም እውቅና አሰጣጥ መመሪያ ቁጥር 991/2016"
+  },
+  "document_number": "991/2016",
+  "date": "2024-02-27",
+  "date_ethiopian": "የካቲት 19፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-higher-education-institutions-institutional-and-program-accreditation-directive-no-991-2024/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-higher-education-institutions-institutional-and-program-accreditation-directive-no-991-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/02/Directive-for-Higher-Education-Institutions-Institutional-and-Program-Accreditation-Directive-No.-991-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4471,
+      37616,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/02/Directive-for-Higher-Education-Institutions-Institutional-and-Program-Accreditation-Directive-No.-991-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10477-directive-for-higher-education-institutions-institutional-an/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 656193,
+    "sha256": "f71395f0ea2eeb37315b059f917e6818e156340e546a3a763787bc6f0ae00635"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10477,
+    "path": "/directives/directive-for-higher-education-institutions-institutional-and-program-accreditation-directive-no-991-2024/",
+    "featured_media": 33864,
+    "modified": "2025-05-11T11:22:06"
+  },
+  "paths": {
+    "dir": "directives/2024/10477-directive-for-higher-education-institutions-institutional-an",
+    "pdf": "directives/2024/10477-directive-for-higher-education-institutions-institutional-an/source.pdf",
+    "metadata": "directives/2024/10477-directive-for-higher-education-institutions-institutional-an/metadata.json",
+    "text": "directives/2024/10477-directive-for-higher-education-institutions-institutional-an/text.txt",
+    "content": "directives/2024/10477-directive-for-higher-education-institutions-institutional-an/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:52.136Z",
+  "content": {
+    "file": "directives/2024/10477-directive-for-higher-education-institutions-institutional-an/content.txt",
+    "chars": 303
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 9417,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Higher Education Scholarship Implementation Directive No. 916/2014",
+    "am": "የከፍተኛ ትምህርት የስኮሊርሺፕ ማስፈጸሚያ መመሪያ ቁጥር 916/2014"
+  },
+  "document_number": "916/2014",
+  "date": "2022-06-02",
+  "date_ethiopian": "ግንቦት 25፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/higher-education-scholarship-implementation-directive-no-916-2014/",
+    "canonical": "https://justice.gov.et/am/directives/higher-education-scholarship-implementation-directive-no-916-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Higher-Education-Scholarship-Implementation-Directive-No.-916-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Higher-Education-Scholarship-Implementation-Directive-No.-916-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9417-higher-education-scholarship-implementation-directive-no-916/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 941118,
+    "sha256": "581a9bd33be1fbd0798a61156603a0ecb0539a7c58ddea5c0f5d07cf0f7bc732"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9417,
+    "path": "/directives/higher-education-scholarship-implementation-directive-no-916-2014/",
+    "featured_media": 9419,
+    "modified": "2025-04-22T22:19:08"
+  },
+  "paths": {
+    "dir": "directives/2022/9417-higher-education-scholarship-implementation-directive-no-916",
+    "pdf": "directives/2022/9417-higher-education-scholarship-implementation-directive-no-916/source.pdf",
+    "metadata": "directives/2022/9417-higher-education-scholarship-implementation-directive-no-916/metadata.json",
+    "text": "directives/2022/9417-higher-education-scholarship-implementation-directive-no-916/text.txt",
+    "content": "directives/2022/9417-higher-education-scholarship-implementation-directive-no-916/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:46.667Z",
+  "content": {
+    "file": "directives/2022/9417-higher-education-scholarship-implementation-directive-no-916/content.txt",
+    "chars": 783
+  }
+}

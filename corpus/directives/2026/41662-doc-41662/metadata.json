@@ -1,0 +1,60 @@
+{
+  "id": 41662,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1064/2025 Issued on For the Implementation of Investment Incentives",
+    "am": "ለኢንቨስትመንት ማበረታቻ ደንብ አፈጻጸም ስለተዘጋጀው መመሪያ ቁጥር 1064/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No.1064/2025",
+  "date": "2026-03-09",
+  "date_ethiopian": "ግንቦት 18፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%88%88%e1%8a%a2%e1%8a%95%e1%89%a8%e1%88%b5%e1%89%b5%e1%88%98%e1%8a%95%e1%89%b5-%e1%88%9b%e1%89%a0%e1%88%a8%e1%89%b3%e1%89%bb-%e1%8b%b0%e1%8a%95%e1%89%a5-%e1%8a%a0%e1%8d%88%e1%8c%bb%e1%8c%b8/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%88%88%e1%8a%a2%e1%8a%95%e1%89%a8%e1%88%b5%e1%89%b5%e1%88%98%e1%8a%95%e1%89%b5-%e1%88%9b%e1%89%a0%e1%88%a8%e1%89%b3%e1%89%bb-%e1%8b%b0%e1%8a%95%e1%89%a5-%e1%8a%a0%e1%8d%88%e1%8c%bb%e1%8c%b8/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1064-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%88%88%E1%8A%A2%E1%8A%95%E1%89%A8%E1%88%B5%E1%89%B5%E1%88%98%E1%8A%95%E1%89%B5-%E1%88%9B%E1%89%A0%E1%88%A8%E1%89%B3%E1%89%BB-%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%B5%E1%88%88%E1%89%B0%E1%8B%98%E1%8C%8B%E1%8C%80%E1%8B%8D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%89%80%E1%88%A8%E1%89%A0-%E1%8A%A0%E1%8C%AD%E1%88%AD-%E1%88%98%E1%8C%8D%E1%88%88%E1%8C%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4506,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1064-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%88%88%E1%8A%A2%E1%8A%95%E1%89%A8%E1%88%B5%E1%89%B5%E1%88%98%E1%8A%95%E1%89%B5-%E1%88%9B%E1%89%A0%E1%88%A8%E1%89%B3%E1%89%BB-%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%B5%E1%88%88%E1%89%B0%E1%8B%98%E1%8C%8B%E1%8C%80%E1%8B%8D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%89%80%E1%88%A8%E1%89%A0-%E1%8A%A0%E1%8C%AD%E1%88%AD-%E1%88%98%E1%8C%8D%E1%88%88%E1%8C%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41662-doc-41662/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 120160,
+    "sha256": "7fac376421569dad14131a9b03f447bb50f23d1bec99b37d228ee1fda6bd3ad7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41662,
+    "path": "/directives/%e1%88%88%e1%8a%a2%e1%8a%95%e1%89%a8%e1%88%b5%e1%89%b5%e1%88%98%e1%8a%95%e1%89%b5-%e1%88%9b%e1%89%a0%e1%88%a8%e1%89%b3%e1%89%bb-%e1%8b%b0%e1%8a%95%e1%89%a5-%e1%8a%a0%e1%8d%88%e1%8c%bb%e1%8c%b8/",
+    "featured_media": 41665,
+    "modified": "2026-03-09T10:24:40"
+  },
+  "paths": {
+    "dir": "directives/2026/41662-doc-41662",
+    "pdf": "directives/2026/41662-doc-41662/source.pdf",
+    "metadata": "directives/2026/41662-doc-41662/metadata.json",
+    "text": "directives/2026/41662-doc-41662/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:28.768Z"
+}

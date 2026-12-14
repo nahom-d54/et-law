@@ -1,0 +1,60 @@
+{
+  "id": 41447,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Excise Tax Control System Directive",
+    "am": "የኤክሳይዝ ታክስ ቁጥጥር ስርዓት መመሪያ"
+  },
+  "document_number": "Directive No. 1079/2025",
+  "date": "2026-02-09",
+  "date_ethiopian": "ግንቦት 21፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/excise-tax-control-system-directive-no-1079-2025/",
+    "canonical": "https://justice.gov.et/am/directives/excise-tax-control-system-directive-no-1079-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1079-2025-Excise-Tax-Control-System-Directive-Number-1079-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1079-2025-Excise-Tax-Control-System-Directive-Number-1079-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41447-excise-tax-control-system-directive-no-1079-2025/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 280862,
+    "sha256": "31dfa375f69e2514ccfa5b19e1fe00093230a60deda7127769ee2ea59ea6263e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41447,
+    "path": "/directives/excise-tax-control-system-directive-no-1079-2025/",
+    "featured_media": 41449,
+    "modified": "2026-02-09T16:02:54"
+  },
+  "paths": {
+    "dir": "directives/2026/41447-excise-tax-control-system-directive-no-1079-2025",
+    "pdf": "directives/2026/41447-excise-tax-control-system-directive-no-1079-2025/source.pdf",
+    "metadata": "directives/2026/41447-excise-tax-control-system-directive-no-1079-2025/metadata.json",
+    "text": "directives/2026/41447-excise-tax-control-system-directive-no-1079-2025/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:56.064Z"
+}

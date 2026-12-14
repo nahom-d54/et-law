@@ -1,0 +1,64 @@
+{
+  "id": 10487,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Broadcast Service Program Copy Management Directive No. 998/2016",
+    "am": "የብሮድካስት አገልግሎት ፕሮግራም ቅጂ አያያዝ መመሪያ ቁጥር 998/2016"
+  },
+  "document_number": "998/2016",
+  "date": "2024-04-01",
+  "date_ethiopian": "መጋቢት 23፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/broadcast-service-program-copy-management-directive-no-998-2016/",
+    "canonical": "https://justice.gov.et/am/directives/broadcast-service-program-copy-management-directive-no-998-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/04/Broadcast-Service-Program-Copy-Management-Directive-No.-998-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4469,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/04/Broadcast-Service-Program-Copy-Management-Directive-No.-998-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10487-broadcast-service-program-copy-management-directive-no-998-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 115031,
+    "sha256": "c5783af8cada546e0c7c5afae8fed401626f43795d0064d44b309621974b31f2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10487,
+    "path": "/directives/broadcast-service-program-copy-management-directive-no-998-2016/",
+    "featured_media": 33875,
+    "modified": "2025-05-11T11:56:17"
+  },
+  "paths": {
+    "dir": "directives/2024/10487-broadcast-service-program-copy-management-directive-no-998-2",
+    "pdf": "directives/2024/10487-broadcast-service-program-copy-management-directive-no-998-2/source.pdf",
+    "metadata": "directives/2024/10487-broadcast-service-program-copy-management-directive-no-998-2/metadata.json",
+    "text": "directives/2024/10487-broadcast-service-program-copy-management-directive-no-998-2/text.txt",
+    "content": "directives/2024/10487-broadcast-service-program-copy-management-directive-no-998-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:00.947Z",
+  "content": {
+    "file": "directives/2024/10487-broadcast-service-program-copy-management-directive-no-998-2/content.txt",
+    "chars": 427
+  }
+}

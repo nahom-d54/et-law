@@ -1,0 +1,64 @@
+{
+  "id": 9379,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Procedure for Submitting Administrative Documents to the Ministry of Justice for Approval and Registering Approved Documents (Directive No. 911/2014)",
+    "am": "የአስተዳደር ተቋም ረቂቅ መመሪያ ለፍትሕ ሚኒስቴር ለአስተያየት የሚላክበት እና የፀደቀ መመሪያ የሚመዘገብበት የአሠራር ሥርዓት (መመሪያ ቁጥር 911/2014)"
+  },
+  "document_number": "911/2014",
+  "date": "2022-06-21",
+  "date_ethiopian": "ሰኔ 14፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-procedure-for-submitting-administrative-documents-to-the-ministry-of-justice-for-approval-and-registering-approved-documents-directive-no-911-2014/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-procedure-for-submitting-administrative-documents-to-the-ministry-of-justice-for-approval-and-registering-approved-documents-directive-no-911-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/06/Directive-on-the-Procedure-for-Submitting-Administrative-Documents-to-the-Ministry-of-Justice-for-Approval-and-Registering-Approved-Documents-Directive-No.-911-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Judicial Administration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4785,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/06/Directive-on-the-Procedure-for-Submitting-Administrative-Documents-to-the-Ministry-of-Justice-for-Approval-and-Registering-Approved-Documents-Directive-No.-911-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9379-directive-on-the-procedure-for-submitting-administrative-doc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 366127,
+    "sha256": "7fc437b82ab3a61df3fbcf9993a4c74dd7e88f87dc3899a1d9fea57e85202e1e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9379,
+    "path": "/directives/directive-on-the-procedure-for-submitting-administrative-documents-to-the-ministry-of-justice-for-approval-and-registering-approved-documents-directive-no-911-2014/",
+    "featured_media": 33405,
+    "modified": "2025-05-08T10:17:16"
+  },
+  "paths": {
+    "dir": "directives/2022/9379-directive-on-the-procedure-for-submitting-administrative-doc",
+    "pdf": "directives/2022/9379-directive-on-the-procedure-for-submitting-administrative-doc/source.pdf",
+    "metadata": "directives/2022/9379-directive-on-the-procedure-for-submitting-administrative-doc/metadata.json",
+    "text": "directives/2022/9379-directive-on-the-procedure-for-submitting-administrative-doc/text.txt",
+    "content": "directives/2022/9379-directive-on-the-procedure-for-submitting-administrative-doc/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:52.627Z",
+  "content": {
+    "file": "directives/2022/9379-directive-on-the-procedure-for-submitting-administrative-doc/content.txt",
+    "chars": 545
+  }
+}

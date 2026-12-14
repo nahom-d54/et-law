@@ -1,0 +1,64 @@
+{
+  "id": 9403,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on Tuition Fee Rates for Expenses Covered by Government Budget in Higher Education Institutions (Directive No. 913/2014)",
+    "am": "በከፍተኛ ትምህርት ተቋማት በመንግሥት በጀት ለሚሸፈኑ ወጪዎች የክፍያ ተመን መመሪያ ቁጥር 913/2014"
+  },
+  "document_number": "913/2014",
+  "date": "2022-07-01",
+  "date_ethiopian": "ሰኔ 24፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-tuition-fee-rates-for-expenses-covered-by-government-budget-in-higher-education-institutions-directive-no-913-2014/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-tuition-fee-rates-for-expenses-covered-by-government-budget-in-higher-education-institutions-directive-no-913-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/07/Directive-on-Tuition-Fee-Rates-for-Expenses-Covered-by-Government-Budget-in-Higher-Education-Institutions-Directive-No.-913-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Finance & Budgeting"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4510,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/07/Directive-on-Tuition-Fee-Rates-for-Expenses-Covered-by-Government-Budget-in-Higher-Education-Institutions-Directive-No.-913-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9403-directive-on-tuition-fee-rates-for-expenses-covered-by-gover/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 426699,
+    "sha256": "8b09a929a18f15544c491231b050e31266d920a112d893de458a9c9cdea6375b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9403,
+    "path": "/directives/directive-on-tuition-fee-rates-for-expenses-covered-by-government-budget-in-higher-education-institutions-directive-no-913-2014/",
+    "featured_media": 33407,
+    "modified": "2025-05-08T12:51:03"
+  },
+  "paths": {
+    "dir": "directives/2022/9403-directive-on-tuition-fee-rates-for-expenses-covered-by-gover",
+    "pdf": "directives/2022/9403-directive-on-tuition-fee-rates-for-expenses-covered-by-gover/source.pdf",
+    "metadata": "directives/2022/9403-directive-on-tuition-fee-rates-for-expenses-covered-by-gover/metadata.json",
+    "text": "directives/2022/9403-directive-on-tuition-fee-rates-for-expenses-covered-by-gover/text.txt",
+    "content": "directives/2022/9403-directive-on-tuition-fee-rates-for-expenses-covered-by-gover/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:53.301Z",
+  "content": {
+    "file": "directives/2022/9403-directive-on-tuition-fee-rates-for-expenses-covered-by-gover/content.txt",
+    "chars": 1137
+  }
+}

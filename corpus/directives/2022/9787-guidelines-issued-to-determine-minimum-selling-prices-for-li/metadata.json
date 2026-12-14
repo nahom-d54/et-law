@@ -1,0 +1,66 @@
+{
+  "id": 9787,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines Issued to Determine Minimum Selling Prices for Live Animal Exports (Directive no. 863/2014)",
+    "am": "የቁም እንስሳት ኤክስፖርት ዝቅተኛ የመሸጫ ዋጋ ለመወሰን የወጣ መመሪያ ቁጥር 863/2014"
+  },
+  "document_number": "863/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-issued-to-determine-minimum-selling-prices-for-live-animal-exports-directive-no-863-2014/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-issued-to-determine-minimum-selling-prices-for-live-animal-exports-directive-no-863-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Guidelines-Issued-to-Determine-Minimum-Selling-Prices-for-Live-Animal-Exports-Directive-no.-863-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Commercial & Business",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4453,
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Guidelines-Issued-to-Determine-Minimum-Selling-Prices-for-Live-Animal-Exports-Directive-no.-863-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9787-guidelines-issued-to-determine-minimum-selling-prices-for-li/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 340265,
+    "sha256": "1f951342da8c738a5eed829c8658895ff28b2a26d0b114c76474b7a87c3e9a08"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9787,
+    "path": "/directives/guidelines-issued-to-determine-minimum-selling-prices-for-live-animal-exports-directive-no-863-2014/",
+    "featured_media": 31841,
+    "modified": "2025-05-04T22:43:04"
+  },
+  "paths": {
+    "dir": "directives/2022/9787-guidelines-issued-to-determine-minimum-selling-prices-for-li",
+    "pdf": "directives/2022/9787-guidelines-issued-to-determine-minimum-selling-prices-for-li/source.pdf",
+    "metadata": "directives/2022/9787-guidelines-issued-to-determine-minimum-selling-prices-for-li/metadata.json",
+    "text": "directives/2022/9787-guidelines-issued-to-determine-minimum-selling-prices-for-li/text.txt",
+    "content": "directives/2022/9787-guidelines-issued-to-determine-minimum-selling-prices-for-li/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:24.900Z",
+  "content": {
+    "file": "directives/2022/9787-guidelines-issued-to-determine-minimum-selling-prices-for-li/content.txt",
+    "chars": 514
+  }
+}

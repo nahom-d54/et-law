@@ -1,0 +1,62 @@
+{
+  "id": 41452,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopia Customs Valuation Directive",
+    "am": "የኢትዮጵያ ጉምሩክ ዋጋ አተማመን መመሪያ"
+  },
+  "document_number": "Directive No. 1080/2025",
+  "date": "2026-02-09",
+  "date_ethiopian": "ግንቦት 21፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopia-customs-valuation-directive/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopia-customs-valuation-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1080-2017-%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB-%E1%8C%89%E1%88%9D%E1%88%A9%E1%8A%AD-%E1%8B%8B%E1%8C%8B-%E1%8A%A0%E1%89%B0%E1%88%9B%E1%88%98%E1%8A%95-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1080-2017-.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Tariffs",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4605,
+      4490,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1080-2017-%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB-%E1%8C%89%E1%88%9D%E1%88%A9%E1%8A%AD-%E1%8B%8B%E1%8C%8B-%E1%8A%A0%E1%89%B0%E1%88%9B%E1%88%98%E1%8A%95-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1080-2017-.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41452-ethiopia-customs-valuation-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 526138,
+    "sha256": "1ef1d11bace42085b83ad8df52e382e8763dcecde2729b64152300a17c2449cc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41452,
+    "path": "/directives/ethiopia-customs-valuation-directive/",
+    "featured_media": 41455,
+    "modified": "2026-02-09T16:22:18"
+  },
+  "paths": {
+    "dir": "directives/2026/41452-ethiopia-customs-valuation-directive",
+    "pdf": "directives/2026/41452-ethiopia-customs-valuation-directive/source.pdf",
+    "metadata": "directives/2026/41452-ethiopia-customs-valuation-directive/metadata.json",
+    "text": "directives/2026/41452-ethiopia-customs-valuation-directive/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:56.396Z"
+}

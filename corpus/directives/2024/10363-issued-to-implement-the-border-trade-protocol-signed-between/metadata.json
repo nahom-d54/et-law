@@ -1,0 +1,64 @@
+{
+  "id": 10363,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Issued to Implement the Border Trade Protocol Signed Between Ethiopia and South Sudan (Directive No. 983/2024)",
+    "am": "በኢትዮጵያ እና በደቡብ ሱዳን መካከል የተፈረመውን የድንበር ንግድ ፕሮቶኮል ተግባራዊ ለማድረግ ወጣ መመሪያ ቁጥር 983/2024"
+  },
+  "document_number": "983/2024",
+  "date": "2024-01-30",
+  "date_ethiopian": "ጥር 21፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issued-to-implement-the-border-trade-protocol-signed-between-ethiopia-and-south-sudan-directive-no-983-2024/",
+    "canonical": "https://justice.gov.et/am/directives/issued-to-implement-the-border-trade-protocol-signed-between-ethiopia-and-south-sudan-directive-no-983-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/01/983-Issued-To-Implement-The-Border-Trade-Protocol-Signed-Between-Ethiopia-And-South-Sudan-Directive-No.-983.2024-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4461,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/01/983-Issued-To-Implement-The-Border-Trade-Protocol-Signed-Between-Ethiopia-And-South-Sudan-Directive-No.-983.2024-1.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10363-issued-to-implement-the-border-trade-protocol-signed-between/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 394178,
+    "sha256": "72e4f31a660cbd5683bd98a8325d868f8fb6f853d6199593338833f0be5d9f76"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10363,
+    "path": "/directives/issued-to-implement-the-border-trade-protocol-signed-between-ethiopia-and-south-sudan-directive-no-983-2024/",
+    "featured_media": 33465,
+    "modified": "2025-05-09T10:14:09"
+  },
+  "paths": {
+    "dir": "directives/2024/10363-issued-to-implement-the-border-trade-protocol-signed-between",
+    "pdf": "directives/2024/10363-issued-to-implement-the-border-trade-protocol-signed-between/source.pdf",
+    "metadata": "directives/2024/10363-issued-to-implement-the-border-trade-protocol-signed-between/metadata.json",
+    "text": "directives/2024/10363-issued-to-implement-the-border-trade-protocol-signed-between/text.txt",
+    "content": "directives/2024/10363-issued-to-implement-the-border-trade-protocol-signed-between/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:16.901Z",
+  "content": {
+    "file": "directives/2024/10363-issued-to-implement-the-border-trade-protocol-signed-between/content.txt",
+    "chars": 1023
+  }
+}

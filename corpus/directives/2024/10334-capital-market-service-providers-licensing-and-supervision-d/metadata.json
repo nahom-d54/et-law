@@ -1,0 +1,66 @@
+{
+  "id": 10334,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Capital Market Service Providers Licensing And Supervision Directive No. 980/2016",
+    "am": "የካፒታል ገበያ አገልግሎት ሰጪዎች ፈቃድ አሰጣጥ እና ቁጥጥር መመሪያ ቁጥር 980/2016"
+  },
+  "document_number": "980/2016",
+  "date": "2024-01-30",
+  "date_ethiopian": "ጥር 21፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/capital-market-service-providers-licensing-and-supervision-directive-no-980-2016/",
+    "canonical": "https://justice.gov.et/am/directives/capital-market-service-providers-licensing-and-supervision-directive-no-980-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/01/Capital-Market-Service-Providers-Licensing-And-Supervision-Directive-No.-980-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate & Business Registration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4492,
+      4493,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/01/Capital-Market-Service-Providers-Licensing-And-Supervision-Directive-No.-980-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10334-capital-market-service-providers-licensing-and-supervision-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2035007,
+    "sha256": "387ec64eb4e9792c8b98375bd17a82a68a9336462208c45f6b4c12756ee6f634"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10334,
+    "path": "/directives/capital-market-service-providers-licensing-and-supervision-directive-no-980-2016/",
+    "featured_media": 17993,
+    "modified": "2025-04-04T03:37:54"
+  },
+  "paths": {
+    "dir": "directives/2024/10334-capital-market-service-providers-licensing-and-supervision-d",
+    "pdf": "directives/2024/10334-capital-market-service-providers-licensing-and-supervision-d/source.pdf",
+    "metadata": "directives/2024/10334-capital-market-service-providers-licensing-and-supervision-d/metadata.json",
+    "text": "directives/2024/10334-capital-market-service-providers-licensing-and-supervision-d/text.txt",
+    "content": "directives/2024/10334-capital-market-service-providers-licensing-and-supervision-d/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:10.355Z",
+  "content": {
+    "file": "directives/2024/10334-capital-market-service-providers-licensing-and-supervision-d/content.txt",
+    "chars": 518
+  }
+}

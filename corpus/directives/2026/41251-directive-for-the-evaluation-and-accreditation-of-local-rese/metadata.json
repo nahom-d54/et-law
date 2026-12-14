@@ -1,0 +1,62 @@
+{
+  "id": 41251,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for the Evaluation and Accreditation of Local Research Journals",
+    "am": "የሀገር ውስጥ የምርምር ጆርናል ግምገማ እና እውቅና አሰጣጥ መመሪያ መመሪያ"
+  },
+  "document_number": "Directive No. 1113/2025",
+  "date": "2026-02-04",
+  "date_ethiopian": "ጥቅምት 19÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-the-evaluation-and-accreditation-of-local-research-journals-directive-no-1113-2025/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-the-evaluation-and-accreditation-of-local-research-journals-directive-no-1113-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1113-%E1%8B%A8%E1%88%80%E1%8C%88%E1%88%AD-%E1%8B%8D%E1%88%B5%E1%8C%A5-%E1%8B%A8%E1%88%9D%E1%88%AD%E1%88%9D%E1%88%AD-%E1%8C%86%E1%88%AD%E1%8A%93%E1%88%8D-%E1%8C%8D%E1%88%9D%E1%8C%88%E1%88%9B-%E1%8A%A5%E1%8A%93-%E1%8A%A5%E1%8B%8D%E1%89%85%E1%8A%93-%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1113-2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education",
+      "Research and Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4205,
+      4760,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1113-%E1%8B%A8%E1%88%80%E1%8C%88%E1%88%AD-%E1%8B%8D%E1%88%B5%E1%8C%A5-%E1%8B%A8%E1%88%9D%E1%88%AD%E1%88%9D%E1%88%AD-%E1%8C%86%E1%88%AD%E1%8A%93%E1%88%8D-%E1%8C%8D%E1%88%9D%E1%8C%88%E1%88%9B-%E1%8A%A5%E1%8A%93-%E1%8A%A5%E1%8B%8D%E1%89%85%E1%8A%93-%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1113-2018.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41251-directive-for-the-evaluation-and-accreditation-of-local-rese/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 524072,
+    "sha256": "a0e6af6973aa4510e1ca9ab633f26893a34bf718d3914e1d93a4ab1d4c2fe054"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41251,
+    "path": "/directives/directive-for-the-evaluation-and-accreditation-of-local-research-journals-directive-no-1113-2025/",
+    "featured_media": 41253,
+    "modified": "2026-02-04T14:12:18"
+  },
+  "paths": {
+    "dir": "directives/2026/41251-directive-for-the-evaluation-and-accreditation-of-local-rese",
+    "pdf": "directives/2026/41251-directive-for-the-evaluation-and-accreditation-of-local-rese/source.pdf",
+    "metadata": "directives/2026/41251-directive-for-the-evaluation-and-accreditation-of-local-rese/metadata.json",
+    "text": "directives/2026/41251-directive-for-the-evaluation-and-accreditation-of-local-rese/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:28.986Z"
+}

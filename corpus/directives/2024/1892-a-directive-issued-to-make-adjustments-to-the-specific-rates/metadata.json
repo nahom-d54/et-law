@@ -1,0 +1,68 @@
+{
+  "id": 1892,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive Issued to Make Adjustments to the Specific Rates of Excise Tax (Directive No. 1007/2024)",
+    "am": "በተጣለ የኤክሳይዝ ታክስ ምጣኔ ላይ ማስተካከያ ለማድረግ የወጣ መመሪያ ቁጥር 1007/2016"
+  },
+  "document_number": "1007/2016",
+  "date": "2024-07-11",
+  "date_ethiopian": "ሐምሌ 4፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-issued-to-make-adjustments-to-the-specific-rates-of-excise-tax-no-1007-2024/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-issued-to-make-adjustments-to-the-specific-rates-of-excise-tax-no-1007-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/07/A-Directive-Issued-To-Make-Adjustments-To-The-Specific-Rates-Of-Excise-TAX-No.-10072024-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Finance",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4582,
+      4490,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/07/A-Directive-Issued-To-Make-Adjustments-To-The-Specific-Rates-Of-Excise-TAX-No.-10072024-1.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1892-a-directive-issued-to-make-adjustments-to-the-specific-rates/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 354154,
+    "sha256": "0c1590929cc7da76b2ec486011fb39ba1f7528e33fc87671bce8069cbf650db6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1892,
+    "path": "/directives/a-directive-issued-to-make-adjustments-to-the-specific-rates-of-excise-tax-no-1007-2024/",
+    "featured_media": 33891,
+    "modified": "2025-05-11T12:10:57"
+  },
+  "paths": {
+    "dir": "directives/2024/1892-a-directive-issued-to-make-adjustments-to-the-specific-rates",
+    "pdf": "directives/2024/1892-a-directive-issued-to-make-adjustments-to-the-specific-rates/source.pdf",
+    "metadata": "directives/2024/1892-a-directive-issued-to-make-adjustments-to-the-specific-rates/metadata.json",
+    "text": "directives/2024/1892-a-directive-issued-to-make-adjustments-to-the-specific-rates/text.txt",
+    "content": "directives/2024/1892-a-directive-issued-to-make-adjustments-to-the-specific-rates/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:10.221Z",
+  "content": {
+    "file": "directives/2024/1892-a-directive-issued-to-make-adjustments-to-the-specific-rates/content.txt",
+    "chars": 1274
+  }
+}

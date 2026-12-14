@@ -1,0 +1,68 @@
+{
+  "id": 9148,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Clinical Trial Directive No. 964/2023",
+    "am": "የህክምና ሙከራ መመሪያ ቁጥር 964/2015"
+  },
+  "document_number": "964/2015",
+  "date": "2023-04-13",
+  "date_ethiopian": "ሚያዝያ 5፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/clinical-trial-directive-no-964-2023/",
+    "canonical": "https://justice.gov.et/am/directives/clinical-trial-directive-no-964-2023/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/04/Clinical-Trial-Directive-No.-964-2023.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Health & Safety"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4470,
+      4572,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/04/Clinical-Trial-Directive-No.-964-2023.pdf",
+    "source": "catalog",
+    "file": "directives/2023/9148-clinical-trial-directive-no-964-2023/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1564213,
+    "sha256": "29196442c0dff06e1d09d4b5b99986979667aaf79a2986115b992ef04bdc884f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9148,
+    "path": "/directives/clinical-trial-directive-no-964-2023/",
+    "featured_media": 17818,
+    "modified": "2025-04-04T03:50:54"
+  },
+  "paths": {
+    "dir": "directives/2023/9148-clinical-trial-directive-no-964-2023",
+    "pdf": "directives/2023/9148-clinical-trial-directive-no-964-2023/source.pdf",
+    "metadata": "directives/2023/9148-clinical-trial-directive-no-964-2023/metadata.json",
+    "text": "directives/2023/9148-clinical-trial-directive-no-964-2023/text.txt",
+    "content": "directives/2023/9148-clinical-trial-directive-no-964-2023/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:54.263Z",
+  "content": {
+    "file": "directives/2023/9148-clinical-trial-directive-no-964-2023/content.txt",
+    "chars": 2040
+  }
+}

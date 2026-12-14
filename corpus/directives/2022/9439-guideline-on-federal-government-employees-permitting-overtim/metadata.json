@@ -1,0 +1,64 @@
+{
+  "id": 9439,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guideline on Federal Government Employees Permitting Overtime Work, Pay Amounts and Compensatory Leave (Directive No. 921/2014)",
+    "am": "የፌዴራል መንግሥት ሠራተኞች የትርፍ ሰዓት ሥራ ስለሚፈቀድበት፣ የክፍያው መጠን እና ማካካሻ እረፍት ስለሚሰጥበት ሁኔታ የወጣ መመሪያ ቁጥር 921/2014"
+  },
+  "document_number": "921/2014",
+  "date": "2022-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guideline-on-federal-government-employees-permitting-overtime-work-pay-amounts-and-compensatory-leave-directive-no-921-2014/",
+    "canonical": "https://justice.gov.et/am/directives/guideline-on-federal-government-employees-permitting-overtime-work-pay-amounts-and-compensatory-leave-directive-no-921-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/07/Guideline-on-Federal-Government-Employees-Permitting-Overtime-Work-Pay-Amounts-and-Compensatory-Leave-Directive-No.-921-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/07/Guideline-on-Federal-Government-Employees-Permitting-Overtime-Work-Pay-Amounts-and-Compensatory-Leave-Directive-No.-921-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9439-guideline-on-federal-government-employees-permitting-overtim/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 404254,
+    "sha256": "6a67210775baeba01e22ddbde94aede019e16abf63a972b3464f31af83eb3551"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9439,
+    "path": "/directives/guideline-on-federal-government-employees-permitting-overtime-work-pay-amounts-and-compensatory-leave-directive-no-921-2014/",
+    "featured_media": 33416,
+    "modified": "2025-05-08T13:59:30"
+  },
+  "paths": {
+    "dir": "directives/2022/9439-guideline-on-federal-government-employees-permitting-overtim",
+    "pdf": "directives/2022/9439-guideline-on-federal-government-employees-permitting-overtim/source.pdf",
+    "metadata": "directives/2022/9439-guideline-on-federal-government-employees-permitting-overtim/metadata.json",
+    "text": "directives/2022/9439-guideline-on-federal-government-employees-permitting-overtim/text.txt",
+    "content": "directives/2022/9439-guideline-on-federal-government-employees-permitting-overtim/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:56.018Z",
+  "content": {
+    "file": "directives/2022/9439-guideline-on-federal-government-employees-permitting-overtim/content.txt",
+    "chars": 177
+  }
+}

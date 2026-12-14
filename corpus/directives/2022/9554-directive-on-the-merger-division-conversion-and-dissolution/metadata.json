@@ -1,0 +1,66 @@
+{
+  "id": 9554,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Merger, Division, Conversion and Dissolution of Organizations (Directive No. 936/2022)",
+    "am": "ስለ ድርጅቶች መዋሃድ፣ መከፋፈል፣ መለወጥና መፍረስ የወጣ መመሪያ ቁጥር 936/2015"
+  },
+  "document_number": "936/2022",
+  "date": "2022-12-22",
+  "date_ethiopian": "ታኅሣሥ 13፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-merger-division-conversion-and-dissolution-of-organizations-directive-no-936-2022/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-merger-division-conversion-and-dissolution-of-organizations-directive-no-936-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Directive-on-the-Merger-Division-Conversion-and-Dissolution-of-Organizations-Directive-No-936-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Directive-on-the-Merger-Division-Conversion-and-Dissolution-of-Organizations-Directive-No-936-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9554-directive-on-the-merger-division-conversion-and-dissolution/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 728063,
+    "sha256": "081568c78b441f71f6daae83c61adc08f11fd475054a105f800786aad1119462"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9554,
+    "path": "/directives/directive-on-the-merger-division-conversion-and-dissolution-of-organizations-directive-no-936-2022/",
+    "featured_media": 33435,
+    "modified": "2025-05-09T09:05:23"
+  },
+  "paths": {
+    "dir": "directives/2022/9554-directive-on-the-merger-division-conversion-and-dissolution",
+    "pdf": "directives/2022/9554-directive-on-the-merger-division-conversion-and-dissolution/source.pdf",
+    "metadata": "directives/2022/9554-directive-on-the-merger-division-conversion-and-dissolution/metadata.json",
+    "text": "directives/2022/9554-directive-on-the-merger-division-conversion-and-dissolution/text.txt",
+    "content": "directives/2022/9554-directive-on-the-merger-division-conversion-and-dissolution/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:13.308Z",
+  "content": {
+    "file": "directives/2022/9554-directive-on-the-merger-division-conversion-and-dissolution/content.txt",
+    "chars": 1380
+  }
+}

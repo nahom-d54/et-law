@@ -1,0 +1,64 @@
+{
+  "id": 1909,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Communication Service Licensing and Regulatory Fees (Directive No. 1024/2017)",
+    "am": "የኮሙኒኬሽን አገልግሎት ፈቃድ እና የሬጉላቶሪ ክፍያዎች መመሪያ ቁጥር 1024/2017"
+  },
+  "document_number": "1024/2017",
+  "date": "2024-09-24",
+  "date_ethiopian": "መስከረም 14፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/communication-service-licensing-and-regulatory-fees-directive-no-1024-2017/",
+    "canonical": "https://justice.gov.et/am/directives/communication-service-licensing-and-regulatory-fees-directive-no-1024-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Communication-Service-Licensing-and-Regulatory-Fees-Directive-No.-10242017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4469,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Communication-Service-Licensing-and-Regulatory-Fees-Directive-No.-10242017.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1909-communication-service-licensing-and-regulatory-fees-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3587910,
+    "sha256": "5b31da1f539560236c57ee8d5b7fdff84c0315594c79ff4db1ea196df063990c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1909,
+    "path": "/directives/communication-service-licensing-and-regulatory-fees-directive-no-1024-2017/",
+    "featured_media": 10666,
+    "modified": "2025-04-04T03:22:22"
+  },
+  "paths": {
+    "dir": "directives/2024/1909-communication-service-licensing-and-regulatory-fees-directiv",
+    "pdf": "directives/2024/1909-communication-service-licensing-and-regulatory-fees-directiv/source.pdf",
+    "metadata": "directives/2024/1909-communication-service-licensing-and-regulatory-fees-directiv/metadata.json",
+    "text": "directives/2024/1909-communication-service-licensing-and-regulatory-fees-directiv/text.txt",
+    "content": "directives/2024/1909-communication-service-licensing-and-regulatory-fees-directiv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:19.843Z",
+  "content": {
+    "file": "directives/2024/1909-communication-service-licensing-and-regulatory-fees-directiv/content.txt",
+    "chars": 1054
+  }
+}

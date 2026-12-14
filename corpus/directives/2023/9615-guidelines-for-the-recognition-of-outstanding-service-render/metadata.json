@@ -1,0 +1,64 @@
+{
+  "id": 9615,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Recognition of Outstanding Service Rendered by Government Employees on the Occasion of the Annual Service Day Celebration (Directive No. 973/2015)",
+    "am": "ጳጉሜ አንድ ቀን ለሚከበረው የአገልግሎት ቀን የላቀ አገልግሎት የሰጡ የመንግሥት ሠራተኞች የምስጋና አፈፃፀም መመሪያ ቁጥር 973/2015"
+  },
+  "document_number": "973/2015",
+  "date": "2023-09-05",
+  "date_ethiopian": "ነሐሴ 30፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-recognition-of-outstanding-service-rendered-by-government-employees-on-the-occasion-of-the-annual-service-day-celebration-directive-no-973-2015/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-recognition-of-outstanding-service-rendered-by-government-employees-on-the-occasion-of-the-annual-service-day-celebration-directive-no-973-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/09/Recognition-of-Outstanding-Service-Rendered-by-Government-Employees-on-the-Occasion-of-the-Annual-Service-Day-Celebration-Directive-No.-973-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/09/Recognition-of-Outstanding-Service-Rendered-by-Government-Employees-on-the-Occasion-of-the-Annual-Service-Day-Celebration-Directive-No.-973-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/9615-guidelines-for-the-recognition-of-outstanding-service-render/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 555308,
+    "sha256": "746bf0a40337e3ec6d034d3e1ce148989db70552862ac7e9568b44ae68829525"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9615,
+    "path": "/directives/guidelines-for-the-recognition-of-outstanding-service-rendered-by-government-employees-on-the-occasion-of-the-annual-service-day-celebration-directive-no-973-2015/",
+    "featured_media": 13535,
+    "modified": "2025-04-04T03:49:06"
+  },
+  "paths": {
+    "dir": "directives/2023/9615-guidelines-for-the-recognition-of-outstanding-service-render",
+    "pdf": "directives/2023/9615-guidelines-for-the-recognition-of-outstanding-service-render/source.pdf",
+    "metadata": "directives/2023/9615-guidelines-for-the-recognition-of-outstanding-service-render/metadata.json",
+    "text": "directives/2023/9615-guidelines-for-the-recognition-of-outstanding-service-render/text.txt",
+    "content": "directives/2023/9615-guidelines-for-the-recognition-of-outstanding-service-render/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:58.869Z",
+  "content": {
+    "file": "directives/2023/9615-guidelines-for-the-recognition-of-outstanding-service-render/content.txt",
+    "chars": 374
+  }
+}

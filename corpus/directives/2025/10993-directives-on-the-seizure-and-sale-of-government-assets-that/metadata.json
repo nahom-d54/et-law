@@ -1,0 +1,66 @@
+{
+  "id": 10993,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directives on the Seizure and Sale of Government Assets That Have Not Paid Pension Contributions in Arrears (Directive No. 1038/2017)",
+    "am": "ውዝፍ የጡረታ መዋጮ ያልከፈለ የመንግሥት መሥሪያ ቤት ሀብት ስለመያዝና ስለመሸጥ የወጣ መመሪያ ቁጥር 1038/2017"
+  },
+  "document_number": "1038/2017",
+  "date": "2025-01-19",
+  "date_ethiopian": "ጥር 11፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directives-on-the-seizure-and-sale-of-government-assets-that-have-not-paid-pension-contributions-in-arrears-directive-no-1038-2017/",
+    "canonical": "https://justice.gov.et/am/directives/directives-on-the-seizure-and-sale-of-government-assets-that-have-not-paid-pension-contributions-in-arrears-directive-no-1038-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/Directives-on-the-Seizure-and-Sale-of-Government-Assets-That-Have-Not-Paid-Pension-Contributions-in-Arrears-Directive-No.-1038-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Social Security & Pensions"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4483,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/Directives-on-the-Seizure-and-Sale-of-Government-Assets-That-Have-Not-Paid-Pension-Contributions-in-Arrears-Directive-No.-1038-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2025/10993-directives-on-the-seizure-and-sale-of-government-assets-that/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 290144,
+    "sha256": "46b25a8b0820c829d0846710dcb9f766d946d195afcc95fd1ef808f976f46001"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10993,
+    "path": "/directives/directives-on-the-seizure-and-sale-of-government-assets-that-have-not-paid-pension-contributions-in-arrears-directive-no-1038-2017/",
+    "featured_media": 13415,
+    "modified": "2025-04-04T03:25:01"
+  },
+  "paths": {
+    "dir": "directives/2025/10993-directives-on-the-seizure-and-sale-of-government-assets-that",
+    "pdf": "directives/2025/10993-directives-on-the-seizure-and-sale-of-government-assets-that/source.pdf",
+    "metadata": "directives/2025/10993-directives-on-the-seizure-and-sale-of-government-assets-that/metadata.json",
+    "text": "directives/2025/10993-directives-on-the-seizure-and-sale-of-government-assets-that/text.txt",
+    "content": "directives/2025/10993-directives-on-the-seizure-and-sale-of-government-assets-that/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:31.759Z",
+  "content": {
+    "file": "directives/2025/10993-directives-on-the-seizure-and-sale-of-government-assets-that/content.txt",
+    "chars": 123
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": 41131,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for Exemption from Penalty Payments",
+    "am": "የቅጣት ክፍያን ቀሪ ለማድረግ የወጣ መመሪያ"
+  },
+  "document_number": "Directive No. 1060/2025",
+  "date": "2026-02-03",
+  "date_ethiopian": "ግንቦት 5፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-exemption-from-penalty-payments-no-1060-2025-2/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-exemption-from-penalty-payments-no-1060-2025-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1060-2025-Directive-for-Exemption-from-Penalty-Payments-Number-1060-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Citizenship & Immigration"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4768,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1060-2025-Directive-for-Exemption-from-Penalty-Payments-Number-1060-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41131-directive-for-exemption-from-penalty-payments-no-1060-2025-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 129466,
+    "sha256": "85ab1baedc52116418a9178ef0825bce7d3d26be2824fd844f1536352fda70b9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41131,
+    "path": "/directives/directive-for-exemption-from-penalty-payments-no-1060-2025-2/",
+    "featured_media": 41134,
+    "modified": "2026-02-03T12:40:06"
+  },
+  "paths": {
+    "dir": "directives/2026/41131-directive-for-exemption-from-penalty-payments-no-1060-2025-2",
+    "pdf": "directives/2026/41131-directive-for-exemption-from-penalty-payments-no-1060-2025-2/source.pdf",
+    "metadata": "directives/2026/41131-directive-for-exemption-from-penalty-payments-no-1060-2025-2/metadata.json",
+    "text": "directives/2026/41131-directive-for-exemption-from-penalty-payments-no-1060-2025-2/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:17.296Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 9756,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Brief Explanation of the Distribution of Pocket Money and Benefits for Various Pre-Employment Trainees of the Federal Institute of Justice and Law (Directive No. 862/2014)",
+    "am": "የፌዴራል ፍትህና ሕግ ኢንስቲትዩት የተለያዩ የቅድመ ሥራ ሰልጣኞች የኪስ ገንዘብ አከፋፈል እና ጥቅማጥቅም አሰጣጥ አጭር ማብራሪያ መመሪያ ቁጥር 862/2014"
+  },
+  "document_number": "862/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/brief-explanation-of-the-distribution-of-pocket-money-and-benefits-for-various-pre-employment-trainees-of-the-federal-institute-of-justice-and-law-directive-no-862-2014/",
+    "canonical": "https://justice.gov.et/am/directives/brief-explanation-of-the-distribution-of-pocket-money-and-benefits-for-various-pre-employment-trainees-of-the-federal-institute-of-justice-and-law-directive-no-862-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Brief-Explanation-of-the-Distribution-of-Pocket-Money-and-Benefits-for-Various-Pre-Employment-Trainees-of-the-Federal-Institute-of-Justice-and-Law-Directive-No.-862-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4455,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Brief-Explanation-of-the-Distribution-of-Pocket-Money-and-Benefits-for-Various-Pre-Employment-Trainees-of-the-Federal-Institute-of-Justice-and-Law-Directive-No.-862-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9756-brief-explanation-of-the-distribution-of-pocket-money-and-be/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 284940,
+    "sha256": "1d0bd6611ad6431c80e85f5ec27dd835571b5890bab577682b529c4b688186fb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9756,
+    "path": "/directives/brief-explanation-of-the-distribution-of-pocket-money-and-benefits-for-various-pre-employment-trainees-of-the-federal-institute-of-justice-and-law-directive-no-862-2014/",
+    "featured_media": 31838,
+    "modified": "2025-05-04T22:39:23"
+  },
+  "paths": {
+    "dir": "directives/2022/9756-brief-explanation-of-the-distribution-of-pocket-money-and-be",
+    "pdf": "directives/2022/9756-brief-explanation-of-the-distribution-of-pocket-money-and-be/source.pdf",
+    "metadata": "directives/2022/9756-brief-explanation-of-the-distribution-of-pocket-money-and-be/metadata.json",
+    "text": "directives/2022/9756-brief-explanation-of-the-distribution-of-pocket-money-and-be/text.txt",
+    "content": "directives/2022/9756-brief-explanation-of-the-distribution-of-pocket-money-and-be/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:24.710Z",
+  "content": {
+    "file": "directives/2022/9756-brief-explanation-of-the-distribution-of-pocket-money-and-be/content.txt",
+    "chars": 1118
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": 41639,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1057/2025 Issued on Input-Output Ratio Determination and Implementation",
+    "am": "የግብዓት ምርት ጥመርታ መወሰኛና ማስፈጸሚያ መመሪያ ቁጥር 1057/2017 መመሪያ ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No. 1057/2025",
+  "date": "2026-03-06",
+  "date_ethiopian": "ሚያዚያ 17፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8c%8d%e1%89%a5%e1%8b%93%e1%89%b5-%e1%88%9d%e1%88%ad%e1%89%b5-%e1%8c%a5%e1%88%98%e1%88%ad%e1%89%b3-%e1%88%98%e1%8b%88%e1%88%b0%e1%8a%9b%e1%8a%93-%e1%88%9b%e1%88%b5%e1%8d%88%e1%8c%b8/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8c%8d%e1%89%a5%e1%8b%93%e1%89%b5-%e1%88%9d%e1%88%ad%e1%89%b5-%e1%8c%a5%e1%88%98%e1%88%ad%e1%89%b3-%e1%88%98%e1%8b%88%e1%88%b0%e1%8a%9b%e1%8a%93-%e1%88%9b%e1%88%b5%e1%8d%88%e1%8c%b8/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1057-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%8C%8D%E1%89%A5%E1%8B%93%E1%89%B5-%E1%88%9D%E1%88%AD%E1%89%B5-%E1%8C%A5%E1%88%98%E1%88%AD%E1%89%B3-%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%9B%E1%8A%93-%E1%88%9B%E1%88%B5%E1%8D%88%E1%8C%B8%E1%88%9A%E1%8B%AB-%E1%88%A8%E1%89%82%E1%89%85-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Industry & Manufacturing"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4773,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1057-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%8C%8D%E1%89%A5%E1%8B%93%E1%89%B5-%E1%88%9D%E1%88%AD%E1%89%B5-%E1%8C%A5%E1%88%98%E1%88%AD%E1%89%B3-%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%9B%E1%8A%93-%E1%88%9B%E1%88%B5%E1%8D%88%E1%8C%B8%E1%88%9A%E1%8B%AB-%E1%88%A8%E1%89%82%E1%89%85-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41639-doc-41639/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 224644,
+    "sha256": "469d9b02bd044a5695e303439799cd3612e16eb0da73e6ac31f1cad17bec2c4d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41639,
+    "path": "/directives/%e1%8b%a8%e1%8c%8d%e1%89%a5%e1%8b%93%e1%89%b5-%e1%88%9d%e1%88%ad%e1%89%b5-%e1%8c%a5%e1%88%98%e1%88%ad%e1%89%b3-%e1%88%98%e1%8b%88%e1%88%b0%e1%8a%9b%e1%8a%93-%e1%88%9b%e1%88%b5%e1%8d%88%e1%8c%b8/",
+    "featured_media": 41641,
+    "modified": "2026-03-06T14:45:00"
+  },
+  "paths": {
+    "dir": "directives/2026/41639-doc-41639",
+    "pdf": "directives/2026/41639-doc-41639/source.pdf",
+    "metadata": "directives/2026/41639-doc-41639/metadata.json",
+    "text": "directives/2026/41639-doc-41639/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:23.446Z"
+}

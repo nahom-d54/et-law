@@ -1,0 +1,68 @@
+{
+  "id": 41193,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Coffee Marketing and Quality Control (amendment) Directive",
+    "am": "የቡና ግብይትና ጥራት ቁጥጥር መመሪያ ቁጥር 1100/2017 ለማሻሻል የወጣ መመሪያ"
+  },
+  "document_number": "Directive No. 1106/2025",
+  "date": "2026-02-04",
+  "date_ethiopian": "ሐምሌ 21÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-coffee-marketing-and-quality-control-amendment-directive-no-1106-2025/",
+    "canonical": "https://justice.gov.et/am/directives/the-coffee-marketing-and-quality-control-amendment-directive-no-1106-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1106-The-Coffee-Marketing-and-Quality-Control-amendment-Directive-No.-1106-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Commercial & Business",
+      "Export & Import Regulations",
+      "Financial Markets",
+      "Quality Control & Standards",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4453,
+      4602,
+      4581,
+      5398,
+      4561,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1106-The-Coffee-Marketing-and-Quality-Control-amendment-Directive-No.-1106-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41193-the-coffee-marketing-and-quality-control-amendment-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 197272,
+    "sha256": "818497fdbe506ca511ba64fa74f7d143b516aa8103bb34b35ff3cc8a54564a54"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41193,
+    "path": "/directives/the-coffee-marketing-and-quality-control-amendment-directive-no-1106-2025/",
+    "featured_media": 41204,
+    "modified": "2026-03-12T10:58:44"
+  },
+  "paths": {
+    "dir": "directives/2026/41193-the-coffee-marketing-and-quality-control-amendment-directive",
+    "pdf": "directives/2026/41193-the-coffee-marketing-and-quality-control-amendment-directive/source.pdf",
+    "metadata": "directives/2026/41193-the-coffee-marketing-and-quality-control-amendment-directive/metadata.json",
+    "text": "directives/2026/41193-the-coffee-marketing-and-quality-control-amendment-directive/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:22.542Z"
+}

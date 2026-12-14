@@ -1,0 +1,66 @@
+{
+  "id": 9731,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Implementation of Government Employee Allocations Based on the Structural Changes in Federal Government Offices (Directive No. 859/2014)",
+    "am": "የፌዴራል መንግስት መሥሪያ ቤቶች መዋቅራዊ አደረጃጀት ለውጥ መሠረት የመንግስት ሠተኞች የድልድል አፈጻጸም መመሪያ ቁጥር 859/2014"
+  },
+  "document_number": "859/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-implementation-of-government-employee-allocations-based-on-the-structural-changes-in-federal-government-offices-directive-no-859-2014/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-implementation-of-government-employee-allocations-based-on-the-structural-changes-in-federal-government-offices-directive-no-859-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Guidelines-for-the-Implementation-of-Government-Employee-Allocations-Based-on-the-Structural-Changes-in-Federal-Government-Offices-Directive-No.-859-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Human Resources Management",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4552,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Guidelines-for-the-Implementation-of-Government-Employee-Allocations-Based-on-the-Structural-Changes-in-Federal-Government-Offices-Directive-No.-859-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9731-guidelines-for-the-implementation-of-government-employee-all/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 607306,
+    "sha256": "749d87407228d4cfa9e4d91a09485f210f7d74dcdf4cfe0cb7486ad7f8010844"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9731,
+    "path": "/directives/guidelines-for-the-implementation-of-government-employee-allocations-based-on-the-structural-changes-in-federal-government-offices-directive-no-859-2014/",
+    "featured_media": 31830,
+    "modified": "2025-05-04T22:25:52"
+  },
+  "paths": {
+    "dir": "directives/2022/9731-guidelines-for-the-implementation-of-government-employee-all",
+    "pdf": "directives/2022/9731-guidelines-for-the-implementation-of-government-employee-all/source.pdf",
+    "metadata": "directives/2022/9731-guidelines-for-the-implementation-of-government-employee-all/metadata.json",
+    "text": "directives/2022/9731-guidelines-for-the-implementation-of-government-employee-all/text.txt",
+    "content": "directives/2022/9731-guidelines-for-the-implementation-of-government-employee-all/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:23.309Z",
+  "content": {
+    "file": "directives/2022/9731-guidelines-for-the-implementation-of-government-employee-all/content.txt",
+    "chars": 585
+  }
+}

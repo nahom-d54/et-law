@@ -1,0 +1,62 @@
+{
+  "id": 41425,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive to amend Tax Invoices Usage and Administration",
+    "am": "የታክስ ደረሰኝ አጠቃቀም እና አስተዳደር መመሪያ ቁጥር 165/2013 ለማሻሻል የወጣ መመሪያ ቁጥር 1099/2017"
+  },
+  "document_number": "DIRECTIVE NO.1099/2017",
+  "date": "2026-02-09",
+  "date_ethiopian": "ሐምሌ 17÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-to-amend-tax-invoices-usage-and-administration-directive-no-1099-2017/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-to-amend-tax-invoices-usage-and-administration-directive-no-1099-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1099-Tax-Invoices-Usage-and-Administration-Amendment-Directive-No.-1099-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Accounting & Taxation",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4890,
+      4490,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1099-Tax-Invoices-Usage-and-Administration-Amendment-Directive-No.-1099-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41425-a-directive-to-amend-tax-invoices-usage-and-administration-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 182487,
+    "sha256": "1921e63f5ed2e5e2962e26df654cb55a5c118bb31e49e48fc9e930b7909524ee"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41425,
+    "path": "/directives/a-directive-to-amend-tax-invoices-usage-and-administration-directive-no-1099-2017/",
+    "featured_media": 41429,
+    "modified": "2026-02-09T15:04:30"
+  },
+  "paths": {
+    "dir": "directives/2026/41425-a-directive-to-amend-tax-invoices-usage-and-administration-d",
+    "pdf": "directives/2026/41425-a-directive-to-amend-tax-invoices-usage-and-administration-d/source.pdf",
+    "metadata": "directives/2026/41425-a-directive-to-amend-tax-invoices-usage-and-administration-d/metadata.json",
+    "text": "directives/2026/41425-a-directive-to-amend-tax-invoices-usage-and-administration-d/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:51.225Z"
+}

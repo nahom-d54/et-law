@@ -1,0 +1,62 @@
+{
+  "id": 41093,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for the Evaluation and Granting of Licenses by Evaluating the Competency of Trademark Agents",
+    "am": "የንግድ ምልክት ወኪሎችን ብቃት በመመዘን ፈቃድ መስጠት መመሪያ"
+  },
+  "document_number": "Directive No.1056/2025",
+  "date": "2026-02-03",
+  "date_ethiopian": "ሚያዚያ 8፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-the-evaluation-and-granting-of-licenses-by-evaluating-the-competency-of-trademark-agents-directive-no-1056-2025-2/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-the-evaluation-and-granting-of-licenses-by-evaluating-the-competency-of-trademark-agents-directive-no-1056-2025-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1056-Directive-for-the-Evaluation-of-Competency-and-Licensing-of-Trademark-Agents-1056-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Intellectual Property (Patents, Trademarks, Copyrights)",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4489,
+      37616,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1056-Directive-for-the-Evaluation-of-Competency-and-Licensing-of-Trademark-Agents-1056-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41093-directive-for-the-evaluation-and-granting-of-licenses-by-eva/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 152954,
+    "sha256": "bfd145a3fd3966e5da7499f722dd1330e48a339b2c10ba042940b582529fb4fa"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41093,
+    "path": "/directives/directive-for-the-evaluation-and-granting-of-licenses-by-evaluating-the-competency-of-trademark-agents-directive-no-1056-2025-2/",
+    "featured_media": 41103,
+    "modified": "2026-10-23T07:51:59"
+  },
+  "paths": {
+    "dir": "directives/2026/41093-directive-for-the-evaluation-and-granting-of-licenses-by-eva",
+    "pdf": "directives/2026/41093-directive-for-the-evaluation-and-granting-of-licenses-by-eva/source.pdf",
+    "metadata": "directives/2026/41093-directive-for-the-evaluation-and-granting-of-licenses-by-eva/metadata.json",
+    "text": "directives/2026/41093-directive-for-the-evaluation-and-granting-of-licenses-by-eva/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:14.919Z"
+}

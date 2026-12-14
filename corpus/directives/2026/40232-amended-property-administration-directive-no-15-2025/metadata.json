@@ -1,0 +1,59 @@
+{
+  "id": 40232,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Amended Property Administration Directive",
+    "am": "የተሻሻለ ንብረት አስተዳደር መመሪያ"
+  },
+  "document_number": "Directive No.15/2025",
+  "date": "2026-01-12",
+  "date_ethiopian": "ግንቦት 12 ፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/amended-property-administration-directive-no-15-2025/",
+    "canonical": "https://justice.gov.et/am/directives/amended-property-administration-directive-no-15-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/15_2017_%E1%8B%A8%E1%89%B0%E1%88%BB%E1%88%BB%E1%88%88_%E1%8A%95%E1%89%A5%E1%88%A8%E1%89%B5_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_15_2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Property & Ownership"
+    ],
+    "regions": [
+      "Dire Dawa"
+    ],
+    "other": [],
+    "ids": [
+      4442,
+      4449,
+      4549
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/15_2017_%E1%8B%A8%E1%89%B0%E1%88%BB%E1%88%BB%E1%88%88_%E1%8A%95%E1%89%A5%E1%88%A8%E1%89%B5_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_15_2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40232-amended-property-administration-directive-no-15-2025/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1064194,
+    "sha256": "1fe781412ccf49f6f17c348001cf43040c1904463c048578cbfaf73b37077c46"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40232,
+    "path": "/directives/amended-property-administration-directive-no-15-2025/",
+    "featured_media": 40234,
+    "modified": "2026-01-12T10:21:40"
+  },
+  "paths": {
+    "dir": "directives/2026/40232-amended-property-administration-directive-no-15-2025",
+    "pdf": "directives/2026/40232-amended-property-administration-directive-no-15-2025/source.pdf",
+    "metadata": "directives/2026/40232-amended-property-administration-directive-no-15-2025/metadata.json",
+    "text": "directives/2026/40232-amended-property-administration-directive-no-15-2025/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:42.132Z"
+}

@@ -1,0 +1,62 @@
+{
+  "id": 41626,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1053/2025 Issued on Fee Rates Payable for Services Provided by the Ethiopian Investment Commission Ethiopian Investment Board Directive",
+    "am": "በኢትዮጵያ ኢንቨስትመንት ኮሚሽን ለሚሰጡ አገልግሎቶች የሚከፈል ክፍያን ለመወሰን የወጣ መመሪያ ቁጥር 1053/2017 በኢትዮጵያ ኢንቨስትመንት ቦርድ መመሪያ ላይ የተሰጠ ማብራሪያ"
+  },
+  "document_number": "Directive No.1053/2025",
+  "date": "2026-03-06",
+  "date_ethiopian": "ሚያዚያ 01፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%89%a0%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%8a%a2%e1%8a%95%e1%89%a8%e1%88%b5%e1%89%b5%e1%88%98%e1%8a%95%e1%89%b5-%e1%8a%ae%e1%88%9a%e1%88%bd%e1%8a%95-%e1%88%88%e1%88%9a%e1%88%b0/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%89%a0%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%8a%a2%e1%8a%95%e1%89%a8%e1%88%b5%e1%89%b5%e1%88%98%e1%8a%95%e1%89%b5-%e1%8a%ae%e1%88%9a%e1%88%bd%e1%8a%95-%e1%88%88%e1%88%9a%e1%88%b0/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1053-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%89%A0%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB-%E1%8A%A2%E1%8A%95%E1%89%A8%E1%88%B5%E1%89%B5%E1%88%98%E1%8A%95%E1%89%B5-%E1%8A%AE%E1%88%9A%E1%88%BD%E1%8A%95-%E1%88%88%E1%88%9A%E1%88%B0%E1%8C%A1-%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B6%E1%89%BD-%E1%8B%A8%E1%88%9A%E1%8A%A8%E1%8D%88%E1%88%8D-%E1%8A%AD%E1%8D%8D%E1%8B%AB%E1%8A%95-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB-%E1%8A%A2%E1%8A%95%E1%89%A8%E1%88%B5%E1%89%B5%E1%88%98%E1%8A%95%E1%89%B5-%E1%89%A6%E1%88%AD%E1%8B%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Finance",
+      "Investment & Trade"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4884,
+      4506,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1053-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%89%A0%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB-%E1%8A%A2%E1%8A%95%E1%89%A8%E1%88%B5%E1%89%B5%E1%88%98%E1%8A%95%E1%89%B5-%E1%8A%AE%E1%88%9A%E1%88%BD%E1%8A%95-%E1%88%88%E1%88%9A%E1%88%B0%E1%8C%A1-%E1%8A%A0%E1%8C%88%E1%88%8D%E1%8C%8D%E1%88%8E%E1%89%B6%E1%89%BD-%E1%8B%A8%E1%88%9A%E1%8A%A8%E1%8D%88%E1%88%8D-%E1%8A%AD%E1%8D%8D%E1%8B%AB%E1%8A%95-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB-%E1%8A%A2%E1%8A%95%E1%89%A8%E1%88%B5%E1%89%B5%E1%88%98%E1%8A%95%E1%89%B5-%E1%89%A6%E1%88%AD%E1%8B%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41626-doc-41626/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 89267,
+    "sha256": "5f0fa13600a4a1e2f18d800e31efe3b88f6659721ad767586e04d6fc4d0d5625"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41626,
+    "path": "/directives/%e1%89%a0%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%8a%a2%e1%8a%95%e1%89%a8%e1%88%b5%e1%89%b5%e1%88%98%e1%8a%95%e1%89%b5-%e1%8a%ae%e1%88%9a%e1%88%bd%e1%8a%95-%e1%88%88%e1%88%9a%e1%88%b0/",
+    "featured_media": null,
+    "modified": "2026-03-06T12:27:48"
+  },
+  "paths": {
+    "dir": "directives/2026/41626-doc-41626",
+    "pdf": "directives/2026/41626-doc-41626/source.pdf",
+    "metadata": "directives/2026/41626-doc-41626/metadata.json",
+    "text": "directives/2026/41626-doc-41626/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:23.206Z"
+}

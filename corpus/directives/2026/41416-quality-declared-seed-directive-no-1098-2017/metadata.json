@@ -1,0 +1,62 @@
+{
+  "id": 41416,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Quality Declared Seed",
+    "am": "ጥራቱ የተገለጸ ዘር ማስፈጸሚያ መመሪያ"
+  },
+  "document_number": "DIRECTIVE NO.1098/2017",
+  "date": "2026-02-09",
+  "date_ethiopian": "ሐምሌ 16÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/quality-declared-seed-directive-no-1098-2017/",
+    "canonical": "https://justice.gov.et/am/directives/quality-declared-seed-directive-no-1098-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1098-2017-%E1%8C%A5%E1%88%AB%E1%89%B1-%E1%8B%A8%E1%89%B0%E1%8C%88%E1%88%88%E1%8C%B8-%E1%8B%98%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1098-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture",
+      "Agriculture & Rural Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4217,
+      4508,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1098-2017-%E1%8C%A5%E1%88%AB%E1%89%B1-%E1%8B%A8%E1%89%B0%E1%8C%88%E1%88%88%E1%8C%B8-%E1%8B%98%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1098-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41416-quality-declared-seed-directive-no-1098-2017/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 402097,
+    "sha256": "8f8e0946d09eb1ec04f79b3664f73bca2e10130a145d49efc5351f973189d196"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41416,
+    "path": "/directives/quality-declared-seed-directive-no-1098-2017/",
+    "featured_media": 41422,
+    "modified": "2026-02-09T11:06:03"
+  },
+  "paths": {
+    "dir": "directives/2026/41416-quality-declared-seed-directive-no-1098-2017",
+    "pdf": "directives/2026/41416-quality-declared-seed-directive-no-1098-2017/source.pdf",
+    "metadata": "directives/2026/41416-quality-declared-seed-directive-no-1098-2017/metadata.json",
+    "text": "directives/2026/41416-quality-declared-seed-directive-no-1098-2017/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:48.604Z"
+}

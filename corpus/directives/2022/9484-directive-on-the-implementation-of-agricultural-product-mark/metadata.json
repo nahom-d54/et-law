@@ -1,0 +1,66 @@
+{
+  "id": 9484,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Implementation of Agricultural Product Marketing Through Contract and Investment (Directive No. 929/2015)",
+    "am": "በውልና በኢንቨስትመንት እርሻ የለማ የሰብል ምርት ግብይት አፈጻጸም መመሪያ ቁጥር 929/2015"
+  },
+  "document_number": "929/2015",
+  "date": "2022-09-29",
+  "date_ethiopian": "መስከረም 19፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-implementation-of-agricultural-product-marketing-through-contract-and-investment-directive-no-929-2015/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-implementation-of-agricultural-product-marketing-through-contract-and-investment-directive-no-929-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/09/Directive-on-the-Implementation-of-Agricultural-Product-Marketing-through-Contract-and-Investment-Directive-No.-929-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/09/Directive-on-the-Implementation-of-Agricultural-Product-Marketing-through-Contract-and-Investment-Directive-No.-929-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9484-directive-on-the-implementation-of-agricultural-product-mark/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 197613,
+    "sha256": "66f676bb39d725d35ba13a64973b56ede0ef65e33bc469ff8ed37000ab85be96"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9484,
+    "path": "/directives/directive-on-the-implementation-of-agricultural-product-marketing-through-contract-and-investment-directive-no-929-2015/",
+    "featured_media": 33427,
+    "modified": "2025-05-08T14:20:40"
+  },
+  "paths": {
+    "dir": "directives/2022/9484-directive-on-the-implementation-of-agricultural-product-mark",
+    "pdf": "directives/2022/9484-directive-on-the-implementation-of-agricultural-product-mark/source.pdf",
+    "metadata": "directives/2022/9484-directive-on-the-implementation-of-agricultural-product-mark/metadata.json",
+    "text": "directives/2022/9484-directive-on-the-implementation-of-agricultural-product-mark/text.txt",
+    "content": "directives/2022/9484-directive-on-the-implementation-of-agricultural-product-mark/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:00.308Z",
+  "content": {
+    "file": "directives/2022/9484-directive-on-the-implementation-of-agricultural-product-mark/content.txt",
+    "chars": 422
+  }
+}

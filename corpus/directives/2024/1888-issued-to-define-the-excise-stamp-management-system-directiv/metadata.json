@@ -1,0 +1,64 @@
+{
+  "id": 1888,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Issued to Define the Excise Stamp Management System (Directive No. 1004/2016)",
+    "am": "የኤክሳይዝ ቴምብር አስተዳደር ስርዓትን ለመወሰን የወጣ መመሪያ ቁጥር 1004/2016"
+  },
+  "document_number": "1004/2016",
+  "date": "2024-06-12",
+  "date_ethiopian": "ሰኔ 5፥  2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issued-to-define-the-excise-stamp-management-system-directive-no-1004-2016/",
+    "canonical": "https://justice.gov.et/am/directives/issued-to-define-the-excise-stamp-management-system-directive-no-1004-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/06/Issued-to-Define-the-Excise-Stamp-Management-System-Directive-No.-10042016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/06/Issued-to-Define-the-Excise-Stamp-Management-System-Directive-No.-10042016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1888-issued-to-define-the-excise-stamp-management-system-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 384361,
+    "sha256": "707490d893ea323573baac9f37b8a14b824fd0958275789874fa969fe4088cf8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1888,
+    "path": "/directives/issued-to-define-the-excise-stamp-management-system-directive-no-1004-2016/",
+    "featured_media": 33886,
+    "modified": "2025-05-11T12:06:54"
+  },
+  "paths": {
+    "dir": "directives/2024/1888-issued-to-define-the-excise-stamp-management-system-directiv",
+    "pdf": "directives/2024/1888-issued-to-define-the-excise-stamp-management-system-directiv/source.pdf",
+    "metadata": "directives/2024/1888-issued-to-define-the-excise-stamp-management-system-directiv/metadata.json",
+    "text": "directives/2024/1888-issued-to-define-the-excise-stamp-management-system-directiv/text.txt",
+    "content": "directives/2024/1888-issued-to-define-the-excise-stamp-management-system-directiv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:07.994Z",
+  "content": {
+    "file": "directives/2024/1888-issued-to-define-the-excise-stamp-management-system-directiv/content.txt",
+    "chars": 430
+  }
+}

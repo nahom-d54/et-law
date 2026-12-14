@@ -1,0 +1,66 @@
+{
+  "id": 1915,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Public Offering and Trading of Securities Directive No. 1030/2024",
+    "am": "ሰነደ ሙዓለ-ንዋይን ለህዝብ የማቅረብ እና የግብይት መመሪያ ቁጥር 1030/2024"
+  },
+  "document_number": "1030/2024",
+  "date": "2024-11-13",
+  "date_ethiopian": "ኅዳር 4፥  2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/public-offering-and-trading-of-securities-directive-no-1030-2024/",
+    "canonical": "https://justice.gov.et/am/directives/public-offering-and-trading-of-securities-directive-no-1030-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/11/Public-Offering-and-Trading-of-Securities-Directive-No.-1030-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Public Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4770,
+      4582,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/11/Public-Offering-and-Trading-of-Securities-Directive-No.-1030-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1915-public-offering-and-trading-of-securities-directive-no-1030/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 973629,
+    "sha256": "58d08d4e497337109a3274176ca6843f9d5d278b8aa80395c402d2097205decf"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1915,
+    "path": "/directives/public-offering-and-trading-of-securities-directive-no-1030-2024/",
+    "featured_media": 13482,
+    "modified": "2025-04-04T03:23:46"
+  },
+  "paths": {
+    "dir": "directives/2024/1915-public-offering-and-trading-of-securities-directive-no-1030",
+    "pdf": "directives/2024/1915-public-offering-and-trading-of-securities-directive-no-1030/source.pdf",
+    "metadata": "directives/2024/1915-public-offering-and-trading-of-securities-directive-no-1030/metadata.json",
+    "text": "directives/2024/1915-public-offering-and-trading-of-securities-directive-no-1030/text.txt",
+    "content": "directives/2024/1915-public-offering-and-trading-of-securities-directive-no-1030/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:21.514Z",
+  "content": {
+    "file": "directives/2024/1915-public-offering-and-trading-of-securities-directive-no-1030/content.txt",
+    "chars": 720
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "id": 41714,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1082/2025 Issued on Ethiopian Investment Board Directive to Regulate Foreign Investors’ Participation in Restricted Export, Import, Wholesale and Retail Trade Investments",
+    "am": "የተሻሻለው የኢትዮጵያ ኢንቨስትመንት ቦርድ በተከለሉ የወጪ፡ ገቢ፡ ጅምላ እና ችርቻሮ ንግድ ስራዎች የውጭ ባለሀብቶች ኢንቨስትመንት ተሳትፎ አፈፃፀም መመሪያ ቁጥር 1082/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No. 1082/2025",
+  "date": "2026-03-10",
+  "date_ethiopian": "ግንቦት 22፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%89%b0%e1%88%bb%e1%88%bb%e1%88%88%e1%8b%8d-%e1%8b%a8%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%8a%a2%e1%8a%95%e1%89%a8%e1%88%b5%e1%89%b5%e1%88%98%e1%8a%95%e1%89%b5-%e1%89%a6/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%89%b0%e1%88%bb%e1%88%bb%e1%88%88%e1%8b%8d-%e1%8b%a8%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%8a%a2%e1%8a%95%e1%89%a8%e1%88%b5%e1%89%b5%e1%88%98%e1%8a%95%e1%89%b5-%e1%89%a6/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1082-2017-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%89%A0%E1%89%B0%E1%8A%A8%E1%88%88%E1%88%89-%E1%8B%A8%E1%8B%88%E1%8C%AA%E1%8D%A1-%E1%8C%88%E1%89%A2%E1%8D%A1-%E1%8C%85%E1%88%9D%E1%88%8B-%E1%8A%A5%E1%8A%93-%E1%89%BD%E1%88%AD%E1%89%BB%E1%88%AE-%E1%8A%95%E1%8C%8D%E1%8B%B5-%E1%88%B5%E1%88%AB%E1%8B%8E%E1%89%BD-%E1%8B%A8%E1%8B%8D%E1%8C%AD-%E1%89%A3%E1%88%88%E1%88%80%E1%89%A5%E1%89%B6%E1%89%BD-%E1%8A%A2%E1%8A%95%E1%89%A8%E1%88%B5%E1%89%B5%E1%88%98%E1%8A%95%E1%89%B5-%E1%89%B0%E1%88%B3%E1%89%B5%E1%8D%8E-%E1%8A%A0%E1%8D%88%E1%8D%83%E1%8D%80%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1082-2017-.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4506,
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1082-2017-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%89%A0%E1%89%B0%E1%8A%A8%E1%88%88%E1%88%89-%E1%8B%A8%E1%8B%88%E1%8C%AA%E1%8D%A1-%E1%8C%88%E1%89%A2%E1%8D%A1-%E1%8C%85%E1%88%9D%E1%88%8B-%E1%8A%A5%E1%8A%93-%E1%89%BD%E1%88%AD%E1%89%BB%E1%88%AE-%E1%8A%95%E1%8C%8D%E1%8B%B5-%E1%88%B5%E1%88%AB%E1%8B%8E%E1%89%BD-%E1%8B%A8%E1%8B%8D%E1%8C%AD-%E1%89%A3%E1%88%88%E1%88%80%E1%89%A5%E1%89%B6%E1%89%BD-%E1%8A%A2%E1%8A%95%E1%89%A8%E1%88%B5%E1%89%B5%E1%88%98%E1%8A%95%E1%89%B5-%E1%89%B0%E1%88%B3%E1%89%B5%E1%8D%8E-%E1%8A%A0%E1%8D%88%E1%8D%83%E1%8D%80%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1082-2017-.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41714-doc-41714/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 244308,
+    "sha256": "da80c13d95accb1e9a581d9378d23f8a808584c338378746dd032ce78584267c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41714,
+    "path": "/directives/%e1%8b%a8%e1%89%b0%e1%88%bb%e1%88%bb%e1%88%88%e1%8b%8d-%e1%8b%a8%e1%8a%a2%e1%89%b5%e1%8b%ae%e1%8c%b5%e1%8b%ab-%e1%8a%a2%e1%8a%95%e1%89%a8%e1%88%b5%e1%89%b5%e1%88%98%e1%8a%95%e1%89%b5-%e1%89%a6/",
+    "featured_media": 41717,
+    "modified": "2026-03-10T10:33:51"
+  },
+  "paths": {
+    "dir": "directives/2026/41714-doc-41714",
+    "pdf": "directives/2026/41714-doc-41714/source.pdf",
+    "metadata": "directives/2026/41714-doc-41714/metadata.json",
+    "text": "directives/2026/41714-doc-41714/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:38.058Z"
+}

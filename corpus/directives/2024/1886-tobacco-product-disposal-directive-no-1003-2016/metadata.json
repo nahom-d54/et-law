@@ -1,0 +1,68 @@
+{
+  "id": 1886,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Tobacco Product Disposal (Directive No. 1003/2016)",
+    "am": "የትንባሆ ምርት አወጋገድ (መመሪያ ቁጥር 1003/2016)"
+  },
+  "document_number": "1003/2016",
+  "date": "2024-05-29",
+  "date_ethiopian": "ግንቦት 21፥  2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/tobacco-product-disposal-directive-no-1003-2016/",
+    "canonical": "https://justice.gov.et/am/directives/tobacco-product-disposal-directive-no-1003-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/05/Tobacco-Product-Disposal-Directive-No.-10032016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environmental Law & Regulations",
+      "Health & Safety"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4580,
+      4572,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/05/Tobacco-Product-Disposal-Directive-No.-10032016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1886-tobacco-product-disposal-directive-no-1003-2016/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 449647,
+    "sha256": "c9d87bbeb04a4f370b977eb00e91ad7846cff4ef04b40a55fe6219b3b2af5fee"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1886,
+    "path": "/directives/tobacco-product-disposal-directive-no-1003-2016/",
+    "featured_media": 33885,
+    "modified": "2025-05-11T12:05:37"
+  },
+  "paths": {
+    "dir": "directives/2024/1886-tobacco-product-disposal-directive-no-1003-2016",
+    "pdf": "directives/2024/1886-tobacco-product-disposal-directive-no-1003-2016/source.pdf",
+    "metadata": "directives/2024/1886-tobacco-product-disposal-directive-no-1003-2016/metadata.json",
+    "text": "directives/2024/1886-tobacco-product-disposal-directive-no-1003-2016/text.txt",
+    "content": "directives/2024/1886-tobacco-product-disposal-directive-no-1003-2016/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:06.788Z",
+  "content": {
+    "file": "directives/2024/1886-tobacco-product-disposal-directive-no-1003-2016/content.txt",
+    "chars": 1763
+  }
+}

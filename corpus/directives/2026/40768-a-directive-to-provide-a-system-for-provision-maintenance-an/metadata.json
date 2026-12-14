@@ -1,0 +1,62 @@
+{
+  "id": 40768,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive To Provide A System For Provision, Maintenance And Recording Of Information On Illegal Trade And Payment Of Reward",
+    "am": "ሕገ-ወጥ ዕቃን የሚመለከት መረጃ አሰጣጥ፣ አመዘጋገብ፣ አያያዝ እና የወሮታ ክፍያን አፈጻጸም ለመወሰን የወጣ መመሪያ"
+  },
+  "document_number": "Directive No. 1042/2025",
+  "date": "2026-01-20",
+  "date_ethiopian": "ጥር 26፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-to-provide-a-system-for-provision-maintenance-and-recording-of-information-on-illegal-trade-and-payment-of-reward-no-1042-2025/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-to-provide-a-system-for-provision-maintenance-and-recording-of-information-on-illegal-trade-and-payment-of-reward-no-1042-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/1042-2017-%E1%88%95%E1%8C%88-%E1%8B%88%E1%8C%A5-%E1%8B%95%E1%89%83%E1%8A%95-%E1%8B%A8%E1%88%9A%E1%88%98%E1%88%88%E1%8A%A8%E1%89%B5-%E1%88%98%E1%88%A8%E1%8C%83-%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5%E1%8D%A3-%E1%8A%A0%E1%88%98%E1%8B%98%E1%8C%8B%E1%8C%88%E1%89%A5%E1%8D%A3-%E1%8A%A0%E1%8B%AB%E1%8B%AB%E1%8B%9D-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%8B%88%E1%88%AE%E1%89%B3-%E1%8A%AD%E1%8D%8D%E1%8B%AB%E1%8A%95-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1042-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Criminal & Procedure"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4454,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/1042-2017-%E1%88%95%E1%8C%88-%E1%8B%88%E1%8C%A5-%E1%8B%95%E1%89%83%E1%8A%95-%E1%8B%A8%E1%88%9A%E1%88%98%E1%88%88%E1%8A%A8%E1%89%B5-%E1%88%98%E1%88%A8%E1%8C%83-%E1%8A%A0%E1%88%B0%E1%8C%A3%E1%8C%A5%E1%8D%A3-%E1%8A%A0%E1%88%98%E1%8B%98%E1%8C%8B%E1%8C%88%E1%89%A5%E1%8D%A3-%E1%8A%A0%E1%8B%AB%E1%8B%AB%E1%8B%9D-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%8B%88%E1%88%AE%E1%89%B3-%E1%8A%AD%E1%8D%8D%E1%8B%AB%E1%8A%95-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1042-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40768-a-directive-to-provide-a-system-for-provision-maintenance-an/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 737281,
+    "sha256": "725cb47e11b9384b786bcc168b2c8a158db5618731ddcdec17ca54a1a9df0a42"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40768,
+    "path": "/directives/a-directive-to-provide-a-system-for-provision-maintenance-and-recording-of-information-on-illegal-trade-and-payment-of-reward-no-1042-2025/",
+    "featured_media": 40770,
+    "modified": "2026-03-06T10:06:17"
+  },
+  "paths": {
+    "dir": "directives/2026/40768-a-directive-to-provide-a-system-for-provision-maintenance-an",
+    "pdf": "directives/2026/40768-a-directive-to-provide-a-system-for-provision-maintenance-an/source.pdf",
+    "metadata": "directives/2026/40768-a-directive-to-provide-a-system-for-provision-maintenance-an/metadata.json",
+    "text": "directives/2026/40768-a-directive-to-provide-a-system-for-provision-maintenance-an/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:03.086Z"
+}

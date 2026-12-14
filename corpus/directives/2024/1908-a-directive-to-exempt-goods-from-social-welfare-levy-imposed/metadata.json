@@ -1,0 +1,66 @@
+{
+  "id": 1908,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive to Exempt Goods from Social Welfare Levy Imposed on Import of Goods (Directive No. 1023/2024)",
+    "am": "ወደ አገር በሚገቡ እቃዎች ላይ ከተጣለው የማህበራዊ ልማት ቀረጥ ነጻ የሚሆኑ እቃዎችን ለመወሰን የወጣ መመሪያ ቁጥር 1023/2017"
+  },
+  "document_number": "1023/2024",
+  "date": "2024-09-19",
+  "date_ethiopian": "መስከረም 9፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-to-exempt-goods-from-social-welfare-levy-imposed-on-import-of-goods-directive-no-1023-2024/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-to-exempt-goods-from-social-welfare-levy-imposed-on-import-of-goods-directive-no-1023-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/09/A-Directive-to-Exempt-Goods-From-Social-Welfare-Levy-Imposed-On-Import-Of-Goods-Directive-No.-1023-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4598,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/09/A-Directive-to-Exempt-Goods-From-Social-Welfare-Levy-Imposed-On-Import-Of-Goods-Directive-No.-1023-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1908-a-directive-to-exempt-goods-from-social-welfare-levy-imposed/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 973637,
+    "sha256": "c4d2db4c307e0bf33209cf0bdb8d65a674b4ffef0729e5f3b925ba793eeca276"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1908,
+    "path": "/directives/a-directive-to-exempt-goods-from-social-welfare-levy-imposed-on-import-of-goods-directive-no-1023-2024/",
+    "featured_media": 13497,
+    "modified": "2025-04-04T03:34:04"
+  },
+  "paths": {
+    "dir": "directives/2024/1908-a-directive-to-exempt-goods-from-social-welfare-levy-imposed",
+    "pdf": "directives/2024/1908-a-directive-to-exempt-goods-from-social-welfare-levy-imposed/source.pdf",
+    "metadata": "directives/2024/1908-a-directive-to-exempt-goods-from-social-welfare-levy-imposed/metadata.json",
+    "text": "directives/2024/1908-a-directive-to-exempt-goods-from-social-welfare-levy-imposed/text.txt",
+    "content": "directives/2024/1908-a-directive-to-exempt-goods-from-social-welfare-levy-imposed/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:19.522Z",
+  "content": {
+    "file": "directives/2024/1908-a-directive-to-exempt-goods-from-social-welfare-levy-imposed/content.txt",
+    "chars": 1044
+  }
+}

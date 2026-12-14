@@ -1,0 +1,59 @@
+{
+  "id": 40209,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Dire Dawa Administration Internal Control Standards Directive",
+    "am": "የድሬዳዋ አስተዳደር የውስጥ ቁጥጥር ደረጃዎች መመሪያ"
+  },
+  "document_number": "Directive No. 10/2025",
+  "date": "2026-01-09",
+  "date_ethiopian": "ግንቦት 12፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/dire-dawa-administration-internal-control-standards-directive-no-10-2025/",
+    "canonical": "https://justice.gov.et/am/directives/dire-dawa-administration-internal-control-standards-directive-no-10-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/10_2017_%E1%8B%A8%E1%8B%B5%E1%88%AC%E1%8B%B0%E1%8B%8B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%8B%A8%E1%8B%8D%E1%88%B5%E1%8C%A5_%E1%89%81%E1%8C%A5%E1%8C%A5%E1%88%AD_%E1%8B%B0%E1%88%A8%E1%8C%83%E1%8B%8E%E1%89%BD_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_10_2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Finance & Budgeting",
+      "Public Finance"
+    ],
+    "regions": [
+      "Dire Dawa"
+    ],
+    "other": [],
+    "ids": [
+      4510,
+      4582,
+      4549
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/10_2017_%E1%8B%A8%E1%8B%B5%E1%88%AC%E1%8B%B0%E1%8B%8B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%8B%A8%E1%8B%8D%E1%88%B5%E1%8C%A5_%E1%89%81%E1%8C%A5%E1%8C%A5%E1%88%AD_%E1%8B%B0%E1%88%A8%E1%8C%83%E1%8B%8E%E1%89%BD_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_10_2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40209-dire-dawa-administration-internal-control-standards-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 210689,
+    "sha256": "1435a8736613b98d77fe1c1a8f23484c7e24e28bdab22cb6e6d8634534cf3978"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40209,
+    "path": "/directives/dire-dawa-administration-internal-control-standards-directive-no-10-2025/",
+    "featured_media": 40211,
+    "modified": "2026-01-09T16:57:58"
+  },
+  "paths": {
+    "dir": "directives/2026/40209-dire-dawa-administration-internal-control-standards-directiv",
+    "pdf": "directives/2026/40209-dire-dawa-administration-internal-control-standards-directiv/source.pdf",
+    "metadata": "directives/2026/40209-dire-dawa-administration-internal-control-standards-directiv/metadata.json",
+    "text": "directives/2026/40209-dire-dawa-administration-internal-control-standards-directiv/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:40.228Z"
+}

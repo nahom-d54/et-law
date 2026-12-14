@@ -1,0 +1,66 @@
+{
+  "id": 9462,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Guidelines for the Issuance of Permits for the Study and Research of Wild Animals and Their Habitats (Directive No. 851/2014)",
+    "am": "የዱር እንስሳትና መኖሪያ አካባቢያቸው ጥናትና ምርምር ፈቃድ አሰጣጥ መመሪያ ቁጥር 851/2014"
+  },
+  "document_number": "851/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/guidelines-for-the-issuance-of-permits-for-the-study-and-research-of-wild-animals-and-their-habitats-directive-no-851-2014/",
+    "canonical": "https://justice.gov.et/am/directives/guidelines-for-the-issuance-of-permits-for-the-study-and-research-of-wild-animals-and-their-habitats-directive-no-851-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Guidelines-for-the-Issuance-of-Permits-for-the-Study-and-Research-of-Wild-Animals-and-Their-Habitats-Directive-No.-851-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Forestry & Wildlife Conservation",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4477,
+      37616,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Guidelines-for-the-Issuance-of-Permits-for-the-Study-and-Research-of-Wild-Animals-and-Their-Habitats-Directive-No.-851-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9462-guidelines-for-the-issuance-of-permits-for-the-study-and-res/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 305629,
+    "sha256": "c407f897d6206f8c64b083d56165f100c535c0997265037ab590d45829a3c75a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9462,
+    "path": "/directives/guidelines-for-the-issuance-of-permits-for-the-study-and-research-of-wild-animals-and-their-habitats-directive-no-851-2014/",
+    "featured_media": 31811,
+    "modified": "2025-05-04T22:10:17"
+  },
+  "paths": {
+    "dir": "directives/2022/9462-guidelines-for-the-issuance-of-permits-for-the-study-and-res",
+    "pdf": "directives/2022/9462-guidelines-for-the-issuance-of-permits-for-the-study-and-res/source.pdf",
+    "metadata": "directives/2022/9462-guidelines-for-the-issuance-of-permits-for-the-study-and-res/metadata.json",
+    "text": "directives/2022/9462-guidelines-for-the-issuance-of-permits-for-the-study-and-res/text.txt",
+    "content": "directives/2022/9462-guidelines-for-the-issuance-of-permits-for-the-study-and-res/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:18.182Z",
+  "content": {
+    "file": "directives/2022/9462-guidelines-for-the-issuance-of-permits-for-the-study-and-res/content.txt",
+    "chars": 586
+  }
+}

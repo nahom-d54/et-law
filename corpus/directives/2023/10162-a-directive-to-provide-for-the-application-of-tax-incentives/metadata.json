@@ -1,0 +1,64 @@
+{
+  "id": 10162,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive to Provide for the Application of Tax Incentives for Expansion/Upgrading of Investment (Directive No. 941/2015)",
+    "am": "ለኢንቨስትመንት ማስፋፊያ/ማሻሻያ ስለሚሰጥ ማበረታቻ አፈጻጸም የወጣ መመሪያ ቁጥር  941/2015"
+  },
+  "document_number": "941/2015",
+  "date": "2023-01-17",
+  "date_ethiopian": "ጥር 9፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-to-provide-for-the-application-of-tax-incentives-for-expansion-upgrading-of-investment-directive-no-941-2015/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-to-provide-for-the-application-of-tax-incentives-for-expansion-upgrading-of-investment-directive-no-941-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/01/A-Directive-to-Provide-for-the-Application-of-Tax-Incentives-for-ExpansionUpgrading-of-Investment-Directive-No.-941-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment Law & Policy"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4596,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/01/A-Directive-to-Provide-for-the-Application-of-Tax-Incentives-for-ExpansionUpgrading-of-Investment-Directive-No.-941-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/10162-a-directive-to-provide-for-the-application-of-tax-incentives/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 196479,
+    "sha256": "f96f3ea9d054a86eb7d32402543e87da64ae59358317a4d1eb19ca43f942fb7c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10162,
+    "path": "/directives/a-directive-to-provide-for-the-application-of-tax-incentives-for-expansion-upgrading-of-investment-directive-no-941-2015/",
+    "featured_media": 33444,
+    "modified": "2025-05-09T09:22:12"
+  },
+  "paths": {
+    "dir": "directives/2023/10162-a-directive-to-provide-for-the-application-of-tax-incentives",
+    "pdf": "directives/2023/10162-a-directive-to-provide-for-the-application-of-tax-incentives/source.pdf",
+    "metadata": "directives/2023/10162-a-directive-to-provide-for-the-application-of-tax-incentives/metadata.json",
+    "text": "directives/2023/10162-a-directive-to-provide-for-the-application-of-tax-incentives/text.txt",
+    "content": "directives/2023/10162-a-directive-to-provide-for-the-application-of-tax-incentives/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:43.901Z",
+  "content": {
+    "file": "directives/2023/10162-a-directive-to-provide-for-the-application-of-tax-incentives/content.txt",
+    "chars": 589
+  }
+}

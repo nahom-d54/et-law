@@ -1,0 +1,60 @@
+{
+  "id": 40788,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Payment Directive for Per Diem and Other Related Expenses for Programs/Projects Implemented with the Support of Development Partners",
+    "am": "በልማት አጋሮች ድጋፍ ለሚተገበሩ ፕሮግራሞች/ፕሮጀክቶች የውሎ አበልና ሌሎች ተዛማጅ ወጪዎች የአከፋፈል መመሪያ"
+  },
+  "document_number": "መመሪያ ቁጥር 1045/2017",
+  "date": "2026-01-21",
+  "date_ethiopian": "የካቲት 18፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/payment-directive-no-1045-2017-for-per-diem-and-other-related-expenses-for-programs-projects-implemented-with-the-support-of-development-partners/",
+    "canonical": "https://justice.gov.et/am/directives/payment-directive-no-1045-2017-for-per-diem-and-other-related-expenses-for-programs-projects-implemented-with-the-support-of-development-partners/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/1045-%E1%89%A0%E1%88%8D%E1%88%9B%E1%89%B5-%E1%8A%A0%E1%8C%8B%E1%88%AE%E1%89%BD-%E1%8B%B5%E1%8C%8B%E1%8D%8D-%E1%88%88%E1%88%9A%E1%89%B0%E1%8C%88%E1%89%A0%E1%88%A9-%E1%8D%95%E1%88%AE%E1%8C%8D%E1%88%AB%E1%88%9E%E1%89%BD%E1%8D%95%E1%88%AE%E1%8C%80%E1%8A%AD%E1%89%B6%E1%89%BD-%E1%8B%A8%E1%8B%8D%E1%88%8E-%E1%8A%A0%E1%89%A0%E1%88%8D%E1%8A%93-%E1%88%8C%E1%88%8E%E1%89%BD-%E1%89%B0%E1%8B%9B%E1%88%9B%E1%8C%85-%E1%8B%88%E1%8C%AA%E1%8B%8E%E1%89%BD-%E1%8B%A8%E1%8A%A0%E1%8A%A8%E1%8D%8B%E1%8D%88%E1%88%8D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1045-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4883,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/1045-%E1%89%A0%E1%88%8D%E1%88%9B%E1%89%B5-%E1%8A%A0%E1%8C%8B%E1%88%AE%E1%89%BD-%E1%8B%B5%E1%8C%8B%E1%8D%8D-%E1%88%88%E1%88%9A%E1%89%B0%E1%8C%88%E1%89%A0%E1%88%A9-%E1%8D%95%E1%88%AE%E1%8C%8D%E1%88%AB%E1%88%9E%E1%89%BD%E1%8D%95%E1%88%AE%E1%8C%80%E1%8A%AD%E1%89%B6%E1%89%BD-%E1%8B%A8%E1%8B%8D%E1%88%8E-%E1%8A%A0%E1%89%A0%E1%88%8D%E1%8A%93-%E1%88%8C%E1%88%8E%E1%89%BD-%E1%89%B0%E1%8B%9B%E1%88%9B%E1%8C%85-%E1%8B%88%E1%8C%AA%E1%8B%8E%E1%89%BD-%E1%8B%A8%E1%8A%A0%E1%8A%A8%E1%8D%8B%E1%8D%88%E1%88%8D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1045-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40788-payment-directive-no-1045-2017-for-per-diem-and-other-relate/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 289280,
+    "sha256": "7846c7e3a4b3b411813cfca07060f065ae96090c075dfc707792ee66b3203be2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40788,
+    "path": "/directives/payment-directive-no-1045-2017-for-per-diem-and-other-related-expenses-for-programs-projects-implemented-with-the-support-of-development-partners/",
+    "featured_media": 40791,
+    "modified": "2026-01-21T14:48:03"
+  },
+  "paths": {
+    "dir": "directives/2026/40788-payment-directive-no-1045-2017-for-per-diem-and-other-relate",
+    "pdf": "directives/2026/40788-payment-directive-no-1045-2017-for-per-diem-and-other-relate/source.pdf",
+    "metadata": "directives/2026/40788-payment-directive-no-1045-2017-for-per-diem-and-other-relate/metadata.json",
+    "text": "directives/2026/40788-payment-directive-no-1045-2017-for-per-diem-and-other-relate/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:06.336Z"
+}

@@ -1,0 +1,54 @@
+{
+  "id": 13829,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Re-establishment and Assigning Duties and Responsibilities of the Permanent Federal Labor Advisory Board (Directive No. 812/2021)",
+    "am": "የፌደራል ቋሚ የአሠሪና ሠራተኛ ጉዳይ አማካሪ ቦርድ ለማቋቋም እና ተግባርና ኃላፊነቱን እንደገና ለመወሰን የወጣ መመሪያ ቁጥር 812/2013"
+  },
+  "document_number": "812/2021",
+  "date": "2025-03-10",
+  "date_ethiopian": "ታኅሣሥ 18፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-re-establishment-and-assigning-duties-and-responsibilities-of-the-permanent-federal-labor-advisory-board-directive-no-812-2021/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-re-establishment-and-assigning-duties-and-responsibilities-of-the-permanent-federal-labor-advisory-board-directive-no-812-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/12/Directive-on-the-Re-establishment-and-Assigning-Duties-and-Responsibilities-of-the-Permanent-Federal-Labor-Advisory-Board-Directive-No.-812-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [],
+    "regions": [],
+    "other": [],
+    "ids": []
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/12/Directive-on-the-Re-establishment-and-Assigning-Duties-and-Responsibilities-of-the-Permanent-Federal-Labor-Advisory-Board-Directive-No.-812-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2025/13829-directive-on-the-re-establishment-and-assigning-duties-and-r/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 585669,
+    "sha256": "6be187c564f71d09ce7bfc9b319eabbacf0c977569ed29200e184c5195cc0050"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13829,
+    "path": "/directives/directive-on-the-re-establishment-and-assigning-duties-and-responsibilities-of-the-permanent-federal-labor-advisory-board-directive-no-812-2021/",
+    "featured_media": 13835,
+    "modified": "2025-04-18T08:24:21"
+  },
+  "paths": {
+    "dir": "directives/2025/13829-directive-on-the-re-establishment-and-assigning-duties-and-r",
+    "pdf": "directives/2025/13829-directive-on-the-re-establishment-and-assigning-duties-and-r/source.pdf",
+    "metadata": "directives/2025/13829-directive-on-the-re-establishment-and-assigning-duties-and-r/metadata.json",
+    "text": "directives/2025/13829-directive-on-the-re-establishment-and-assigning-duties-and-r/text.txt",
+    "content": "directives/2025/13829-directive-on-the-re-establishment-and-assigning-duties-and-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:32.880Z",
+  "content": {
+    "file": "directives/2025/13829-directive-on-the-re-establishment-and-assigning-duties-and-r/content.txt",
+    "chars": 239
+  }
+}

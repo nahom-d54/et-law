@@ -1,0 +1,66 @@
+{
+  "id": 9331,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Establishment of National Sport Associations Revised Directive No. 907/2022",
+    "am": "ሀገር አቀፍ የስፖርት ማህበራት ስለሚቋቋሙበት ሁኔታ ለመወሰን ተሻሽሎ የወጣ መመሪያ ቁጥር 907/2014"
+  },
+  "document_number": "907/2014",
+  "date": "2022-03-08",
+  "date_ethiopian": "የካቲት 29፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/establishment-of-national-sport-associations-revised-directive-no-907-2022/",
+    "canonical": "https://justice.gov.et/am/directives/establishment-of-national-sport-associations-revised-directive-no-907-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/03/Establishment-of-National-Sport-Associations-Revised-Directive-No.-907-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Sports & Recreation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4562,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/03/Establishment-of-National-Sport-Associations-Revised-Directive-No.-907-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9331-establishment-of-national-sport-associations-revised-directi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1100354,
+    "sha256": "af440439d4d8893f9f147e5ee8bdfbace6037cb5eadda76883d6e7860ad740d0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9331,
+    "path": "/directives/establishment-of-national-sport-associations-revised-directive-no-907-2022/",
+    "featured_media": 33398,
+    "modified": "2025-05-08T10:09:17"
+  },
+  "paths": {
+    "dir": "directives/2022/9331-establishment-of-national-sport-associations-revised-directi",
+    "pdf": "directives/2022/9331-establishment-of-national-sport-associations-revised-directi/source.pdf",
+    "metadata": "directives/2022/9331-establishment-of-national-sport-associations-revised-directi/metadata.json",
+    "text": "directives/2022/9331-establishment-of-national-sport-associations-revised-directi/text.txt",
+    "content": "directives/2022/9331-establishment-of-national-sport-associations-revised-directi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:32.094Z",
+  "content": {
+    "file": "directives/2022/9331-establishment-of-national-sport-associations-revised-directi/content.txt",
+    "chars": 1174
+  }
+}

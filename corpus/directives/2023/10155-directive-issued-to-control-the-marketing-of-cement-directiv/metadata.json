@@ -1,0 +1,66 @@
+{
+  "id": 10155,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Control the Marketing of Cement (Directive No. 940/2015)",
+    "am": "የሲሚንቶ ግብይትን ለመቆጣጠር የወጣ  መመሪያ ቁጥር 940/2015"
+  },
+  "document_number": "940/2015",
+  "date": "2023-01-05",
+  "date_ethiopian": "ታኅሣሥ 27፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-control-the-marketing-of-cement-directive-no-940-2015/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-control-the-marketing-of-cement-directive-no-940-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/01/Directive-Issued-to-Control-the-Marketing-of-Cement-Directive-No.-940-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Mining & Natural Resources",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4507,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/01/Directive-Issued-to-Control-the-Marketing-of-Cement-Directive-No.-940-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/10155-directive-issued-to-control-the-marketing-of-cement-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 354633,
+    "sha256": "6f1bca4bb6f2cef980aa77ae410cd42ee91cfd5e4aed058e66f3d31d027c76cb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10155,
+    "path": "/directives/directive-issued-to-control-the-marketing-of-cement-directive-no-940-2015/",
+    "featured_media": 33440,
+    "modified": "2025-05-09T09:17:19"
+  },
+  "paths": {
+    "dir": "directives/2023/10155-directive-issued-to-control-the-marketing-of-cement-directiv",
+    "pdf": "directives/2023/10155-directive-issued-to-control-the-marketing-of-cement-directiv/source.pdf",
+    "metadata": "directives/2023/10155-directive-issued-to-control-the-marketing-of-cement-directiv/metadata.json",
+    "text": "directives/2023/10155-directive-issued-to-control-the-marketing-of-cement-directiv/text.txt",
+    "content": "directives/2023/10155-directive-issued-to-control-the-marketing-of-cement-directiv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:42.141Z",
+  "content": {
+    "file": "directives/2023/10155-directive-issued-to-control-the-marketing-of-cement-directiv/content.txt",
+    "chars": 862
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": 10934,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Draft Explanation Directive on Electric Vehicle Charging System (Directive No. 1034/2017)",
+    "am": "የኤሌክትሪክ ተሽከርካሪ የኃይል ሙሌት ስርዓት ረቂቅ መመሪያ ማብራሪያ መመሪያ ቁጥር 1034/2017"
+  },
+  "document_number": "1034/2017",
+  "date": "2024-12-22",
+  "date_ethiopian": "ታኅሣሥ 13፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/draft-explanation-directive-on-electric-vehicle-charging-system-directive-no-1034-2017/",
+    "canonical": "https://justice.gov.et/am/directives/draft-explanation-directive-on-electric-vehicle-charging-system-directive-no-1034-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Draft-Explanation-Directive-on-Electric-Vehicle-Charging-System-Directive-No.-10342017-amharic.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities",
+      "Environmental Protection & Sustainability",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4517,
+      4476,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Draft-Explanation-Directive-on-Electric-Vehicle-Charging-System-Directive-No.-10342017-amharic.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10934-draft-explanation-directive-on-electric-vehicle-charging-sys/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 299733,
+    "sha256": "7596bb1de5e0f207879d72dd5b2fa3847493510681ea69a627482851fc11fe19"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10934,
+    "path": "/directives/draft-explanation-directive-on-electric-vehicle-charging-system-directive-no-1034-2017/",
+    "featured_media": 10938,
+    "modified": "2025-04-04T03:24:40"
+  },
+  "paths": {
+    "dir": "directives/2024/10934-draft-explanation-directive-on-electric-vehicle-charging-sys",
+    "pdf": "directives/2024/10934-draft-explanation-directive-on-electric-vehicle-charging-sys/source.pdf",
+    "metadata": "directives/2024/10934-draft-explanation-directive-on-electric-vehicle-charging-sys/metadata.json",
+    "text": "directives/2024/10934-draft-explanation-directive-on-electric-vehicle-charging-sys/text.txt",
+    "content": "directives/2024/10934-draft-explanation-directive-on-electric-vehicle-charging-sys/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:26.446Z",
+  "content": {
+    "file": "directives/2024/10934-draft-explanation-directive-on-electric-vehicle-charging-sys/content.txt",
+    "chars": 1026
+  }
+}

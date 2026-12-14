@@ -1,0 +1,62 @@
+{
+  "id": 41075,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Coffee and Tea Authority The Coffee Marketing and Quality Control Directive",
+    "am": "ኢትዮጵያ ቡናና ሻይ ባለስልጣን የቡና ግብይት እና ጥራት ቁጥጥር አፈፃፀም መመሪያ"
+  },
+  "document_number": "Directive No. 1100/2025",
+  "date": "2026-02-03",
+  "date_ethiopian": "ሐምሌ 18÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-coffee-and-tea-authority-the-coffee-marketing-and-quality-control-directive-no-1100-2025/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-coffee-and-tea-authority-the-coffee-marketing-and-quality-control-directive-no-1100-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1100-2017-%E1%8B%A8%E1%89%A1%E1%8A%93-%E1%8C%8D%E1%89%A5%E1%8B%AD%E1%89%B5-%E1%8A%A5%E1%8A%93-%E1%8C%A5%E1%88%AB%E1%89%B5-%E1%89%81%E1%8C%A5%E1%8C%A5%E1%88%AD-%E1%8A%A0%E1%8D%88%E1%8D%83%E1%8D%80%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1100-2017-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Commercial & Business",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4453,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1100-2017-%E1%8B%A8%E1%89%A1%E1%8A%93-%E1%8C%8D%E1%89%A5%E1%8B%AD%E1%89%B5-%E1%8A%A5%E1%8A%93-%E1%8C%A5%E1%88%AB%E1%89%B5-%E1%89%81%E1%8C%A5%E1%8C%A5%E1%88%AD-%E1%8A%A0%E1%8D%88%E1%8D%83%E1%8D%80%E1%88%9D-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1100-2017-1.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41075-ethiopian-coffee-and-tea-authority-the-coffee-marketing-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 814486,
+    "sha256": "a42403765210c85baaa46239c8892629d85a94f43eb291560c784ecd97785491"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41075,
+    "path": "/directives/ethiopian-coffee-and-tea-authority-the-coffee-marketing-and-quality-control-directive-no-1100-2025/",
+    "featured_media": 41082,
+    "modified": "2026-02-03T11:18:47"
+  },
+  "paths": {
+    "dir": "directives/2026/41075-ethiopian-coffee-and-tea-authority-the-coffee-marketing-and",
+    "pdf": "directives/2026/41075-ethiopian-coffee-and-tea-authority-the-coffee-marketing-and/source.pdf",
+    "metadata": "directives/2026/41075-ethiopian-coffee-and-tea-authority-the-coffee-marketing-and/metadata.json",
+    "text": "directives/2026/41075-ethiopian-coffee-and-tea-authority-the-coffee-marketing-and/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:12.481Z"
+}

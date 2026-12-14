@@ -1,0 +1,64 @@
+{
+  "id": 10893,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Brief Explanation of the Draft Directive to Amend the Directive on Direct Marketing of Oil-seeds and Pulses (Directive No. 1033/2017)",
+    "am": "የቅባት እህሎች እና የጥራጥሬ ምርቶች የቀጥታ ግብይት መመሪያን ለማሻሻል በተዘጋጀው ረቂቅ መመሪያ ላይ የቀረበ አጭር ማብራሪያ (መመሪያ ቁጥር 1033/2017)"
+  },
+  "document_number": "1033/2017",
+  "date": "2024-12-22",
+  "date_ethiopian": "ታኅሣሥ 13፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-brief-explanation-of-the-draft-directive-to-amend-the-directive-on-direct-marketing-of-oil-seeds-and-pulses-directive-no-1033-2017/",
+    "canonical": "https://justice.gov.et/am/directives/a-brief-explanation-of-the-draft-directive-to-amend-the-directive-on-direct-marketing-of-oil-seeds-and-pulses-directive-no-1033-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/12/A-Brief-Explanation-of-the-Draft-Directive-to-Amend-the-Directive-on-Direct-Marketing-of-Oil-seeds-and-Pulses-Directive-No.-1033-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/12/A-Brief-Explanation-of-the-Draft-Directive-to-Amend-the-Directive-on-Direct-Marketing-of-Oil-seeds-and-Pulses-Directive-No.-1033-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10893-a-brief-explanation-of-the-draft-directive-to-amend-the-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 140519,
+    "sha256": "6f7005bc9440ad2cd71ed543e7728dd12cd0279af0e355ff7ecdbb0f1afc314f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10893,
+    "path": "/directives/a-brief-explanation-of-the-draft-directive-to-amend-the-directive-on-direct-marketing-of-oil-seeds-and-pulses-directive-no-1033-2017/",
+    "featured_media": 13432,
+    "modified": "2025-04-04T03:24:34"
+  },
+  "paths": {
+    "dir": "directives/2024/10893-a-brief-explanation-of-the-draft-directive-to-amend-the-dire",
+    "pdf": "directives/2024/10893-a-brief-explanation-of-the-draft-directive-to-amend-the-dire/source.pdf",
+    "metadata": "directives/2024/10893-a-brief-explanation-of-the-draft-directive-to-amend-the-dire/metadata.json",
+    "text": "directives/2024/10893-a-brief-explanation-of-the-draft-directive-to-amend-the-dire/text.txt",
+    "content": "directives/2024/10893-a-brief-explanation-of-the-draft-directive-to-amend-the-dire/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:26.229Z",
+  "content": {
+    "file": "directives/2024/10893-a-brief-explanation-of-the-draft-directive-to-amend-the-dire/content.txt",
+    "chars": 1263
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 10951,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Brief Explanation of the Draft Directive to Repeal Directive No. 940/2015 on the Regulation of Cement Trading (Directive No. 1035/2017)",
+    "am": "ሲሚንቶ ግብይትን ለመቆጣጠር የወጣውን መመሪያ ቁጥር 940/2015 ለመሻር በተዘጋጀው ረቂቅ መመሪያ ላይ የቀረበ አጭር ማብራሪያ (መመሪያ ቁጥር 1035/2017)"
+  },
+  "document_number": "1035/2017",
+  "date": "2025-01-01",
+  "date_ethiopian": "ታኅሣሥ 23፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-brief-explanation-of-the-draft-directive-to-repeal-directive-no-940-2015-on-the-regulation-of-cement-trading-directive-no-1035-2017/",
+    "canonical": "https://justice.gov.et/am/directives/a-brief-explanation-of-the-draft-directive-to-repeal-directive-no-940-2015-on-the-regulation-of-cement-trading-directive-no-1035-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/A-Brief-Explanation-of-the-Draft-Directive-to-Repeal-Directive-No.-940-2015-on-the-Regulation-of-Cement-Trading-Directive-No.-1035-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Mining & Natural Resources",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4507,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/A-Brief-Explanation-of-the-Draft-Directive-to-Repeal-Directive-No.-940-2015-on-the-Regulation-of-Cement-Trading-Directive-No.-1035-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2025/10951-a-brief-explanation-of-the-draft-directive-to-repeal-directi/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 116158,
+    "sha256": "f0c6c644602cbe6d65c20ef73a8f6c63e8cc6d3f771092768884cb6a5ff39853"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10951,
+    "path": "/directives/a-brief-explanation-of-the-draft-directive-to-repeal-directive-no-940-2015-on-the-regulation-of-cement-trading-directive-no-1035-2017/",
+    "featured_media": 13427,
+    "modified": "2025-04-04T03:24:44"
+  },
+  "paths": {
+    "dir": "directives/2025/10951-a-brief-explanation-of-the-draft-directive-to-repeal-directi",
+    "pdf": "directives/2025/10951-a-brief-explanation-of-the-draft-directive-to-repeal-directi/source.pdf",
+    "metadata": "directives/2025/10951-a-brief-explanation-of-the-draft-directive-to-repeal-directi/metadata.json",
+    "text": "directives/2025/10951-a-brief-explanation-of-the-draft-directive-to-repeal-directi/text.txt",
+    "content": "directives/2025/10951-a-brief-explanation-of-the-draft-directive-to-repeal-directi/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:28.813Z",
+  "content": {
+    "file": "directives/2025/10951-a-brief-explanation-of-the-draft-directive-to-repeal-directi/content.txt",
+    "chars": 975
+  }
+}

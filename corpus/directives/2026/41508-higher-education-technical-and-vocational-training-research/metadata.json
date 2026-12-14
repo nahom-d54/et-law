@@ -1,0 +1,62 @@
+{
+  "id": 41508,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Higher Education, Technical and Vocational Training, Research Institutions and Industry Linkage Externship Directive",
+    "am": "የከፍተኛ ትምህርት፣ የቴክኒክና ሙያ ሥልጠና፣ የምርምር ተቋማት እና የኢንዱስትሪ ትስስር የኤክስተርንሽፕ መመሪያ"
+  },
+  "document_number": "Directive No. 1089 /2025",
+  "date": "2026-02-10",
+  "date_ethiopian": "ግንቦት 26፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/higher-education-technical-and-vocational-training-research-institutions-and-industry-linkage-externship-directive/",
+    "canonical": "https://justice.gov.et/am/directives/higher-education-technical-and-vocational-training-research-institutions-and-industry-linkage-externship-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1089-የከፍተኛ-ትምህርት፣-የቴክኒክና-ሙያ-ሥልጠና፣-የምርምር-ተቋማት-እና-የኢንዱስትሪ-ትስስር-የኤክስተርንሽፕ-መመሪያ-ቁጥር-1089-2017-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education",
+      "Education & Training"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4205,
+      4590,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1089-የከፍተኛ-ትምህርት፣-የቴክኒክና-ሙያ-ሥልጠና፣-የምርምር-ተቋማት-እና-የኢንዱስትሪ-ትስስር-የኤክስተርንሽፕ-መመሪያ-ቁጥር-1089-2017-1.pdf",
+    "source": "featured_media",
+    "file": "directives/2026/41508-higher-education-technical-and-vocational-training-research/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 283989,
+    "sha256": "79d6bf4cf6010f533d2564771c6ca6583ac1035db7a616438341d7d437eb1908"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41508,
+    "path": "/directives/higher-education-technical-and-vocational-training-research-institutions-and-industry-linkage-externship-directive/",
+    "featured_media": 41510,
+    "modified": "2026-03-11T12:18:08"
+  },
+  "paths": {
+    "dir": "directives/2026/41508-higher-education-technical-and-vocational-training-research",
+    "pdf": "directives/2026/41508-higher-education-technical-and-vocational-training-research/source.pdf",
+    "metadata": "directives/2026/41508-higher-education-technical-and-vocational-training-research/metadata.json",
+    "text": "directives/2026/41508-higher-education-technical-and-vocational-training-research/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:10.481Z"
+}

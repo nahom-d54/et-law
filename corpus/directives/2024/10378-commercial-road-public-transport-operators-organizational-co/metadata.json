@@ -1,0 +1,68 @@
+{
+  "id": 10378,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Commercial Road Public Transport Operators’ Organizational, Competency Assurance Licensing and Trip Implementation Directive No. 984/2024",
+    "am": "የንግድ የመንገድ የሕዝብ ትራንስፖርት የኦፕሬተር አደረጃጀት ብቃት ማረጋገጫ ፈቃድ አሰጣጥ እና የስምሪት አፈፃፀም መመሪያ ቁጥር 984/2016"
+  },
+  "document_number": "984/2016",
+  "date": "2024-02-06",
+  "date_ethiopian": "ጥር 28፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/commercial-road-public-transport-operators-organizational-competency-assurance-licensing-and-trip-implementation-directive-no-984-2024/",
+    "canonical": "https://justice.gov.et/am/directives/commercial-road-public-transport-operators-organizational-competency-assurance-licensing-and-trip-implementation-directive-no-984-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/02/Commercial-Road-Public-Transport-Operators-Organizational-Competency-Assurance-Licensing-and-Trip-Implementation-Directive-No.-984-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Licensing & Permits",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      37616,
+      4553,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/02/Commercial-Road-Public-Transport-Operators-Organizational-Competency-Assurance-Licensing-and-Trip-Implementation-Directive-No.-984-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10378-commercial-road-public-transport-operators-organizational-co/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 405504,
+    "sha256": "7007f24752a52f0bdf0a794e9dd9a0060383ce7a4f4c081d6c9a89c798a4b438"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10378,
+    "path": "/directives/commercial-road-public-transport-operators-organizational-competency-assurance-licensing-and-trip-implementation-directive-no-984-2024/",
+    "featured_media": null,
+    "modified": "2025-05-09T11:23:17"
+  },
+  "paths": {
+    "dir": "directives/2024/10378-commercial-road-public-transport-operators-organizational-co",
+    "pdf": "directives/2024/10378-commercial-road-public-transport-operators-organizational-co/source.pdf",
+    "metadata": "directives/2024/10378-commercial-road-public-transport-operators-organizational-co/metadata.json",
+    "text": "directives/2024/10378-commercial-road-public-transport-operators-organizational-co/text.txt",
+    "content": "directives/2024/10378-commercial-road-public-transport-operators-organizational-co/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:20.767Z",
+  "content": {
+    "file": "directives/2024/10378-commercial-road-public-transport-operators-organizational-co/content.txt",
+    "chars": 238
+  }
+}

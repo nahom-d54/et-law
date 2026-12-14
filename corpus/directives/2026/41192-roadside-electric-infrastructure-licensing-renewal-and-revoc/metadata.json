@@ -1,0 +1,62 @@
+{
+  "id": 41192,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Roadside Electric Infrastructure Licensing, Renewal, and Revocation Implementation Directive",
+    "am": "የመንገድ ዳር የመብራት መሠረተ ልማት የፈቃድ አሰጣጥ፣ እድሳት እና ስረዛ አፈጻጸም መመሪያ"
+  },
+  "document_number": "Directive No.186/2026",
+  "date": "2026-02-04",
+  "date_ethiopian": "ጥር 27፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/roadside-electric-infrastructure-licensing-renewal-and-revocation-implementation-directive-no-186-2026-2/",
+    "canonical": "https://justice.gov.et/am/directives/roadside-electric-infrastructure-licensing-renewal-and-revocation-implementation-directive-no-186-2026-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/186_Directive_on_the_Licensing_Renewal_and_Revocation_of_Roadside.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities",
+      "Infrastructure & Construction"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4517,
+      4771,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/186_Directive_on_the_Licensing_Renewal_and_Revocation_of_Roadside.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41192-roadside-electric-infrastructure-licensing-renewal-and-revoc/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 141731,
+    "sha256": "7559e4aaa27ebe228aaaec0d649d89af258e36aef0ac30e237898ee368915fdf"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41192,
+    "path": "/directives/roadside-electric-infrastructure-licensing-renewal-and-revocation-implementation-directive-no-186-2026-2/",
+    "featured_media": 41206,
+    "modified": "2026-02-04T10:32:09"
+  },
+  "paths": {
+    "dir": "directives/2026/41192-roadside-electric-infrastructure-licensing-renewal-and-revoc",
+    "pdf": "directives/2026/41192-roadside-electric-infrastructure-licensing-renewal-and-revoc/source.pdf",
+    "metadata": "directives/2026/41192-roadside-electric-infrastructure-licensing-renewal-and-revoc/metadata.json",
+    "text": "directives/2026/41192-roadside-electric-infrastructure-licensing-renewal-and-revoc/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:22.362Z"
+}

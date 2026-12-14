@@ -1,0 +1,57 @@
+{
+  "id": 40170,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Dire Dawa Administration Cash Management Directive",
+    "am": "የድሬዳዋ አስተዳደር የጥሬ ገንዘብ አስተዳደር መመሪያ"
+  },
+  "document_number": "Directive No. 04/2025",
+  "date": "2026-01-09",
+  "date_ethiopian": "ግንቦት 12፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/dire-dawa-administration-cash-management-directive-no-04-2025/",
+    "canonical": "https://justice.gov.et/am/directives/dire-dawa-administration-cash-management-directive-no-04-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/04_2017_%E1%8B%A8%E1%8C%A5%E1%88%AC_%E1%8C%88%E1%8A%95%E1%8B%98%E1%89%A5_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_4_2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Finance & Budgeting"
+    ],
+    "regions": [
+      "Dire Dawa"
+    ],
+    "other": [],
+    "ids": [
+      4510,
+      4549
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/04_2017_%E1%8B%A8%E1%8C%A5%E1%88%AC_%E1%8C%88%E1%8A%95%E1%8B%98%E1%89%A5_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_4_2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40170-dire-dawa-administration-cash-management-directive-no-04-202/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 281170,
+    "sha256": "e9cb235499f69754ee6ec6e1077f0b47a52434fdcd46f200bfac56e53806378c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40170,
+    "path": "/directives/dire-dawa-administration-cash-management-directive-no-04-2025/",
+    "featured_media": 40172,
+    "modified": "2026-01-09T12:09:21"
+  },
+  "paths": {
+    "dir": "directives/2026/40170-dire-dawa-administration-cash-management-directive-no-04-202",
+    "pdf": "directives/2026/40170-dire-dawa-administration-cash-management-directive-no-04-202/source.pdf",
+    "metadata": "directives/2026/40170-dire-dawa-administration-cash-management-directive-no-04-202/metadata.json",
+    "text": "directives/2026/40170-dire-dawa-administration-cash-management-directive-no-04-202/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:37.310Z"
+}

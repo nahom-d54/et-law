@@ -1,0 +1,60 @@
+{
+  "id": 40452,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Address Compensation for Damages to Roadside Lighting Infrastructure",
+    "am": "በመንገድ ዳር የሚተከሉ የመብራት መሰረተ-ልማቶች ላይ ለሚደርሰው ጉዳትየሚከፈል የካሳ ክፍያን ለመደንገግ የወጣ መመሪያ"
+  },
+  "document_number": "Directive No. 165/2025",
+  "date": "2026-01-13",
+  "date_ethiopian": "ጥር 24፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-address-compensation-for-damages-to-roadside-lighting-infrastructure-directive-number-165-2025/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-address-compensation-for-damages-to-roadside-lighting-infrastructure-directive-number-165-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/165_2025_Directive_Issued_to_Address_Compensation_for_Damages_to.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4517,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/165_2025_Directive_Issued_to_Address_Compensation_for_Damages_to.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40452-directive-issued-to-address-compensation-for-damages-to-road/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 94188,
+    "sha256": "de966d1b83ab394d929e9660f33619f1d38a58f44f1e54077e7144e371d55cc8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40452,
+    "path": "/directives/directive-issued-to-address-compensation-for-damages-to-roadside-lighting-infrastructure-directive-number-165-2025/",
+    "featured_media": 40458,
+    "modified": "2026-01-13T15:08:33"
+  },
+  "paths": {
+    "dir": "directives/2026/40452-directive-issued-to-address-compensation-for-damages-to-road",
+    "pdf": "directives/2026/40452-directive-issued-to-address-compensation-for-damages-to-road/source.pdf",
+    "metadata": "directives/2026/40452-directive-issued-to-address-compensation-for-damages-to-road/metadata.json",
+    "text": "directives/2026/40452-directive-issued-to-address-compensation-for-damages-to-road/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:52.526Z"
+}

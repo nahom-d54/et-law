@@ -1,0 +1,66 @@
+{
+  "id": 1899,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Bank Corporate Governance Directive No. 1014/2024",
+    "am": "የባንክ ኮርፖሬት አስተዳደር መመሪያ ቁጥር 1014/2024"
+  },
+  "document_number": "1014_2024",
+  "date": "2024-08-05",
+  "date_ethiopian": "ህምሌ 29፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/bank-corporate-governance-directive-no-1014-2024/",
+    "canonical": "https://justice.gov.et/am/directives/bank-corporate-governance-directive-no-1014-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/08/Bank-Corporate-Governance-Directive-No.-1014-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4770,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/08/Bank-Corporate-Governance-Directive-No.-1014-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1899-bank-corporate-governance-directive-no-1014-2024/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 426877,
+    "sha256": "dd5ce32589272b39fb921d87a0acb6957ebff046f30bfe08ef67de3bece64133"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1899,
+    "path": "/directives/bank-corporate-governance-directive-no-1014-2024/",
+    "featured_media": 13516,
+    "modified": "2025-04-04T03:33:30"
+  },
+  "paths": {
+    "dir": "directives/2024/1899-bank-corporate-governance-directive-no-1014-2024",
+    "pdf": "directives/2024/1899-bank-corporate-governance-directive-no-1014-2024/source.pdf",
+    "metadata": "directives/2024/1899-bank-corporate-governance-directive-no-1014-2024/metadata.json",
+    "text": "directives/2024/1899-bank-corporate-governance-directive-no-1014-2024/text.txt",
+    "content": "directives/2024/1899-bank-corporate-governance-directive-no-1014-2024/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:14.495Z",
+  "content": {
+    "file": "directives/2024/1899-bank-corporate-governance-directive-no-1014-2024/content.txt",
+    "chars": 921
+  }
+}

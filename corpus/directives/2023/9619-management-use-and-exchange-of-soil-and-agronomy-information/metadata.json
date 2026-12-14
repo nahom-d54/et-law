@@ -1,0 +1,66 @@
+{
+  "id": 9619,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Management, Use and Exchange of Soil and Agronomy Information Directive No. 974/2016",
+    "am": "የአፈርና አግሮኖሚ መረጃ አያያዝ፣ አጠቃቀምና ልውውጥ መመሪያ ቁጥር 974/2016"
+  },
+  "document_number": "974/2016",
+  "date": "2023-03-31",
+  "date_ethiopian": "መጋቢት 22፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/management-use-and-exchange-of-soil-and-agronomy-information-directive-no-974-2016/",
+    "canonical": "https://justice.gov.et/am/directives/management-use-and-exchange-of-soil-and-agronomy-information-directive-no-974-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/03/Management-Use-and-Exchange-of-Soil-and-Agronomy-Information-Directive-No.-974-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture & Land Use",
+      "Research and Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4557,
+      4760,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/03/Management-Use-and-Exchange-of-Soil-and-Agronomy-Information-Directive-No.-974-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2023/9619-management-use-and-exchange-of-soil-and-agronomy-information/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 506090,
+    "sha256": "66e2a171ef24c99dcccd336a2df033f5a4ac4bd03e43d1803aefc604eea84708"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9619,
+    "path": "/directives/management-use-and-exchange-of-soil-and-agronomy-information-directive-no-974-2016/",
+    "featured_media": 17861,
+    "modified": "2025-04-04T03:49:15"
+  },
+  "paths": {
+    "dir": "directives/2023/9619-management-use-and-exchange-of-soil-and-agronomy-information",
+    "pdf": "directives/2023/9619-management-use-and-exchange-of-soil-and-agronomy-information/source.pdf",
+    "metadata": "directives/2023/9619-management-use-and-exchange-of-soil-and-agronomy-information/metadata.json",
+    "text": "directives/2023/9619-management-use-and-exchange-of-soil-and-agronomy-information/text.txt",
+    "content": "directives/2023/9619-management-use-and-exchange-of-soil-and-agronomy-information/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:54.196Z",
+  "content": {
+    "file": "directives/2023/9619-management-use-and-exchange-of-soil-and-agronomy-information/content.txt",
+    "chars": 429
+  }
+}

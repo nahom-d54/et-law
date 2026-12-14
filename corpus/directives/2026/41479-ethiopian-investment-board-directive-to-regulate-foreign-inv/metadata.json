@@ -1,0 +1,62 @@
+{
+  "id": 41479,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Investment Board Directive to Regulate Foreign Investors’ Participation in Restricted Export, Import, Wholesale and Retail Trade Investments",
+    "am": "የኢትዮጵያ ኢንቨስትመንት ቦርድ በተከለሉ የወጪ፡ ገቢ፡ ጅምላ እና ችርቻሮ ንግድ ስራዎች የውጭ ባለሀብቶች ኢንቨስትመንት ተሳትፎ አፈፃፀም መመሪያ"
+  },
+  "document_number": "Directive No.1082/2025",
+  "date": "2026-02-10",
+  "date_ethiopian": "ግንቦት 22፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-investment-board-directive-to-regulate-foreign-investors-participation-in-restricted-export-import-wholesale-and-retail-trade-investments/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-investment-board-directive-to-regulate-foreign-investors-participation-in-restricted-export-import-wholesale-and-retail-trade-investments/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1082_2017_%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB_%E1%8A%A2%E1%8A%95%E1%89%A8%E1%88%B5%E1%89%B5%E1%88%98%E1%8A%95%E1%89%B5_%E1%89%A6%E1%88%AD%E1%8B%B5_%E1%89%A0%E1%89%B0%E1%8A%A8%E1%88%88%E1%88%89_%E1%8B%A8%E1%8B%88%E1%8C%AA%E1%8D%A1_%E1%8C%88%E1%89%A2%E1%8D%A1_%E1%8C%85%E1%88%9D%E1%88%8B_%E1%8A%A5%E1%8A%93_%E1%89%BD%E1%88%AD%E1%89%BB%E1%88%AE_%E1%8A%95%E1%8C%8D%E1%8B%B5_%E1%88%B5%E1%88%AB%E1%8B%8E%E1%89%BD.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Investment & Trade",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4506,
+      4491,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1082_2017_%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB_%E1%8A%A2%E1%8A%95%E1%89%A8%E1%88%B5%E1%89%B5%E1%88%98%E1%8A%95%E1%89%B5_%E1%89%A6%E1%88%AD%E1%8B%B5_%E1%89%A0%E1%89%B0%E1%8A%A8%E1%88%88%E1%88%89_%E1%8B%A8%E1%8B%88%E1%8C%AA%E1%8D%A1_%E1%8C%88%E1%89%A2%E1%8D%A1_%E1%8C%85%E1%88%9D%E1%88%8B_%E1%8A%A5%E1%8A%93_%E1%89%BD%E1%88%AD%E1%89%BB%E1%88%AE_%E1%8A%95%E1%8C%8D%E1%8B%B5_%E1%88%B5%E1%88%AB%E1%8B%8E%E1%89%BD.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41479-ethiopian-investment-board-directive-to-regulate-foreign-inv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 172825,
+    "sha256": "941db3a483fe08ec7070d8b306506a02a61ef547205ee6335861578bb2d467ef"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41479,
+    "path": "/directives/ethiopian-investment-board-directive-to-regulate-foreign-investors-participation-in-restricted-export-import-wholesale-and-retail-trade-investments/",
+    "featured_media": 41481,
+    "modified": "2026-03-10T10:31:55"
+  },
+  "paths": {
+    "dir": "directives/2026/41479-ethiopian-investment-board-directive-to-regulate-foreign-inv",
+    "pdf": "directives/2026/41479-ethiopian-investment-board-directive-to-regulate-foreign-inv/source.pdf",
+    "metadata": "directives/2026/41479-ethiopian-investment-board-directive-to-regulate-foreign-inv/metadata.json",
+    "text": "directives/2026/41479-ethiopian-investment-board-directive-to-regulate-foreign-inv/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:04.108Z"
+}

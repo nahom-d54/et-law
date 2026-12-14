@@ -1,0 +1,66 @@
+{
+  "id": 11506,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Low-Risk Medical Device Manufacturers Control Directive No. 1010/2024",
+    "am": "የስጋት ደረጃቸው ዝቅተኛ የሆኑ የህክምና መሳሪያ አምራቾች ቁጥጥር መመሪያ ቁጥር 1010/2016"
+  },
+  "document_number": "1010/2016",
+  "date": "2024-07-17",
+  "date_ethiopian": "ሐምሌ 25፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/low-risk-medical-device-manufacturers-control-directive-no-1010-2016/",
+    "canonical": "https://justice.gov.et/am/directives/low-risk-medical-device-manufacturers-control-directive-no-1010-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/Low-Risk-Medical-Device-Manufacturers-Control-Directive-No.-1010-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Industry & Manufacturing"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4470,
+      4773,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/Low-Risk-Medical-Device-Manufacturers-Control-Directive-No.-1010-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/11506-low-risk-medical-device-manufacturers-control-directive-no-1/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1099773,
+    "sha256": "6bf346e8a28f9ebd781a3611fd0e8803a8bbc5decb129b0e62c141afdea18a86"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11506,
+    "path": "/directives/low-risk-medical-device-manufacturers-control-directive-no-1010-2016/",
+    "featured_media": 13528,
+    "modified": "2025-04-04T03:34:37"
+  },
+  "paths": {
+    "dir": "directives/2024/11506-low-risk-medical-device-manufacturers-control-directive-no-1",
+    "pdf": "directives/2024/11506-low-risk-medical-device-manufacturers-control-directive-no-1/source.pdf",
+    "metadata": "directives/2024/11506-low-risk-medical-device-manufacturers-control-directive-no-1/metadata.json",
+    "text": "directives/2024/11506-low-risk-medical-device-manufacturers-control-directive-no-1/text.txt",
+    "content": "directives/2024/11506-low-risk-medical-device-manufacturers-control-directive-no-1/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:11.755Z",
+  "content": {
+    "file": "directives/2024/11506-low-risk-medical-device-manufacturers-control-directive-no-1/content.txt",
+    "chars": 1500
+  }
+}

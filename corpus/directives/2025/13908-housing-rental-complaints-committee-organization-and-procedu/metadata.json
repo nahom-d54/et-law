@@ -1,0 +1,64 @@
+{
+  "id": 13908,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Housing Rental Complaints Committee Organization and Procedures Directive No. 164/2017",
+    "am": "የመኖሪያ ቤት ኪራይ ጉዳዮች አቤቱታ ሰሚ ኮሚቴ የአደረጃጀት እና የአሰራር መመሪያ ቁጥር 164/2017"
+  },
+  "document_number": "164/2017",
+  "date": "2025-03-11",
+  "date_ethiopian": "ኅዳር 6፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/housing-rental-complaints-committee-organization-and-procedures-directive-no-164-2017/",
+    "canonical": "https://justice.gov.et/am/directives/housing-rental-complaints-committee-organization-and-procedures-directive-no-164-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/Housing-Rental-Complaints-Committee-Organization-and-Procedures-Directive-No.-164-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Housing and Tenancy"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      38253,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/Housing-Rental-Complaints-Committee-Organization-and-Procedures-Directive-No.-164-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2025/13908-housing-rental-complaints-committee-organization-and-procedu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 286425,
+    "sha256": "6047dd8db40d6a09b6626ab21d60456f5e41a0663dbfca563db33e39e29faa8d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13908,
+    "path": "/directives/housing-rental-complaints-committee-organization-and-procedures-directive-no-164-2017/",
+    "featured_media": 13910,
+    "modified": "2025-04-29T00:58:35"
+  },
+  "paths": {
+    "dir": "directives/2025/13908-housing-rental-complaints-committee-organization-and-procedu",
+    "pdf": "directives/2025/13908-housing-rental-complaints-committee-organization-and-procedu/source.pdf",
+    "metadata": "directives/2025/13908-housing-rental-complaints-committee-organization-and-procedu/metadata.json",
+    "text": "directives/2025/13908-housing-rental-complaints-committee-organization-and-procedu/text.txt",
+    "content": "directives/2025/13908-housing-rental-complaints-committee-organization-and-procedu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:34.860Z",
+  "content": {
+    "file": "directives/2025/13908-housing-rental-complaints-committee-organization-and-procedu/content.txt",
+    "chars": 611
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1907,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "On the Determination of Animal Health Prescription and Over-the-Counter Veterinary Medicines (Directive No. 1022/2016)",
+    "am": "በእንስሳት ጤና ባለሙያ የሚታዘዙ እና ያለማዘዣ ሊታደሉ የሚችሉ የእንስሳት መድኃኒቶችን ለመወሰን የወጣ መመሪያ ቁጥር 1022/2016"
+  },
+  "document_number": "1022-2016",
+  "date": "2024-09-10",
+  "date_ethiopian": "ጳጉሜ 5፣ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/on-the-determination-of-animal-health-prescription-and-over-the-counter-veterinary-medicines-directive-no-1022-2016/",
+    "canonical": "https://justice.gov.et/am/directives/on-the-determination-of-animal-health-prescription-and-over-the-counter-veterinary-medicines-directive-no-1022-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/09/On-the-Determination-of-Animal-Health-Prescription-and-Over-the-Counter-Veterinary-Medicines-Directive-No.-1022-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Animal Welfare",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4573,
+      4470,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/09/On-the-Determination-of-Animal-Health-Prescription-and-Over-the-Counter-Veterinary-Medicines-Directive-No.-1022-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1907-on-the-determination-of-animal-health-prescription-and-over/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 486674,
+    "sha256": "c76fb1d4646432cb6fa22b0fa04bbcfa33aadbcca07639f1815ec6b8846e9a2a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1907,
+    "path": "/directives/on-the-determination-of-animal-health-prescription-and-over-the-counter-veterinary-medicines-directive-no-1022-2016/",
+    "featured_media": 13500,
+    "modified": "2025-04-04T03:34:02"
+  },
+  "paths": {
+    "dir": "directives/2024/1907-on-the-determination-of-animal-health-prescription-and-over",
+    "pdf": "directives/2024/1907-on-the-determination-of-animal-health-prescription-and-over/source.pdf",
+    "metadata": "directives/2024/1907-on-the-determination-of-animal-health-prescription-and-over/metadata.json",
+    "text": "directives/2024/1907-on-the-determination-of-animal-health-prescription-and-over/text.txt",
+    "content": "directives/2024/1907-on-the-determination-of-animal-health-prescription-and-over/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:18.873Z",
+  "content": {
+    "file": "directives/2024/1907-on-the-determination-of-animal-health-prescription-and-over/content.txt",
+    "chars": 417
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 13896,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Village Business Control Operating System Directive No. 159/2016",
+    "am": "በመንደር የንግድ ቁጥጥር የአሠራር ሥርዓት መመሪያ ቁጥር 159/2016"
+  },
+  "document_number": "159/2016",
+  "date": "2025-03-11",
+  "date_ethiopian": "ግንቦት 5፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/village-business-control-operating-system-directive-no-159-2016/",
+    "canonical": "https://justice.gov.et/am/directives/village-business-control-operating-system-directive-no-159-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/Village-Business-Control-Operating-System-Directive-No.-159-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/Village-Business-Control-Operating-System-Directive-No.-159-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2025/13896-village-business-control-operating-system-directive-no-159-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 396615,
+    "sha256": "2b4e327bd9793a7e8cf915a680af3da3923142e9a7f64489e523510223db2591"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13896,
+    "path": "/directives/village-business-control-operating-system-directive-no-159-2016/",
+    "featured_media": 13897,
+    "modified": "2025-04-29T00:56:16"
+  },
+  "paths": {
+    "dir": "directives/2025/13896-village-business-control-operating-system-directive-no-159-2",
+    "pdf": "directives/2025/13896-village-business-control-operating-system-directive-no-159-2/source.pdf",
+    "metadata": "directives/2025/13896-village-business-control-operating-system-directive-no-159-2/metadata.json",
+    "text": "directives/2025/13896-village-business-control-operating-system-directive-no-159-2/text.txt",
+    "content": "directives/2025/13896-village-business-control-operating-system-directive-no-159-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:34.319Z",
+  "content": {
+    "file": "directives/2025/13896-village-business-control-operating-system-directive-no-159-2/content.txt",
+    "chars": 409
+  }
+}

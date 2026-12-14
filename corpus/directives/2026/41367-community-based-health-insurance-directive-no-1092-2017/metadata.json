@@ -1,0 +1,64 @@
+{
+  "id": 41367,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "COMMUNITY-BASED HEALTH INSURANCE",
+    "am": "የማህበረሰብ አቀፍ የጤና መድኅን መመሪያ"
+  },
+  "document_number": "DIRECTIVE NO.1092/2017",
+  "date": "2026-02-06",
+  "date_ethiopian": "ሰኔ 04÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/community-based-health-insurance-directive-no-1092-2017/",
+    "canonical": "https://justice.gov.et/am/directives/community-based-health-insurance-directive-no-1092-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1092-%E1%8B%A8%E1%88%9B%E1%88%85%E1%89%A0%E1%88%A8%E1%88%B0%E1%89%A5-%E1%8A%A0%E1%89%80%E1%8D%8D-%E1%8B%A8%E1%8C%A4%E1%8A%93-%E1%88%98%E1%8B%B5%E1%8A%85%E1%8A%95-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-1092-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health",
+      "Healthcare Services",
+      "Social & Welfare"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4219,
+      36327,
+      4576,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1092-%E1%8B%A8%E1%88%9B%E1%88%85%E1%89%A0%E1%88%A8%E1%88%B0%E1%89%A5-%E1%8A%A0%E1%89%80%E1%8D%8D-%E1%8B%A8%E1%8C%A4%E1%8A%93-%E1%88%98%E1%8B%B5%E1%8A%85%E1%8A%95-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-1092-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41367-community-based-health-insurance-directive-no-1092-2017/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 375243,
+    "sha256": "174bf74793f94874098c09525364eb559bdb860420b313979f096a2d90357b47"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41367,
+    "path": "/directives/community-based-health-insurance-directive-no-1092-2017/",
+    "featured_media": 41370,
+    "modified": "2026-02-06T15:12:42"
+  },
+  "paths": {
+    "dir": "directives/2026/41367-community-based-health-insurance-directive-no-1092-2017",
+    "pdf": "directives/2026/41367-community-based-health-insurance-directive-no-1092-2017/source.pdf",
+    "metadata": "directives/2026/41367-community-based-health-insurance-directive-no-1092-2017/metadata.json",
+    "text": "directives/2026/41367-community-based-health-insurance-directive-no-1092-2017/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:39.259Z"
+}

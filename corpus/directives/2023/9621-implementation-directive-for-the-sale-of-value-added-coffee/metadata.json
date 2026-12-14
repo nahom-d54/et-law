@@ -1,0 +1,64 @@
+{
+  "id": 9621,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation Directive for the Sale of Value-Added Coffee in Domestic Market Using Foreign Currency Directive No. 975/2016",
+    "am": "የውጭ ንግድ ደረጃ ያለውን እሴት የተጨመረበት ቡና በሀገር ውስጥ በውጭ ምንዛሬ ለመሸጥ የሚያስችል የአፈጻጸም መመሪያ ቁጥር 975/2016"
+  },
+  "document_number": "975/2016",
+  "date": "2023-09-12",
+  "date_ethiopian": "መስከረም 1፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-directive-for-the-sale-of-value-added-coffee-in-domestic-market-using-foreign-currency-directive-no-975-2016/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-directive-for-the-sale-of-value-added-coffee-in-domestic-market-using-foreign-currency-directive-no-975-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/09/Implementation-Directive-for-the-Sale-of-Value-Added-Coffee-in-Domestic-Market-Using-Foreign-Currency-Directive-No.-975-2016-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/09/Implementation-Directive-for-the-Sale-of-Value-Added-Coffee-in-Domestic-Market-Using-Foreign-Currency-Directive-No.-975-2016-1.pdf",
+    "source": "catalog",
+    "file": "directives/2023/9621-implementation-directive-for-the-sale-of-value-added-coffee/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 589738,
+    "sha256": "34ae7e804bfacd71dc0b84704edfcc0930cd5ee79d00ecc0a42c97d9bd5fd427"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9621,
+    "path": "/directives/implementation-directive-for-the-sale-of-value-added-coffee-in-domestic-market-using-foreign-currency-directive-no-975-2016/",
+    "featured_media": 17863,
+    "modified": "2025-04-04T03:49:26"
+  },
+  "paths": {
+    "dir": "directives/2023/9621-implementation-directive-for-the-sale-of-value-added-coffee",
+    "pdf": "directives/2023/9621-implementation-directive-for-the-sale-of-value-added-coffee/source.pdf",
+    "metadata": "directives/2023/9621-implementation-directive-for-the-sale-of-value-added-coffee/metadata.json",
+    "text": "directives/2023/9621-implementation-directive-for-the-sale-of-value-added-coffee/text.txt",
+    "content": "directives/2023/9621-implementation-directive-for-the-sale-of-value-added-coffee/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:59.723Z",
+  "content": {
+    "file": "directives/2023/9621-implementation-directive-for-the-sale-of-value-added-coffee/content.txt",
+    "chars": 196
+  }
+}

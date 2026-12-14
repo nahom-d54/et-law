@@ -1,0 +1,64 @@
+{
+  "id": 11180,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for the Performance of Redeploying Employees for Positions Prepared by the Basic Work Process Review (Directive No. 136/2022)",
+    "am": "በመሠረታዊ የሥራ ሂደት ክለሳ ጥናት ስተዘጋጁ የሥራ መደቦች የሠራተኞች የድልድል አፈፃፀም መመሪያ ቁጥር 136/2015"
+  },
+  "document_number": "136/2015",
+  "date": "2023-01-26",
+  "date_ethiopian": "ጥር 18፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-the-performance-of-redeploying-employees-for-positions-prepared-by-the-basic-work-process-review-directive-no-136-2022/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-the-performance-of-redeploying-employees-for-positions-prepared-by-the-basic-work-process-review-directive-no-136-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Directive-for-the-Performance-of-Redeploying-Employees-for-Positions-Prepared-by-the-Basic-Work-Process-Review-Directive-No.-136-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4455,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Directive-for-the-Performance-of-Redeploying-Employees-for-Positions-Prepared-by-the-Basic-Work-Process-Review-Directive-No.-136-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2023/11180-directive-for-the-performance-of-redeploying-employees-for-p/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 671504,
+    "sha256": "5be1a1bb9d9b0d63648cada5b9069b93e9f1ccdbb3b2c813a42198f19355ff8d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11180,
+    "path": "/directives/directive-for-the-performance-of-redeploying-employees-for-positions-prepared-by-the-basic-work-process-review-directive-no-136-2022/",
+    "featured_media": 11185,
+    "modified": "2025-04-02T04:22:51"
+  },
+  "paths": {
+    "dir": "directives/2023/11180-directive-for-the-performance-of-redeploying-employees-for-p",
+    "pdf": "directives/2023/11180-directive-for-the-performance-of-redeploying-employees-for-p/source.pdf",
+    "metadata": "directives/2023/11180-directive-for-the-performance-of-redeploying-employees-for-p/metadata.json",
+    "text": "directives/2023/11180-directive-for-the-performance-of-redeploying-employees-for-p/text.txt",
+    "content": "directives/2023/11180-directive-for-the-performance-of-redeploying-employees-for-p/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:47.374Z",
+  "content": {
+    "file": "directives/2023/11180-directive-for-the-performance-of-redeploying-employees-for-p/content.txt",
+    "chars": 462
+  }
+}

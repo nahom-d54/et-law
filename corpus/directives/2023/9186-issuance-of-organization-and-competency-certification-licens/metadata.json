@@ -1,0 +1,66 @@
+{
+  "id": 9186,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Issuance of Organization and Competency Certification Licenses for Commercial Road Freight Transport Operators (Directive No. 968/2015)",
+    "am": "የንግድ የመንገድ ጭነት ትራንስፖርት ኦፕሬተሮች የአደረጃጀትና የብቃት ማረጋገጫ ፈቃድ አሰጣጥ መመሪያ ቁጥር 968/2015"
+  },
+  "document_number": "968/2015",
+  "date": "2023-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/issuance-of-organization-and-competency-certification-licenses-for-commercial-road-freight-transport-operators-directive-no-968-2015/",
+    "canonical": "https://justice.gov.et/am/directives/issuance-of-organization-and-competency-certification-licenses-for-commercial-road-freight-transport-operators-directive-no-968-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/05/Issuance-of-Organization-and-Competency-Certification-Licenses-for-Commercial-Road-Freight-Transport-Operators-Directive-No.-968-2015-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Quality Control & Standards",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      5398,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/05/Issuance-of-Organization-and-Competency-Certification-Licenses-for-Commercial-Road-Freight-Transport-Operators-Directive-No.-968-2015-1.pdf",
+    "source": "catalog",
+    "file": "directives/2023/9186-issuance-of-organization-and-competency-certification-licens/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 502437,
+    "sha256": "c690c76d31ad5b8dfa5dab217d1580867695767c236829e1458c4354be5a4c36"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9186,
+    "path": "/directives/issuance-of-organization-and-competency-certification-licenses-for-commercial-road-freight-transport-operators-directive-no-968-2015/",
+    "featured_media": 13538,
+    "modified": "2025-04-04T03:48:51"
+  },
+  "paths": {
+    "dir": "directives/2023/9186-issuance-of-organization-and-competency-certification-licens",
+    "pdf": "directives/2023/9186-issuance-of-organization-and-competency-certification-licens/source.pdf",
+    "metadata": "directives/2023/9186-issuance-of-organization-and-competency-certification-licens/metadata.json",
+    "text": "directives/2023/9186-issuance-of-organization-and-competency-certification-licens/text.txt",
+    "content": "directives/2023/9186-issuance-of-organization-and-competency-certification-licens/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:55.088Z",
+  "content": {
+    "file": "directives/2023/9186-issuance-of-organization-and-competency-certification-licens/content.txt",
+    "chars": 89
+  }
+}

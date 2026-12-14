@@ -1,0 +1,60 @@
+{
+  "id": 40789,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Dematerialization of Publicly Offered Securities Directive",
+    "am": "ለህዝብ የሚሸጡ ሰነደ ሙዓለ ንዋዮችን ግዑዝ-አልባ የማድረግ መመሪያ"
+  },
+  "document_number": "Directive N0.1047/2025",
+  "date": "2026-01-21",
+  "date_ethiopian": "የካቲት 26፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/dematerialization-of-publicly-offered-securities-directive-n0-1047-2025/",
+    "canonical": "https://justice.gov.et/am/directives/dematerialization-of-publicly-offered-securities-directive-n0-1047-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/1047_2025_Dematerialization_of_Publicly_Offered_Securities_Directive.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4883,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/1047_2025_Dematerialization_of_Publicly_Offered_Securities_Directive.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40789-dematerialization-of-publicly-offered-securities-directive-n/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 5575479,
+    "sha256": "fc477194955a6e49bdad3f7d3042df906476a9f82d8f4a06e9ff71d13759b997"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40789,
+    "path": "/directives/dematerialization-of-publicly-offered-securities-directive-n0-1047-2025/",
+    "featured_media": 40797,
+    "modified": "2026-01-21T15:23:26"
+  },
+  "paths": {
+    "dir": "directives/2026/40789-dematerialization-of-publicly-offered-securities-directive-n",
+    "pdf": "directives/2026/40789-dematerialization-of-publicly-offered-securities-directive-n/source.pdf",
+    "metadata": "directives/2026/40789-dematerialization-of-publicly-offered-securities-directive-n/metadata.json",
+    "text": "directives/2026/40789-dematerialization-of-publicly-offered-securities-directive-n/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:06.436Z"
+}

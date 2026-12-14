@@ -1,0 +1,66 @@
+{
+  "id": 11226,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Government Employees' Cooperative Housing Association Organization and Procedures Directive No. 143/2015",
+    "am": "የመንግሥት ሠራተኞች የጋራ ሕንፃ መኖሪያ ቤት የህብረት ሥራ ማህበር የአደረጃጀትና አሰራር መመሪያ ቁጥር 143/2015"
+  },
+  "document_number": "143/2015",
+  "date": "2023-01-26",
+  "date_ethiopian": "ጥር 18፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/government-employees-cooperative-housing-association-organization-and-procedures-directive-no-143-2015/",
+    "canonical": "https://justice.gov.et/am/directives/government-employees-cooperative-housing-association-organization-and-procedures-directive-no-143-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Government-Employees-Cooperative-Housing-Association-Organization-and-Procedures-Directive-No.-143-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Housing and Tenancy",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      38253,
+      4566,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Government-Employees-Cooperative-Housing-Association-Organization-and-Procedures-Directive-No.-143-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/11226-government-employees-cooperative-housing-association-organiz/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 612203,
+    "sha256": "c67b3b3f8a82c963c871476542b5140b61ffcc2b014d6233d3da1129bb419c14"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11226,
+    "path": "/directives/government-employees-cooperative-housing-association-organization-and-procedures-directive-no-143-2015/",
+    "featured_media": 11228,
+    "modified": "2025-04-29T00:40:46"
+  },
+  "paths": {
+    "dir": "directives/2023/11226-government-employees-cooperative-housing-association-organiz",
+    "pdf": "directives/2023/11226-government-employees-cooperative-housing-association-organiz/source.pdf",
+    "metadata": "directives/2023/11226-government-employees-cooperative-housing-association-organiz/metadata.json",
+    "text": "directives/2023/11226-government-employees-cooperative-housing-association-organiz/text.txt",
+    "content": "directives/2023/11226-government-employees-cooperative-housing-association-organiz/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:51.275Z",
+  "content": {
+    "file": "directives/2023/11226-government-employees-cooperative-housing-association-organiz/content.txt",
+    "chars": 461
+  }
+}

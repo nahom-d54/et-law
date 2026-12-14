@@ -1,0 +1,66 @@
+{
+  "id": 9440,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation of Resettlement for Returning Citizens Affected by Displacement Directive No. 969/2015",
+    "am": "ተጎጂ ከፍልሰት ተመላሽ ዜጎችን መልሶ ለማቋቋም የወጣ የአፈፃፀም መመሪያ ቁጥር 969/2015"
+  },
+  "document_number": "969/2015",
+  "date": "2023-05-31",
+  "date_ethiopian": "ግንቦት 23፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-of-resettlement-for-returning-citizens-affected-by-displacement-directive-no-969-2015/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-of-resettlement-for-returning-citizens-affected-by-displacement-directive-no-969-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/05/Implementation-of-Resettlement-for-Returning-Citizens-Affected-by-Displacement-Directive-No.-969-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Disaster Management & Humanitarian Aid",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4788,
+      4462,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/05/Implementation-of-Resettlement-for-Returning-Citizens-Affected-by-Displacement-Directive-No.-969-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/9440-implementation-of-resettlement-for-returning-citizens-affect/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 232090,
+    "sha256": "b78177e66cf4badc92408ab96e9bdef049014b6f639d9e2ce29e6f1e53cf8708"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9440,
+    "path": "/directives/implementation-of-resettlement-for-returning-citizens-affected-by-displacement-directive-no-969-2015/",
+    "featured_media": 17839,
+    "modified": "2025-04-04T03:48:52"
+  },
+  "paths": {
+    "dir": "directives/2023/9440-implementation-of-resettlement-for-returning-citizens-affect",
+    "pdf": "directives/2023/9440-implementation-of-resettlement-for-returning-citizens-affect/source.pdf",
+    "metadata": "directives/2023/9440-implementation-of-resettlement-for-returning-citizens-affect/metadata.json",
+    "text": "directives/2023/9440-implementation-of-resettlement-for-returning-citizens-affect/text.txt",
+    "content": "directives/2023/9440-implementation-of-resettlement-for-returning-citizens-affect/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:58.364Z",
+  "content": {
+    "file": "directives/2023/9440-implementation-of-resettlement-for-returning-citizens-affect/content.txt",
+    "chars": 824
+  }
+}

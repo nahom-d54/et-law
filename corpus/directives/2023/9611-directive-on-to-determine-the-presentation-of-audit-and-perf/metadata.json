@@ -1,0 +1,68 @@
+{
+  "id": 9611,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on to Determine the Presentation of Audit and Performance Reporting of Civil Society Organizations (Directive No. 972/2023)",
+    "am": "የሲቪል ማኅበረሰብ ድርጅቶች የኦዲትና የሥራ ክንውን ሪፖርት አቀራረብን ለመወሰን የወጣ ቁጥር 972/2015"
+  },
+  "document_number": "972/2015",
+  "date": "2023-07-13",
+  "date_ethiopian": "ሐምሌ 6፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-to-determine-the-presentation-of-audit-and-performance-reporting-of-civil-society-organizations-directive-no-972-2023/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-to-determine-the-presentation-of-audit-and-performance-reporting-of-civil-society-organizations-directive-no-972-2023/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/07/Directive-on-to-Determine-the-Presentation-of-Audit-and-Performance-Reporting-of-Civil-Society-Organizations-Directive-No.-972-2023.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Finance & Budgeting",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4510,
+      4443,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/07/Directive-on-to-Determine-the-Presentation-of-Audit-and-Performance-Reporting-of-Civil-Society-Organizations-Directive-No.-972-2023.pdf",
+    "source": "catalog",
+    "file": "directives/2023/9611-directive-on-to-determine-the-presentation-of-audit-and-perf/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1346746,
+    "sha256": "96d1d0d7436ce4ffff0718a3d4b8e53f04c32c0470b6afa65cd1838cf62e90c9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9611,
+    "path": "/directives/directive-on-to-determine-the-presentation-of-audit-and-performance-reporting-of-civil-society-organizations-directive-no-972-2023/",
+    "featured_media": 17857,
+    "modified": "2025-04-04T03:49:02"
+  },
+  "paths": {
+    "dir": "directives/2023/9611-directive-on-to-determine-the-presentation-of-audit-and-perf",
+    "pdf": "directives/2023/9611-directive-on-to-determine-the-presentation-of-audit-and-perf/source.pdf",
+    "metadata": "directives/2023/9611-directive-on-to-determine-the-presentation-of-audit-and-perf/metadata.json",
+    "text": "directives/2023/9611-directive-on-to-determine-the-presentation-of-audit-and-perf/text.txt",
+    "content": "directives/2023/9611-directive-on-to-determine-the-presentation-of-audit-and-perf/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:58.820Z",
+  "content": {
+    "file": "directives/2023/9611-directive-on-to-determine-the-presentation-of-audit-and-perf/content.txt",
+    "chars": 1496
+  }
+}

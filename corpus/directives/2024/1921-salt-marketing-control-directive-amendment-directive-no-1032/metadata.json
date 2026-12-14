@@ -1,0 +1,64 @@
+{
+  "id": 1921,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Salt Marketing Control Directive (Amendment) (Directive No.1032/2024)",
+    "am": "የጨው ግብይትን ለመቆጣጠር የወጣ መመሪያ (ማሻሻያ) (መመሪያ  ቁጥር 1032/2024)"
+  },
+  "document_number": "1032/2024",
+  "date": "2024-12-12",
+  "date_ethiopian": "ታኅሣሥ 3፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/salt-marketing-control-directive-amendment-directive-no-1032-2024/",
+    "canonical": "https://justice.gov.et/am/directives/salt-marketing-control-directive-amendment-directive-no-1032-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/12/Salt-Marketing-Control-Directive-Amendment-Directive-No.-1032-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/12/Salt-Marketing-Control-Directive-Amendment-Directive-No.-1032-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1921-salt-marketing-control-directive-amendment-directive-no-1032/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 218249,
+    "sha256": "0d118236e06d7966488de6875e8d30017b9257a5ba04b2265e075895dc276e2d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1921,
+    "path": "/directives/salt-marketing-control-directive-amendment-directive-no-1032-2024/",
+    "featured_media": 13470,
+    "modified": "2025-04-04T03:24:11"
+  },
+  "paths": {
+    "dir": "directives/2024/1921-salt-marketing-control-directive-amendment-directive-no-1032",
+    "pdf": "directives/2024/1921-salt-marketing-control-directive-amendment-directive-no-1032/source.pdf",
+    "metadata": "directives/2024/1921-salt-marketing-control-directive-amendment-directive-no-1032/metadata.json",
+    "text": "directives/2024/1921-salt-marketing-control-directive-amendment-directive-no-1032/text.txt",
+    "content": "directives/2024/1921-salt-marketing-control-directive-amendment-directive-no-1032/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:24.290Z",
+  "content": {
+    "file": "directives/2024/1921-salt-marketing-control-directive-amendment-directive-no-1032/content.txt",
+    "chars": 781
+  }
+}

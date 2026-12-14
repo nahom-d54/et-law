@@ -1,0 +1,66 @@
+{
+  "id": 9157,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Joint Employment and Management of Public Employees Directive No. 965/2015",
+    "am": "የመንግሥት ሠራተኞች የጋራ ቅጥርና አስተዳደር መመሪያ ቁጥር 965/2015"
+  },
+  "document_number": "965/2015",
+  "date": "2023-05-18",
+  "date_ethiopian": "ግንቦት 10፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/joint-employment-and-management-of-public-employees-directive-no-965-2015/",
+    "canonical": "https://justice.gov.et/am/directives/joint-employment-and-management-of-public-employees-directive-no-965-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/05/Joint-Employment-and-Management-of-Public-Employees-Directive-No.-965-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Employment Contracts & Rights",
+      "Public Service Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4480,
+      4566,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/05/Joint-Employment-and-Management-of-Public-Employees-Directive-No.-965-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/9157-joint-employment-and-management-of-public-employees-directiv/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 439985,
+    "sha256": "5a923ad63fac1e723867b876bdd4652a8387c3ea7e4158917fb849e7ba8b3ed0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9157,
+    "path": "/directives/joint-employment-and-management-of-public-employees-directive-no-965-2015/",
+    "featured_media": 17819,
+    "modified": "2025-04-04T03:47:56"
+  },
+  "paths": {
+    "dir": "directives/2023/9157-joint-employment-and-management-of-public-employees-directiv",
+    "pdf": "directives/2023/9157-joint-employment-and-management-of-public-employees-directiv/source.pdf",
+    "metadata": "directives/2023/9157-joint-employment-and-management-of-public-employees-directiv/metadata.json",
+    "text": "directives/2023/9157-joint-employment-and-management-of-public-employees-directiv/text.txt",
+    "content": "directives/2023/9157-joint-employment-and-management-of-public-employees-directiv/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:56.793Z",
+  "content": {
+    "file": "directives/2023/9157-joint-employment-and-management-of-public-employees-directiv/content.txt",
+    "chars": 491
+  }
+}

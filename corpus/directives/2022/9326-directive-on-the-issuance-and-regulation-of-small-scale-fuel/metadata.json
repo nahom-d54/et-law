@@ -1,0 +1,64 @@
+{
+  "id": 9326,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Issuance and Regulation of Small-Scale Fuel Trade Licenses in Cities and Areas Without Fuel Stations (Directive No. 906/2014)",
+    "am": "የነዳጅ ማደያ በሌለባቸው ከተሞች እና አካባቢዎች የነዳጅ የችርቻሮ ንግድ ፈቃድ አሰጣጥና የቁጥጥር መመሪያ ቁጥር 906/2014"
+  },
+  "document_number": "906/2014",
+  "date": "2022-06-15",
+  "date_ethiopian": "ሰኔ 8፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-issuance-and-regulation-of-small-scale-fuel-trade-licenses-in-cities-and-areas-without-fuel-stations-directive-no-906-2014/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-issuance-and-regulation-of-small-scale-fuel-trade-licenses-in-cities-and-areas-without-fuel-stations-directive-no-906-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/06/Directive-on-the-Issuance-and-Regulation-of-Small-Scale-Fuel-Trade-Licenses-in-Cities-and-Areas-Without-Fuel-Stations-Directive-No.-906-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/06/Directive-on-the-Issuance-and-Regulation-of-Small-Scale-Fuel-Trade-Licenses-in-Cities-and-Areas-Without-Fuel-Stations-Directive-No.-906-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9326-directive-on-the-issuance-and-regulation-of-small-scale-fuel/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 371819,
+    "sha256": "ce35ab6d32a557ace657452a63270adc1f70fda0919036cd6ecefbe9e585ca8a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9326,
+    "path": "/directives/directive-on-the-issuance-and-regulation-of-small-scale-fuel-trade-licenses-in-cities-and-areas-without-fuel-stations-directive-no-906-2014/",
+    "featured_media": 33396,
+    "modified": "2025-05-08T10:07:38"
+  },
+  "paths": {
+    "dir": "directives/2022/9326-directive-on-the-issuance-and-regulation-of-small-scale-fuel",
+    "pdf": "directives/2022/9326-directive-on-the-issuance-and-regulation-of-small-scale-fuel/source.pdf",
+    "metadata": "directives/2022/9326-directive-on-the-issuance-and-regulation-of-small-scale-fuel/metadata.json",
+    "text": "directives/2022/9326-directive-on-the-issuance-and-regulation-of-small-scale-fuel/text.txt",
+    "content": "directives/2022/9326-directive-on-the-issuance-and-regulation-of-small-scale-fuel/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:49.943Z",
+  "content": {
+    "file": "directives/2022/9326-directive-on-the-issuance-and-regulation-of-small-scale-fuel/content.txt",
+    "chars": 119
+  }
+}

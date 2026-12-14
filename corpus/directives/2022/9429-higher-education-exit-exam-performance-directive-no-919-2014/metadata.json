@@ -1,0 +1,66 @@
+{
+  "id": 9429,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Higher Education Exit Exam Performance Directive No. 919/2014",
+    "am": "የከፍተኛ ትምህርት የመውጫ ፈተና አፈጻጸም መመሪያ ቁጥር 919/2014"
+  },
+  "document_number": "919/2014",
+  "date": "2022-07-08",
+  "date_ethiopian": "ሐምሌ 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/higher-education-exit-exam-performance-directive-no-919-2014/",
+    "canonical": "https://justice.gov.et/am/directives/higher-education-exit-exam-performance-directive-no-919-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/07/Higher-Education-Exit-Exam-Performance-Directive-No.-919-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      5398,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/07/Higher-Education-Exit-Exam-Performance-Directive-No.-919-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9429-higher-education-exit-exam-performance-directive-no-919-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 416650,
+    "sha256": "3a36797b3e95b1db5f8ef63e84e032ec9285b2b998ecfd931dc9750d45c93a69"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9429,
+    "path": "/directives/higher-education-exit-exam-performance-directive-no-919-2014/",
+    "featured_media": 33412,
+    "modified": "2025-05-08T13:48:56"
+  },
+  "paths": {
+    "dir": "directives/2022/9429-higher-education-exit-exam-performance-directive-no-919-2014",
+    "pdf": "directives/2022/9429-higher-education-exit-exam-performance-directive-no-919-2014/source.pdf",
+    "metadata": "directives/2022/9429-higher-education-exit-exam-performance-directive-no-919-2014/metadata.json",
+    "text": "directives/2022/9429-higher-education-exit-exam-performance-directive-no-919-2014/text.txt",
+    "content": "directives/2022/9429-higher-education-exit-exam-performance-directive-no-919-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:55.745Z",
+  "content": {
+    "file": "directives/2022/9429-higher-education-exit-exam-performance-directive-no-919-2014/content.txt",
+    "chars": 598
+  }
+}

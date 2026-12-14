@@ -1,0 +1,60 @@
+{
+  "id": 41657,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1063/2025 Issued on Procedures For Conducting Tax Audit Conducting Procedure And Issuing Tax Assessments",
+    "am": "የታክስ ኦዲት የሚከናወንበትን ሥርዓት እና የታክስ ስሌት ማስታወቂያ የሚወጣበትን አኳኋን ለመወሰን የወጣ መመሪያ ቁጥር 1063/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No. 1063/2025",
+  "date": "2026-03-09",
+  "date_ethiopian": "ግንቦት 18፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%89%b3%e1%8a%ad%e1%88%b5-%e1%8a%a6%e1%8b%b2%e1%89%b5-%e1%8b%a8%e1%88%9a%e1%8a%a8%e1%8a%93%e1%8b%88%e1%8a%95%e1%89%a0%e1%89%b5%e1%8a%95-%e1%88%a5%e1%88%ad%e1%8b%93%e1%89%b5-%e1%8a%a5/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%89%b3%e1%8a%ad%e1%88%b5-%e1%8a%a6%e1%8b%b2%e1%89%b5-%e1%8b%a8%e1%88%9a%e1%8a%a8%e1%8a%93%e1%8b%88%e1%8a%95%e1%89%a0%e1%89%b5%e1%8a%95-%e1%88%a5%e1%88%ad%e1%8b%93%e1%89%b5-%e1%8a%a5/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1063-2017-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%8A%A6%E1%8B%B2%E1%89%B5-%E1%8B%A8%E1%88%9A%E1%8A%A8%E1%8A%93%E1%8B%88%E1%8A%95%E1%89%A0%E1%89%B5%E1%8A%95-%E1%88%A5%E1%88%AD%E1%8B%93%E1%89%B5-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%88%B5%E1%88%8C%E1%89%B5-%E1%88%9B%E1%88%B5%E1%89%B3%E1%8B%88%E1%89%82%E1%8B%AB-%E1%8B%A8%E1%88%9A%E1%8B%88%E1%8C%A3%E1%89%A0%E1%89%B5%E1%8A%95-%E1%8A%A0%E1%8A%B3%E1%8A%8B%E1%8A%95-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1063-2017-.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1063-2017-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%8B%A8%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%8A%A6%E1%8B%B2%E1%89%B5-%E1%8B%A8%E1%88%9A%E1%8A%A8%E1%8A%93%E1%8B%88%E1%8A%95%E1%89%A0%E1%89%B5%E1%8A%95-%E1%88%A5%E1%88%AD%E1%8B%93%E1%89%B5-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%89%B3%E1%8A%AD%E1%88%B5-%E1%88%B5%E1%88%8C%E1%89%B5-%E1%88%9B%E1%88%B5%E1%89%B3%E1%8B%88%E1%89%82%E1%8B%AB-%E1%8B%A8%E1%88%9A%E1%8B%88%E1%8C%A3%E1%89%A0%E1%89%B5%E1%8A%95-%E1%8A%A0%E1%8A%B3%E1%8A%8B%E1%8A%95-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1063-2017-.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41657-doc-41657/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 139921,
+    "sha256": "9233371bdddfff9b8b8b0a7c400a144730d868493e2c3839d982ae1402a1a09b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41657,
+    "path": "/directives/%e1%8b%a8%e1%89%b3%e1%8a%ad%e1%88%b5-%e1%8a%a6%e1%8b%b2%e1%89%b5-%e1%8b%a8%e1%88%9a%e1%8a%a8%e1%8a%93%e1%8b%88%e1%8a%95%e1%89%a0%e1%89%b5%e1%8a%95-%e1%88%a5%e1%88%ad%e1%8b%93%e1%89%b5-%e1%8a%a5/",
+    "featured_media": 41659,
+    "modified": "2026-03-09T10:06:48"
+  },
+  "paths": {
+    "dir": "directives/2026/41657-doc-41657",
+    "pdf": "directives/2026/41657-doc-41657/source.pdf",
+    "metadata": "directives/2026/41657-doc-41657/metadata.json",
+    "text": "directives/2026/41657-doc-41657/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:28.263Z"
+}

@@ -1,0 +1,60 @@
+{
+  "id": 1914,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Cost of Living Compensation Wage Adjustment Implementation Directive No. 1029/2017",
+    "am": "የኑሮ ውድነት ማካካሻ የደመወዝ ማስተካከያ አፈጻጸም መመሪያ ቁጥር 1029/2017"
+  },
+  "document_number": "1029/2017",
+  "date": "2024-10-23",
+  "date_ethiopian": "ጥቅምት 13፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/cost-of-living-compensation-wage-adjustment-implementation-directive-no-1029-2017/",
+    "canonical": "https://justice.gov.et/am/directives/cost-of-living-compensation-wage-adjustment-implementation-directive-no-1029-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/10/Cost-of-Living-Compensation-Wage-Adjustment-Implementation-Directive-No.-1029-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor and Social Affairs"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4357,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/10/Cost-of-Living-Compensation-Wage-Adjustment-Implementation-Directive-No.-1029-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1914-cost-of-living-compensation-wage-adjustment-implementation-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 382011,
+    "sha256": "06d338747ac0f5f27371aba3ceb3c57985925d7ed67e1895b2b72d60b1294b25"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1914,
+    "path": "/directives/cost-of-living-compensation-wage-adjustment-implementation-directive-no-1029-2017/",
+    "featured_media": 13484,
+    "modified": "2025-04-04T03:23:33"
+  },
+  "paths": {
+    "dir": "directives/2024/1914-cost-of-living-compensation-wage-adjustment-implementation-d",
+    "pdf": "directives/2024/1914-cost-of-living-compensation-wage-adjustment-implementation-d/source.pdf",
+    "metadata": "directives/2024/1914-cost-of-living-compensation-wage-adjustment-implementation-d/metadata.json",
+    "text": "directives/2024/1914-cost-of-living-compensation-wage-adjustment-implementation-d/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:21.443Z"
+}

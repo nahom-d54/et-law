@@ -1,0 +1,66 @@
+{
+  "id": 10480,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Education Sector Schools Parent Student-Teacher Unions Organization And Implementation Directive No. 993/2016",
+    "am": "የአጠቃላይ ትምህርት ዘርፍ ትምህርት ቤቶች የወላጅ ተማሪዎች እና መምህራን ማህበራት አደረጃጀት እና የትግበራ መመሪያ ቁጥር 993/2016"
+  },
+  "document_number": "993/2016",
+  "date": "2024-03-19",
+  "date_ethiopian": "መጋቢት 10፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/education-sector-schools-parent-student-teacher-unions-organization-and-implementation-directive-no-993-2016/",
+    "canonical": "https://justice.gov.et/am/directives/education-sector-schools-parent-student-teacher-unions-organization-and-implementation-directive-no-993-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/03/993-Education-Sector-Schools-Parent-Student-Teacher-Unions-Organization-And-Implementation-Directive-No.-993.2016-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4770,
+      4471,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/03/993-Education-Sector-Schools-Parent-Student-Teacher-Unions-Organization-And-Implementation-Directive-No.-993.2016-1.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10480-education-sector-schools-parent-student-teacher-unions-organ/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 536579,
+    "sha256": "cf0ab75feb6d7c7884b6f05cd52307ca20d1c45e2f001d833705d9e70bfe4a58"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10480,
+    "path": "/directives/education-sector-schools-parent-student-teacher-unions-organization-and-implementation-directive-no-993-2016/",
+    "featured_media": 33867,
+    "modified": "2025-05-11T11:31:48"
+  },
+  "paths": {
+    "dir": "directives/2024/10480-education-sector-schools-parent-student-teacher-unions-organ",
+    "pdf": "directives/2024/10480-education-sector-schools-parent-student-teacher-unions-organ/source.pdf",
+    "metadata": "directives/2024/10480-education-sector-schools-parent-student-teacher-unions-organ/metadata.json",
+    "text": "directives/2024/10480-education-sector-schools-parent-student-teacher-unions-organ/text.txt",
+    "content": "directives/2024/10480-education-sector-schools-parent-student-teacher-unions-organ/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:58.139Z",
+  "content": {
+    "file": "directives/2024/10480-education-sector-schools-parent-student-teacher-unions-organ/content.txt",
+    "chars": 1307
+  }
+}

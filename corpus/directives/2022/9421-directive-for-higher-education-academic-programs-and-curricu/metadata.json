@@ -1,0 +1,68 @@
+{
+  "id": 9421,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for Higher Education Academic Programs and Curriculum Design, Review and Approval (Directive No. 917/2022)",
+    "am": "የከፍተኛ ትምህርት የአካዳሚክ ፕሮግራሞችና ሥርዓተ-ትምህርት ቀረጻ፣ ክለሳና ማጸደቅ መመሪያ ቁጥር 917/2014"
+  },
+  "document_number": "917/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-higher-education-academic-programs-and-curriculum-design-review-and-approval-directive-no-917-2022/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-higher-education-academic-programs-and-curriculum-design-review-and-approval-directive-no-917-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Directive-for-Higher-Education-Academic-Programs-and-Curriculum-Design-Review-and-Approval-Directive-No.-917-2022-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4471,
+      5398,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Directive-for-Higher-Education-Academic-Programs-and-Curriculum-Design-Review-and-Approval-Directive-No.-917-2022-1.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9421-directive-for-higher-education-academic-programs-and-curricu/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1364817,
+    "sha256": "5b811b7e781a52814d3ba0127a55e83ab64eb67f2db531a403d76c3377f6568b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9421,
+    "path": "/directives/directive-for-higher-education-academic-programs-and-curriculum-design-review-and-approval-directive-no-917-2022/",
+    "featured_media": 33410,
+    "modified": "2025-05-08T13:32:41"
+  },
+  "paths": {
+    "dir": "directives/2022/9421-directive-for-higher-education-academic-programs-and-curricu",
+    "pdf": "directives/2022/9421-directive-for-higher-education-academic-programs-and-curricu/source.pdf",
+    "metadata": "directives/2022/9421-directive-for-higher-education-academic-programs-and-curricu/metadata.json",
+    "text": "directives/2022/9421-directive-for-higher-education-academic-programs-and-curricu/text.txt",
+    "content": "directives/2022/9421-directive-for-higher-education-academic-programs-and-curricu/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:17.186Z",
+  "content": {
+    "file": "directives/2022/9421-directive-for-higher-education-academic-programs-and-curricu/content.txt",
+    "chars": 1676
+  }
+}

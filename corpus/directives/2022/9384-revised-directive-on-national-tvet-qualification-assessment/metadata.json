@@ -1,0 +1,66 @@
+{
+  "id": 9384,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Directive on National TVET Qualification Assessment, Accreditation, and Certification (Directive No. 912/2014)",
+    "am": "ሀገር አቀፍ የቴክኒክና ሙያ ስልጠና የሙያ ብቃት ምዘና፣ እውቅናና የምስክር ወረቀት አሰጣጥ የተሻሻለ መመሪያ ቁጥር 912/2014 አጭር ማብራሪያ"
+  },
+  "document_number": "912/2014",
+  "date": "2022-06-08",
+  "date_ethiopian": "ሰኔ 1፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-directive-on-national-tvet-qualification-assessment-accreditation-and-certification-directive-no-912-2014/",
+    "canonical": "https://justice.gov.et/am/directives/revised-directive-on-national-tvet-qualification-assessment-accreditation-and-certification-directive-no-912-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/06/Revised-Directive-on-National-TVET-Qualification-Assessment-Accreditation-and-Certification-Directive-No.-912-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4590,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/06/Revised-Directive-on-National-TVET-Qualification-Assessment-Accreditation-and-Certification-Directive-No.-912-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9384-revised-directive-on-national-tvet-qualification-assessment/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 499127,
+    "sha256": "05d56b67b6d98e981b84b2441ef72cf73ec7d2f9f880a8b756add732d753e521"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9384,
+    "path": "/directives/revised-directive-on-national-tvet-qualification-assessment-accreditation-and-certification-directive-no-912-2014/",
+    "featured_media": 9402,
+    "modified": "2025-04-04T04:10:19"
+  },
+  "paths": {
+    "dir": "directives/2022/9384-revised-directive-on-national-tvet-qualification-assessment",
+    "pdf": "directives/2022/9384-revised-directive-on-national-tvet-qualification-assessment/source.pdf",
+    "metadata": "directives/2022/9384-revised-directive-on-national-tvet-qualification-assessment/metadata.json",
+    "text": "directives/2022/9384-revised-directive-on-national-tvet-qualification-assessment/text.txt",
+    "content": "directives/2022/9384-revised-directive-on-national-tvet-qualification-assessment/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:46.806Z",
+  "content": {
+    "file": "directives/2022/9384-revised-directive-on-national-tvet-qualification-assessment/content.txt",
+    "chars": 1560
+  }
+}

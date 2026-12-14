@@ -1,0 +1,64 @@
+{
+  "id": 10486,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Providing Programs to Customers on a Paid Basis (Directive No. 997/2016)",
+    "am": "ፕሮግራሞችን ለደንበኞች በክፍያ የማቅረብ አገልግሎት መመሪያ ቁጥር 997/2016"
+  },
+  "document_number": "997/2016",
+  "date": "2024-04-01",
+  "date_ethiopian": "መጋቢት 23፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/providing-programs-to-customers-on-a-paid-basis-directive-no-997-2016/",
+    "canonical": "https://justice.gov.et/am/directives/providing-programs-to-customers-on-a-paid-basis-directive-no-997-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/04/Providing-Programs-to-Customers-on-a-Paid-Basis-Directive-No.-997-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4469,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/04/Providing-Programs-to-Customers-on-a-Paid-Basis-Directive-No.-997-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10486-providing-programs-to-customers-on-a-paid-basis-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 226360,
+    "sha256": "82d329ec29a4eb8277ebf6293ba0407a7d683c2265a4066cfd33aeb882b09f88"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10486,
+    "path": "/directives/providing-programs-to-customers-on-a-paid-basis-directive-no-997-2016/",
+    "featured_media": 33874,
+    "modified": "2025-05-11T11:51:59"
+  },
+  "paths": {
+    "dir": "directives/2024/10486-providing-programs-to-customers-on-a-paid-basis-directive-no",
+    "pdf": "directives/2024/10486-providing-programs-to-customers-on-a-paid-basis-directive-no/source.pdf",
+    "metadata": "directives/2024/10486-providing-programs-to-customers-on-a-paid-basis-directive-no/metadata.json",
+    "text": "directives/2024/10486-providing-programs-to-customers-on-a-paid-basis-directive-no/text.txt",
+    "content": "directives/2024/10486-providing-programs-to-customers-on-a-paid-basis-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:00.932Z",
+  "content": {
+    "file": "directives/2024/10486-providing-programs-to-customers-on-a-paid-basis-directive-no/content.txt",
+    "chars": 849
+  }
+}

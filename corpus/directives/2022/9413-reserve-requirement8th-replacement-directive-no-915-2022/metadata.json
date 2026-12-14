@@ -1,0 +1,66 @@
+{
+  "id": 9413,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Reserve Requirement – 8th Replacement Directive No. 915/2022",
+    "am": "የመጠባበቂያ መስፈርት – 8ኛ መተኪያ መመሪያ ቁጥር 915/2022"
+  },
+  "document_number": "915/2022",
+  "date": "2022-06-09",
+  "date_ethiopian": "ሰኔ 2፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/reserve-requirement8th-replacement-directive-no-915-2022/",
+    "canonical": "https://justice.gov.et/am/directives/reserve-requirement8th-replacement-directive-no-915-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Reserve-Requirement%E2%80%938th-Replacement-Directive-No.-915-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4883,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Reserve-Requirement%E2%80%938th-Replacement-Directive-No.-915-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9413-reserve-requirement8th-replacement-directive-no-915-2022/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 784537,
+    "sha256": "e8290752c1cb7eb719c2ca3114d9c69e30b5ecc9c224f40ab5a035dfbffc5977"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9413,
+    "path": "/directives/reserve-requirement8th-replacement-directive-no-915-2022/",
+    "featured_media": 9415,
+    "modified": "2025-04-22T22:24:35"
+  },
+  "paths": {
+    "dir": "directives/2022/9413-reserve-requirement8th-replacement-directive-no-915-2022",
+    "pdf": "directives/2022/9413-reserve-requirement8th-replacement-directive-no-915-2022/source.pdf",
+    "metadata": "directives/2022/9413-reserve-requirement8th-replacement-directive-no-915-2022/metadata.json",
+    "text": "directives/2022/9413-reserve-requirement8th-replacement-directive-no-915-2022/text.txt",
+    "content": "directives/2022/9413-reserve-requirement8th-replacement-directive-no-915-2022/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:47.328Z",
+  "content": {
+    "file": "directives/2022/9413-reserve-requirement8th-replacement-directive-no-915-2022/content.txt",
+    "chars": 713
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "id": 11982,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Dire Dawa Administration Public Servant offices plan preparation, Application and public servants balanced scorecard performance Evaluation Directive No. 01/2023",
+    "am": "የድሬዳዋ አስተዳደር የመንግስት ሰራተኛ መ/ቤቶች እቅድ ዝግጅት፣ አተገባበር እና የመንግስት ሰራተኞች ሚዛናዊ የውጤት ካርድ አፈፃፀም ግምገማ መመሪያ ቁጥር 01/2023"
+  },
+  "document_number": "01/2023",
+  "date": "2023-01-01",
+  "date_ethiopian": "ጥር 11፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8b%b5%e1%88%ac%e1%8b%b3%e1%8b%8b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8b%a8%e1%88%98%e1%8a%95%e1%8c%8d%e1%88%b5%e1%89%b5-%e1%88%b0%e1%88%ab%e1%89%b0%e1%8a%9b/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8b%b5%e1%88%ac%e1%8b%b3%e1%8b%8b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8b%a8%e1%88%98%e1%8a%95%e1%8c%8d%e1%88%b5%e1%89%b5-%e1%88%b0%e1%88%ab%e1%89%b0%e1%8a%9b/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/01-DIR1-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Dire Dawa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4443,
+      4549,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/01-DIR1-1.pdf",
+    "source": "catalog",
+    "file": "directives/2023/11982-doc-11982/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 518482,
+    "sha256": "07e67790838662652d56ba62383f160a31de549040742411456c21a7f044f181"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11982,
+    "path": "/directives/%e1%8b%a8%e1%8b%b5%e1%88%ac%e1%8b%b3%e1%8b%8b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8b%a8%e1%88%98%e1%8a%95%e1%8c%8d%e1%88%b5%e1%89%b5-%e1%88%b0%e1%88%ab%e1%89%b0%e1%8a%9b/",
+    "featured_media": 12061,
+    "modified": "2025-03-04T19:37:30"
+  },
+  "paths": {
+    "dir": "directives/2023/11982-doc-11982",
+    "pdf": "directives/2023/11982-doc-11982/source.pdf",
+    "metadata": "directives/2023/11982-doc-11982/metadata.json",
+    "text": "directives/2023/11982-doc-11982/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:34:41.712Z"
+}

@@ -1,0 +1,68 @@
+{
+  "id": 10909,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Determine Electric Vehicle Charging System (EVCS) (Directive No. 1034/2017)",
+    "am": "የኤሌክትሪክ ተሽከርካሪ የኃይል ሙሌት ስርዓትን ለመወሰን የወጣ መመሪያ ቁጥር 1034/2017"
+  },
+  "document_number": "1034/2017",
+  "date": "2024-12-22",
+  "date_ethiopian": "ታኅሣሥ 13፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-determine-electric-vehicle-charging-system-evcs-directive-no-1034-2017/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-determine-electric-vehicle-charging-system-evcs-directive-no-1034-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Directive-Issued-to-Determine-Electric-Vehicle-Charging-System-EVCS-Directive-No.-10342017-amharic.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy & Utilities",
+      "Environmental Protection & Sustainability",
+      "Transport and Logistics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4517,
+      4476,
+      4553,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Directive-Issued-to-Determine-Electric-Vehicle-Charging-System-EVCS-Directive-No.-10342017-amharic.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10909-directive-issued-to-determine-electric-vehicle-charging-syst/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 450282,
+    "sha256": "6f038628f7ade8fedd56634f03d1d87ed9a04583665b5c9d946e0cfd429f902b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10909,
+    "path": "/directives/directive-issued-to-determine-electric-vehicle-charging-system-evcs-directive-no-1034-2017/",
+    "featured_media": 10930,
+    "modified": "2025-04-04T03:24:38"
+  },
+  "paths": {
+    "dir": "directives/2024/10909-directive-issued-to-determine-electric-vehicle-charging-syst",
+    "pdf": "directives/2024/10909-directive-issued-to-determine-electric-vehicle-charging-syst/source.pdf",
+    "metadata": "directives/2024/10909-directive-issued-to-determine-electric-vehicle-charging-syst/metadata.json",
+    "text": "directives/2024/10909-directive-issued-to-determine-electric-vehicle-charging-syst/text.txt",
+    "content": "directives/2024/10909-directive-issued-to-determine-electric-vehicle-charging-syst/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:26.423Z",
+  "content": {
+    "file": "directives/2024/10909-directive-issued-to-determine-electric-vehicle-charging-syst/content.txt",
+    "chars": 162
+  }
+}

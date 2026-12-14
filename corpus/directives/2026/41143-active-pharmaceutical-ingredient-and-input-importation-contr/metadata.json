@@ -1,0 +1,60 @@
+{
+  "id": 41143,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Active Pharmaceutical Ingredient and Input Importation Control Directive",
+    "am": "የመድኃኒት አዳኝ ንጥረ-ነገር እና ግብዓት ማስመጣት ቁጥጥር መመሪያ"
+  },
+  "document_number": "Directive No.1062/2025",
+  "date": "2026-02-03",
+  "date_ethiopian": "ግንቦት 8፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/active-pharmaceutical-ingredient-and-input-importation-control-directive-no-1062-2025/",
+    "canonical": "https://justice.gov.et/am/directives/active-pharmaceutical-ingredient-and-input-importation-control-directive-no-1062-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1062-%E1%8B%A8%E1%88%98%E1%8B%B5%E1%8A%83%E1%8A%92%E1%89%B5-%E1%8A%A0%E1%8B%B3%E1%8A%9D-%E1%8A%95%E1%8C%A5%E1%88%A8-%E1%8A%90%E1%8C%88%E1%88%AD-%E1%8A%A5%E1%8A%93-%E1%8C%8D%E1%89%A5%E1%8B%93%E1%89%B5-%E1%88%9B%E1%88%B5%E1%88%98%E1%8C%A3%E1%89%B5-%E1%89%81%E1%8C%A5%E1%8C%A5%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1062-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic/English"
+    ],
+    "ids": [
+      4603,
+      4413,
+      48605
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1062-%E1%8B%A8%E1%88%98%E1%8B%B5%E1%8A%83%E1%8A%92%E1%89%B5-%E1%8A%A0%E1%8B%B3%E1%8A%9D-%E1%8A%95%E1%8C%A5%E1%88%A8-%E1%8A%90%E1%8C%88%E1%88%AD-%E1%8A%A5%E1%8A%93-%E1%8C%8D%E1%89%A5%E1%8B%93%E1%89%B5-%E1%88%9B%E1%88%B5%E1%88%98%E1%8C%A3%E1%89%B5-%E1%89%81%E1%8C%A5%E1%8C%A5%E1%88%AD-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1062-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41143-active-pharmaceutical-ingredient-and-input-importation-contr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 486109,
+    "sha256": "29703f18764df9b1cccad33fad219f90572cf879e24851b7c74f121032972c01"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41143,
+    "path": "/directives/active-pharmaceutical-ingredient-and-input-importation-control-directive-no-1062-2025/",
+    "featured_media": 41169,
+    "modified": "2026-02-03T16:27:13"
+  },
+  "paths": {
+    "dir": "directives/2026/41143-active-pharmaceutical-ingredient-and-input-importation-contr",
+    "pdf": "directives/2026/41143-active-pharmaceutical-ingredient-and-input-importation-contr/source.pdf",
+    "metadata": "directives/2026/41143-active-pharmaceutical-ingredient-and-input-importation-contr/metadata.json",
+    "text": "directives/2026/41143-active-pharmaceutical-ingredient-and-input-importation-contr/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:19.078Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 9115,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Amend the Asset Inventory, Deficit and Surplus, Registration Compensation Directive (Directive No. 960/2015)",
+    "am": "የንብረት ቆጠራ፣ ጉድለትና ብልጫ፣ ምዝገባ ማካካሻ መመሪያን ለማሻሻል የወጣ መመሪያ ቁጥር 960/2015"
+  },
+  "document_number": "960/2015",
+  "date": "2023-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-amend-the-asset-inventory-deficit-and-surplus-registration-compensation-directive-directive-no-960-2015/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-amend-the-asset-inventory-deficit-and-surplus-registration-compensation-directive-directive-no-960-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/02/Directive-Issued-to-Amend-the-Asset-Inventory-Deficit-and-Surplus-Registration-Compensation-Directive-Directive-No.-960-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/02/Directive-Issued-to-Amend-the-Asset-Inventory-Deficit-and-Surplus-Registration-Compensation-Directive-Directive-No.-960-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/9115-directive-issued-to-amend-the-asset-inventory-deficit-and-su/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 354230,
+    "sha256": "90b1ecf0e1b667bb3a670ac59844c32c65ffe8f3d4df89aa7fa952d8758c71e3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9115,
+    "path": "/directives/directive-issued-to-amend-the-asset-inventory-deficit-and-surplus-registration-compensation-directive-directive-no-960-2015/",
+    "featured_media": 18068,
+    "modified": "2025-04-04T03:47:28"
+  },
+  "paths": {
+    "dir": "directives/2023/9115-directive-issued-to-amend-the-asset-inventory-deficit-and-su",
+    "pdf": "directives/2023/9115-directive-issued-to-amend-the-asset-inventory-deficit-and-su/source.pdf",
+    "metadata": "directives/2023/9115-directive-issued-to-amend-the-asset-inventory-deficit-and-su/metadata.json",
+    "text": "directives/2023/9115-directive-issued-to-amend-the-asset-inventory-deficit-and-su/text.txt",
+    "content": "directives/2023/9115-directive-issued-to-amend-the-asset-inventory-deficit-and-su/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:52.128Z",
+  "content": {
+    "file": "directives/2023/9115-directive-issued-to-amend-the-asset-inventory-deficit-and-su/content.txt",
+    "chars": 161
+  }
+}

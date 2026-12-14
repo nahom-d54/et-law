@@ -1,0 +1,62 @@
+{
+  "id": 41727,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Explanatory Note on Directive No. 1085/2025 Issued on Private Organizations Employees' Pension Implementation",
+    "am": "ለግል ድርጅት ሠራተኞች ጡረታ ሥራ አፈጻጸም ረቂቅ መመሪያ 1085/2017 ላይ የቀረበ ማብራሪያ"
+  },
+  "document_number": "Directive No. 1085/2025",
+  "date": "2026-03-10",
+  "date_ethiopian": "ግንቦት 25፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%88%88%e1%8c%8d%e1%88%8d-%e1%8b%b5%e1%88%ad%e1%8c%85%e1%89%b5-%e1%88%a0%e1%88%ab%e1%89%b0%e1%8a%9e%e1%89%bd-%e1%8c%a1%e1%88%a8%e1%89%b3-%e1%88%a5%e1%88%ab-%e1%8a%a0%e1%8d%88%e1%8c%bb%e1%8c%b8/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%88%88%e1%8c%8d%e1%88%8d-%e1%8b%b5%e1%88%ad%e1%8c%85%e1%89%b5-%e1%88%a0%e1%88%ab%e1%89%b0%e1%8a%9e%e1%89%bd-%e1%8c%a1%e1%88%a8%e1%89%b3-%e1%88%a5%e1%88%ab-%e1%8a%a0%e1%8d%88%e1%8c%bb%e1%8c%b8/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1085-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%88%88%E1%8C%8D%E1%88%8D-%E1%8B%B5%E1%88%AD%E1%8C%85%E1%89%B5-%E1%88%A0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD-%E1%8C%A1%E1%88%A8%E1%89%B3-%E1%88%A5%E1%88%AB-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%A8%E1%89%82%E1%89%85-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment",
+      "Social Security & Pensions"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4455,
+      4483,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1085-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB-%E1%88%88%E1%8C%8D%E1%88%8D-%E1%8B%B5%E1%88%AD%E1%8C%85%E1%89%B5-%E1%88%A0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD-%E1%8C%A1%E1%88%A8%E1%89%B3-%E1%88%A5%E1%88%AB-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%A8%E1%89%82%E1%89%85-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%88%9B%E1%89%A5%E1%88%AB%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41727-doc-41727/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 227107,
+    "sha256": "61f679fe66b956ab58de5c2401eece9c304b536d6ead168c49f7d3254235c74e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41727,
+    "path": "/directives/%e1%88%88%e1%8c%8d%e1%88%8d-%e1%8b%b5%e1%88%ad%e1%8c%85%e1%89%b5-%e1%88%a0%e1%88%ab%e1%89%b0%e1%8a%9e%e1%89%bd-%e1%8c%a1%e1%88%a8%e1%89%b3-%e1%88%a5%e1%88%ab-%e1%8a%a0%e1%8d%88%e1%8c%bb%e1%8c%b8/",
+    "featured_media": 41729,
+    "modified": "2026-03-10T11:16:40"
+  },
+  "paths": {
+    "dir": "directives/2026/41727-doc-41727",
+    "pdf": "directives/2026/41727-doc-41727/source.pdf",
+    "metadata": "directives/2026/41727-doc-41727/metadata.json",
+    "text": "directives/2026/41727-doc-41727/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:42.182Z"
+}

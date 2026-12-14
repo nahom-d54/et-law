@@ -1,0 +1,68 @@
+{
+  "id": 10419,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for TVET Institutions' Institutional and Program Accreditation (Directive No. 989/2024)",
+    "am": "የቴክኒክና ሙያ ትምህርትና ስልጠና ተቋማት የተቋም እና የፕሮግራም እውቅና አሰጣጥ መመሪያ ቁጥር 989/2016"
+  },
+  "document_number": "989/2016",
+  "date": "2024-02-27",
+  "date_ethiopian": "የካቲት 19፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-tvet-institutions-institutional-and-program-accreditation-directive-no-989-2024/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-tvet-institutions-institutional-and-program-accreditation-directive-no-989-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/02/Directive-for-TVET-Institutions-Institutional-and-Program-Accreditation-Directive-No.-989-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Training",
+      "Licensing & Permits"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4590,
+      37616,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/02/Directive-for-TVET-Institutions-Institutional-and-Program-Accreditation-Directive-No.-989-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10419-directive-for-tvet-institutions-institutional-and-program-ac/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 848546,
+    "sha256": "99179fb9c61bda31901f26fe0a4f0c63e344ee6b955ce24340f31ef5befff197"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10419,
+    "path": "/directives/directive-for-tvet-institutions-institutional-and-program-accreditation-directive-no-989-2024/",
+    "featured_media": 33474,
+    "modified": "2025-05-09T11:50:38"
+  },
+  "paths": {
+    "dir": "directives/2024/10419-directive-for-tvet-institutions-institutional-and-program-ac",
+    "pdf": "directives/2024/10419-directive-for-tvet-institutions-institutional-and-program-ac/source.pdf",
+    "metadata": "directives/2024/10419-directive-for-tvet-institutions-institutional-and-program-ac/metadata.json",
+    "text": "directives/2024/10419-directive-for-tvet-institutions-institutional-and-program-ac/text.txt",
+    "content": "directives/2024/10419-directive-for-tvet-institutions-institutional-and-program-ac/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:48.993Z",
+  "content": {
+    "file": "directives/2024/10419-directive-for-tvet-institutions-institutional-and-program-ac/content.txt",
+    "chars": 196
+  }
+}

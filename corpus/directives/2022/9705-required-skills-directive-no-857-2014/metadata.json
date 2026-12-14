@@ -1,0 +1,64 @@
+{
+  "id": 9705,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Required Skills Directive No. 857/2014",
+    "am": "የተፈላጊ ችሎታ መመሪያ ቁጥር 857/2014"
+  },
+  "document_number": "857/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/required-skills-directive-no-857-2014/",
+    "canonical": "https://justice.gov.et/am/directives/required-skills-directive-no-857-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Required-Skills-Directive-No.-857-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4455,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Required-Skills-Directive-No.-857-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9705-required-skills-directive-no-857-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 32479162,
+    "sha256": "b14cbf5da11052623362517d1247fd83018d046794e83d5dbcd45b726f1f9352"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9705,
+    "path": "/directives/required-skills-directive-no-857-2014/",
+    "featured_media": 9713,
+    "modified": "2025-04-04T04:31:00"
+  },
+  "paths": {
+    "dir": "directives/2022/9705-required-skills-directive-no-857-2014",
+    "pdf": "directives/2022/9705-required-skills-directive-no-857-2014/source.pdf",
+    "metadata": "directives/2022/9705-required-skills-directive-no-857-2014/metadata.json",
+    "text": "directives/2022/9705-required-skills-directive-no-857-2014/text.txt",
+    "content": "directives/2022/9705-required-skills-directive-no-857-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:21.967Z",
+  "content": {
+    "file": "directives/2022/9705-required-skills-directive-no-857-2014/content.txt",
+    "chars": 424
+  }
+}

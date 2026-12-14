@@ -1,0 +1,60 @@
+{
+  "id": 41518,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Medical Oxygen Management and Utilization Directive",
+    "am": "የህክምና ኦክስጅን አስተዳደር እና አጠቃቀም መመሪያ"
+  },
+  "document_number": "Directive No.187/2026",
+  "date": "2026-02-16",
+  "date_ethiopian": "የካቲት 6፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/medical-oxygen-management-and-utilization-directive-2/",
+    "canonical": "https://justice.gov.et/am/directives/medical-oxygen-management-and-utilization-directive-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/187_Medical_Oxygen_Management_and_Utilization_Directive_No_187_2026.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4219,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/187_Medical_Oxygen_Management_and_Utilization_Directive_No_187_2026.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41518-medical-oxygen-management-and-utilization-directive-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 209199,
+    "sha256": "213b13cd2c7d68de9be517f5300d707e0ee0dab8285cf92cf70b1e0820af2c23"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41518,
+    "path": "/directives/medical-oxygen-management-and-utilization-directive-2/",
+    "featured_media": 41523,
+    "modified": "2026-02-16T11:28:39"
+  },
+  "paths": {
+    "dir": "directives/2026/41518-medical-oxygen-management-and-utilization-directive-2",
+    "pdf": "directives/2026/41518-medical-oxygen-management-and-utilization-directive-2/source.pdf",
+    "metadata": "directives/2026/41518-medical-oxygen-management-and-utilization-directive-2/metadata.json",
+    "text": "directives/2026/41518-medical-oxygen-management-and-utilization-directive-2/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:13.184Z"
+}

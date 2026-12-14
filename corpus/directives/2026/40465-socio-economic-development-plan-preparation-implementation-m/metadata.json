@@ -1,0 +1,62 @@
+{
+  "id": 40465,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Socio-Economic Development Plan Preparation, Implementation, Monitoring, Evaluation, and Assessment Directive",
+    "am": "የማህበረ-ምጣኔ ሀብታዊ ልማት ፕላን ዝግጅት፣ የአጻጸም ክትትል፣ ግምገማ እና ምዘና መመሪያ"
+  },
+  "document_number": "Directive No.177/2025",
+  "date": "2026-01-13",
+  "date_ethiopian": "ግንቦት 12፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/socio-economic-development-plan-preparation-implementation-monitoring-evaluation-and-assessment-directive-no-177-2025-2/",
+    "canonical": "https://justice.gov.et/am/directives/socio-economic-development-plan-preparation-implementation-monitoring-evaluation-and-assessment-directive-no-177-2025-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/177-2025-Socio-Economic-Development-Plan-Preparation-Implementation-Monitoring-Evaluation-and-Assessment-Directive-Number177-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Development",
+      "Economic Policy"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4242,
+      4597,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/177-2025-Socio-Economic-Development-Plan-Preparation-Implementation-Monitoring-Evaluation-and-Assessment-Directive-Number177-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40465-socio-economic-development-plan-preparation-implementation-m/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 320969,
+    "sha256": "a9ac81408cabdfbacf4904e01606aa4f6b88c59e0476d7a72d0d6575d7a0c476"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40465,
+    "path": "/directives/socio-economic-development-plan-preparation-implementation-monitoring-evaluation-and-assessment-directive-no-177-2025-2/",
+    "featured_media": 40472,
+    "modified": "2026-03-13T10:28:39"
+  },
+  "paths": {
+    "dir": "directives/2026/40465-socio-economic-development-plan-preparation-implementation-m",
+    "pdf": "directives/2026/40465-socio-economic-development-plan-preparation-implementation-m/source.pdf",
+    "metadata": "directives/2026/40465-socio-economic-development-plan-preparation-implementation-m/metadata.json",
+    "text": "directives/2026/40465-socio-economic-development-plan-preparation-implementation-m/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:55.262Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 11213,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Government Housing Management Directive No. 140/2015",
+    "am": "የመንግስት ቤቶች አስተዳደር መመሪያ ቁጥር 140/2015"
+  },
+  "document_number": "140/2015",
+  "date": "2023-01-26",
+  "date_ethiopian": "ጥር 18፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/government-housing-management-directive-no-140-2015/",
+    "canonical": "https://justice.gov.et/am/directives/government-housing-management-directive-no-140-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Government-Housing-Management-Directive-No.-140-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Housing and Tenancy"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      38253,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Government-Housing-Management-Directive-No.-140-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/11213-government-housing-management-directive-no-140-2015/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 418331,
+    "sha256": "616fa721cd53f5cfa71228dcf0e231486f7966a807db25c32f87841c31dd8bc7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11213,
+    "path": "/directives/government-housing-management-directive-no-140-2015/",
+    "featured_media": 11214,
+    "modified": "2025-04-29T00:37:02"
+  },
+  "paths": {
+    "dir": "directives/2023/11213-government-housing-management-directive-no-140-2015",
+    "pdf": "directives/2023/11213-government-housing-management-directive-no-140-2015/source.pdf",
+    "metadata": "directives/2023/11213-government-housing-management-directive-no-140-2015/metadata.json",
+    "text": "directives/2023/11213-government-housing-management-directive-no-140-2015/text.txt",
+    "content": "directives/2023/11213-government-housing-management-directive-no-140-2015/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:51.171Z",
+  "content": {
+    "file": "directives/2023/11213-government-housing-management-directive-no-140-2015/content.txt",
+    "chars": 843
+  }
+}

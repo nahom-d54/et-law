@@ -1,0 +1,66 @@
+{
+  "id": 9499,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive Issued to Determine the Operation of the Tax Appeals Office (Directive No. 855/2014)",
+    "am": "የታክስ ውሳኔ ቅሬታ አጣሪ ጽ/ቤት አሠራርን ለመወሰን የወጣ መመሪያ ቁጥር 855/2014"
+  },
+  "document_number": "855/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-issued-to-determine-the-operation-of-the-tax-appeals-office-directive-no-855-2014/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-issued-to-determine-the-operation-of-the-tax-appeals-office-directive-no-855-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/A-Directive-Issued-to-Determine-the-Operation-of-the-Tax-Appeals-Office-Directive-No.-855-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Arbitration & Mediation",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4466,
+      4490,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/A-Directive-Issued-to-Determine-the-Operation-of-the-Tax-Appeals-Office-Directive-No.-855-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9499-a-directive-issued-to-determine-the-operation-of-the-tax-app/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3020633,
+    "sha256": "7dc2e780956fa363e7faf8b0b7607952182f2287d87095120a80801e06632822"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9499,
+    "path": "/directives/a-directive-issued-to-determine-the-operation-of-the-tax-appeals-office-directive-no-855-2014/",
+    "featured_media": 31823,
+    "modified": "2025-05-04T22:18:53"
+  },
+  "paths": {
+    "dir": "directives/2022/9499-a-directive-issued-to-determine-the-operation-of-the-tax-app",
+    "pdf": "directives/2022/9499-a-directive-issued-to-determine-the-operation-of-the-tax-app/source.pdf",
+    "metadata": "directives/2022/9499-a-directive-issued-to-determine-the-operation-of-the-tax-app/metadata.json",
+    "text": "directives/2022/9499-a-directive-issued-to-determine-the-operation-of-the-tax-app/text.txt",
+    "content": "directives/2022/9499-a-directive-issued-to-determine-the-operation-of-the-tax-app/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:19.526Z",
+  "content": {
+    "file": "directives/2022/9499-a-directive-issued-to-determine-the-operation-of-the-tax-app/content.txt",
+    "chars": 776
+  }
+}

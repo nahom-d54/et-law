@@ -1,0 +1,64 @@
+{
+  "id": 13879,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Trade Show and Bazaar Directive No. 154/2024",
+    "am": "የንግድ ትርዒት ​​እና ባዛር መመሪያ ቁጥር 154/2016"
+  },
+  "document_number": "154/2024",
+  "date": "2024-03-26",
+  "date_ethiopian": "መጋቢት 17፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/trade-show-and-bazaar-directive-no-154-2024/",
+    "canonical": "https://justice.gov.et/am/directives/trade-show-and-bazaar-directive-no-154-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/03/Trade-Show-and-Bazaar-Directive-No.-154-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Commercial & Business"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4453,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/03/Trade-Show-and-Bazaar-Directive-No.-154-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/13879-trade-show-and-bazaar-directive-no-154-2024/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 594174,
+    "sha256": "6b5c7023436b26f087fbe86f1447ca81f8dc3d6c92aac68b1825f2cce76c61cd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13879,
+    "path": "/directives/trade-show-and-bazaar-directive-no-154-2024/",
+    "featured_media": 13883,
+    "modified": "2025-04-02T04:27:38"
+  },
+  "paths": {
+    "dir": "directives/2024/13879-trade-show-and-bazaar-directive-no-154-2024",
+    "pdf": "directives/2024/13879-trade-show-and-bazaar-directive-no-154-2024/source.pdf",
+    "metadata": "directives/2024/13879-trade-show-and-bazaar-directive-no-154-2024/metadata.json",
+    "text": "directives/2024/13879-trade-show-and-bazaar-directive-no-154-2024/text.txt",
+    "content": "directives/2024/13879-trade-show-and-bazaar-directive-no-154-2024/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:59.552Z",
+  "content": {
+    "file": "directives/2024/13879-trade-show-and-bazaar-directive-no-154-2024/content.txt",
+    "chars": 926
+  }
+}

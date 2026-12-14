@@ -1,0 +1,66 @@
+{
+  "id": 10325,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Cooperative Societies Audit Performance Directive No. 978/2016",
+    "am": "የኅብረት ሥራ ማህበራት ኦዲት አፈጻጸም መመሪያ ቁጥር 978/2016"
+  },
+  "document_number": "978/2016",
+  "date": "2023-12-29",
+  "date_ethiopian": "ታኅሣሥ 19፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/cooperative-societies-audit-performance-directive-no-978-2016/",
+    "canonical": "https://justice.gov.et/am/directives/cooperative-societies-audit-performance-directive-no-978-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/12/Cooperative-Societies-Audit-Performance-Directive-No.-978-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance",
+      "Financial Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4883,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/12/Cooperative-Societies-Audit-Performance-Directive-No.-978-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2023/10325-cooperative-societies-audit-performance-directive-no-978-201/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 656966,
+    "sha256": "ac22eff3796e672cb1e9bc746a5f3b70b082a8720ff76ac97cfed25159261561"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10325,
+    "path": "/directives/cooperative-societies-audit-performance-directive-no-978-2016/",
+    "featured_media": 18074,
+    "modified": "2025-04-04T03:49:41"
+  },
+  "paths": {
+    "dir": "directives/2023/10325-cooperative-societies-audit-performance-directive-no-978-201",
+    "pdf": "directives/2023/10325-cooperative-societies-audit-performance-directive-no-978-201/source.pdf",
+    "metadata": "directives/2023/10325-cooperative-societies-audit-performance-directive-no-978-201/metadata.json",
+    "text": "directives/2023/10325-cooperative-societies-audit-performance-directive-no-978-201/text.txt",
+    "content": "directives/2023/10325-cooperative-societies-audit-performance-directive-no-978-201/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:07.434Z",
+  "content": {
+    "file": "directives/2023/10325-cooperative-societies-audit-performance-directive-no-978-201/content.txt",
+    "chars": 942
+  }
+}

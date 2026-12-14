@@ -1,0 +1,70 @@
+{
+  "id": 41214,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive to provide System for Pro Bono Advocacy Service of the Federal Advocates and Law firms",
+    "am": "በፌዴራል ጠበቆች እና የጥብቅና ድርጅቶች ነጻ የጥብቅና አገልግሎት የሚሰጥበትን ሥርዓትን ለመወሰን የወጣ መመሪያ"
+  },
+  "document_number": "Directive No. 1108/2025",
+  "date": "2026-02-04",
+  "date_ethiopian": "ጳጉሜ 05÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-to-provide-system-for-pro-bono-advocacy-service-of-the-federal-advocates-and-law-firms-directive-no-1108-2025-2/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-to-provide-system-for-pro-bono-advocacy-service-of-the-federal-advocates-and-law-firms-directive-no-1108-2025-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1108-A-Directive-to-provide-System-for-Pro-Bono-Advocacy-Service-of-the-Federal-Advocates-and-Law-firms-No.-1108-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Civil Code",
+      "Civil Procedure",
+      "Commercial Law",
+      "Criminal & Procedure",
+      "Criminal Code",
+      "Criminal Procedure"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4447,
+      4589,
+      4588,
+      4454,
+      4484,
+      4485,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1108-A-Directive-to-provide-System-for-Pro-Bono-Advocacy-Service-of-the-Federal-Advocates-and-Law-firms-No.-1108-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41214-a-directive-to-provide-system-for-pro-bono-advocacy-service/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 181659,
+    "sha256": "2b1eab71aece9e3cd42591a1ce51bbfeedac9a34903f0de99bf93a9a9989be4d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41214,
+    "path": "/directives/a-directive-to-provide-system-for-pro-bono-advocacy-service-of-the-federal-advocates-and-law-firms-directive-no-1108-2025-2/",
+    "featured_media": 41246,
+    "modified": "2026-02-04T12:11:28"
+  },
+  "paths": {
+    "dir": "directives/2026/41214-a-directive-to-provide-system-for-pro-bono-advocacy-service",
+    "pdf": "directives/2026/41214-a-directive-to-provide-system-for-pro-bono-advocacy-service/source.pdf",
+    "metadata": "directives/2026/41214-a-directive-to-provide-system-for-pro-bono-advocacy-service/metadata.json",
+    "text": "directives/2026/41214-a-directive-to-provide-system-for-pro-bono-advocacy-service/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:24.111Z"
+}

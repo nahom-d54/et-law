@@ -1,0 +1,60 @@
+{
+  "id": 9443,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Cooperative Societies Inspection Directive No. 922/2022",
+    "am": "የኅብረት ሥራ ማህበራት ኢንስፔክሽን መመሪያ ቁጥር 922/2014"
+  },
+  "document_number": "922/2022",
+  "date": "2022-06-20",
+  "date_ethiopian": "ሰኔ 13፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/cooperative-societies-inspection-directive-no-922-2022/",
+    "canonical": "https://justice.gov.et/am/directives/cooperative-societies-inspection-directive-no-922-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Cooperative-Societies-Inspection-Directive-No.-922-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Cooperative-Societies-Inspection-Directive-No.-922-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9443-cooperative-societies-inspection-directive-no-922-2022/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1885696,
+    "sha256": "6251e3c7e732fea35ff2733e1f6bb5258c33535eb52de3f0101fa8536d8d3619"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9443,
+    "path": "/directives/cooperative-societies-inspection-directive-no-922-2022/",
+    "featured_media": 9447,
+    "modified": "2025-04-04T04:10:41"
+  },
+  "paths": {
+    "dir": "directives/2022/9443-cooperative-societies-inspection-directive-no-922-2022",
+    "pdf": "directives/2022/9443-cooperative-societies-inspection-directive-no-922-2022/source.pdf",
+    "metadata": "directives/2022/9443-cooperative-societies-inspection-directive-no-922-2022/metadata.json",
+    "text": "directives/2022/9443-cooperative-societies-inspection-directive-no-922-2022/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:33:50.277Z"
+}

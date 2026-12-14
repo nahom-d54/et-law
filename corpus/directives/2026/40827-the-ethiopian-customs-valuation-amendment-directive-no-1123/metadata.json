@@ -1,0 +1,64 @@
+{
+  "id": 40827,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "The Ethiopian Customs Valuation (Amendment ) Directive",
+    "am": "የኢትዮጵያ ጉምሩክ የዋጋ አተማመን (ማሻሻያ) መመሪያ"
+  },
+  "document_number": "Directive No. 1123/2026",
+  "date": "2026-01-26",
+  "date_ethiopian": "ጥር 8፥ 2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/the-ethiopian-customs-valuation-amendment-directive-no-1123-2026/",
+    "canonical": "https://justice.gov.et/am/directives/the-ethiopian-customs-valuation-amendment-directive-no-1123-2026/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/1123_%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB_%E1%8C%89%E1%88%9D%E1%88%A9%E1%8A%AD_%E1%8B%A8%E1%8B%8B%E1%8C%8B_%E1%8A%A0%E1%89%B0%E1%88%9B%E1%88%98%E1%8A%95_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB%E1%8A%95_%E1%88%88%E1%88%9B%E1%88%BB%E1%88%BB%E1%88%8D_%E1%8B%A8%E1%8B%88%E1%8C%A3_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_1123_2018.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Customs & Tariffs",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4605,
+      4490,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/1123_%E1%8B%A8%E1%8A%A2%E1%89%B5%E1%8B%AE%E1%8C%B5%E1%8B%AB_%E1%8C%89%E1%88%9D%E1%88%A9%E1%8A%AD_%E1%8B%A8%E1%8B%8B%E1%8C%8B_%E1%8A%A0%E1%89%B0%E1%88%9B%E1%88%98%E1%8A%95_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB%E1%8A%95_%E1%88%88%E1%88%9B%E1%88%BB%E1%88%BB%E1%88%8D_%E1%8B%A8%E1%8B%88%E1%8C%A3_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_1123_2018.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40827-the-ethiopian-customs-valuation-amendment-directive-no-1123/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 128036,
+    "sha256": "41b341c4e33c7d7ce3e916f2510df3b7fbf24f8478986a0dbca96f8b2b109d12"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40827,
+    "path": "/directives/the-ethiopian-customs-valuation-amendment-directive-no-1123-2026/",
+    "featured_media": 40829,
+    "modified": "2026-01-26T16:51:44"
+  },
+  "paths": {
+    "dir": "directives/2026/40827-the-ethiopian-customs-valuation-amendment-directive-no-1123",
+    "pdf": "directives/2026/40827-the-ethiopian-customs-valuation-amendment-directive-no-1123/source.pdf",
+    "metadata": "directives/2026/40827-the-ethiopian-customs-valuation-amendment-directive-no-1123/metadata.json",
+    "text": "directives/2026/40827-the-ethiopian-customs-valuation-amendment-directive-no-1123/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:06.902Z"
+}

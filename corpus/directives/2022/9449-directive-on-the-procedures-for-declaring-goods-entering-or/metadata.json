@@ -1,0 +1,64 @@
+{
+  "id": 9449,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Procedures for Declaring Goods Entering or Leaving the Country for Personal Use (Directive No. 923/2014)",
+    "am": "ለግል መገልገያ እንዲውሉ ወደ ሀገር የሚገቡ ወይም ከሀገር የሚወጡ ዕቃዎችን ለመወሰን የወጣ መመሪያ  ቁጥር 923/2014"
+  },
+  "document_number": "923/2014",
+  "date": "2022-08-29",
+  "date_ethiopian": "ነሐሴ 23፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-procedures-for-declaring-goods-entering-or-leaving-the-country-for-personal-use-directive-no-923-2014/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-procedures-for-declaring-goods-entering-or-leaving-the-country-for-personal-use-directive-no-923-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/08/Directive-on-the-Procedures-for-Declaring-Goods-Entering-or-Leaving-the-Country-for-Personal-Use-Directive-No.-923-2014-1-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Export & Import Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4602,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/08/Directive-on-the-Procedures-for-Declaring-Goods-Entering-or-Leaving-the-Country-for-Personal-Use-Directive-No.-923-2014-1-1.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9449-directive-on-the-procedures-for-declaring-goods-entering-or/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 413597,
+    "sha256": "470fa72f6e6383272301cbd1f2abf91b30e5e8a76a4d344a8d141ea0d94ebe36"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9449,
+    "path": "/directives/directive-on-the-procedures-for-declaring-goods-entering-or-leaving-the-country-for-personal-use-directive-no-923-2014/",
+    "featured_media": 33420,
+    "modified": "2025-05-08T14:02:11"
+  },
+  "paths": {
+    "dir": "directives/2022/9449-directive-on-the-procedures-for-declaring-goods-entering-or",
+    "pdf": "directives/2022/9449-directive-on-the-procedures-for-declaring-goods-entering-or/source.pdf",
+    "metadata": "directives/2022/9449-directive-on-the-procedures-for-declaring-goods-entering-or/metadata.json",
+    "text": "directives/2022/9449-directive-on-the-procedures-for-declaring-goods-entering-or/text.txt",
+    "content": "directives/2022/9449-directive-on-the-procedures-for-declaring-goods-entering-or/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:57.289Z",
+  "content": {
+    "file": "directives/2022/9449-directive-on-the-procedures-for-declaring-goods-entering-or/content.txt",
+    "chars": 366
+  }
+}

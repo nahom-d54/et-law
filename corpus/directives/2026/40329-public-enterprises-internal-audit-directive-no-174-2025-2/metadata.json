@@ -1,0 +1,60 @@
+{
+  "id": 40329,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Public Enterprises’ Internal Audit Directive",
+    "am": "የልማት ድርጅቶች የውስጥ ኦዲት መመሪያ"
+  },
+  "document_number": "Directive No.174/2025",
+  "date": "2026-01-13",
+  "date_ethiopian": "መጋቢት 29 ፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/public-enterprises-internal-audit-directive-no-174-2025-2/",
+    "canonical": "https://justice.gov.et/am/directives/public-enterprises-internal-audit-directive-no-174-2025-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/174-2025-Public-Enterprises-Internal-Audit_directive-number-174-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4883,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/174-2025-Public-Enterprises-Internal-Audit_directive-number-174-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40329-public-enterprises-internal-audit-directive-no-174-2025-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 193360,
+    "sha256": "5629b6566491d83f9ed2cd1d0599435161041cb2a9b4d806719fd18c4c10c5ba"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40329,
+    "path": "/directives/public-enterprises-internal-audit-directive-no-174-2025-2/",
+    "featured_media": 40338,
+    "modified": "2026-01-13T10:47:58"
+  },
+  "paths": {
+    "dir": "directives/2026/40329-public-enterprises-internal-audit-directive-no-174-2025-2",
+    "pdf": "directives/2026/40329-public-enterprises-internal-audit-directive-no-174-2025-2/source.pdf",
+    "metadata": "directives/2026/40329-public-enterprises-internal-audit-directive-no-174-2025-2/metadata.json",
+    "text": "directives/2026/40329-public-enterprises-internal-audit-directive-no-174-2025-2/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:48.190Z"
+}

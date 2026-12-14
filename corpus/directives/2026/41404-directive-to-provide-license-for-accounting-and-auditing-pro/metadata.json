@@ -1,0 +1,62 @@
+{
+  "id": 41404,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive to provide License for Accounting and Auditing Professionals and Registration of Professional Accountancy Body",
+    "am": "የሒሣብ እና የኦዲት ባለሙያዎች ፈቃድ አሰጣጥ እና የሒሣብ ሙያ ማኅበራት ምዝገባ መመሪያ"
+  },
+  "document_number": "DIRECTIVE NO.1096/2017",
+  "date": "2026-02-09",
+  "date_ethiopian": "ሐምሌ 09÷2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-to-provide-license-for-accounting-and-auditing-professionals-and-registration-of-professional-accountancy-body-directive-no-1096-2017/",
+    "canonical": "https://justice.gov.et/am/directives/directive-to-provide-license-for-accounting-and-auditing-professionals-and-registration-of-professional-accountancy-body-directive-no-1096-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1096-Directive-to-provide-License-for-Accounting-and-Auditing-Professionals-and-Registration-of-Professional-Accountancy-Body-Directive-No.-1096-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management",
+      "Public Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4883,
+      4582,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1096-Directive-to-provide-License-for-Accounting-and-Auditing-Professionals-and-Registration-of-Professional-Accountancy-Body-Directive-No.-1096-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41404-directive-to-provide-license-for-accounting-and-auditing-pro/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 419231,
+    "sha256": "af457211039149c6aec46d3de31c1fc5dd9462f63fac0c9bded06d47cc148cb9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41404,
+    "path": "/directives/directive-to-provide-license-for-accounting-and-auditing-professionals-and-registration-of-professional-accountancy-body-directive-no-1096-2017/",
+    "featured_media": 41412,
+    "modified": "2026-03-11T14:58:59"
+  },
+  "paths": {
+    "dir": "directives/2026/41404-directive-to-provide-license-for-accounting-and-auditing-pro",
+    "pdf": "directives/2026/41404-directive-to-provide-license-for-accounting-and-auditing-pro/source.pdf",
+    "metadata": "directives/2026/41404-directive-to-provide-license-for-accounting-and-auditing-pro/metadata.json",
+    "text": "directives/2026/41404-directive-to-provide-license-for-accounting-and-auditing-pro/text.txt",
+    "content": "directives/2026/41404-directive-to-provide-license-for-accounting-and-auditing-pro/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:37:45.711Z"
+}

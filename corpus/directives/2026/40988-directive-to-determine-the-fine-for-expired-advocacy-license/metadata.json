@@ -1,0 +1,64 @@
+{
+  "id": 40988,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive to Determine the Fine for Expired Advocacy License Directive",
+    "am": "የእድሳት ጊዜው ያለፈ የጥብቅና ፈቃድ ላይ የሚጣል የገንዘብ ቅጣት መጠን ለመወሰን የወጣ መመሪያ"
+  },
+  "document_number": "Directive No. 1048/2025",
+  "date": "2026-01-27",
+  "date_ethiopian": "የካቲት 26፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-to-determine-the-fine-for-expired-advocacy-license-directive-no-1048-2025/",
+    "canonical": "https://justice.gov.et/am/directives/directive-to-determine-the-fine-for-expired-advocacy-license-directive-no-1048-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/1048_2017_%E1%8B%A8%E1%8A%A5%E1%8B%B5%E1%88%B3%E1%89%B5_%E1%8C%8A%E1%8B%9C%E1%8B%8D_%E1%8B%AB%E1%88%88%E1%8D%88_%E1%8B%A8%E1%8C%A5%E1%89%A5%E1%89%85%E1%8A%93_%E1%8D%88%E1%89%83%E1%8B%B5_%E1%88%8B%E1%8B%AD_%E1%8B%A8%E1%88%9A%E1%8C%A3%E1%88%8D_%E1%8B%A8%E1%8C%88%E1%8A%95%E1%8B%98%E1%89%A5_%E1%89%85%E1%8C%A3%E1%89%B5_%E1%88%98%E1%8C%A0%E1%8A%95_%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95_%E1%8B%A8%E1%8B%88%E1%8C%A3.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Legal & Judicial",
+      "Legal Profession & Ethics"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4784,
+      4889,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/1048_2017_%E1%8B%A8%E1%8A%A5%E1%8B%B5%E1%88%B3%E1%89%B5_%E1%8C%8A%E1%8B%9C%E1%8B%8D_%E1%8B%AB%E1%88%88%E1%8D%88_%E1%8B%A8%E1%8C%A5%E1%89%A5%E1%89%85%E1%8A%93_%E1%8D%88%E1%89%83%E1%8B%B5_%E1%88%8B%E1%8B%AD_%E1%8B%A8%E1%88%9A%E1%8C%A3%E1%88%8D_%E1%8B%A8%E1%8C%88%E1%8A%95%E1%8B%98%E1%89%A5_%E1%89%85%E1%8C%A3%E1%89%B5_%E1%88%98%E1%8C%A0%E1%8A%95_%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95_%E1%8B%A8%E1%8B%88%E1%8C%A3.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40988-directive-to-determine-the-fine-for-expired-advocacy-license/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 964130,
+    "sha256": "48e519da743a03378cf887dfd31207e7bbd3b961ba2685fd838f8774b6c0b630"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40988,
+    "path": "/directives/directive-to-determine-the-fine-for-expired-advocacy-license-directive-no-1048-2025/",
+    "featured_media": 40990,
+    "modified": "2026-01-27T17:25:22"
+  },
+  "paths": {
+    "dir": "directives/2026/40988-directive-to-determine-the-fine-for-expired-advocacy-license",
+    "pdf": "directives/2026/40988-directive-to-determine-the-fine-for-expired-advocacy-license/source.pdf",
+    "metadata": "directives/2026/40988-directive-to-determine-the-fine-for-expired-advocacy-license/metadata.json",
+    "text": "directives/2026/40988-directive-to-determine-the-fine-for-expired-advocacy-license/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:08.973Z"
+}

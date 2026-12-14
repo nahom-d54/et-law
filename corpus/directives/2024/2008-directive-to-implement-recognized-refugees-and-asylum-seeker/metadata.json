@@ -1,0 +1,68 @@
+{
+  "id": 2008,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive to Implement Recognized Refugees and Asylum Seekers Right to Work (Directive No. 1019/2024)",
+    "am": "እዉቅና ያገኙ ስደተኞች እና ጥገኝነት ጠያቂዎች የሥራ መብት አፈጻጸም ለመደንገግ የወጣ መመሪያ ቁጥር 1019/2016"
+  },
+  "document_number": "1019/2016",
+  "date": "2024-08-14",
+  "date_ethiopian": "ነሐሴ 8፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-to-implement-recognized-refugees-and-asylum-seekers-right-to-work-directive-no-1019-2024/",
+    "canonical": "https://justice.gov.et/am/directives/directive-to-implement-recognized-refugees-and-asylum-seekers-right-to-work-directive-no-1019-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/08/Directive-to-Implement-Recognized-Refugees-and-Asylum-Seekers-Right-to-Work-Directive-No.-1019-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Labor & Employment",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4455,
+      4462,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/08/Directive-to-Implement-Recognized-Refugees-and-Asylum-Seekers-Right-to-Work-Directive-No.-1019-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/2008-directive-to-implement-recognized-refugees-and-asylum-seeker/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1375593,
+    "sha256": "748c25fc46ff2875e4266cb2de4c2d4fcc0b66ee3d113b29337dedc7ac79eb2e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 2008,
+    "path": "/directives/directive-to-implement-recognized-refugees-and-asylum-seekers-right-to-work-directive-no-1019-2024/",
+    "featured_media": 18080,
+    "modified": "2025-04-04T03:33:40"
+  },
+  "paths": {
+    "dir": "directives/2024/2008-directive-to-implement-recognized-refugees-and-asylum-seeker",
+    "pdf": "directives/2024/2008-directive-to-implement-recognized-refugees-and-asylum-seeker/source.pdf",
+    "metadata": "directives/2024/2008-directive-to-implement-recognized-refugees-and-asylum-seeker/metadata.json",
+    "text": "directives/2024/2008-directive-to-implement-recognized-refugees-and-asylum-seeker/text.txt",
+    "content": "directives/2024/2008-directive-to-implement-recognized-refugees-and-asylum-seeker/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:17.105Z",
+  "content": {
+    "file": "directives/2024/2008-directive-to-implement-recognized-refugees-and-asylum-seeker/content.txt",
+    "chars": 894
+  }
+}

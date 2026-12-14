@@ -1,0 +1,64 @@
+{
+  "id": 10890,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Determine the Direct Marketing of Oilseeds and Grain Products (Amendment) (Directive No. 1033/2017)",
+    "am": "የቅባት እህሎች እና የጥራጥሬ ምርቶች የቀጥታ ግብይትን ለመወሰን የወጣ መመሪያ (ማሻሻያ) (መመሪያ ቁጥር 1033/2017)"
+  },
+  "document_number": "1033/2017",
+  "date": "2024-12-22",
+  "date_ethiopian": "ታኅሣሥ 13፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-determine-the-direct-marketing-of-oilseeds-and-grain-products-amendment-directive-no-1033-2017/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-determine-the-direct-marketing-of-oilseeds-and-grain-products-amendment-directive-no-1033-2017/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/12/Directive-Issued-To-Determine-The-Direct-Marketing-Of-Oil-seeds-And-Grain-Products-Amendment-Directive-No.-1033-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/12/Directive-Issued-To-Determine-The-Direct-Marketing-Of-Oil-seeds-And-Grain-Products-Amendment-Directive-No.-1033-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10890-directive-issued-to-determine-the-direct-marketing-of-oilsee/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 143138,
+    "sha256": "4a56623e19dff9765407053dd357d329833a83a0a9bd3e742aba3786f658f23b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10890,
+    "path": "/directives/directive-issued-to-determine-the-direct-marketing-of-oilseeds-and-grain-products-amendment-directive-no-1033-2017/",
+    "featured_media": 13435,
+    "modified": "2025-04-04T03:24:20"
+  },
+  "paths": {
+    "dir": "directives/2024/10890-directive-issued-to-determine-the-direct-marketing-of-oilsee",
+    "pdf": "directives/2024/10890-directive-issued-to-determine-the-direct-marketing-of-oilsee/source.pdf",
+    "metadata": "directives/2024/10890-directive-issued-to-determine-the-direct-marketing-of-oilsee/metadata.json",
+    "text": "directives/2024/10890-directive-issued-to-determine-the-direct-marketing-of-oilsee/text.txt",
+    "content": "directives/2024/10890-directive-issued-to-determine-the-direct-marketing-of-oilsee/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:25.286Z",
+  "content": {
+    "file": "directives/2024/10890-directive-issued-to-determine-the-direct-marketing-of-oilsee/content.txt",
+    "chars": 192
+  }
+}

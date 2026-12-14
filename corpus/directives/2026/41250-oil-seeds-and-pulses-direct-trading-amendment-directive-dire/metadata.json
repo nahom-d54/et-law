@@ -1,0 +1,64 @@
+{
+  "id": 41250,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Oil Seeds and Pulses Direct Trading (Amendment) Directive",
+    "am": "የቅባት እህሎችን እና የጥራጥሬ ምርቶችን የቀጥታ ግብይት ለመወሰን የወጣውን መመሪያ እንደገና ለማሻሻል የወጣ መመሪያ"
+  },
+  "document_number": "Directive No. 1115/2025",
+  "date": "2026-02-04",
+  "date_ethiopian": "ጥቅምት 20÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/oil-seeds-and-pulses-direct-trading-amendment-directive-directive-no-1115-2025/",
+    "canonical": "https://justice.gov.et/am/directives/oil-seeds-and-pulses-direct-trading-amendment-directive-directive-no-1115-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1115-Oil-Seeds-and-Pulses-Direct-Trading-Amendment-Directive-No.-1115-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "International Relations & Trade",
+      "International Trade Regulations",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4520,
+      4461,
+      4561,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1115-Oil-Seeds-and-Pulses-Direct-Trading-Amendment-Directive-No.-1115-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41250-oil-seeds-and-pulses-direct-trading-amendment-directive-dire/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 176183,
+    "sha256": "87dfa2a8524b99d70446c6a42d9c5a8e2d4986d75672eb32680c734a604f672d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41250,
+    "path": "/directives/oil-seeds-and-pulses-direct-trading-amendment-directive-directive-no-1115-2025/",
+    "featured_media": 41267,
+    "modified": "2026-02-04T15:01:01"
+  },
+  "paths": {
+    "dir": "directives/2026/41250-oil-seeds-and-pulses-direct-trading-amendment-directive-dire",
+    "pdf": "directives/2026/41250-oil-seeds-and-pulses-direct-trading-amendment-directive-dire/source.pdf",
+    "metadata": "directives/2026/41250-oil-seeds-and-pulses-direct-trading-amendment-directive-dire/metadata.json",
+    "text": "directives/2026/41250-oil-seeds-and-pulses-direct-trading-amendment-directive-dire/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:28.893Z"
+}

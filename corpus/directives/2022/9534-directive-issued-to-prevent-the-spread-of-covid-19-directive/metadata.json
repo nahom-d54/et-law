@@ -1,0 +1,64 @@
+{
+  "id": 9534,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive Issued to Prevent the Spread of COVID-19 (Directive No. 933/2015)",
+    "am": "የኮቪድ-19 ወረርሽኝ ለመከላከል የወጣ መመሪያ ቁጥር 933/2015"
+  },
+  "document_number": "933/2015",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-issued-to-prevent-the-spread-of-covid-19-directive-no-933-2015/",
+    "canonical": "https://justice.gov.et/am/directives/directive-issued-to-prevent-the-spread-of-covid-19-directive-no-933-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Directive-Issued-to-Prevent-the-Spread-of-COVID-19-Directive-No.-933-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Health & Crisis Management"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4512,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Directive-Issued-to-Prevent-the-Spread-of-COVID-19-Directive-No.-933-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9534-directive-issued-to-prevent-the-spread-of-covid-19-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 675607,
+    "sha256": "cad5aa7ee742f071546c432f53c248fc8730a98d5348f2ef5d53b9c0bd569760"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9534,
+    "path": "/directives/directive-issued-to-prevent-the-spread-of-covid-19-directive-no-933-2015/",
+    "featured_media": 33433,
+    "modified": "2025-05-09T08:59:30"
+  },
+  "paths": {
+    "dir": "directives/2022/9534-directive-issued-to-prevent-the-spread-of-covid-19-directive",
+    "pdf": "directives/2022/9534-directive-issued-to-prevent-the-spread-of-covid-19-directive/source.pdf",
+    "metadata": "directives/2022/9534-directive-issued-to-prevent-the-spread-of-covid-19-directive/metadata.json",
+    "text": "directives/2022/9534-directive-issued-to-prevent-the-spread-of-covid-19-directive/text.txt",
+    "content": "directives/2022/9534-directive-issued-to-prevent-the-spread-of-covid-19-directive/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:21.326Z",
+  "content": {
+    "file": "directives/2022/9534-directive-issued-to-prevent-the-spread-of-covid-19-directive/content.txt",
+    "chars": 406
+  }
+}

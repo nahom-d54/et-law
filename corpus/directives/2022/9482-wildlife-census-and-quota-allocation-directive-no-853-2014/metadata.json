@@ -1,0 +1,64 @@
+{
+  "id": 9482,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Wildlife Census and Quota Allocation Directive No. 853/2014",
+    "am": "የታዳኝ ዱር እንስሳት ቆጠራና ኮታ አሰጣጥ መመሪያ ቁጥር 853/2014"
+  },
+  "document_number": "853/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/wildlife-census-and-quota-allocation-directive-no-853-2014/",
+    "canonical": "https://justice.gov.et/am/directives/wildlife-census-and-quota-allocation-directive-no-853-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Wildlife-Census-and-Quota-Allocation-Directive-No.-853-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Forestry & Wildlife Conservation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4477,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Wildlife-Census-and-Quota-Allocation-Directive-No.-853-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9482-wildlife-census-and-quota-allocation-directive-no-853-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 492255,
+    "sha256": "930625c1c58985e2c61b19cd41eba1a12939d2fa4ed90471b31fe85bb4037ad6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9482,
+    "path": "/directives/wildlife-census-and-quota-allocation-directive-no-853-2014/",
+    "featured_media": 31820,
+    "modified": "2025-05-04T22:13:51"
+  },
+  "paths": {
+    "dir": "directives/2022/9482-wildlife-census-and-quota-allocation-directive-no-853-2014",
+    "pdf": "directives/2022/9482-wildlife-census-and-quota-allocation-directive-no-853-2014/source.pdf",
+    "metadata": "directives/2022/9482-wildlife-census-and-quota-allocation-directive-no-853-2014/metadata.json",
+    "text": "directives/2022/9482-wildlife-census-and-quota-allocation-directive-no-853-2014/text.txt",
+    "content": "directives/2022/9482-wildlife-census-and-quota-allocation-directive-no-853-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:18.717Z",
+  "content": {
+    "file": "directives/2022/9482-wildlife-census-and-quota-allocation-directive-no-853-2014/content.txt",
+    "chars": 656
+  }
+}

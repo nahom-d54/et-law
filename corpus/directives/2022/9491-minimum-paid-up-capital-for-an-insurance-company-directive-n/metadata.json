@@ -1,0 +1,64 @@
+{
+  "id": 9491,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Minimum Paid-Up Capital for an Insurance Company (Directive No. 930/2022)",
+    "am": "ለኢንሹራንስ ኩባንያ ዝቅተኛው የተከፈለ ካፒታል (መመሪያ ቁጥር 930/2022)"
+  },
+  "document_number": "930/2022",
+  "date": "2022-09-09",
+  "date_ethiopian": "መስከረም 5፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/minimum-paid-up-capital-for-an-insurance-company-directive-number-930-2022/",
+    "canonical": "https://justice.gov.et/am/directives/minimum-paid-up-capital-for-an-insurance-company-directive-number-930-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/09/Minimum-Paid-Up-Capital-for-an-Insurance-Company-Directive-Number-930-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Insurance Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4452,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/09/Minimum-Paid-Up-Capital-for-an-Insurance-Company-Directive-Number-930-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9491-minimum-paid-up-capital-for-an-insurance-company-directive-n/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 269020,
+    "sha256": "f9e2cbe05c39b3b197c9fab28c59530d4ab26efb8a94bf999eef3d5e8de2c157"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9491,
+    "path": "/directives/minimum-paid-up-capital-for-an-insurance-company-directive-number-930-2022/",
+    "featured_media": 33428,
+    "modified": "2025-05-08T14:22:26"
+  },
+  "paths": {
+    "dir": "directives/2022/9491-minimum-paid-up-capital-for-an-insurance-company-directive-n",
+    "pdf": "directives/2022/9491-minimum-paid-up-capital-for-an-insurance-company-directive-n/source.pdf",
+    "metadata": "directives/2022/9491-minimum-paid-up-capital-for-an-insurance-company-directive-n/metadata.json",
+    "text": "directives/2022/9491-minimum-paid-up-capital-for-an-insurance-company-directive-n/text.txt",
+    "content": "directives/2022/9491-minimum-paid-up-capital-for-an-insurance-company-directive-n/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:59.646Z",
+  "content": {
+    "file": "directives/2022/9491-minimum-paid-up-capital-for-an-insurance-company-directive-n/content.txt",
+    "chars": 669
+  }
+}

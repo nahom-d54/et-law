@@ -1,0 +1,57 @@
+{
+  "id": 40227,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Dire Dawa Administration Public Procurement Implementation Directive Re-amendment Directive",
+    "am": "የድሬዳዋ አስተዳደር የመንግስት የግዥ አፈፃፀም መመሪያን እንደገና ለማሻሻል የወጣ መመሪያ"
+  },
+  "document_number": "Directive No. 14/2025",
+  "date": "2026-01-12",
+  "date_ethiopian": "ግንቦት 12 ፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/dire-dawa-administration-public-procurement-implementation-directive-re-amendment-directive-no-14-2025/",
+    "canonical": "https://justice.gov.et/am/directives/dire-dawa-administration-public-procurement-implementation-directive-re-amendment-directive-no-14-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/14_2017_%E1%8B%A8%E1%8B%B5%E1%88%AC%E1%8B%B0%E1%8B%8B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5_%E1%8B%A8%E1%8C%8D%E1%8B%A5_%E1%8A%A0%E1%8D%88%E1%8D%83%E1%8D%80%E1%88%9D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB%E1%8A%95_%E1%8A%A5%E1%8A%95%E1%8B%B0%E1%8C%88%E1%8A%93_%E1%88%88%E1%88%9B%E1%88%BB%E1%88%BB%E1%88%8D_%E1%8B%A8%E1%8B%88%E1%8C%A3_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Procurement & Asset Disposal"
+    ],
+    "regions": [
+      "Dire Dawa"
+    ],
+    "other": [],
+    "ids": [
+      4555,
+      4549
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/14_2017_%E1%8B%A8%E1%8B%B5%E1%88%AC%E1%8B%B0%E1%8B%8B_%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD_%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5_%E1%8B%A8%E1%8C%8D%E1%8B%A5_%E1%8A%A0%E1%8D%88%E1%8D%83%E1%8D%80%E1%88%9D_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB%E1%8A%95_%E1%8A%A5%E1%8A%95%E1%8B%B0%E1%8C%88%E1%8A%93_%E1%88%88%E1%88%9B%E1%88%BB%E1%88%BB%E1%88%8D_%E1%8B%A8%E1%8B%88%E1%8C%A3_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40227-dire-dawa-administration-public-procurement-implementation-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 802217,
+    "sha256": "bb71c233c30fb5737f6569c4c8288aa0b0a534a8d2ddfedfe3564519ee5af924"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40227,
+    "path": "/directives/dire-dawa-administration-public-procurement-implementation-directive-re-amendment-directive-no-14-2025/",
+    "featured_media": 40229,
+    "modified": "2026-01-12T10:04:10"
+  },
+  "paths": {
+    "dir": "directives/2026/40227-dire-dawa-administration-public-procurement-implementation-d",
+    "pdf": "directives/2026/40227-dire-dawa-administration-public-procurement-implementation-d/source.pdf",
+    "metadata": "directives/2026/40227-dire-dawa-administration-public-procurement-implementation-d/metadata.json",
+    "text": "directives/2026/40227-dire-dawa-administration-public-procurement-implementation-d/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:40.463Z"
+}

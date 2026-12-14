@@ -1,0 +1,68 @@
+{
+  "id": 1890,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive to Provide Goods Exempt From Value Added Tax (Directive No.1006/2016)",
+    "am": "ከተጨማሪ እሴት ታክስ ነጻ የሚሆኑ እቃዎችን ለመወሰን የወጣ መመሪያ ቁጥር 1006/2016"
+  },
+  "document_number": "1006/2016",
+  "date": "2024-06-20",
+  "date_ethiopian": "ሰኔ 13፥  2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-to-provide-goods-exempt-from-value-added-tax-no-1006-2016/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-to-provide-goods-exempt-from-value-added-tax-no-1006-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/06/A-Directive-to-Provide-Goods-Exempt-From-Value-Added-Tax-No.10062016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Finance",
+      "Taxation & Revenue"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4582,
+      4490,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/06/A-Directive-to-Provide-Goods-Exempt-From-Value-Added-Tax-No.10062016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1890-a-directive-to-provide-goods-exempt-from-value-added-tax-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 395176,
+    "sha256": "17cb237258cc629241cf3b2d4f255267e73b3952c2843e436ac088f1fdf90a30"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1890,
+    "path": "/directives/a-directive-to-provide-goods-exempt-from-value-added-tax-no-1006-2016/",
+    "featured_media": 33887,
+    "modified": "2025-05-11T12:09:11"
+  },
+  "paths": {
+    "dir": "directives/2024/1890-a-directive-to-provide-goods-exempt-from-value-added-tax-no",
+    "pdf": "directives/2024/1890-a-directive-to-provide-goods-exempt-from-value-added-tax-no/source.pdf",
+    "metadata": "directives/2024/1890-a-directive-to-provide-goods-exempt-from-value-added-tax-no/metadata.json",
+    "text": "directives/2024/1890-a-directive-to-provide-goods-exempt-from-value-added-tax-no/text.txt",
+    "content": "directives/2024/1890-a-directive-to-provide-goods-exempt-from-value-added-tax-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:08.732Z",
+  "content": {
+    "file": "directives/2024/1890-a-directive-to-provide-goods-exempt-from-value-added-tax-no/content.txt",
+    "chars": 979
+  }
+}

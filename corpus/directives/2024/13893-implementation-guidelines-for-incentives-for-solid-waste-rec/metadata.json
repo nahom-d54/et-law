@@ -1,0 +1,60 @@
+{
+  "id": 13893,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Implementation Guidelines for Incentives for Solid Waste Recycling and Recycling Activities (Directive No. 158/2016)",
+    "am": "የደረቅ ቆሻሻ መልሶ መጠቀምና ኡደት ማድረግ ሥራዎች የማበረታቻ የአፈጻጸም መመሪያ ቁጥር 158/2016"
+  },
+  "document_number": "158/2016",
+  "date": "2024-04-23",
+  "date_ethiopian": "ሚያዝያ 15፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/implementation-guidelines-for-incentives-for-solid-waste-recycling-and-recycling-activities-directive-no-158-2016/",
+    "canonical": "https://justice.gov.et/am/directives/implementation-guidelines-for-incentives-for-solid-waste-recycling-and-recycling-activities-directive-no-158-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/Implementation-Guidelines-for-Incentives-for-Solid-Waste-Recycling-and-Recycling-Activities-Directive-No.-158-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environmental Protection & Sustainability"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4476,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/Implementation-Guidelines-for-Incentives-for-Solid-Waste-Recycling-and-Recycling-Activities-Directive-No.-158-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/13893-implementation-guidelines-for-incentives-for-solid-waste-rec/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 200731,
+    "sha256": "f160f4c718e8a4de5e763b22ac5672cff578fe1851022ddf359b7c77ed67f94c"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13893,
+    "path": "/directives/implementation-guidelines-for-incentives-for-solid-waste-recycling-and-recycling-activities-directive-no-158-2016/",
+    "featured_media": 13895,
+    "modified": "2026-10-23T05:06:11"
+  },
+  "paths": {
+    "dir": "directives/2024/13893-implementation-guidelines-for-incentives-for-solid-waste-rec",
+    "pdf": "directives/2024/13893-implementation-guidelines-for-incentives-for-solid-waste-rec/source.pdf",
+    "metadata": "directives/2024/13893-implementation-guidelines-for-incentives-for-solid-waste-rec/metadata.json",
+    "text": "directives/2024/13893-implementation-guidelines-for-incentives-for-solid-waste-rec/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:06.397Z"
+}

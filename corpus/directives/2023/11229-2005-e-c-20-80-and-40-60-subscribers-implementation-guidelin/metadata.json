@@ -1,0 +1,66 @@
+{
+  "id": 11229,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "2005 E.C. 20/80 and 40/60 Subscribers Implementation Guidelines for Organizing Housing Co-operative Society (Directive No. 144/2015)",
+    "am": "የ2005 ዓ.ም. የ20/80 እና 40/60 ተመዝጋቢዎች በጋራ ህንጻ መኖሪያ ቤት የህብረት ስራ ማህበር ለማደራጀት የወጣ የአፈጻጸም መመሪያ ቁጥር 144/2015"
+  },
+  "document_number": "144/2015",
+  "date": "2023-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/2005-e-c-20-80-and-40-60-subscribers-implementation-guidelines-for-organizing-housing-co-operative-society-directive-no-144-2015/",
+    "canonical": "https://justice.gov.et/am/directives/2005-e-c-20-80-and-40-60-subscribers-implementation-guidelines-for-organizing-housing-co-operative-society-directive-no-144-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/2005-E.C.-20-80-and-40-60-Subscribers-Implementation-Guidelines-for-Organizing-Housing-Co-operative-Society-Directive-No.-144-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Property & Ownership",
+      "Public Housing and Tenancy"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4449,
+      38253,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/2005-E.C.-20-80-and-40-60-Subscribers-Implementation-Guidelines-for-Organizing-Housing-Co-operative-Society-Directive-No.-144-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/11229-2005-e-c-20-80-and-40-60-subscribers-implementation-guidelin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 901625,
+    "sha256": "a542f1009d6dc7e93fd37922a83ef71af012eba171b9e932be48db30cba62b6b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11229,
+    "path": "/directives/2005-e-c-20-80-and-40-60-subscribers-implementation-guidelines-for-organizing-housing-co-operative-society-directive-no-144-2015/",
+    "featured_media": 11232,
+    "modified": "2025-04-29T00:41:01"
+  },
+  "paths": {
+    "dir": "directives/2023/11229-2005-e-c-20-80-and-40-60-subscribers-implementation-guidelin",
+    "pdf": "directives/2023/11229-2005-e-c-20-80-and-40-60-subscribers-implementation-guidelin/source.pdf",
+    "metadata": "directives/2023/11229-2005-e-c-20-80-and-40-60-subscribers-implementation-guidelin/metadata.json",
+    "text": "directives/2023/11229-2005-e-c-20-80-and-40-60-subscribers-implementation-guidelin/text.txt",
+    "content": "directives/2023/11229-2005-e-c-20-80-and-40-60-subscribers-implementation-guidelin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:56.027Z",
+  "content": {
+    "file": "directives/2023/11229-2005-e-c-20-80-and-40-60-subscribers-implementation-guidelin/content.txt",
+    "chars": 617
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 9348,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Cement Marketing and Distribution Directive No. 908/2014",
+    "am": "የሲሚንቶ ግብይትና ስርጭት መመሪያ ቁጥር 908/2014"
+  },
+  "document_number": "908/2014",
+  "date": "2022-06-24",
+  "date_ethiopian": "ሰኔ 17፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/cement-marketing-and-distribution-directive-no-908-2014/",
+    "canonical": "https://justice.gov.et/am/directives/cement-marketing-and-distribution-directive-no-908-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/06/Cement-Marketing-and-Distribution-Directive-No.-908-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Mining & Natural Resources",
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4507,
+      4561,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/06/Cement-Marketing-and-Distribution-Directive-No.-908-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9348-cement-marketing-and-distribution-directive-no-908-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 482328,
+    "sha256": "eee76b38738e58431234c5e65a025c7730171b8b5a1b2fbfca52b604bee4f5cf"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9348,
+    "path": "/directives/cement-marketing-and-distribution-directive-no-908-2014/",
+    "featured_media": 33399,
+    "modified": "2025-05-08T10:10:48"
+  },
+  "paths": {
+    "dir": "directives/2022/9348-cement-marketing-and-distribution-directive-no-908-2014",
+    "pdf": "directives/2022/9348-cement-marketing-and-distribution-directive-no-908-2014/source.pdf",
+    "metadata": "directives/2022/9348-cement-marketing-and-distribution-directive-no-908-2014/metadata.json",
+    "text": "directives/2022/9348-cement-marketing-and-distribution-directive-no-908-2014/text.txt",
+    "content": "directives/2022/9348-cement-marketing-and-distribution-directive-no-908-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:52.878Z",
+  "content": {
+    "file": "directives/2022/9348-cement-marketing-and-distribution-directive-no-908-2014/content.txt",
+    "chars": 477
+  }
+}

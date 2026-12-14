@@ -1,0 +1,66 @@
+{
+  "id": 9501,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on the Handling, Transfer, and Exchange of Foreign Currency, Gold, and Cash, Including Information on Illegal Currency Transactions and Counterfeit Banknotes, as well as the Procedures for Prosecution and Penalties (Directive No. 931/2015)",
+    "am": "ጥሬ ገንዘብ፣ወርቅ እና የውጭ ሀገር ገንዘብ የመያዝና የማዘዋወር፣ ገንዘብ የማስተላለፍ የሀዋላ ስራ እንዲሁም ሀሰተኛ የገንዝብ ኖት ጋር በተያያዘ የሚፈጸም ሕገ ወጥ ድርጊት መረጃ  አሰጣጥ፣ አያያዝ እና የወሮታ ክፍያ አፈጻጸም መመሪያ ቁጥር 931/2015"
+  },
+  "document_number": "931/2015",
+  "date": "2022-10-06",
+  "date_ethiopian": "መስከረም 26፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-the-handling-transfer-and-exchange-of-foreign-currency-gold-and-cash-including-information-on-illegal-currency-transactions-and-counterfeit-banknotes-as-well-as-the-procedures-for-prosecu/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-the-handling-transfer-and-exchange-of-foreign-currency-gold-and-cash-including-information-on-illegal-currency-transactions-and-counterfeit-banknotes-as-well-as-the-procedures-for-prosecu/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/10/Directive-on-the-Handling-Transfer-and-Exchange-of-Foreign-Currency-Gold-and-Cash-Including-Information-on-Illegal-Currency-Transactions-and-Counterfeit-Banknotes.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance",
+      "Criminal Procedure"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4492,
+      4485,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/10/Directive-on-the-Handling-Transfer-and-Exchange-of-Foreign-Currency-Gold-and-Cash-Including-Information-on-Illegal-Currency-Transactions-and-Counterfeit-Banknotes.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9501-directive-on-the-handling-transfer-and-exchange-of-foreign-c/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 353997,
+    "sha256": "d5f637124b95a626095603e43d7f6218c5b3dacbf1dc0924ee9abe57fdee110a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9501,
+    "path": "/directives/directive-on-the-handling-transfer-and-exchange-of-foreign-currency-gold-and-cash-including-information-on-illegal-currency-transactions-and-counterfeit-banknotes-as-well-as-the-procedures-for-prosecu/",
+    "featured_media": 33429,
+    "modified": "2025-05-09T08:54:48"
+  },
+  "paths": {
+    "dir": "directives/2022/9501-directive-on-the-handling-transfer-and-exchange-of-foreign-c",
+    "pdf": "directives/2022/9501-directive-on-the-handling-transfer-and-exchange-of-foreign-c/source.pdf",
+    "metadata": "directives/2022/9501-directive-on-the-handling-transfer-and-exchange-of-foreign-c/metadata.json",
+    "text": "directives/2022/9501-directive-on-the-handling-transfer-and-exchange-of-foreign-c/text.txt",
+    "content": "directives/2022/9501-directive-on-the-handling-transfer-and-exchange-of-foreign-c/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:09.078Z",
+  "content": {
+    "file": "directives/2022/9501-directive-on-the-handling-transfer-and-exchange-of-foreign-c/content.txt",
+    "chars": 524
+  }
+}

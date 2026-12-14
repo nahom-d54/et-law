@@ -1,0 +1,68 @@
+{
+  "id": 9510,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Pharmacovigilance Directive No. 932/2022",
+    "am": "የመድኃኒት ጎጂ ባህሪያት ክትትል ሥርዓት መመሪያ ቁጥር 932/2015"
+  },
+  "document_number": "932/2022",
+  "date": "2022-09-05",
+  "date_ethiopian": "መስከረም 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/pharmacovigilance-directive-no-932-2022/",
+    "canonical": "https://justice.gov.et/am/directives/pharmacovigilance-directive-no-932-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/09/Pharmacovigilance-Directive-No.-932-2022.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4470,
+      5398,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/09/Pharmacovigilance-Directive-No.-932-2022.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9510-pharmacovigilance-directive-no-932-2022/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1593585,
+    "sha256": "f64b5ba70b00162499735e227be3d41e35ba86b60b7f2092ec4bee14e5379b49"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9510,
+    "path": "/directives/pharmacovigilance-directive-no-932-2022/",
+    "featured_media": 33430,
+    "modified": "2025-05-09T08:57:22"
+  },
+  "paths": {
+    "dir": "directives/2022/9510-pharmacovigilance-directive-no-932-2022",
+    "pdf": "directives/2022/9510-pharmacovigilance-directive-no-932-2022/source.pdf",
+    "metadata": "directives/2022/9510-pharmacovigilance-directive-no-932-2022/metadata.json",
+    "text": "directives/2022/9510-pharmacovigilance-directive-no-932-2022/text.txt",
+    "content": "directives/2022/9510-pharmacovigilance-directive-no-932-2022/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:58.247Z",
+  "content": {
+    "file": "directives/2022/9510-pharmacovigilance-directive-no-932-2022/content.txt",
+    "chars": 1441
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": 1898,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Asset Classification and Provisioning Directive No. 1013/2024",
+    "am": "የባንኪንግ ንግድ ንብረት ምደባ እና አቅርቦት መመሪያ ቁጥር 1013/2024"
+  },
+  "document_number": "1013/2024",
+  "date": "2024-08-05",
+  "date_ethiopian": "ሐምሌ 29፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/asset-classification-and-provisioning-directive-no-1013-2024/",
+    "canonical": "https://justice.gov.et/am/directives/asset-classification-and-provisioning-directive-no-1013-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/08/Asset-Classification-and-Provisioning-Directive-No.-1013-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking & Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4492,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/08/Asset-Classification-and-Provisioning-Directive-No.-1013-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1898-asset-classification-and-provisioning-directive-no-1013-2024/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 604685,
+    "sha256": "122bbb40684dec9f28cd362f4fc2493543d74ebe7a5d4c1cd241398a25330787"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1898,
+    "path": "/directives/asset-classification-and-provisioning-directive-no-1013-2024/",
+    "featured_media": 13518,
+    "modified": "2025-04-04T03:33:27"
+  },
+  "paths": {
+    "dir": "directives/2024/1898-asset-classification-and-provisioning-directive-no-1013-2024",
+    "pdf": "directives/2024/1898-asset-classification-and-provisioning-directive-no-1013-2024/source.pdf",
+    "metadata": "directives/2024/1898-asset-classification-and-provisioning-directive-no-1013-2024/metadata.json",
+    "text": "directives/2024/1898-asset-classification-and-provisioning-directive-no-1013-2024/text.txt",
+    "content": "directives/2024/1898-asset-classification-and-provisioning-directive-no-1013-2024/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:14.204Z",
+  "content": {
+    "file": "directives/2024/1898-asset-classification-and-provisioning-directive-no-1013-2024/content.txt",
+    "chars": 1279
+  }
+}

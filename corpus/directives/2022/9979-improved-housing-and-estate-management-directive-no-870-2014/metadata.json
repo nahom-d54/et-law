@@ -1,0 +1,64 @@
+{
+  "id": 9979,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Improved Housing and Estate Management Directive No. 870/2014",
+    "am": "የተሻሻለ የቤቶች እና ይዞታዎች አስተዳደር መመሪያ ቁጥር 870/2014"
+  },
+  "document_number": "870/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/improved-housing-and-estate-management-directive-no-870-2014/",
+    "canonical": "https://justice.gov.et/am/directives/improved-housing-and-estate-management-directive-no-870-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Improved-Housing-and-Estate-Management-Directive-No.-870-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Housing and Tenancy"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      38253,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Improved-Housing-and-Estate-Management-Directive-No.-870-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9979-improved-housing-and-estate-management-directive-no-870-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 790925,
+    "sha256": "ad4a0aba7220b40f0ccf3ce863cc4af6e8b94439119c637089135914ba361e90"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9979,
+    "path": "/directives/improved-housing-and-estate-management-directive-no-870-2014/",
+    "featured_media": 31863,
+    "modified": "2025-05-04T23:06:16"
+  },
+  "paths": {
+    "dir": "directives/2022/9979-improved-housing-and-estate-management-directive-no-870-2014",
+    "pdf": "directives/2022/9979-improved-housing-and-estate-management-directive-no-870-2014/source.pdf",
+    "metadata": "directives/2022/9979-improved-housing-and-estate-management-directive-no-870-2014/metadata.json",
+    "text": "directives/2022/9979-improved-housing-and-estate-management-directive-no-870-2014/text.txt",
+    "content": "directives/2022/9979-improved-housing-and-estate-management-directive-no-870-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:27.090Z",
+  "content": {
+    "file": "directives/2022/9979-improved-housing-and-estate-management-directive-no-870-2014/content.txt",
+    "chars": 630
+  }
+}

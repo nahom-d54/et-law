@@ -1,0 +1,66 @@
+{
+  "id": 11244,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directives for the Implementation of the Allocation of Principals and Deputy Principals for the Positions Prepared Based on the Government School Structure Review Study (Directive No. 147/2016)",
+    "am": "በመንግስት ትምህርት ቤት መዋቅር ክለሳ ጥናት መሰረት ለተዘጋጁ የሥራ መደቦች የዋና ርዕሰ መምህራንና ምክትል ርዕሰ መምህራን የድልድል አፈፃፀም መመሪያ ቁጥር 147/2016"
+  },
+  "document_number": "147/2016",
+  "date": "2023-09-12",
+  "date_ethiopian": "መስከረም 1፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directives-for-the-implementation-of-the-allocation-of-principals-and-deputy-principals-for-the-positions-prepared-based-on-the-government-school-structure-review-study-directive-no-147-2016/",
+    "canonical": "https://justice.gov.et/am/directives/directives-for-the-implementation-of-the-allocation-of-principals-and-deputy-principals-for-the-positions-prepared-based-on-the-government-school-structure-review-study-directive-no-147-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/09/Directives-for-the-Implementation-of-the-Allocation-of-Principals-and-Deputy-Principals-for-the-Positions-Prepared-Based-on-the-Government-School-Structure-Review-Study-Directive-No.-147-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Human Resources Management"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4471,
+      4552,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/09/Directives-for-the-Implementation-of-the-Allocation-of-Principals-and-Deputy-Principals-for-the-Positions-Prepared-Based-on-the-Government-School-Structure-Review-Study-Directive-No.-147-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2023/11244-directives-for-the-implementation-of-the-allocation-of-princ/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 456974,
+    "sha256": "e59f2a7cf0c78bd0285a1e5d684b6b619fdc894d1881beb622e21c0d50de5a81"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11244,
+    "path": "/directives/directives-for-the-implementation-of-the-allocation-of-principals-and-deputy-principals-for-the-positions-prepared-based-on-the-government-school-structure-review-study-directive-no-147-2016/",
+    "featured_media": 11253,
+    "modified": "2025-04-29T00:42:04"
+  },
+  "paths": {
+    "dir": "directives/2023/11244-directives-for-the-implementation-of-the-allocation-of-princ",
+    "pdf": "directives/2023/11244-directives-for-the-implementation-of-the-allocation-of-princ/source.pdf",
+    "metadata": "directives/2023/11244-directives-for-the-implementation-of-the-allocation-of-princ/metadata.json",
+    "text": "directives/2023/11244-directives-for-the-implementation-of-the-allocation-of-princ/text.txt",
+    "content": "directives/2023/11244-directives-for-the-implementation-of-the-allocation-of-princ/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:00.323Z",
+  "content": {
+    "file": "directives/2023/11244-directives-for-the-implementation-of-the-allocation-of-princ/content.txt",
+    "chars": 999
+  }
+}

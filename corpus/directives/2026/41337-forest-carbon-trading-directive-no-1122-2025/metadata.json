@@ -1,0 +1,62 @@
+{
+  "id": 41337,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Forest Carbon Trading",
+    "am": "ደን ካርቦን ግብይት መመሪያ"
+  },
+  "document_number": "Directive No 1122/2025",
+  "date": "2026-02-06",
+  "date_ethiopian": "ታህሳስ 14÷2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%b0%e1%8a%95-forest-carbon-trading-directive-no-1122-2025/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%b0%e1%8a%95-forest-carbon-trading-directive-no-1122-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1122-Forest-Carbone-Trading-Directive-No.-1122-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Agriculture",
+      "Agriculture & Rural Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4217,
+      4508,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1122-Forest-Carbone-Trading-Directive-No.-1122-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41337-forest-carbon-trading-directive-no-1122-2025/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 256714,
+    "sha256": "8c74bb46f14cfc28eabe79e1e1e1bbe20c52763b4af620b01f3ababe0261e80e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41337,
+    "path": "/directives/%e1%8b%b0%e1%8a%95-forest-carbon-trading-directive-no-1122-2025/",
+    "featured_media": 41345,
+    "modified": "2026-02-06T11:38:37"
+  },
+  "paths": {
+    "dir": "directives/2026/41337-forest-carbon-trading-directive-no-1122-2025",
+    "pdf": "directives/2026/41337-forest-carbon-trading-directive-no-1122-2025/source.pdf",
+    "metadata": "directives/2026/41337-forest-carbon-trading-directive-no-1122-2025/metadata.json",
+    "text": "directives/2026/41337-forest-carbon-trading-directive-no-1122-2025/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:35.326Z"
+}

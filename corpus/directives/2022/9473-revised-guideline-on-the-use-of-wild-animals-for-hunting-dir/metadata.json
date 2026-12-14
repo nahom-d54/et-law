@@ -1,0 +1,64 @@
+{
+  "id": 9473,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Revised Guideline on the Use of Wild Animals for Hunting (Directive No. 852/2014)",
+    "am": "የዱር እንስሳት አደን አጠቃቀም የተሻሻለ መመሪያ ቁጥር 852/2014"
+  },
+  "document_number": "852/20114",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/revised-guideline-on-the-use-of-wild-animals-for-hunting-directive-no-852-2014/",
+    "canonical": "https://justice.gov.et/am/directives/revised-guideline-on-the-use-of-wild-animals-for-hunting-directive-no-852-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Revised-Guideline-on-the-Use-of-Wild-Animals-for-Hunting-Directive-No.-852-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Forestry & Wildlife Conservation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4477,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Revised-Guideline-on-the-Use-of-Wild-Animals-for-Hunting-Directive-No.-852-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9473-revised-guideline-on-the-use-of-wild-animals-for-hunting-dir/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1439617,
+    "sha256": "ce0668c356dfbc70abf238e75c995295dfe46cea9f900b69b7924f5f623a4b51"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9473,
+    "path": "/directives/revised-guideline-on-the-use-of-wild-animals-for-hunting-directive-no-852-2014/",
+    "featured_media": 31816,
+    "modified": "2025-05-04T22:12:17"
+  },
+  "paths": {
+    "dir": "directives/2022/9473-revised-guideline-on-the-use-of-wild-animals-for-hunting-dir",
+    "pdf": "directives/2022/9473-revised-guideline-on-the-use-of-wild-animals-for-hunting-dir/source.pdf",
+    "metadata": "directives/2022/9473-revised-guideline-on-the-use-of-wild-animals-for-hunting-dir/metadata.json",
+    "text": "directives/2022/9473-revised-guideline-on-the-use-of-wild-animals-for-hunting-dir/text.txt",
+    "content": "directives/2022/9473-revised-guideline-on-the-use-of-wild-animals-for-hunting-dir/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:18.385Z",
+  "content": {
+    "file": "directives/2022/9473-revised-guideline-on-the-use-of-wild-animals-for-hunting-dir/content.txt",
+    "chars": 641
+  }
+}

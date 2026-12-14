@@ -1,0 +1,64 @@
+{
+  "id": 9464,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Public Radio and Television Service Directive  No. 926/2014",
+    "am": "የሕዝብ ሬዱዮ እና ቴሌቪዥን አገልግሎት መመሪያ ቁጥር 926/2014"
+  },
+  "document_number": "926/2014",
+  "date": "2022-09-08",
+  "date_ethiopian": "ጳጉሜ 3፥ 2014",
+  "ethiopian_year": 2014,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/public-radio-and-television-service-directive-no-926-2014/",
+    "canonical": "https://justice.gov.et/am/directives/public-radio-and-television-service-directive-no-926-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/09/Public-Radio-and-Television-Service-Directive-No.-926-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Telecommunications & Media"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4469,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/09/Public-Radio-and-Television-Service-Directive-No.-926-2014.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9464-public-radio-and-television-service-directive-no-926-2014/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 442337,
+    "sha256": "a675836e389df85aa30f300252ffb5b5ecd613ed360d8e66301a6eb704c9a5b4"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9464,
+    "path": "/directives/public-radio-and-television-service-directive-no-926-2014/",
+    "featured_media": 33423,
+    "modified": "2025-05-08T14:08:40"
+  },
+  "paths": {
+    "dir": "directives/2022/9464-public-radio-and-television-service-directive-no-926-2014",
+    "pdf": "directives/2022/9464-public-radio-and-television-service-directive-no-926-2014/source.pdf",
+    "metadata": "directives/2022/9464-public-radio-and-television-service-directive-no-926-2014/metadata.json",
+    "text": "directives/2022/9464-public-radio-and-television-service-directive-no-926-2014/text.txt",
+    "content": "directives/2022/9464-public-radio-and-television-service-directive-no-926-2014/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:33:59.584Z",
+  "content": {
+    "file": "directives/2022/9464-public-radio-and-television-service-directive-no-926-2014/content.txt",
+    "chars": 637
+  }
+}

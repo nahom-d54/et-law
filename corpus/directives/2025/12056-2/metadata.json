@@ -1,0 +1,60 @@
+{
+  "id": 12056,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Dire Dawa Administration Public Servant offices plan preparation, Application and public servants balanced scorecard performance Evaluation Directive No. 01/2015",
+    "am": "የድሬዳዋ አስተዳደር የመንግስት ሰራተኛ መ/ቤቶች እቅድ ዝግጅት፣ አተገባበር እና የመንግስት ሰራተኞች ሚዛናዊ የውጤት ካርድ አፈፃፀም ግምገማ መመሪያ ቁጥር 01/2015"
+  },
+  "document_number": "1/2015",
+  "date": "2025-02-27",
+  "date_ethiopian": "ጥር 11፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/%e1%8b%a8%e1%8b%b5%e1%88%ac%e1%8b%b3%e1%8b%8b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8b%a8%e1%88%98%e1%8a%95%e1%8c%8d%e1%88%b5%e1%89%b5-%e1%88%b0%e1%88%ab%e1%89%b0%e1%8a%9b-2/",
+    "canonical": "https://justice.gov.et/am/directives/%e1%8b%a8%e1%8b%b5%e1%88%ac%e1%8b%b3%e1%8b%8b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8b%a8%e1%88%98%e1%8a%95%e1%8c%8d%e1%88%b5%e1%89%b5-%e1%88%b0%e1%88%ab%e1%89%b0%e1%8a%9b-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/01-%E1%8B%A8%E1%8B%B5%E1%88%AC%E1%8B%B3%E1%8B%8B-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD-%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5-%E1%88%98%E1%88%B5%E1%88%AA%E1%8B%AB-%E1%89%A4%E1%89%B6%E1%89%BD-%E1%8B%A8%E1%8A%A5%E1%89%85%E1%8B%B5-%E1%8B%9D%E1%8C%8D%E1%8C%85%E1%89%B5%E1%8D%A3%E1%89%B5%E1%8C%8D%E1%89%A0%E1%88%AB-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5-%E1%88%B0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD-%E1%8B%A8%E1%8B%8D%E1%8C%A4%E1%89%B5-%E1%89%B0%E1%8A%AE%E1%88%AD-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%9D%E1%8B%98%E1%8A%93-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Dire Dawa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4443,
+      4549,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/01-%E1%8B%A8%E1%8B%B5%E1%88%AC%E1%8B%B3%E1%8B%8B-%E1%8A%A0%E1%88%B5%E1%89%B0%E1%8B%B3%E1%8B%B0%E1%88%AD-%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5-%E1%88%98%E1%88%B5%E1%88%AA%E1%8B%AB-%E1%89%A4%E1%89%B6%E1%89%BD-%E1%8B%A8%E1%8A%A5%E1%89%85%E1%8B%B5-%E1%8B%9D%E1%8C%8D%E1%8C%85%E1%89%B5%E1%8D%A3%E1%89%B5%E1%8C%8D%E1%89%A0%E1%88%AB-%E1%8A%A5%E1%8A%93-%E1%8B%A8%E1%88%98%E1%8A%95%E1%8C%8D%E1%88%B5%E1%89%B5-%E1%88%B0%E1%88%AB%E1%89%B0%E1%8A%9E%E1%89%BD-%E1%8B%A8%E1%8B%8D%E1%8C%A4%E1%89%B5-%E1%89%B0%E1%8A%AE%E1%88%AD-%E1%8A%A0%E1%8D%88%E1%8C%BB%E1%8C%B8%E1%88%9D-%E1%88%9D%E1%8B%98%E1%8A%93-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1-2015.pdf",
+    "source": "catalog",
+    "file": "directives/2025/12056-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 545512,
+    "sha256": "5a595fcec3b3aac0f83a9d05af55c0e8b533608753504a117ed74c3ea4c74187"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 12056,
+    "path": "/directives/%e1%8b%a8%e1%8b%b5%e1%88%ac%e1%8b%b3%e1%8b%8b-%e1%8a%a0%e1%88%b5%e1%89%b0%e1%8b%b3%e1%8b%b0%e1%88%ad-%e1%8b%a8%e1%88%98%e1%8a%95%e1%8c%8d%e1%88%b5%e1%89%b5-%e1%88%b0%e1%88%ab%e1%89%b0%e1%8a%9b-2/",
+    "featured_media": 12058,
+    "modified": "2025-03-04T19:37:30"
+  },
+  "paths": {
+    "dir": "directives/2025/12056-2",
+    "pdf": "directives/2025/12056-2/source.pdf",
+    "metadata": "directives/2025/12056-2/metadata.json",
+    "text": "directives/2025/12056-2/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:32.223Z"
+}

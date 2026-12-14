@@ -1,0 +1,66 @@
+{
+  "id": 9608,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Administrative Directive for Academic Technical Assistants of Higher Education Institutions Instruction (Directive No. 971/2023)",
+    "am": "የከፍተኛ ትምህርት ተቋማት አካዳሚክ ቴክኒክ ረዳት ባለሙያዎች የአስተዳደር መመሪያ ቁጥር 971/2015"
+  },
+  "document_number": "971/2015",
+  "date": "2023-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/administrative-directive-for-academic-technical-assistants-of-higher-education-institutions-instruction-directive-no-971-2023/",
+    "canonical": "https://justice.gov.et/am/directives/administrative-directive-for-academic-technical-assistants-of-higher-education-institutions-instruction-directive-no-971-2023/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/05/Administrative-Directive-for-Academic-Technical-Assistants-of-Higher-Education-Institutions-Instruction-Directive-No.-971-2023.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4471,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/05/Administrative-Directive-for-Academic-Technical-Assistants-of-Higher-Education-Institutions-Instruction-Directive-No.-971-2023.pdf",
+    "source": "catalog",
+    "file": "directives/2023/9608-administrative-directive-for-academic-technical-assistants-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 424168,
+    "sha256": "817ca6e40c0cf48759cf373b6ae22fd452de099ead92b5fa4c5d1064d4271928"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9608,
+    "path": "/directives/administrative-directive-for-academic-technical-assistants-of-higher-education-institutions-instruction-directive-no-971-2023/",
+    "featured_media": 17855,
+    "modified": "2025-04-04T03:48:59"
+  },
+  "paths": {
+    "dir": "directives/2023/9608-administrative-directive-for-academic-technical-assistants-o",
+    "pdf": "directives/2023/9608-administrative-directive-for-academic-technical-assistants-o/source.pdf",
+    "metadata": "directives/2023/9608-administrative-directive-for-academic-technical-assistants-o/metadata.json",
+    "text": "directives/2023/9608-administrative-directive-for-academic-technical-assistants-o/text.txt",
+    "content": "directives/2023/9608-administrative-directive-for-academic-technical-assistants-o/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:55.813Z",
+  "content": {
+    "file": "directives/2023/9608-administrative-directive-for-academic-technical-assistants-o/content.txt",
+    "chars": 1430
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 9717,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "FOB Directive for Deciding Import Goods and Importers Obliged or Not to Import on FOB Directive No. 858/2021",
+    "am": "በፎብ የግዢ ሥርዓት የሚገደዱና የማይገደዱ ገቢ ዕቃዎችን እና አስመጪዎችን ለመወሰን የወጣ መመሪያ ቁጥር 858/2014"
+  },
+  "document_number": "858/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/fob-directive-for-deciding-import-goods-and-importers-obliged-or-not-to-import-on-fob-directive-no-858-2021-2/",
+    "canonical": "https://justice.gov.et/am/directives/fob-directive-for-deciding-import-goods-and-importers-obliged-or-not-to-import-on-fob-directive-no-858-2021-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/FOB-Directive-for-Deciding-Import-Goods-and-Importers-Obliged-or-Not-to-Import-on-FOB-Directive-No.-858-2021.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Commercial & Business",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4453,
+      4491,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/FOB-Directive-for-Deciding-Import-Goods-and-Importers-Obliged-or-Not-to-Import-on-FOB-Directive-No.-858-2021.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9717-fob-directive-for-deciding-import-goods-and-importers-oblige/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1102596,
+    "sha256": "f48c9ae56f836504a392cd979f1940e68c9d4c16cd54b5346cf5a7c0fa86d8e0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9717,
+    "path": "/directives/fob-directive-for-deciding-import-goods-and-importers-obliged-or-not-to-import-on-fob-directive-no-858-2021-2/",
+    "featured_media": 9729,
+    "modified": "2025-02-18T10:33:43"
+  },
+  "paths": {
+    "dir": "directives/2022/9717-fob-directive-for-deciding-import-goods-and-importers-oblige",
+    "pdf": "directives/2022/9717-fob-directive-for-deciding-import-goods-and-importers-oblige/source.pdf",
+    "metadata": "directives/2022/9717-fob-directive-for-deciding-import-goods-and-importers-oblige/metadata.json",
+    "text": "directives/2022/9717-fob-directive-for-deciding-import-goods-and-importers-oblige/text.txt",
+    "content": "directives/2022/9717-fob-directive-for-deciding-import-goods-and-importers-oblige/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:22.276Z",
+  "content": {
+    "file": "directives/2022/9717-fob-directive-for-deciding-import-goods-and-importers-oblige/content.txt",
+    "chars": 1687
+  }
+}

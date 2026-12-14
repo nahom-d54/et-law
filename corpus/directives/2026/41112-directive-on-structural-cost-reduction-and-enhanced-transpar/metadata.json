@@ -1,0 +1,60 @@
+{
+  "id": 41112,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on Structural Cost Reduction and Enhanced Transparency in the Power Sector",
+    "am": "በኃይል ዘርፍ የመዋቅር ወጪን ለመቀነስ እና ግልጽነትን ለማጎልበት የወጣ መመሪያ"
+  },
+  "document_number": "Directive No.1058/2025",
+  "date": "2026-02-03",
+  "date_ethiopian": "ግንቦት 01፥2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-structural-cost-reduction-and-enhanced-transparency-in-the-power-sector-no-1058-2025/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-structural-cost-reduction-and-enhanced-transparency-in-the-power-sector-no-1058-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1059-Directive-On-Structural-Cost-Reduction-And-Enhanced-Transparency-In-Power-Sector-No-1059-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Energy"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4218,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1059-Directive-On-Structural-Cost-Reduction-And-Enhanced-Transparency-In-Power-Sector-No-1059-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41112-directive-on-structural-cost-reduction-and-enhanced-transpar/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2292741,
+    "sha256": "b4005204ec079f08ca0ff85586db8c072cd7347acc244d59ea344bac2244f6cb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41112,
+    "path": "/directives/directive-on-structural-cost-reduction-and-enhanced-transparency-in-the-power-sector-no-1058-2025/",
+    "featured_media": 41121,
+    "modified": "2026-02-03T12:44:51"
+  },
+  "paths": {
+    "dir": "directives/2026/41112-directive-on-structural-cost-reduction-and-enhanced-transpar",
+    "pdf": "directives/2026/41112-directive-on-structural-cost-reduction-and-enhanced-transpar/source.pdf",
+    "metadata": "directives/2026/41112-directive-on-structural-cost-reduction-and-enhanced-transpar/metadata.json",
+    "text": "directives/2026/41112-directive-on-structural-cost-reduction-and-enhanced-transpar/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:17.055Z"
+}

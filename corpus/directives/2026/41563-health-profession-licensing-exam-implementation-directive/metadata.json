@@ -1,0 +1,60 @@
+{
+  "id": 41563,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Health Profession Licensing Exam Implementation Directive",
+    "am": "የጤና ሙያ ፈቃድ ፈተና አተገባበር መመሪያ"
+  },
+  "document_number": "Directive No. 1124/2026",
+  "date": "2026-03-05",
+  "date_ethiopian": "የካቲት 25 ፥2018",
+  "ethiopian_year": 2018,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/health-profession-licensing-exam-implementation-directive/",
+    "canonical": "https://justice.gov.et/am/directives/health-profession-licensing-exam-implementation-directive/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/03/1124_2018_%E1%8B%A8%E1%8C%A4%E1%8A%93_%E1%88%99%E1%8B%AB_%E1%8D%88%E1%89%83%E1%8B%B5_%E1%8D%88%E1%89%B0%E1%8A%93_%E1%8A%A0%E1%89%B0%E1%8C%88%E1%89%A3%E1%89%A0%E1%88%AD_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_1124_2018_.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4219,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/03/1124_2018_%E1%8B%A8%E1%8C%A4%E1%8A%93_%E1%88%99%E1%8B%AB_%E1%8D%88%E1%89%83%E1%8B%B5_%E1%8D%88%E1%89%B0%E1%8A%93_%E1%8A%A0%E1%89%B0%E1%8C%88%E1%89%A3%E1%89%A0%E1%88%AD_%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB_%E1%89%81%E1%8C%A5%E1%88%AD_1124_2018_.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41563-health-profession-licensing-exam-implementation-directive/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 232417,
+    "sha256": "65bff6804cbb556cf23f3fdfccbc22fcdb32c11bd22612716ad0d14c3cf45683"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41563,
+    "path": "/directives/health-profession-licensing-exam-implementation-directive/",
+    "featured_media": 41565,
+    "modified": "2026-03-05T09:30:40"
+  },
+  "paths": {
+    "dir": "directives/2026/41563-health-profession-licensing-exam-implementation-directive",
+    "pdf": "directives/2026/41563-health-profession-licensing-exam-implementation-directive/source.pdf",
+    "metadata": "directives/2026/41563-health-profession-licensing-exam-implementation-directive/metadata.json",
+    "text": "directives/2026/41563-health-profession-licensing-exam-implementation-directive/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:38:16.111Z"
+}

@@ -1,0 +1,64 @@
+{
+  "id": 13872,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Administration Registration and Accreditation Guidelines for Villages and Village Councils (Directive No. 151/2016)",
+    "am": "የአዲስ አበባ ከተማ አሰተዳደር የእድሮች እና የእድር ምክር ቤቶች የምዝገባና እውቅና አሰጣጥ መመሪያ ቁጥር 151/2016"
+  },
+  "document_number": "151/2016",
+  "date": "2024-02-26",
+  "date_ethiopian": "የካቲት 18፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-administration-registration-and-accreditation-guidelines-for-villages-and-village-councils-directive-no-151-2016/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-administration-registration-and-accreditation-guidelines-for-villages-and-village-councils-directive-no-151-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/Addis-Ababa-City-Administration-Registration-and-Accreditation-Guidelines-for-Villages-and-Village-Councils-Directive-No.-151-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Community Development"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4769,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/Addis-Ababa-City-Administration-Registration-and-Accreditation-Guidelines-for-Villages-and-Village-Councils-Directive-No.-151-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/13872-addis-ababa-city-administration-registration-and-accreditati/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 581946,
+    "sha256": "c7de9bf112c0ee9438250475774558e817e405f98fc7da1e155978f729b6606e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13872,
+    "path": "/directives/addis-ababa-city-administration-registration-and-accreditation-guidelines-for-villages-and-village-councils-directive-no-151-2016/",
+    "featured_media": 13873,
+    "modified": "2025-04-29T00:49:14"
+  },
+  "paths": {
+    "dir": "directives/2024/13872-addis-ababa-city-administration-registration-and-accreditati",
+    "pdf": "directives/2024/13872-addis-ababa-city-administration-registration-and-accreditati/source.pdf",
+    "metadata": "directives/2024/13872-addis-ababa-city-administration-registration-and-accreditati/metadata.json",
+    "text": "directives/2024/13872-addis-ababa-city-administration-registration-and-accreditati/text.txt",
+    "content": "directives/2024/13872-addis-ababa-city-administration-registration-and-accreditati/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:33.658Z",
+  "content": {
+    "file": "directives/2024/13872-addis-ababa-city-administration-registration-and-accreditati/content.txt",
+    "chars": 564
+  }
+}

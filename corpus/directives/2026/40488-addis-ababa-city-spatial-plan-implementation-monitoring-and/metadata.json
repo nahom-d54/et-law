@@ -1,0 +1,62 @@
+{
+  "id": 40488,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Spatial Plan Implementation, Monitoring, and Control Procedure Directive",
+    "am": "የአዲስ አበባ ከተማ የገጸ ምድራዊ ፕላን አፈፃፀም፣ ክትትልና ቁጥጥር አሰራር መመሪያ"
+  },
+  "document_number": "Directive No.179/2025",
+  "date": "2026-01-14",
+  "date_ethiopian": "ግንቦት 13፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-spatial-plan-implementation-monitoring-and-control-procedure-directive-no-179-2025/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-spatial-plan-implementation-monitoring-and-control-procedure-directive-no-179-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/179-2017-Addis-Ababa-City-Spatial-Plan-Implementation-Monitoring-and-Control-Procedure-Directive-Number-179-2025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Environmental Management",
+      "Environmental Protection & Sustainability"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4957,
+      4476,
+      4537,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/179-2017-Addis-Ababa-City-Spatial-Plan-Implementation-Monitoring-and-Control-Procedure-Directive-Number-179-2025.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40488-addis-ababa-city-spatial-plan-implementation-monitoring-and/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 301727,
+    "sha256": "fa11cc77cbe24bad0176952ae684f4831088923c6a9de8ae62fbc5982787360d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40488,
+    "path": "/directives/addis-ababa-city-spatial-plan-implementation-monitoring-and-control-procedure-directive-no-179-2025/",
+    "featured_media": 40492,
+    "modified": "2026-03-13T11:17:40"
+  },
+  "paths": {
+    "dir": "directives/2026/40488-addis-ababa-city-spatial-plan-implementation-monitoring-and",
+    "pdf": "directives/2026/40488-addis-ababa-city-spatial-plan-implementation-monitoring-and/source.pdf",
+    "metadata": "directives/2026/40488-addis-ababa-city-spatial-plan-implementation-monitoring-and/metadata.json",
+    "text": "directives/2026/40488-addis-ababa-city-spatial-plan-implementation-monitoring-and/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:56.668Z"
+}

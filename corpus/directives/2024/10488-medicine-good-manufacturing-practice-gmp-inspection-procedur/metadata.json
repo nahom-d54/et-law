@@ -1,0 +1,68 @@
+{
+  "id": 10488,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Medicine Good Manufacturing Practice (GMP) Inspection Procedure Directive No. 999/2024",
+    "am": "የመድኃኒት የመልካም አመራረት ሥርዓት ቁጥጥር መመሪያ ቁጥር 999/2016"
+  },
+  "document_number": "999/2016",
+  "date": "2024-04-03",
+  "date_ethiopian": "መጋቢት 25፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/medicine-good-manufacturing-practice-gmp-inspection-procedure-directive-no-999-2024/",
+    "canonical": "https://justice.gov.et/am/directives/medicine-good-manufacturing-practice-gmp-inspection-procedure-directive-no-999-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/04/Medicine-Good-Manufacturing-Practice-GMP-Inspection-Procedure-Directive-No.-999-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Health & Pharmaceuticals",
+      "Industry & Manufacturing"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4470,
+      4773,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/04/Medicine-Good-Manufacturing-Practice-GMP-Inspection-Procedure-Directive-No.-999-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10488-medicine-good-manufacturing-practice-gmp-inspection-procedur/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 603468,
+    "sha256": "26082a91f8a0a2027544d9cf3ec352923333cb8c289c5e3b1b6f22c2e62aa106"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10488,
+    "path": "/directives/medicine-good-manufacturing-practice-gmp-inspection-procedure-directive-no-999-2024/",
+    "featured_media": 13544,
+    "modified": "2025-04-04T03:42:38"
+  },
+  "paths": {
+    "dir": "directives/2024/10488-medicine-good-manufacturing-practice-gmp-inspection-procedur",
+    "pdf": "directives/2024/10488-medicine-good-manufacturing-practice-gmp-inspection-procedur/source.pdf",
+    "metadata": "directives/2024/10488-medicine-good-manufacturing-practice-gmp-inspection-procedur/metadata.json",
+    "text": "directives/2024/10488-medicine-good-manufacturing-practice-gmp-inspection-procedur/text.txt",
+    "content": "directives/2024/10488-medicine-good-manufacturing-practice-gmp-inspection-procedur/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:03.665Z",
+  "content": {
+    "file": "directives/2024/10488-medicine-good-manufacturing-practice-gmp-inspection-procedur/content.txt",
+    "chars": 3069
+  }
+}

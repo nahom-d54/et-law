@@ -1,0 +1,68 @@
+{
+  "id": 10403,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive on the Registration and Administration of Foreign Organizations Directive No. 986/2024",
+    "am": "ስለውጭ ድርጅቶች ምዝገባና አስተዳደር የወጣ መመሪያ ቁጥር 986/2016"
+  },
+  "document_number": "986/2016",
+  "date": "2024-04-16",
+  "date_ethiopian": "ሚያዝያ 8፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-on-the-registration-and-administration-of-foreign-organizations-directive-no-986-2024/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-on-the-registration-and-administration-of-foreign-organizations-directive-no-986-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/04/A-Directive-on-the-Registration-and-Administration-of-Foreign-Organizations-Directive-No.-986-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate & Business Registration",
+      "International Organizations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4493,
+      4564,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/04/A-Directive-on-the-Registration-and-Administration-of-Foreign-Organizations-Directive-No.-986-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10403-a-directive-on-the-registration-and-administration-of-foreig/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 456899,
+    "sha256": "de18a496e0a0fdf42e8004a4731e48a80bc8d0bd7640d3d7a1ef40e9d3650823"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10403,
+    "path": "/directives/a-directive-on-the-registration-and-administration-of-foreign-organizations-directive-no-986-2024/",
+    "featured_media": 33471,
+    "modified": "2025-05-09T11:31:17"
+  },
+  "paths": {
+    "dir": "directives/2024/10403-a-directive-on-the-registration-and-administration-of-foreig",
+    "pdf": "directives/2024/10403-a-directive-on-the-registration-and-administration-of-foreig/source.pdf",
+    "metadata": "directives/2024/10403-a-directive-on-the-registration-and-administration-of-foreig/metadata.json",
+    "text": "directives/2024/10403-a-directive-on-the-registration-and-administration-of-foreig/text.txt",
+    "content": "directives/2024/10403-a-directive-on-the-registration-and-administration-of-foreig/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:05.713Z",
+  "content": {
+    "file": "directives/2024/10403-a-directive-on-the-registration-and-administration-of-foreig/content.txt",
+    "chars": 1432
+  }
+}

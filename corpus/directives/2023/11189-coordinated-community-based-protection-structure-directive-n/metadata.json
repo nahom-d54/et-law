@@ -1,0 +1,66 @@
+{
+  "id": 11189,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Coordinated Community Based Protection Structure Directive No. 137/2023",
+    "am": "የማህበረሰብ አቀፍ እንክብካቤ ጥምረት አደረጃጀት የአሠራር መመሪያ ቁጥር 137/2015"
+  },
+  "document_number": "137/2015",
+  "date": "2023-01-26",
+  "date_ethiopian": "ጥር 18፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/coordinated-community-based-protection-structure-directive-no-137-2023-2/",
+    "canonical": "https://justice.gov.et/am/directives/coordinated-community-based-protection-structure-directive-no-137-2023-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/Coordinated-Community-Based-Protection-Structure-Directive-No.-137-2023-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public Safety & Security",
+      "Social Development Programs"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4556,
+      4584,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/Coordinated-Community-Based-Protection-Structure-Directive-No.-137-2023-1.pdf",
+    "source": "catalog",
+    "file": "directives/2023/11189-coordinated-community-based-protection-structure-directive-n/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 727104,
+    "sha256": "59b975415e444beff10b57d9ffd3a5690a7b4648b9940b0f6780e960678b438d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 11189,
+    "path": "/directives/coordinated-community-based-protection-structure-directive-no-137-2023-2/",
+    "featured_media": 11198,
+    "modified": "2025-04-29T00:35:46"
+  },
+  "paths": {
+    "dir": "directives/2023/11189-coordinated-community-based-protection-structure-directive-n",
+    "pdf": "directives/2023/11189-coordinated-community-based-protection-structure-directive-n/source.pdf",
+    "metadata": "directives/2023/11189-coordinated-community-based-protection-structure-directive-n/metadata.json",
+    "text": "directives/2023/11189-coordinated-community-based-protection-structure-directive-n/text.txt",
+    "content": "directives/2023/11189-coordinated-community-based-protection-structure-directive-n/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:48.561Z",
+  "content": {
+    "file": "directives/2023/11189-coordinated-community-based-protection-structure-directive-n/content.txt",
+    "chars": 618
+  }
+}

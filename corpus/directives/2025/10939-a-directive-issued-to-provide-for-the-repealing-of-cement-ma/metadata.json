@@ -1,0 +1,64 @@
+{
+  "id": 10939,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Directive Issued to Provide for the Repealing of Cement Marketing Control (Directive No. 1035/2025)",
+    "am": "የሲሚንቶ ግብይትን ለመቆጣጠር የወጣውን መመሪያ ለመሻር የወጣ መመሪያ ቁጥር 1035/2025"
+  },
+  "document_number": "1035/2025",
+  "date": "2025-01-01",
+  "date_ethiopian": "ታኅሣሥ 23፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-directive-issued-to-provide-for-the-repealing-of-cement-marketing-control-directive-no-1035-2025/",
+    "canonical": "https://justice.gov.et/am/directives/a-directive-issued-to-provide-for-the-repealing-of-cement-marketing-control-directive-no-1035-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/01/A-Directive-Issued-to-Provide-for-the-Repealing-of-Cement-Marketing-Control-Directive-No.-10352025.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Trade & Commercial Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4561,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/01/A-Directive-Issued-to-Provide-for-the-Repealing-of-Cement-Marketing-Control-Directive-No.-10352025.pdf",
+    "source": "catalog",
+    "file": "directives/2025/10939-a-directive-issued-to-provide-for-the-repealing-of-cement-ma/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 159319,
+    "sha256": "fcb03b2be7b7b8235a91d037580b08f9d80dd02137e70903ea2f7a91161006fb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10939,
+    "path": "/directives/a-directive-issued-to-provide-for-the-repealing-of-cement-marketing-control-directive-no-1035-2025/",
+    "featured_media": 10943,
+    "modified": "2025-04-04T03:24:41"
+  },
+  "paths": {
+    "dir": "directives/2025/10939-a-directive-issued-to-provide-for-the-repealing-of-cement-ma",
+    "pdf": "directives/2025/10939-a-directive-issued-to-provide-for-the-repealing-of-cement-ma/source.pdf",
+    "metadata": "directives/2025/10939-a-directive-issued-to-provide-for-the-repealing-of-cement-ma/metadata.json",
+    "text": "directives/2025/10939-a-directive-issued-to-provide-for-the-repealing-of-cement-ma/text.txt",
+    "content": "directives/2025/10939-a-directive-issued-to-provide-for-the-repealing-of-cement-ma/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:27.347Z",
+  "content": {
+    "file": "directives/2025/10939-a-directive-issued-to-provide-for-the-repealing-of-cement-ma/content.txt",
+    "chars": 323
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "id": 1893,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Procedure for the Ministry of Justice to Make Decisions on Civil Matters Where Federal Government Departments Disagree With Each Other (Directive No. 1008/2016)",
+    "am": "የፌዴራል መንግስት መስሪያ ቤቶች እርስ በእርስ ባልተግባቡባቸው የፍትሐብሄር ጉዳዮች ላይ ፍትህ ሚኒስቴር ውሳኔ የሚሰጥበት የሥነ-ሥርዓት መመሪያ ቁጥር 1008/2016"
+  },
+  "document_number": "1008/2016",
+  "date": "2024-07-11",
+  "date_ethiopian": "ሐምሌ 4፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/procedure-for-the-ministry-of-justice-to-make-decisions-on-civil-matters-where-federal-government-departments-disagree-with-each-other-directive-no-1008-2016/",
+    "canonical": "https://justice.gov.et/am/directives/procedure-for-the-ministry-of-justice-to-make-decisions-on-civil-matters-where-federal-government-departments-disagree-with-each-other-directive-no-1008-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/07/Procedure-for-the-Ministry-of-Justice-to-make-decisions-on-civil-matters-where-federal-government-departments-disagree-with-each-other-Directive-No.-10082016-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Arbitration & Mediation",
+      "Public Service & Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4466,
+      4443,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/07/Procedure-for-the-Ministry-of-Justice-to-make-decisions-on-civil-matters-where-federal-government-departments-disagree-with-each-other-Directive-No.-10082016-1.pdf",
+    "source": "catalog",
+    "file": "directives/2024/1893-procedure-for-the-ministry-of-justice-to-make-decisions-on-c/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 349681,
+    "sha256": "102c7dd2378df98f1150b3be5b52eff6ea2441c80737897ea582541b62c38de8"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 1893,
+    "path": "/directives/procedure-for-the-ministry-of-justice-to-make-decisions-on-civil-matters-where-federal-government-departments-disagree-with-each-other-directive-no-1008-2016/",
+    "featured_media": 33894,
+    "modified": "2025-05-11T12:13:40"
+  },
+  "paths": {
+    "dir": "directives/2024/1893-procedure-for-the-ministry-of-justice-to-make-decisions-on-c",
+    "pdf": "directives/2024/1893-procedure-for-the-ministry-of-justice-to-make-decisions-on-c/source.pdf",
+    "metadata": "directives/2024/1893-procedure-for-the-ministry-of-justice-to-make-decisions-on-c/metadata.json",
+    "text": "directives/2024/1893-procedure-for-the-ministry-of-justice-to-make-decisions-on-c/text.txt",
+    "content": "directives/2024/1893-procedure-for-the-ministry-of-justice-to-make-decisions-on-c/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:10.714Z",
+  "content": {
+    "file": "directives/2024/1893-procedure-for-the-ministry-of-justice-to-make-decisions-on-c/content.txt",
+    "chars": 615
+  }
+}

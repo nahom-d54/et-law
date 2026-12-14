@@ -1,0 +1,66 @@
+{
+  "id": 9764,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on Alternative Child Support and Care (Directive No. 976/2016)",
+    "am": "አማራጭ የህፃናት ድጋፍና ክብካቤ መመሪያ ቁጥር 976/2016"
+  },
+  "document_number": "976/2016",
+  "date": "2024-01-30",
+  "date_ethiopian": "ጥር 21፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-alternative-child-support-and-care-directive-no-976-2016/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-alternative-child-support-and-care-directive-no-976-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/01/Directive-on-Alternative-Child-Support-and-Care-Directive-No.-976-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Child Protection",
+      "Family Matters (Marriage, Divorce, Inheritance, Adoption)"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4578,
+      4450,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/01/Directive-on-Alternative-Child-Support-and-Care-Directive-No.-976-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/9764-directive-on-alternative-child-support-and-care-directive-no/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1168767,
+    "sha256": "9ec2e328298374e63c866963d2d2369225a1cf7b868da1558cf2c23a2b79650a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9764,
+    "path": "/directives/directive-on-alternative-child-support-and-care-directive-no-976-2016/",
+    "featured_media": 17865,
+    "modified": "2025-04-04T03:49:30"
+  },
+  "paths": {
+    "dir": "directives/2024/9764-directive-on-alternative-child-support-and-care-directive-no",
+    "pdf": "directives/2024/9764-directive-on-alternative-child-support-and-care-directive-no/source.pdf",
+    "metadata": "directives/2024/9764-directive-on-alternative-child-support-and-care-directive-no/metadata.json",
+    "text": "directives/2024/9764-directive-on-alternative-child-support-and-care-directive-no/text.txt",
+    "content": "directives/2024/9764-directive-on-alternative-child-support-and-care-directive-no/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:10.088Z",
+  "content": {
+    "file": "directives/2024/9764-directive-on-alternative-child-support-and-care-directive-no/content.txt",
+    "chars": 597
+  }
+}

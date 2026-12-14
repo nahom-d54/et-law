@@ -1,0 +1,64 @@
+{
+  "id": 13885,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Addis Ababa City Motorcycle and Electric Motorcycle Transportation Service Provision Directive No. 155/2016",
+    "am": "የአዲስ አበባ ከተማ የሞተር ሳይክል እና የኤሌክትሪክ ሞተር ሳይክል የትራንስፖርት አገልግሎት አሰጣጥ መመሪያ ቁጥር 155/2016"
+  },
+  "document_number": "155/2016",
+  "date": "2024-03-26",
+  "date_ethiopian": "መጋቢት 17፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/addis-ababa-city-motorcycle-and-electric-motorcycle-transportation-service-provision-directive-no-155-2016/",
+    "canonical": "https://justice.gov.et/am/directives/addis-ababa-city-motorcycle-and-electric-motorcycle-transportation-service-provision-directive-no-155-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/03/Addis-Ababa-City-Motorcycle-and-Electric-Motorcycle-Transportation-Service-Provision-Directive-No.-155-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Public and Private Transportation"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      37520,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/03/Addis-Ababa-City-Motorcycle-and-Electric-Motorcycle-Transportation-Service-Provision-Directive-No.-155-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/13885-addis-ababa-city-motorcycle-and-electric-motorcycle-transpor/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 475941,
+    "sha256": "202e7ce96a23f790f07a323346fa8e60e50dc97957a799b043d6a480b7aff860"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 13885,
+    "path": "/directives/addis-ababa-city-motorcycle-and-electric-motorcycle-transportation-service-provision-directive-no-155-2016/",
+    "featured_media": 13886,
+    "modified": "2025-04-29T00:50:20"
+  },
+  "paths": {
+    "dir": "directives/2024/13885-addis-ababa-city-motorcycle-and-electric-motorcycle-transpor",
+    "pdf": "directives/2024/13885-addis-ababa-city-motorcycle-and-electric-motorcycle-transpor/source.pdf",
+    "metadata": "directives/2024/13885-addis-ababa-city-motorcycle-and-electric-motorcycle-transpor/metadata.json",
+    "text": "directives/2024/13885-addis-ababa-city-motorcycle-and-electric-motorcycle-transpor/text.txt",
+    "content": "directives/2024/13885-addis-ababa-city-motorcycle-and-electric-motorcycle-transpor/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:59.936Z",
+  "content": {
+    "file": "directives/2024/13885-addis-ababa-city-motorcycle-and-electric-motorcycle-transpor/content.txt",
+    "chars": 679
+  }
+}

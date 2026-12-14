@@ -1,0 +1,66 @@
+{
+  "id": 10330,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Channel-2 Finance Administration Applicable to the Health Sector (Directive No. 979/2016)",
+    "am": "ለጤና ዘርፍ ተግባራዊ የሚሆን የቻናል-2 ፋይናንስ አስተዳደር መመሪያ ቁጥር 979/2016"
+  },
+  "document_number": "979/2016",
+  "date": "2024-01-30",
+  "date_ethiopian": "ጥር 21፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/channel-2-finance-administration-applicable-to-the-health-sector-directive-no-979-2016/",
+    "canonical": "https://justice.gov.et/am/directives/channel-2-finance-administration-applicable-to-the-health-sector-directive-no-979-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/01/Channel-2-Finance-Administration-Applicable-to-the-Health-Sector-Directive-No.-979-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Finance & Budgeting",
+      "Health & Safety"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4510,
+      4572,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/01/Channel-2-Finance-Administration-Applicable-to-the-Health-Sector-Directive-No.-979-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10330-channel-2-finance-administration-applicable-to-the-health-se/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 510815,
+    "sha256": "0075ff0dac8dca92f508e26c2e06de181a8c658c5f6f0e45683da721819b150b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10330,
+    "path": "/directives/channel-2-finance-administration-applicable-to-the-health-sector-directive-no-979-2016/",
+    "featured_media": 17964,
+    "modified": "2025-04-04T03:37:42"
+  },
+  "paths": {
+    "dir": "directives/2024/10330-channel-2-finance-administration-applicable-to-the-health-se",
+    "pdf": "directives/2024/10330-channel-2-finance-administration-applicable-to-the-health-se/source.pdf",
+    "metadata": "directives/2024/10330-channel-2-finance-administration-applicable-to-the-health-se/metadata.json",
+    "text": "directives/2024/10330-channel-2-finance-administration-applicable-to-the-health-se/text.txt",
+    "content": "directives/2024/10330-channel-2-finance-administration-applicable-to-the-health-se/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:10.109Z",
+  "content": {
+    "file": "directives/2024/10330-channel-2-finance-administration-applicable-to-the-health-se/content.txt",
+    "chars": 635
+  }
+}

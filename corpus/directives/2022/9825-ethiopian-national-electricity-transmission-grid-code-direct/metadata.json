@@ -1,0 +1,66 @@
+{
+  "id": 9825,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian National Electricity Transmission Grid Code (Directive No. 865/2014)",
+    "am": "የኢትዮጵያ ብሔራዊ ኤሌክትሪክ ማስተላለፊያ ግሪድ ኮድ (መመሪያ ቁጥር 865/2014)"
+  },
+  "document_number": "865/2014",
+  "date": "2022-12-26",
+  "date_ethiopian": "ታኅሣሥ 17፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-national-electricity-transmission-grid-code-directive-no-865-2014/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-national-electricity-transmission-grid-code-directive-no-865-2014/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/12/Ethiopian-National-Electricity-Transmission-Grid-Code-Directive-No.-865-2014-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Administrative Governance",
+      "Energy & Utilities"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      4442,
+      4517,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/12/Ethiopian-National-Electricity-Transmission-Grid-Code-Directive-No.-865-2014-1.pdf",
+    "source": "catalog",
+    "file": "directives/2022/9825-ethiopian-national-electricity-transmission-grid-code-direct/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 3016794,
+    "sha256": "50dbb54825f2276c7c3d016de98da6ba6e1169b27d41253bbe12e77055f90056"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9825,
+    "path": "/directives/ethiopian-national-electricity-transmission-grid-code-directive-no-865-2014/",
+    "featured_media": 31851,
+    "modified": "2025-05-04T22:49:41"
+  },
+  "paths": {
+    "dir": "directives/2022/9825-ethiopian-national-electricity-transmission-grid-code-direct",
+    "pdf": "directives/2022/9825-ethiopian-national-electricity-transmission-grid-code-direct/source.pdf",
+    "metadata": "directives/2022/9825-ethiopian-national-electricity-transmission-grid-code-direct/metadata.json",
+    "text": "directives/2022/9825-ethiopian-national-electricity-transmission-grid-code-direct/text.txt",
+    "content": "directives/2022/9825-ethiopian-national-electricity-transmission-grid-code-direct/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:25.203Z",
+  "content": {
+    "file": "directives/2022/9825-ethiopian-national-electricity-transmission-grid-code-direct/content.txt",
+    "chars": 2746
+  }
+}

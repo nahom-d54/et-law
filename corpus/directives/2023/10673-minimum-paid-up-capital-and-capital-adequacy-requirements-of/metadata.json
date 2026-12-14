@@ -1,0 +1,64 @@
+{
+  "id": 10673,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Minimum Paid-Up Capital and Capital Adequacy Requirements of Microfinance Institutions (Directive No. 949/2023)",
+    "am": "የማይክሮ ፋይናንስ ተቋማት ዝቅተኛ የተከፈለ ካፒታል እና የካፒታል በቂ መስፈርቶች መመሪያ ቁጥር 949/2023"
+  },
+  "document_number": "949/2023",
+  "date": "2023-01-16",
+  "date_ethiopian": "ጥር 8፥ 2015",
+  "ethiopian_year": 2015,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/minimum-paid-up-capital-and-capital-adequacy-requirements-of-microfinance-institutions-directive-no-949-2023/",
+    "canonical": "https://justice.gov.et/am/directives/minimum-paid-up-capital-and-capital-adequacy-requirements-of-microfinance-institutions-directive-no-949-2023/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/01/Minimum-Paid-up-Capital-and-Capital-Adequacy-Requirements-of-Microfinance-Institutions-Directive-No.-949-2023.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Banking Regulations"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "English"
+    ],
+    "ids": [
+      16891,
+      4413,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/01/Minimum-Paid-up-Capital-and-Capital-Adequacy-Requirements-of-Microfinance-Institutions-Directive-No.-949-2023.pdf",
+    "source": "catalog",
+    "file": "directives/2023/10673-minimum-paid-up-capital-and-capital-adequacy-requirements-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 477564,
+    "sha256": "edbcb4058690b8ea0c348e95d145f3aae0bda4c608dcf137a1ced13cca1259be"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10673,
+    "path": "/directives/minimum-paid-up-capital-and-capital-adequacy-requirements-of-microfinance-institutions-directive-no-949-2023/",
+    "featured_media": 33460,
+    "modified": "2025-05-09T09:59:59"
+  },
+  "paths": {
+    "dir": "directives/2023/10673-minimum-paid-up-capital-and-capital-adequacy-requirements-of",
+    "pdf": "directives/2023/10673-minimum-paid-up-capital-and-capital-adequacy-requirements-of/source.pdf",
+    "metadata": "directives/2023/10673-minimum-paid-up-capital-and-capital-adequacy-requirements-of/metadata.json",
+    "text": "directives/2023/10673-minimum-paid-up-capital-and-capital-adequacy-requirements-of/text.txt",
+    "content": "directives/2023/10673-minimum-paid-up-capital-and-capital-adequacy-requirements-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:34:43.149Z",
+  "content": {
+    "file": "directives/2023/10673-minimum-paid-up-capital-and-capital-adequacy-requirements-of/content.txt",
+    "chars": 789
+  }
+}

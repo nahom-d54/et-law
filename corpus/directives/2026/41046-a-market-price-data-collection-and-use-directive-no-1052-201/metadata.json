@@ -1,0 +1,60 @@
+{
+  "id": 41046,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "A Market Price Data Collection and Use Directive",
+    "am": "የገበያ ዋጋ መረጃ አሰባሰብና አጠቃቀም ለመወሰን የወጣ መመሪያ"
+  },
+  "document_number": "Directive NO.1052/2025",
+  "date": "2026-02-02",
+  "date_ethiopian": "መጋቢት 23፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/a-market-price-data-collection-and-use-directive-no-1052-2015/",
+    "canonical": "https://justice.gov.et/am/directives/a-market-price-data-collection-and-use-directive-no-1052-2015/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/02/1052-2017-%E1%8B%A8%E1%8C%88%E1%89%A0%E1%8B%AB-%E1%8B%8B%E1%8C%8B-%E1%88%98%E1%88%A8%E1%8C%83-%E1%8A%A0%E1%88%B0%E1%89%A3%E1%88%B0%E1%89%A5%E1%8A%93-%E1%8A%A0%E1%8C%A0%E1%89%83%E1%89%80%E1%88%9D-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1052-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Markets"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4581,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/02/1052-2017-%E1%8B%A8%E1%8C%88%E1%89%A0%E1%8B%AB-%E1%8B%8B%E1%8C%8B-%E1%88%98%E1%88%A8%E1%8C%83-%E1%8A%A0%E1%88%B0%E1%89%A3%E1%88%B0%E1%89%A5%E1%8A%93-%E1%8A%A0%E1%8C%A0%E1%89%83%E1%89%80%E1%88%9D-%E1%88%88%E1%88%98%E1%8B%88%E1%88%B0%E1%8A%95-%E1%8B%A8%E1%8B%88%E1%8C%A3-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-1052-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/41046-a-market-price-data-collection-and-use-directive-no-1052-201/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 245550,
+    "sha256": "c68679db84d6c96e7c09e8c27a38745b0fd7f972ec0eb17cacbfc785247dade6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 41046,
+    "path": "/directives/a-market-price-data-collection-and-use-directive-no-1052-2015/",
+    "featured_media": 41048,
+    "modified": "2026-02-02T17:11:17"
+  },
+  "paths": {
+    "dir": "directives/2026/41046-a-market-price-data-collection-and-use-directive-no-1052-201",
+    "pdf": "directives/2026/41046-a-market-price-data-collection-and-use-directive-no-1052-201/source.pdf",
+    "metadata": "directives/2026/41046-a-market-price-data-collection-and-use-directive-no-1052-201/metadata.json",
+    "text": "directives/2026/41046-a-market-price-data-collection-and-use-directive-no-1052-201/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:37:09.278Z"
+}

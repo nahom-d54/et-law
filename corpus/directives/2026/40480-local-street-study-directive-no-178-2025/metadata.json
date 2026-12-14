@@ -1,0 +1,66 @@
+{
+  "id": 40480,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Local Street Study Directive",
+    "am": "የውስጥ ለውስጥ መንገድ ጥናት መመሪያ"
+  },
+  "document_number": "Directive No.178/2025",
+  "date": "2026-01-14",
+  "date_ethiopian": "ግንቦት 12፥ 2017",
+  "ethiopian_year": 2017,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/local-street-study-directive-no-178-2025/",
+    "canonical": "https://justice.gov.et/am/directives/local-street-study-directive-no-178-2025/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2026/01/178-2017-%E1%8B%A8%E1%8B%8D%E1%88%B5%E1%8C%A5-%E1%88%88%E1%8B%8D%E1%88%B5%E1%8C%A5-%E1%88%98%E1%8A%95%E1%8C%88%E1%8B%B5-%E1%8C%A5%E1%8A%93%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-178-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Construction",
+      "Construction & Urban Development",
+      "Construction & Urban Planning",
+      "Infrastructure & Construction"
+    ],
+    "regions": [
+      "Addis Ababa"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4430,
+      4560,
+      4551,
+      4771,
+      4537,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2026/01/178-2017-%E1%8B%A8%E1%8B%8D%E1%88%B5%E1%8C%A5-%E1%88%88%E1%8B%8D%E1%88%B5%E1%8C%A5-%E1%88%98%E1%8A%95%E1%8C%88%E1%8B%B5-%E1%8C%A5%E1%8A%93%E1%89%B5-%E1%88%98%E1%88%98%E1%88%AA%E1%8B%AB-%E1%89%81%E1%8C%A5%E1%88%AD-178-2017.pdf",
+    "source": "catalog",
+    "file": "directives/2026/40480-local-street-study-directive-no-178-2025/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1189234,
+    "sha256": "4554cb413bbf58aee3caf741abb8343fcf72f95979c9bb30b8d09c207f0ab406"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 40480,
+    "path": "/directives/local-street-study-directive-no-178-2025/",
+    "featured_media": 40482,
+    "modified": "2026-10-22T12:18:32"
+  },
+  "paths": {
+    "dir": "directives/2026/40480-local-street-study-directive-no-178-2025",
+    "pdf": "directives/2026/40480-local-street-study-directive-no-178-2025/source.pdf",
+    "metadata": "directives/2026/40480-local-street-study-directive-no-178-2025/metadata.json",
+    "text": "directives/2026/40480-local-street-study-directive-no-178-2025/text.txt",
+    "content": null
+  },
+  "fetched_at": "2026-12-14T16:36:55.583Z"
+}

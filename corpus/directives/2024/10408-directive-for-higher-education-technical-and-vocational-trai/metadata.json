@@ -1,0 +1,68 @@
+{
+  "id": 10408,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive for Higher Education, Technical and Vocational Training Monitoring and Control (Directive No. 987/2024)",
+    "am": "የከፍተኛ እና ቴክኒክና ሙያ ትምህርት ስልጠና ተቋማት የክትትልና ቁጥጥር መመሪያ ቁጥር 987/2016"
+  },
+  "document_number": "987/2016",
+  "date": "2024-02-27",
+  "date_ethiopian": "የካቲት 19፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-for-higher-education-technical-and-vocational-training-monitoring-and-control-directive-no-987-2024/",
+    "canonical": "https://justice.gov.et/am/directives/directive-for-higher-education-technical-and-vocational-training-monitoring-and-control-directive-no-987-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/02/Directive-for-Higher-Education-Technical-and-Vocational-Training-Monitoring-and-Control-Directive-No.-987-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Education & Training",
+      "Quality Control & Standards"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4590,
+      5398,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/02/Directive-for-Higher-Education-Technical-and-Vocational-Training-Monitoring-and-Control-Directive-No.-987-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10408-directive-for-higher-education-technical-and-vocational-trai/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1139688,
+    "sha256": "81cde4239dc5e13dd4efa49ae00c898291a8b08d6afc903aad45d9f5c4f1cce6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10408,
+    "path": "/directives/directive-for-higher-education-technical-and-vocational-training-monitoring-and-control-directive-no-987-2024/",
+    "featured_media": 33472,
+    "modified": "2025-05-09T11:42:46"
+  },
+  "paths": {
+    "dir": "directives/2024/10408-directive-for-higher-education-technical-and-vocational-trai",
+    "pdf": "directives/2024/10408-directive-for-higher-education-technical-and-vocational-trai/source.pdf",
+    "metadata": "directives/2024/10408-directive-for-higher-education-technical-and-vocational-trai/metadata.json",
+    "text": "directives/2024/10408-directive-for-higher-education-technical-and-vocational-trai/text.txt",
+    "content": "directives/2024/10408-directive-for-higher-education-technical-and-vocational-trai/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:42.311Z",
+  "content": {
+    "file": "directives/2024/10408-directive-for-higher-education-technical-and-vocational-trai/content.txt",
+    "chars": 401
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "id": 10383,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Directive on How to Account for Change Resulting From Asset Re-valuation or Adjustment Upon and Following the Adoption of International Financial Reporting Standards (Directive No. 985/2024)",
+    "am": "የዓለም አቀፍ የፋይናንስ ሪፖርት ደረጃዎች አተገባበርን ተከትሎ ከሚደረግ የኃብት ትመና ወይም ማስተካከያ የሚገኝ ለውጥ አፈፃፀም (መመሪያ ቁጥር 985/2016)"
+  },
+  "document_number": "985/2016",
+  "date": "2024-02-15",
+  "date_ethiopian": "የካቲት 7፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/directive-on-how-to-account-for-change-resulting-from-asset-re-valuation-or-adjustment-upon-and-following-the-adoption-of-international-financial-reporting-standards-directive-no-985-2024/",
+    "canonical": "https://justice.gov.et/am/directives/directive-on-how-to-account-for-change-resulting-from-asset-re-valuation-or-adjustment-upon-and-following-the-adoption-of-international-financial-reporting-standards-directive-no-985-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/02/Directive-on-How-to-Account-for-Change-Resulting-From-Asset-Re-valuation-or-Adjustment-Upon-and-Following-the-Adoption-of-International-Financial-Reporting-Standards-Directive-No.-985-2024.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Financial Management",
+      "International Finance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic",
+      "English"
+    ],
+    "ids": [
+      4883,
+      4563,
+      4413,
+      4168,
+      4206
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/02/Directive-on-How-to-Account-for-Change-Resulting-From-Asset-Re-valuation-or-Adjustment-Upon-and-Following-the-Adoption-of-International-Financial-Reporting-Standards-Directive-No.-985-2024.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10383-directive-on-how-to-account-for-change-resulting-from-asset/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 551269,
+    "sha256": "b62727789b6b47f6189d784d829fc360c4d94b48610ae5ee1fdaf70df824c61d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10383,
+    "path": "/directives/directive-on-how-to-account-for-change-resulting-from-asset-re-valuation-or-adjustment-upon-and-following-the-adoption-of-international-financial-reporting-standards-directive-no-985-2024/",
+    "featured_media": 33468,
+    "modified": "2025-05-09T11:26:54"
+  },
+  "paths": {
+    "dir": "directives/2024/10383-directive-on-how-to-account-for-change-resulting-from-asset",
+    "pdf": "directives/2024/10383-directive-on-how-to-account-for-change-resulting-from-asset/source.pdf",
+    "metadata": "directives/2024/10383-directive-on-how-to-account-for-change-resulting-from-asset/metadata.json",
+    "text": "directives/2024/10383-directive-on-how-to-account-for-change-resulting-from-asset/text.txt",
+    "content": "directives/2024/10383-directive-on-how-to-account-for-change-resulting-from-asset/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:35:20.965Z",
+  "content": {
+    "file": "directives/2024/10383-directive-on-how-to-account-for-change-resulting-from-asset/content.txt",
+    "chars": 1495
+  }
+}

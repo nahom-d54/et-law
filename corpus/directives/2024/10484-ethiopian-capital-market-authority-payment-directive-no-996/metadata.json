@@ -1,0 +1,64 @@
+{
+  "id": 10484,
+  "type": "directives",
+  "type_label": "Directive",
+  "titles": {
+    "en": "Ethiopian Capital Market Authority Payment Directive No. 996/2016",
+    "am": "የኢትዮጵያ የካፒታል ገበያ ባለስልጣን የክፍያ መመሪያ ቁጥር 996/2016"
+  },
+  "document_number": "996/2016",
+  "date": "2024-03-29",
+  "date_ethiopian": "መጋቢት 20፥ 2016",
+  "ethiopian_year": 2016,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/directives/ethiopian-capital-market-authority-payment-directive-no-996-2016/",
+    "canonical": "https://justice.gov.et/am/directives/ethiopian-capital-market-authority-payment-directive-no-996-2016/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2024/03/Ethiopian-Capital-Market-Authority-Payment-Directive-No.-996-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [],
+    "sectors": [
+      "Corporate Governance"
+    ],
+    "regions": [
+      "Federal"
+    ],
+    "other": [
+      "Amharic"
+    ],
+    "ids": [
+      4770,
+      4413,
+      4168
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2024/03/Ethiopian-Capital-Market-Authority-Payment-Directive-No.-996-2016.pdf",
+    "source": "catalog",
+    "file": "directives/2024/10484-ethiopian-capital-market-authority-payment-directive-no-996/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 170187,
+    "sha256": "e564b299ec354d92779d2806908bc059f93a47820d3b1ea9676a076c658bcf18"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10484,
+    "path": "/directives/ethiopian-capital-market-authority-payment-directive-no-996-2016/",
+    "featured_media": 33872,
+    "modified": "2025-05-11T11:45:46"
+  },
+  "paths": {
+    "dir": "directives/2024/10484-ethiopian-capital-market-authority-payment-directive-no-996",
+    "pdf": "directives/2024/10484-ethiopian-capital-market-authority-payment-directive-no-996/source.pdf",
+    "metadata": "directives/2024/10484-ethiopian-capital-market-authority-payment-directive-no-996/metadata.json",
+    "text": "directives/2024/10484-ethiopian-capital-market-authority-payment-directive-no-996/text.txt",
+    "content": "directives/2024/10484-ethiopian-capital-market-authority-payment-directive-no-996/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:36:00.523Z",
+  "content": {
+    "file": "directives/2024/10484-ethiopian-capital-market-authority-payment-directive-no-996/content.txt",
+    "chars": 261
+  }
+}
