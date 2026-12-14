@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2013/1837-heritage-registration-information-management-and-control-gui/content.txt",
     "chars": 492
-  }
+  },
+  "text_file": "directives/2013/1837-heritage-registration-information-management-and-control-gui/text.txt",
+  "text_chars": 11732,
+  "text_pages": 12,
+  "text_extraction": "ok"
 }

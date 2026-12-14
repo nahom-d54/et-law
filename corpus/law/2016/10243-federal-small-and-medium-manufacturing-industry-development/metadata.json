@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2016/10243-federal-small-and-medium-manufacturing-industry-development/content.txt",
     "chars": 219
-  }
+  },
+  "text_file": "law/2016/10243-federal-small-and-medium-manufacturing-industry-development/text.txt",
+  "text_chars": 20717,
+  "text_pages": 10,
+  "text_extraction": "ok"
 }

@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2013/1711-drug-and-medical-equipment-promotion-directive-no-253-2013/content.txt",
     "chars": 662
-  }
+  },
+  "text_file": "directives/2013/1711-drug-and-medical-equipment-promotion-directive-no-253-2013/text.txt",
+  "text_chars": 30012,
+  "text_pages": 23,
+  "text_extraction": "ok"
 }

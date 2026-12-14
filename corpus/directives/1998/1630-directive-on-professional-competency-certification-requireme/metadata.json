@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/1998/1630-directive-on-professional-competency-certification-requireme/content.txt",
     "chars": 131
-  }
+  },
+  "text_file": "directives/1998/1630-directive-on-professional-competency-certification-requireme/text.txt",
+  "text_chars": 317,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

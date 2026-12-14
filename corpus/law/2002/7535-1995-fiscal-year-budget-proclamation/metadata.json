@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2002/7535-1995-fiscal-year-budget-proclamation/content.txt",
     "chars": 489
-  }
+  },
+  "text_file": "law/2002/7535-1995-fiscal-year-budget-proclamation/text.txt",
+  "text_chars": 213561,
+  "text_pages": 77,
+  "text_extraction": "ok"
 }

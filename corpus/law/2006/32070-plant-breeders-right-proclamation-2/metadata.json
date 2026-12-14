@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2006/32070-plant-breeders-right-proclamation-2/content.txt",
     "chars": 897
-  }
+  },
+  "text_file": "law/2006/32070-plant-breeders-right-proclamation-2/text.txt",
+  "text_chars": 36565,
+  "text_pages": 15,
+  "text_extraction": "ok"
 }

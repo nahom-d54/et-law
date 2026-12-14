@@ -65,5 +65,9 @@
   "content": {
     "file": "law/2011/5999-fiscal-year-federal-government-budget-proclamation-2/content.txt",
     "chars": 496
-  }
+  },
+  "text_file": "law/2011/5999-fiscal-year-federal-government-budget-proclamation-2/text.txt",
+  "text_chars": 2519,
+  "text_pages": 128,
+  "text_extraction": "ok"
 }

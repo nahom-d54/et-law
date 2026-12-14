@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2019/4493-labour-proclamation/content.txt",
     "chars": 1669
-  }
+  },
+  "text_file": "law/2019/4493-labour-proclamation/text.txt",
+  "text_chars": 254745,
+  "text_pages": 103,
+  "text_extraction": "ok"
 }

@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2020/3089-investment-proclamation-4/content.txt",
     "chars": 1701
-  }
+  },
+  "text_file": "law/2020/3089-investment-proclamation-4/text.txt",
+  "text_chars": 94236,
+  "text_pages": 43,
+  "text_extraction": "ok"
 }

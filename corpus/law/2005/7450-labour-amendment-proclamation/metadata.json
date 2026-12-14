@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2005/7450-labour-amendment-proclamation/content.txt",
     "chars": 233
-  }
+  },
+  "text_file": "law/2005/7450-labour-amendment-proclamation/text.txt",
+  "text_chars": 4868,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

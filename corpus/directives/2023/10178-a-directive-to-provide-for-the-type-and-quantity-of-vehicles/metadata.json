@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2023/10178-a-directive-to-provide-for-the-type-and-quantity-of-vehicles/content.txt",
     "chars": 247
-  }
+  },
+  "text_file": "directives/2023/10178-a-directive-to-provide-for-the-type-and-quantity-of-vehicles/text.txt",
+  "text_chars": 43105,
+  "text_pages": 31,
+  "text_extraction": "ok"
 }

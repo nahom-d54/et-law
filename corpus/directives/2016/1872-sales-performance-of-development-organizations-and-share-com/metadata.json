@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2016/1872-sales-performance-of-development-organizations-and-share-com/content.txt",
     "chars": 720
-  }
+  },
+  "text_file": "directives/2016/1872-sales-performance-of-development-organizations-and-share-com/text.txt",
+  "text_chars": 229,
+  "text_pages": 23,
+  "text_extraction": "ok"
 }

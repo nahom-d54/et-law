@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2008/1474-transfer-of-value-added-tax-pretax-payment-and-other-collect/content.txt",
     "chars": 679
-  }
+  },
+  "text_file": "directives/2008/1474-transfer-of-value-added-tax-pretax-payment-and-other-collect/text.txt",
+  "text_chars": 368,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

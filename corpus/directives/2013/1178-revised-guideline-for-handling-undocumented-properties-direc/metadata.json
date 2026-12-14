@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2013/1178-revised-guideline-for-handling-undocumented-properties-direc/content.txt",
     "chars": 1265
-  }
+  },
+  "text_file": "directives/2013/1178-revised-guideline-for-handling-undocumented-properties-direc/text.txt",
+  "text_chars": 511,
+  "text_pages": 31,
+  "text_extraction": "ok"
 }

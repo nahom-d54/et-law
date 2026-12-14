@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2021/11142-requirements-for-persons-with-significant-influence-in-a-ban/content.txt",
     "chars": 842
-  }
+  },
+  "text_file": "directives/2021/11142-requirements-for-persons-with-significant-influence-in-a-ban/text.txt",
+  "text_chars": 21222,
+  "text_pages": 12,
+  "text_extraction": "ok"
 }

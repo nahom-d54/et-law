@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2021/1232-addis-ababa-city-administration-revenue-bureau-employment-gu/content.txt",
     "chars": 393
-  }
+  },
+  "text_file": "directives/2021/1232-addis-ababa-city-administration-revenue-bureau-employment-gu/text.txt",
+  "text_chars": 32691,
+  "text_pages": 30,
+  "text_extraction": "ok"
 }

@@ -65,5 +65,9 @@
   "content": {
     "file": "law/2010/5904-social-health-insurance-proclamation/content.txt",
     "chars": 602
-  }
+  },
+  "text_file": "law/2010/5904-social-health-insurance-proclamation/text.txt",
+  "text_chars": 11996,
+  "text_pages": 6,
+  "text_extraction": "ok"
 }

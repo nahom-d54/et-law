@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2009/8588-public-transport-service-provision-operational-directive-no/content.txt",
     "chars": 1009
-  }
+  },
+  "text_file": "directives/2009/8588-public-transport-service-provision-operational-directive-no/text.txt",
+  "text_chars": 190,
+  "text_pages": 20,
+  "text_extraction": "ok"
 }

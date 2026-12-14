@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2014/5906-toll-roads-proclamation/content.txt",
     "chars": 537
-  }
+  },
+  "text_file": "law/2014/5906-toll-roads-proclamation/text.txt",
+  "text_chars": 12415,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

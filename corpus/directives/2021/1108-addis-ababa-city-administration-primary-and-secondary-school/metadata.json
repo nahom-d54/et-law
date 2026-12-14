@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2021/1108-addis-ababa-city-administration-primary-and-secondary-school/content.txt",
     "chars": 670
-  }
+  },
+  "text_file": "directives/2021/1108-addis-ababa-city-administration-primary-and-secondary-school/text.txt",
+  "text_chars": 18650,
+  "text_pages": 27,
+  "text_extraction": "ok"
 }

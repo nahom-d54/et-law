@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2002/6826-environmental-impact-assessment-proclamation/content.txt",
     "chars": 1303
-  }
+  },
+  "text_file": "law/2002/6826-environmental-impact-assessment-proclamation/text.txt",
+  "text_chars": 37825,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

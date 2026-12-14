@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2016/5068-ethiopian-aircraft-accident-and-incident-investigation-procl/content.txt",
     "chars": 863
-  }
+  },
+  "text_file": "law/2016/5068-ethiopian-aircraft-accident-and-incident-investigation-procl/text.txt",
+  "text_chars": 45324,
+  "text_pages": 22,
+  "text_extraction": "ok"
 }

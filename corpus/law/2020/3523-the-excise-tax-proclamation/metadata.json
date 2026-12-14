@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2020/3523-the-excise-tax-proclamation/content.txt",
     "chars": 946
-  }
+  },
+  "text_file": "law/2020/3523-the-excise-tax-proclamation/text.txt",
+  "text_chars": 750043,
+  "text_pages": 34,
+  "text_extraction": "ok"
 }

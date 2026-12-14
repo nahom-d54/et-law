@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2020/1098-customer-water-service-delivery-directive-no-11-2012/content.txt",
     "chars": 888
-  }
+  },
+  "text_file": "directives/2020/1098-customer-water-service-delivery-directive-no-11-2012/text.txt",
+  "text_chars": 32757,
+  "text_pages": 30,
+  "text_extraction": "ok"
 }

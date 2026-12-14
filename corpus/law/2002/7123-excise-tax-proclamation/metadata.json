@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2002/7123-excise-tax-proclamation/content.txt",
     "chars": 504
-  }
+  },
+  "text_file": "law/2002/7123-excise-tax-proclamation/text.txt",
+  "text_chars": 74396,
+  "text_pages": 15,
+  "text_extraction": "ok"
 }

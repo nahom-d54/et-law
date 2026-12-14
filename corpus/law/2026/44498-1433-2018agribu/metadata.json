@@ -63,5 +63,9 @@
   "content": {
     "file": "law/2026/44498-1433-2018agribu/content.txt",
     "chars": 871
-  }
+  },
+  "text_file": "law/2026/44498-1433-2018agribu/text.txt",
+  "text_chars": 111591,
+  "text_pages": 55,
+  "text_extraction": "ok"
 }

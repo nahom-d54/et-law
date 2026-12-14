@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2011/1489-revised-procedure-for-handling-information-on-illegal-goods/content.txt",
     "chars": 724
-  }
+  },
+  "text_file": "directives/2011/1489-revised-procedure-for-handling-information-on-illegal-goods/text.txt",
+  "text_chars": 283,
+  "text_pages": 15,
+  "text_extraction": "ok"
 }

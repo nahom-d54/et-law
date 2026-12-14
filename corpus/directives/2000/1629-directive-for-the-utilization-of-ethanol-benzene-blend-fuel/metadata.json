@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2000/1629-directive-for-the-utilization-of-ethanol-benzene-blend-fuel/content.txt",
     "chars": 856
-  }
+  },
+  "text_file": "directives/2000/1629-directive-for-the-utilization-of-ethanol-benzene-blend-fuel/text.txt",
+  "text_chars": 208,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

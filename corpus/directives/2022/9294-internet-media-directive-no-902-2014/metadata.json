@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2022/9294-internet-media-directive-no-902-2014/content.txt",
     "chars": 1010
-  }
+  },
+  "text_file": "directives/2022/9294-internet-media-directive-no-902-2014/text.txt",
+  "text_chars": 19104,
+  "text_pages": 17,
+  "text_extraction": "ok"
 }

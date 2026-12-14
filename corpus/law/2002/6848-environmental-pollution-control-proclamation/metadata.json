@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2002/6848-environmental-pollution-control-proclamation/content.txt",
     "chars": 693
-  }
+  },
+  "text_file": "law/2002/6848-environmental-pollution-control-proclamation/text.txt",
+  "text_chars": 39953,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

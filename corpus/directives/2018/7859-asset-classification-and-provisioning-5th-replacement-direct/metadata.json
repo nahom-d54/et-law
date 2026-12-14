@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2018/7859-asset-classification-and-provisioning-5th-replacement-direct/content.txt",
     "chars": 1022
-  }
+  },
+  "text_file": "directives/2018/7859-asset-classification-and-provisioning-5th-replacement-direct/text.txt",
+  "text_chars": 38460,
+  "text_pages": 20,
+  "text_extraction": "ok"
 }

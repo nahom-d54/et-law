@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1990/8038-stamp-duty-proclamation/content.txt",
     "chars": 377
-  }
+  },
+  "text_file": "law/1990/8038-stamp-duty-proclamation/text.txt",
+  "text_chars": 27462,
+  "text_pages": 7,
+  "text_extraction": "ok"
 }

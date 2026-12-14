@@ -53,5 +53,9 @@
     "text": "law/2000/8938-amended-family-law-proclamation/text.txt",
     "content": "law/2000/8938-amended-family-law-proclamation/content.txt"
   },
-  "fetched_at": "2026-12-14T15:56:23.532Z"
+  "fetched_at": "2026-12-14T15:56:23.532Z",
+  "text_file": "law/2000/8938-amended-family-law-proclamation/text.txt",
+  "text_chars": 141974,
+  "text_pages": 99,
+  "text_extraction": "ok"
 }

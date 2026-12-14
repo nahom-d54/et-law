@@ -1,0 +1,1050 @@
+Quality of Service
+Standards for Grid Supply
+(Directive No. 421/2020)
+September 1, 2019
+የኢትዮጵያ የኢነርጂ ባለስልጣን
+Ethiopian Energy Authority
+Table of contents
+Chapter
+Abrevations
+Executive Summary
+PART ONE
+l.　　　General Provisions
+2.　　Introduction
+PART TWO
+2.　　Quality of Supply to Customers
+2.1　Conditions for Supp看y, Disconnection and Reconnection
+2.2　　License Ob獲igation to Meet Request for New Connection
+2.3　　　RefiISal of Service
+2.4　　Notice of Disconnection of Supply
+2.5　　Metering and Billing
+2・6　　Account and Meter Queries, Disputed Bills
+2.7　　Payment Locations
+2.8　　Conditions for Disconnection of Service
+2.9　　Prohibition of Disconnection of Service
+2.10　　Notice of Disconnection
+2.11　Reconnection ofElectricity Supply
+2・12　Restoring Supply Following Distribution System Failure
+2.13　Re§POn§e tO Customer Complaints
+2・14　QuaIity ofTeIephone Call Services
+2.15　FaultReportingProcess
+2・16　Making and Keeping Appointments
+2.17　Information for Credit Meter Customer§
+2.18　In重brmation重br Prepayment Meter Customers
+PART THREE
+3.　　QuaIity of Electricity Supply
+3.1　VoltageQuality
+3.2　Interruptions and Outages
+PART FOUR
+4.　　Quality of Service by Licensees
+4. 1　　Generation Licensee
+4.2　　Transmission Sy§tem
+4.3　　Distribution System
+PART FIVE
+5.　　　Mea§urement Of Customer Satisfaction
+PART SIX:
+6. Administrative penalty for non-COmPIiance to customer service quaIity standard
+PART SEVEN
+7.　　　Final Provision§
+7. 1　Liability
+7.2　　Performance Report, Assessment and Publication
+7.3　　Coming Into Force of Directive
+Tables
+Table 4-l. Standards for Voltage Harmonics
+Table 4-2・ Indices for Distr竺On SツタPe血man笠Onitoring
+4/0
+7　0
+1
+l　重罪∥○○∥∥
+H　1 21 213　14主1 51 51 61 61 6　1 7事7　131う1312〔誓言1 6事7。1 7-20/20∵22　　22、言告、挙29之9誓. -1 61 9
+-　　　○　　　○　　　-　　-
+SegaP
+
+Appendices. Perfomance Monitoring Criteria - Supply Reliability
+Appendix l. Gneration Sy§tem Benchmarks
+Appendix 2. Transmission System Benchmarks
+Appendix 3. Distribution System Benchmarks
+Appendix 4. Minimum mandatory servic standards
+Abbreviations
+ASAI Average Service Availability Index
+ASIDI Average System Interruption Duration Index
+CAIDI Customer Average Interruption Duration Index
+CAIFI Customer Average Interruption Frequency Index
+EEU Ethiopian Electric Utildy
+ENDGC Ethiopian National Distribution Grid code
+ENTGC Ethiopian National Transmission Grid code
+HV High Voltage
+Hz He巾Z
+IEC Intemational Electro-teChnical Commission
+kV Kilo volt
+LV Low Voltage
+MAIFI Momentary Average Interruption Frequency Index
+MV Medium Voltage
+MW Megawatt
+MWh M egaw att-hour
+SAIDI System Average Interruption Duration Index
+SAIFI System Average Intemption Frequency Index
+V Vo lt
+
+Executive Summary
+This Qualfty of Electricity Service docunent is aimed at updating the current one on Electrici少Sb高ees Q“ali少
+S履ZnCねrds Directive No・ 2#006, and in doing so, bring it in line with best regulatory and industry practice. From the
+best regulatory perspective, the overall quality of electricity to customers can be analysed from the following
+dimensions:
+上∴Quality of Service to Customers;
+ii. Quality ofElectricity Supply;
+暗　Continuity of Supply: IntemlPtions and Outages;
+iv. Quality ofSupply from Licensees;
+The Q〃a砂q/Service !o Ct‘S/Ome′買efers to the non-teChnical aspect ofpower supply. It deals with the I切論onsh毒
+between deensees ond c"Sめme胤The Q〃a砂qrEhciric砂S型や少refers to the technicaI aspect ofpower supply anq
+COVerS issues relating to the quality of the voltage waveform, aS Well as factors affecting continuity of supply (i.e.
+interruptions and outages)" Power quality can also be affected by the source of supply. It is therefore imperative that the
+technical perfomance ofthe sources of supply from the following licensees is examined:
+Generation ;
+Transmi ss ion ;
+Distribution and Sale;
+this document has been structured to address the relevant issues relating to the following main areasI of quaIity毒f
+e看ectrici吋§eⅣice:　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　　(
+a. Quality ofService to Customers;
+b. Technical Quality of Electricity Sxpply;
+C・ Intermptions狐d Outages;
+d. Quality ofSupply from Licensees;
+e"　Administrative penalty for non-COmPliance to customer service quality standard
+く.:㍉高
+Regarding Quality of Service to Customers, the report specifically covers the following customer service issu9S,
+among others:
+i. Conditions for Supply, Disconnection and Recomection;
+ii. Licensee obligation to meet new comection request;
+iii. Changes in Installation;
+iv, Refusal ofService;
+V. Metering and Bi11ing;
+Vi, Account and Meter Queries, and Disputed Bills;
+Vii. Late Payment;
+Viii. Discomection of Service and Notice ofDiscomection;
+ix. Recormection of Supply;
+X. Response to Customer Complaints;
+Xi. Quality ofTelephone Call Services;
+Xii. Fault Reporting;
+On Technical Quality of Electricity Supply, this docunent examines the following issues relating to the quality of the
+VOltage wav抄rm and how they a餓3Ct POWer quality:
+i. Frequency Excursions;
+ii. Supply Voltage;
+iii. Voltage Flicker;
+iv. Voltage Unbalance;
+V. Voltage Hamonics;
+In examining power quality, it is important to note that lack of continurty of service or interruptions to supply can
+result in outages to consumers. This docum6nt therefore discusses the consequences ofpkemed and 2/即fanned oa偽Zges,
+and highlights the need for licensees to endeavour to keep su
+多乃なでつ
+Ply interruptions to anわsolute minimum.
+「
+易
+「
+亡
+亡
+口
+
+Conceming the last dimension of electricity quality, the docunent examines the Quality of Supply from the licensees.
+For Generation Licensees, it is important that they install generating units which are capable of remaining synchronised
+for frequency changes as specified in the East African Intercomection Code, by ensuring continuous operation when
+the frequency changes from 50 Hz+3% to 50 Hz - 5% (i.e. 47.50 Hz - 5 1.50 Hz). To ensure high plant availability and
+minimum level of outages from generators, it is important that the Authority monitors the operating perfemance of the
+POWer Plant by looking at Plant Availability, Plamed and Forced Outages, amOng Others.
+Regarding the Transmission System’the operating voltage should be kept within ±1 0% of the nominal voltage and the
+Authordy shall use the following indicators to monitor the億ansmission licensee’s quality of service delivery.
+a. System
+b. 1 unavailabildy Index2;
+C. System Unplamed Unavailability Index3;
+d. Transmission System Availability4.
+P lanned
+Regarding quality of service delivery from the distribution segment, the aim is to reduce the nuisance associated with
+霊蕊器謹書蕊詩誌宝器豊嵩灘霊詩法霊盤. the Authority to
+Plamed outages are those which are due to scheduled maintenance
+2.Defined as the sum ofa11 transmission circuits and number ofhours in a given period in each circuit, Which experiences plamed
+Outage, divided by the product oftotal number ofcircuits in the system and number ofhours in a given period. This value shouId
+Vary between 2% and 8%.
+3.This value should vary between O.1% and l%.
+4. should be greater than 90%
+5.cAIFI is the inverse or the reciprocal ofCustomer Interrupted per Interruption Index
+monitoring or Quality of Service purposes,One Ofthe indices is u§ed b
+6 AIso called the ServlCe Rellab111薯S三
+/////’
+II). Therefore for perfomance
+
+PART ONE
+l. General Provisions
+l.1 Issuing Authority
+This Directive is issued by the Ethiopian Energy Authority (hereafter referred as the ``Authority”) pursuant to血e
+authority vested in it by Article 40(2) ofthe Energy Proclamation No. 8 10/2013.
+1.2 Short Title
+This Directive may be cited as the ``Ethiopian Electricity Services Quality Standards Directive No-一-〇一/20 19”.
+1.3 Definitions
+l・3.1 Words and phrases used in this Directive shall have the meaning and application given to them in the
+Proclamation No. 8 1 0/2013, Electricdy Regulations No. 447/20 1 8, and Directives issued there under.
+1.3.2 In this Directive, unless the context requires otherwise, the following meanings shall apply:
+1・3.2.1 “Availability Factor”‥ the ratio of installed plant capacity (MW) multiplied by 8760 hours less total amual
+unserved energy due to all planned and forced intem岬tions (MWh), tO the installed plant capacity (MW) multiplied by
+8760hoⅢS;
+1.3.2・2 ``Complaints Handling Proced叫re: a PrOCedure that is implemented by a Licensee so as to a11ow customers to
+register complaints relating to the perfemance of the Licensee, and describes how Licensees shall respond to
+COmPlaints received from customers;
+1.3.2・3 “Day”: an O飾cial working day;
+1.3.2.4負Forced Intemption,,: an intemption encountered when the supply system or a component of it, is taken out of
+Service immediately・ either automatically or as soon as switching operations are perfomed as a result of emergeney
+COnditions, Or human error or by the ma胤nctioning of equipment.
+1・3.2.5 “Forced Outage Factor”: the ratio of armual unserved energy due to forced intemption (MWh) to the installed
+Plant capacity (MW) multiplied by 8760 hours;
+l. 3.2.6 “Dependable Capacity”: the ratio of the actual available capacity in MW to the design capacity (name plate
+rating) inMW;
+1.3.2.7 “Network”: Shall mean the transmission or distribution lines, all associated equipment and accessories of any
+Licensee;
+1.3.2.8 “Planned Intemption,’: an intemption that occurs when a component of the supply system is deliberately taken
+Out Of service by the Licensee at a selected time, uSually for the purpose of construction, PreVentative, rOutine
+maintenance or repalr;
+1.3.2・9 “Plamed Outage Factor’’: the ratio of amual unserved energy (MWh) due to planned intemption that genera11y
+invoIves an overhaul work, either on a unit or component, to the installed plant capacity (MW) multiplied by 8760`
+hours;
+1.3.2.10 “Service Qualdy Standards: a Set Of parameters and their corresponding values that are used to evaluate the
+adequacy ofthe level ofelectricity services provided by a Licensee;
+孝でr十　_.-二二
+l’易/
+421/2020
+「
+1.3・2.1 1 “Voltage Flicker,,: Refers to an increase or decrease in voltage over a short duration7 oftime which is usua11y
+associated with fluctuation load, and su飾cient in duration to allow a visual observation of a change in elec正c light
+SOurCe intensity. Quantitatively, it is expressed as a percentage change in voltage over nominal;
+1.3.2.12 “Voltage Hamonic,,: Voltage hamonic create telecommunication interference and thermal heating in
+transfomers and if not controlled, Can CauSe SOlid state equlPment tO malrfunction and create over-VOltage due to
+l・3.2.13当orce majeure’’causes beyond the reasonable controI of and without the fault or negligence of the licensee
+Claiming force m年ieure. It sha11 include failure or interruption of the company activities due to causes beyond the
+licensee,s control, including acts of God, WarS, Sabotage, riots, hu正canes and another actions of the elements, Civil
+disturbances and strikes.
+1.4 0bjective
+The objective ofthis Directive is to detemine the quality standards of electricity services that are provided by a
+Licensee in Ethiopia.
+易〆多/’
+Technically, VOltage flicker is measured by the flicker severity. Sho巾tem flicker severity in networks at operating voltages less
+than or equal to 132 kV should be l.0. This corresponds to flicker perceivable by 50% ofthe
+incandescent lamp. The compatibility level for long-tem flicker severity in networks at oper
+kV should be O.8.
+ulation when rcading wi血a 60W
+VOltages less than or equal to 132
+
+PART TWO
+2. Quality of Service to Customers
+2.1 Conditions for Supp看y, Disconnection and Reconnection
+2・1・1 New Supp賞y, Improving or Relocation of Existing Supply
+l. When requested to, the Licensee shall provide a power supply to a new customer or improve or relocate the existing
+POWer SuPPly installations of an existing customer, Within the following prescribed times:
+a) 5 working days for single phase, Where existing infrastructure can be used;
+b) 1 5 working days for three phases, Where existing infrastructure can be used;
+C) Within two months where LV network extensions are required and within three months where MV network
+extensions are required;
+d) ifnew networks have to be installed or if HV extensions are required, the period for providing the supply
+Shall be negotiated between the Customer and the Licensee.
+e) Notwithstanding the above standards, the licensee is not liable for not connecting the customer for reasons due to
+force majeure.
+2. Notwithstanding the provision ofArticle 2. l. 1(1), the Licensee and the customer may negotiate an extended period
+Of time to accommodate the delivery of equipment from manufacturers;
+3. An accessible, PrOteCted, and satisfactory location on the Customer’s premises shall be provided by the Customer,
+unless the Licensee elects to install meters on poles or other locations controlled by the Licensee;
+4. All pipes, Wires and devices on the Licensee’s side ofthe point of delivery wi11 be fumished, installed and maintained
+by and at the expense ofthe Licensee, eXCePt SuCh Customer wiring and devices, aS may be required by the tems ofany
+SuPPlemental agreements between the Licensee and the Customer;
+5. The Licensee may request the Customer to cover the cost of equipment including electric poles, Cables or other
+required equipment for his comection. In that case, any eXtra Or eXCeSS amO皿t, PrOVided by the Customer shall be
+refunded in tems of energy consumption.
+2.2　Licensee Obligations to Meet Request for New Connection
+l. Where a new or existing customer requests a new supply or improvement to his supply or relocation ofhis supply
+lines and associated equipment, aS the case may be, the Licensee shall provide an estimate of appropriate charges
+Within5 days.
+2. Upon acceptance ofthe quotation and making the minimum payment, the Licensee shall make an appointment with
+the Customer to fit a meter and comect the Customer within the period stipulated in Article 2. 1. l , PrOVided that:
+a. The customer has submi請ed an application for electricity supply in a format required by the Licensee as
+approved by the Authority;
+b. The customer has provided the Licensee with acceptable iden砥cation and all information necessary to
+enable the Licensee to arrange the provision of supply to the address specified by the customer;
+C. The customer has paid the Licensee all charges for the supply of electricdy as approved by the Authority;
+3. Upon comecting a new premise, the Licensee shall provide a contract or a supply agreement to the customer, With
+its tems and conditions of supply approved by the Authority;
+d" If service is not provided, the Licensee shall promptly and automatically reftmd the customer,s deposit
+Plus accrued interests (7%) on the balance if any, in excess to the charges paid for the service applied for.,
+巧み〆/
+8
+○○
+「
+「
+「
+目
+口
+
+2.2.1 Changes in Instal獲ation
+Prior to the Customer making any material changes or modifications in his爪er facilities that would substantially alter
+the elec正c requirements for the class of service of the premises, the customer shall consult with the Licensee to
+ascertain the effect, if any, Of the proposed changes on the Licensee’s facilities or on the Licensee,s ability to serve the
+Customer, s additional electric requirements.
+2.2.2　Temporary Service
+Where service is to be used at an installation for a limited period and such installation is not pemanent in nature, the
+use ofthe service sha11 be classified as temporary. In such cases, the customer may be required to pay to the Licensee
+the cost ofthe facilities required to provide service, aS Well as the cost ofcomection and discomection of service.
+2.3　RefuSal ofService
+l. A Licensee may refuse to supply an applicant until the applicant has met a11 the requirements with regard to the
+Service applied for;
+2. A Licensee may decline to provide the service under any ofthe following conditions:
+a・ Ifthe applicant’s facilities are inadequate. This implies that the licensee shall not be compelled to commence or
+to continue to give a supply to any customer unless he is reasonably satisfied that each part of the customer’s
+installation is so constructed, installed and used, SO far as is reasonably practicable, aS tO PreVent danger and
+not to cause undue interference with licensees’systems or with the supply to others;
+b. The person requesting the service owes the Licensee a delinquent amount for any Licensee services previously
+ProVided, Whether to the same or di節erent premises ; Or
+C. Insure that customer installation is not done by competent professional Certified by the Authority.
+3. Ifthe Licensee refuses to provide service as specified herein, the person requesting such service shall be infomed
+immediately of the reason for the refusal and the actions to be taken by the Customer for the Licensee to ful別I the
+request;
+4. The applicant may file a complaint with the Authority appealing the Licensee,s decision regarding the refusal of
+2.4　Notice ofDiscontinuance ofSupply
+2.4. 1　Where the Licensee requires interrupting sxpply to carry out plamed maintenance or other plamed activities on
+the network or there is discontinuance of supply, the Licensee shall give notice not less than 48 hours to
+CuStOmerS tO be affected by the discontinuance.
+2.4.2　The notice shall be either in the fom of letter or advertisements through:
+O Widely disseminated newspaper;
+. Radio and Television spot notice at least twice per a day for two consecutive days;
+●　Public notice posting in and around the vicinity ofthe discontinuance area;
+・ All ofthe above methods;
+2.5　Metering and Billing
+2.5.1 Frequency of Meter Reading
+1. Post paid Customers sha11 have their meter read at least once in a month;
+2. The licensee is required to physically inspect the meters at regular intervals, at least once血every six mon血s, to
+avoid or minimise electricity theft and ensure that billing is done based on actual energy cousu皿ption.
+2.5.2 Meter Requirements
+l. All electricity sold by the Licensee shall be charged for by meter measurements or by a flat mon血Iy a血O皿t;
+2. Unless otherwise authorized by the Authority, eaCh Licensee shall provide, insta11 and continue to oⅥ孤独d ma壷Ein
+a11 meters necessary
+〇日〃
+for measurement of eleicity deliverd to its customers;
+
+3. The licensee sha11 install electricity consumption meter that meet all requirements regarding metering perfomance
+and accuracy set in the national distribution grid code.
+3　　The licensee shall a11ow customers to choose between prepaid and post-Paid meter before such installations.
+4　　Without prg担dice to the provision in \ in case the licensee camot supply the choice of the customer, the
+CuStOmer may have to either wait until the License can offer the preferred choice or be supplied with the available
+meter type.
+6. Each Licensee sha11 keep a record of all its meters showing the Customer,s names and address.
+2・5.3 Meter Tests and Inspection
+l. Electricity consumption meters shall be calibrated according to the appropriate load accuracy prior to their
+installation in customers, premises, and recalibrated once every five years thereafter.
+2. Each Licensee sha11 upon request of a customer・ PrOVide for a test of the accuracy of the meter serving that
+CuStOmer;
+3. The Licensee shall infom the customer of the time and place of the test and allow the customer or his or her
+authorized representative, tO be present if the Customer so wishes;
+4. The customer shall be properly infomed ofthe result ofany test on his爪er meter;
+5. If the meter accuracy is found to be outside the declared limits specified in the supply agreemen弧atidhal
+distribution grid code to either the customer,s or the Licensee,s disadvantage, any fee charged for a meter test shall
+be refunded to the customer;
+6. The record of each test made shall show the iden舶cation nunber and contents ofthe meter, the standard meter and
+Other measuring devices used’the date and kind of test made, the person who perfemed the test, the error or
+PerCentage Of accuracy, and su餓cient data to allow verification of all calculations.
+7. The Licensee shall provide the means to read, tO億ansfer or refund, aS apPrOPriate, the amount of unexpended
+Credit due to a customer when a prepayment meter is replaced or removed as a result offaulty meters;
+8. The Licensee sha11 have the right to inspect a meter at the customer,s premises iftampermg Or theft is detected or
+SuSPeCted. Theft of electricity or meter tampering may be ascertained by studying the purchase pattems of the
+CuStOmer;
+9. Where reasonable but皿SuCCeSS餌attempts have been made to gain access to a meter, the Licensee may call and
+ask the customer for further enqulrleS Or VerHication.
+10. Where reasonable but unsuccess餌attempts to gain access to a meter have been ver脆ed with valid justificatipn,
+the Licensee may discomect the sapply after having delivered a written waming to the customer.
+2.5.4　Bill Content for Credit Meter Customers
+l. Unless otherwise agreed, all electricity bi11s for the supply ofelectricity shall be issued in the name ofthe customer;
+2. The Licensee shall exercise all reasonable means to ensure accurate computation ofall monthly service billings;
+3. Bi11s for electricity service shall be delivered to the address of the customer monthly, unless otherwise agreed by
+the customer and Licensee or unless service is rendered for a period less than one month;
+4. Bills shall be prepared as promptly as possible following the reading ofmeters, Or Shall be based on a flat monthly
+amount if the monthly amount is determined;
+5・ Billing may be based on pro rata estimates which shall be settled amually according to the actual figures;
+6. A customer’s bill shall clearly consist ofthe following infomation:
+a. the date ofthe previous meter reading;
+b. the date ofthe current meter reading;
+〃I
+「
+「
+
+d the applicable tariffclass and rate
+e・ the cost ofthe electricity consumed during the period covered by the bill;
+f. the outstanding balance, ifapplicable;
+g. any other amounts charged and a description ofwhat the changes are for;
+h. the total anount payable;
+i. the latest date by which the account is to be paid in order to avoid penalties;
+j, Contact details ofthe service provider’s customer service centers ;
+k. Name of consuner, aCCOunt and meter number;
+I. Acceptable methods ofpayment, OPening hours, etC.
+m. Contact infomation ofthe regulatory body in case they want to complain.
+2.6　Account and Meter Queries, Disputed Bi獲ls
+2.6.1 Account Query
+a) A licensee should respond to an account query from a customer within 5 working days, if the query was made in
+Writing. To ensure that this is complied with, the licensee must record the receipt date of the account query, aS Well as
+the licensee’s response date.
+b) Failure to do so as stated under 2.6.1(a) will require that the Licensee must provide a justified duly signed written
+letter to the customer immediately.
+2.6.2 Disputed Bills
+l. Where there is a dispute between the Customer and the Licensee regarding the bill or any relevant issue, the
+Licensee shall respond to that enquiry within 5 working days and make an investigation, and report the results
+in writing to the Customer;
+2. Where the dispute is not resoIved, the Licensee shall infom the Customer of the complaint procedures of the
+Authority, aS PrOVided in this Directive or any other directive;
+3. The Customer shall not pay the disputed portion of the bi11 which exceeds the amount of the Customer’s
+average usage for the billing period at current rates, until the resolution ofthe dispute.
+4. The Licensee must accept the payment of the customer which amounts to the customer usage average皿til the
+dispute portion ofthe bill is resoIved.
+2.6.3　Responding to Meter Queries
+l. Where a customer requests the Licensee about the accuracy of his meter, the Licensee shall, Within lO days,
+investigate and prove that the meter functions properly or replace with a properly ftmctioning meter if proven
+that the existing meter is faulty;
+2. In the event that a test on the meter proves that the meter is accurate, the cost ofthe test would be charged to
+the customer;
+3. Ifhowever, the meter is found to be inaccurate with respect to the declared and acceptable limits in血e supply
+agreement, the cost ofthe test shall be al)SO巾ed by the licensee;
+2.6.4 Bill Adjustment
+l. Ifa meter test reveals a meter accuracy to be outside the allowable limits specified in血e supply agreement,血e
+Licensee shall correct previous readings consistent with the inaccuracy found in the meter for the period血at
+has revealed unusual consumption by the Customer;
+2. Ifa meter is found not to register for any period oftime, the Licensee may make a charge for units used but not
+metered or make a reftmd for units not used during that period of time, based on consunption pattems by血e
+same Customer at the same location.
+2.7 Payment Locations
+The Licensee shall ensure that, Wherever practical, facilities are provided within or
+a餓〕rd Customers, a reaSOnable
+/(
+to pay their ac
+cIose to Customers
+ounts and to resoIve accot queries.
+Premises areas to
+
+2.8 Conditions for Disconnection of Service
+Before discomection, the licensee sha11 ensure that the following conditions have been fulfilled:
+1 "　　The licensee has given a written waming to the customer of at least sevch working days that electricity
+SuPPly shall be discomected ifpayment is not made within the pdyment period;
+2.　Ifpossible’the licensee should request for a direct contact with the customer before血e discomection;
+3.　The Licensee may discormect the customer for any ofthe following reasons:
+i. Failure to comply with the tems and conditions ofthe contract or supply agreement;
+ii. The customer has not paid the amount correctly billed to his address by the relevant date provided that:
+4.　The relevantpの′ment Cねte is clearly shown on the bi11;
+5.　The relevant payment date is at least 21 days from the date ofdelivery ofthe bi11 to the supply address or a
+delivery address provided by血e customer, Which is acceptable to the Licensee;
+6.　The payment date has not been superseded by a subsequent payment date issued to the same customer at
+the same supply address;
+7.　The Licensee has clearly verified in its record that the bi11 has not been paid;
+8.　The Licensee has given a written waning to the customer that the electricity supply shall be discomected
+ifpayment is not made within the payment period’and the customer has not responded to the le請er;
+9.　The customer has violated the Licensee rules pertaining to the use of service in a mamer which interferes
+With the service of others or the operation of sub-Standard equipment, if a reasonable attempt has been
+made to notify the customer and the customer is provided with.a reasonable oppo両肌ity to remedy the
+Situation;
+1 0. The customer has tampered with or has by-PaSSed the Licensee’s rieter or equipment;
+1 1.　Without prejudice to the provisions ofthis Directive, the Licensee may discomect a Customer’s electricity
+SuPPly in the following manner:
+i・ Without notice, Where the Customer is comected to the Licensee’s network illegally;
+ii. Without notice, Where the Licensee considers a Customer’s installation to be dangerous to the health
+and or integrity ofthe network and/or the quality of supply to other Customers ;
+iii. Where, due to狐y aCt Of omission ofa Customer, a meter located in his premises is inaccessible to be
+read for a period oftwo consecutive bills ; PrOVided that the Licensee gives to the Customer a written
+Waming that unless he provides access by a given date’electricity supply to the Customer shall be
+discomected ;
+2.9　Prohibition ofDisconnection ofService
+l・ The licensee shall not discomect a customer for non-Payment On Weekends or on public holidays and in
+Premises where there is particular events as listed here; OngOmg Wedding・.reCently delivered child・ bed fast
+Patient supported by electricity as in sub Article 4 below and ongoing mouning for a dead person;
+2. The Licensee sha11 not discomect a Customer for electricity non-Payment Where:
+a. The Customer has entered into payment arrangement with the Licensee and payments are being made in
+accordance with the arrangement;
+b. The Customer has made a complaint conceming the unpaid bi11 in accordance with the Licensee or the
+Authority complaint procedure and the complaint remains uuresoIved;　　　　　　　　　　　’
+3. The Licensee shall not disconnect electricity supply to any premises where a life support machine is in use.
+Provided that the customer has not脆ed the licensee血at the life support machine is in use.
+4. The Licensee shall not carry out disconnections if payment points and a recomection service are not available
+during the next 24 hours;
+2.10 Notice of Disconnection
+Whenever the Licensee discomects electricity supply to a Customer’s premises, the Licensee shal=eave a writteri
+notice of discomection advising the Customer of the following:
+a. The date and time ofdiscomection;
+b. The reason for discomection;
+C. The actions to be taken by the Customer to have the electricity supply recomected;
+d. The contact address andber ofthe Licensee.
+12
+("
+
+2.11Reconnection of Electricity Supp量y
+The Licensee sha11 recomect electricity supply to the Customer in the following circunstances:
+1. Whenever a Customer, discomected for non-Payment Of electricity bill, PayS all the Licensee,s charges or enters
+into an acceptable payment arrangement with the Licensee;
+2・ Where a customer has been discomected for default in consunption bill payment, the Licensee shall recomect the
+SuPPly within 24 hours after the customer has e餓3cted payment of owed invoices and service changes.
+3. Whenever a Customer, discomected for theft of electricity or for illegal comection to the Licensee,s network,
+rectifies his electricity supply arrangements to the satisfaction of the Licensee and pays all charges owed to the
+Licensee or enters into an acceptable payment arrangement to pay the charges.
+4. Whenever a Customer discomected for the reason under this Directive’reCtifies血e problem associated with the
+installation’and the installation is certified by an authorized person in accordance with the Licensee,s
+requirements;
+5・ Whenever a Customer’discomected for failure to provide access to the meter in his premises, PrOVides access or
+makes reasonable access arrangements and pays necessary recomection fbe;
+6・ Recomections shall be effected as promptly as possible, but not later than the first working day after the account
+has been settled satisfactorily and the recomection fee has been paid.
+2・12 Restoring Supply Fo獲Iowing Distribution System
+Fai萱ure
+l・ Where the supply to a customer is discontinued as a result of a failure ofthe distribution system, the Licensee
+Sha11 restore supply within 2 hours;
+2. The time limit prescribed in Article 2.12(1) ofthis Directive shall only apply ifthe Licensee is made aware of
+the supply intemlPtion.
+2.13 Response to Customer Complaints
+To ensure delivery of e飾cient service to its customers, the licensee is required to respond to all written complaints in
+accordance with the complaints procedure described below. In order to ensure compliance, the licensee is required to
+record the date ofreceipt of customer,s complaint, aS Well as the date of licensee’s response.
+2.13・1 Customer CompIaints HandIing Procedure
+1. The Licensee shall implement a Complaints Handling Procedure that allows customers to register complaints
+relating to the Service Quality Standards of the Licensee and that describes how Licensees shall respond to
+COmPlaints received from customers.
+2. The Complaints Handling Procedure shall include the provision that the Licensee will register all complaints and
+respond to all complaints within 10 days. The Licensee shall therefore keep a record of all complaints that shall
+indicate the nane and address ofthe complainant, the date and nature of血e complaint and its disposition.
+3. Licensees shall send a copy ofthe Complaints Handling Procedure and all revisions thereafter to血e Authority. A
+COPy Ofthe Complaints Handling Procedure, uPOn requeSt, Shall be freely given to any customer ofthe Licensee.
+4. The Licensee shall publicise the existence of the Complaints Handling Procedure and revisions瓜ereof The
+Licensee shall report to the Authority’the method by which it has publicised the Complaints Handling Procedure
+and the nunber ofcopies ofthe Procedure血at are given to customers upon request.
+5. The Authority may investigate complaints made by customers of the Licensee provided血at血e customer has first
+PreSented his爪er complaint to the Licensee and is not satisfied with the response given by血e Licensee or where
+the Licensee has failed to respond within the prescribed period.
+6. The Licensee’s Complaints Procedure shall indicate that customers have the right to complain to血e Au血ority or
+bodies authorised by the Authority, if they consider that the response by the Licensee to血eir complaint is
+unsatisfactory.
+2.13.2 Record of Complaints
+l. The Licensee shall keep records of all complaints and shall prepare and submit amunl complaint狐al輝is r甲o]1勘
+血e Authority;
+2. The Autho殉五ay prepare an at suitable for血e complain
+
+2.13.3 Complaints Procedure
+The Complaints Procedure shall be prepared by the Licensee within 6 months of the date of the issumg Of a Licence or
+Ofthis Directive, Whichever is the latest;
+2.14 QuaIity of Telephone CalI Services
+In order to ensure quick response to customer requests, the licensee is required to provide its customers with telephone
+Call services. The call system must ensure that it can o節er call services for emergencies, and services for interruption
+requests and general complaints’aS Well as those related to contract management.
+2.14.1 Quality ofCall Centre
+で】 Average waiting time max 120 seconds.
+b"　Telephone availabildy (at least) 95% ofthe time
+C. Percentage ofUnanswered calls 5% ofcalls.
+d. Call Centre Opening Hours 24血s./day.
+2.15 Fault Reporting Process
+l. The Licensee shall provide a facility for Customers to report intemptions during nomal o飾ce hours and a 24-hour
+telephone service to receive reports of interruptions and emergencies;
+2. The Licensee shall request and record the following infomation from a Customer reporting a fault:
+a. the Customer-s name;
+b. physical address and telephone number (if any);
+C. the nature ofthe fault;
+2.16 Making and Keeping Appointments　　　　,
+1. If a customer requests that the Libensee visit the customer’s property in -cbmection with the supply of electricity
+Or Other services covered, the Licensee shall:
+i. offer an appointment;
+ii. Carry out the necessary task by keeping that appointment;
+2・ Ifthe Licensee has to change the appoin血ent, then the Licensee shall notfty血e customer ofthe change ofthat
+appointment, at least one working day in advance. However the Licensee camot change the appoin血ent more than
+3. If the customer has to change the appointment・血en the customer shall notify血e Licensee of the change of th*
+appointment, at least one working day in advance.
+2.17 Information for Credit Meter Customers
+The following information shall be provided to credit meter customers after electricity service is provided:
+1. the scheduled frequency ofmeter readings;
+2・ the method used to estimate electricity consunption during periods when no meter readings are taken;
+3. the fomat ofthe elec億icity account;
+4. the methods ofpayment ofthe account and the period allowed for payment before penalties are applied;
+5. the location ofpayment venues and the hours ofbusiness;
+6. the penalties for late payment, for non-Payment and for the discomection/recomection process;
+7. the process to initiate an account que重y Or meter aCCuraCy query, and血e fees charged for accuracy audits;
+8. the penalties applied in the case of tampering’by-PaSSing of meters, Or any Other method used to procure electrical
+energy illegally;
+2.18 Information for Prepayment Meter Customers
+l. The Licensee shall provide every prepayment meter Customers wi血infomation listed under 3/二.17 where
+applicable;
+2. The Licensee shall periodically provide the fo11owing additional information to every prepayment meter Customer:
+i. the applicable tariff(which shall also be displayed at the vending stations);
+ii. the location ofpoints of sale oftop-xp Credit and the hours ofbusiness;
+iii. how to purchase top-uP Credit andthe credit into meters
+14
+
+2.19.1 Provision of Vending Stations
+Where practical, Vending stations or credit top-uP Vendors should be made accessible to prepayment meter customers
+through their nomal course of business activities or special designated licensee sale points or customer service centers.
+PART THREE
+3. Qua量ity of E量ectricity Supply
+The technical quality of electricity supply can be analysed by examining /he t,0妬ge wat,〆Z,肋;〃qe咋c房ons. If such
+imperfections are not controlled, they can affect the proper functioning of equipment, depending on its immunity level
+Or Standard. An acceptable power quality should therefore allow a piece of equipment to function in its intended
+manner, Without significant loss of perfomance or life expectancy. The quality of electricity can be assessed by
+exanining the following issues:
+a. Voltage Quality;
+b. Continuity of Supply: Supply IntemlPtions and Outages;
+The Quality of Electricity Supply shall therefore comply with the provisions of the Grid Code to be issued by the
+Authority. The Authority shall be responsible for determining and setting the Licensee’s "etWOrk pe所,rmanCe Jndices
+as well as the format in which these are reported.
+3.1 Vo獲tage Quality
+3.1.1 Frequency Fluctuation
+1. The quality of the frequency is assessed by the nunber and duration of fluctuations which are outside the pemitted
+frequency range. For power quality, the frequency excursion is defined as one in which the frequency fluctuation
+exceeds the acceptable range. The Transmission System licensee is responsible for the frequency of each licensee’s
+SyStem Or netWOrk, having an obligation under these regulations to use reasonable endeavors to maintain system
+frequency within 50 Hz土1%, aCCOrding to the national grid code.
+2. The acceptable frequency for various operating scenarios such as when a mgivr generator is tripped, a major
+transmission element fails or large loads are suddenly discomected etc., WOuld be su切ect to the variations to be set out
+in the Grid Code to be issued by the Authority:
+3.1.2　Supp量y Voltage
+l. The licensee sha11 supply the terminals of a low voltage customer with a nominal value of 230 volts phase to
+neutral. In the case ofa multiphase supply the nominal voltage shall be 400 volts phase to phase.
+2. The voltage of all networks shall be kept within the following voltage ranges, SuCh that the licensees’pemitted
+Variation in voltage about the nominal voltage shall be in accordance w皿the ENDGC tch高綱red‥
+a. for low voltage supplies ±10%;
+b. for mediun voltage土6%;
+C. for high voltage supplies ± 10%;
+3.1.3 Voltage Flicker
+The voltage flicker limits, Shall be set in accordance with the EAPP Interconnection Code w址ch speeifies血at in
+general, the total voltage flicker at a comection point shall not exceed:
+a. ±l% ofthe steady voltage level, When these occur repetitively;
+b.士3% of血e steady voltage level, When these occur frequently;
+3.1.4 Vo萱tage Unbalance
+a. The Licqusee is responsible for
+/　　　　　　　　　　I
+unbalanced load drawn by its custom
+
+b. The Licensee shall ensure that its network does not con億ibute significantly to unbalance conditions.
+C・霊。蒜警#鵠:evel for voltage unbalance at all voltage levels shall be set at 3%, in
+d. For power quality measurement, the Authority shall set a number of sites which should not exceed the voltage
+unbalance limit in percentage tems.
+e・ The Authority shall therefore request that the number of delivery points which experience voltage unbalance
+OutSide the compatibility level, Should be measured and recorded every six months.
+3.1.5 Voltage Harmonics
+a. The compatibility levels for hamonic voltage (as a percent of the nominal voltage), Shall be set based on the
+〆Ilowing stan・わrd自演he EAPP hterCOmeCted Cocねbut a嬢.ned with /he EEU Customer SれJce Po均, and
+Proce俄/re.
+Table 4-1. Standards for Voltage Harmonics
+VoltageLevel 	AcceptableHarmonicDistortionLeveIs
+230kV-500kV 	TotalHamonicDistortionnotexceeding4%,Withno
+individualdistortionexceedingl%
+110kV-132kV 	TotalHarmonicDistortionnotexceeding4%,Withno
+individualdistortionexceedingl.5%
+66kV 	TotalHamonicDistortionnotexceeding5%,Withno
+individualharmon 	CeXCeeding3%
+33kV 	TotalHarmonicD 	StOrtionnotexceeding5%,Withno
+individualhamonicexceeding3
+15kV 	TotalHarmonicDistortionnotexceeding10%,Withno
+individualhamonicexceeding3
+b’霊宝霊謂l認諾器諾露盤謹告Period ofat least one week at the delivery points・ in
+3.2 Interruptions and Outages
+Service intemptions to power supply relate to Ioss ofsupply to the consuner and can generally be classified as fo11ows:
+●　Very short outages: Outages which are less than l second;
+. Short outages : Outages which last between l second and 3 minutes;
+●　Long outages: Outages which last more than 3 minutes, and which can蘭her be sub-divided into:
+a. Plamed outages;
+b. Unplamed outages;
+Plamed o“t呼es occur when work is to be carried out by the licensee according to a plamed maintenance schedule, and
+about which consumers have been given prior infomation in order to reduce any inconvenience.
+Unplamed outages on the other hand, refer to forced outages by incidents either at the generating station or on the
+network, Which usually result in load shedding.
+3.2.1 Service Interruptions
+l. The Licensee shall endeavour to keep supply interruptious to an absolute minimum and in the case of planned
+intemptions shall’eXCePt under exceptional circumstances’enSure that customers are given at least 48 hours notice
+Prior to the intermption;
+2. The Licensee shall make use of the appropriate media to infom its Customers of future mgivr plamed interruptions.
+The following information shall be provided:
+8 IEC (Intemational Electrotechnical Commission) is the world・s leading organization for the preparation and publication of
+Intemational Standards for a11 electrical・ electronic and related technoIogies. IEC 61000-4-30: Refers to Electromagnetic
+Compatibility (EMC), Part 4-30: Testing and Measurement Techniques, Power Qualfty Measurement Methods.9 IEC 61000-4-7: Refers to Electromagnetic Compatibility (EMC)
+On Hamonics and Inter harmonics, for Power Suppy Systems an
+4-7: Testing and Measurement Techniques: General Guide
+nentConnect7上A /　16
+
+a"　the time that the intemxption(S) will occur or is/are plamed to occur;
+b. the area(s) that will be a餓知ed;
+C・ the reason for the plamed intemption(S);
+d. the time at which it is anticipated that the supply will be restored; and
+3. The Licensee shall make use ofthe appropriate media to infom its Customers ofthe reason for any previous major
+unplamed intemlPtions;
+4-　When intemption occurs’a Licensee shall seek to restore service within the shortest possible time consistent with
+Prudent operating principles, SO that the smallest nunber of Customers is a塙加ed;
+5・ Each Licensee shall make reasonable provisions to meet emergencies resulting from a failure of service, and shall
+issue instructions to its empIoyees covering procedures to be followed in the case of an emergency in order to
+PreVent Or mitigate the intermptions or impairment of service;
+3.2.2 Record of Interruptions
+l. Except for momentary interruptionslO lasting not more than three minutes each and which do not cause a major
+disruption of servicel eaCh Licensee shall keep a complete record ofa11 unplanned and plamed intemptions;
+2. The record under Article 4.2.2(l ), Shall include the cause of intemption, the date, duration, apPrOXimate number of
+Customers affected, and in cases of emergency intem岬tions, the remedy and steps taken to prevent rec皿enCe;
+3. The Licensee sha11 issue quarterly reports to血e Au血ority containing the records provided under Article 4.2.2(l );
+3・2.3 Measuring Extent of Outages
+In order to measure the extent of intem岬tions (i.e. the nunber and duration of outages), the Authority shall use the
+fo11owing industry indices: SAIFI, SAIDI, CAIDI, MAIFI, ASIDI and ASAI. The nunber and duration of long outages
+are usually measured using SAIFI, SAIDI’CAIDI, ASIDI and ASAI while MAIFI is commonly used for short or very
+Short outages.
+1. SA重F量
+SAIFI measures the "umber Qftines or /hef・eq2‘enの′ Q/interr~やtions to supply per customer, in a given period in the
+distribution system. It is defined as follows:
+SAIFI = Total Number ofCustomer Intemptions caused in a given period ÷ Total Number of Customers,
+For the sake oftransparency, the data for plamed and unplamed intemxptions, aS Well as those relating to Ioad shedding
+WOuld be separately analysed.
+2. SAIDI
+SAIDI measures the average d‘ration Qr Jnterr即tion to electricity supply per customer, OVer a given period in the
+distribution system. It is defined as:
+SAIDI = Sum of the Duration of Customer Intem坤tions (Minutes or hours) in a given Period =Total Nu皿ber of
+Cormected Customers.
+Even though the total customer intemlPtions covers plamed, unPlamed and load shedding, for血e sake of trauspareney,
+the data from the three interruption sources would be separately analysed.
+3. CAIDI
+This index measures the average time each customer is without electricity per intemption, within a ce血period.
+It is defined as:
+CAIDI　= Sun of all Customer Intemxption Duration ÷ Total Nunber of Customer IntemlPtions
+= SAIDI ÷ SAIFI
+事　　10 This refers to short or very short inte皿Ptions less than 3 minutes, Which do not cause a mgivr disruption of s訊iee. a臆証
+described as short-duration events. The term ``momentary interruption,, is usually used in North
+「　慧霊On.ガPPer
+duration of a short interruption varies between different coun
+丘ca as a軍歴O重亭皿勘ミho直
+but血玉d(鷺S丑寄書弧真美走…
+
+4. MAIFIll
+MAIFI is the avernge nunber ofshort or ver冊hor/ O”劇場es.侮〃a伽hs訪ean 3 ”諦m納)・ Per CuStOmer and per year.
+It therefore measures the avernge number of momentary intemlPtions that a ∴CustOmer eXPeriences du血g a given time
+pe五〇d.
+MAIFI = Sun ofnunber ofintemaptious x customers a熊加ed = Total nunber ofcustomers.
+5. CÅIFI
+Customer Average Intemxption Frequency Index (CAIFI), gives the average nunber of Iong intemptious during a
+given year for those customers that experien∞ at least one long intem坤tion (usually greater than 3 minutes), during that
+year. Like SAIFI・ it is expressec圧n interrxptions per customer per year. It is calculated using the following expression:
+CAIFI =∑N ÷ NC
+Where:
+N　　= Nunber of long interruptions, greater than 3 minutes
+NC　= Total number ofcustomers that have experienced at least one intemxption during the raporting year.
+6. ASIDI
+Avernge System Intem坤tion Duration Index (ASIDI), gives the avernge duration of an interruption, Weighted by血e
+rated or contracted power・ rather than by the number of customers a節ected. It is expressed in minutes per year, and
+Calculated using the following expression:
+ASIDI = Z(Li X r) ÷ LT
+where:
+Li = Rated or contracted power intemlPted by each incident;
+r　= Restoration time for each incident;
+LT= Total rated, co巾acted or interrupted power in the system for which the index is calculated12.
+7. ASA量
+珊e Average Service Availability Index (ASAI) is血e total nunber ofcustomer hours that service was available during
+a given time period, to the total customer hours demanded. This is sometines called the service reliabildy index. ASAI
+is calculated as follows:
+ASAI=1-軸　　　　　　　　　　　　　　　　　　　　　　　　、
+NCxT
+where:
+r　　　= Restoration time (Hours)
+Ni　　= Total number of customers interrupted
+NC　　= Total number of customers served
+T　　= Time period under study (Hours)
+For quality of servi∞ Perfomance monitoring of outages, the Authority shall use the following indices shown in Table
+4-2.
+Table 4-2・ Indices for Distribution System Performance Monitoring
+Index 	Method
+SAIDI-　Duration　of UnplarmedInterruptions 	Thecalculationwillexcludeloadsheddingandexceptionalevents
+SAIF○　○　Frequency　of 	Thecomputationwillexcludeloadsheddingandexceptional
+UnplamedIntermptions 	events
+SAIDI-DurationofPlanned 	Measuresthedurationofplamedinterruptions.
+1 1 Most distribution systems only track momentary inte皿Ptions at the substation, Which does not account for pole-mOunted devices
+that might momentarily interrupt a customer. MAIFI is rarely used in reporting distribution indices because of the d珊culty in
+申lOWing when a momentary interruption has occurred.一2 The与oted or contracted power,, may be the rating of a distribution t
+書易〃/Or the transfomer rating in a delivery poi
+
+Outages 	Itwi11alsogiveanindicationoftheeffectivenessofthelicensee,s
+maintenancemethods.
+CAIDI 	Measurestheaveragedurationofaninterruption.
+MAIFI 	Measures　the　average　nunber　of　short　or　very∴Short
+interruptions(usualIylessthan3minutes),PerCuStOmerand
+peryear.Resultscanbedisaggregatedfordifferentvoltagelevels
+CAIFI 	Measurestheaveragenunberoflonginterruptions(usua11y
+OVer3minutes)overtheyear.
+ASIDI 	Measurestheaveragedurationofanintemption,Weightedbythe
+ratedorcontractedpowerofanMVorHVcustomer,Orthe
+transfomerratinginadeliverypoint.
+ASA量 	Measuresservicereliability.TheASAIisusuallycalculatedon
+eitheramonthlybasis(730hours)orayearlybasis(8,760hours),
+butitcanalsobecalculatedwithrespecttoanytimeperiod
+四
+「=日月己
+
+PART FOUR
+4. Quality of Supp霊y by Licensees
+4.1. Generation Licensee
+4.1.1 Frequency
+Generators insta11ed in the system’Shall be required to be capable of re棚inin緋y朋hronおed for frequency changes as
+SPeCified in the EAPP Interconnection Code佃NTGC. In that regard, the design of generating units must ensure
+COntinuous operation when the frequency changes from 50 Hz+3% to 50 Hz - 5% (i.e. 47.50 Hz - 5 l.50 Hz).
+The Authority shall detemine compliance by requesting the Trausmission Licensee to submit periodic r∞Ords of the
+number, magnituねand虎lra/ion of frequency excursion events. The Authority shall also request information on the
+times that the generating units areぬnynchronおed when the frequency is within 47.50 Hz - 5 l.50 Hz.
+4.1.2 Plant Availability Index
+The Au血ority sha11 monitor the operating perfemance of each power plant based on the plant’s availability by using
+the Plant Availability Index which is defined as:
+PAI=　　HXAC
+K X 8760 Hou騰
+where:
+PAI　=PlantAvailability Index;
+H　　= Number of Hours ofAmual Availability;
+AC　　= Available Capacity (MW);
+K　　= Total Iustalled Capacdy in MW;
+Altematively, the plant availability can be detemined using the Plant Availabildy Factor (PAF) which is defined as
+fbllows:
+PAF = Installed CaDaCitv (MVn X 8760 - Unserved Ener蜜v due to Outages over the Period (MWm
+Total Iustalled Capacity (MW) x 8760
+The benchmark for assessing plant availability is shown in Appendix l.
+4.1.3 Forced Outage Factor
+Another parameter which shall be used to monitor the performance of each power plant is the Fbrced Owtage Fdctor,
+Which is defined as the ratio of amual unserved energy due to forced interruption or outnges (MWh), tO maXinlum
+generation potential ofthe power plant. The Forced Outage Factor is given as:
+Forced Outage Factor = Amount ofuuserved energv due to forced outages (MWh)
+Power Plant Iustalled Capacity (MW) X 8760 Hours
+The benchmarks for monitoring the Forced Outage Factor for hydro and血ermal power plant are shown in Appendix l.
+豹ノ者　しタ多÷
+iO
+口
+
+4.1.4 PIanned Outage Factor
+Plamed Outnge Factor is the ratio of armual unserved energy (MWh) due to plamed interruption which invoIve
+SChed山ed maintenance activities. It is defined as the ratio of annual unserved energy due to plamed intemxption or
+SCheduled maintenance activities (MWh), to the maxinun generation potential ofthe power plant. The Plamed Outnge
+Factor is given as:
+Plamed Outage Factor = Amount uuserved enerav due to 。lanned outages (MWh)
+Power Plant Installed Capacity (MW) X 8760 Hours
+The benchmarks for monito五ng Plamed Outage Factor for hydro and thermal power plants are specified in
+Appendix l.
+4.1.5 Plant Capacity
+In addition to plant availability, the Authority shall also monitor power plant e熊涌ive capacity by detemining the
+dependable plant capacity, Which is defined as:
+7he mtわQ/楊e act棚l av“i硯)le c(xpaC互車力MW /0 /he cねs砂1 CqaC妙所amepldte na筋妙高o MW
+The benchmark for assessing power plant dapendal)1e capacity is specified in Appendix l.
+4.2 Transmission System
+4.2.1 System Security and Performance
+The Authority would require that the transmission system security is in accordance with lhe出1臣事肌理as SPeCified in
+the EAPP Intereomection Code. To ensure complian∞, the Authority shall use the following indicators to monitor the
+trausmission licensee’s quality of servi∞ delivery.　　　　　\ ∴ ,、占い∴∴∴ ,
+a. Trausmission System Plamed13 unavailal)ility Index, defined as the sun of all億ansmission circuits and
+nunber ofhours in a given period in each cireuit, Which experiences planned outage, divided by the product of
+total number of circuits in血e system and nunber ofhours in a given period14;
+b. Trausmission System Unplamed Unavailal)ildy Index15;
+c. Trausmission System Availal)ility16.
+The benchmarks for assessing transmission system perfomance are indicated in Appendix 2.
+4.2.2 Transmission System Voltage
+The transmission system operating voltage shall be kept within ±10% of the nominal voltage. To ensure qualdy of
+Service delivery from the licensee, the Authority may request infomation op the ”“mber, m昭nitg‘de and cあ胸tion of
+VOltage excursions from the Transmission System licensee. This infomation’6ould relate specifically to the nunber of
+transformer stations where the voltage level exceeded血e allowable range.
+4.3 Distribution System
+「
+The quality of service delivered by the distribution licensee shall be monitored by the Au血ority wi血respect to血e
+SeCurity of the system and effectiveness of the maintenance practices empIoyed by血e licensee. The qualfty of servi∞
+monitoring will focus on reducing the nuisance associated with the nunber of times (Or frequency) of outages, aS We皿
+as the duration of the outages, Consequently, the quality of service indices indicated above in Table 4-l, WO山d be used
+to monitor the distribution system licensee’s performance.
+Even though a range of indicators are in use in di節erent countries, the use of m山tiple indicators to quantify血e
+COntinuity of supply results in more information being available and gives more possibilities to observe trends. SAII連
+and SAIDI are the basic indices, uSually reported in almost a11 countries, albeit under different naⅢeS. m脇both Sffi
+and SHJDL a redlCtion in valc/e Zndicate$ an加やrOVement jn /he contin#i砂qrservice. mJh C4Hy fhおmP凋Ot be /he
+13 plamed outages are those which are due to scheduled maintenance
+14 This value should vary between 2% and 8%.
+15 This value should vary between O. 1% and l%
+16_.　..,
+Should be greater than 90%for the transmissio
+
+CaSe Since a redlCtion ;n both SAJDI and SAHY coz/ld still result in an jncrease Jn CAJZ:沈Whereas CAIDI remains a
+useful index and could be tracked over a period oftime, it is not suitab獲e for comparisons or for trend analysis.
+The benchmarks for assessing the distribution system perfomance are shown in Appendix 3.
+PART FIVE
+5. Measurement of Customer Satisfaction
+Customer satisfaction is measured by conducting a ``Ct‘S/O朋er Sa垂佃C/ion S〃rt,砂,, andめ.awil略il昨′enCeSj九om Jhe
+鋤rt’砂reSl"毎based on o ′eaSOmb/e sa〃やわsizc. The survey is conducted through well-designed questiomaire using
+SamPle surveys. In designing the survey questions, it is imperative that the questions are structuned to avoid any
+ambiguity, and should also allow for inter-Period comparisons.
+The survey should cover all the customer categories and should represent a reasonable sample (about l ,000 customers).
+This is to ensure robustness ofthe survey results. As a guide, the questions should at least cover the fo11owing areas of
+Quality of Service:
+● Qua萱ity of Supp獲y: Duration and number ofoutages, infomation to customers during incidents;
+. Technical Quality of EIectricity: Voltage stability, VOltage dips, VOltage wavefom anomalies and frequency
+excursions etc. ;
+● Qua看ity of Customer Services: Meter reading, billing promptness, reSOlution of billing disputes, COmeCtions,
+ease of contact etc.
+In addition to sample surveys, Event S初vのrs can be conducted, Which focus on customers who had occasional contacts
+With the licensees. The Event Survey usua11y focus on the following questions:
+・ Complaints arising out of contract management;
+. Complaints and issues arising from voltage instability;
+・ Appointment for specific interventions;
+・ Comection requests;
+・ Meter checking requests;
+・ Bi11ing issues orquery.
+///』場
+
+PART SIX
+6・ Administrative pena量ty∴for non-COmPliance to
+CuStOmer SerVice quality standard
+The puxpose of this administrative penalty is to reduce the risk of ham and level of the field for the licensees that
+OPerate fairly and in accordance with the Customer service standard; the小jective of customer service standard is to
+detemine the quality standards of electricity services that are provided by a Licensee in Ethiopia. The administrative
+Penalty is applied when there is a clear evidence that a licensee is not complying with customer’s service quality
+standard.
+As per article 76/3/ of energy regulation, EEA could impose adminis億ative penalty on the service provider for non-
+COmPliance based on the gravity ofthe fault up to ten Million Birr (1 0,000,000);
+7. 1 The magnitude of financial penalty levied on a licensee, Will be detemined based on Non-COmPliance Level and
+Impact level
+TABLE J; J〃やaC/ Let’els
+ImpactLeveI 	Description
+Low 	Thepotentialoractualimpactofabreachnoncompliancewasnegligibleortherewas noimpact.
+Medium 	Thepotentialoractualimpactofabreach　noncompliancewasmaterial.
+Hi貧血 	Thepotentialoractualimpactofabreachnoncompliancewassevere.
+7.2 The non-COmPliance level is detemined by assessment of the frequency of noncompliance and described as
+(Low, Moderate, High and Severe)
+TABLE 2; NOn-Cb〃や〃ame Let,d CmeI海
+Non-ComplianceLeveIs
+Noncompliance 什equency 	Low 	Moderate 	High 	Severe
+00rl 	2 	3 	4
+(noncompliance 	(noncompliance 	(noncompliance 	(noncompliance
+frequency) 	frequency) 	frequency) 	缶equency)
+Severity 	Low 	Moderate 	High 	Seve「e
+73 The anount of financial penafty imposed on the licensee tckes into account the following conditions during血e
+assessment of the noncompliance
+a.∴血e ::unS㌢eS ln W皿e noncom菅OCプ　　易
+
+b. the severity ofthe noncompliance;
+C. the extent to which the noncompliance was inadvertent, negligent, deliberate or otherwise;
+d. the length oftime the noncompliance remained unreso置ved;
+e. the actions ofthe licensee on becoming aware ofthe noncompliance
+f whether the /icen$ee discIosed the matter to the EEA on its own or whether it was prompted to do so;
+g. any benefit that the /icensee obtained or may have obtained as a result ofthe noncompliance;
+h. any previous noncompliance by the licensee ofthe r初es or ofthe conditions of its /icense;
+i. the actual or potential impact ofthe noncompliance on customers & the community;
+j・ the actual or potential impact ofthe noncompliance on the J.eliabili少ofthe ;ntegI・atedpower rySiem;
+k・ the immediacy ofthe threat that the noncompliance poses to the reliabili少Ofthe Jnt培7・atedpowerリノStem
+l・ PreSenCe and quality ofthe licensee,s compliance program;
+m・ PaSt CaSe COmmunications concemmg PaSt remedies implemented for related noncompliance,
+n. The level of cooperation provided by the /icensee in resoIving the investigation,
+O. Failure ofa party to comply with a directive or order given by the EEA.
+P. Noncompliance with the provisions issued under the proclamation, the energy regulation & directive
+q. Such other matters as the EEL4 considers appropriate.
+7.4 The amo皿t Of financial penalty to be posed for noncompliance is described as;
+Non-CompIianceLevel
+(SeverityandNoncomplianceFrequency)
+量mpact Leve書 	Low 		Moderate 		Hig皿 		Severe RangeLimit 		RangeLimit 		RangeLimit 		RangeLimit
+(inbirr) 		(inbirr) 		(inbirr)` 		(inbirr)
+Min 	Max 	Min 	Max 	￣一Min・∴ 	Max 	Min 	Max
+Low 	20,000 	250,000 	20,000 	500,000 	30,000 	750,000 	50,000 	1,000,000
+Medium 音 	20,000 	1,000,000 	40,000 	2,500,000 	60,000 	5,000,000 	100,000 	7,500,000
+High 	40,000 	2,500,000 	80,000 	5,000,000 	120,000 	7,500,000 	200,000 	10,000,000
+○○
+
+「
+PART SEVEN
+7. Final Provisions
+7.1 Liabi看吋
+1. A11 installations of wires, meterS, tranSfomers or other materials or equipment made by the Licensee shall
+remain the property of the Licensee and shall not be tampered or interfered with directly or indirectly, by the
+Customer or any other unauthorized persons;
+2. The Customer shall be liable for any damage or loss to the property ofthe Licensee or other persons, and i巾ury
+to the Licensee empIoyees or other persons, through such unauthorized tanpermg Or interference.
+7.2 Performance Report, Assessment, Publication§ and sanctions for non compliance
+l. The Licensee shall provide detailed six-mOnthly report to the Authority on actual perfomance against Service
+Quality Standards defined in this Directive, aS Well as in the Operational Performance as defined in the
+Performance Code, COVering Periodic Reporting and Perfomance Monitoring.
+2. The Authority shall prepare and publish an annual report on the ot’en〃 pe擁)rmanCe q/Licensees against
+Service Quality Standards as defined in this Directive, aS Well as in the Performance Code, COVering
+Periodic Reporting and Performance Monitoring.
+3. consideration of obligation of a license holder: Ho看ders of generation electricity supply license; electricity
+transmission license; electricity distribution and sale licensee’s license will have to abide by the minimum
+Service as presented in A。Dendix 4 Non compliance to the Minimum service standards is subject to penalty as
+StruCtured in same Appendix
+7.3 Effective date of this Directive
+This Directive shall enter into fo
+Dr. FreOt Woldehana
+State minister Ministry of Water Irrigation and Energy
+Energy Board Chair Person
+図書患困
+
+Appendices l・ Performance Monitoring Criteria - Supply Re看iability
+Appendixl.GenerationSystemBenchmarks
+Indicator 	Standard
+FrequencyofSynchronization 	50Hz+3%,50Hz-5%(i.e.47.5Hz-5l.5Hz)
+PlantAvailability: 	≧90%
+.Hydro
+O　Thermal 	≧85%
+●　Wind 	≧85%
+●　Geothermal 	>90%
+●　Waste-tO-energy 	_　　　0
+>90%
+'　SolarPV 	_　　　0
+≧90% ●　Diesel
+o　Biomass 	≧85%
+≧90%
+ForcedOutageFactor: 	≦3%∴‥.
+・Hydro
+●　Thermal 	≦5%
+●　Wind 	≦5%
+●　Geothermal 	≦5%
+●　Waste-tO-energy 	≦5%
+●　SolarPV 	≦5%
+O　Diesel 	≦5%
+O　Biomass 	≦5%
+PlannedOutageFactor: 	≦7%
+.Hydro
+●　Thermal 	≦10%
+●　Wind 	≦5%
+'　Geothermal 	≦5%
+.Waste-tO-energy 	≦5%
+'　SolarPV 	≦5%
+●　Diesel 	≦10%
+●　Biomass 	≦5%
+DependableCapacity: 	≧95%
+・Hydro
+●　Themal 	≧95%
+●　Wind 	≧90%
+●　Geothermal 	≧95%
+●　Waste-tO-energy 	≧90%
+●　SolarPV 	≧90%
+●　Diesel 	≧90%
+●　Biomass 	≧90%
+CapacityFactor17: 	≧60%
+・Hydro
+o　Thermal 	≧80%
+●　Wind 	≧30%
+●　Geothermal 	≧90%
+.Waste-tO-energy 	≧80%
+'　SolarPV 	≧20%
+●　Diesel 	≧80%
+'　Biomass 	>80%
+17 Benchmark set as per the Energy Regulations
+
+Appendix 2. Transmission System Benchmarks
+Indicator 	Standard
+TransmissionSystemUnplarmedUnavailability 	≦1%
+(ForcedOutages)
+TransmissionSystemPlannedUnavailabilityIndex 	≦4%
+(Duetooutagesscheduledfomroutine
+maintenance)
+TransmissionSystemAvailability 	>95%
+TransmissionSystemVoltage 	±10%ofnominalvoltage18
+Appendix 3. Distribution System Benchmarks
+Indicator 	LowStandard 	HighStandard
+SAIDI(ExcludesIoadsheddingandexceptional 	12Hours 	8Hours
+even書s):
+Durationofunplannedorforcedinterruptionsper
+CuStOmer,Peryear
+Durationofplamedoutagesorintemptionsper 	5Hours 	1Hour
+CuStOmer,Peryear
+SAIFI(ExcludesIoadsheddingandexceptional 	15Times 10Times 	11Times 5Times
+events)19:
+Frequencyornumberofunplamedorforced
+interruptionspercustomer,Peryear
+Frequencyornumberofplarmedinterruptionsper
+CuStOmer,Peryear
+MAIFI 	Tobetracked 	Tobetracked
+CAIFI 	Tobetracked 	Tobetracked
+ASIDI 	Tobetracked 	Tobetracked
+ASA量 	Tobetracked 	Tobetracked
+NB: Benchmarks set based on AFUR (2013) ``Guidelines on Quality of Service for Electricity,,
+18 Based on the l証ts in the Enengy Regulation
+19 cA量FI is the inverse or the reciprocal of Cu§tOmer血ter叩ted per Interruption血dex (CIII). Therefore Quality of Service
+PurPOse$ OnlY One Ofthe indices is used「 but :Ot both　　　　　,′
+う　葬/物〆4//

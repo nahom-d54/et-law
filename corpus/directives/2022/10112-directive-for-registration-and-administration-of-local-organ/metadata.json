@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2022/10112-directive-for-registration-and-administration-of-local-organ/content.txt",
     "chars": 2315
-  }
+  },
+  "text_file": "directives/2022/10112-directive-for-registration-and-administration-of-local-organ/text.txt",
+  "text_chars": 48523,
+  "text_pages": 35,
+  "text_extraction": "ok"
 }

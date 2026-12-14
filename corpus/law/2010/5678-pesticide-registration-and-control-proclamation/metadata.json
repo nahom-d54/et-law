@@ -63,5 +63,9 @@
   "content": {
     "file": "law/2010/5678-pesticide-registration-and-control-proclamation/content.txt",
     "chars": 736
-  }
+  },
+  "text_file": "law/2010/5678-pesticide-registration-and-control-proclamation/text.txt",
+  "text_chars": 73361,
+  "text_pages": 30,
+  "text_extraction": "ok"
 }

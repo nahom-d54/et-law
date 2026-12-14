@@ -56,5 +56,9 @@
     "text": "directives/2000/8521-transfer-of-freight-expenses-for-goods-transported-by-trucks/text.txt",
     "content": null
   },
-  "fetched_at": "2026-12-14T16:21:23.421Z"
+  "fetched_at": "2026-12-14T16:21:23.421Z",
+  "text_file": "directives/2000/8521-transfer-of-freight-expenses-for-goods-transported-by-trucks/text.txt",
+  "text_chars": 3080,
+  "text_pages": 4,
+  "text_extraction": "ok"
 }

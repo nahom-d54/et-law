@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2019/4538-banking-amendment-proclamation/content.txt",
     "chars": 625
-  }
+  },
+  "text_file": "law/2019/4538-banking-amendment-proclamation/text.txt",
+  "text_chars": 27557,
+  "text_pages": 14,
+  "text_extraction": "ok"
 }

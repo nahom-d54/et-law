@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2022/1237-addis-ababa-city-administration-construction-bureau-infrastr/content.txt",
     "chars": 1296
-  }
+  },
+  "text_file": "directives/2022/1237-addis-ababa-city-administration-construction-bureau-infrastr/text.txt",
+  "text_chars": 186987,
+  "text_pages": 173,
+  "text_extraction": "ok"
 }

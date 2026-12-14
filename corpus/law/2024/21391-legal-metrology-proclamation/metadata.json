@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2024/21391-legal-metrology-proclamation/content.txt",
     "chars": 1234
-  }
+  },
+  "text_file": "law/2024/21391-legal-metrology-proclamation/text.txt",
+  "text_chars": 64097,
+  "text_pages": 40,
+  "text_extraction": "ok"
 }

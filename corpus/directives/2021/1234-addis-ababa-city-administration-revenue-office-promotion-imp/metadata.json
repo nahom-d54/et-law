@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2021/1234-addis-ababa-city-administration-revenue-office-promotion-imp/content.txt",
     "chars": 557
-  }
+  },
+  "text_file": "directives/2021/1234-addis-ababa-city-administration-revenue-office-promotion-imp/text.txt",
+  "text_chars": 33836,
+  "text_pages": 37,
+  "text_extraction": "ok"
 }

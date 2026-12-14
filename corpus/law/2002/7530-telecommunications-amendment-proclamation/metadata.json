@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2002/7530-telecommunications-amendment-proclamation/content.txt",
     "chars": 503
-  }
+  },
+  "text_file": "law/2002/7530-telecommunications-amendment-proclamation/text.txt",
+  "text_chars": 12963,
+  "text_pages": 3,
+  "text_extraction": "ok"
 }

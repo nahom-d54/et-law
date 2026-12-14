@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2016/4768-federal-income-tax-proclamation/content.txt",
     "chars": 468
-  }
+  },
+  "text_file": "law/2016/4768-federal-income-tax-proclamation/text.txt",
+  "text_chars": 94317,
+  "text_pages": 102,
+  "text_extraction": "ok"
 }

@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1997/8264-commercial-registration-and-business-licensing-proclamation/content.txt",
     "chars": 1560
-  }
+  },
+  "text_file": "law/1997/8264-commercial-registration-and-business-licensing-proclamation/text.txt",
+  "text_chars": 80567,
+  "text_pages": 18,
+  "text_extraction": "ok"
 }

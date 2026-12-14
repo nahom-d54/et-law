@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2009/1877-asset-and-document-handling-in-the-privatization-process-dir/content.txt",
     "chars": 510
-  }
+  },
+  "text_file": "directives/2009/1877-asset-and-document-handling-in-the-privatization-process-dir/text.txt",
+  "text_chars": 202,
+  "text_pages": 36,
+  "text_extraction": "ok"
 }

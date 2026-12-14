@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2011/8870-building-directive-directive-no-702-2013/content.txt",
     "chars": 393
-  }
+  },
+  "text_file": "directives/2011/8870-building-directive-directive-no-702-2013/text.txt",
+  "text_chars": 169,
+  "text_pages": 125,
+  "text_extraction": "ok"
 }

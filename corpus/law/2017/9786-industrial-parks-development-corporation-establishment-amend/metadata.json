@@ -61,5 +61,9 @@
   "content": {
     "file": "law/2017/9786-industrial-parks-development-corporation-establishment-amend/content.txt",
     "chars": 343
-  }
+  },
+  "text_file": "law/2017/9786-industrial-parks-development-corporation-establishment-amend/text.txt",
+  "text_chars": 4000,
+  "text_pages": 5,
+  "text_extraction": "ok"
 }

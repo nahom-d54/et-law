@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2018/10923-consumer-cooperatives-accounting-purchasing-warehouse-manage/content.txt",
     "chars": 1020
-  }
+  },
+  "text_file": "directives/2018/10923-consumer-cooperatives-accounting-purchasing-warehouse-manage/text.txt",
+  "text_chars": 76132,
+  "text_pages": 86,
+  "text_extraction": "ok"
 }

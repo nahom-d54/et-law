@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1998/7938-privatization-of-public-enterprises-proclamation/content.txt",
     "chars": 494
-  }
+  },
+  "text_file": "law/1998/7938-privatization-of-public-enterprises-proclamation/text.txt",
+  "text_chars": 38198,
+  "text_pages": 9,
+  "text_extraction": "ok"
 }

@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2021/3498-media-proclamation/content.txt",
     "chars": 1310
-  }
+  },
+  "text_file": "law/2021/3498-media-proclamation/text.txt",
+  "text_chars": 214784,
+  "text_pages": 110,
+  "text_extraction": "ok"
 }

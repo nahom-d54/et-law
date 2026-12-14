@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2003/7778-ethiopian-information-and-communication-technology-developme/content.txt",
     "chars": 984
-  }
+  },
+  "text_file": "law/2003/7778-ethiopian-information-and-communication-technology-developme/text.txt",
+  "text_chars": 31061,
+  "text_pages": 7,
+  "text_extraction": "ok"
 }

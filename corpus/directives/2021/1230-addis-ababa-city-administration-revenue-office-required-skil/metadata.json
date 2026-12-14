@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2021/1230-addis-ababa-city-administration-revenue-office-required-skil/content.txt",
     "chars": 344
-  }
+  },
+  "text_file": "directives/2021/1230-addis-ababa-city-administration-revenue-office-required-skil/text.txt",
+  "text_chars": 9611,
+  "text_pages": 9,
+  "text_extraction": "ok"
 }

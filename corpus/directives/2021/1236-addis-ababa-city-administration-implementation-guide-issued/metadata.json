@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2021/1236-addis-ababa-city-administration-implementation-guide-issued/content.txt",
     "chars": 1208
-  }
+  },
+  "text_file": "directives/2021/1236-addis-ababa-city-administration-implementation-guide-issued/text.txt",
+  "text_chars": 420,
+  "text_pages": 18,
+  "text_extraction": "ok"
 }

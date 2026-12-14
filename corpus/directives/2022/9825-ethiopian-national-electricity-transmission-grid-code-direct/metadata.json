@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2022/9825-ethiopian-national-electricity-transmission-grid-code-direct/content.txt",
     "chars": 2746
-  }
+  },
+  "text_file": "directives/2022/9825-ethiopian-national-electricity-transmission-grid-code-direct/text.txt",
+  "text_chars": 720035,
+  "text_pages": 289,
+  "text_extraction": "ok"
 }

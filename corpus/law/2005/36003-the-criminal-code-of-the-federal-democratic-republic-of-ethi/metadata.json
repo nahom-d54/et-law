@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2005/36003-the-criminal-code-of-the-federal-democratic-republic-of-ethi/content.txt",
     "chars": 5948
-  }
+  },
+  "text_file": "law/2005/36003-the-criminal-code-of-the-federal-democratic-republic-of-ethi/text.txt",
+  "text_chars": 426980,
+  "text_pages": 342,
+  "text_extraction": "ok"
 }

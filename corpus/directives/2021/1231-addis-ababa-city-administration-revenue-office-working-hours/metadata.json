@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2021/1231-addis-ababa-city-administration-revenue-office-working-hours/content.txt",
     "chars": 460
-  }
+  },
+  "text_file": "directives/2021/1231-addis-ababa-city-administration-revenue-office-working-hours/text.txt",
+  "text_chars": 9300,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

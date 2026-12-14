@@ -54,5 +54,9 @@
   "content": {
     "file": "law/2010/35783-federal-government-budget-proclamation/content.txt",
     "chars": 496
-  }
+  },
+  "text_file": "law/2010/35783-federal-government-budget-proclamation/text.txt",
+  "text_chars": 15461,
+  "text_pages": 5,
+  "text_extraction": "ok"
 }

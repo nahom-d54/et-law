@@ -59,5 +59,9 @@
   "content": {
     "file": "law/1998/7940-cooperative-societies-proclamation/content.txt",
     "chars": 721
-  }
+  },
+  "text_file": "law/1998/7940-cooperative-societies-proclamation/text.txt",
+  "text_chars": 71369,
+  "text_pages": 15,
+  "text_extraction": "ok"
 }

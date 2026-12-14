@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2013/1180-revised-implementation-guide-regarding-compensation-and-repl/content.txt",
     "chars": 867
-  }
+  },
+  "text_file": "directives/2013/1180-revised-implementation-guide-regarding-compensation-and-repl/text.txt",
+  "text_chars": 60143,
+  "text_pages": 56,
+  "text_extraction": "ok"
 }

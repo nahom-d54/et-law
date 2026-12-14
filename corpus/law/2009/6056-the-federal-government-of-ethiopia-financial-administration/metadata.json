@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2009/6056-the-federal-government-of-ethiopia-financial-administration/content.txt",
     "chars": 762
-  }
+  },
+  "text_file": "law/2009/6056-the-federal-government-of-ethiopia-financial-administration/text.txt",
+  "text_chars": 94575,
+  "text_pages": 31,
+  "text_extraction": "ok"
 }

@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2014/11132-financial-anti-money-laundering-and-countering-the-financing/content.txt",
     "chars": 1035
-  }
+  },
+  "text_file": "directives/2014/11132-financial-anti-money-laundering-and-countering-the-financing/text.txt",
+  "text_chars": 87024,
+  "text_pages": 30,
+  "text_extraction": "ok"
 }

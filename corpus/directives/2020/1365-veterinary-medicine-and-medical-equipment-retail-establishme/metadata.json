@@ -64,5 +64,9 @@
   "content": {
     "file": "directives/2020/1365-veterinary-medicine-and-medical-equipment-retail-establishme/content.txt",
     "chars": 856
-  }
+  },
+  "text_file": "directives/2020/1365-veterinary-medicine-and-medical-equipment-retail-establishme/text.txt",
+  "text_chars": 28725,
+  "text_pages": 28,
+  "text_extraction": "ok"
 }

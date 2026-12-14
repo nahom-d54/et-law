@@ -67,5 +67,9 @@
   "content": {
     "file": "law/2011/6027-2003-fiscal-year-federal-government-supplementary-budget-pro/content.txt",
     "chars": 300
-  }
+  },
+  "text_file": "law/2011/6027-2003-fiscal-year-federal-government-supplementary-budget-pro/text.txt",
+  "text_chars": 0,
+  "text_pages": 28,
+  "text_extraction": "empty"
 }

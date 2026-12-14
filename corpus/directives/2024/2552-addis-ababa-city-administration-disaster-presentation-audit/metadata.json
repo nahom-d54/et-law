@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2024/2552-addis-ababa-city-administration-disaster-presentation-audit/content.txt",
     "chars": 611
-  }
+  },
+  "text_file": "directives/2024/2552-addis-ababa-city-administration-disaster-presentation-audit/text.txt",
+  "text_chars": 96994,
+  "text_pages": 80,
+  "text_extraction": "ok"
 }

@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2023/11154-directives-for-the-implementation-of-private-medical-service/content.txt",
     "chars": 1019
-  }
+  },
+  "text_file": "directives/2023/11154-directives-for-the-implementation-of-private-medical-service/text.txt",
+  "text_chars": 18555,
+  "text_pages": 18,
+  "text_extraction": "ok"
 }

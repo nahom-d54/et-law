@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2023/8495-agricultural-production-contract-proclamation/content.txt",
     "chars": 913
-  }
+  },
+  "text_file": "law/2023/8495-agricultural-production-contract-proclamation/text.txt",
+  "text_chars": 303334,
+  "text_pages": 16,
+  "text_extraction": "ok"
 }

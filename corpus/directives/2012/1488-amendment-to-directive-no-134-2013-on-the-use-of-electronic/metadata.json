@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2012/1488-amendment-to-directive-no-134-2013-on-the-use-of-electronic/content.txt",
     "chars": 448
-  }
+  },
+  "text_file": "directives/2012/1488-amendment-to-directive-no-134-2013-on-the-use-of-electronic/text.txt",
+  "text_chars": 355,
+  "text_pages": 5,
+  "text_extraction": "ok"
 }

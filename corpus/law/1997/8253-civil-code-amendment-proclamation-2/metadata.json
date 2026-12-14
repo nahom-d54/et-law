@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1997/8253-civil-code-amendment-proclamation-2/content.txt",
     "chars": 798
-  }
+  },
+  "text_file": "law/1997/8253-civil-code-amendment-proclamation-2/text.txt",
+  "text_chars": 7433,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

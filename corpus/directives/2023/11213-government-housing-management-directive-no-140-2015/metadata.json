@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2023/11213-government-housing-management-directive-no-140-2015/content.txt",
     "chars": 843
-  }
+  },
+  "text_file": "directives/2023/11213-government-housing-management-directive-no-140-2015/text.txt",
+  "text_chars": 56163,
+  "text_pages": 54,
+  "text_extraction": "ok"
 }

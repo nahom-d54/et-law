@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2014/1206-addis-ababa-city-administration-health-office-joint-building/content.txt",
     "chars": 976
-  }
+  },
+  "text_file": "directives/2014/1206-addis-ababa-city-administration-health-office-joint-building/text.txt",
+  "text_chars": 7974,
+  "text_pages": 7,
+  "text_extraction": "ok"
 }

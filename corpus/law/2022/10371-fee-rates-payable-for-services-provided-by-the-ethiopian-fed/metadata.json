@@ -65,5 +65,9 @@
   "content": {
     "file": "law/2022/10371-fee-rates-payable-for-services-provided-by-the-ethiopian-fed/content.txt",
     "chars": 170
-  }
+  },
+  "text_file": "law/2022/10371-fee-rates-payable-for-services-provided-by-the-ethiopian-fed/text.txt",
+  "text_chars": 2560,
+  "text_pages": 3,
+  "text_extraction": "ok"
 }

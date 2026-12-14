@@ -1,0 +1,713 @@
+1
+
+MINISTRY OF FINANCE
+
+A DIRECTIVE TO PROVIDE FOR THE MANAGEMENT OF EXCISE
+MARKINGS No. 1072/2025
+
+                                                                                                                      MAY, 2025
+
+2
+
+A DIRECTIVE TO PROVIDE FOR THE MANAGEMENT OF EXCISE MARKINGS No.
+1072/2025
+
+WHEREAS, it is believed that the excise Markings will highly contribute to the proper collection
+of excise tax, prevent illicit trade and protect public health and environment;
+
+WHEREAS, it has become necessary to develop Excise Tax Management System which facilitates
+modernization of excise tax administration, enforcement of excise tax laws, transparency and
+accountability as well as which helps in the track and trace of the production and distribution of
+excisable goods;
+
+NOW THEREFORE, the Ministry of Finance with the power vested in it under Articles 29 and
+42(2) of the Excise Tax Proclamation 1186/2020 (as amended) has issued this Directive.
+
+PART ONE
+GENERAL PROVISIONS
+
+1. SHORT TITLE
+
+This Directive may be cited as “A directive to provide for the management of excise
+markings no. 1072/2025”.
+
+2. DEFINITIONS
+
+In this Directive, unless the context otherwise requires:
+1. “Aggregated packaging” means any packaging containing more than one unit packet of
+excisable products;
+2. "Authorized officer" means a person authorized by the head of the Tax Authority or his
+authorized representative to perform any function under this Directive;
+3. "Compounded spirit" means a spirit that is ready for consumption as a beverage and put
+up for retail;
+4. “Data carrier” means a carrier representing data in a form readable with the aid of a device
+5. “Data repository” means a repository hosted by the Markings Provider issuer and
+containing all traceability data relating to excisable products;
+6. "Distributor" shall mean a person that buys excisable goods from one or more Importers
+or Manufacturers and then sells them to Wholesalers and/or Retailers.
+7. “Excise Markings” shall mean a digital or physical Markings or any other mark that the
+Tax Authority may approve for affixation or printing on excisable goods in accordance
+
+3
+
+with this Directive and shall include “Excise Stamps” as described in Art 29 of the Excise
+Proclamation. This may include, for the avoidance of doubt, a physical stamp on which the
+digital mark has been printed.
+8. "Importer" means a person registered as an importer by the Tax Authority to import
+excisable goods specified under this Directive;
+9. “Offline flat files” means the electronic files established and maintained by the Unique ID
+issuer that contain data in a plain text format allowing the extraction of information
+encoded in the unique identifiers (excluding the time stamp) used at the unit packet and
+aggregated packaging levels without accessing the repositories system;
+10. “Machine” means the equipment used for the manufacture or packaging of excisable
+products which is integral to the manufacturing process;
+11. "Management System" means the Excisable Goods Management System and includes
+excise Markings, a track and trace system, a production accounting system, and related
+software and hardware.
+12. "Manufacturer" means a manufacturer licensed to manufacture goods specified under this
+Directive;
+13. "Markings provider", or alternatively and interchangeably, “ID Issuer” or “Company”
+means a person appointed by the Tax Authority to provide Unique Identifiers for digitized
+Markings, print and supply excise Markings in an integrated System; install, configure,
+test, commission, support and maintain the System and do any other things as may be
+directed by the Ministry of Revenue;
+14. "Package" means a packet, bottle or similar wholesale or retail unit of excisable goods
+specified under this Directive;
+15. “Proclamation” means the Excise Tax Proclamation No 1186/2018 ( as amended);
+16. “Registry” means the record established and maintained by the Markings provider that
+issues all the UIs generated for ROs, facilities and machines along with the corresponding
+information;
+17. “Registered Operator”, hereafter and interchangeably, RO, means a person who has
+registered, which is a natural or legal person who is involved as a Licensed Manufacturer,
+Licensed Importer, Licensed Operator, for the goods subject to Excise Markings
+specified in Article 3 of this Directive. It also includes Wholesaler or Distributor involved
+in the trade of excisable products as specified in Article 10 of this Article.
+18. "Retailer" shall mean any person or business that sells excisable goods directly to the
+end consumer and does not typically hold such goods for resale to other retailers.
+19. “Tax authority” means the Ministry of Revenue or the Customs Commission, as
+appropriate;
+20. “Time Stamp” means the date and time of occurrence of a particular event recorded in
+UTC (Coordinated Universal Time) time in a prescribed format.
+
+4
+
+21. “Unique Identifier” or, interchangeably, “UI”, shall mean a numeric or alphanumeric
+string that is associated with a single unique code to monitor and regulate the production,
+storage, and movement of excisable goods in Ethiopia.
+22. "Wholesaler" shall mean a person that buys excisable goods from one or more
+Distributors, Importers and Manufacturers, then sells them to other Wholesalers and/or
+Retailers.
+23. Other words and Phrases used in this Directive shall have the meaning ascribed to them
+under the Proclamation.
+
+PART TWO
+EXCISE MARKINGS
+
+3. GOODS ON WHICH EXCISE MARKINGS SHALL BE AFFIXED
+
+1) Excise Markings shall be affixed on the following excisable alcohol and tobacco goods
+when imported or produced locally:
+
+a) Compounded spirits,
+b) Alcoholic and non- alcoholic Beer,
+c) Cigarette and other tobacco products, and
+d) Wines and fortified wines, and other similar products of alcoholic content of
+more than 0.5%
+e) Drink products for human consumption in ready to drink form (hereafter
+“RTD”) in which ingredients such as sugar, fruit juices, vegetable juices,
+natural or artificial flavoring preparations, water, mineral water, herbs, spices,
+other botanical substances and/or carbon dioxide are added to alcoholic
+products, where the volume of alcoholic content is at least 2%.
+f) Cigarettes, cigarette tobacco, roll your own tobacco, cigarette papers, beedis,
+kreteks, smokeless tobacco, cigars, hookahs, pipe tobacco and all other
+combustible or non-combustible tobacco products for human consumption.
+g) Non-alcoholic, carbonated beverages and sweetened beverages, including
+those intended to be mixed into an alcoholic drink (hereafter, “Non-alcoholic
+Sugar Sweetened Beverages”).
+h) Perfumes
+i) Bottled water.
+
+2)  The Minister may specify other goods on which Excise Markings shall be affixed.
+
+3) The Tax Authority shall specify the type and the manner of affixing Excise Markings
+to each category or sub-category of goods, with relevant timelines, by a Administrative
+
+5
+
+Rules Notification (hereafter, “ARN”) within 90 days of the effective date of this
+Directive.
+
+4. REQUIREMENTS OF EXCISE MARKINGS
+
+Every excise Marking required to be affixed on excisable goods under Article 3 of this Directive
+shall fulfil the following specifications:
+1) Incorporate a Unique Identifier as specified at in the Technical Specifications Notification
+(hereafter, “TSN”)   to be issued by the Ministry of Revenue within 90 days of the date of
+issue of this present Directive.
+2) deter counterfeiting;
+3) facilitate tracking of the Markings and excisable goods along the supply chain;
+4) enable accounting for the production of excisable goods manufactured or imported;
+5) enable anyone in the supply chain to verify the authenticity of the excise Markings affixed
+and the excisable goods; and
+6) in the case of cigarettes and tobacco products, marking specified under Article 8 of the
+World Health Organization Protocol to prevent illicit trade of tobacco products.
+
+5. EXCISE MARKINGS FEES
+
+1) The Tax Authority may, at its own discretion, delegate generation of the UI to an
+independent third party appointed for these purposes (“Excise Markings provider”).
+2) The Excise Markings provider will ensure the uniqueness of the identifier and shall
+maintain the highest standards of confidentiality with regard to the processes, protocols
+and practices of the issue and generation of UIs.
+3) Licensed Operators licensed under the Directive on Excise Tax Proclamation shall provide
+all information necessary to the Excise Markings provider issuer when requesting UIs, for
+the issuer to be able to generate that identifier.
+4) Excise Markings fees to be charged on excise Markings needed by the importer or
+manufacturer for each type of excisable goods shall be paid to the Company as specified
+in a Schedule to be issued by the Ministry of Finance.
+5) The excise Markings fees shall be payable before the Markings are issued to the
+manufacturer or importer.
+
+6. APPLICATION FOR EXCISE MARKINGS
+
+1) A licensed manufacturer or importer of excisable goods shall apply to the Tax Authority
+for excise Markings in the prescribed form.
+
+6
+
+2) An application for excise Markings in accordance with sub article 1 of this Article shall be
+submitted to the Tax Authority at least sixty days before the manufacture or importation of
+the excisable goods.
+3) A manufacturer or importer of excisable goods shall pay the excise Markings fees to the
+Markings Provider within 15 days from the date of approval of the application by the Tax
+Authority.
+4) An Importer shall provide evidence that he is importing excisable goods on which excise
+Markings shall be affixed under this Directive together with the application for excise
+Markings.
+5) Notwithstanding the provisions of sub-article (4) of this article, ), the Tax Authority may,
+subject to an undertaking that may be imposed by the Tax  Authority, authorize an importer
+of excisable goods to receive excise Markings before submitting evidence of importation.
+6) The Tax Authority shall act on the application within 5 working days from the date in
+which complete application has been submitted
+7)  The Tax Authority shall maintain records of taxpayers who produce or import excisable
+goods on which excise Markings shall be affixed.
+
+7. IMPLEMENTATION OF UI s AND PHYSICAL EXCISE MARKINGS
+
+1) Licensed Operators may implement the Excise Markings requirement by one of two
+methods:
+i. Directly printing UIs on product packaging in accordance with the guidelines
+provided by the Ministry in a Notification to be issued.
+ii. Acquiring physical Excise Markings printed by the appointed Excise Markings
+provider and affixing them to products in accordance with the guidelines provided
+by the Ministry in a Notification to be issued under the Excise Control Directive
+2) Licensed Manufacturers and Importers must, within 60 days of the issue of the required
+Notifications under this  Directive, or within 60 days of commencing business in Ethiopia,
+whichever is later, apply for authorization for one of the above two options at sub-article (1) .
+Application must be made in writing and submitted online or physically, on the form to be
+provided  in the ARN.
+
+8. EXEMPTION FROM EXCISE MARKINGS
+
+1) Notwithstanding the provisions of this Directive, the following excisable goods shall be
+exempted from the requirement of printed excise markings or UIs implemented on
+product packaging:
+a. excisable goods imported or purchased from a duty free shop by privileged
+persons or institutions; and
+b. goods destined for export;
+
+7
+
+c. goods on transit through Ethiopia,
+d. goods below a commercial quantity imported through international postal service;
+and
+e. Excisable goods imported into Ethiopia as samples.
+2) Excisable Goods under sub-article 1 (a) of this Article shall be marked “ Duty Free” as
+provided under Excise Tax Proclamation and council of Tax Authority’s Customs
+Regulations. .
+3) The tax authority shall, by further notice, require licensed importers and manufacturers to
+provide periodic reports on goods exempted from excise marking requirements.
+
+9. MARKING OF DUTY FREE PRODUCTS AND PACKAGES
+
+1) All packages of duty free or export excisable goods specified in the Proclamation shall
+bear distinct markings to enable the goods to be trackable and traceable.
+2) For the implementation of sub-paragraph (a), the material wrapping the package for
+wholesale purposes shall have printed on it:
+a. in the case of exports, the country of final destination;
+b. in the case of excisable goods for consumption in Ethiopia, "FOR USE IN
+ETHIOPIA";
+c. in the case of excisable goods for sale to duty-free shops, or Diplomatic shops,
+"DUTY FREE";
+
+10. REGISTERED OPERATOR (RO) SYSTEM
+
+1) A “Registered Operator” (hereafter, “RO”) system is hereby introduced under the powers
+at Art. 15(1)(d) of the Excise Proclamation. All persons wishing to carry on a trade or
+business in alcoholic and tobacco goods as defined by the Excise Proclamation shall apply
+for registration on the online portal of the Ministry of Revenue.
+2) Such registration must be undertaken within 60 days of the issue of the ARN specified at
+sub-article 3 of this Article or Article 3 of this Directive. Registered operators will be
+provided with an appropriate certificate to that effect, which must be displayed at a
+prominent position at each location where such trade in specified excisable goods is
+undertaken.
+3) All persons licensed by the Ministry of Revenue as a Licensed Distiller, Licensed
+Manufacturer, and Registered as person engaged in the  Distribution or Wholesale business
+for alcoholic and tobacco goods as of 1 January 2025 shall be deemed to be registered by
+virtue of this Article. However, any retail outlet at factory or importer premises shall be
+subject to separate registration.
+
+8
+
+4) The requirement to obtain an RO Certificate shall be further restricted to Distributors,
+Wholesalers and Retailers of alcoholic and tobacco goods.
+5) Every RO certificate as a Distributor or a Wholesaler in alcoholic beverages and tobacco
+goods shall be subject to fulfillment of the conditions for such trade as specified in the
+ARN. The relevant RO certificate will be provisionally issued on online registration and
+shall be subject to endorsement by the senior officer of excise of the Ministry of Revenue
+branch in which the proposed warehouse is or will be situated.
+6) The Ministry of Revenue shall, after it is satisfied that the prescribed conditions are met,
+including the fitness of the said premises, endorse the relevant RO certificate. Such
+endorsement processes shall be carried out within six months of issue of the RO certificate,
+or such longer time that the Minister of Revenue may allow.
+7) . Renewals and cancellations of such RO certificates will be subject to such rules as
+specified in the ARN.
+8) Retailers of alcohol and tobacco products are only subject to registration as an RO and
+must display the Registration Certificate at a prominent location at each retail location. The
+Ministry of Revenue may, at its discretion, instruct Retailers to comply with online and/or
+physical reporting requirements for stocks of alcohol and tobacco goods, including but not
+limited to the scanning of UI codes on product packaging at aggregated levels.
+
+11.  RO CERTIFICATE NECESSARY TO HOLD CERTAIN GOODS WITH EXCISE
+MARKINGS FOR STORAGE AND RESALE.
+
+1) Only RO’s certified as Distributors and Wholesalers may hold the following goods for
+further resale or distribution to Retailers:
+a. All alcoholic products within the definition of such goods at the TSN to the
+Excise Proclamation, as amended.
+b. All tobacco products within the definition of such goods at the TSN to the
+Excise Proclamation, as amended.
+2) The Minister of Revenue may add further categories to sub Article (1)of this  Article
+3) The licensee shall keep on the licensed premises such books and records, and maintain
+such other controls, including the storage of goods with Excise Markings, as the
+Ministry of Revenue may by writing issue in the ARN.
+
+12.  SUBMISSION OF EXCISE MARKINGS CONSUMPTION FORECAST
+
+  The Tax Authority may require a manufacturer or importer  of excisable goods to provide, at least
+sixty days  before the beginning of the month in which the manufacturer or importer will require
+the Markings, a forecast of the quantities of excise Markings which the manufacturers or importer
+intends to use in each month for the subsequent period of six months.
+
+9
+
+13.  APPOINTMENT OF A COMPANY
+
+1) The Ministry following the procedures laid down under Public Procurement and Property
+Administration Proclamation and Directives issued thereunder, shall appoint a
+Company/companies to carry out the following activities :
+a) to develop, install and maintain a System that generates UIs with the required
+standard of integrity and security at the designated premises of the Ministry;
+b)
+c) to develop and install components of the System relevant to licensed ROs; and
+d) to install any other related systems required by the Ministry, including for the
+avoidance of doubt, a single printing facility for printing of any physical Excise
+Markings..
+2)  The Company appointed under paragraph (1) shall not print any excise Markings required
+under this directive unless requested by the Tax Authority to do so.
+3) The Contract to be signed between the Ministry and the Company shall, among others,
+specify that the company shall
+a. maintain the confidentiality of business secrets of taxpayers which he has acquired
+during the performance of the contract. the Ministry may require the posting of an
+appropriate bond or other security to that end.
+b. That it only generates UIs and prints excise markings under prior authority issued
+by the Ministry, through processes to be agreed in the contract.
+c. UIs will be issued in accordance with the Information Communication
+Technology protocols and systems agreed with the Ministry, following the
+guidelines at the TSN.
+4) The Excise Markings provider shall be independent, will disclose all subcontractors
+necessary for the performance of its functions and will comply with the criteria set out in
+the relevant Paragraph  of the TSN.
+5) The Excise Markings provider must at all times have in place an exit plan:
+a. That establishes the procedure to be followed to guarantee the continuity of the
+operation of the service, in the event that a successor entity is to be appointed to
+carry out the service, until the new provider is appointed.
+b. That has been approved by the Ministry
+
+14.   DELIVERY OF EXCISE MARKINGS
+
+1) The Tax Authority may, subject to such conditions as the Tax Authority may impose,
+instruct the Company to print excise Markings and deliver the Markings directly to a
+
+10
+
+manufacturer or importer of excisable goods following the procedures laid down by the
+Tax Authority..
+2) The Company shall deliver the Markings in accordance with the instruction given pursuant
+to Article 1 of this Article within 10 ( ten) working days .
+3)  The Company appointed to produce excise Markings shall notify the Tax Authority of the
+quantity and type of excise Markings supplied under paragraph (1) within such period as
+the Tax Authority may require.
+4) The Markings provider shall only issue UIs, after approval of the relevant batch of UIs by
+the Ministry, through processes to be agreed and implemented on award of the contract to
+the Markings provider.
+5) The Tax Authority shall ensure that manufacturers and importers use the excise Markings
+for its intended purposes properly and take measures on irregularities.
+
+15.  PLACE AND TIME OF AFFIXING EXCISE MARKINGS
+
+1) Excise Markings shall be affixed on excisable goods in the manner specified by the Tax
+Authority in the following manner:-
+
+a) in case of locally manufactured goods, at the production facility immediately after
+packaging;
+b) in the case of imported goods:
+i) at the customs post; or
+ii) at a place determined by the Tax Authority within five days of the clearance for
+importation of the goods:
+          c)    Notwithstanding the provisions of (b) of this article, the Tax Authority may allow excise
+Markings on imported excisable goods to be affixed at the production facility in the
+exporting country in accordance with such conditions as the Tax Authority may specify,
+consistent with the requirements of the TSN..
+
+2) The Tax Authority may, upon the application, permit digital Markings to be printed by the
+System on each package and in a visible place with indelible security ink to enable the
+authentication of, tracking and tracing of, and production accounting for excisable goods,
+consistent with the requirements of the TSN.
+3) A manufacturer or importer of excisable goods shall declare in the System the excise
+Markings used immediately after affixing on the excisable goods or the package containing
+excisable goods.
+4) A person who contravenes the provisions of this Directive commits an offence and shall be
+liable on conviction to a penalty provided under the Excise Tax Proclamation or the Tax
+Administration Proclamation.
+
+11
+
+16.  RETURN OF EXCISE MARKINGS
+
+1) A manufacturer or an importer of excisable goods shall return the unused excise Markings
+to the Tax Authority upon the occurrence of the following:
+a) the manufacturer stops manufacturing;
+b) there are defects in the excise Markings sheets or reels;
+c) there is a discrepancy between the declared and the verified imports of the excisable
+goods;
+d) the excise Markings have been declared out of use by the Tax Authority; or
+e) the excisable goods have been excluded from the requirements of this Directive by
+the Ministry.
+
+2)  The Company shall refund to the manufacturer or the importer of excisable goods, as the
+case may be, the excise Markings fees paid for excise Markings returned except those
+specified in sub-article 1(a) and (c) within thirty days of the return of the Markings.
+
+17.  WASTAGE OR DAMAGE OF EXCISE MARKINGS
+
+1) Damaged excise Markings shall be preserved for verification by an authorized officer.
+Wastage or damage of excise Markings shall after verification by the Tax Authority be
+destroyed in the presence of the representative of the Tax Authority.
+2) Where a manufacturer or importer of excisable goods cannot account for any excise
+Markings received based on the authorization  of the Tax Authority, the Tax Authority shall
+compute the excise duty and other taxes on the unaccounted Markings based on the highest
+excise rate imposed on such category of goods, value and volume of excisable goods
+manufactured or imported by the manufacturer or importer, as the case may be.
+3) In computing excise duty in the case of unaccounted for excise Markings, the Tax Authority
+shall allow for wastage and damages which shall not exceed one percent of the quantity of
+the issued Markings.
+
+18.  TRANSFER OF EXCISE MARKINGS
+
+1) A manufacturer or importer of excisable goods may, with the prior approval of the Tax
+Authority, transfer excise Markings held in stock by the manufacturer or importer to
+another manufacturing or importing unit owned by the same manufacturer or importer.
+
+2) The Tax Authority shall prescribe the procedure and conditions for the transfer and
+accounting of excise Markings to be made in accordance with sub-article 1 of this Article.
+
+12
+
+19. MAINTENANCE OF RECORDS
+Licensed ROs that are Importers and Manufacturers shall maintain the following records of
+excise Markings after collecting the Markings from the Company:
+a) Consolidated reports of number and type of excise Markings at hand on the last day of
+the month preceding and Markings utilized in the same month.
+b) Consolidated reports of the number and type of excise Markings received in a particular
+month;
+c) Number and type of printed Excise Markings damaged during utilization process.
+d) Reconciliation of net markings used and excise taxes paid or payable.
+
+PART THREE
+EXCISE MARKINGS MANAGEMENT SYSTEM
+
+20.  INSTALLATION OF THE SYSTEM
+
+1) Licensed ROs specified in this Directive shall facilitate the installation of the System in
+their premises used for the manufacture, storage of imports, distribution and wholesale of
+excisable goods, as the case may be, at its own cost.
+2) The System to be installed in accordance shall be composed of:
+a) Software and system requirements for the management of UIs for the system
+b) Mobile and other applications needed for verification of the UIs for the markings
+c) Production accounting equipment required, if any; and
+d) Devices for the control, registration, recording and transmission of data on quantities
+of excisable goods which have been subject to marking to the Ministry if required by
+the System.
+3) The installation, integration, preventive and corrective maintenance procedures of all the
+equipment comprising the System at the main data center and disaster recovery centre of
+the Ministry shall be done under the supervision of an authorized officer of the Ministry.
+4) The installation, integration, preventive and corrective maintenance procedures at any
+RO’s premises, if required, shall be at the expense of the RO.
+
+21. EXCISE MARKINGS MANAGEMENT SYSTEM - DEVELOPMENT AND
+SUPERVISION
+
+1) The Ministry shall be responsible for:
+a. Defining the functional, security and fiscal control requirements to be observed by
+the Markings Provider in developing the System as set out in the TSN;
+
+13
+
+b. Supervising and monitoring the process of installing the System.
+2) Software required for the management of the UIs compliant with the TSN shall be
+installed in the Ministry premises and appropriate application and management software
+modules will be made available for all manufacturers and importers of excisable goods.
+3) Equipment that may be a part of the Management System shall be installed;
+a. on all production lines at the manufacturer’s premises corresponding to each
+packaging machine or labelling machine, if appropriate;
+b. at the main data centre and disaster recovery centre of the Ministry
+c. The System for the management of imports shall be installed in the manner
+specified by the Ministry
+4) During the installation of the System, the RO shall ensure that the production lines are in
+proper operating condition.
+
+22. NOTICE OF A NEW OR MODIFIED SYSTEM
+
+1) Where a new or modified System is required, the Ministry shall notify the licensed ROs
+in writing at least ninety days before the installation and integration of the new or
+modified System and the notice shall state—
+a. the requirements for the equipment to facilitate use of System;
+b. the adaptive features required, on each production line;
+c. the connectivity features and operating environment for the installation and
+operation of computers and other equipment comprising the System; and
+d. the starting date of installation of the System.
+2) Licensed ROs shall be responsible for the cost of excise markings applicators,
+adjustments or adaptations of their equipment and premises necessary to install and
+integrate the new or modified System on each production line.
+3) Where a licensed RO is required to carry out adjustments or provide information required
+by the Ministry for the installation of the new or modified System, such RO shall carry
+out the adjustments or provide the information at least seven calendar days before the
+date of the installation of the new or modified System.
+
+23.  COMPOSITION OF THE SYSTEM
+
+The System to be installed in accordance with Article 15 of this Directive shall be composed
+of:
+a)  excise Markings authentication and validation equipment;
+b)  devices for identification and association of each package with an individual excise
+Markings;
+c) production accounting equipment; and
+
+14
+
+d) devices for the control, registration, recording and transmission of data on quantities of
+excisable goods which have been Markings to the Tax Authority.
+
+24.  INSTALLATION AND SYSTEM INTEGRATION
+
+The installation, integration, preventive and corrective maintenance procedures of all the
+equipment comprising the System at the manufacturers' or importers' premises, and  the System at
+the main data center and disaster recovery center of the Tax Authority shall be done by a Company
+to be appointed in accordance with Article 10 of this Directive under the supervision of an
+authorized officer.
+
+25.  DEVELOPMENT AND SUPERVISION
+
+The Tax Authority shall be responsible for:
+
+a) defining the functional, security and fiscal control requirements to be observed by the
+Company in developing the System, consistent with the requirements of the TSN;
+
+b) supervising and monitoring the process of installing the System.
+
+26.  INSTALLATION OF EQUIPMENT AND DEVICES
+
+1) Equipment that are part of the Management System shall be installed;
+a) on all production lines at the manufacturer's premises corresponding to each
+packaging machine or labeling machine;
+b) at the main data center and disaster recovery center of the Tax Authority
+2) The System for the management of imports shall be installed in the manner specified by
+the Tax Authority.
+
+27.   NOTICE OF A NEW OR MODIFIED SYSTEM
+
+1) Where a new or modified System is required, the Tax Authority shall notify the
+manufacturers or importers of excisable goods in writing at least thirty days before the
+installation and integration of the new or modified System and the notice shall state—
+a) the requirements for the equipment to facilitate use of System;
+b) the adaptive features required, on each production line;
+c) the connectivity features and operating environment for the installation and
+operation of computers and other equipment comprising the System; and
+d) the starting date of installation of the System.
+
+15
+
+2)  Manufacturers or importers of excisable goods shall be responsible for the cost of excise
+Markings applicators, adjustments or adaptations of their equipment and premises
+necessary to install and integrate the new or modified System on each production line.
+3) Where a manufacturer or importer of excisable goods is required to carry out adjustments
+or provide information required by the Tax Authority for the installation of the new or
+modified System, the manufacturer or importer shall carry out the adjustments or provide
+the information at least seven calendar days before the date of the installation of the new
+or modified System.
+
+28.  ENSURING PROPER FUNCTIONING OF THE PRODUCTION LINE
+
+     During the installation of the System, the manufacturer or importer of excisable goods shall
+ensure that the production lines are in proper operating condition.
+
+29.  REPORTING INOPERATIVE PRODUCTION LINES
+
+1)  The manufacturer or importer of excisable goods shall report to the Tax Authority any
+non-operational production lines within twenty-four hours of the production lines
+becoming non- operational and the Tax Authority shall secure the lines using a security
+seal and register the seal in the System.
+2) Manufacturer's or importers of excisable goods shall not resume operations on non-
+operational production lines without the authorization of the Tax Authority.
+3) For the purpose of this Article “ Non-operational Production Line” means a line which is
+not functioning for over 24 hours due to technical failures, shortage of raw materials,
+market slow down or any other similar reason.
+
+30.  SECURITY OF EQUIPMENT
+
+1) A manufacturer or importer of excisable goods shall be responsible for conservation and
+security of the System installed in their premises.
+2) Manufacturer or importer of excisable goods shall report any operating failure or tamper
+of the security seals within twenty-four hours.
+
+31.  PREVENTIVE AND CORRECTIVE MAINTENANCE OF THE SYSTEM
+
+1)  The preventive or corrective maintenance of the System shall be performed by the
+Company under supervision of an authorized officer,
+2) The Company shall provide the Tax Authority a list of technicians authorized to carry out
+the installation or maintenance of the System and their competence to do the job.
+
+16
+
+32. ADVANCE REPORTS OF NEW BRANDS
+
+A manufacturer or importer of excisable goods shall:
+
+a) declare to the Tax Authority the packages and labels of brands manufactured or imported
+including those for export and duty free shops;
+b) declare to the Tax Authority at least sixty days before the start of the production of new
+brands of goods or any change in the graphic art of existing brands of goods and the
+corresponding packages and labels;
+c) Submitting an application to the tax authority 60 days before establishing or removing
+the management system for the following reasons:
+i)  before installation or removal, for the installation or removal of the System, as the
+case may be, if the manufacturer or importer reactivates inoperative production
+lines;
+ii) before deactivating production lines;
+iii) before carrying out maintenance works on or reallocates production lines;
+iv) before installing new production lines; or
+v) before acquiring or selling industrial machinery or equipment.
+PART FOUR
+MISCELLANEOUS PROVISIONS
+
+33.  MARKING OF DUTY FREE PRODUCTS AND PACKAGES
+
+1) All packages of duty free or export excisable goods specified in the Proclamation shall
+bear distinct markings to enable the goods to be trackable and traceable.
+2) For the implementation of sub-article 1 of this article, the material wrapping the package
+for wholesale purposes shall have printed on it:
+i) in the case of exports, the country of final destination;
+ii) in the case of excisable goods for consumption in Ethiopia, "FOR USE IN
+ETHIOPIA";
+iii) in the case of excisable goods for sale to duty-free shops, or Diplomatic shops,
+"DUTY FREE";
+
+34.  EXEMPTION FROM EXCISE MARKINGS
+
+1)  The following excisable goods shall be exempted from the requirement of excise
+Markings:
+i) excisable goods imported or purchased from a duty free shop by privileged persons
+or institutions; and
+ii) goods destined for export;
+
+17
+
+iii) goods on transit through Ethiopia,
+iv) goods below a commercial quantity imported through international postal service;
+and
+v) excisable goods imported into Ethiopia as samples.
+2)  Excisable Goods  under sub-article 1 (i) of this Article shall be marked “ Duty Free” as
+provided under Excise Tax Proclamation and council of Tax Authoritys Customs
+Regulations.
+
+35.  OBLIGATION TO VERIFY EXCISE MARKINGS
+
+1) A manufacturer, importer, distributor, retailer or any other person involved in the supply
+chain of excisable goods, shall verify and authenticate the Markings placed on excisable
+goods before admitting the goods in the manufacturer's, importer's, distributor's,  retailer's
+or other person's premises.
+2) A person engaged in the distribution or retail of excisable goods shall:
+a) keep delivery notes, invoices or such other documents from the supplier of the
+excisable goods; and
+b) provide in that person's premises sufficient light as may be necessary for the
+verification or authentication of excise Markings;
+
+36.  REFUSAL TO ISSUE EXCISE MARKINGS
+
+ The Tax Authority may refuse to issue excise Markings to a person if that person:
+a) has not fully accounted for excise Markings previously issued to him or her; and
+b)   failed to fully comply with the provisions of the Excise Tax Proclamation relating to
+filing of returns and payment of excise tax.
+
+37.  SEIZURE OF EXCISE MARKINGS, EQUIPMENT AND GOODS
+
+The Tax Authority shall,  as provided in  the Excise Tax Proclamation, the Customs
+Proclamation and Tax Administration Proclamation, seize excise Markings, equipment,
+vehicles or goods where:
+a) with regard to excise Markings;
+(i) excise Markings have been counterfeited;
+(ii) which were subject to be returned to the Tax Authority, were not returned;
+or
+(iii) have been found in the possession of persons other than those to whom
+they were supplied;
+
+18
+
+b)  the vehicle is used in the storage, concealment or transportation of excisable goods that
+have not met the requirements of these regulations;
+
+c) the equipment or plant is used in the manufacture of counterfeit excise Markings; or
+
+d)         with regard to the excisable goods-
+(i) bear counterfeited excise Markings;
+(ii) bear excise Markings affixed in a manner not consistent with this Directive; or
+(iii) do not bear excise Markings as required in accordance with this Directive .
+
+38.  DISPOSAL OF FORFEITED EXCISE MARKINGS, AND SEIZED GOODS
+
+Any excisable goods, Markings, motor vehicle and equipment which are seized under this
+Directive shall be disposed of by the Tax Authority in the manner prescribed under the Customs
+Proclamation.
+
+39. REPEALED AND INAPPLICABLE DIRECTIVES
+
+The Ministry of Finance Excise Stamp Management Directive No 1004/2024 is repealed and
+replaced by this directive.
+
+40. TRANSITORY PROVISION
+
+A manufacturer, importer, distributor, retailer or any other person involved in the supply chain of
+excisable goods, shall not transact with excisable goods in his hands on which excise Markings is
+not affixed or not marked after 120 days from the date the Tax Authority issues a notice through
+an official gazette in which it announces that it has started receiving applications for Excise
+Markings.
+
+41.  EFFECTIVE DATE
+
+This Directive shall come into force on the date of its publication on the Ministry of Finance's
+official website following its registration with the Ministry of Justice.
+
+                                              Done at Addis Ababa,  on this  26th day of  May, 2025
+                                                                                           Ahmed Shide
+                                                                                      Minister of Finance

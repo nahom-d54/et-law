@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2012/1732-food-drug-and-health-care-administration-and-control-authori/content.txt",
     "chars": 589
-  }
+  },
+  "text_file": "directives/2012/1732-food-drug-and-health-care-administration-and-control-authori/text.txt",
+  "text_chars": 11769,
+  "text_pages": 13,
+  "text_extraction": "ok"
 }

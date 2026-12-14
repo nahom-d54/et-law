@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2013/5386-seed-proclamation/content.txt",
     "chars": 517
-  }
+  },
+  "text_file": "law/2013/5386-seed-proclamation/text.txt",
+  "text_chars": 0,
+  "text_pages": 18,
+  "text_extraction": "empty"
 }

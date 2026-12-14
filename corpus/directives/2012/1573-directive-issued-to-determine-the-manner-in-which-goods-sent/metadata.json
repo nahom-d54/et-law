@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2012/1573-directive-issued-to-determine-the-manner-in-which-goods-sent/content.txt",
     "chars": 652
-  }
+  },
+  "text_file": "directives/2012/1573-directive-issued-to-determine-the-manner-in-which-goods-sent/text.txt",
+  "text_chars": 5092,
+  "text_pages": 5,
+  "text_extraction": "ok"
 }

@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2007/12219-solid-waste-management-proclamation/content.txt",
     "chars": 514
-  }
+  },
+  "text_file": "law/2007/12219-solid-waste-management-proclamation/text.txt",
+  "text_chars": 25026,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

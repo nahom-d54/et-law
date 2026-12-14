@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2020/1390-directive-issued-by-the-board-of-investment-regarding-the-ex/content.txt",
     "chars": 424
-  }
+  },
+  "text_file": "directives/2020/1390-directive-issued-by-the-board-of-investment-regarding-the-ex/text.txt",
+  "text_chars": 26464,
+  "text_pages": 30,
+  "text_extraction": "ok"
 }

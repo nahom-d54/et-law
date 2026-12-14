@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2018/1750-guidelines-for-the-collection-of-defective-drugs-and-medical/content.txt",
     "chars": 873
-  }
+  },
+  "text_file": "directives/2018/1750-guidelines-for-the-collection-of-defective-drugs-and-medical/text.txt",
+  "text_chars": 20537,
+  "text_pages": 22,
+  "text_extraction": "ok"
 }

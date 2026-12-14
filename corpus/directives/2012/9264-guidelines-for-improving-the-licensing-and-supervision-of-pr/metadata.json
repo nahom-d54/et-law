@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2012/9264-guidelines-for-improving-the-licensing-and-supervision-of-pr/content.txt",
     "chars": 854
-  }
+  },
+  "text_file": "directives/2012/9264-guidelines-for-improving-the-licensing-and-supervision-of-pr/text.txt",
+  "text_chars": 288,
+  "text_pages": 12,
+  "text_extraction": "ok"
 }

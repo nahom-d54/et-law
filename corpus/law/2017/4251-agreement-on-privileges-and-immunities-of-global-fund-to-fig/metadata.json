@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2017/4251-agreement-on-privileges-and-immunities-of-global-fund-to-fig/content.txt",
     "chars": 993
-  }
+  },
+  "text_file": "law/2017/4251-agreement-on-privileges-and-immunities-of-global-fund-to-fig/text.txt",
+  "text_chars": 8258,
+  "text_pages": 4,
+  "text_extraction": "ok"
 }

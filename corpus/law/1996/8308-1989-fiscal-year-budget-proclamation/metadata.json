@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1996/8308-1989-fiscal-year-budget-proclamation/content.txt",
     "chars": 801
-  }
+  },
+  "text_file": "law/1996/8308-1989-fiscal-year-budget-proclamation/text.txt",
+  "text_chars": 112575,
+  "text_pages": 53,
+  "text_extraction": "ok"
 }

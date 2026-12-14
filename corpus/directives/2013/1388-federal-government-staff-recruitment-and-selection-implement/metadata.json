@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2013/1388-federal-government-staff-recruitment-and-selection-implement/content.txt",
     "chars": 1000
-  }
+  },
+  "text_file": "directives/2013/1388-federal-government-staff-recruitment-and-selection-implement/text.txt",
+  "text_chars": 59705,
+  "text_pages": 64,
+  "text_extraction": "ok"
 }

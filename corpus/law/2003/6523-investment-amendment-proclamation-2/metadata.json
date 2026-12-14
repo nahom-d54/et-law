@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2003/6523-investment-amendment-proclamation-2/content.txt",
     "chars": 333
-  }
+  },
+  "text_file": "law/2003/6523-investment-amendment-proclamation-2/text.txt",
+  "text_chars": 30386,
+  "text_pages": 7,
+  "text_extraction": "ok"
 }

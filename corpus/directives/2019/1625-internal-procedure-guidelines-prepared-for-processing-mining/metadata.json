@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2019/1625-internal-procedure-guidelines-prepared-for-processing-mining/content.txt",
     "chars": 595
-  }
+  },
+  "text_file": "directives/2019/1625-internal-procedure-guidelines-prepared-for-processing-mining/text.txt",
+  "text_chars": 254,
+  "text_pages": 11,
+  "text_extraction": "ok"
 }

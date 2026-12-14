@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2019/7862-requirements-for-persons-with-significant-influence-in-a-ban/content.txt",
     "chars": 800
-  }
+  },
+  "text_file": "directives/2019/7862-requirements-for-persons-with-significant-influence-in-a-ban/text.txt",
+  "text_chars": 20734,
+  "text_pages": 13,
+  "text_extraction": "ok"
 }

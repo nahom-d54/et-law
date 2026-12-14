@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2022/10027-medicine-and-medical-device-import-export-and-wholesale-cont/content.txt",
     "chars": 1882
-  }
+  },
+  "text_file": "directives/2022/10027-medicine-and-medical-device-import-export-and-wholesale-cont/text.txt",
+  "text_chars": 112525,
+  "text_pages": 76,
+  "text_extraction": "ok"
 }

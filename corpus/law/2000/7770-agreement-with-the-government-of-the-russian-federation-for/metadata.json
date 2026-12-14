@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2000/7770-agreement-with-the-government-of-the-russian-federation-for/content.txt",
     "chars": 842
-  }
+  },
+  "text_file": "law/2000/7770-agreement-with-the-government-of-the-russian-federation-for/text.txt",
+  "text_chars": 5200,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

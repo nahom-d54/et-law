@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2018/4501-plant-breeders-right-proclamation/content.txt",
     "chars": 1398
-  }
+  },
+  "text_file": "law/2018/4501-plant-breeders-right-proclamation/text.txt",
+  "text_chars": 109364,
+  "text_pages": 22,
+  "text_extraction": "ok"
 }

@@ -58,5 +58,9 @@
     "text": "directives/2026/42296-pardon-requests-submission-and-granting-directive/text.txt",
     "content": "directives/2026/42296-pardon-requests-submission-and-granting-directive/content.txt"
   },
-  "fetched_at": "2026-12-14T16:40:10.521Z"
+  "fetched_at": "2026-12-14T16:40:10.521Z",
+  "text_file": "directives/2026/42296-pardon-requests-submission-and-granting-directive/text.txt",
+  "text_chars": 13534,
+  "text_pages": 12,
+  "text_extraction": "ok"
 }

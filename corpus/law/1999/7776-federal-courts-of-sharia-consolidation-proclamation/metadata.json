@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1999/7776-federal-courts-of-sharia-consolidation-proclamation/content.txt",
     "chars": 1156
-  }
+  },
+  "text_file": "law/1999/7776-federal-courts-of-sharia-consolidation-proclamation/text.txt",
+  "text_chars": 30433,
+  "text_pages": 7,
+  "text_extraction": "ok"
 }

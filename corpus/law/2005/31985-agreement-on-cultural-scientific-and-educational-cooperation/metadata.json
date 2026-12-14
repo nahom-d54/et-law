@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2005/31985-agreement-on-cultural-scientific-and-educational-cooperation/content.txt",
     "chars": 523
-  }
+  },
+  "text_file": "law/2005/31985-agreement-on-cultural-scientific-and-educational-cooperation/text.txt",
+  "text_chars": 3480,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

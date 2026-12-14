@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2019/3698-defense-forces-proclamation-2/content.txt",
     "chars": 862
-  }
+  },
+  "text_file": "law/2019/3698-defense-forces-proclamation-2/text.txt",
+  "text_chars": 96048,
+  "text_pages": 41,
+  "text_extraction": "ok"
 }

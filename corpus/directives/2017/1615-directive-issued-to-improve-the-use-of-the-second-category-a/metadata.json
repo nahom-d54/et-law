@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2017/1615-directive-issued-to-improve-the-use-of-the-second-category-a/content.txt",
     "chars": 101
-  }
+  },
+  "text_file": "directives/2017/1615-directive-issued-to-improve-the-use-of-the-second-category-a/text.txt",
+  "text_chars": 1752,
+  "text_pages": 4,
+  "text_extraction": "ok"
 }

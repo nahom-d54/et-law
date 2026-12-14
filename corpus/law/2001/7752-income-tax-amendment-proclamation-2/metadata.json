@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2001/7752-income-tax-amendment-proclamation-2/content.txt",
     "chars": 214
-  }
+  },
+  "text_file": "law/2001/7752-income-tax-amendment-proclamation-2/text.txt",
+  "text_chars": 23360,
+  "text_pages": 5,
+  "text_extraction": "ok"
 }

@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2017/1191-addis-ababa-city-administration-vehicle-parking-base-develop/content.txt",
     "chars": 1005
-  }
+  },
+  "text_file": "directives/2017/1191-addis-ababa-city-administration-vehicle-parking-base-develop/text.txt",
+  "text_chars": 272,
+  "text_pages": 11,
+  "text_extraction": "ok"
 }

@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2017/1506-addis-ababa-city-administration-taxpayers-average-daily-inco/content.txt",
     "chars": 294
-  }
+  },
+  "text_file": "directives/2017/1506-addis-ababa-city-administration-taxpayers-average-daily-inco/text.txt",
+  "text_chars": 285,
+  "text_pages": 28,
+  "text_extraction": "ok"
 }

@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2004/6716-technical-and-vocational-education-and-training-proclamation/content.txt",
     "chars": 1440
-  }
+  },
+  "text_file": "law/2004/6716-technical-and-vocational-education-and-training-proclamation/text.txt",
+  "text_chars": 88444,
+  "text_pages": 31,
+  "text_extraction": "ok"
 }

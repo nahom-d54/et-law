@@ -59,5 +59,9 @@
   "content": {
     "file": "law/1999/8204-drug-administration-and-control-proclamation/content.txt",
     "chars": 821
-  }
+  },
+  "text_file": "law/1999/8204-drug-administration-and-control-proclamation/text.txt",
+  "text_chars": 56980,
+  "text_pages": 12,
+  "text_extraction": "ok"
 }

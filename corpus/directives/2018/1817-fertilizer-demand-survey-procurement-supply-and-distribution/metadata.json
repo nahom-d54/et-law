@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2018/1817-fertilizer-demand-survey-procurement-supply-and-distribution/content.txt",
     "chars": 858
-  }
+  },
+  "text_file": "directives/2018/1817-fertilizer-demand-survey-procurement-supply-and-distribution/text.txt",
+  "text_chars": 19020,
+  "text_pages": 20,
+  "text_extraction": "ok"
 }

@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2019/1523-customs-procedures-applicable-to-goods-entering-and-leaving/content.txt",
     "chars": 292
-  }
+  },
+  "text_file": "directives/2019/1523-customs-procedures-applicable-to-goods-entering-and-leaving/text.txt",
+  "text_chars": 249,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

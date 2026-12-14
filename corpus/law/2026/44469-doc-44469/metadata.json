@@ -61,5 +61,9 @@
   "content": {
     "file": "law/2026/44469-doc-44469/content.txt",
     "chars": 601
-  }
+  },
+  "text_file": "law/2026/44469-doc-44469/text.txt",
+  "text_chars": 87346,
+  "text_pages": 50,
+  "text_extraction": "ok"
 }

@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2020/3101-the-convention-on-the-recognition-and-enforcement-of-foreign/content.txt",
     "chars": 595
-  }
+  },
+  "text_file": "law/2020/3101-the-convention-on-the-recognition-and-enforcement-of-foreign/text.txt",
+  "text_chars": 44698,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

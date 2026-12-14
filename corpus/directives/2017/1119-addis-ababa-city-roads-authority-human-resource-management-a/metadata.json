@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2017/1119-addis-ababa-city-roads-authority-human-resource-management-a/content.txt",
     "chars": 604
-  }
+  },
+  "text_file": "directives/2017/1119-addis-ababa-city-roads-authority-human-resource-management-a/text.txt",
+  "text_chars": 47833,
+  "text_pages": 44,
+  "text_extraction": "ok"
 }

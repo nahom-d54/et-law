@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2011/1879-technical-and-vocational-education-and-training-institutions/content.txt",
     "chars": 1687
-  }
+  },
+  "text_file": "directives/2011/1879-technical-and-vocational-education-and-training-institutions/text.txt",
+  "text_chars": 262,
+  "text_pages": 31,
+  "text_extraction": "ok"
 }

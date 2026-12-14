@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2017/1714-price-reliability-guide-for-medicines-medical-equipment-and/content.txt",
     "chars": 989
-  }
+  },
+  "text_file": "directives/2017/1714-price-reliability-guide-for-medicines-medical-equipment-and/text.txt",
+  "text_chars": 173,
+  "text_pages": 23,
+  "text_extraction": "ok"
 }

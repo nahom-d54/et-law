@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2016/5021-a-proclamation-to-provide-for-computer-crime/content.txt",
     "chars": 971
-  }
+  },
+  "text_file": "law/2016/5021-a-proclamation-to-provide-for-computer-crime/text.txt",
+  "text_chars": 56187,
+  "text_pages": 29,
+  "text_extraction": "ok"
 }

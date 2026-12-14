@@ -65,5 +65,9 @@
   "content": {
     "file": "law/2000/8684-emergency-food-security-reserve-administration-for-establish/content.txt",
     "chars": 325
-  }
+  },
+  "text_file": "law/2000/8684-emergency-food-security-reserve-administration-for-establish/text.txt",
+  "text_chars": 27987,
+  "text_pages": 6,
+  "text_extraction": "ok"
 }

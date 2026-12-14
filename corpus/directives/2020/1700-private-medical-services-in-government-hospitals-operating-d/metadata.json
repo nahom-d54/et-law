@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2020/1700-private-medical-services-in-government-hospitals-operating-d/content.txt",
     "chars": 874
-  }
+  },
+  "text_file": "directives/2020/1700-private-medical-services-in-government-hospitals-operating-d/text.txt",
+  "text_chars": 37384,
+  "text_pages": 38,
+  "text_extraction": "ok"
 }

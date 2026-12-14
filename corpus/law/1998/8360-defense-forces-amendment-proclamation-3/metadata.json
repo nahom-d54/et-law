@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1998/8360-defense-forces-amendment-proclamation-3/content.txt",
     "chars": 234
-  }
+  },
+  "text_file": "law/1998/8360-defense-forces-amendment-proclamation-3/text.txt",
+  "text_chars": 29009,
+  "text_pages": 7,
+  "text_extraction": "ok"
 }

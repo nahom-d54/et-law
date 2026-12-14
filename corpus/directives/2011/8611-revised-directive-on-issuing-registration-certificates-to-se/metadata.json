@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2011/8611-revised-directive-on-issuing-registration-certificates-to-se/content.txt",
     "chars": 1120
-  }
+  },
+  "text_file": "directives/2011/8611-revised-directive-on-issuing-registration-certificates-to-se/text.txt",
+  "text_chars": 399,
+  "text_pages": 15,
+  "text_extraction": "ok"
 }

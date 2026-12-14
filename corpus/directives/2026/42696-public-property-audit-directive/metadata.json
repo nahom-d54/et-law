@@ -56,5 +56,9 @@
     "text": "directives/2026/42696-public-property-audit-directive/text.txt",
     "content": null
   },
-  "fetched_at": "2026-12-14T16:40:45.418Z"
+  "fetched_at": "2026-12-14T16:40:45.418Z",
+  "text_file": "directives/2026/42696-public-property-audit-directive/text.txt",
+  "text_chars": 20147,
+  "text_pages": 9,
+  "text_extraction": "ok"
 }

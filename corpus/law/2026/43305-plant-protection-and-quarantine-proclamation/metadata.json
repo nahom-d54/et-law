@@ -63,5 +63,9 @@
   "content": {
     "file": "law/2026/43305-plant-protection-and-quarantine-proclamation/content.txt",
     "chars": 853
-  }
+  },
+  "text_file": "law/2026/43305-plant-protection-and-quarantine-proclamation/text.txt",
+  "text_chars": 68063,
+  "text_pages": 34,
+  "text_extraction": "ok"
 }

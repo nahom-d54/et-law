@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2012/1878-sales-price-estimation-directive-for-development-organizatio/content.txt",
     "chars": 747
-  }
+  },
+  "text_file": "directives/2012/1878-sales-price-estimation-directive-for-development-organizatio/text.txt",
+  "text_chars": 226,
+  "text_pages": 45,
+  "text_extraction": "ok"
 }

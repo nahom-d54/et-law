@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2021/11241-telecommunications-quality-of-service-directive-no-794-2013/content.txt",
     "chars": 546
-  }
+  },
+  "text_file": "directives/2021/11241-telecommunications-quality-of-service-directive-no-794-2013/text.txt",
+  "text_chars": 32340,
+  "text_pages": 32,
+  "text_extraction": "ok"
 }

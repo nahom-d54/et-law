@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1997/8464-electricity-proclamation/content.txt",
     "chars": 488
-  }
+  },
+  "text_file": "law/1997/8464-electricity-proclamation/text.txt",
+  "text_chars": 28538,
+  "text_pages": 7,
+  "text_extraction": "ok"
 }

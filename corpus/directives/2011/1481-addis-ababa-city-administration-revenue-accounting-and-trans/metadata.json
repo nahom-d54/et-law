@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2011/1481-addis-ababa-city-administration-revenue-accounting-and-trans/content.txt",
     "chars": 626
-  }
+  },
+  "text_file": "directives/2011/1481-addis-ababa-city-administration-revenue-accounting-and-trans/text.txt",
+  "text_chars": 349,
+  "text_pages": 18,
+  "text_extraction": "ok"
 }

@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2020/1353-federal-attorney-generals-directive-on-the-provision-of-docu/content.txt",
     "chars": 404
-  }
+  },
+  "text_file": "directives/2020/1353-federal-attorney-generals-directive-on-the-provision-of-docu/text.txt",
+  "text_chars": 5921,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

@@ -59,5 +59,9 @@
   "content": {
     "file": "law/1998/7974-property-mortgaged-or-pledged-with-banks-proclamation/content.txt",
     "chars": 829
-  }
+  },
+  "text_file": "law/1998/7974-property-mortgaged-or-pledged-with-banks-proclamation/text.txt",
+  "text_chars": 10149,
+  "text_pages": 3,
+  "text_extraction": "ok"
 }

@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1997/8469-addis-ababa-city-government-charter-proclamation/content.txt",
     "chars": 328
-  }
+  },
+  "text_file": "law/1997/8469-addis-ababa-city-government-charter-proclamation/text.txt",
+  "text_chars": 46460,
+  "text_pages": 12,
+  "text_extraction": "ok"
 }

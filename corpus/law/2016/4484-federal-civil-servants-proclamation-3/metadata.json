@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2016/4484-federal-civil-servants-proclamation-3/content.txt",
     "chars": 1045
-  }
+  },
+  "text_file": "law/2016/4484-federal-civil-servants-proclamation-3/text.txt",
+  "text_chars": 130207,
+  "text_pages": 65,
+  "text_extraction": "ok"
 }

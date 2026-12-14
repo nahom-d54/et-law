@@ -65,5 +65,9 @@
   "content": {
     "file": "law/1997/8794-addis-ababa-dire-dawa-administration-commercial-registration/content.txt",
     "chars": 295
-  }
+  },
+  "text_file": "law/1997/8794-addis-ababa-dire-dawa-administration-commercial-registration/text.txt",
+  "text_chars": 109642,
+  "text_pages": 31,
+  "text_extraction": "ok"
 }

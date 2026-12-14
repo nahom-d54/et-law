@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2016/1505-mandatory-tariff-information-delivery-directive-no-152-2013/content.txt",
     "chars": 653
-  }
+  },
+  "text_file": "directives/2016/1505-mandatory-tariff-information-delivery-directive-no-152-2013/text.txt",
+  "text_chars": 178,
+  "text_pages": 10,
+  "text_extraction": "ok"
 }

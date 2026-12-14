@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2004/6845-inquiry-commission-to-investigate-the-conflict-occurred-in-g/content.txt",
     "chars": 678
-  }
+  },
+  "text_file": "law/2004/6845-inquiry-commission-to-investigate-the-conflict-occurred-in-g/text.txt",
+  "text_chars": 8672,
+  "text_pages": 4,
+  "text_extraction": "ok"
 }

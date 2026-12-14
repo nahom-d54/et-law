@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1999/8226-ethiopian-national-archives-and-library-proclamation/content.txt",
     "chars": 454
-  }
+  },
+  "text_file": "law/1999/8226-ethiopian-national-archives-and-library-proclamation/text.txt",
+  "text_chars": 41370,
+  "text_pages": 9,
+  "text_extraction": "ok"
 }

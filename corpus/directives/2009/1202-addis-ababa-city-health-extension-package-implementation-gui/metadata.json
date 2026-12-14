@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2009/1202-addis-ababa-city-health-extension-package-implementation-gui/content.txt",
     "chars": 1095
-  }
+  },
+  "text_file": "directives/2009/1202-addis-ababa-city-health-extension-package-implementation-gui/text.txt",
+  "text_chars": 75161,
+  "text_pages": 69,
+  "text_extraction": "ok"
 }

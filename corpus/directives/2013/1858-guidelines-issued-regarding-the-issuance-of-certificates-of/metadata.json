@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2013/1858-guidelines-issued-regarding-the-issuance-of-certificates-of/content.txt",
     "chars": 635
-  }
+  },
+  "text_file": "directives/2013/1858-guidelines-issued-regarding-the-issuance-of-certificates-of/text.txt",
+  "text_chars": 355,
+  "text_pages": 62,
+  "text_extraction": "ok"
 }

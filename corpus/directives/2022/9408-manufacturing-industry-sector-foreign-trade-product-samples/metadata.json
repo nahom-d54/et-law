@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2022/9408-manufacturing-industry-sector-foreign-trade-product-samples/content.txt",
     "chars": 411
-  }
+  },
+  "text_file": "directives/2022/9408-manufacturing-industry-sector-foreign-trade-product-samples/text.txt",
+  "text_chars": 22767,
+  "text_pages": 21,
+  "text_extraction": "ok"
 }

@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2012/5610-2005-fiscal-year-budget-proclamation/content.txt",
     "chars": 488
-  }
+  },
+  "text_file": "law/2012/5610-2005-fiscal-year-budget-proclamation/text.txt",
+  "text_chars": 20008,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

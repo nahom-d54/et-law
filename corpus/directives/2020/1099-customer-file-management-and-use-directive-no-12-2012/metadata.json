@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2020/1099-customer-file-management-and-use-directive-no-12-2012/content.txt",
     "chars": 997
-  }
+  },
+  "text_file": "directives/2020/1099-customer-file-management-and-use-directive-no-12-2012/text.txt",
+  "text_chars": 5806,
+  "text_pages": 7,
+  "text_extraction": "ok"
 }

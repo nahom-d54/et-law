@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2009/1197-addis-ababa-city-administration-government-offices-temporary/content.txt",
     "chars": 355
-  }
+  },
+  "text_file": "directives/2009/1197-addis-ababa-city-administration-government-offices-temporary/text.txt",
+  "text_chars": 15188,
+  "text_pages": 18,
+  "text_extraction": "ok"
 }

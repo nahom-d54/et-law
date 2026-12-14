@@ -63,5 +63,9 @@
   "content": {
     "file": "law/2001/8919-special-public-prosecutors-administration-council-of-ministe/content.txt",
     "chars": 214
-  }
+  },
+  "text_file": "law/2001/8919-special-public-prosecutors-administration-council-of-ministe/text.txt",
+  "text_chars": 48792,
+  "text_pages": 10,
+  "text_extraction": "ok"
 }

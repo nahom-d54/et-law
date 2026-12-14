@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2005/1876-sales-directive-for-government-development-organizations-dir/content.txt",
     "chars": 314
-  }
+  },
+  "text_file": "directives/2005/1876-sales-directive-for-government-development-organizations-dir/text.txt",
+  "text_chars": 187,
+  "text_pages": 16,
+  "text_extraction": "ok"
 }

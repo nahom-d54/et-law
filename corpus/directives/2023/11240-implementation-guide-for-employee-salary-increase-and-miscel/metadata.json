@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2023/11240-implementation-guide-for-employee-salary-increase-and-miscel/content.txt",
     "chars": 540
-  }
+  },
+  "text_file": "directives/2023/11240-implementation-guide-for-employee-salary-increase-and-miscel/text.txt",
+  "text_chars": 6436,
+  "text_pages": 7,
+  "text_extraction": "ok"
 }

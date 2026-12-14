@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2019/1626-directive-issued-regarding-the-issuance-of-mining-operation/content.txt",
     "chars": 943
-  }
+  },
+  "text_file": "directives/2019/1626-directive-issued-regarding-the-issuance-of-mining-operation/text.txt",
+  "text_chars": 212,
+  "text_pages": 6,
+  "text_extraction": "ok"
 }

@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1999/8126-investment-amendment-proclamation-3/content.txt",
     "chars": 224
-  }
+  },
+  "text_file": "law/1999/8126-investment-amendment-proclamation-3/text.txt",
+  "text_chars": 4495,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

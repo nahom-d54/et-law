@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2019/4554-communications-service-proclamation/content.txt",
     "chars": 716
-  }
+  },
+  "text_file": "law/2019/4554-communications-service-proclamation/text.txt",
+  "text_chars": 804459,
+  "text_pages": 41,
+  "text_extraction": "ok"
 }

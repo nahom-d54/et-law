@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2002/7565-income-tax-proclamation/content.txt",
     "chars": 646
-  }
+  },
+  "text_file": "law/2002/7565-income-tax-proclamation/text.txt",
+  "text_chars": 225068,
+  "text_pages": 39,
+  "text_extraction": "ok"
 }

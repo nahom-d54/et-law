@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2017/1818-guidelines-issued-to-determine-the-requirements-for-registra/content.txt",
     "chars": 1000
-  }
+  },
+  "text_file": "directives/2017/1818-guidelines-issued-to-determine-the-requirements-for-registra/text.txt",
+  "text_chars": 66567,
+  "text_pages": 52,
+  "text_extraction": "ok"
 }

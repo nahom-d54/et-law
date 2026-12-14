@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2004/6983-refugee-proclamation/content.txt",
     "chars": 922
-  }
+  },
+  "text_file": "law/2004/6983-refugee-proclamation/text.txt",
+  "text_chars": 38442,
+  "text_pages": 13,
+  "text_extraction": "ok"
 }

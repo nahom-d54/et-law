@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2013/1736-ethiopian-health-insurance-agency-health-insurance-system-im/content.txt",
     "chars": 125
-  }
+  },
+  "text_file": "directives/2013/1736-ethiopian-health-insurance-agency-health-insurance-system-im/text.txt",
+  "text_chars": 34561,
+  "text_pages": 42,
+  "text_extraction": "ok"
 }

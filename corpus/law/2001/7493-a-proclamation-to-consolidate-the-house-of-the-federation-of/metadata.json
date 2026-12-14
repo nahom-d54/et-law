@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2001/7493-a-proclamation-to-consolidate-the-house-of-the-federation-of/content.txt",
     "chars": 682
-  }
+  },
+  "text_file": "law/2001/7493-a-proclamation-to-consolidate-the-house-of-the-federation-of/text.txt",
+  "text_chars": 69095,
+  "text_pages": 13,
+  "text_extraction": "ok"
 }

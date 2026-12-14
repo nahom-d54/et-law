@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2009/1476-payment-of-remuneration-for-pointers-on-the-use-of-sales-reg/content.txt",
     "chars": 253
-  }
+  },
+  "text_file": "directives/2009/1476-payment-of-remuneration-for-pointers-on-the-use-of-sales-reg/text.txt",
+  "text_chars": 271,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

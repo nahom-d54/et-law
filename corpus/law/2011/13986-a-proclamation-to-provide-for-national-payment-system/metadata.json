@@ -65,5 +65,9 @@
   "content": {
     "file": "law/2011/13986-a-proclamation-to-provide-for-national-payment-system/content.txt",
     "chars": 591
-  }
+  },
+  "text_file": "law/2011/13986-a-proclamation-to-provide-for-national-payment-system/text.txt",
+  "text_chars": 519,
+  "text_pages": 26,
+  "text_extraction": "ok"
 }

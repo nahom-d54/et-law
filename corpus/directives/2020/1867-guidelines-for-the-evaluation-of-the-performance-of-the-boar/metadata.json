@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2020/1867-guidelines-for-the-evaluation-of-the-performance-of-the-boar/content.txt",
     "chars": 1116
-  }
+  },
+  "text_file": "directives/2020/1867-guidelines-for-the-evaluation-of-the-performance-of-the-boar/text.txt",
+  "text_chars": 299,
+  "text_pages": 31,
+  "text_extraction": "ok"
 }

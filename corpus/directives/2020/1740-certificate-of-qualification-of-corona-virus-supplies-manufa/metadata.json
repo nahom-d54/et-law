@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2020/1740-certificate-of-qualification-of-corona-virus-supplies-manufa/content.txt",
     "chars": 581
-  }
+  },
+  "text_file": "directives/2020/1740-certificate-of-qualification-of-corona-virus-supplies-manufa/text.txt",
+  "text_chars": 313,
+  "text_pages": 15,
+  "text_extraction": "ok"
 }

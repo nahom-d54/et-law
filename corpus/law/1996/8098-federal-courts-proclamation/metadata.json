@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1996/8098-federal-courts-proclamation/content.txt",
     "chars": 402
-  }
+  },
+  "text_file": "law/1996/8098-federal-courts-proclamation/text.txt",
+  "text_chars": 43232,
+  "text_pages": 11,
+  "text_extraction": "ok"
 }

@@ -54,5 +54,9 @@
   "content": {
     "file": "law/2016/36059-a-proclamation-to-provide-for-geothermal-resources-developme/content.txt",
     "chars": 850
-  }
+  },
+  "text_file": "law/2016/36059-a-proclamation-to-provide-for-geothermal-resources-developme/text.txt",
+  "text_chars": 90305,
+  "text_pages": 35,
+  "text_extraction": "ok"
 }

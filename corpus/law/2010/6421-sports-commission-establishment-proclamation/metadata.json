@@ -63,5 +63,9 @@
   "content": {
     "file": "law/2010/6421-sports-commission-establishment-proclamation/content.txt",
     "chars": 651
-  }
+  },
+  "text_file": "law/2010/6421-sports-commission-establishment-proclamation/text.txt",
+  "text_chars": 99,
+  "text_pages": 6,
+  "text_extraction": "ok"
 }

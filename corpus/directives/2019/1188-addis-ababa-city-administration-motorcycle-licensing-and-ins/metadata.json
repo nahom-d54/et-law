@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2019/1188-addis-ababa-city-administration-motorcycle-licensing-and-ins/content.txt",
     "chars": 2426
-  }
+  },
+  "text_file": "directives/2019/1188-addis-ababa-city-administration-motorcycle-licensing-and-ins/text.txt",
+  "text_chars": 253,
+  "text_pages": 11,
+  "text_extraction": "ok"
 }

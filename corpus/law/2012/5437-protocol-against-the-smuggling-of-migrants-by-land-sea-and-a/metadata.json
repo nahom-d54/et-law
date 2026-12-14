@@ -65,5 +65,9 @@
   "content": {
     "file": "law/2012/5437-protocol-against-the-smuggling-of-migrants-by-land-sea-and-a/content.txt",
     "chars": 525
-  }
+  },
+  "text_file": "law/2012/5437-protocol-against-the-smuggling-of-migrants-by-land-sea-and-a/text.txt",
+  "text_chars": 3595,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

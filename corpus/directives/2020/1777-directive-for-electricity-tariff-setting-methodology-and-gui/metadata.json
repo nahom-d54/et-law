@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2020/1777-directive-for-electricity-tariff-setting-methodology-and-gui/content.txt",
     "chars": 1781
-  }
+  },
+  "text_file": "directives/2020/1777-directive-for-electricity-tariff-setting-methodology-and-gui/text.txt",
+  "text_chars": 178420,
+  "text_pages": 104,
+  "text_extraction": "ok"
 }

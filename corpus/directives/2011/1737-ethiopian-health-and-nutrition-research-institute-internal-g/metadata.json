@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2011/1737-ethiopian-health-and-nutrition-research-institute-internal-g/content.txt",
     "chars": 1003
-  }
+  },
+  "text_file": "directives/2011/1737-ethiopian-health-and-nutrition-research-institute-internal-g/text.txt",
+  "text_chars": 27513,
+  "text_pages": 26,
+  "text_extraction": "ok"
 }

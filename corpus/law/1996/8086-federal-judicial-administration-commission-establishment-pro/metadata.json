@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1996/8086-federal-judicial-administration-commission-establishment-pro/content.txt",
     "chars": 527
-  }
+  },
+  "text_file": "law/1996/8086-federal-judicial-administration-commission-establishment-pro/text.txt",
+  "text_chars": 13488,
+  "text_pages": 4,
+  "text_extraction": "ok"
 }

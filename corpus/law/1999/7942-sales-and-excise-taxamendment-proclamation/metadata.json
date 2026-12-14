@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1999/7942-sales-and-excise-taxamendment-proclamation/content.txt",
     "chars": 187
-  }
+  },
+  "text_file": "law/1999/7942-sales-and-excise-taxamendment-proclamation/text.txt",
+  "text_chars": 10581,
+  "text_pages": 3,
+  "text_extraction": "ok"
 }

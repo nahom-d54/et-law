@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1996/8292-investment-proclamation-2/content.txt",
     "chars": 759
-  }
+  },
+  "text_file": "law/1996/8292-investment-proclamation-2/text.txt",
+  "text_chars": 63195,
+  "text_pages": 15,
+  "text_extraction": "ok"
 }

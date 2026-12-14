@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2015/4878-corruption-crimes-proclamation/content.txt",
     "chars": 1379
-  }
+  },
+  "text_file": "law/2015/4878-corruption-crimes-proclamation/text.txt",
+  "text_chars": 103210,
+  "text_pages": 31,
+  "text_extraction": "ok"
 }

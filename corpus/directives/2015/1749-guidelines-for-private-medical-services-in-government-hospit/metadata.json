@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2015/1749-guidelines-for-private-medical-services-in-government-hospit/content.txt",
     "chars": 873
-  }
+  },
+  "text_file": "directives/2015/1749-guidelines-for-private-medical-services-in-government-hospit/text.txt",
+  "text_chars": 37325,
+  "text_pages": 38,
+  "text_extraction": "ok"
 }

@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2013/1744-health-professionals-registration-and-professional-licensing/content.txt",
     "chars": 405
-  }
+  },
+  "text_file": "directives/2013/1744-health-professionals-registration-and-professional-licensing/text.txt",
+  "text_chars": 18618,
+  "text_pages": 16,
+  "text_extraction": "ok"
 }

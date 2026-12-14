@@ -65,5 +65,9 @@
   "content": {
     "file": "law/2025/39937-2/content.txt",
     "chars": 717
-  }
+  },
+  "text_file": "law/2025/39937-2/text.txt",
+  "text_chars": 10026,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

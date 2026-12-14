@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2018/1814-implementation-guide-for-importing-reproducing-and-returning/content.txt",
     "chars": 496
-  }
+  },
+  "text_file": "directives/2018/1814-implementation-guide-for-importing-reproducing-and-returning/text.txt",
+  "text_chars": 8335,
+  "text_pages": 5,
+  "text_extraction": "ok"
 }

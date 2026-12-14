@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2002/6753-environmental-protection-organs-establishment-proclamation/content.txt",
     "chars": 692
-  }
+  },
+  "text_file": "law/2002/6753-environmental-protection-organs-establishment-proclamation/text.txt",
+  "text_chars": 28495,
+  "text_pages": 6,
+  "text_extraction": "ok"
 }

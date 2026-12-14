@@ -58,5 +58,9 @@
     "text": "directives/2026/42212-value-added-tax-refund-determination-directive/text.txt",
     "content": null
   },
-  "fetched_at": "2026-12-14T16:40:00.732Z"
+  "fetched_at": "2026-12-14T16:40:00.732Z",
+  "text_file": "directives/2026/42212-value-added-tax-refund-determination-directive/text.txt",
+  "text_chars": 19968,
+  "text_pages": 19,
+  "text_extraction": "ok"
 }

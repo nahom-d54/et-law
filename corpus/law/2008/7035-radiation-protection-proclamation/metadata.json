@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2008/7035-radiation-protection-proclamation/content.txt",
     "chars": 1082
-  }
+  },
+  "text_file": "law/2008/7035-radiation-protection-proclamation/text.txt",
+  "text_chars": 43084,
+  "text_pages": 17,
+  "text_extraction": "ok"
 }

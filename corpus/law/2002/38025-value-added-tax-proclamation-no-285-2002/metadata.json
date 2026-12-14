@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2002/38025-value-added-tax-proclamation-no-285-2002/content.txt",
     "chars": 706
-  }
+  },
+  "text_file": "law/2002/38025-value-added-tax-proclamation-no-285-2002/text.txt",
+  "text_chars": 184384,
+  "text_pages": 35,
+  "text_extraction": "ok"
 }

@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2020/1106-directive-on-the-issuance-administration-and-control-of-perm/content.txt",
     "chars": 875
-  }
+  },
+  "text_file": "directives/2020/1106-directive-on-the-issuance-administration-and-control-of-perm/text.txt",
+  "text_chars": 10166,
+  "text_pages": 10,
+  "text_extraction": "ok"
 }

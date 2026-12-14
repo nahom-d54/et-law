@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2018/1716-food-manufacturing-establishments-pre-licensing-guide-direct/content.txt",
     "chars": 848
-  }
+  },
+  "text_file": "directives/2018/1716-food-manufacturing-establishments-pre-licensing-guide-direct/text.txt",
+  "text_chars": 27,
+  "text_pages": 52,
+  "text_extraction": "ok"
 }

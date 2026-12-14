@@ -59,5 +59,9 @@
   "content": {
     "file": "law/1997/8445-1990-fiscal-year-budget-proclamation/content.txt",
     "chars": 801
-  }
+  },
+  "text_file": "law/1997/8445-1990-fiscal-year-budget-proclamation/text.txt",
+  "text_chars": 104940,
+  "text_pages": 51,
+  "text_extraction": "ok"
 }

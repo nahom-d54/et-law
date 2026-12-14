@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2018/4708-energy-amendment-proclamation/content.txt",
     "chars": 413
-  }
+  },
+  "text_file": "law/2018/4708-energy-amendment-proclamation/text.txt",
+  "text_chars": 6494,
+  "text_pages": 4,
+  "text_extraction": "ok"
 }

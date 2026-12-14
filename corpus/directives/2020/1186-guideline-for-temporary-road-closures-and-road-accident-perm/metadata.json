@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2020/1186-guideline-for-temporary-road-closures-and-road-accident-perm/content.txt",
     "chars": 882
-  }
+  },
+  "text_file": "directives/2020/1186-guideline-for-temporary-road-closures-and-road-accident-perm/text.txt",
+  "text_chars": 16,
+  "text_pages": 11,
+  "text_extraction": "ok"
 }

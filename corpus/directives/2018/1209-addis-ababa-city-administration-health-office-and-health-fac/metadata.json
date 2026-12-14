@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2018/1209-addis-ababa-city-administration-health-office-and-health-fac/content.txt",
     "chars": 1088
-  }
+  },
+  "text_file": "directives/2018/1209-addis-ababa-city-administration-health-office-and-health-fac/text.txt",
+  "text_chars": 42908,
+  "text_pages": 27,
+  "text_extraction": "ok"
 }

@@ -67,5 +67,9 @@
   "content": {
     "file": "law/2012/5435-protocol-against-the-illicit-manufacturing-of-and-traffickin/content.txt",
     "chars": 576
-  }
+  },
+  "text_file": "law/2012/5435-protocol-against-the-illicit-manufacturing-of-and-traffickin/text.txt",
+  "text_chars": 4069,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

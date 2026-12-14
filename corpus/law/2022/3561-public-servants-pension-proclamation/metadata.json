@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2022/3561-public-servants-pension-proclamation/content.txt",
     "chars": 853
-  }
+  },
+  "text_file": "law/2022/3561-public-servants-pension-proclamation/text.txt",
+  "text_chars": 93359,
+  "text_pages": 47,
+  "text_extraction": "ok"
 }

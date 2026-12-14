@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2009/1196-addis-ababa-city-administrations-permanent-government-staff/content.txt",
     "chars": 691
-  }
+  },
+  "text_file": "directives/2009/1196-addis-ababa-city-administrations-permanent-government-staff/text.txt",
+  "text_chars": 43526,
+  "text_pages": 33,
+  "text_extraction": "ok"
 }

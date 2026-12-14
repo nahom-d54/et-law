@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2007/12940-forest-development-conservation-and-utilization-proclamation/content.txt",
     "chars": 1587
-  }
+  },
+  "text_file": "law/2007/12940-forest-development-conservation-and-utilization-proclamation/text.txt",
+  "text_chars": 56053,
+  "text_pages": 17,
+  "text_extraction": "ok"
 }

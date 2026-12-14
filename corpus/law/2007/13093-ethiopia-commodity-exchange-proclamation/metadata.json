@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2007/13093-ethiopia-commodity-exchange-proclamation/content.txt",
     "chars": 671
-  }
+  },
+  "text_file": "law/2007/13093-ethiopia-commodity-exchange-proclamation/text.txt",
+  "text_chars": 36985,
+  "text_pages": 13,
+  "text_extraction": "ok"
 }

@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2022/11072-employee-allocation-implementation-guide-for-advanced-level/content.txt",
     "chars": 470
-  }
+  },
+  "text_file": "directives/2022/11072-employee-allocation-implementation-guide-for-advanced-level/text.txt",
+  "text_chars": 31930,
+  "text_pages": 38,
+  "text_extraction": "ok"
 }

@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2014/1663-fraud-monitoring-directive-no-306-2020/content.txt",
     "chars": 603
-  }
+  },
+  "text_file": "directives/2014/1663-fraud-monitoring-directive-no-306-2020/text.txt",
+  "text_chars": 118,
+  "text_pages": 6,
+  "text_extraction": "ok"
 }

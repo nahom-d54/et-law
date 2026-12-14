@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2024/11235-addis-ababa-city-resident-registration-and-resident-service/content.txt",
     "chars": 173
-  }
+  },
+  "text_file": "directives/2024/11235-addis-ababa-city-resident-registration-and-resident-service/text.txt",
+  "text_chars": 51622,
+  "text_pages": 57,
+  "text_extraction": "ok"
 }

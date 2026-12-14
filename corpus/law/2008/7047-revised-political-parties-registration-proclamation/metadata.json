@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2008/7047-revised-political-parties-registration-proclamation/content.txt",
     "chars": 806
-  }
+  },
+  "text_file": "law/2008/7047-revised-political-parties-registration-proclamation/text.txt",
+  "text_chars": 81119,
+  "text_pages": 31,
+  "text_extraction": "ok"
 }

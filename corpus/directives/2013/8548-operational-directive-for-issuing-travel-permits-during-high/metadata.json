@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2013/8548-operational-directive-for-issuing-travel-permits-during-high/content.txt",
     "chars": 566
-  }
+  },
+  "text_file": "directives/2013/8548-operational-directive-for-issuing-travel-permits-during-high/text.txt",
+  "text_chars": 301,
+  "text_pages": 17,
+  "text_extraction": "ok"
 }

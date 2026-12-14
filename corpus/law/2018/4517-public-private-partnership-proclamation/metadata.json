@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2018/4517-public-private-partnership-proclamation/content.txt",
     "chars": 803
-  }
+  },
+  "text_file": "law/2018/4517-public-private-partnership-proclamation/text.txt",
+  "text_chars": 103233,
+  "text_pages": 48,
+  "text_extraction": "ok"
 }

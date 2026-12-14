@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2008/7220-banking-business-proclamation/content.txt",
     "chars": 920
-  }
+  },
+  "text_file": "law/2008/7220-banking-business-proclamation/text.txt",
+  "text_chars": 106894,
+  "text_pages": 41,
+  "text_extraction": "ok"
 }

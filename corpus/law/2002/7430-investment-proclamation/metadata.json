@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2002/7430-investment-proclamation/content.txt",
     "chars": 751
-  }
+  },
+  "text_file": "law/2002/7430-investment-proclamation/text.txt",
+  "text_chars": 59998,
+  "text_pages": 12,
+  "text_extraction": "ok"
 }

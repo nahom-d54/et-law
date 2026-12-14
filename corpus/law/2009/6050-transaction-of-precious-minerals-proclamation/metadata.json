@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2009/6050-transaction-of-precious-minerals-proclamation/content.txt",
     "chars": 265
-  }
+  },
+  "text_file": "law/2009/6050-transaction-of-precious-minerals-proclamation/text.txt",
+  "text_chars": 81086,
+  "text_pages": 20,
+  "text_extraction": "ok"
 }

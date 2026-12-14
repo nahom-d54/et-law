@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2021/13825-directive-on-types-of-works-which-are-particularly-hazardous/content.txt",
     "chars": 360
-  }
+  },
+  "text_file": "directives/2021/13825-directive-on-types-of-works-which-are-particularly-hazardous/text.txt",
+  "text_chars": 13320,
+  "text_pages": 12,
+  "text_extraction": "ok"
 }

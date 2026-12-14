@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2007/12817-special-government-bond-proclamation/content.txt",
     "chars": 243
-  }
+  },
+  "text_file": "law/2007/12817-special-government-bond-proclamation/text.txt",
+  "text_chars": 3741,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

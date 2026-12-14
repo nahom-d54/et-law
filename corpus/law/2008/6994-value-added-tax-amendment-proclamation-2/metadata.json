@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2008/6994-value-added-tax-amendment-proclamation-2/content.txt",
     "chars": 251
-  }
+  },
+  "text_file": "law/2008/6994-value-added-tax-amendment-proclamation-2/text.txt",
+  "text_chars": 51206,
+  "text_pages": 12,
+  "text_extraction": "ok"
 }

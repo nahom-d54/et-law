@@ -59,5 +59,9 @@
   "content": {
     "file": "law/1996/8178-federal-government-of-ethiopia-financial-administration-proc/content.txt",
     "chars": 444
-  }
+  },
+  "text_file": "law/1996/8178-federal-government-of-ethiopia-financial-administration-proc/text.txt",
+  "text_chars": 77367,
+  "text_pages": 17,
+  "text_extraction": "ok"
 }

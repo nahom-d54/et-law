@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1997/8480-federal-rural-land-administration-proclamation/content.txt",
     "chars": 751
-  }
+  },
+  "text_file": "law/1997/8480-federal-rural-land-administration-proclamation/text.txt",
+  "text_chars": 15271,
+  "text_pages": 4,
+  "text_extraction": "ok"
 }

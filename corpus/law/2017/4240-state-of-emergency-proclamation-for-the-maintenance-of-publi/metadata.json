@@ -61,5 +61,9 @@
   "content": {
     "file": "law/2017/4240-state-of-emergency-proclamation-for-the-maintenance-of-publi/content.txt",
     "chars": 986
-  }
+  },
+  "text_file": "law/2017/4240-state-of-emergency-proclamation-for-the-maintenance-of-publi/text.txt",
+  "text_chars": 4827,
+  "text_pages": 3,
+  "text_extraction": "ok"
 }

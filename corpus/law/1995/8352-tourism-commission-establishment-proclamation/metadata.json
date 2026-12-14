@@ -59,5 +59,9 @@
   "content": {
     "file": "law/1995/8352-tourism-commission-establishment-proclamation/content.txt",
     "chars": 221
-  }
+  },
+  "text_file": "law/1995/8352-tourism-commission-establishment-proclamation/text.txt",
+  "text_chars": 8206,
+  "text_pages": 3,
+  "text_extraction": "ok"
 }

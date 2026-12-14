@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2021/3500-capital-market-proclamation/content.txt",
     "chars": 895
-  }
+  },
+  "text_file": "law/2021/3500-capital-market-proclamation/text.txt",
+  "text_chars": 255648,
+  "text_pages": 127,
+  "text_extraction": "ok"
 }

@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2012/8597-competency-verification-for-fleet-management-service-provide/content.txt",
     "chars": 1892
-  }
+  },
+  "text_file": "directives/2012/8597-competency-verification-for-fleet-management-service-provide/text.txt",
+  "text_chars": 197,
+  "text_pages": 30,
+  "text_extraction": "ok"
 }

@@ -1,0 +1,3973 @@
+Directive for Electricity Tariff Setting Methodology and
+Guideline (Directive Number 419/2020)
+ለኤሌክትሪክ ታሪፍ ቅንብር ዘዴ እና
+መመሪያ (መመሪያ ቁጥር 419/2020)
+ግንቦት 19፥ 2013
+የኢትዮጵያ የኢነርጂ ባለስልጣን
+Ethiopian Energy Authority
+
+ETHIOPIAN ENERGY AUTHORITY
+
+Directive for  Electricity Tariff
+Setting Methodology & Guideline
+
+Directive No. __008/2012______
+
+Ethiopian Energy Authority
+May 27, 2020
+
+1
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Abbreviations
+1.  TAM  Tariff Adjustment Mechanism
+
+2. BST  Bulk Supply Tariff
+
+3. CAPM  Capital Asset Pricing Model
+
+4. CCV  Current Cost Valuation
+
+5. CWIP  Capital/Construction Work-In-Progress
+
+6. DORC  Depreciated Optimised Replacement Cost
+
+7. DSM   Demand Side Management
+
+8. DST  Distribution Service Tariff
+
+9. EEA  Ethiopian Energy Authority
+
+10. EEP  Ethiopian Electric Power
+
+11. EEU  Ethiopian Electric Utility
+
+12. HV  High Voltage
+
+13. IBT  Increasing Block Tariff
+
+14. IDC  Interest during Construction
+
+15. IPP  Independent Power Producer
+
+16. Km  Kilometre
+
+17. KVA  Kilovolt Amperes
+
+18. KW  Kilowatt
+
+19. KWh  Kilowatt hour
+
+20. LRIC  Long-run Incremental Cost
+
+21. LRMC  Long-run Marginal Cost
+
+2
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Introduction to the Directive on Tariff Setting Methodology and Guideline
+
+This Directive for electricity tariff setting methodology and guideline is prepared in accordance
+with the energy law and the energy regulations of Ethiopia with a view to providing clear and detail
+directions in the preparation of tariff Application to be submitted to Ethiopian Energy Authority.
+Tariff application can be submitted every four years interval supported by a comprehensive tariff
+study. Tariff application submission is also expected under the regulation in the preparation of
+interim tariff adjustment resulting from the conditions indicated in this Directive. All adjustments
+including the one after the elapse of the regulatory lag require preapproval applications and regular
+rate adjustment computations as per the energy regulation and as more elaborated in this Directive.
+
+This Directive is designed to give sufficient freedom to the Utilities to introduce more innovative
+elements such as in the rebalancing of rates which they may file other alternative structures than
+what is indicated in this Directive.
+
+In other cases while there are a number of proven approaches and methodologies to address specific
+tariff determination such as transmission wheeling charge, the level of development of the  sector
+has been taken in to account in adopting approaches and methodologies subject to the fact that this
+could be revised and upgraded as the need may arise. Still under circumstances where national
+economic situation and the domestic debt and equity market may not provide sufficient statistical
+insight regarding the cost of capital, proxy data and benchmarking from regional or international
+experiences, as may be adjusted to local circumstances are indicated to be used alternatively to such
+benchmarking also suggested in the body of this Directive.
+
+3
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Part One
+General Provisions
+1. Issuing Authority
+This Directive for electricity tariff setting methodology & guideline is issued by the
+Authority in accordance with Article 4(3) of the Energy Proclamation No. 810/2013, and
+Article 31(1) and (2) of the Energy Council of' Ministers Regulation No.447/2019.
+
+2. Short Title
+
+This Directive may be cited as the "Directive for electricity tariff setting methodology &
+guideline, No. ------/2020."
+
+3. Definitions
+
+In this Directive, unless the context requires otherwise:
+1. “Allocative Efficiency” means measurement of a company‟s ability to use a
+combination of inputs in optimal proportions, given their respective prices;
+2.  “Ancillary Services” means services which are provided by the transmission system
+operator to ensure the stability, security and quality of power transmission. These
+services include spinning and non-spinning reserves, voltage control, reactive power
+control and black start capability;
+3.  “Authority” means  the Ethiopian Energy Authority;
+4. “Bulk Generation Tariff” means the charge in the electricity retail tariff, which is paid
+to the distribution licensee to cover the cost of purchasing electricity from the
+wholesale power market. It is determined as a weighted average cost of the system
+generation supplies;
+5. “Bulk Supply Tariff” means the price of electricity at the Bulk Supply Point of the
+power system, which recovers the total cost of generation and transmission services;
+6. “Coincident Factor” means the ratio of coincident demand to maximum demand, and
+it ranges between 0 and 1;
+7. “Demand Side Management” means the practices or approaches which are used to
+influence the amount or timing of consumer‟s energy usage, to ensure efficient
+utilization of scarce resources;
+419/2020
+
+4
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+8. “Demand” means amount of electricity used at a specific point in time, and measured
+in W, KW, MW or GW;
+9. “Dynamic Efficiency” means a firm‟s ability to reduce its costs by implementing new
+production processes. It is concerned with optimal rate of innovation and investment
+to improve production processes to help reduce long-run average cost;
+10. “Kilo Volt Amperes (KVA)” means the total apparent power that a transformer
+supplies to a load;
+11. “Load Factor” means the ratio of the average load over the peak load in a specific
+time period. It is therefore a measure of how steady an electrical load is.
+12. “Peak Coincident Demand” means the demand measured at the same time when the
+system demand reaches its peak;
+13. “Power Factor” means the ratio of active (real) power (KW) to total apparent power
+(KVA);
+14. “Productive Efficiency” means a measure of a company‟s ability to either maximise
+outputs from a given set of inputs, or to produce a given outputs with a minimal set of
+inputs;
+15. “Reactive Power” means the portion of total apparent power which an alternating
+current of an electrical system requires to do useful work, which is measured in VAR.
+16. “Transmission Service Tariff” means the charge paid to the transmission licensee to
+cover the cost of providing transmission network and system operator services, in an
+open and non-discriminatory manner;
+4. Objectives
+The objectives of this Directive are:
+1. To Provide the basis for developing unbundled tariffs for the generation, transmission
+and distribution/sale segments of the electricity supply sector;
+2. To Provide the basis for implementing timely tariff adjustment and hence a multi-year
+tariff regime.
+3. To Establish the tariff-setting process and procedures for reviewing licensees‟ tariffs
+
+5. Scope of the Directive
+This Directive for electricity tariff setting methodology & guideline applies to the
+following grid-connected licensees:
+1. Generation;
+2. Transmission;
+3. Distribution and Sale;
+
+5
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Part Two
+Legal Basis for Tariff Setting
+6. Provisions in the Energy Proclamation and   Energy regulation
+
+1. Article 4 of the Energy Proclamation No. 810/2013 states inter alia that, EEA shall
+have the powers and duties to review tariff proposals in relation to the national grid,
+and submit same to the government for approval.
+2. Article 30, sub-Article 1, of the Energy  Regulation also requires that in reviewing
+and recommending grid related tariff;
+a) Cost of fuel;
+b) Cost of power purchase;
+c) Rate of inflation or deflation;
+d) Foreign Currency fluctuation.
+3. Article 40 sub-article 1 and 2 of the Energy proclamation and Article 29 to 31,  of the
+Energy Regulation 447/2019, which grants powers to the EEA to issue directives to
+be followed by all licensees to compute the various cost components of the revenue
+requirement including all other accompanying costs, and other principles for tariff
+submission.
+4. Article 29 of the  Energy  Regulations outlines the following general principles which
+must guide EEA when reviewing and recommending grid-connected tariffs for
+approval, or approving off-grid tariffs:
+a) Generation, transmission, distribution and sale of electricity businesses must be
+conducted on commercial principles and best practice of the sector;
+b) Need to take account of factors which would encourage competition, efficiency,
+economical use of the resource, efficiency in performance, transparency,
+accommodate the needs of system integrity and attract investment to the
+electricity sector,
+c) Safeguard customers interest and at the same time, ensure recovery of the cost of
+electricity, as per the relevant regulations;
+d) Adopt multi-year tariff principles;
+e) Promote co-generation and generation of electricity of electricity from renewable
+energy sources;
+f) Costs covered by subsidies, cross-subsidies or grants shall not be reflected in the
+costs of business operation,
+
+6
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+g) Tariff adjustments, shall to the extent possible, ensure price stability and
+simplicity of administration;
+5. Access to the transmission network:  third party access to the transmission network
+according to Article 13 and Article 37 of the Energy law 810/2013 and Article 33 of
+the Energy Regulation  447/2019  and based on the conditions specified in the
+license, access to and use of the national transmission grid  shall be open  for
+international power trade; and its use shall be, transparent and cost-reflective, and
+based on transmission service  agreement to be  approved by the regulator
+6. Under Article 21 of this Directive principles and methodology for Transmission
+Wheeling Access Charge  is Provided
+
+7. Tariff Setting and Approval
+
+1. Tariff for grid-connected licensees is to be recommended for approval based on this
+Directive.
+2. In developing the tariff setting methodology and guidelines for grid operation, EEA is
+required to adopt a consultative approach.  Article 41 of the Energy Proclamation
+specifically requires EEA before issuing any directive, to consult representatives of
+the following groups:
+a) Licensees;
+b) Users of bulk electricity service;
+c) Energy efficiency implementing entities; and
+d) Other stakeholders;
+3. Licensees have the obligation as per the Energy proclamation Article 10 sub Article 1
+and the Energy Regulation Article 22 sub Article 4 to submit relevant data and
+information to the Authority. In submitting the data licensees will follow the “Tariff
+Application Information Requirements” guideline annexed to this Directive.
+
+Part Three
+Tariff Principles
+8. Regulatory Objectives
+
+1. Financial Viability
+Financial viability implies that tariffs, including subsidies, should cover prudently
+incurred costs, including return on investment.
+
+7
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+2. Productive  Efficiency
+The regulatory approach adopted should therefore incentivise utility operators to
+achieve cost minimization and ensure that no inefficient cost pass-through is
+transferred to customers in the tariffs.
+3. Allocative Efficiency
+The aim of allocative efficiency is to ensure that tariffs reflect marginal costs,
+especially long-run marginal or forward-looking costs. The tariff should also reflect
+changes which are completely beyond the control of the regulator and the licensees.
+4. Dynamic Efficiency
+The goal of dynamic efficiency is to ensure that licensees are incentivized to think of
+future consumers and invest accordingly in technological innovation. Therefore in
+setting the revenue requirements, it is important to also include the cost of future
+investments. Dynamic efficiency therefore ensures that there is a linkage between
+demand forecast and current and future investment levels.
+5. Distributional Fairness
+Distributional fairness means that the tariff structures and levels for each customer
+class should be consistent with end-user‟s ability to pay. The Regulator can use cross-
+subsidies and/or obtain support through external government subsidy to help
+vulnerable consumers.
+6. In addition to the above regulatory objectives, it is imperative that the adopted price
+regulation takes cognizance of the relevant policy objectives of the government, as
+well as those in the Energy Law or other related Proclamation.
+
+9. Pricing Principles
+
+To apply the above regulatory principles to tariff setting, the following principles should be
+adopted to achieve an efficient pricing methodology:
+1. Cost Reflectivity
+This implies that costs should be allocated to consumers based on the cost of
+causation. Therefore, for efficient pricing, each consumer class should pay the
+appropriate share of the cost of providing the service.
+2. Financial Viability
+Efficient tariff should generate sufficient revenue to ensure the financial viability of
+the utility company by covering prudently incurred costs, so that investors can
+recover the full cost of providing the service, including return on investment.
+Financially sound utilities are more likely to invest and upgrade facilities to improve
+service quality to meet the needs of customers.
+
+8
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+3. Non-discrimination
+The tariff structures and levels should be non-discriminatory and, for the sake of
+fairness and equity, should be applicable to all customers.
+4. Transparency and Ease of Application
+The tariff should be developed through a transparent process, and the retail tariff
+structure should be simple and easy to understand and administer.
+5. Correct Price signals
+The tariff should provide the appropriate price signals to encourage efficiency of
+operations. The tariff should be performance-based and should take into account
+quality of service and operational efficiency of licensees. Correct signals will also
+lead to efficient allocation of resources.
+6. Tariff and Subsidies
+If the policy requires taking account of subsidies in tariff design, then for the sake of
+transparency, the amount of subsidy should be quantified and well-targeted.
+7. Appropriate Tariff Structure
+The tariffs should reflect separate cost components (i.e. fixed and variable costs) in
+order to send the correct price signals to consumers.
+8. Cause Causality
+The “Cost Causer Pay” rule where costs are assigned to customers that caused a cost
+to be incurred, should apply.
+9. Elicit Demand Response
+The electricity tariff should be able to signal the cost of electricity as close to real-
+time, as far as practicable, through Time-of-Use tariffs, Seasonal Tariffs etc.
+10. Encourage Demand Side Management
+An effective tariff structure should promote efficient use of energy, enhance
+productive efficiency and provide clear investment incentives in DSM.
+11. Compatibility with Competition
+The electricity rate structure should reflect competitive market outcomes as close as
+possible. Regulators design unbundled tariff for each segment of the electricity
+industry which would provide open, non-discriminatory and comparable third party
+access to the transmission system as provided in the energy regulation.
+12. Balancing  conflicting objectives
+In practice, some of the pricing principles may be in conflict however a good balance
+between any opposing objectives should be maintained, while taking into account,
+any practical issues which may affect the pricing implementation.
+
+9
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+10. Pricing Approaches
+
+1. Types of Price Regulation
+Price regulation can generally be categorized into the following main types:
+a) Cost of service or Rate of Return;
+b) Incentive Regulation: Price or Revenue Cap;
+c) Hybrid Approach;
+d) Benchmark and Yardstick Regulation;
+2. Cost of Service Regulation
+Cost of service regulation, also known as rate of return regulation, involves assessing
+the cost of various components of the total cost of providing the regulated service,
+and fixing an upper limit on the mark-up allowed on costs. With cost of service
+regulation, any shock to licensees‟ costs is quickly passed on to consumers through
+annual tariff adjustments. If applied in its „purest‟ form, this form of regulation could
+serve as a dis-incentive for utility operators to be efficient, since all or most of the
+costs of the revenue requirements, are immediately passed-through to consumers
+during the annual rate review.
+3. Incentive Regulation: Price Cap and Revenue Cap
+Price Cap regulation consists of setting an upper limit to the average tariff for a
+service, while revenue cap involves setting an upper limit to the revenue that can be
+generated by the service. With incentive regulation, the rationale is to incentivise the
+utility company to cut costs, and attempt to improve productive efficiency above the
+regulator‟s benchmark. In practice, what this means is that if the utility company is
+able to improve its productivity levels at a faster rate than what was assumed in the
+tariff analysis, then the utility may be allowed to keep the higher returns for
+investment, to invest in and improve quality of service delivery. Conversely, if the
+utility‟s productivity improvement is below what was assumed in the tariff analysis,
+then the company will earn lower returns.
+a) In applying the price or revenue cap, the regulator usually set a path for minimum
+cost reduction targets, using an X-factor in the generic RPI - X formula. With
+incentive regulation, it is important that the utility operator‟s costs and
+international cost benchmarks are monitored by the regulator. Setting a cap which
+is too high could enable the operator to reap rents comparable to monopolies.
+b) Price Caps and revenue caps are usually set every 4 - 5 years, and unlike rate of
+return regulation, are largely exogenous to the utility‟s behavior. When applied in
+its „purest‟ form, they can lead to quality of service deterioration, since the
+utilities find that one easy way of reducing cost is to cut investment in quality. It
+
+10
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+is therefore important for regulator to robustly monitor quality of service, when
+either price or revenue cap regulation is used.
+4. Hybrid Approach
+a) A hybrid approach is usually used in practice by modifying the „pure‟ rate of
+return, „pure‟ price cap or „pure‟ revenue cap regulation. This is done by adding
+some guaranteed reimbursement to price cap or revenue cap regime, or adding
+incentives to cost of service regulation. In practice, „pure‟ price cap or revenue
+cap regulation can be made a hybrid regime by incorporating an automatic pass-
+through of exogenous cost to consumers. With this approach, costs which are not
+under the control of the utility company are included in the pass-through
+mechanism. With the pass-through mechanism, any increase or decrease in costs
+is automatically passed on to consumers through a tariff adjustment on periodic
+basis.
+b) A hybrid regime is usually justifiable if there are costs that the utility company
+cannot control, and these are combined with the introduction of incentives.
+5. Benchmark and Yardstick Regulation
+Benchmark and yardstick regulation approaches are usually used in conjunction with
+incentive regulation (i.e. price or revenue cap) and also with rate of return regulation.
+Benchmarking regulation involves the use of information from firms outside the
+regulatory jurisdiction to set targets for the licensees. The main advantage of
+benchmark regulation when used with any of the main approaches is that:
+a) It strengthens the incentive for licensees to improve on efficiency;
+b) Encourages the licensees to pursue cost cutting measures;
+
+Yardstick regulation on the other hand, is used for comparative analysis between or
+among firms within the same regulatory system. With this approach, the costs are
+determined based upon the reported costs of other firms in the same regulatory
+jurisdiction.
+
+11. Adopted pricing approach
+
+1. Generally, a „pure‟ revenue cap approach is adopted in some cases where there is
+relatively stable growth in demand while „pure‟ price cap regulation is generally used
+to promote growth. The main challenge in adopting any of these approaches is the
+ability to accurately forecast system demand. The adoption of „pure‟ price cap or
+revenue cap regulation can result in a static price regulation regime, and this can
+make tariff regulation very rigid and inflexible.
+
+11
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+2. Taking cognizance of the drawbacks associated with „pure‟ rate of return regulation
+in terms of incentives as a result of the annual price reviews, and since one of the
+main objectives      is to enhance access to electricity while incentivizing licensees to
+be efficient and improve quality of service, EEA has adopted a hybrid price cap
+regulation. This is consistent with Article 29 of the  Energy  Regulations which
+stipulates a multiyear tariff thus licensees has to submit a full cost of service tariff
+study every 4 years as per Article 31 sub Article 7 of the Energy Regulation.
+3. The hybrid form of price cap regulation would still involve the use of cost of service
+methodology to determine the base tariff, but in line with the Energy Regulation,
+Tariff Adjustment Mechanism will be incorporated in the tariff-setting process. This
+approach allows for pricing flexibility by including pass-through Adjustment
+Mechanism to take account of costs such as:cost of power purchase, inflation etc.,
+which are outside the control of the licensees.
+4. In applying the tariff adjustment mechanism, EEA could require the licensees to
+justify the need for the tariff adjustment when the uncontrollable variables deviate
+from the values assumed during the base period tariff-setting.
+5. The hybrid price cap formula is represented as follows:
+
+Pt = Pt -1 (1 + CPI - X) ± Z
+Where:
+Pt – 1 = Price in period t
+Pt - 1 = Base period tariff or tariff in period t – 1
+CPI = Consumer Price Index
+ X   = Productivity Gain or X-factor
+ Z    = cost pass-through mechanism
+With hybrid price cap regulation, the period for determining the base period is  4 years.
+
+12
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Part Four
+Revenue Requirements
+
+12. Revenue Requirements Determination
+
+1. Revenue requirements determination is the first step in the tariff development process
+as depicted in figure 4-1 below. To determine the revenue requirements, whether in
+cost of service or incentive regulation, the first task is to determine the cost structure
+and overall level of costs.
+
+Figure 4-1. Tariff Development Process
+
+2. Under step 1, EEA is required to determine which costs are to be recovered in the
+tariff, as well as the basic cost recovery principles or criteria to be applied.  The
+ability to identify the correct cost components in step 1 is critical for ensuring the
+financial viability of the licensee.
+REVENUE REQUIREMENTS:
+Cost structure and overall level of costs
+COST OF SERVICE:
+ Definition of customer categories
+ Cost allocation methodology
+TARIFF DESIGN:
+Definition of tariff structure
+Step 1
+Step 2
+Step 3
+SUBSIDY ISSUES:
+Cross-subsidization and external subsidy  Step 4
+
+13
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+3. In line with the Energy Proclamation which seeks to promote transparency and
+accuracy it is important that the revenue requirements and hence the tariffs, should be
+developed separately (i.e. tariff unbundling) for each value segment of the service, as
+depicted below in figure 4-2.
+Figure 4-2.Components of End-Use or Retail Tariff
+
+13. Components of Revenue Requirements
+
+1. The key cost components which are common to the three segments (i.e. generation,
+transmission and distribution/sale) are:
+a) Regulatory Asset Base (i.e. Rate Base);
+b) Working Capital Allowance;
+c) Regulatory Depreciation;
+d) Operating and Maintenance Expenses;
+e) Cost of Capital or Financial Charges;
+f) Taxes;
+g) Capital Works-In-Progress;
+2. Regulatory Asset Base
+The Regulatory Asset Base (RAB) or the Rate Base is the investment that the power
+utility has made in order to provide the regulated service. The inclusion of the RAB is
+therefore to recognize the investment made by the licensee in fixed assets to supply
+the regulated service. It is computed as the total cost of plant and equipment invested
+in the licensed activity, less the accumulated depreciation. To include an asset in the
+RAB, EEA would need to ensure that the following conditions are met:
+a) The fixed assets must meet the “Used and Useful” rule. This implies that the asset
+must be used or is useful for the production of the regulated product;
+Ancillary
+Services
+Bulk Generation Cost
+Transmission Service Tariff
+= Network and System
+Operator Costs
+Bulk Supply Tariff
+Distribution Service
+Tariff
+Retail or End-User Tariff
+Plus
+Plus
+Plus
+Plus
+Plus
+
+14
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+b) A useful or useable asset means the asset should be in such a condition that it can
+be added to the generation capacity mix or should be able to supply power within
+3 months;
+c) To determine the RAB, it is important to first identify the opening asset base and
+roll it forward to obtain the closing RAB. Asset roll-forward refers to how the
+initial or opening asset base, once determined, is adjusted overtime to reflect
+changes in the value of the productive capability of existing asset base, including
+additional investment.
+d) The Net Fixed Asset from rolling forward of opening RAB is determined as
+follows:
+
+NFAclosing,t  = [RABopening,t – ΣDt ] + AAt – ADt
+where:
+NFAclosing,t= Closing Net Fixed Asset for period t;
+RABopening,t=Opening Regulatory Asset Base for period t;
+ΣDt      = Accumulated depreciation for period t.
+AAt     = Asset Addition during period t;
+ADt     = Asset Disposals during period t;
+3. Working Capital Allowance
+a) Working capital requirement arises where operating expenses are paid in advance
+of revenue receipts, which creates a cost of financing of those operating activities.
+Allowance for working capital is usually taken into account by regulators when
+computing the revenue requirements. It is allowed as part of the rate base because
+it consists of funds that could earn a rate of return if invested in some other
+venture. The working capital, in accounting terms, is the difference between
+Current Assets and Current Liabilities. The main items involved are:
+(1) Inventories (i.e. fuel, supplies, consumables etc.);
+(2) Accounts Receivable;
+(3) Salaries Payable;
+(4) Taxes Payment;
+b) If the Working Capital Allowance is taken into account, the closing Regulatory
+Asset Base for period t, is computed as:
+RABclosingt = Net Fixed Assett + Working Capitalt
+
+15
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+The RAB then becomes the investment upon which the licensee is allowed to earn a
+reasonable return which is calculated as follows:
+Return on Investment = RAB × Cost of Capital
+c) To avoid over-stating of working capital allowance, the following „Guiding
+Principles‟ are used to benchmark the working capital allowance:
+(1) The cost must relate only to the cost of financing operating expenditure;
+(2) The calculation  must relate to only relevant revenue and expenses;
+(3) The calculation should take account of benchmark assumptions about timing
+of cash flows to prevent compensating licensees  for imprudent costs and
+inefficient activities;
+4. Adopted methodology
+
+The working capital allowance can be derived by making explicit assumptions or setting
+regulatory benchmarks regarding the extent to which revenue is received at a lag (i.e. revenue
+lag) and the extent to which operating expenditure is incurred after an activity has been
+performed (expense Lead) to estimate the working capital. The formula is also a function of the
+operating expenditure (opex).
+
+Working Capital Allowance = [Revenue Lag (Days) – Expense Lead (Days)] × Opex
+                                                                      365 days
+
+5. Regulatory Depreciation
+a) Regulatory Depreciation enables the licensees to recover the cost of initial
+investment over the economic life of the asset. Depreciation could be computed
+using either the straight-line or any of the accelerated depreciation methods. With
+the accelerated methods, a higher rate of depreciation is permitted in early years
+of an asset‟s useful life, and a lower rate of depreciation in the later years. As the
+name suggests, this method allows licensees to write off more of their assets in
+the earlier years and less in the later years. The main advantage of this method is
+the tax benefit. By writing off more assets against revenue, companies report
+lower income and thus pay less tax in the early years.In general  the straight-line
+methodology is  adopted this purpose.
+b) Even though depreciation is a non-cash charge to earnings, it is included as an
+item in the revenue requirement because it provides funds for investment in new
+fixed assets. Depreciation, is to be recovered in the tariff over the remaining
+useful life of the fixed assts.
+6. Operation and Maintenance (O&M Expense)
+
+16
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+a) Power utilities (licensees) incur costs during the course of operating their business
+and maintaining plant and equipment. These O&M costs usually include the
+following items.
+(1) Fuel expense for generation;
+(2) Power purchases or power imports;
+(3) Staff salary;
+(4) Repairs and maintenance;
+(5) General and administrative;
+(6) Meter reading and billing;
+(7) Collection expense;
+d) The above list is not exhaustive and the licensee may add other O&M costs for
+the Authority‟s review and approval or disapproval. In assessing the level of
+O&M expense, EEA will focus on estimation of efficient and prudently incurred
+costs. The regulator would therefore  review the licensee‟s costs for
+reasonableness. The utility company would also be required to demonstrate the
+reasonableness of the cost. To include an O&M expense in the revenue
+requirement, EEA will use the following qualifying criteria.
+(1) “Reasonable and Prudent” cost test;
+(2) “Used and Useful” rule;
+7. Capital Work-In-Progress (CWIP)
+a) Capital Works-In-Progress refers to assets that are partly constructed, but yet to
+enter into service. The commonly used options for accounting for CWIP in the
+RAB are:
+(1) Recognize the expenditure at the time it is incurred by the licensee on an
+asset.  This implies including CWIP in the RAB;
+(2) Recognize the expenditure at the time the asset enters into service. This
+implies that CWIP is excluded, but the financing cost incurred during
+construction and prior to commissioning of the asset, may be included in the
+RAB by the regulator;
+b) Qualifying criteria for inclusion in the revenue requirement;
+Regarding Capital Works under construction, the qualifying criteria for inclusion in
+the revenue requirement is a follows:
+(1) Project values equivalent or exceeding 10 percent of the licensee‟s regulated
+asset base requires prior approval by the Authority unless otherwise agreed
+in a power purchase agreement or other agreements approved of or acceded
+to  the Authority.
+
+17
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+(2) Costs would be capitalized and included in the revenue requirements, only
+when construction is completed and the plant or equipment is in operation
+and contributing to the process of providing the regulated product available.
+(3) Interest during construction (IDC) will however be capitalised and
+recovered during the construction period, prior to commissioning.
+8. Asset Revaluation Approaches
+a) Given the capital intensive nature of assets in the electricity sector, the approach
+for recovering the cost of both historic and new investments is very crucial since
+it is a major determinant in the final tariff. It is therefore important that the choice
+of asset revaluation approach or methodology is well-established in the tariff-
+setting Directive. In addition, the chosen approach should be adhered to
+consistently thereafter, since any attempt to make sudden changes could have
+significant price impacts and contribute to regulatory risk. Generally, the asset
+revaluation method for the RAB can be classified as follows:
+(1) Economic Value or Market Based Approach;
+(2) Historic Cost Valuation Approach;
+(3) Replacement Cost Approach;
+
+These approaches are discussed below:
+(1) Economic Value Approach
+The Economic or Market based approach determines the asset‟s value
+largely from its cash generating capacity. It aims to find out the future
+revenue stream minus the cash operating costs that the assets will generate.
+The value is then adjusted to today dollars to allow for time value of money.
+This approach thus reflects the value of the business, as determined by
+investors in the financial markets.  Since this method involves computation
+of the net present value of future cash flows, it is usually used for companies
+which are listed on the stock exchange.
+(2) Historic Cost Valuation Approach
+The historic valuation methodology is used to determine the asset values,
+based on the original purchase price. The advantage of this approach in that
+data is easily available, and is therefore considered an objective approach.
+The disadvantage is that the use of this approach may under-state the asset
+value during time of inflation and over-states it in times of technical
+progress.
+(3) Replacement Cost Based Approach
+
+18
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+The replacement cost methodology aims to estimate the new cost of
+replacing the existing asset with identical assets, but in the same condition.
+The replacement cost approach basically determines the value of an asset by
+adjusting the original cost to reflect subsequent price changes. The
+replacement cost methodology thus overcomes the problem of inflation and
+captures technical innovation and the replacement cost of assets.  The
+purpose of indexing the RAB for inflation is to compensate investors as
+closely as possible, for movements in inflation, and protect them from
+inflation over the tariff period. From the main asset replacement valuation
+methodologies used in the industry.
+(a) Current Cost Valuation (CCV)
+
+The Current Cost Valuation replacement approach takes the historic
+purchase price and rolls it forward by adjusting for inflation and
+depreciation, during the intervening period
+(b) Depreciated Optimised Replacement Cost (DORC)
+
+With DORC, the cost of replacing each asset individually is examined,
+and then adjusted for the age of the asset according to an established
+depreciation schedule. The Depreciated Optimized Replacement Cost
+(DORC) thus adjusts the replacement cost for technical change and
+past investment decisions.
+(c) Reference Utility Approach (RUA)
+
+The RUA requires the regulator to construct a hypothetical company
+which is assumed to provide exactly the same service as an efficient
+utility company. The RUA is a bottom-up engineering approach and
+very flexible to accommodate expansions in the asset base over time.
+This valuation approach results from an optimization process, which
+does not take the age of the assets into consideration.
+
+Current cost valuation  replacement method is adopted since it is believed that this
+method   presents a good balance between simplicity and accuracy, while taking
+cognizance of data availability which simply takes the historic asset purchase price
+and rolls it forward to determine the new asset value by adjusting for inflation and
+depreciation.
+
+19
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+14. Cost of Capital
+
+1. The rate of return to be applied on a licensee‟s RAB, shall be computed using the
+Weighted Average Cost of Capital (WACC), and including a rate of return on
+investment in the licensee‟s revenue requirement. WACC shall be determined by the
+Authority in accordance with the guideline annexed to this tariff methodology
+(ANNEX ONE).
+2. The Authority could consider other approaches to determine cost of capital, such as
+benchmarking where the WACC methodology may not be practically implementable
+in the prevailing national economic context.
+
+Part Five
+Generation Tariff Methodology
+15. Industry Structure
+
+Presently electricity business in the national grid is operated by two public entities.
+Ethiopian Electric Power (EEP) is responsible for electricity generation, transmission and
+substationconstruction, generation and transmission operation, bulk power purchase and
+sale as well as maintenance activities above   66kV. Ethiopian Electric Utility (EEU), is
+now responsible for electricity distribution and sales, operation and maintenance up to
+66kV.
+1. The new industry structure implies that EEA has to regulate the prices of unbundled
+power sector activities, to ensure that proper price signals are sent to; each business
+segment/ IPPs to promote investment in the generation sector.  The minimum
+unbundling requirement is that EEA separates tariffs for generation, transmission and
+distribution/sale. Setting unbundled tariff would require that the Authority embarks
+on accounting separation of the utility financial information, by obtaining reliable and
+credible data on assets, costs and revenues for each activity.
+2. Therefore to ensure effective transition to the envisaged structure it is important that
+the tariffs should be unbundled for each segment of the industry. Therefore in
+accordance with the Energy Regulation 447/2019 tariff should be unbundled for each
+value segment of the supply business namely; power Generation; Transmission and
+Distribution and Sales. This Directive therefore provides the approaches and best
+regulatory practice for determining the electricity tariffs.
+
+20
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+3. The government Industry strategy and the investment law liberalizes power
+generation in the national grid, where government utilities are to purchase electricity
+from generation licensee on the basis of competitive procurement. The Single Buyer
+Model is depicted in figure 5-1 below.
+Figure 5-1. Single Buyer Model
+
+ : Direction of Power Flow
+ : Power Purchase Contracts
+The distribution and sale licensee to purchase electricity from the generation licensees
+to meet customers demand.  Therefore In the short to medium term a Single Buyer, The
+existing business model which also allows the distribution licensee to enter into long-term
+PPA’s with generation licensees (for a direct purchase at a voltage level within its
+Jurisdiction) to purchase electricity, and pay the approved transmission tariff, where
+necessary, to the transmission licensee.
+
+16. Generation Revenue Requirements and Generation Tariff structure
+
+1. Generation revenue requirement
+EEP IPP 2 IPP 3 IPP 1
+EEP: Transmission
+Licensee
+EEU: Distribution
+Licensee
+Domestic, Commercial
+and General Customers
+Industrial
+Customers
+IPP4
+
+21
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+a) The generation tariff revenue requirements will comprise cost elements which are
+recorded on the licensee‟s financial statements. The revenue requirements can be
+derived using either historical or forecasted financial cost, but since investments
+in the electricity sector are generally lumpy, most regulators tend to use forecast
+costs over which the tariffs would be in place. The use of forward looking cost
+items is therefore consistent with the economic principle of Long-run Marginal
+Cost. The forecast period is set at least 4 years.
+b) With the forward-looking pricing philosophy, that new investments are only taken
+into account if they meet the prudent and reasonableness tests, and they represent
+the efficient use of resources. New investments would therefore be submitted to
+EEA as  per the Energy Regulation 447/2018  Article 22 sub Article 9 and Article
+25 sub Article 4 L to be considered as part of the forward-looking tariff
+calculation1.
+c) In the event of over-estimating forecast capital expenditure which could give the
+utility company additional revenue stream, EEA will deal with this problem by
+using ex-post regulation. Ex-post regulation will trigger the use of a claw-back
+mechanism, which will enable EEA to revise the RAB so that any benefit is
+passed-through to consumers as lower tariff, during the next major tariff review.
+
+For the Generation Sector, the Revenue Requirements for the base period is given as
+follows:
+RRGt,i= (RABt,i× WACC) + TOPEXt,i + DEPRt,i+ TAXESt,
+Where:
+RRGt,i = Revenue Requirements for generation sector for period t, for power plant i;
+RABt = Regulatory Asset Base for period t, for power plant i;
+WACC = Weighted Average Cost of Capital, as established by EEA;
+DEPRt = Regulated Depreciation for period for power plant i.
+TOPEXt = Total Operating and Maintenance Cost for period t, for power plant i;
+d) Regulated Total Operating and Maintenance Cost
+The regulated TOPEXfor period t is calculated as follows:
+
+TOPEXt.i = TPPt + O&Mt
+
+1As part of the forward looking pricing philosophy, the licensees are required to submit their future capital investment plan to
+EEA, for calculating the tariffs. The Authority has the obligation to ask the licensees (as per Article 22 (9) and Article 25 sub
+Article 4L of the energy regulation) to justify/explain the significance and level of such investments, before agreeing to roll it
+into the RAB. This covers new investment for expansion, upgrading or retrofitting which is expected to enhance an asset‟s life.
+
+22
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+where:
+TOPEXt,i= Total Operating and Maintenance cost for power plant i.
+TPPt = Total Power Purchase Costs for year t,
+O&M = Regulated operating and maintenance costs for year t.
+The total power purchase cost is calculated as follows:
+TPPt = PPt + PIMt
+where:
+PPt = Cost of power purchase by EEP from IPPs, based on PPAs in year t;
+PIMt = Cost of power imported in year t2;
+e) Bulk Generation Pricing
+(1) In order to achieve optimal economic efficiency in competitive electricity
+markets, the dispatch of generating units is usually based on the Short-run
+Marginal Cost (SRMC), where generating units with lower variable cost are
+dispatched first, followed by the next higher variable cost until demand is
+met. With this approach, the wholesale price of electricity is based on the
+SRMC of the system, which is the variable cost of the last unit which is
+dispatched, to ensure that total generation supply meets demand.
+(2) Considering the level of development of the national electricity sector,
+where there is no robust competition in generation, it will not be appropriate
+to use SRMC to determine the system generation cost. In that regard, the
+Weighted Average Generation Cost methodology is the preferred
+methodology for computing the system Bulk Generation Tariff. This is
+defined as follows:
+
+BGT = (W1G1 + W2G2 + W3 G3+------ WnGN)
+where:
+BGT = Bulk Generation Tariff
+W1, W2, W3, Wn = Weight of each generation technology from system plants. This is
+equal to the percentage contribution of each generation source from the generation mix;
+G1, G2, G3, Gn = Total Tariff (i.e. energy and capacity) for each generation source;
+
+2For well-designed systems which are designed to meet n-1 or n-2 engineering criteria, there is still a probability such a system
+may be in serious deficit or even experience system collapse which will require power import from outside to get the domestic
+power system running. It is therefore appropriate for the methodology to take this into account. During periods where there is no
+power imports, that component decays to zero in the formula.
+
+23
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Therefore it is adopted that: a forward looking should be followed for computing tariff
+since it is consistent with a Long Run Marginal Cost (LRMC) principle and The System
+Bulk Generation Tariff (BGT), which is passed through to the distribution/sale licensee
+and hence to consumers, should be computed using the Weighted Average Generation
+cost.
+2. Generation Tariff structure
+The generation tariff structure should recover both the fixed and variable costs. The
+variable cost may also include the transmission licensee which performs system
+operation, to make dispatch decisions based on merit order principles. The
+recommended generation tariff structure will be a two-part tariff with the following
+components:
+a) Energy Tariff: this recovers the variable cost of the power station and non-fuel
+variable cost. This is expressed as per KWh and determined as:
+Energy Price = Fuel Cost + Non-Fuel Variable Costs
+b) Capacity Tariff: recovers the fixed costs, including investment costs and fixed
+O&M and expressed as available Capacity (KW) and can be determined as
+follows:
+Annual Capacity price = (Investment Annuity + Fixed O&M)
+The capacity tariff would be determined based on the practical and reasonable KW the
+generator makes available to the transmission licensee which also acts as the system operator,
+regardless of amount of energy it generates.
+Part Six
+Transmission Tariff Methodology
+17. Transmission Pricing Objectives
+
+The key objectives of an efficient transmission pricing policy are as follows:
+1. Promote Economic Efficiency:
+2. Promote  connections efficiency;
+a) Encourage efficient use of network;
+b) Produce economic signals for efficient investment;
+c) Encourage efficient location of new power plants;
+3. Promote price transparency and non-discrimination;
+4. Enable transmission company to meet its revenue requirements;
+
+24
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+5. Promote efficient operation and maintenance of the grid ;
+6. Facilitate economic interconnection of new generators;
+7. Be simple, transparent, easy to regulate and practical to implement;
+
+18. Transmission Pricing Approaches & preferred methodology
+
+1. There are widely used transmission pricing philosophies in different countries. The
+various approaches can be categorized as either Historic or Forward Looking. There
+are also other techniques like hybrid of the two and nodal pricing approaches.
+2. Based on its simplicity for implementation and for its ability to recover investment
+through the transmission, the postage Stamp method is used for Ethiopian electric
+energy transmission pricing.
+3. Description of the various pricing techniques;
+a) Historic Cost Techniques
+Historic cost pricing category includes; postage stamp pricing, Megawatt-Mile or
+Load flow pricing and Megawatt-mile or distance based pricing.
+(1) Postage Stamp
+In the postage stamp pricing, all the transmission customers are allocated a
+uniform transmission price, irrespective of the load imposed or congestion
+created. It is based on average system costs and is associated with the
+following advantages:
+(a) It is easy and simple to implement;
+(b) Has the ability to recover investment in existing system;
+Despite the above advantages, this pricing approach has got the following
+limitations. It is determined:
+(c) Independent of distance;
+(d) Independent of supply and delivery points;
+(e) Independent of  the loading imposed on the transmission circuit;
+(f) Could lead to sub-optimal pricing;
+
+(2) Megawatt-Mile or Load Flow Method
+The MW-mile method is described as a „flow-based‟ type because it is
+based on both the magnitude (i.e. MW of power flow) and distance (i.e.
+Mile or Km) between the entry and exit points. The transmission prices are
+determined based on LOAD FLOW studies to determine the percentage of
+transaction.  This pricing method has got the following advantages.
+(a) Takes account of changes in MW flows due to transactions;
+(b) It is considered to be reasonably cost reflective;
+(c) Reduces the problem of price discrimination;
+
+25
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+The pricing method is however associated with the following disadvantages:
+(d) Fails to take account of line reliability and congestion;
+(e) It ignores changes in flows through facilities which are located along
+the pre-determined path;
+(f) Fails to take account of future expansion costs;
+(g) Ignores future investment costs;
+(h) Could lead to under-recovery of transmission system capital costs, if
+applied in its „pure‟ form;
+(3) Megawatt-Mile or Distance Based Method
+(a) With the MW-mile or distance based method, it is assumed that the
+distance travelled by the energy transmitted under a specific
+transmission network transaction is either on a „straight-line‟ basis
+between the points of entry and exit to the network, or on a contract
+path basis agreed by the parties involved. The MW-km of the
+transaction is determined and the ratio of this to the total system MW-
+km, is used to compute the cost of the transaction.
+(b) Even though this method possesses strong cost recovery characteristics
+and is the relatively simple and easy for the users to understand, it fails
+to take account of the actual operation and costs incurred on the
+system.
+b) Forward-Looking Techniques
+Forward looking category pricing includes; short run marginal cost (SRMC)
+pricing, long run marginal cost (LRMC), short run incremental cost (SRIC)
+pricing and long run incremental cost (pricing).
+(1) Short-Run Marginal Cost (SRMC)
+The SRMC measures how much it costs the transmission system to accept
+an additional unit of energy and deliver it to a buyer. Due to economies of
+scale and high capital cost, the SRMC is always below the Average Total
+Cost. Therefore, the use of SRMC could therefore lead to under-cost
+recovery.
+(2) Long-Run Marginal Cost (LRMC)
+The LRMC is the cost of supplying an additional unit of energy, when the
+installed capacity increases optimally to meet marginal increase in demand.
+The LRMC is forward-looking and takes into account, both the capital and
+operational costs, and has the following advantages:
+(a) Gives correct price signals to users (i.e. generators and loads);
+(b) Generates investment capital for future growth;
+The pricing approach is however associated with the following limitations:
+(c) Could be too high during periods of high loads;
+
+26
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+(d) Does not take impact of  line reliability into account;
+(e) For small systems, lead to high transmission tariff;
+
+(3) Short-Run Incremental Cost
+The Short-run Incremental Cost recovers the additional transmission which
+is triggered by new transactions. For the short-run incremental costs, only
+the operating costs of the existing facilities and new transactions are taken
+into account. It is determined by analysing the transmission operating costs
+with and without the particular transaction.
+(4) Long-Run Incremental Costs
+The Long-run Incremental Costs are determined by taking account of both
+the capital and operating costs, as well as upgrading and reinforcement
+costs. It is computed by analysing the costs with and without the
+transmission transaction.
+c) Hybrid Approach
+The hybrid approach basically involves the use of any of the historic cost methods
+and adapting it to be forward- looking by recovering both the historic and
+forward-looking capital costs. In practice, the final tariffs can still be
+denominated as a simple flat rate, which recovers both the historic and future
+costs.
+d) Nodal Pricing
+(1) Nodal pricing is considered to be an efficient transmission pricing approach.
+This pricing philosophy is usually justified on the grounds of locational
+economic signals. With nodal pricing, each origin and destination node has
+its own price. This pricing methodology aims to manage congestion and set
+transmission prices through a centralized market, based on economic
+dispatch.
+(2) Even though economic efficiency has been advanced as the main advantage
+of nodal pricing, on the other side it may be said that the efficiency claims
+are based on unrealistic or simplistic assumptions, and there are two major
+issues associated with it that has resulted in the system being rarely adopted
+in practice. First, this methodology may result in under-recovery of fixed
+costs, as pricing is a function of marginal costs.
+(3) To set the prices, the transmission system operator would require constant
+real-time information about all loads, generators and bids. This implies that
+prices would vary over different nodes, and also over time as supply,
+demand and transmission constraints change. This creates significant
+instability and complexity in implementation, requiring advanced
+information technology and communications, often resulting in countries
+adopting different pricing systems or simplifications of full nodal pricing.
+
+27
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Therefore in practice, the nodal pricing can be very complex to calculate and
+implement, and many market participants may see the results as coming
+from a „black box‟. The figure below compares the main pricing
+philosophies with respect to economic efficiency and degree of complexity.
+Even though the postage stamp approach has the drawback of not being
+economically efficient and cost reflective, it is very simple to implement and
+has good cost recovery characteristics.
+For a start the postage stamp method which is adapted to be forward-looking is
+the preferred approach however in future, depending on the level of sophistication
+of the electricity infrastructure other appropriate approach could be adopted in
+place of the postage stamp approach.
+ Figure 6-1. Efficiency versus Complexity of Transmission Pricing Method
+Efficiency
+
+19. Network Cost Recovery
+
+1. The network or the „wires‟ aspect of the transmission business is a monopolistic
+activity and must therefore be regulated, and  the transmission system licensee is
+required to recover its cost of service for this aspect of its operations. The first step is
+to determine the revenue requirements for the network services, and the second step is
+to determine how the revenue requirement is to be recovered. The transmission
+system network revenue requirements are given as follows:
+
+TRRN = (WACC × RAB) + OPEX + DEPR + ALLOWABLE NETWORK LOSS
+where:
+ TRRN = Transmission Network Revenue Requirements
+ WACC = Weighted Average Cost of Capital as determined by EEA;
+Postage
+Stamp
+Nodal
+Pricing
+MW – Mile
+(Distance)
+MW – Mile
+(Load Flow)
+
+28
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+ RAB = Regulatory Asset Base;
+ OPEX = Operating and Maintenance Expenditure;
+ DEPR = Depreciation;
+2. The network tariff is calculated based on forward-looking revenue requirements and
+estimated volumes of energy flowing over the entire system, using the postage stamp
+approach, where the total transmission network cost is allocated among all users,
+based on the peak demand (MW).
+ The postage stamp methodology can be represented as follows:
+Postage Stampt (Birr/MW)  = TRRt
+ MWpeak,t
+where:
+         TRRt      = Total Transmission Revenue Requirements for period t (Birr, Millions)
+        MWpeak,t = Transmission System Peak Demand for period t (MW)
+
+20. System Operation Fee/ when system operator is a separate entity
+
+1. The transmission licensee also performs a second critical function of System
+Operation. This function is a monopolistic activity and must therefore be regulated by
+EEA. For the sake of tariff transparency, this cost must be accounted for separately
+and collected from all market participants. The System Operator costs would usually
+cover the following, among others:
+a) Salaries;
+b) Facilities;
+c) Information System;
+d) Fixed Assets
+2. Since most of these costs are fixed, cost recovery can be achieved through a fixed
+monthly fee to all market participants. The transmission company should therefore be
+required to submit details of cost forecast to EEA for review and approval. In the
+event that the licensee fails to submit separate tariff proposals for the network and
+system operator functions, EEA could use a demand or capacity-based cost allocation
+parameter as explained in the section 7.4.2 of this document.
+
+21. Transmission Wheeling Access Charge
+
+1. Transmission Wheeling Concept
+This section of the report examines the concept of transmission wheeling and looks
+at the various wheeling charge models employed internationally, with the objective
+
+29
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+of recommending a wheeling pricing framework which is practical and relevant to
+the electricity sector.
+Wheeling can be described as the “rental” of a grid operator‟s transmission (or
+distribution) infrastructure for the transportation of electricity.  When a wheeling
+transaction takes place, the transmission licensee/system operator receives energy
+into its control area from one party, and transmits this energy to a third party either
+within or outside the control area. Wheeling charge which arises out of wheeling
+transaction can occur under any of the following three scenarios:
+a) Wheel –Through;
+b) Wheel – Out;
+c) Wheel – Within;
+
+a) Wheel-Through
+This occurs when energy is wheeled or imported into, and across a transmission
+licensee/system operator control area, and finally exported out of the control area.
+Figure 6-2. Transmission Wheel-Through Concept
+
+In the above figure, Areas 1 and 2 are the location of the Selling or Purchasing entities
+
+b) Wheel-Out
+This type of wheeling transaction occurs when energy is produced or sourced in the
+transmission licensee/system operator‟s control area and exported out of the control
+area.
+Figure 6-3. Transmission Wheel-Out Concept
+
+AREA 1 AREA 2 TSO CONTROL
+AREA
+AREA 1 TSO
+CONTROL
+AREA 2
+
+30
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+In the above figure, Area 1 is the purchasing entity‟s location in another control
+area, while Area 2 is the Selling or Generating entity‟s location.
+
+c) Wheel-Within
+This happens when the transmission system operator schedules electricity from
+within its control area but uses its grid to serve a Bulk Load or Customer e.g.
+Industrial load. In some instances, the locally sourced energy is complemented by
+imported electricity to meet a Bulk Customer load.
+
+Figure 6-4.  Transmission Wheel-Within Concept
+
+OR LOAD
+
+In the above figure, the TSO schedules import or generation from within its controlled
+area, to serve a bulk load or customer.
+
+22. Transmission Wheeling Charge Pricing
+
+1. The pricing principles stated for transmission service tariff determination also apply
+to wheeling charge pricing and for ease for reference, these principles are re-stated
+below:
+a) Non-discriminatory: There should be no undue preference to any connected
+customer over the other;
+b) Full cost recovery: Wheeling access charge should only reflect the transmission
+asset cost associated with the wheeling transaction;
+c) Should promote efficiency;
+d) Transparency and predictability;
+BULK CUSTOMER
+
+     TSO CONTROLAREA
+GENERATOR
+Import
+BULK CUSTOMER LOAD
+
+31
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+e) Ensure equity and fairness;
+f) Ease of implementation;
+
+2. Wheeling Charge Methodologies
+The transmission pricing philosophies which were discussed in the previous section
+are also applicable to wheeling charge. These pricing methodologies are classified
+either as historic cost, forwardlooking or real time in Table 6-1.
+
+Table 6-1. Transmission Wheeling Pricing Methodologies
+Pricing Philosophy Historic Cost Forward Looking Real Time
+Postage Stamp √
+Contract Path √
+MW-mile  (Distance-based) √
+MW-mile (Load Flow-based √
+SRMC               √
+LRMC               √
+LRIC               √
+Nodal Pricing   √
+
+In deciding which wheeling charge pricing philosophy to adopt, the following issues must be
+carefully considered:
+
+a) What should be the balance between simplicity of approach and efficient price?
+b) Should a price signalling a historic or replacement cost approach be adopted?
+c) Which method best deals with the problem of congestion management?
+d) What should be the loss allocation methodology?
+
+3. Adopted Transmission Wheeling Charge Pricing Approach
+As the nodal pricing, which is considered to be the efficient pricing method, is very
+complex to apply, therefore, at the current state of the country‟s electricity service,
+the adoption of nodal pricing is not appropriate; therefore  given the good balance
+which the MW-mile (or MW-Km) approach presents with respect to simplicity
+and efficiency, the MW-mile methodology is recommended for determination of
+transmission wheeling charges.
+
+32
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+23. Wheeling Charge Determination
+
+1. In order to calculate the wheeling charge, it is important to understand the various
+scenarios under which a wheeling transaction can occur. These locational transactions
+are as follows:
+
+a) Scenario 13: Wheeling transaction which involves only the transmission lines or
+the primary circuits;
+
+b) Scenario 2: A transaction where the both generator and the load are embedded
+within two distribution areas, but the transmission lines are required to move
+power between the generator and the load;
+
+c) Scenario 3: Wheeling service for which either the generator or the load are
+located at the end of a distribution line, and therefore would require the use of a
+transmission line. With this scenario, either the generator or load could also be
+located at the end of a transmission line.
+
+d) Scenario 4: This refers to a transaction where both the generator and load are
+located at the end of distribution lines, and therefore no transmission lines are
+involved.
+a) Scenario 4: This refers to a transaction where both the generator and load are
+located at the end of distribution lines, and therefore no transmission lines are
+involved.
+2. Wheeling Charge Cost Allocation
+a) The fixed costs of the wheeling charge between the injection and delivery points
+shall have the following cost components:
+(1) Annual capital costs;
+(2) Annual operating and maintenance cost of transmission assets;
+(3) Network Losses;
+b) In calculating the wheeling access charge, the capital costs to be considered will
+be those associated with the wheeling transaction. The transmission asset cost for
+Wheeling Access Price, is calculated using the MW-mile (or MW-km) method as
+follows:
+(1) Carry out a full load flow analysis to determine the use or the maximum
+MW on the respective lines, and calculate the proportion of load imposed by
+the wheel transaction;
+
+3Scenarios 1 and 3 which involve the use of the transmission lines are the likely scenarios under the East African
+Power Pool. As the market open up in future, the other two scenarios are likely to also emerge.
+
+33
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+(2) Determine the power flows through the network due to a specific
+transaction;
+(3) Determine the total value of assets due to the maximum power flow on each
+line, associated with the wheeling;
+c) In determining the capital cost of wheeling, the Authority shall consider;
+(1) Only efficient and prudently incurred costs of the network assets along the
+primary and secondary circuits.
+(2) The cost of system reinforcement required to provide the Wheeling access
+and ensure system stability and reliability.
+(3) To ensure full cost recovery, the wheeling charge computation will also take
+account of energy losses in the transmission network as a result of the
+wheeling transaction.
+d) Treatment of Losses
+(1) In calculating the transmission wheeling charge, cost of losses can be
+expressed as follows:
+Cost of losses (US$) = [8760 (hours) × Peak Losses (MW) × Loss Load
+Factor] × Bulk Generation Price.
+where:
+Peak Losses (MW) = Maximum increase in transmission losses associated with
+the wheeling transaction;
+The Loss Load Factor can be calculated using the generic formula which is usually used
+by the World Bank in and other agencies for peak loss analysis.
+Loss Load Factor4 = [0.7 × (Load Factor)2 + 0.3 × (Load Factor)]
+
+(2) Alternatively, the Loss Load Factor (LLF) can also be calculated as:
+Average Power Loss ÷ Power Loss at Maximum Demand
+For wheeling which involves the distribution network, the calculation of cost of losses
+and loss load factor is the same as above. The only difference is in the calculation of peak
+losses (MW), which is expressed as:
+Peak LossesDistrib= Maximum Capacity × Technical Losses (at the
+appropriate voltage level)
+(3) Although it can be argued that there may be instances where wheeling
+transaction can reduce system losses, in general losses on a power
+
+4 Typically this methodology is accepted by the World Bank and other agencies for determining the Loss Load
+Factor. This methodology was just for network system Technical loss World Bank funded study for Ghana (2000).
+Was also used in other countries such as Jamaica during Wheeling Network Analysis (2013).
+
+34
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+transaction occur during electricity transmission and distribution. Therefore
+if losses occur as a result of a wheeling transaction, this gap must be filled
+by the transmission licensee/ system operator by purchasing extra
+generation. It is therefore fair that the transmission licensee is compensated
+for replacing the electricity losses by purchasing the extra generation. In the
+event that the wheeling transaction contributes to reduction of system
+technical losses, the wheeler must be compensated through the pricing
+mechanism.
+(4) In order that the cost of losses are properly assigned in wheeling transaction,
+EEA and the licensee will work together to establish the current loss levels,
+and define the regulatory benchmark. The level of losses on the transmission
+lines may be calculated from the wheeling transaction based on LOAD
+FLOW MODELLING.
+(5) For distribution system wheeling transaction, the cost of losses shall be
+based on the voltage levels. The calculation of distribution losses for a
+wheeling transaction should however exclude non-technical or commercial
+losses.
+3. Wheeling Charge Formulation
+a) The annual wheeling capital cost can be formulated as follows:
+
+TCCA = CCA + O&MA
+where:
+TCCA = Annual total capital cost;
+CCA = Portion of annual capital cost used to provide the wheeling transaction,
+including return on investment;
+O&MA = Fixed and operating and maintenance cost, pro-rated based on reserved
+capacity for wheeling;
+(1) The annual fixed O&MA is allocated as follows:
+
+O&MA = (Operating + Maintenance Cost) x [MVA Wheeling]
+                       [MVA Available ]
+where:
+MVA Wheeling  = Actual wheeled capacity;
+MVA Available = Available capacity for wheeling;
+
+35
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Alternatively, the O&M costs can be recovered by allowing a pre-determined margin on
+the capital costs of equipment to cover an appropriate amount of the O&M costs on an
+annual basis. Even though annual allowances may vary from one regulatory jurisdiction
+to the other, typical figures in the range 2%-5% of the capital cost per annum are
+applied to cover O&M costs. This amount needs to be sufficient to cover the costs of
+operating the centralised electricity wheeling control functions within the transmission
+operator business, as well as the maintenance requirements of the individual assets.
+(2) The allocated annual capital cost (CCA) is calculated as follows:
+
+CCA= Total Annual Wheeling Capital Cost x   [ MVA5 Wheeling]
+          [ MVAAvailable ]
+
+The total annuitized capital cost is calculated using the capital recovery factor as follows:
+The total annual wheeling capital cost = P ×  [i × (1+i)n]
+                                        [(1+i) n-1)]
+
+P = Total Investment cost, including cost of reinforcement or upgrade;
+i = Discount rate (%), as determined by EEA;
+n= Economic life of transmission network asset as stated in the uniform system of accounts;
+b) Monthly Wheeling Tariff
+
+The monthly wheeling access charge (WACm) shall be calculated using the wheeling capacity
+in MW, but finally converted into energy charge (MWh) using the load factor. The monthly
+wheeling charge can thus be formulated as follows:
+
+WACm (US$/MW)=1 x [CCA + O&MA + CAL]  = K
+                    12          MWwheeling
+
+WACm(US$/MWh) = K / (LF X 8760)
+where:
+CAL= Annual Cost of Losses (US$);
+LF = Load Factor;
+
+5 MVA = Power Factor of Load x MW, and therefore the use of MVA recognises customer load.
+
+36
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Part Seven
+Distribution System Tariff Methodology
+24. Distribution System Revenue Requirements
+
+1. The Ethiopian distribution and sale activities costs have two components; distribution
+service cost and retail costs. Distribution service cost includes ownership, operation
+and maintenance of distribution assets while the retail costs include metering, billing
+and other consumer related costs.
+
+Distribution service cost therefore includes;
+Network fixed asset and capital related costs;
+ Operation and maintenance costs;
+ Distribution Losses;
+Similarly, retail costs include;
+ Marketing;
+ customer services,
+ meter reading and billing
+ collections and complaint resolution.
+
+The total distribution Revenue Requirements for the distribution service charge can therefore be
+expressed as follows:
+RRDSC = (WACC × RAB) + O&M + CUST. SERVICES6 + DEPR. +
+LOSSESDISTR + TAXES
+where:
+RRDSC = Total Revenue Requirements for Distribution System;
+WACC = Weighted Average Cost of Capital;
+RAB  = Regulatory Asset Base;
+O&M = Operations and Maintenance Costs;
+DEPR. = Depreciation;
+
+6 In this methodology, the customer service cost is separated form O&M for the sake of tariff transparency and
+lessening of information asymmetry, the licensee. This assist the regulatory review by providing a better
+understanding of licensee’s operating cost structure.
+
+37
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+CUST.SERVICES  = Customer Service Costs;
+LOSSESDISTR.         = Benchmark Distribution System Loss;
+25. Allowable Losses
+
+1. Technical losses are associated with electricity transported over transmission and
+distribution network and it is a function of each voltage level and should therefore be
+part of the revenue requirement for the DST.
+2. The Authority  determine average loses to be passed through to customers in tariff
+determination, which  include technical as well as portion of the non technical loss.
+3. Accordingly for power transmission a maximum of five percent and for power
+distribution a maximum of seven percent loss to be accounted in the tariff
+computation.
+4. The licensee shall prepare a comprehensive studies and system load flow analysis   to
+define a loss reduction roadmap for achieving the ultimate regulatory target. The
+Authority could use such analysis and study to time to time revise its regulatory
+losses of the power transmission and power distribution systems.
+5. Thus:
+a) DST be adjusted by a loss factor to account for technical losses, and this should
+be based on AVERAGE LOSSES;
+b) Loss factors in excess of the regulatory benchmark value should not be passed-
+through the tariff to consumers. Cost of excess losses should be borne by the
+distributor
+c) For the sake of tariff transparency, the revenue requirements should separately
+identify the customer service costs
+
+26. End-User Tariff Derivation
+
+1. The End-Use Tariff would consist of the following three components:
+
+a) Bulk Generation Tariff (BGT);
+b) Transmission Service Tariff (TST), including Network and System Operator
+charge;
+c) Distribution Service Tariff (DST);
+
+2. The End-Use tariff can therefore be represented as follows:
+
+EUT = BGT + TST + DST
+
+38
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+27. Customer Categorisation and Cost Allocation
+
+1. Customer Categorisation
+
+a) Tariff Structures are usually defined based on customer categories or classes. A
+customer class can be described as a group for which a particular tariff is
+developed. Customer classes are generally defined based on the voltage level of
+service delivery and usage characteristics such as load factor, Time-of-Use etc.
+Customer classification is an important step in the tariff design process because it
+ensures that correct price signals are sent to consumers. It also helps to quantity
+and rationalizes any cross-subsidization among the various customer categories.
+b) In practice, customer classification usually involves categorizing customers into
+similar load profile groups, since each customer category is expected to take
+supply from different voltage levels. Proper customer categorization is therefore a
+key step in the cost allocation process since customers who take supply at a
+certain voltage level, would need to pay for costs associated with these voltages,
+while those who take electricity at a lower voltage level, must pay tariffs which
+reflect both high and low voltages.
+c) In line with best regulatory practice, the following criteria are usually used for
+customer classification:
+(1) Voltage: This is the voltage level at which electricity is supplied to the
+consumer. It also helps in loss allocation to the various tariff classes;
+(2) Load Profile: Customers are grouped according to their load profile, so that
+base-load   consumers are not mixed with peaking consumers. Classification
+of customers without taking account of the load profile can lead to improper
+price signals;
+(3) Meter Limitations: Customer categorization must take into account, the
+practicality of meters since   some meters can only measure energy (kWh),
+while others can measure both energy (kWh) and maximum demand (KVA
+or KW);
+d) Therefore customers categorization should:
+(1) be based on similar voltage levels and load profiles;
+(2) also  reflect different tariff classes such as:
+(a) Domestic;
+(b) Commercial;
+(c) Industrial (Low, Medium and High Voltage);
+e) The (Licensee) distribution utility may use a sub-set of the above categories
+subject to regulatory approval. This implies that within the voltage classifications,
+
+39
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+there can be different categories or sub-categories. For customer classes which
+take electricity at a higher voltage, a TOU tariff can be designed for such
+customer groups.
+f) The licensees may also submit to EEA: request for end-use customer
+categorisation during the tariff application to cover new customer classes or
+propose optional tariff proposal for large customers where such customers may
+have an opportunity to choose from various tariff options compatible to their
+respective operational (load) characteristics or to accommodate other emerging
+needs in the economy, for the Authority‟s review and final decision. This request
+should be supported by in-depth and high level studies and findings, including
+tariff impact analysis.
+g) All customers regardless of their category and whose power demand is above 25
+kW must have a power and reactive meter installed and are subject to demand
+charge applicable to their respective voltage level.
+h) The choice of consumer categories might need to reflect the following groups, in
+accordance with the voltage definition in the Energy Proclamation No. 810/2013.
+     Table 7-1. Recommended  Consumer Classification
+Category 230V 230≤400
+V
+400V - 33KV ≥ 33 KV
+Domestic: (Single phase, three phase)
+
+√ √
+Commercial
+(Single phase, three phase)
+
+√ √
+General and Street Lighting
+(Single phase, three phase)
+
+√ √
+Industrial: (Three phase):
+
+Low Voltage
+
+Medium Voltage
+
+High Voltage
+
+√
+
+√
+
+√
+
+28. Consumer Cost Allocation Principles
+
+1. For best regulatory practice, cost allocation to the various consumer classes  shall be
+based on the following:
+
+40
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+a) Customer contribution to peak demand per category;
+b) Energy consumption per class;
+c) Number of customers per customer category;
+2. The cost allocation methodology should also be linked to the cost driver for each
+category. In the event, that there is no obvious cost driver, costs can be allocated
+based on energy consumed or the number of customers. The table below provides a
+summary of recommended cost allocation parameter for key cost items.
+
+Table 7-2. Cost Types and Allocation Parameters
+Cost Type/Item Cost Allocation Parameter
+Bulk Supply Cost: Capacity Component  Peak-coincident demand of the customer category
+Bulk Supply Cost: Energy Component  Energy consumption of customer class
+Distribution losses: Capacity Losses  Peak-coincident demand of the customer class
+Distribution Losses: Energy Losses  Energy consumption per customer class
+Network Assets, Depreciation, Return on
+Assets
+Peak-coincident demand of customer class
+O&M costs  Energy consumption of customer category (no
+obvious cost driver)
+Customer Service Costs  Number of customer per tariff class
+Overhead Costs  Number of customers per class (no obvious cost
+driver)
+
+29. Cost Allocation to Tariff Elements
+
+The best regulatory practice in tariff structure design involves allocating costs to the key
+tariff elements or components as follows:
+1. Allocation of Demand-dependent Costs
+The demand-dependent costs for a customer category, are allocated to a capacity or
+a demand charge, and can be denominated either in Birr/KW or Birr/KVA. The
+consumer demand is usually taken as the peak coincident demand;
+2. Allocation of Energy-dependent Costs:
+The energy-dependent costs are allocated to an energy charge for that category and
+denominated in Birr/kWh. In the tariff design, the definition of energy on which the
+consumer tariff calculated, is based on the amount consumed by that particular tariff
+group.
+
+41
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+3. Allocation of Customer-dependent Cost:
+The customer-dependent costs to a particular customer category are allocated to a
+fixed charge called a customer service charge which is denominated as
+Birr/Customer. The customer charge is usually treated as a fixed or a standing
+monthly charge.
+30. Cost Allocation: Peak Coincident Maximum Demand
+
+The following equation can be used for the cost allocation for industrial class of
+consumers:
+
+Ci,v= (PCDiv × CF) × CEv
+  Σ(PCDi,v ×CF)
+where:
+Ci, v = Cost allocation to consumer category, i at voltage v
+PCDi,v= Peak coincident maximum demand of customer category i, at voltage v
+CF = Coincidence factor for consumer class i, at voltage v
+CE = Cost element to be allocated (e.g. Asset Value) associated with voltage v
+31. Cost Allocation: Energy Consumption
+
+The cost allocation can be undertaken using the following equation for all customer classes:
+Ci,v = CE ×Ei,v
+ ΣEi,v
+where:
+Ci,v=Cost element allocated to consumer class i, at voltage v
+Ei,v = Energy consumption by customer class i, at voltage v
+CE = Cost element to be allocated
+32. Cost Allocation: Customer Numbers
+
+The cost allocation undertaken using the following equation:
+Ci,v = CE × NUM i,v
+                             ΣNUM i,v
+where:
+Ci,v Cost allocation to customer class i, at voltage, v
+CE = Cost element to be allocated
+NUMi, v = Number of customers in customer category i, at voltage v
+
+42
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Part Eight
+Tariff Structure
+33. Tariff Structure Design
+
+1. After the cost allocation to the various customer categories, the next step is to design
+the tariffs by allocating the revenue requirements to cover the following three
+charges:
+a) Energy charge;
+b) Demand charge;
+c) Fixed monthly charge (or Service charge);
+2. The energy charge recovers the variable operational costs, particularly fuel, and other
+non-fuel variable costs.
+3. The demand charge is used to recover the fixed costs such as: fixed asset related costs
+including depreciation, asset value and return on investment. The fixed costs are
+usually associated with facilities installed to meet the peak load. Therefore, cost
+allocation for fixed cost recovery should be based on the class contribution to peak
+demand.
+4. For the Bulk Supply Tariff (i.e. Generation and transmission tariffs), the aim is to be
+able to invest in sufficient capacity including reserve system margin. In that regard,
+coincident peak demand should be used as the basis for fixed cost allocation.
+
+The recommended tariff structure is shown below in Table 8-1.
+Table 8-1. Recommended  Tariff structure
+Tariff Category Energy Charge
+(Birr/kWh)
+Fixed Service Charge
+(Birr/Customer/Month)
+Demand Charge
+(Birr/KVA/Month)
+Remarks
+Domestic:
+Credit (Single or three
+phase)
+
+Pre-payment (Single or
+three phase)
+
+√
+
+√
+
+√
+
+*
+√
+
+2-part tariff
+
+1-part tariff
+General and Commercial:
+Credit (Single phase or
+three phase)
+
+Prepayment (Single or
+three phase)
+
+√
+
+√
+
+√
+
+*
+√
+
+2-part tariff
+
+1-part tariff
+Industrial
+(LV, MV & HV)
+√ √ √
+
+3-part tariff
+
+43
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+  Consumers whose power demand is above 25 kW are subject to demand charge
+ Licensees are however encouraged to develop and recommend alternative tariff structure
+consistent with the tariff principle and submit along with tariff application for review by
+the Authority.
+ Costs associated with metering, billing and collection are usually driven by the number of
+customers, and known as “customer service costs”, and are recovered in the tariff
+through a Fixed Monthly Charge.
+34. Allocation of Allowed Revenue
+
+The revenue requirements shall be allocated on the basis shown in the table below:
+Table 8-2. Allocation of Allowed Revenue: LV – Domestic
+Tariffs  Allocation  Methodology
+Energy Tariff (Birr/KWh)
+
+Fixed Customer Charge
+Demand Cost + Energy Dependent Cost  × 1/12
+Total consumption of customers in customer category (KWh)
+
+Customer Dependent Cost  allocated to category × 1/12
+No. of customers in the customer category
+
+Table 8-3.  Allocation of Allowed Revenue: LV – General/Commercial
+Tariff  Allocation Methodology
+Energy Tariff (Birr/KWh)
+
+Fixed Customer Charge
+Demand Cost + Energy Dependent cost × 1/12
+Total Consumption of Customers in Category
+
+Customer Dependent Cost  allocated to category × 1/12
+No. of Customers in Category
+Table 8-4. Allocation of Allowed Revenue: Industrial - LV, MV and HV
+Tariff  Allocation Methodology
+Energy Tariff (Birr /KWh)
+
+Demand Charge
+(Birr/KVA/month)
+
+Fixed Customer Charge
+(Birr/month)
+Energy Dependent Costs allocated to category ×1/12
+Total Consumption of Customers in Category
+
+Demand dependent costs allocated to category × 1/12
+Total Chargeable Demand for category
+
+Customer Dependent Costs allocated to category × 1/12
+No. of customers in  customer category
+
+44
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+35. Domestic Tariff Structure
+
+1. The current end-use tariff structure for the domestic class is a TWO-PART type
+comprising the following:
+a) Energy Charge (KWh);
+b) Service Charge (Birr/Month)
+2. In the current end-use tariff structure, the energy charge is designed as equivalentflat
+rate or as an Increasing Block Tariff (IBT), and the service charge is also structured
+as an IBT.   Volume Differentiated Tariff (VDT), in which the price charged,
+increases with respect to each successive consumption block.
+
+3. In the current domestic tariff structure, there are seven consumption blocks as
+follows:
+a) up to  – 50 (Lifeline block): kWh;
+b) up to– 100 kWh;
+c) up to--200 KWh;
+d) up to– 300 KWh;
+e) up to– 400 KWh;
+f) up to– 500 KWh;
+g)  Above 500 KWh.
+4. The use of IBT encourages conservation by penalizing customers for using energy in
+the upper block. A life line tariff has been variably introduced for the first and second
+consumption block (0 – 50 kWh and 51 to 100kWh) as a targeted subsidy to all
+customers per month.
+5. The current service charge:
+
+a) for domestic class is dependent on energy consumed and has two blocks as
+follows:
+o upto  – 50 KWh  per month consumption and
+o above – 50 KWh  per month consumption for both prepayment and post
+payment metering systems monthly however varies between the two systems
+b) General tariff consumers
+o post payment meter  consumers  a fixed amount per month
+o prepayment meter consumers a fixed amount per month
+c) Industrial tariff consumers 3 phase meter
+o Fixed amount per month
+The service charge is used to recover the customer service costs and part of demand or fixed
+charges, since the domestic tariff do not include demand charge.
+
+45
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+36. Recommended Domestic Tariff Structure
+
+For the domestic tariff structure the following recommendations are made:
+1. The current IBT structure should be replaced by a Volume-Differentiated Tariff
+(VDT). Unlike IBT, a VDT does not provide subsidy to customer whose consumption
+exceed the „lifeline‟ tariff block;
+2. Under a VDT, higher-volume customers whose consumption exceed the „lifeline‟
+threshold, are charged the next higher tariff in the next block FOR ALL
+CONSUMPTION;
+3. For the sake of tariff simplicity and in line with Article 29(h) of the Energy regulation
+the service charge should be a fixed/flat rate, instead of five blocks, and should not be
+dependent on energy consumption.
+4. Since the fixed customer service charge is not dependent on energy consumed, it
+should not be directly linked to energy consumed in the tariff structure. It should
+therefore be denominated in Birr/Customer/Month;
+5. The 0 – 50 KWh „lifeline‟ tariff block should be maintained, but should be made to
+operate under a VDT structure. The associated tariff can be viewed as a subsidy to
+low uses households at the expense of higher use households. It is however important
+that such a subsidy is quantified and funded within the domestic customer class from
+the upper tariff blocks;
+6. A pre-payment tariff denominated in KWh should be introduced to replace the flat
+rate;
+7. For tariff simplicity and ease of tariff administration,a reduction in the number of
+domestic tariff blocks from 7 to 5 is adopted  as follows:
+a) 1ST Block:      up to – 50 KWh;
+b) 2nd Block:     up to – 150 KWh;
+c) 3rd Block:     up to – 300 KWh;
+d) 4th Block:     up to – 500 KWh;
+e) 5th Block:    Above --500 KWh;
+
+37. General  Tariff Structure
+
+Regarding the General class of customers, the current end-use tariff structure is a TWO-
+PART tariff type comprising:
+ Energy Charge (KWh)
+ Demand charge (kW)for consumers with power demand above 25kW
+ Service Charge (Birr/Month)
+
+46
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+The use of service charge implies that fixed cost is recovered for single and three phase
+users, regardless of amount of energy consumed. Since the General customers do not use
+demand meters, the service charge serves as a proxy for the demand charge, and helps to
+recover some demand related costs as well as customer service costs (i.e. metering, billing
+etc.).
+1. Recommended General  Tariff Structure
+a) For the; domestic and  General Customer Category (excluding those power
+customers in the general tariff class ) , due to the lack of demand metering, the
+current TWO-PART tariff comprising ENERGY CHARGE (KWh) and
+SERVICE  CHARGE (Birr/Customer/Month) could be maintained;
+b) For better targeting performance, the current IBT structure for the energy tariff
+should be converted to VDT;
+c) For the sake of tariff simplicity, the current service charge which differentiates the
+tariff for single and three phase users, should be maintained and denominated as
+Birr/Customer/Month, since the service charge is used to recover customer cost
+and some demand related cost, and should be independent of energy consumption;
+d) A pre-payment tariff, which is a flat rate and denominated in KWh, should
+replace the „Equivalent Flat Rate‟. This rate should be set at a level to recover the
+energy and the customer service charges and some demand related costs
+e) To promote energy conservation while ensuring tariff structure simplicity, the
+following three-block  energy  tariff structure is recommended:
+1st Block:  up to – 50 KWh;
+2nd Block: up to – 150 KWh;
+3rd Block: Above 150 KWh;
+
+38. Industrial Tariff Structure
+
+1. The current industry tariff is categorized, as: Low Voltage, High Voltage at (15KV)
+and High Voltage (at 132 KV), and the tariff is a THREE-PART type comprising the
+following elements:
+a) Energy tariff : Peak and Off-peak;
+b) Minimum Charge (KW);
+c) Service Charge (Birr/Month);
+2. The use of Time-of-Use (TOU) tariff for the energy charge is a DSM tool which is
+usually used in tariff design to encourage energy conservation. TOU tariff thus can
+therefore be used to send price signals to consumers to be aware that electricity
+supply costs could vary throughout the day, and enable customers to adjust their
+usage patterns.
+
+47
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+3. The second tariff component is the kW denominated and is therefore a demand
+charge, which is used to recover fixed costs. The minimum charge is therefore
+capacity charge which covers the fixed cost incurred to meet customer MAXIMUM
+DEMAND. It is a block tariff structure which specifies prices for various KW block,
+with the tariff decreasing for succeeding block, and is structured as follows:
+
+a) High Voltage Consumer:
+Fixed rate per kW
+
+b) Middle voltage Industry
+Fixed rate per kW
+
+c) Low Voltage Consumer:
+Fixed rate per kW
+
+4. The third component of the industry tariff structure is the service charge. Since the
+industry tariff is a THREE-PART structure, the service charge will be set to
+specifically recover the customer related costs such as metering, billing, collection
+etc.
+
+39. Recommended Industrial Tariff Structure
+
+1. The current THREE-PART tariff structure for the industry class should be
+maintained;
+2. In line with the power factor payment rationalization, the demand charge (or
+minimum charge) should be denominated in KVA instead of KW. Denominating the
+demand charge in KVA has the added advantage of encouraging energy efficiency of
+usage by  industrial customers;
+3. The current service charge should be maintained and should be set to recover the
+customer service costs such as metering, billing and collection;
+4. The current tariff structure does not have a Time of Use (TOU) structure.  The energy
+tariff should be expanded to define time values for PEAK and OFF-PEAK demand
+to including a SHOULDER PERIOD tariff which should be set to lie between the
+peak and off-peak tariffs. The TOU tariff should be structured based on the daily load
+curve as follows:
+a) Peak Period: Evening Time;
+b) Shoulder Period: Day Time;
+c) Off-Period: Night Time;
+
+48
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+5. In the event that there is a significant shift in the daily load curve, the licensee may
+submit a request to EEA to modify the period or time slots, for the Authority‟s review
+and approval or disapproval, during tariff application;
+6. The TOU tariff should however be made voluntary. Consequently, the recommended
+industrial tariff structure include an energy tariff for non-TOU industrial customers;
+7. The current Active/Reactive tariffs for Domestic and General Customer categories be
+replaced with “Ancillary Services Charge” which should be levied on generators,
+instead of consumers, as per  the „Guiding Principles‟ discussed below.
+
+40. Ancillary Services Charge
+
+1. In addition to the fixed and variable cost components of the tariff, it is important to
+include payments for the supply of ancillary services. The provision for compensation
+for ancillary services should however be subject to available capacity and not on
+installed capacity. In that regard, the supply of ancillary services be made mandatory
+and included in all future PPAs with IPPs. There should be penalties for failure to
+supply ancillary services by generators, and such payments can be subtracted from
+generators‟ total payments by the transmission system operator.
+2. The following ancillary services are required to be supplied by generators:
+a) Operating reserves: Spinning and Non Spinning;
+b) Regulation and load frequency control;
+c) Voltage control and Reactive Power Regulation;
+d) Black start capability;
+3. Provision of the above services requires the generator to be available at certain
+periods of time, or to operate the units in a manner to stabilise the system as directed
+by the Transmission Licensee/System Operator. The ancillary services payment is
+therefore intended to compensate the generator for the INCREMENTAL cost of
+supplying such services. Cost recovery of the ancillary services can be achieved using
+the following „Guiding Principles‟:
+a) Spinning Reserves
+Compensate generators for loss of revenues due to regulation and pass the cost
+through to consumers as part of the Bulk Generation Tariff (BGT).
+
+b) Non-Spinning Reserves
+Cost associated with this service can be recovered as follows:
+(1) The cost for the unit to be on stand-by ready to be started on short notice;
+(2) Start-up cost and cost of energy production;
+
+c) Voltage Control and Reactive Power
+
+49
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+(1) Each generator should be required to provide reactive power within its
+capacity curve without being paid any compensation;
+(2) All loads (i.e. distributors, large users) would be required to withdraw
+reactive power within the allowable technical limits and no penalties are
+imposed for such withdrawals;
+(3) All loads which withdraw reactive power outside the technical limits due to
+low power factors shall pay a power factor penalty, as discussed in section
+below;
+4. Adopted approach
+Reactive power payments by generators would therefore become necessary when
+other parties may fail to fulfil their obligations. Further Article 23 (2i) of the
+Energy Regulations which states that Generation Licensees shall have the obligation
+to provide ancillary services based on the demand of the transmission or
+distribution and sale licensee that are necessary for the reliable and secure operation
+of the interconnected system.
+
+41. Ancillary Services Pricing Guidelines – Practical Approaches
+
+1. Frequency Control/Regulation
+The requirement for frequency control arises because of mismatches between
+generation and demand. The contingency, the transmission system licensee must
+meet, is the loss of the single largest generator on the grid or the loss of the largest
+single load.
+
+Since the largest single generator is a hydro plant, it implies that the frequency
+control will be equal to the amount of excess generation capacity required to be
+available to compensate for this loss of generation. Thus the indicative cost of
+providing these services could be based on the cost of power supply from a hydro7
+generating plant.
+2. Spinning Reserve
+Hydro plants are also best suitable for use as spinning reserves. The indicative cost of
+providing this ancillary service can therefore be based on the cost of power supply
+from the hydro plant.
+3. Supplementary Reserve and Black Start Capability
+Combustion turbines or diesel plant are best suited for providing supplemental
+reserves or black start capability. The indicative cost can therefore be based on the
+capital cost of a diesel plant.
+4. Voltage Support/Reactive Power Supply
+Since the voltage control serves primarily to support the entire bulk-power system
+rather than individual transactions, it is difficult to identify the voltage-control burden
+
+7 Hydro units are generally ideal for providing regulation because of their very fast ramp rates, usually 20 to 50
+times as fast as fossil units, and also very low efficiency losses under cycling conditions.
+
+50
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+created by each transaction. For practical purposes, the indicative cost can be
+estimated based on capacity price (denominated in $/kW-month) of the largest plant
+in the system which is a hydro plant.
+5. Adopted approach
+There should be a mandatory obligation on generators to follow System Operators
+instructions to provide reactive power, failure to do that would result in payment of a
+regulated price for ancillary services.The regulated price should be set to cover the
+FIXED COST and loss of revenues as result of sub-optimal dispatch to produce
+reactive power, as elaborated under the ancillary pricing guidelines in Article 41
+above.
+
+42. Power Factor Payment
+
+1. Electricity tariff may include a power factor payment which is levied  on industrial
+consumers to reflect the cost or  the „stress‟  their reactive power usage, imposes on
+the power system as a result of low power factors.Power factor can be defined as the
+ratio of the useful power, (expressed in KW), to total apparent power supplied,
+(expressed in KVA) (i.e. PF = KW/KVA). In an electrical, system, if the power factor
+is 0.60 lagging, it means only 60% of the total apparent power supplied is converted
+into useful work.
+2. Therefore a higher Power Factor would lead to a more optimum use of electrical
+current by a customer. It would eventually lead to reduction of the total apparent
+power supplied to the customer and result in savings in power supplied to large power
+users, particularly industrial consumers. Industrial consumers which operate at low
+power factors can improve upon their values and minimize the total apparent power
+drawn from the power source, using any of the following methods:
+a) Reduction of lagging reactive current demand of loads;
+b) Compensate for the lagging reactive current by supplying leading reactive current
+using correction equipment (i.e. capacitor);
+3. Since the total apparent power supplied to the load is denominated in KVA, it is
+better to link the power factor payment to KVA, to reflect the true power usage of the
+customer. An excess of reactive current supply to correct for low power factor lowers
+the efficiency of the distribution and transmission network and contributes to bad
+voltage regulation.
+4. For a cost reflective tariff design, these costs should be reflected in the tariffs. The
+power factor penalty payment would apply to consumers whose power factor is below
+the regulatory threshold, where power factor values are considered to create excessive
+reactive power flow.
+5. The current end-user tariff structure includes a power factor payment for high and
+low voltage consumers (for the interconnected and self-contained system), and is
+
+51
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+denominated in Birr/month. Since industrial consumers are on a three-part tariff
+charges, (i.e. Energy, Demand and Service Charges), the lagging power factor costs
+should be recovered through the DEMAND PORTION of the tariff.
+6. In order that the large power users are incentivized to operate close to the system
+benchmark value of 0.95 lagging, a power factor penalty payment should be
+introduced, by using a transparent formula to compute the power factor payment. This
+approach is presented below.
+
+43. Power Factor Payment Formula
+
+The Power Factor penalty payment can be calculated using the following equation:
+       195.0 AVG REC PF MDKVApaymentFactorPower
+
+where:
+KVA = Demand Charge (Birr/KVA/month), as set by EEA as part of the tariff;
+MDREC = Recorded Maximum Demand over the billing period (KVA)
+PFAVG = Consumer‟s average power factor during a billing period (i.e. month)
+Table 8-5. Recommended  Detailed Tariff Structure
+Customer Category Tariff Structure
+Domestic
+
+Energy Tariff (VDT Structure):
+Up to   – 50     kWh
+Up to   – 150   kWh
+Up to   – 300   kWh
+Up to   – 500   kWh
+Above -- 500   kWh
+Fixed Service Charge: Birr/Customer post and pre payment
+
+General, including
+Street Lighting
+
+Energy Tariff (VDT Tariff Structure):
+Up to       – 50    kWh
+Up to      – 150  kWh
+Above -----150   kWh
+Fixed Service Charge: Birr/Customer
+Industrial: LV, MV,
+HV.
+
+Energy Tariff: Birr/kWh, TOU Tariff: Peak,
+Off-Peak and Shoulder Period Tariffs
+Energy Tariff: Birr/kWh: Non-TOU customers
+Demand Charge: Birr/KVA (IBT Tariff Structure)
+Fixed Service Charge: Birr/Customer
+Power Factor Payment (as a function of  KVA)
+
+52
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Part Nine
+Tariff and Demand Side
+44. Significance of DSM in Tariff Design
+
+1. Tariffs are  designed to incentivise both customers and utilities to adopt Demand Side
+Management (DSM) practices. DSM is basically a collection of approaches which are
+used to influence the amount or timing of consumers‟ electricity usage, and ensure
+efficient utilization of scarce resources associated with generation, transmission and
+distribution of electricity. DSM may be introduced to achieve the following
+objectives, among others:
+a) Promote energy conservation and end use energy efficiency;
+b) Reduce peak load;
+c) Defer the construction of new power plants;
+d) Encourage load shifting to time of day when power supply costs are lower;
+e) Prevent overload or reliability problems for the power system;
+f) Reduce negative externalities (i.e. environmental) associated with power
+generation, transmission and distribution;
+2. In the design of tariffs, a number of tools exist for promoting DSM. These include:
+a) Adoption of Time-of-Use (TOU) tariffs;
+b) Use of Interruptible tariffs;
+c) Voluntary demand curtailment;
+d) Economic pricing for cost reflectivity;
+3. DSM program and projects filed by the utilities as per the requirements to be issued
+by the regulator in a directive, if and when endorsed, associated program/project costs
+should be   accounted in tariff determination.
+
+45. Time-Of-Use Tariff
+
+1. The current end-user tariff structure does not include a TOU prices for peak and off-
+peak use of electricity, therefore customers are not provided with the opportunity to
+shift electricity usage to minimize their electricity cost.  The recommendation on the
+TOU pricing is that it should be maintained in the tariff structure, but should be
+modified to cover:
+a) Peak period;
+b) Off- peak period;
+c) Shoulder period.
+
+53
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+2. Adoption of the three-period TOU price structure will allow the power supplier to
+achieve cost savings, and with regulatory supervision, pass-on such savings through
+lower tariffs to the consumers.
+
+46. Interruptible Tariff
+
+A second DSM approach to consider is interruptible tariff, which enables a licensee to provide a
+customer with a lower tariff for interrupting the customer for a specified period within the day,
+as conditions require. The tariff reduction could come in the form of paying lower demand
+charges, energy tariff or both.
+
+47. Voluntary Demand Curtailment
+
+1. The tariff design could also include an option for customers to undertake „Voluntary
+Demand Curtailment‟, as a form of DSM measure. With this approach, customers
+who agree to participate are actually curtailing their demand during capacity
+shortages.
+2. From the regulatory perspective, if EEA wants to adopt this DSM option, the key
+issue is how to set the level of compensation to customers who decide to participate
+in the programme. The following methods could be considered for the compensation.
+a) Use a regulated or pre-established price;
+b) Set the price based on BST;
+
+48. Economic Pricing and Cost Reflectivity
+
+1. A critical requirement for DSM measure is to ensure that there is proper pricing for
+use of electricity. If the price of electricity is uneconomic and do not send the correct
+price signals to users, there will be little incentive for conservation by customers.
+2. It is therefore necessary that a proper cost of service analysis be undertaken by
+licensees for each customer class, using the tariff guidelines and methodology
+described in this document. Where it is established that the tariffs are below the cost
+of service, a TRANSITIONAL PLAN could be established, to gradually bring the
+tariffs in line with the cost of service or cost reflective tariff, for each consumer class.
+3. Adopted approach
+DSM measures should be based on incentives for utilities and customers; TOU for
+industrial customers should be maintained but modified to include: Peak period, Off-
+Peak period and Shoulder period tariff; Other DSM tools such as interruptible tariffs
+and voluntary demand curtailment could be considered. Therefore cost of service
+study has to be conducted to establish the cost-reflective tariff for each customer
+class. A transitional plan could then be defined.
+
+54
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Part Ten
+Tariff Review and Approval Process
+49. Tariff Review Process
+
+1. The key attributes of any effective regulator include ensuring credibility and
+transparency of the tariff-setting process. This is necessary to ensure fairness to both
+consumers and utility operators. Additionally, providing rationale for tariff decisions
+can bolster regulatory transparency and make the regulator to be accountable for its
+decisions. In the light of these, the following tariff review and approval steps are
+presented and each of these steps are discussed below:
+a) Submission of Tariff Application;
+b) Preliminary Review of Application:
+(1) Rejection of Application;
+(2) Acceptance of Application;
+c) Public Hearings and Post Preliminary Review;
+d) Tariff Recommendation and Approval;
+(1) Tariff Publication;
+(2) Press Release;
+
+50. Submission of Tariff Application
+
+Licensees would be required to develop and submit their tariff applications in accordance
+with the Energy Regulation 447/2018.  The tariff notification to EEA, according to the
+Regulation should be filed at least 120 days from the effective date of the tariff coming
+into force.  Article 32(5) of the Energy Regulation requires the licensees to also publicise
+the  approved tariffs to the public concerned. This can be done through one of the
+newspapers of wide-circulation, website and through other similar mans.
+
+51. Preliminary Review of Application
+
+1. The preliminary assessment is to enable EEA to review the tariff proposals for
+completeness. EEA may reject the tariff proposals if some of data required or
+information are missing, after a post preliminary review. The post-preliminary review
+would deal with issues related to: Evidentiary hearing, technical meetings,
+discussions relating to recommendation for approval etc. If the proposals are rejected,
+EEA shall notify the affected licensee(s).
+2. The licensee, after receiving the “Rejection Notice” due to incompleteness, shall then
+re-file its tariff application within thirty (30) working days, and submit all the
+necessary information to EEA for re-consideration.
+
+55
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+52. Public Hearings and Post Preliminary Review
+
+1. When EEA accepts the tariff proposals of a licensee, it shall hold „open‟ multi-
+locational public hearing(s) in major cities and consumer centres and /or Tele (video)-
+conferences to give opportunity to stakeholders to comment on the proposals and
+provide input to the tariff process.  This is line with Article 32(2) of the Energy
+regulation which requires the Authority to consider suggestions and objections from
+the public as part of the tariff-setting process. At the public hearing(s), EEA may ask
+the licensee(s) to respond to issues raised by stakeholders on the tariff proposals.
+2. Prior to holding the public hearings, EEA may ask the licensee to disseminate the
+tariff proposals to the public using electronic media. This should be done at least 10
+days before the public hearings. EEA also reserves the right to disseminate the
+proposed tariff itself using appropriate means.
+
+53. Analysis and Recommendations
+
+1. After the public hearings, EEA shall perform in-depth analysis of the tariff proposal,
+using both qualitative and quantitative analysis. The analysis will involve review of
+major cost elements submitted by the licensee(s). EEA may draw on the expertise or
+experience of stakeholders in the sector when conducting the tariff analysis.
+2. The findings from the tariff analysis will be summarized in a form as shown below in
+Table 10-1, to enable stakeholders have a concise view of the differences between
+EEA‟s recommendations and licensee(s) applications. Table 10-1 should form an
+Appendix to the tariff documentation and should also provide a summary of the
+rationale for EEA‟s recommendations to the government.
+
+Table 10-1.Presentation of Summary of EEA’s Tariff Recommendation.
+Cost Category  Licensee
+Submission
+EEA
+Adjustment
+EEA
+Recommendation
+Regulatory Asset  Base Adjustments:
+a.
+b.
+
+Working Capital Adjustments:
+Cost of Capital:
+i. Cost of Debt
+ii. Return on Equity Adjustments:
+a.
+b
+
+Return on Investment
+
+56
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+O&M Adjustments:
+a.
+b.
+
+Depreciation Adjustments:
+a.
+b.
+
+Taxes Adjustments:
+a.
+b.
+
+Total Revenue Requirements
+Sales Quantities (MWh)
+Average Tariffs:
+a.
+b.
+
+54. Tariff Recommendation and Approval
+
+1. The Energy Proclamation No. 810/2013 specifies that for grid-related tariffs, EEA
+shall review and submit its recommendation to the government for approval. This
+would be done once EEA believes it has enough information to make the
+recommendations. The recommendations to the government should comprise the
+following:
+a) EEA‟s decision on the cost elements;
+b) Resulting revenue requirements;
+c) Reasons for the recommendation supported by Table 10-1, showing the
+Differences between EEA‟s recommended figures and those submitted by the
+Licensee (s);
+2. For off-grid tariff, EEA shall, within one hundred and twenty days, after considering
+all suggestions and objections, approve the tariff with such modifications or such
+conditions, or reject the application for reasons to be recorded.
+55. Tariff Publication
+
+1. The Authority is required under the Article 32(3) of the Energy Regulation   within
+seven days of recommending grid-related tariff and approving off-grid tariff, to send
+a copy to the   concerned licensees, as appropriate. Additionally, Article 32(5) of the
+Energy Regulation requires the licensees to publicise the approved tariffs to the
+public.
+2. Following the approval of the grid and off-grid tariffs by the government and EEA
+respectively, the Authority may also issue a „Press Release‟. The „Press Release‟ will
+enable EEA to provide the rationale for the tariff adjustment, as well as other
+
+57
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+necessary information which will enable the public understand the reasons for the
+tariff decision.
+
+Figure 10-1 depicts the flowchart for the tariff review and approval process.
+Figure 10-1.       Flow Chart for Tariff Review and Approval Process
+
+EEA approves off-grid tariff
+Government approves grid tariff
+Tariff Application Submission/Resubmission to EEA
+7 days
+EEA sends copy of approved off-
+grid tariff to licensees.
+EEA sends copy of recommended
+grid related tariff to the Ministry
+and licensees.
+EEA Preliminary Review of Application
+Tariff Application Rejection for
+data incompleteness
+Tariff Application Acceptance
+Public Hearings: Suggestions, and
+Objections
+EEA Analysis and
+Recommendations
+7 days
+EEA submits grid tariff
+recommendation to
+government
+120
+Days
+Publication by Licensees Publication by Licensees
+Post Preliminary Review and Discussions with Licensee
+Evidentiary and Technical
+Hearing, Rehearing
+Applicationetc.
+
+58
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Part Eleven
+Tariff Adjustment Mechanism
+56. Basis for interim Tariff adjustment
+
+1. In reviewing and recommending grid related tariff  in relation to generation,
+transmission, wheeling, distribution and sale of electricity, the Energy
+Regulation447/2018 Article 30 (1) requires EEA to include tariff adjustments to
+reflect periodic changes in:
+a) Fuel cost;
+b) Cost of power purchase;
+c) Rate of inflation/deflation;
+d) Currency fluctuation;
+2. In addition, in reviewing and recommending grid related tariff EEA shall also be
+guided by the multi-year tariff principle. These imply that the tariff-setting guidelines
+and methodology should contain a tariff indexation mechanism which would allow
+for periodic adjustment of the tariffs to reflect changes in price due to cost
+components which are beyond the control of Licensees.
+3. The  Tariff Adjustment mechanism should ensure that in future, the tariffs will always
+keep pace with costs during periods between major tariff reviews, which according to
+the Energy Regulation Article 31 sub Article 7, will be once in every four years. This
+process thus moves the tariff- setting regime into a MULTI-YEAR type.
+4. As per Article 31 and Sub Article 8 of the Energy Regulation licensees can file tariff
+adjustment request on bases of cost drivers as in sub article one of this article at any
+time between the four years interval with the justifications and details worked out as
+in this Directive.
+5. The Authority is to review verify and recommend to the government for approval of
+the interim adjustment.
+6. The interim Tariff Adjustment mechanism is expected to achieve the following
+objectives:
+a) Develop a fuel adjustment mechanism to reflect fuel price volatility;
+b) Develop a formula which takes account of key macro-economic variables and
+other exogenous cost variables which are outside the control of the utilities such
+as: inflation /deflation, currency fluctuations;
+c) Recommend the mode of application of the formula, based on best industry
+practices;
+
+59
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+d) Prevent „tariff shocks‟ which are usually associated with major tariff reviews by
+allowing licensee‟s revenue to keep pace with costs;
+
+57. Significance of Tariff adjustments
+
+1. Interim tariff adjustment or indexation mechanisms have been developed by
+regulators as part of tariff-setting process to off-set the disadvantages associated with
+„pure‟ Rate of Return, „pure‟ Price Cap or „pure‟ Revenue Cap tariff regulation. The
+inclusion of an adjustment mechanism thus converts the tariff process into a hybrid
+type and enables regulators to deal with tariff uncertainties which usually arise in
+utility price setting, since regulators always make assumptions on costs to be incurred
+by the licensees, when setting tariffs.
+2. In order to address the problem of tariff uncertainties, regulators have introduced
+some degree of flexibility in the tariff setting process by introducing an interim tariff
+determination process, using a predetermined Tariff Adjustment Mechanism.  The
+mechanism will ensure pass-through of selected exogenous cost variables by pre-
+specifying the formula.
+
+58. Factors to Consider for Cost Pass-through
+
+In developing   Tariff Adjustment mechanism, EEA first decide which cost variables
+qualify as pass-through items. The decision on the qualifying variables can be made using
+the following qualification tests, which are based on best industry practice.
+1. Materiality Test
+The materiality test examines whether the uncertainty, if ignored, will have a
+material impact on the utility‟s income and costs, and affect the licensee‟s ability to
+meet regulatory targets, specific outputs and its financial covenants. If the uncertainty
+is considered to have a material impact on the operations of the utility, then it is
+treated as a cost pass-through item in the automatic tariff mechanism.
+2. Separability Test
+The reparability test looks at whether the impact from the uncertainty can be
+separately identified. If the impact can be separately identified, then the cost could be
+considered as a pass-through item in the adjustment formula.
+3. Controllability Test
+Regarding the controllability test, the aim is to find out if the licensee can have a
+reasonable degree of control over the impact of the uncertainty. If the regulator can
+establish that the licensee can have a reasonable control over the impact of the
+uncertainty, then the cost is not considered as a pass-through item.  In this case, the
+regulator should rather incentivize the licensee to manage the risk. If on the other
+hand, it is proven that the licensee cannot control the impact of the uncertainty, then
+the risk is passed-through to consumers in the adjustment formula.
+
+60
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+4. Predictability Test
+a) The predictability test examines whether the uncertainty and its impact are
+predictable. If the uncertainty cannot be reasonably predicted, then steps should
+be taken to mitigate the impact through the use of the Automatic Adjustment
+Formula.
+b) The table below summaries the results of the tests conducted on the exogenous
+cost variables to ascertain which of them pass the qualifying test as pass-through
+items.
+Table 11-1. Test for Exogenous Cost Items for Tariff interim Adjustment
+Cost Item  Materiality
+Test
+Separability
+Test
+Controllability
+Test
+Predictability
+Test
+Result
+Fuel Price  Yes, has
+material
+impact
+Yes, cost
+can be
+separated
+No, cost cannot
+be controlled
+by licensee
+Not  easily
+predictable, if
+affected by
+fuel cost
+Qualify
+as cost
+pass
+through
+Power Purchase
+(Import or PPA)
+Yes, has
+material
+impact
+Yes , cost
+can be
+separated
+No, cost cannot
+be controlled
+by licensee
+Not easily
+predictable, if
+affected by
+fuel cost
+Qualify
+as cost-
+pass
+through
+Macro-economic
+Variables:
+ Inflation  or
+Deflation
+
+Yes, has
+material
+impact
+
+Yes, cost
+can be
+separated
+
+No, cost cannot
+be controlled
+by licensee
+
+Not  easily
+predictable
+
+Qualify
+as cost
+pass-
+through
+ Currency
+Fluctuation
+Yes, has
+material
+impact
+Yes, cost
+can be
+separated
+No, cost cannot
+be controlled
+by licensee
+Not  easily
+predictable
+Qualify
+as cost
+pass-
+though
+
+59. Fuel Price Adjustment Mechanism
+
+1. The energy price components of generation which affect the system short-run
+marginal cost are:
+a) Variable fuel price;
+b) Non-fuel variable price;
+In line with the industry practice, the variation of non-fuel variable cost is usually
+measured by the consumer price index or inflation. The proposed Adjustment
+Formula for indexing the Fuel Price in the Base Energy Price is as follows:
+
+61
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Pt = PB x [α FPt-1 + β Inft-1 ]
+               [   FPBInfB]
+where:
+Pt = New Energy Price for period, t
+PB = Base Energy Price (Birr/KWh)
+FPt-1 = Fuel Price for period, t-1
+FPB = Fuel Price for base period
+Inft = Inflation for period, t-1 as published by the Central Statistical Agency
+InfB = Inflation for base period, as published by the Central Statistical Agency
+α and β = The α is called the fuel co-efficient and β the inflation coefficient. Based
+on industry practice, the α or fuel coefficient varies between 0.80 - 0.90, while the
+inflation coefficient or the β, varies between 0.10 – 0.20.
+2.  A summary of α and β values for different fuels are shown in table 11-2.
+
+Table 11-2.      Fuel and Inflation Coefficient
+Variable  Crude oil Diesel  Natural Gas
+Α 0.85 0.90 0.80
+Β 0.15 0.10 0.20
+
+60. Hydro Price Adjustment
+
+1. The hydro price in the Bulk Generation Tariff (BGT) can be calculated in accordance
+with the principles of power economics, by taking into account the WATER VALUE
+in the reservoir. The Water Value approach for pricing the hydro plants aim at
+calculating the opportunity cost of water stored in the reservoir for future use, which
+will displace the marginal system generation plant in the merit order. The Water
+Value is usually computed by taking the following factors into account:
+a) Current level in the reservoir;
+b) Hydro condition;
+c) Amount of hydro energy generation;
+
+62
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+2. At the current stage of  power market structure, the adoption of the water value
+approach to adjust the base hydro price will be difficult to implement. The base hydro
+price adjustment formula is as follows:
+PH,t= PBHYD [1 ± ΓCPI]
+where:
+PHYD,t = Hydro energy price for period t (Birr/KWh)
+PBHYD = Base hydro price
+CPI  = Consumer Price Index as reported by the Central Statistical Agency
+ΓCPI  = CPIt – CPIt– 1
+CPIt– 1
+
+61. Bulk Generation Tariff Adjustment
+
+The Adjustment Formula for the Bulk Generation Tariff (shall be based on the Weighted
+Average Generation Price) is as follows:
+BGTt = {XHPH + XTPT + XWPW+XGPG + -----+ ----- XNPN }
+where
+BGTt = Bulk Generation Tariff for period t (Birr/kWh);
+XH, XT, XW, XG = Weights or percentage contribution of hydro, thermal, wind,
+geothermal in the generation mix (%);
+PH, PT, PW, PG = Total price (energy and capacity) of hydroelectric, thermal, wind,
+geothermal generation etc. (Birr/KWh)
+XN = Percentage contribution from any other generation source (%);
+PN = Generation Price of any other generation source (Birr/KWh)
+62. Transmission Tariff Adjustment
+
+1. In formulating the transmission price adjustment formula, it is assumed that the main
+variable costs associated with network operations are the technical losses. It is
+however worthy to note that in determining the base transmission price, EEA has
+already taken account of the benchmark transmission loss value. In that regard, an
+attempt to correct for network losses in the adjustment formula will amount to
+„double counting‟.
+
+63
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+2. The transmission adjustment formula has therefore been formulated to simply take
+care of inflationary effect and ensure that the price will not „decay‟ over time. The
+transmission price adjustment formula is as follows:
+TSTt = TSTB [1 ± ΓInft]
+where:
+TSTt = Transmission Service Tariff for period t (Birr/KWh)
+TSTB = Base transmission service tariff (Birr/KWh)
+Inft = Inflation for period t, as published by the Central Statistical Agency
+ΓInf = Inf,t – Inf,t-1
+                Inf,t-1
+
+63. Distribution Tariff Adjustment
+
+1. The indexation for the distribution tariff adjustment takes cognizance of the fact that
+distribution network losses are associated with distribution operations. To ensure that
+only efficient costs are passed-through to consumers, the regulator in computing the
+base distribution tariff took into account the regulatory benchmark loss level to
+determine the licensees‟ revenue requirement.
+2. In that regard, an attempt to adjust for loss levels in the distribution formula will
+amount to „double-counting‟ and over-compensating the licensee. The distribution
+adjustment mechanism is therefore formulated as follows:
+
+DSTt = DSTB [1 ± ΓInf.]
+where:
+DSTt = Distribution Service Tariff for period, t (Birr/KWh)
+DSTB = Base Distribution Service Tariff (Birr/KWh)
+Inft = Inflation for period, t, as published by the Central Statistical Agency
+Inft-1 = Inflation for previous period
+Γ Inf = Inft– Inft – 1
+Inft – 1
+
+64
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+64. Currency Fluctuation Correction Mechanism
+
+1. Article 30 of the Energy   Regulations requires that in developing the  tariff
+adjustment mechanism, the formula should also reflect periodic charge in currency
+fluctuation. In line with this requirement, a foreign exchange correction factor (FRX)
+has been introduced. The FRX connection factor is expressed as a percentage and
+calculated as follows:
+FRXt = {Exchange Ratet-1 – Exchange Ratet-2}
+ Exchange Ratet-2
+where:
+FRXt = Foreign exchange correction factor
+Exchange Ratet-1 = Average Exchange rate for previous period t, as recorded by the National
+Bank of Ethiopia, between the US$ and Birr, during the previous period;
+Exchange Ratet-2 = Exchange Rate during period t-2 between the US$ and the Birr.
+65. End-User Tariff Adjustment
+
+1. The end-user tariff adjustment for period t, shall be calculated as follows:
+EUTt= [BGTt + TSTt + DSTt ] x [ 1 + FRXt]
+where:
+EUTt = Adjusted end-user tariff for period t (Birr/kWh)
+BGTt = Adjusted Bulk Generation Tariff for period t (Birr/kWh)
+TSTt = Adjusted Transmission Service Tariff form period t (Birr/kWh)
+FRXt = Foreign Exchange Correction Factor
+2. Adopted approach
+ Ideally, the Tariff Adjustment Mechanism (TAM) should be calculated monthly
+and applied to customer bills. To ensure end-user price stability in line with the
+principles in the  Energy regulation , it is adopted that the results from the TAM
+be tracked monthly, but applied as frequently as deemed necessary as may be
+confirmed by the thresholds measure of levels as stated below; approval should be
+sought before application of the adjustment.
+ To ensure end-user price stability in line with the energy regulations , it is adopted
+that the TAM should be  triggered when the change in the End Use Tariff (EUT)
+exceeds a dead band of ± 4.0%;
+ The final percentage charge in the end-user tariff should be applied as a SINGLE
+RATE OF ADJUSTMENT to all the customer categories. This approach will
+ensure simplicity and ease of application of the  TAM;
+
+65
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Part Eleven
+Cross Subsidy and Subsidization
+66. Guiding Principles for Effective Subsidy Design
+
+1. In designing tariffs, subsidies to customers have now become a salient feature.
+Subsidized service can be made by the government from general tax revenue or
+EEA may make use of cross-subsidization within their customer base, to fund
+subsidies for certain customer categories. Therefore in the electricity sector, subsidies
+can exist between:
+a) Governments and Licensees;
+b) Government and customers;
+c) Licensees and customers;
+d) Customer classes (i.e. cross-subsidization
+e) Utility subsides may be important for the following reasons;
+(1) Make utility services affordable for the poor households;
+(2) It is a form of social policy instrument for achieving income distribution;
+2. However subsidies might;
+a) Affect the financial sustainability of the utility company;
+b) Fails to send the correct price signals to consumers and rather create distortions in
+the use of electricity;
+c) leave unconnected households facing the prospect of relying on often expensive
+and poor quality alternatives because of lack of subsidies;
+d) not be well-targeted and thus do not benefit the poor;
+3. These perspectives in the use of subsides in tariff design show that economic
+efficiency is not the only criterion that may be used in electricity pricing. It is
+important to also take account of equity and income distribution. In practice, since an
+appropriate distribution of resources rarely exists in most developing countries,
+governments have allowed regulators to adopt subsidies as part of tariff policy.
+4. Though from economics perspective, subsidies can distort the utility pricing, from a
+practical and social perspective; they are needed and are therefore used by regulators
+/policy makers as part of the tariff-setting. The key issue is for regulators and policy
+makers to ensure that the subsidies are EFFECTIVE and WELL-TARGETED. The
+following are therefore presented as the “Guiding Principles” for effective   subsidies
+design in the tariffs:
+
+66
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+a) Be Quantifiable
+An effective must be  QUANTIFIABLE. This is important if the regulator and
+government are to make informed decisions.
+b) Transparency
+The subsidy must be TRANSPARENT. Electricity subsidies are transparent if
+the cost of service for each customer class is known, so that the regulator can
+determine which classes are the subsidy recipients, and which classes are the
+subsidy providers.
+c) Well-Targeted
+An effective subsidy policy should be WELL-TARGETED. This implies that
+the subsidy must be delivered to the intended recipients. A better targeted subsidy
+reduces the subsidy amount required to provide a discount to the intended
+recipient and bring greater benefit to the poor. The current design of electricity
+subsidies in developing countries tend to exclude most poor households, while
+most of the benefits rather accrue to the non-poor.
+d) Part of Pricing Policy
+The subsidy should be in line with the pricing policy for the country. The decision
+on subsidy and cross-subsidy is clearly presented in the Energy Regulations
+Article 29
+e) Customer Class Responsibility
+In incorporating cross-subsidies in electricity tariffs, the regulator should ensure
+that the cross- subsidizers are not allowed to shirk that responsibility.
+
+67. Cross Subsidy Design
+
+Cross-subsidies are incorporated as part of tariff rate structures where excess revenue
+earned from some customer class is used to off-set losses created by another customer
+class. The following types of cross-subsidies are common with the electricity sector.
+1. A scenario where industrial customers pay more than their cost-reflective tariffs. (i.e.
+cross subsidizers), to subsidize the domestic class (i.e. subsidy recipient);
+2. High volume customers within the residential class or same class, subsidize low
+volume or life line customers, within the same class;
+3. A situation where high density or low cost areas (i.e. urban areas) subsidize low
+density or high cost areas (i.e. rural or peri-urban areas), through the use of uniform
+pricing.
+
+68. Significance of Adoption of Bulk Generation Tariff Concept
+
+1. The adoption of Bulk Generation Tariff to compute the weighted average generation
+cost for the countries powers system would ensure that a uniform generation tariff is
+
+67
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+passed-through the tariff-chain to end-users. This approach implicitly cross-
+subsidizes high cost generation technologies with low cost technologies, and ensure
+that a uniform tariff which balances the objectives of social and political
+acceptability, with the financial viability of the licensees, are maintained by EEA.
+2. In accordance with the key principles of effective electricity subsidy design, it is
+important that the level of cross-subsidy, in the current electricity tariff structure
+should be properly quantified using the following guidelines:
+
+a) Step 1: Determine the cost recovery tariff for each customer class;
+b) Step 2: Analyze the current tariff levels per customer class with respect to the cost
+of service (COS) tariffs;
+c) Step 3: Calculate the Cost of Service Index as follows: Current tariff ÷ COS
+Tariff;
+d) Step 4: Quantify the cross subsidies between the classes by calculating the „over
+or under recovery‟ of current revenue with respect to Cost of Service revenue;
+e) Step 5: Restructure the tariffs and gradually bring the tariffs per customer class to
+the Cost of Service level, by adjusting the Cost of Service Index to 1.0.
+
+69. Miscellaneous provision
+
+1. Tariff application submitted for approval before the enforcement of this directive
+shall be treated through the  Pricing Procedure for Inter-Connected System(ICS) and
+Large Isolated System No.1/2005
+2. This Tariff methodology and Guideline may be updated and/or revised as may be
+Appropriate.
+
+70. Effective Date
+
+This Directive for electricity tariff setting methodology & guideline shall enter into force
+as of the date signed by the Energy Board.
+ Done at Addis Ababa, this December----------------, 2020
+   Dr. FrehiwotWolde Hana
+   EEA Board Chairperson and
+
+68
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+ANNEX ONE
+
+Weighted Average Cost of Capital (WACC)
+Computation guideline
+
+69
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+1. Weighted Average Cost of Capital (WACC) shall be determined by the Authority in
+accordance with the guideline described below.WACC is the weighted average of cost of
+a company‟s debt and the cost of its equity. WACC analysis assumes that capital markets
+(both debt and equity) in any given industry require returns commensurate with perceived
+riskiness of their investments.
+2. The rate of return to be applied on a licensee‟s RAB, Weighted Average Cost of Capital
+(WACC), (including a rate of return on investment in the licensee‟s revenue
+requirement) shall be computed. This is because power utilities make investments in
+fixed assets, in anticipation of earning a return on that investment, which must at least be
+equal to what the next best alternative would offer.
+
+3. In determining the cost of capital for EEP and EEU, EEA shall take account of the use of
+concessionary loans by licensees from international and bilateral sources. Therefore in
+determining the tariff level, EEA shall also consider the loan covenants relating to
+financial indicators such as return on investment, self-financing, debt service ratio etc.
+
+4. In order to encourage sufficient investment in the sector, the Authority  shall determine
+an optimum  nominal WACC as follows:
+
+70
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+NominalPOST-TAX WACC = Ke (E/V) + Kd (1-T) (D/V), and
+theNominal PRE-TAX WACC = Ke (E/V) + Kd (D/V),
+where:
+Ke= Cost of equity capital
+Kd= Cost of debt capital
+E = Market Value of equity
+D= Market Value of debt
+V = Total market value of firm (E+D)
+T = Corporate or Statutory Tax Rate
+4. Cost of Equity
+The cost of equity, Ke, is calculated using the Capital Asset Pricing Model (CAPM)
+where:
+Ke = Rf + E (MRP) × βe
+where:
+Ke = Nominal Cost of equity
+Rf = Risk free rate
+E(MRP) = Expected Market Risk Premium
+β   = Beta
+4.1 Risk Free Rate (Rf)
+ The Authority could use a long term government Bond as a nearest value estimate
+for the risk free rate in the Capital Asset Pricing Model (CAPM).
+4.2 Expected Market Risk Premium; E (MRP)
+It is true that the country has not had any past experience where investors expectation to
+earn above the risk free rate (except few cases in the ongoing private sector involvement
+in the development of geothermal and solar power), international experience in the
+electricity sector could be considered. This is further justified by the fact that the recent
+
+71
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+auction regarding grid connected solar came up with significantly lower tariff offers than
+the previous one, suggesting, among others, significantly different cost of financing.
+
+             4.3 Market Risk Premium (MRP)
+The MRP is amount an investor expects to earn above the risk-free rate. In the absence of
+regulatory precedent in most of our region a value could be adopted based on industry
+experience adjusted to our circumstances.
+           4.4 Beta
+Beta measures the volatility of an individual stock against the market. It therefore reflects
+the sensitivity of the firm‟s value with respect to economy-wide market movements. It is
+therefore a measure of systematic risk. The rationale behind CAPM is that non-systematic
+risks can be diversified and hence should not earn an expected return in a competitive
+market. This leaves the systematic risk, which is beta (β) as the only risk which is
+addressed in the CAPM.
+
+4.4.1 Where a company is not listed, the industry standard is to use beta for other
+companies or sector averages as proxies. Since EEP and EEU are not listed, EEA
+would have to rely on the systematic risk of similar companies. This would
+however require a subjective adjustment to account for differences between the
+reference stocks or the proxies, and the particular stock in question. Using
+unadjusted betas from overseas proxies which operate under different
+regulatory jurisdictions, economic environments and electricity markets,
+could cause estimation errors. The proxy betas must therefore be adjusted to
+ensure consistency between the capital structure and equity beta of the local
+licensee in Ethiopia.
+4.4.2 In estimating the beta value, the trend generally is to put more weight on
+regulatory precedent. Regulatory precedent in developed countries has moved
+towards adopting a value no greater than 0.40 for a distribution or transmission
+asset beta.
+
+4.4.3 To adopt the beta, the value of the reference stock or proxy, must however be
+adjusted from a GEARED ASSET BETA to an UNGEARED ASSET BETA. In
+other words, the ASSET BETA of a proxy or reference company must be re-
+geared to develop an estimated equity beta for the Ethiopian licensee. This is done
+by using the following steps and formula:
+
+ Βe  = βa, proxy (1 - Gproxy)
+where:
+βa = Unlevered asset beta of reference or proxy company
+
+72
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+βe = Proxy or reference company equity beta
+Gproxy = Gearing of proxy or reference company
+Then adjust the proxy equity beta as follows:
+ βe, Ethiopian utility = βe, / (1 – GEthiopian utility)
+where:
+βa = Unlevered asset beta of proxy or reference company
+βe, Ethiopian utility = Equity beta of the local licensee
+G Ethiopian utility = Gearing of local licensee
+5. Cost of Debt
+The cost of debt is computed as:
+Kd = Rf+ DP
+where
+Kd= Cost of debt
+Rf = Risk free rate
+Dp= Debt premium:
+The debt premium is an estimate of what the power utility has to pay extra, and is expected to
+compensate for the risk of a licensee‟s debt against government debt. It is the increment above
+the risk free rate to reflect the additional risk of borrowing compared with government bonds. In
+jurisdictions where the debt premium cannot be measured directly, the premium can be
+benchmarked off the yield on bond issuances of companies which possess similar credit
+conditions.
+5.1 In the light of the above, the debt risk premium should be benchmarked off similar
+national or international entities.
+6. Capital Structure
+There is no doubt that WACC is dependent on the capital structure of a firm (i.e. debt-to-equity
+ratio). Even though in practice, it is difficult, to estimate the optimal capital structure of a firm,
+nevertheless firms do operate with some level of capital structure. While it is acknowledged that
+cost of debt is less than the cost of equity and so it is advantageous to use more debt than equity,
+it is also worthy to note that higher debt levels increases the costs of the servicing debts. Taking
+cognizance of the capital intensive nature of the electricity sector, a gearing range of 60, 70 and
+80% is to be used in defining WACC.
+7.   Taxes
+
+73
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Power utilities, particularly IPPs incur taxation costs. In that regard the revenue requirements for
+calculating the tariff should include an allowance for taxes related to the licensed activity. As
+pertains in most regulatory jurisdictions in Africa, the statutory corporate tax rate should be used,
+and hence a rate of 30% for the country  to be used for the WACC estimation (Source:
+Ethiopian Revenue and Customs Authority).
+8. Inflation Rate Assumption
+In calculating the WACC, updated inflation rate by Ethiopian Central Statistical Agency will be
+used.
+1. Adopted approaches:
+A/ In determining the cost of capital in the revenue requirements, EEA shall also take
+account of the cost of concessionary loans from bilateral and other international sources,
+as well as the associated financial covenants
+B/ Given the uncertainty surrounding the key parameters used in the WACC
+methodology, a WACC range is to be  defined using  a gearing range of 60%  to 80 % for
+three scenarios to assess possible dimensions before decision can be made.
+C/  The recommendation is to calculate the revenue requirements using the REAL PRE-
+TAX RATE OF RETURN. The REAL PRE-TAX is calculated by deflating the nominal
+pre tax rate using the Fisher equation
+
+74
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Annex two
+
+ Guide line and Information on tariff application
+Requirements
+
+75
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Table of contents
+Chapter                                                                                                                               Pages
+1.
+Abbreviations
+Executive Summary
+
+1. Introduction
+1.1 Legal Basis for Information Submission by Licensees
+1.2 Information Submission and Confidentiality
+2. Submission Requirements
+2.1 General Requirements and Rationale
+2.1.1 Financial Information
+3. Guidelines
+3.1 Regulatory Asset Base
+3.2 Capital Additions and Capital Works-In-Progress
+3.3 Asset Disposals
+3.4 Depreciation
+3.5 Working Capital
+3.6 Cost of Capital
+3.7 Operating Expenses
+3.8 Maintenance Expenses
+3.9 Debtor Information
+3.10 Shared Cost
+3.11 Projected Sales Revenue and Demand Forecasts
+3.11.1 Sales Revenue
+3.11.2 Energy and Demand Projections
+3.11.3 Energy Wheeling
+4. Balance Sheet and Income Statement Information
+4.1 Generation Sector
+4.1.1 Thermal Power Plants
+4.1.2 Hydroelectric Power Plants
+4.1.3 Renewable Energy Plants
+4.1.4 Purchases from Independent Power Producers
+4.2 Transmission and Distribution & Sales Licensee
+4.3 Demand Side Management
+5. Revenue Requirements Information
+5.1 Tariff Structure Information
+5.1.1 Distribution and Sale Tariff
+5.2 Transmission Tariff
+
+76
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+5.3 Appendices Section of Tariff Application
+
+Appendix 1: Generation Sector
+Appendix 1A: System Demand
+Appendix 1B: Energy Generation
+Appendix 1C: Generation Financial and Technical Data
+Appendix 1D: Details of Fuel Cost
+Appendix 1E: Details of Electricity of Purchase Cost
+Appendix 2: Transmission Sector
+Transmission Financial and Technical Data
+Appendix 2B: Imports and Exports
+Appendix 3: Distribution and Sale Sector
+Appendix 3A: Energy Consumption
+Appendix 3B: Distribution System Losses
+Appendix 3C: Consumption Data
+Appendix 3D: Customer Data
+Appendix 3E: Details of Electricity Revenue
+Appendix 3F: Revenue Breakdowm By Customer Class
+Appendix 3G: Distribution Financial and Technical Data
+Appendix 4: Gross Asset Values
+Appendix 5: Capital Works-In-Progress by Sector
+Appendix 6: Capital Additions per Sector
+Appendix 7: Accumulated Depreciation by Sector
+Appendix 8: Asset Disposal per Sector
+Appendix 9: Net Fixed Asset by Sector
+Appendix 10: Sources of Long Term Finance
+
+77
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Abbreviations
+CAPEX  Capital Expenditure
+CWIP   Capita Works-In-Progress
+DSM   Demand Side Management
+EEA   Ethiopian Energy Authority
+KVA   Kilovolt amperes
+KW   Kilowatt
+kWh   Kilowatt-hour
+MW   Megawatt
+MWh   Megawatt- hour
+OPEX   Operating Expenditure
+RAB   Regulatory Asset Base
+WACC  Weighted Average Cost of Capital
+
+78
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Executive summary
+The aim of defining the information requirements for submission of tariff application is to
+enhance the transparency and openness of the tariff-setting process and achieve the following
+specific objectives:
+ Ensure that information is provided by licensees in an accurate, timely, useful and
+consistent format;
+ Ensure transparency of operating and financial information from the licensees;
+ Reduce the burden on EEA during tariff reviews;
+ Reduce the degree of information asymmetry between EEA and the licensees;
+
+This document presents the guidelines on the content of tariff application by generation,
+transmission, distribution and sale licensees. When making their tariff submissions, the licensees
+have a responsibility to ensure that they submit information clearly, and also unambiguously
+communicate the methods and assumptions adopted, to enable the Authority have a clear and
+better understanding of their positions.
+This document describes the following key areas of the tariff application to be submitted:
+ General requirements and rationale for tariff application;
+ Financial Information:
+ General Financial Information;
+ Financial Information relevant to the tariff application;
+ Technical and operational information;
+
+In submitting the tariff application, the line items for financial information must show two years
+of HISTORICAL FINANCIAL INFORMATION and a minimum of FOUR-YEAR
+forecast period. The financial information should cover the following: The two previous
+financial years of audited figures, the year of tariff application (based on realistic or „best‟
+estimates), and four-year forecasts to enable the Authority implement a forward-looking tariff
+regime.
+The document presents the minimum information requirements to be submitted by regulated
+utility companies in respect of the following cost components: Regulatory Asset Base, Capital
+Additions, Capital Works-In-Progress, Asset Disposals, Depreciation, Working Capital, Cost of
+Capital, Operating and Maintenance Expenses, Debtor Information, Shared Cost, Projected Sales
+Revenue and Demand Forecast.
+Tariff applications which do not comply with the minimum information requirements could be
+considered incomplete by the EEA, and referred back to the licensee for re-submission, within a
+specified number of working days to be determined by EEA.
+
+79
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+The Appendix section of this document comprises data collection templates which have been
+structured to cover the three segments of the electricity industry namely: Generation,
+Transmission and Distribution &Sale.
+The templates will assist the licensees to submit data in a useful format for calculating the
+unbundled tariffs for each segment of power sector.  The Authority‟s ability to set tariffs for each
+segment of the electricity sector is expected to send the correct price signals to investors and
+encourage private sector investment in the power sector.
+1. Introduction
+In order to develop a robust tariff regime, a regulator must obtain credible and reliable
+information from the licensees. The aim of this document is to reduce the degree of information
+asymmetry between EEA and the licensees by establishing the information requirements to be
+submitted by the generation, transmission and distribution/sales licensees to EEA. The
+development of this document is also expected to enhance the credibility of tariff-setting in and
+improve the transparency and openness of the entire tariff-setting process. Specifically, the tariff
+information submission requirement is expected to achieve the following objectives:
+ Ensure that information is provided by the licensees in an accurate, timely, useful and
+consistent format;
+ Ensure transparency of operating and financial information from the licensees;
+ Reduce the burden and streamline the type of information to be submitted to EEA
+during tariff reviews;
+ Reduce the degree of information asymmetry between EEA and the licensees;
+This document thus presents the guidelines on the content of tariff application by licensees.
+Tariff applications which do not comply with the information requirements could be considered
+incomplete by the EEA, and referred back to the applicant for re-submission, within a specified
+number of days to be determined by EEA.
+Since regulatory economics, particularly tariff-setting is a dynamic discipline, it is important
+that the Authority carries out a periodic review of the reporting requirement, by taking
+account of its own information needs, as well as the reporting capabilities of the licensees.
+The licensees have a responsibility to ensure that they submit information in a clear and
+unambiguous manner. The companies must clearly and transparently communicate the methods
+and assumptions adopted to enable the Authority to have a clear and better understanding of their
+positions. The licensees must submit the data and other information in the prescribed format, in
+electronic form and as a hard copy.
+1.1 Legal Basis for Information Submission
+The requirement to submit information in a prescribed manner to the Authority can be traced to
+Article 10, sub-Article 1a, of the Energy Proclamation No. 810/2013 which states that licensees
+shall keep relevant records, and submit plans, reports, information and supporting documents
+
+80
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+to the Authority in accordance with regulations and directives issued. Licensees are also
+required under sub-Article 1b to make books and records of operation available for inspection
+when requested by duly authorised officials of the Authority.
+Licensees are also reminded that under Article 31 of the Energy Proclamation, any person who
+fails to make a report or files a false report to the Authority as required by the Proclamation or
+regulations or directives, or fails to keep records in the form and manner prescribed or
+approved by the Authority, shall be punished with up to two years simple punishment or with a
+fine of up to 15,000 Birr or with both. Article 32 of the Proclamation further states that any
+person who presents a false or misleading statement to the Authority in relation to any
+information required under the Energy Proclamation, shall be punished with a simple
+imprisonment up to five years or with a fine up to 25,000 Birr or with both.
+The importance of submitting accurate information and in a prescribed format to the Authority
+for tariff analysis, is further elaborated in Article 22, sub-Article 4  and Article 30 Sub Article 2
+of the Energy Regulation  which the later states that in reviewing and recommending grid related
+tariff or approving off-grid tariff, the Authority may require a licensee to furnish separate
+details, as may be specified in the tariff directive.
+1.2   Information Submission and Confidentiality
+EEA has a responsibility to create a transparent regulatory system to enhance the credibility and
+acceptance of the regulatory framework, particularly the tariff-setting process. It is therefore the
+responsibility of the licensees to bring EEA‟s attention to any information which they feel should
+be treated as confidential. This notwithstanding, the final decision to grant such confidentiality
+shall be determined solely by EEA.
+It is also important to note that while the requirements presented in this document are designed to
+capture most of the key information required for tariff analysis, EEA may still request further
+information and clarification on any of the items from the licensees, if necessary.
+2. Submission Requirements
+The key elements of the tariff application to be submitted by the licensees are as follows:
+i. General requirements and the rationale for tariff application;
+ii. Financial Information:
+ General financial information;
+ Financial information relevant to the tariff application;
+iii. Technical and operational information;
+2.1 General Requirements and Rationale
+ Licensees must provide a summary and rationale for the tariff application;
+
+81
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+ The licensees must disaggregate costs into various segments of the electricity industry
+namely: Generation, Transmission and Distribution & Sale;
+ Licensees must state all assumptions made namely: Economic, Financial and Technical;
+ Licensees must provide detailed explanation on all data and assumptions;
+ Licensees must provide basis for splitting costs and revenue between regulated and non-
+regulated business, if applicable;
+ All supporting data must be prepared and submitted electronically in MS Excel format;
+ All supporting documentation and data must be provided both in hard and as electronic
+copies;
+ The official tariff application must be submitted as a hard copy and also as an electronic
+copy in PDF and Word formats;
+2.1.1   Financial Information
+In submitting the tariff application, the line items for financial information must show two years
+of HISTORICAL FINANCIAL INFORMATION and a FOUR-YEAR FORECAST period.
+The financial information should cover the following:
+ The two previous financial years of audited figures;
+ The year of tariff application based on „best‟ estimates;
+ Four-year forecasts;
+ Sources of long-term finance, including concessionary loans and grants;
+3. Guidelines
+This section describes the guidelines for minimum information to be submitted by the licensees
+in respect of the key cost components to be used for determination of the revenue requirements:
+3.1 Regulatory Asset Base
+The information on Regulatory Asset Base (RAB) must cover the following:
+ The asset value must be disaggregated according to the main segments of the electricity
+industry: Generation, Transmission, and Distribution & Sale;
+ Asset values from licensee‟s own investment must be separated from assets funded from
+grants, concessionary loans, government investment and customer contributions;
+ The estimates of assets useful lives used in the tariff application must be in accordance
+with the Uniform System of Accounts;
+3.2 Capital Additions and Capital Works-In-Progress
+
+82
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+The licensee is required to provide the following information on capital additions and capital
+work-in-progress, as part of the tariff application:
+ A summary of capital expenditures over the tariff period. The information must at least
+contain the following:
+ Actual capital expenditure;
+ Capital Works-In-Progress (CWIP);
+ Assets which has entered into operation (i.e. Asset Additions);
+ Asset disposals or assets abandoned;
+ Licensee must provide detailed explanation and asset values of  CWIP and  show when
+they will enter into operation, to enable EEA know when such assets would be added to
+the RAB;
+ The regulated utility companies must provide a schedule of the capital additions showing
+expected commencement, completion and commissioning dates;
+ Licensees must also provide a 4-year forecast of planned capital expenditure programme
+for each segment of the industry;
+3.3 Asset Disposal
+Regarding asset disposals and impairment, the regulated utilities must provide the following
+information:
+ List of asset disposed and/or decommissioned. This must be supported by explanation or
+reasons  for such disposal and decommissioning;
+ Revenue generated or loss incurred during the process of the assets disposal;
+ Any loss/gain should be treated in accordance with the Uniform System of Accounts,
+where any revenue/loss is allocated to income statement over a specified time period;
+3.4 Depreciation
+The regulated licensees are required to provide the following information on regulatory
+depreciation:
+ The current depreciation amount stated in  the tariff application;
+ Accumulated depreciation schedule for the RAB for each asset class,  and for each
+segment of the electricity sector;
+ The current depreciation methodology must be determined based on the Tariff Guidelines
+and Methodology.
+3.5 Working Capital
+
+83
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+The licensee must also provide estimate of working capital requirements, which are needed to
+sustain on-going operations. The working capital allowance must be estimated in accordance
+with the formula in the Tariff Guidelines and Methodology.
+3.6 Cost of Capital
+Since the return on investment is calculated as a product of WACC and RAB, the regulated
+licensees must use the benchmark WACC determined by EEA in accordance with the Tariff
+Guidelines and Methodology, to calculate the return on investment in the revenue requirements
+formula.
+3.7 Operating Expenses
+In submitting information on operating expenditure (opex), the licensees must take account of
+the following:
+ That the operating expenditure must exclude all capital expenditure (capex);
+ Opex information are to be disaggregated according to  the following segments of the
+electricity industry; Generation, Transmission and Distribution & Sale;
+ The cost information must clearly indicate the different cost categories;
+ Licensees must provide justification on key cost drivers for each opex category;
+ The licensee must provide information on staff  expense and this should be broken down
+to reflect the following, among others:
+i. Salaries;
+ii. Overtime;
+iii. Medical expenses etc.
+ Any proposed percentage increase to staff salary or other staff expense must be supported
+with detailed justification to EEA for the forecast period for review.
+3.8 Maintenance Expenses
+In addition to the opex, the regulated licensees must submit information on all repairs and
+maintenance expenses to cover the following items:
+a. Materials;
+b. Labour;
+c. Other expenses:
+ Licensees must provide justification for any increase in repairs and maintenance expenses
+over the tariff period;
+ Maintenance expense must exclude asset retrofits and refurbishments which enhance
+the economic useful lives of assets. In line with best regulatory practice, such expenses
+would  be capitalized and added to the RAB;
+
+84
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+3.9 Debtor Information
+The tariff applicant must supply the following details on debtors:
+ Outstanding debt per customer category;
+ Any provisions made for bad debts and justification for that;
+ Age analysis for the debts;
+ Debt write-off, if any;
+ Plans to recover debts plus any associated costs;
+3.10 Shared Cost
+It is possible that some of the utility company costs are centrally shared and may not be directly
+linked to any particular segment of the electricity industry. This is likely to be the case if one
+entity operate in more than one segment of the electricity industry (i.e. generation and
+transmission or generation, transmission and distribution). In such an event, the licensee would
+be required to provide the following details:
+ Any centrally administered cost must be clearly defined and identified;
+ Basis for cost sharing between the segments must be explicitly spelt out. This would be
+reviewed by EEA, based on best practice regulatory cost allocation methodologies;
+ If the costs are shared between the regulated and the non-regulated business, the basis of
+the percentage split or cost allocation must be provided, for review by EEA;
+3.11 Projected Sales Revenue and Demand Forecasts
+Regarding the sales revenue forecast, the minimum information requirements to be provided by
+the regulated licensee are as follows:
+3.11.1 Sales Revenue
+ Sales revenue per customer class;
+ Net export revenues;
+ Energy sales volume (MWh) for each customer category;
+ Projected total energy sales for the next four years;
+3.11.2 Energy and Demand Projections
+ Projected energy demand  (MWh) per customer class for next four years;
+ System Peak demand projections (MW) for the next four years;
+3.11.3 Energy Wheeling
+ Energy wheeled, if applicable;
+
+85
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+ Line losses (Transmission and Distribution) arising from wheeling to meet expected
+demand.
+5. Balance Sheet and Income Statement Information
+4.1 Generation Sector
+For generation licensees, submission of tariff application shall include the following information
+related to the Balance Sheet and Income Statement. All amounts shown must include units of
+measure such as: KWh, KVA, KW, Birr and Birr/KWh. Cost information must be provided in
+clear and unambiguous manner, to enable the regulator perform detailed and in-depth analysis of
+all relevant cost components. The detailed information to be provided are as follows:
+ Audited Balance Sheet for the previous 2 years and forecasted balance sheet for the
+next 4 years, including the tariff year;
+ The data for the Balance Sheet (actual or estimate) should include the following:
+ Gross Asset Value;
+ Accumulated depreciation;
+ Fixed Asset Value;
+ Inventories breakdown;
+ Accounts Payable;
+ Accounts Receivable;
+ Short-term Debt;
+ Other Current Liabilities;
+ Long-term Debt;
+ Equity;
+ Audited Income Statement for the previous 2 financial years and forecasted income
+statement for the following 4 years, including the tariff year. The revenue for the
+forecasted income statement should be based on estimated sales (KWh) at current tariffs.
+
+ Supporting data for the Income Statement (i.e. actual and forecasted) should include the
+following:
+ Electricity Sales;
+ Fuel cost (quantities and unit cost by fuel type);
+ Employee or Staff Costs;
+ Annual depreciation;
+ Operating and maintenance expense breakdown;
+ Short-term expense;
+ Debt service schedule;
+ Tax expense, if any;
+ DSM expense, if any;
+ Technical and Commercial Data/Parameters:
+
+86
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+ Monthly Energy sales and associated revenue;
+ Annual electricity production for previous year and projected for next four years;
+ Annual electricity purchases projected for next four years;
+ Monthly system maximum peak demand
+ Projected system maximum peak demand for next four years
+The generation licensee must submit detailed information on the various primary energy
+generation sources.
+4.1.1 Thermal Power Plants
+ Cost assumptions made on the fuel;
+ Breakdown of operating cost and assumptions made;
+ Energy output  projected for next four years;
+ Thermal plant utilization plan;
+ Projected capacity factor for next four years;
+4.1.2 Hydroelectric Power Plants
+The following shall be provided by the generation licensee:
+ Production plans for each plant;
+ Breakdown of operating cost;
+ Average unit cost per KWh for sale;
+4.1.3 Renewable Energy Plants
+ Breakdown of operating cost and assumptions made;
+ Projected capacity factor for next four years;
+ Breakdown of operating cost;
+ Average unit cost per KWh for sale;
+
+4.1.4 Purchases from Independent Power Producers
+Generation licensees shall also submit information on all purchases from IPPs. The information
+must include the following:
+ Volumes (MWh) to be purchased from  IPPs each year over the tariff period and for next
+four years;
+ Cost of power purchase from each IPP;
+ Submission of signed PPA of existing contracts to EEA, if not already submitted;
+ Addendum or amendments to the existing PPA, if any;
+
+87
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+4.2 Transmission and Distribution & Sales Licensees
+This section focuses on the type of data which the network licensees must submit when
+requesting for a tariff review. Licensees are to note that all schedules are to be submitted in both
+hard copy and electronic form. The following data and information are to be included in the tariff
+application, and all amounts shown should include the units of measure such as: KWh, KVA,
+KW, Birr, Birr/KWh, etc.
+ Actual and audited Balance Sheet for the previous 2 years;
+ Projected Balance sheet for the next four years;
+ Supporting data for the Balance sheet should cover the following items:
+ Gross asset value;
+ Accumulated depreciation;
+ Fixed Works-In-Progress and scheduled completion dates;
+ Inventories;
+ Accounts payable;
+ Accounts receivable by customer category;
+ Short-term debt;
+ Other Current liabilities;
+ Long-term debt;
+ Equity;
+ Actual and audited Income Statement for the previous 2 years;
+ Projected income statement for the next 4 years. Projected revenue should be based on
+estimated sales at current tariffs;
+ Supporting data for the Income Statement should cover the following items:
+ Electricity sales per customer class (i.e. quantities and associated tariffs);
+ Bulk Supply Costs (Generation plus Transmission tariffs);
+ Staff or Employee Cost;
+ Annual Depreciation;
+ Operating and Maintenance Expense Breakdown;
+ DSM Expense, if any;
+ Short term interest expense;
+ Long-term interest expense, include debt service schedule;
+ Tax expense, if any;
+ Proposed Revenue Requirements per end-use customer class:
+ Proposed tariffs for each customer category;
+ Technical and Commercial Data/Parameters showing the following:
+ Energy purchases;
+ Energy sales;
+ Losses: Technical and Non-technical;
+
+88
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+ Energy losses per voltage level;
+ Cost of Ancillary Services;
+ Major rehabilitation projects;
+ Energy sales and revenue per customer class;
+ Number of customers per tariff category;
+ Monthly electricity purchases for current year;
+ Monthly system maximum demand recorded for previous year;
+ Projected annual electricity purchase for next four years;
+ Projected annual electricity sales for next four years;
+ Projected system maximum demand for next four years
+ Proposed Tariffs for all the end-user classes:
+a. Domestic/Residential
+b. General /Commercial
+c. Industrial:
+ Low voltage;
+ Medium voltage;
+ High voltage.
+ Explanation provided on the following issues:
+ efforts to improve efficiencies;
+ plans to reduce technical loss level;
+ plans to reduce non-technical losses;
+ plans to reduce accounts receivable period;
+ efforts to enhance quality of service and reduce duration and number of outages
+(i.e. quality of service delivery);
+4.3 Demand Side Management
+In carrying out the tariff review, regulators usually take account of efforts by the licensees to
+encourage consumers to adopt energy efficiency and conservation practices. In that regard,
+approved DSM costs could be considered by EEA as part of licensee‟s revenue requirements. In
+order to make informed decision on DSM costs, EEA would require the licensees to provide the
+following information:
+ DSM strategy, plans and programs covering the tariff period;
+ Proposed DSM budget over the tariff period;
+ Breakdown of DSM costs, with all  cost items clearly identified;
+ Explanation and justification for the DSM expenses, including expected benefits of the
+programs;
+5. Revenue Requirements Information
+
+89
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+The licensees are required to provide a summary of all the information and calculation on the
+total revenue requirements, in accordance with the Tariff Guidelines and Methodology. The total
+revenue to be recovered from the proposed tariff should be disaggregated according to each
+customer class. The total revenue requirement summary must include the following:
+a. RAB;
+b. The WACC which was  used as rate of return and applied to RAB, to calculate the return
+on investment;
+c. Total Revenue Requirements showing the various cost components, as defined in the
+Tariff Guidelines and Methodology;
+5.1 Tariff Structure Information
+5.1.1 Distribution and Sale Tariff
+Since the distribution licensee is also responsible for sale, the licensee must provide the
+following information as part of its tariff application:
+ Assumptions made for each customer or tariff category, including expected volume sales,
+tariff increase and expected revenues from retail  tariffs;
+ Details of proposed tariff structure and impact of proposed structure on consumers.
+5.2 Transmission Tariff
+The transmission licensee is required to provide the following information:
+ Assumptions made by licensee;
+ Proposed transmission tariff, including System Operator fee;
+ Ancillary services costs;
+5.3 Appendices Section of Tariff Application
+All relevant tables and templates containing the data as well as any information must be included
+in the appendices section of the tariff application.
+
+90
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Appendices: Tariff Submission Template
+Appendix 1. Generation Sector
+Appendix 1A. System Demand
+Peak demand Units 2013/14 2014/15 2015/16 2016/17
+System Peak demand MW
+
+System Average
+Demand MW
+
+Appendix 1B. Energy Generation
+Total Available Grid
+Energy Units 2013/14 2014/15 2015/16 2016/17
+Large Hydro GWh
+Thermal GWh
+Renewable: Please List GWh
+Others: GWh
+Sub Total: Grid
+energy (excluding
+cross-border imports) GWh
+Cross Border Imports GWh
+
+Total available Grid
+energy including cross-
+border imports GWh
+
+Appendix 1C. Generation Financial and Technical Data
+Data  Unit  2013/14 2014/15 2015/16 2016/17
+Energy Generation  GWh
+Installed Capacity  MW
+Sales Revenue  Birr, Mil.
+Revenue from other Sources  Birr, Mil.
+Total Revenue  Birr, Mil.
+Total Cost: Fuel  Birr, Mil.
+Total Cost: Non - Fuel  Birr, Mil.
+Operating Cost Birr, Mil.
+Maintenance Cost Birr, Mil.
+Operational Profit/Loss  Birr, Mil.
+
+91
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Unit Electricity Cost (Average)  Birr/kWh
+Total No. of Employees  Persons
+Fixed Assets (Gross)  Birr, Mil.
+
+Accounts Payable  Birr, Mil.
+Accounts Receivable  Birr, Mil.
+Thermal Plant Heat Rate plant:
+Plant 1:
+Plant 2:
+Plant 3:
+Plant 4:
+Plant 5:
+Btu/kWh
+
+Capital Investment (Licensee‟s
+Own Investment)
+Birr, Mil.
+
+Government Investment Birr, Mil
+DSM Expenses  Birr, Mil.
+
+Appendix 1D. Details of Fuel Cost
+ Units 2013/14 2014/15 2015/16 2016/17
+Total Generation Fuel in US$ US$ mil.
+
+Exchange rate used: US$ to Birr Birr/US$
+Oil price forecast US$/bbl
+Crude Oil US$/bbl
+AGO (Diesel) US$/bbl
+HFO US$/bbl
+Total Fuel Cost
+
+Appendix 1E. Details of Electricity Purchase Cost
+Electricity Purchase Cost  Units 2013/14 2014/15 2015/16 2016/17
+Please Note: Costs should be
+presented in US$
+Cross border imports US$ mil.
+Other electricity purchase (i.e.
+IPPs)- Please List: US$ mil.
+Total Electricity Expense  US$ mil.
+
+92
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Appendix 2. Transmission Sector
+Appendix 2A. Transmission Financial and Technical Data
+Data    Unit  2013/14 2014/15 2015/16 2016/17
+Electricity Purchased from
+Domestic Generators   GWh
+Average price of electricity
+purchased: Domestic  GWh
+Imported Electricity    GWh
+Average price of imported
+electricity    Birr/KWh
+Exported Electricity    GWh
+Average price of exported
+electricity    Birr/KWh
+Own/Substation Use    GWh
+Transmission Network Loss     GWh
+Transmission Network Loss    %
+Electricity Sold    MWh
+Operating Cost   Birr, Mil.
+Maintenance/Repairs Cost  Birr, Mil.
+Operational Profit/Loss    Birr, Mil.
+Number of employees    Persons
+Gross Fixed Assets    Birr, Mil.
+Accumulated Depreciation    Birr, Mil.
+Net Fixed Assets    Birr, Mil.
+Current Assets    Birr, Mil.
+Accounts Payable:    Birr, Mil.
+a. electricity
+b. Others
+Accounts Receivable:    Birr, Mil.
+a. electricity
+b. Others
+Capital investment in
+transmission by Licensee: (Own
+Investment)    Birr, Mil.
+Government investment,
+Investment from Grants    Birr, Mil.
+
+93
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Appendix 2B. Imports and Exports
+Data   Unit  2013/14 2014/15 2015/16 2016/17
+Imported Electricity (Energy)   GWh
+Imported Electricity (Capacity)    MW
+Exported Electricity    GWh
+Net Imported Electricity for
+payment    GWh
+Payment for imported electricity:
+a. Capacity or Availability Payment    US$ Mil
+b. Energy Payment    US$ Mil
+Total Payment for imported
+electricity
+US$,
+Mil.
+Revenue from exported
+electricity:
+a. Capacity or availability tariff    US$ Mil
+b. Energy tariff    US$ Mil
+Total Revenue from exported
+electricity    US$,Mil.
+Appendix 3.  Distribution & Sale Sector
+Appendix 3A. Energy Consumption
+Energy Consumption metered  Units 2013/14 2014/15 2015/16 2016 / 17
+
+Energy billed GWh
+Energy consumed (either metered or
+estimated), but not billed: GWh
+Own consumption  GWh
+Street lighting GWh
+Total System Energy Consumption GWh
+Exports GWh
+Total Energy consumption GWh
+Appendix 3B. Distribution System Losses
+Distribution Network Energy Losses Units 2013/14 2014/15 2015/16 2016/ 17
+Technical network energy losses GWh
+Non-Technical Losses GWh
+Total Distribution System Losses GWh
+Distribution Network Energy Losses   2013/ 14 2014/15 2015 /16 2016/ 17
+Technical network energy losses %
+Non-Technical Losses %
+Total Distribution System Losses %
+
+94
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Appendix 3C. Consumption Data
+Breakdown of Consumption &
+Customer Data Units
+
+2013/14 2014/15 2015/16 2016/17
+Electricity sales by consumer
+category:
+
+Domestic GWh
+General  GWh
+Commercial GWh
+Industrial:
+LV
+MV
+HV
+GWh
+
+Total Consumption GWh
+Appendix 3D. Customer Data (separated by system)
+Number of active customers at year
+end:  Units 2013/14 2014/15 2015/16 2016/17
+Domestic Number
+General Number
+Commercial Number
+Industrial:
+LV
+MV
+HV
+Number
+
+Total active customers Number
+
+Number of new connections Units 2013/14 2014/15 2015/16 2016/17
+Domestic Number
+General Number
+Commercial Number
+Industrial:
+LV
+MV
+HV
+Number
+
+Total new connections Number
+Appendix 3E. Details of Electricity Revenue (separated by system)
+Assume no increase in tariffs for
+forecast period. Units 2013/14 2014/15 2015/16 2016/17
+Energy billed Birr Mil.
+Street Lighting Birr Mil.
+
+95
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Total System Revenue
+Birr,
+Mil.
+Electricity Export Birr Mil.
+Total Revenue
+Birr,
+Mil.
+Appendix 3F.Revenue Breakdown.
+Revenue Breakdown Units 2013/14 2014/15 2015/16 2016/17
+Domestic Birr, Mil.
+General Birr, Mil.
+Commercial Birr, Mil.
+Industrial:
+LV
+MV
+HV
+Birr, Mil.
+
+Exports Birr, Mil.
+Total Revenue Birr mil.
+Appendix 3G. Distribution Financial and Technical Data
+Data  Units 2013/14 2014/ 15 2015/16 2016/17
+Electricity Purchased: Grid
+Connections (Conventional)  GWh
+Electricity Purchased: Off - Grid  GWh
+Average Purchase Price: Grid
+Connection  Birr/KWh
+Electricity Purchased: Grid Birr, Mil
+Average Purchase price: Off grid  Birr/kWh
+Electricity Purchased: Off-Grid Con Birr, Mil
+Electricity Sold  GWh
+Average Selling Price  Birr/kWh
+Operating Cost  Birr, Mil.
+Maintenance Cost Birr, Mil.
+Operational Profit/Loss  Birr, Mil.
+Number of employees  Persons
+Gross Fixed Assets  Birr, Mil.
+Accumulated Depreciation  Birr, Mil.
+Net Fixed Assets  Birr, Mil.
+Current Assets  Birr, Mil.
+Working Capital  Birr, Mil.
+Account Payable Birr, Mil.
+Account Receivable:  Birr, Mil.
+
+96
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Licensee Own Capital Investment  Birr, Mil.
+Government investment, Grants  Birr, Mil.
+Customer Contributions in Assets Birr, Mil.
+Appendix 4.  Gross Asset Values
+Breakdown of Gross Value of
+Fixed Assets  Units 2013/14 2014/15 2015/16 2016/17
+Generation System:
+Hydro Birr, Mil.
+Thermal Birr, Mil.
+Geothermal Birr, Mil.
+Others: Birr, Mil.
+Transmission System:
+Transmission network Birr, Mil.
+Distribution System:
+High Voltage Birr, Mil.
+Medium voltage Birr, Mil.
+Low voltage Birr, Mil.
+Total Distribution System. Birr, Mil.
+Buildings   Birr, Mil.
+Vehicles, office furniture & fittings,
+computers, etc. Birr, Mil.
+Others: Birr, Mil.
+Total  Birr, Mil.
+
+Appendix 5. Capital Works-In-Progress  by Sector
+   Generation System: Units 2013/14 2014/15 2015/16 2016/17
+Transfers to Fixed Assets:
+Work in progress at end of 2012 Birr, Mil.
+Interest during construction &
+capitalized exchange losses  Birr, Mil.
+Total transfers to fixed assets: Birr, Mil.
+Closing Balance Birr, Mil.
+       Transmission System: Units 2013/14 2014/15 2015/16 2016/17
+Transfers to Fixed Assets:
+Work in progress at end of 2012 Birr, Mil.
+Interest during construction &
+capitalized exchange losses (prior
+year's) Birr, Mil.
+
+97
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Total transfers to fixed assets: Birr, Mil.
+Closing Balance Birr, Mil.
+
+ Distribution/Sales Sector Units 2013/14 2014/15 2015/16 2016/17
+Transfers to Fixed Assets:
+Work in progress at end of 2012 Birr, Mil.
+Interest during construction &
+capitalized exchange losses (prior
+year's) Birr, Mil.
+Total transfers to fixed assets: Birr, Mil.
+Closing Balance Birr, Mil.
+
+Appendix 6. Capital Additions per Sector
+   Additions to Fixed Assets Units 2013/14 2014/15 2015/16 2016/17
+Generation Sector:
+Hydro Birr, Mil.
+Thermal Birr, Mil.
+Geothermal Birr, Mil.
+Others:
+Transmission:
+Transmission network Birr, Mil.
+Distribution network:
+High Voltage
+Medium voltage Birr, Mil.
+Low voltage Birr, Mil.
+Total distribution network Birr, Mil.
+Buildings   Birr, Mil.
+Vehicles, Office Furniture,
+Computers, etc. Birr, Mil.
+Others:
+Total Additions to Fixed Assets Birr, Mil.
+
+Appendix 7.  Accumulated Depreciation by Sector
+  Accumulated Depreciation Units 2013/14 2014/15 2015/16 2016/17
+Generation:
+Hydro Birr, Mil.
+Thermal Birr, Mil.
+Geothermal Birr, Mil.
+
+98
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Others: Birr. Mil.
+Total Generation
+Transmission:
+Transmission network Birr, Mil.
+Distribution network
+Medium voltage Birr, Mil.
+Low voltage Birr, Mil.
+Total distribution network Birr, Mil.
+Buildings   Birr, Mil.
+Vehicles, Office Furniture,
+Computers, etc. Birr, Mil.
+Total  Birr, Mil.
+
+Appendix 8. Asset Disposal per Sector
+    Annual Disposals Units 2013/14 2014/15 2015/16 2016/17
+Generation:
+Hydro Birr, Mil.
+Thermal   Birr, Mil.
+Geothermal Birr, Mil.
+Others:
+Total Generation
+Transmission:
+Transmission network Birr, Mil.
+Distribution network:
+High Voltage Birr, Mil.
+Medium voltage Birr, Mil.
+Low voltage Birr, Mil.
+Total distribution network Birr, Mil.
+Buildings   Birr, Mil.
+Vehicles, Office F&F, Computers Birr, Mil.
+Total Value of Asset Disposals Birr, Mil.
+
+Appendix 9. Net Fixed Asset by Sector
+Net Book Value (excluding CWIP) Units 2013/14 2014/15 2015/16 2016/17
+Generation:
+Hydro Birr, Mil.
+Thermal Birr, Mil.
+Geothermal Birr, Mil.
+Others:
+
+99
+EEA Directive for electricity tariff setting methodology & guideline  May  2020
+
+Transmission:
+Transmission network Birr, Mil.
+Distribution network
+High Voltage Birr, Mil.
+Medium voltage Birr, Mil.
+Low voltage Birr, Mil.
+Total distribution network Birr, Mil.
+Buildings   Birr, Mil.
+Vehicles, Office Furniture,
+Computers, etc. Birr, Mil.
+Total Net Fixed Asset Value Birr, Mil.
+Appendix 10. Sources of Long Term Finance
+Source of
+Finance
+(Please
+List)
+Type of
+Instrument:
+Concessionary,
+Grant,
+Commercial Loan
+etc.
+Interest
+Rate
+(%)
+2013/14 2014/15 2015/16 2016/17
+1.
+2.
+3.
+4.
+5.
+6.
+7.
+8.
+9.
+10.

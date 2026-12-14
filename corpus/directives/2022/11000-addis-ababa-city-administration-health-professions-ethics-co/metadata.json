@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2022/11000-addis-ababa-city-administration-health-professions-ethics-co/content.txt",
     "chars": 625
-  }
+  },
+  "text_file": "directives/2022/11000-addis-ababa-city-administration-health-professions-ethics-co/text.txt",
+  "text_chars": 25984,
+  "text_pages": 22,
+  "text_extraction": "ok"
 }

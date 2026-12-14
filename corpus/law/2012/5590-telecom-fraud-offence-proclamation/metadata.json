@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2012/5590-telecom-fraud-offence-proclamation/content.txt",
     "chars": 691
-  }
+  },
+  "text_file": "law/2012/5590-telecom-fraud-offence-proclamation/text.txt",
+  "text_chars": 19373,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

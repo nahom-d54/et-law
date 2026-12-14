@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1998/8314-mining-amendment-proclamation/content.txt",
     "chars": 220
-  }
+  },
+  "text_file": "law/1998/8314-mining-amendment-proclamation/text.txt",
+  "text_chars": 5034,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2025/13905-addis-ababa-city-administration-disaster-prevention-control/content.txt",
     "chars": 611
-  }
+  },
+  "text_file": "directives/2025/13905-addis-ababa-city-administration-disaster-prevention-control/text.txt",
+  "text_chars": 97145,
+  "text_pages": 80,
+  "text_extraction": "ok"
 }

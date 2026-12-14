@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2022/10443-foreign-media-news-agencies-and-foreign-citizens-film-record/content.txt",
     "chars": 831
-  }
+  },
+  "text_file": "directives/2022/10443-foreign-media-news-agencies-and-foreign-citizens-film-record/text.txt",
+  "text_chars": 18104,
+  "text_pages": 16,
+  "text_extraction": "ok"
 }

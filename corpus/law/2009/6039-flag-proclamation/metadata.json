@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2009/6039-flag-proclamation/content.txt",
     "chars": 721
-  }
+  },
+  "text_file": "law/2009/6039-flag-proclamation/text.txt",
+  "text_chars": 53204,
+  "text_pages": 13,
+  "text_extraction": "ok"
 }

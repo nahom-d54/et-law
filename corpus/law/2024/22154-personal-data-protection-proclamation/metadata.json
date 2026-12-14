@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2024/22154-personal-data-protection-proclamation/content.txt",
     "chars": 845
-  }
+  },
+  "text_file": "law/2024/22154-personal-data-protection-proclamation/text.txt",
+  "text_chars": 141869,
+  "text_pages": 64,
+  "text_extraction": "ok"
 }

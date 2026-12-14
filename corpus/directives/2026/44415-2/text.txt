@@ -1,0 +1,440 @@
+DIRECTIVE NO. 1157/2026
+ELECTRONIC SIGNATURE
+IMPLEMENTATION DIRECTIVE
+Whereas, it is necessary to ensure the trustworthiness of electronic transactions and digital
+services by establishing operational procedures that enable the secure, efficient, and effective use
+of electronic signatures;
+Whereas, it is necessary to prescribe detailed operational procedures to ensure the legal
+recognition of electronic signatures, the authenticity and integrity of electronic documents, and the
+protection of the rights and legitimate interests of signatories and service users;
+Whereas, it is necessary to issue a directive that enables the detailed and clear implementation of
+the Electronic Signature Proclamation and the Electronic Signature Regulation;
+Now, therefore, the Information Network Security Administration (INSA) has issued this
+Directive pursuant to Article 53 Sub-article (2) of the Electronic Signature Proclamation No.
+1072/2018 (as amended by Proclamation No. 1358/2024).
+SECTION ONE
+GENERAL PROVISIONS
+1. Short Title
+This Directive may be cited as the "Electronic Signature Directive No. 1157/2026."
+2. Definitions
+Unless the context requires otherwise, in this Directive:
+1/ "Service Provider" means a provider of Certificate, Repository, Timestamp, or
+Registration and Identity Verification services;
+2/ "Proclamation" means the Electronic Signature Proclamation No. 1072/2018 (as
+amended);
+3/ "Regulation" means the Electronic Signature Regulation No. 582/2026;
+4/ Definitions provided under Article 2 of the Proclamation and Regulation shall apply to
+this Directive;
+5/ Any expression in the masculine gender includes feminine.
+SECTION TWO
+ SERVICE PROVIDERS
+SUB-SECTION ONE
+ CERTIFICATE AUTHORITIES
+3. Eligibility Criteria for Certificate Authorities
+Any person seeking a license to act as a Certificate Authority shall fulfill the following
+requirements:
+1/ Primary and Disaster Recovery Data Centers;
+2/ At least twelve (12) full-time employees directly participating in the certificate issuance
+system who possess the required educational background, experience, and
+qualifications;
+3/ A secured system compatible with the Certificate Policy of the Root Certificate
+Authority;
+4/ Reliable financial capacity pursuant to Article 16 Sub-article 1 of the Regulation, and
+insurance guarantee coverage pursuant to Article 16 Sub-article 1 (c) of the Regulation;
+5/ A Certificate Practice Statement document compatible with the Certificate Policy
+issued by the Root Certificate Authority.
+4. Application for Licensing
+1/ Any application to engage in Certificate Authority services shall be submitted by
+completing the form made available on the Root Certificate Authority website, either
+in person or electronically through the system provided by the Root Certificate
+Authority, upon payment of the prescribed fee.
+2/ The applicant shall attach the following documents with the application submitted
+pursuant to sub-article (1) of this Article:
+a) Official establishment document of the entity;
+b) Detailed proposal to render the service;
+c) Proof of required financial and capital capacity;
+d) Certificate of clearance from criminal record or revocation of criminal record.
+3/ The proposal prepared pursuant to sub-article 2(b) of this Article shall include the
+following:
+a) The Certificate Practice Statement to be implemented;
+b) Technologies and related matters to be deployed to render the service;
+c) Description of the infrastructure to be constructed or deployed for the service;
+d) Organizational structure to be deployed;
+e) Details regarding the number, educational qualifications, and work
+experience of personnel involved in certificate issuance;
+f) Information security, personal data protection, workplace security, and
+disaster recovery policies to be utilized;
+g) Types and detailed descriptions of services to be provided.
+5. Response to License Application
+1/ The Root Certificate Authority shall examine the application and attached documents
+submitted under Article 4 of this Directive and notify its decision in writing within
+thirty (30) days.
+2/ Where it is verified that the application meets the necessary requirements, the applicant
+shall be issued a provisional license enabling them to fulfill necessary infrastructure
+and requirements.
+3/ Notwithstanding sub-article (2) of this Article, a Certificate Authority Service License
+shall be granted only when an on-site physical evaluation confirms that all necessary
+requirements have been fulfilled within one (1) year in accordance with the submitted
+proposal.
+4/ Where the application fails to meet the required criteria, the applicant may reapply
+within one (1) month after fulfilling the deficiencies.
+5/ If the applicant fails to fulfill the requirements within the period set under sub-articles
+3 and 4 of this Article, the application shall be rejected; provided, however, that the
+applicant may reapply at any time upon payment of the requisite fee.
+6. Application for License Renewal
+1/ Any Certificate Authority seeking to renew its service license shall complete the form
+made available on the Root Certificate Authority website and submit it in person or
+electronically through the system provided by the Root Certificate Authority, upon
+payment of the prescribed fee.
+2/ The application submitted pursuant to sub-article (1) of this Article shall be
+accompanied by updated versions of the documents specified under Article 4(2) and
+(3) of this Directive, reflecting current conditions.
+3/ The Root Certificate Authority shall review the license renewal application and notify
+the outcome within thirty (30) days.
+4/ Where the license renewal application is found incomplete, the applicant may reapply
+within thirty (30) days after addressing the deficiencies.
+5/ If the applicant fails to comply within the timeframe under sub-article (4) of this
+Article, the license shall be revoked.
+7. Application for Replacement of Lost License
+Any person whose license is lost shall apply for re-issuance using the prescribed form
+available on the Authority's website, along with the designated service fee.
+8. Recognition of Foreign Certificate Authorities
+1/ An application for recognition of a foreign Certificate Authority shall be submitted by
+completing the form prepared by the Root Certificate Authority in person or
+electronically through the system provided by the Root Certificate Authority, upon
+payment of the prescribed fee.
+2/ The application submitted under sub-article (1) of this Article shall be accompanied by
+the following:
+a) Full name and address of the Certificate Authority;
+b) A copy of the license issued by the relevant national authority authorizing it
+to operate as a Certificate Authority in its country of origin, authenticated by
+the appropriate authority;
+c) Certificate Policy and Certificate Practice Statement documents;
+d) Evidence of establishing a local representative to perform Certificate
+Authority activities domestically.
+3/ The Root Certificate Authority shall examine the application and attached documents
+submitted under sub-article (1) of this Article and render a decision within sixty (60)
+days.
+4/ Where the application is verified to have fulfilled the necessary requirements,
+recognition shall be granted.
+5/ A foreign service provider granted recognition under sub-article (4) of this Article shall
+sign an agreement framework prepared by the Root Certificate Authority.
+6/ Where the application fails to satisfy the required criteria, the applicant may reapply
+within one (1) month after fulfilling the requirements.
+7/ If the applicant fails to fulfill the requirements within the period specified under sub-
+article (6) of this Article, the application shall be rejected; provided, however, that the
+applicant may reapply at any time upon paying the prescribed application fee again.
+9. Requirements for Subscribers Seeking Certificates
+ Any person seeking to obtain a certificate shall meet the following requirements:
+1/ Where the applicant is a natural person, they shall provide:
+a) A valid National Digital ID  or Passport to verify identity;
+b) A photograph taken within the last six months;
+c) Phone number;
+d) Email address; and
+e) Permanent residential address.
+2/ Where the applicant is a legal entity, it shall provide:
+a) Registration document, establishing legal instrument, or commercial license to
+establish legal personality;
+b) Taxpayer Identification Number;
+c) Phone number;
+d) Email address; and
+e) Permanent address.
+3/ A natural person submitting a certificate request on behalf of a legal entity shall present
+the legal power of attorney granted by the institution and satisfy the identity verification
+requirements specified under sub-article (1) of this Article.
+10. Transfer of Subscribers to Another Certificate Authority
+1/ A Certificate Authority whose license is revoked, or which ceases operation shall
+complete the transfer of its subscribers to another Certificate Authority within six (6)
+months.
+2/ In the process of migrating subscribers pursuant to sub-article (1) of this Article, the
+Certificate Authority whose license is revoked shall remain responsible for executing
+certificate validation functions and properly safeguarding subscriber data.
+3/ The Certificate Authority shall follow the following steps when transferring subscribers
+as per this article:
+a) Apply using the designated form provided on the website of the Root Certificate
+Authority's website;
+b) The Root Certificate Authority shall examine the application to transfer
+subscribers and grant authorization;
+c) Upon granting transfer authorization pursuant to sub-article 3 (B) of this
+Article, the Root Certificate Authority shall verify that the receiving
+Certificate Authority holds the requisite license or recognition;
+d) The transferring Certificate Authority shall hand over subscriber certificates,
+detailed records, and service agreement documents to the receiving
+Certificate Authority;
+e) The receiving Certificate Authority shall notify subscribers and the Root
+Certificate Authority of the completion of transfer;
+f) The transfer of certificates and associated documents shall adhere to
+appropriate information security systems and safeguards.
+4/ Where the Certificate Authority is unable to transfer certificates to another provider
+pursuant to sub-article (1) of this Article, it shall transfer the records directly to the
+Root Certificate Authority.
+5/ The Root Certificate Authority shall maintain the validity of transferred subscriber
+certificates until their expiration, notify relying parties of their validity, and retain the
+information for the period specified under Article 29(1) of the Proclamation.
+6/ The expenses incurred by the Root Certificate Authority to migrate subscriber
+certificates pursuant to sub-article (4) of this Article shall be covered using the
+Certificate Authority's insurance guarantee, pursuant to Article 17(1)(b) of the
+Regulation.
+SUB-SECTION TWO
+REPOSITORY SERVICES
+11. Licensing Requirements for Repository Services
+Any applicant seeking to engage in Repository Services shall meet the following
+requirements:
+1/ Insurance guarantee up to Ethiopian Birr 10,000,000 (Ten Million Birr) to cover
+potential liabilities/damages arising from service provision;
+2/ Bank statement showing unencumbered funds of Ethiopian Birr 40,000,000 (Forty
+Million Birr) deposited in a domestic bank, or equivalent in-kind collateral directly
+related to the business, verified by professional evaluation;
+3/ At least four (4) full-time personnel directly involved in repository operations, meeting
+educational, experience, and skill requirements;
+4/ Secure hardware and software system standards compliant with the Root Certificate
+Authority's Certificate Policy;
+5/ Standard Operational procedures
+6/ Primary and Disaster Recovery Data Centers meet the requirements under Article 22
+of this Directive;
+7/ Data protection and general information security management policies;
+8/ Disaster Recovery and Business Continuity Plan.
+12. Repository License Application
+The provisions of Articles 4 through 7 of this Directive regarding licensing applications,
+response periods, renewal procedures, and replacement of lost licenses shall also apply to
+Repository Services.
+13. Utilization of Insurance Guarantee
+1/ The insurance guarantee specified under Article 11(1) shall be utilized to compensate
+third-party damage caused by faults of the Repository Service Provider.
+2/ The insurance guarantee shall be renewed annually.
+SUB-SECTION THREE
+TIMESTAMP SERVICES
+14. Licensing Requirements for Time-Stamp Services
+Any applicant seeking to engage in Time-Stamp Services shall meet the following
+requirements:
+1/ Insurance guarantee up to Ethiopian Birr 10,000,000 (Ten Million Birr) to cover
+liabilities arising from service provision;
+2/ Bank statement showing unencumbered funds of Ethiopian Birr 60,000,000 (Sixty
+Million Birr) deposited in a domestic bank, or equivalent in-kind collateral directly
+related to the business, verified by professional evaluation;
+3/ At least four (4) full-time personnel directly involved in time-stamping operations,
+possessing required educational qualifications and experience;
+4/ Secure hardware and software system;
+5/ Standard Operational procedures;
+6/ Primary and Disaster Recovery Data Centers meeting the requirements set forth under
+Article 22 of this Directive;
+7/ Personal data protection and overall information security policies;
+8/ Disaster Recovery and Business Continuity Plan.
+15. Time-Stamp License Application
+The provisions of Articles 4 through 7 of this Directive shall apply mutatis mutandis to
+application processing, responses, renewals, and lost license replacements for Time-Stamp
+Services.
+16. Utilization of Insurance Guarantee
+1/ The insurance guarantee referenced under Article 14(1) shall be drawn upon to
+compensate for damages incurred by third parties due to fault of the Time-Stamp
+Service Provider.
+2/ The insurance guarantee shall be renewed annually.
+SUB-SECTION FOUR
+REGISTRATION AND IDENTITY VERIFICATION SERVICES
+17. Licensing Requirements for Registration and Identity Verification Services
+Any applicant seeking to provide Registration and Identity Verification Services shall fulfill:
+1/ Insurance guarantee up to Ethiopian Birr 10,000,000 (Ten Million Birr) for service-
+related damages;
+2/ Bank statement showing unencumbered funds of Ethiopian Birr 50,000,000 (Fifty
+Million Birr) in a domestic bank, or equivalent verified in-kind collateral directly linked
+to operations;
+3/ At least four (4) full-time personnel and necessary registration officers directly
+participating in registration and identity verification, fulfilling requisite educational and
+experience criteria;
+4/ Secure hardware and software system;
+5/ Standard Operational procedures;
+6/ An operational procedure that conforms to the certification policy issued by the
+Authority.
+7/ Primary and Disaster Recovery Data Centers complying with Article 22 of this
+Directive;
+8/ Personal data protection and overall information security policies;
+9/ Disaster Recovery and Business Continuity Plan.
+18. Registration and Identity Verification License Application
+Articles 4 through 7 of this Directive shall apply mutatis mutandis to license applications,
+responses, renewals, and replacement of lost licenses for Registration and Identity
+Verification Services.
+19. Utilization of Insurance Guarantee
+1/ The insurance guarantee under Article 17(1) shall be used to cover damage suffered by
+third parties due to misconduct or failure of the Registration and Identity Verification
+Service Provider.
+2/ The insurance guarantee must be renewed annually.
+SECTION THREE
+TRUSTWORTHY SYSTEMS
+
+20. Human Resource Capacity
+1/ Professionals directly engaged in service delivery for any Service Provider shall hold
+at least a bachelor’s degree in one of the following fields:
+a) Computer Science,
+b) Software Engineering,
+c) Electrical Engineering,
+d) Computer Engineering,
+e) Information Systems,
+f) Electronics Engineering, or closely related fields of study.
+2/ Professionals specified under sub-article (1) of this Article shall possess a minimum of
+four (4) years of relevant work experience in their respective fields.
+21. Hardware and Software Reliability and System Standards
+Certificate Authorities shall comply with detailed technical specifications regarding
+hardware and software reliability standards set out in the Certificate Policy issued by the
+Root Certificate Authority.
+22. Physical Security of Data Centers
+ Primary and Disaster Recovery Data Centers operated by Certificate Authorities shall meet
+the following physical security standards:
+1/ Location and construction standards designed to protect highly sensitive and
+confidential data;
+2/ Constructed to prevent unauthorized physical access;
+3/ Adequate backup power supply and precision environmental and cooling systems;
+4/ Risk mitigation protecting equipment from water and fire hazards;
+5/ Protection of storage media against electromagnetic radiation and physical
+vulnerabilities;
+6/ Secure mechanisms for the destruction and disposal of decommissioned data;
+7/ Without prejudice to sub-article (1), compliance with technical criteria set in the
+Certificate Policy and Site Preparation Guidelines issued by the Root Certificate
+Authority.
+23. Compliance with International Standards
+Certificate Practice Statements, algorithms, and key management hardware deployed by
+service providers shall comply with international standards as prescribed in the certificate
+policy of Root Certificate Authority.
+24. Applicability to Other Service Providers
+The provisions of this Part shall apply, as appropriate, to Repository, Timestamp, and
+Registration and Identity Service Providers.
+SECTION FOUR
+AUDITING
+25.  Submission of Operational Reports
+1/ License Certificate Authorities shall submit an annual comprehensive performance
+report to the Root Certificate Authority to facilitate audit and regulatory oversight.
+2/ Reports submitted under sub-article (1) shall contain:
+a) Certified financial statements reflecting current financial status;
+b) Human resource status;
+c) Total subscriber count;
+d) Statistics on issued, suspended, revoked, expired, or renewed certificates;
+e) Status of software and hardware infrastructure;
+f) System capacity metrics, identified cyber threats or attacks, and downtime
+records; and
+g) Details of any structural or organizational changes made within the entity.
+3/ Without prejudice to sub-article (2), a Certificate Authority must notify and obtain prior
+approval from the Root Certificate Authority before modifying its Certificate Policy,
+Certificate Practice Statement, establishing documents, or replacing executive
+leadership.
+26. Conducting Audits
+1/ The Root Certificate Authority shall conduct annual audits on Certificate Authorities
+regarding operational integrity and security and may conduct surprise audits whenever
+deemed necessary.
+2/ Notwithstanding sub-article (1), Root Certificate Authority may authorize accredited
+third-party auditors to conduct audit.
+3/ A Certificate Authority shall undergo an annual comprehensive operational and
+security audit conducted either by internal auditor or an accredited external body.
+27. Scope of Audits
+Auditors shall conduct evaluations based on the following criteria:
+1/ Operational system documentation;
+2/ Premises and physical facility security;
+3/ Deployed technologies and architecture;
+4/ Service management and organizational structure;
+5/ Staff size, competency, and technical qualifications; and
+6/ Other detailed technical criteria specified in the Root Certificate Authority’s Certificate
+Policy.
+28. Audit Findings and Reports
+1/ Where non-compliance with legal provisions or standards is identified, the auditor shall
+grade the level of non-conformity full, partial, or risk-tiered gap assessment.
+2/ A copy of the audit findings shall be delivered to the Certificate Authority within ten
+(10) days.
+3/ Where the audit is conducted by an authorized third party, the  auditor shall submit the
+primary report to the Root Certificate Authority and a copy to the Certificate Authority
+within ten (10) days.
+4/ A Certificate Authority notified of audit gaps shall submit a corrective action plan along
+with an implementation timeline to the Root Certificate Authority.
+5/ Considering the severity, nature, and remediation timeframe of audit findings, the Root
+Certificate Authority may temporarily suspend or revoke the license of the Certificate
+Authority.
+29. Content of Audit Reports
+1/ Audit reports shall explicitly contain:
+a) Audit execution timeline;
+b) List of audited documents, hardware assets, and personnel;
+c) Audit findings and gap analysis; and
+d) Other mandatory information is detailed in the Root Certificate Authority’s
+Audit Guidelines.
+2/ The Root Certificate Authority may issue self-assessment guidelines for internal
+evaluation by service providers.
+30. Application to Other Service Providers
+The provisions of this Part shall apply to Repository, Timestamp, and Registration and
+Identity Verification Service Providers.
+SECTION FIVE
+ADMINISTRATIVE COMPLAINT HANDLING AND DISPUTE
+RESOLUTION PROCEDURES
+31. Establishment of Internal Complaint Handling System
+1/ Every licensed or recognized Service Provider shall establish an internal complaint-
+handling system to resolve service-related grievances.
+2/ Service Providers shall resolve customer complaints through this internal mechanism
+within five (5) working days from receipt.
+3/ The service provider shall document complaints submitted and decisions rendered in
+accordance with sub-article (2) of this Article, and report to the Root Certification
+Authority within 30 (thirty) days of the decision being rendered or the complaint being
+submitted.
+32. Filing Complaints with the Root Certificate Authority
+1/ Notwithstanding Article 31(1) and (2), any subscriber or relying party may lodge a
+complaint directly with the Root Certificate Authority regarding service deficiencies,
+pursuant to Article 51 of the Proclamation.
+2/ Complaints submitted under sub-article (1) shall include:
+a) The full name and contact details of the complainant and the name and address
+of the respondent Service Provider;
+b) Cause and grounds of the complaint;
+c) Requested remedy or relief;
+d) Date, signature, and stamp (where applicable); and
+e) Documentary evidence, witness details, or expert opinion supporting the
+claim.
+3/ The complainant may submit grievance in person or through the electronic grievance
+portal provided by the Administration.
+33.  Period for Filing Complaints
+1/ Any complaint shall be submitted within thirty (30) working days from the date the
+service giving rise to the grievance was rendered.
+2/ Where a complainant fails to file within thirty (30) days due to force majeure, they may
+apply for an extension to the Root Certificate Authority; upon acceptance of the
+justification, an additional five (5) consecutive working days shall be granted.
+34. Complaint Hearing Body
+The Root Certificate Authority shall establish a dedicated Complaint Hearing Unit tasked
+with investigating grievances submitted under the Proclamation or this Directive and
+formulating decision proposals.
+35. Investigation of Complaints
+1/ Upon receiving a complaint, the Complaint Hearing Unit shall verify that the
+application satisfies the requirements under Article 32(2) before formal admission.
+2/ The Complaint Hearing Unit shall:
+a) Review the application and support evidence;
+b) Serve the complaint on the respondent Service Provider and require it to
+submit a written response within ten (10) days;
+c) Request supplementary information from relevant stakeholders where
+necessary;
+d) Conduct investigations into applicable laws and procedures.
+3/ The investigator may request additional documentation or verbal clarification from
+either the complainant or the service provider as needed.
+4/ The Root Certificate Authority shall review, evaluate, and where necessary conduct
+hearings on the matter within ten (10) consecutive working days following receipt of
+the service provider's response, and prepare a proposed decision.
+5/ The investigator shall submit a comprehensive investigation report containing findings
+and proposed decisions to the Director General of the Administration.
+36. Rendering Decisions
+1/ The Director General of the Administration may:
+a) review and approve the proposed decision within five (5) consecutive working days
+of receipt.
+b) if the proposed decision is deemed unconvincing, the Director General may remand
+the case back to the Complaint Hearing Unit for re-examination.
+2/ The final decision rendered by the Director General under this Article shall be given to
+the complainant in writing within five (5) consecutive working days.
+37. Requesting and Receiving Information
+1/ Complainants have the right to request and receive relevant information and decision
+copies issued by the hearing unit under this Directive.
+2/ Any entity requested to provide information under sub-article (1) shall have a legal
+obligation to comply with and submit the requested materials.
+
+SECTION SIX
+MISCELLANEOUS PROVISIONS
+38. Inapplicable Laws
+No directive or customary practice that contradicts or is inconsistent with this Directive shall
+have effect with respect to matters provided for herein.
+39. Effective Date
+This Directive shall enter into effect on the date of its registration with the Ministry of Justice
+and publication on the official website of the Administration.
+
+Done at Addis Ababa; October, 2026
+Tigist Hamid
+Director General of
+Information Network Security
+Administration

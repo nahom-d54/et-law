@@ -57,5 +57,9 @@
   "content": {
     "file": "law/1996/8066-mining-amendmentproclamation/content.txt",
     "chars": 220
-  }
+  },
+  "text_file": "law/1996/8066-mining-amendmentproclamation/text.txt",
+  "text_chars": 5821,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

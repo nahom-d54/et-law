@@ -58,5 +58,9 @@
   "content": {
     "file": "treaty/1999/22104-agreement-on-security-cooperation-between-the-government-of/content.txt",
     "chars": 505
-  }
+  },
+  "text_file": "treaty/1999/22104-agreement-on-security-cooperation-between-the-government-of/text.txt",
+  "text_chars": 0,
+  "text_pages": 18,
+  "text_extraction": "empty"
 }

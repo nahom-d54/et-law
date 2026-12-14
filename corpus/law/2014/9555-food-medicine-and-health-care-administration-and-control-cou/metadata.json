@@ -63,5 +63,9 @@
   "content": {
     "file": "law/2014/9555-food-medicine-and-health-care-administration-and-control-cou/content.txt",
     "chars": 321
-  }
+  },
+  "text_file": "law/2014/9555-food-medicine-and-health-care-administration-and-control-cou/text.txt",
+  "text_chars": 119323,
+  "text_pages": 39,
+  "text_extraction": "ok"
 }

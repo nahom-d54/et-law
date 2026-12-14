@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2020/3002-insurance-business-amendment-proclamation/content.txt",
     "chars": 245
-  }
+  },
+  "text_file": "law/2020/3002-insurance-business-amendment-proclamation/text.txt",
+  "text_chars": 17155,
+  "text_pages": 7,
+  "text_extraction": "ok"
 }

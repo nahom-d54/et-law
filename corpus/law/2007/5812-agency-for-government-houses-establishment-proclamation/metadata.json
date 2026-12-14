@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2007/5812-agency-for-government-houses-establishment-proclamation/content.txt",
     "chars": 580
-  }
+  },
+  "text_file": "law/2007/5812-agency-for-government-houses-establishment-proclamation/text.txt",
+  "text_chars": 13321,
+  "text_pages": 6,
+  "text_extraction": "ok"
 }

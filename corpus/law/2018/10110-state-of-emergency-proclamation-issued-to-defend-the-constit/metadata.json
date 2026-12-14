@@ -63,5 +63,9 @@
   "content": {
     "file": "law/2018/10110-state-of-emergency-proclamation-issued-to-defend-the-constit/content.txt",
     "chars": 535
-  }
+  },
+  "text_file": "law/2018/10110-state-of-emergency-proclamation-issued-to-defend-the-constit/text.txt",
+  "text_chars": 6346,
+  "text_pages": 4,
+  "text_extraction": "ok"
 }

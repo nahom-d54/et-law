@@ -63,5 +63,9 @@
   "content": {
     "file": "law/2011/10278-national-council-for-the-coordination-of-public-mobilization/content.txt",
     "chars": 219
-  }
+  },
+  "text_file": "law/2011/10278-national-council-for-the-coordination-of-public-mobilization/text.txt",
+  "text_chars": 0,
+  "text_pages": 5,
+  "text_extraction": "empty"
 }

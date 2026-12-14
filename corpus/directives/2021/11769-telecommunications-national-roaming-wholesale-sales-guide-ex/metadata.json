@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2021/11769-telecommunications-national-roaming-wholesale-sales-guide-ex/content.txt",
     "chars": 595
-  }
+  },
+  "text_file": "directives/2021/11769-telecommunications-national-roaming-wholesale-sales-guide-ex/text.txt",
+  "text_chars": 5388,
+  "text_pages": 6,
+  "text_extraction": "ok"
 }

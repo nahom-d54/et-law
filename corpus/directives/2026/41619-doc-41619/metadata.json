@@ -58,5 +58,9 @@
     "text": "directives/2026/41619-doc-41619/text.txt",
     "content": null
   },
-  "fetched_at": "2026-12-14T16:38:22.590Z"
+  "fetched_at": "2026-12-14T16:38:22.590Z",
+  "text_file": "directives/2026/41619-doc-41619/text.txt",
+  "text_chars": 9569,
+  "text_pages": 9,
+  "text_extraction": "ok"
 }

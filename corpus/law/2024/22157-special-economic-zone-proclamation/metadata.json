@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2024/22157-special-economic-zone-proclamation/content.txt",
     "chars": 1037
-  }
+  },
+  "text_file": "law/2024/22157-special-economic-zone-proclamation/text.txt",
+  "text_chars": 175543,
+  "text_pages": 87,
+  "text_extraction": "ok"
 }

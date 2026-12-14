@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2020/1217-addis-ababa-land-development-management-bureaus-project-mana/content.txt",
     "chars": 909
-  }
+  },
+  "text_file": "directives/2020/1217-addis-ababa-land-development-management-bureaus-project-mana/text.txt",
+  "text_chars": 305,
+  "text_pages": 7,
+  "text_extraction": "ok"
 }

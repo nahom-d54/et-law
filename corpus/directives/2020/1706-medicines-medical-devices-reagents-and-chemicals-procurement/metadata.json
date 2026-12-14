@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2020/1706-medicines-medical-devices-reagents-and-chemicals-procurement/content.txt",
     "chars": 436
-  }
+  },
+  "text_file": "directives/2020/1706-medicines-medical-devices-reagents-and-chemicals-procurement/text.txt",
+  "text_chars": 299,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

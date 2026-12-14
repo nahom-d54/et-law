@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2021/8878-tourists-safety-guide-directive-no-808-2013/content.txt",
     "chars": 747
-  }
+  },
+  "text_file": "directives/2021/8878-tourists-safety-guide-directive-no-808-2013/text.txt",
+  "text_chars": 8829,
+  "text_pages": 10,
+  "text_extraction": "ok"
 }

@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2005/7452-authentication-and-registration-of-documents-amendment-procl/content.txt",
     "chars": 266
-  }
+  },
+  "text_file": "law/2005/7452-authentication-and-registration-of-documents-amendment-procl/text.txt",
+  "text_chars": 6896,
+  "text_pages": 3,
+  "text_extraction": "ok"
 }

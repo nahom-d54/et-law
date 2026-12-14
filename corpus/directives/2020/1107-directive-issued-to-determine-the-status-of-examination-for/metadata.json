@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2020/1107-directive-issued-to-determine-the-status-of-examination-for/content.txt",
     "chars": 843
-  }
+  },
+  "text_file": "directives/2020/1107-directive-issued-to-determine-the-status-of-examination-for/text.txt",
+  "text_chars": 42545,
+  "text_pages": 48,
+  "text_extraction": "ok"
 }

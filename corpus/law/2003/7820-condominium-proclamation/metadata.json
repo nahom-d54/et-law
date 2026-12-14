@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2003/7820-condominium-proclamation/content.txt",
     "chars": 968
-  }
+  },
+  "text_file": "law/2003/7820-condominium-proclamation/text.txt",
+  "text_chars": 47446,
+  "text_pages": 10,
+  "text_extraction": "ok"
 }

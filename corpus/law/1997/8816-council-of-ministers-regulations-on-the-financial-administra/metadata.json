@@ -67,5 +67,9 @@
   "content": {
     "file": "law/1997/8816-council-of-ministers-regulations-on-the-financial-administra/content.txt",
     "chars": 317
-  }
+  },
+  "text_file": "law/1997/8816-council-of-ministers-regulations-on-the-financial-administra/text.txt",
+  "text_chars": 119999,
+  "text_pages": 26,
+  "text_extraction": "ok"
 }

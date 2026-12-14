@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2012/1240-guide-to-provision-of-property-management-services-in-addis/content.txt",
     "chars": 760
-  }
+  },
+  "text_file": "directives/2012/1240-guide-to-provision-of-property-management-services-in-addis/text.txt",
+  "text_chars": 69889,
+  "text_pages": 88,
+  "text_extraction": "ok"
 }

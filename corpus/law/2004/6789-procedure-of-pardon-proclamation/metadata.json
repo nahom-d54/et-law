@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2004/6789-procedure-of-pardon-proclamation/content.txt",
     "chars": 596
-  }
+  },
+  "text_file": "law/2004/6789-procedure-of-pardon-proclamation/text.txt",
+  "text_chars": 26590,
+  "text_pages": 11,
+  "text_extraction": "ok"
 }

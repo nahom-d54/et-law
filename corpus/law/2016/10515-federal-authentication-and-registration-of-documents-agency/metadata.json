@@ -65,5 +65,9 @@
   "content": {
     "file": "law/2016/10515-federal-authentication-and-registration-of-documents-agency/content.txt",
     "chars": 312
-  }
+  },
+  "text_file": "law/2016/10515-federal-authentication-and-registration-of-documents-agency/text.txt",
+  "text_chars": 11602,
+  "text_pages": 6,
+  "text_extraction": "ok"
 }

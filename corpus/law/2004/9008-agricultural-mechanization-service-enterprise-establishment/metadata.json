@@ -65,5 +65,9 @@
   "content": {
     "file": "law/2004/9008-agricultural-mechanization-service-enterprise-establishment/content.txt",
     "chars": 389
-  }
+  },
+  "text_file": "law/2004/9008-agricultural-mechanization-service-enterprise-establishment/text.txt",
+  "text_chars": 6758,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

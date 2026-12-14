@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2013/5569-trucks-demurrage-proclamation/content.txt",
     "chars": 899
-  }
+  },
+  "text_file": "law/2013/5569-trucks-demurrage-proclamation/text.txt",
+  "text_chars": 0,
+  "text_pages": 8,
+  "text_extraction": "empty"
 }

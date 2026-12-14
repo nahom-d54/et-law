@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2012/1195-disciplinary-and-complaint-submission-and-implementation-gui/content.txt",
     "chars": 718
-  }
+  },
+  "text_file": "directives/2012/1195-disciplinary-and-complaint-submission-and-implementation-gui/text.txt",
+  "text_chars": 25008,
+  "text_pages": 26,
+  "text_extraction": "ok"
 }

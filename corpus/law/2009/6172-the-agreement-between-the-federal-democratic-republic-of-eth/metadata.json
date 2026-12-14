@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2009/6172-the-agreement-between-the-federal-democratic-republic-of-eth/content.txt",
     "chars": 691
-  }
+  },
+  "text_file": "law/2009/6172-the-agreement-between-the-federal-democratic-republic-of-eth/text.txt",
+  "text_chars": 8082,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

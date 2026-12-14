@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2026/43080-directive-for-the-appointment-of-presidents-and-vice-preside/content.txt",
     "chars": 553
-  }
+  },
+  "text_file": "directives/2026/43080-directive-for-the-appointment-of-presidents-and-vice-preside/text.txt",
+  "text_chars": 34462,
+  "text_pages": 22,
+  "text_extraction": "ok"
 }

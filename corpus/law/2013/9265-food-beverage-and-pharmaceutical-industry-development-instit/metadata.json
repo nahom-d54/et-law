@@ -63,5 +63,9 @@
   "content": {
     "file": "law/2013/9265-food-beverage-and-pharmaceutical-industry-development-instit/content.txt",
     "chars": 224
-  }
+  },
+  "text_file": "law/2013/9265-food-beverage-and-pharmaceutical-industry-development-instit/text.txt",
+  "text_chars": 27035,
+  "text_pages": 11,
+  "text_extraction": "ok"
 }

@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2015/1820-veterinary-medicine-and-medical-equipment-retail-establishme/content.txt",
     "chars": 853
-  }
+  },
+  "text_file": "directives/2015/1820-veterinary-medicine-and-medical-equipment-retail-establishme/text.txt",
+  "text_chars": 28860,
+  "text_pages": 28,
+  "text_extraction": "ok"
 }

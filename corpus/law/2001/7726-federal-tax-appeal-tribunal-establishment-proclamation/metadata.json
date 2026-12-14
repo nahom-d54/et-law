@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2001/7726-federal-tax-appeal-tribunal-establishment-proclamation/content.txt",
     "chars": 375
-  }
+  },
+  "text_file": "law/2001/7726-federal-tax-appeal-tribunal-establishment-proclamation/text.txt",
+  "text_chars": 21301,
+  "text_pages": 5,
+  "text_extraction": "ok"
 }

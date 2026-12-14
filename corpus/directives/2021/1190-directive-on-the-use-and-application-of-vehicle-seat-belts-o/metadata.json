@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2021/1190-directive-on-the-use-and-application-of-vehicle-seat-belts-o/content.txt",
     "chars": 1030
-  }
+  },
+  "text_file": "directives/2021/1190-directive-on-the-use-and-application-of-vehicle-seat-belts-o/text.txt",
+  "text_chars": 248,
+  "text_pages": 6,
+  "text_extraction": "ok"
 }

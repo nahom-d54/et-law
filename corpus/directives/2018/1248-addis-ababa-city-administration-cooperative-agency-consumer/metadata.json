@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2018/1248-addis-ababa-city-administration-cooperative-agency-consumer/content.txt",
     "chars": 649
-  }
+  },
+  "text_file": "directives/2018/1248-addis-ababa-city-administration-cooperative-agency-consumer/text.txt",
+  "text_chars": 41806,
+  "text_pages": 35,
+  "text_extraction": "ok"
 }

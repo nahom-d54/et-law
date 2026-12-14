@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2012/1496-comprehensive-guide-to-the-implementation-of-customs-procedu/content.txt",
     "chars": 480
-  }
+  },
+  "text_file": "directives/2012/1496-comprehensive-guide-to-the-implementation-of-customs-procedu/text.txt",
+  "text_chars": 297,
+  "text_pages": 28,
+  "text_extraction": "ok"
 }

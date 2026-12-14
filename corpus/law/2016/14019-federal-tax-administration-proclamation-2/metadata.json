@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2016/14019-federal-tax-administration-proclamation-2/content.txt",
     "chars": 793
-  }
+  },
+  "text_file": "law/2016/14019-federal-tax-administration-proclamation-2/text.txt",
+  "text_chars": 128868,
+  "text_pages": 153,
+  "text_extraction": "ok"
 }

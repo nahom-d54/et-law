@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2020/1849-internal-guidelines-for-implementing-financial-transparency/content.txt",
     "chars": 154
-  }
+  },
+  "text_file": "directives/2020/1849-internal-guidelines-for-implementing-financial-transparency/text.txt",
+  "text_chars": 235,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

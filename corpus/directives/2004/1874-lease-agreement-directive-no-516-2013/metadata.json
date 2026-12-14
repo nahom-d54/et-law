@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2004/1874-lease-agreement-directive-no-516-2013/content.txt",
     "chars": 1081
-  }
+  },
+  "text_file": "directives/2004/1874-lease-agreement-directive-no-516-2013/text.txt",
+  "text_chars": 135,
+  "text_pages": 28,
+  "text_extraction": "ok"
 }

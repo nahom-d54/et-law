@@ -63,5 +63,9 @@
   "content": {
     "file": "law/2010/5587-disclosure-and-registration-of-assets-proclamation/content.txt",
     "chars": 708
-  }
+  },
+  "text_file": "law/2010/5587-disclosure-and-registration-of-assets-proclamation/text.txt",
+  "text_chars": 28513,
+  "text_pages": 12,
+  "text_extraction": "ok"
 }

@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2017/7401-third-party-vehicle-accident-insurance-policy-and-compensati/content.txt",
     "chars": 430
-  }
+  },
+  "text_file": "directives/2017/7401-third-party-vehicle-accident-insurance-policy-and-compensati/text.txt",
+  "text_chars": 188,
+  "text_pages": 20,
+  "text_extraction": "ok"
 }

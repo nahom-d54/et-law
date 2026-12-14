@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2007/12819-the-amended-electoral-law-of-ethiopia-proclamation/content.txt",
     "chars": 1670
-  }
+  },
+  "text_file": "law/2007/12819-the-amended-electoral-law-of-ethiopia-proclamation/text.txt",
+  "text_chars": 192069,
+  "text_pages": 59,
+  "text_extraction": "ok"
 }

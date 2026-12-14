@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2015/8595-the-procedure-for-issuing-driver-competency-verification-lic/content.txt",
     "chars": 344
-  }
+  },
+  "text_file": "directives/2015/8595-the-procedure-for-issuing-driver-competency-verification-lic/text.txt",
+  "text_chars": 195,
+  "text_pages": 39,
+  "text_extraction": "ok"
 }

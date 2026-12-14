@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2003/7441-fisheries-development-and-utilization-proclamation/content.txt",
     "chars": 531
-  }
+  },
+  "text_file": "law/2003/7441-fisheries-development-and-utilization-proclamation/text.txt",
+  "text_chars": 32772,
+  "text_pages": 7,
+  "text_extraction": "ok"
 }

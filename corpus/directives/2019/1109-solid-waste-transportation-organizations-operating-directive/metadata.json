@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2019/1109-solid-waste-transportation-organizations-operating-directive/content.txt",
     "chars": 734
-  }
+  },
+  "text_file": "directives/2019/1109-solid-waste-transportation-organizations-operating-directive/text.txt",
+  "text_chars": 23402,
+  "text_pages": 23,
+  "text_extraction": "ok"
 }

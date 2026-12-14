@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2016/4224-federal-tax-administration-proclamation/content.txt",
     "chars": 793
-  }
+  },
+  "text_file": "law/2016/4224-federal-tax-administration-proclamation/text.txt",
+  "text_chars": 197284,
+  "text_pages": 131,
+  "text_extraction": "ok"
 }

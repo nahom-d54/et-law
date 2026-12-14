@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2012/8884-information-and-communication-technology-asset-security-and/content.txt",
     "chars": 253
-  }
+  },
+  "text_file": "directives/2012/8884-information-and-communication-technology-asset-security-and/text.txt",
+  "text_chars": 232,
+  "text_pages": 12,
+  "text_extraction": "ok"
 }

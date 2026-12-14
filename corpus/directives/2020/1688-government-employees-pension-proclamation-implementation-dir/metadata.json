@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2020/1688-government-employees-pension-proclamation-implementation-dir/content.txt",
     "chars": 503
-  }
+  },
+  "text_file": "directives/2020/1688-government-employees-pension-proclamation-implementation-dir/text.txt",
+  "text_chars": 219,
+  "text_pages": 50,
+  "text_extraction": "ok"
 }

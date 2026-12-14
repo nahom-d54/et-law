@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2020/1748-federal-ministry-of-health-vehicle-handling-and-use-guidelin/content.txt",
     "chars": 580
-  }
+  },
+  "text_file": "directives/2020/1748-federal-ministry-of-health-vehicle-handling-and-use-guidelin/text.txt",
+  "text_chars": 25330,
+  "text_pages": 26,
+  "text_extraction": "ok"
 }

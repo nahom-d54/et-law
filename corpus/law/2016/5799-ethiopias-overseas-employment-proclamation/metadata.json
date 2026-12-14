@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2016/5799-ethiopias-overseas-employment-proclamation/content.txt",
     "chars": 1050
-  }
+  },
+  "text_file": "law/2016/5799-ethiopias-overseas-employment-proclamation/text.txt",
+  "text_chars": 97704,
+  "text_pages": 40,
+  "text_extraction": "ok"
 }

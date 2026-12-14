@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2013/1835-museum-establishment-professional-and-qualification-certific/content.txt",
     "chars": 766
-  }
+  },
+  "text_file": "directives/2013/1835-museum-establishment-professional-and-qualification-certific/text.txt",
+  "text_chars": 18210,
+  "text_pages": 31,
+  "text_extraction": "ok"
 }

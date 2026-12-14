@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2020/1783-a-directive-to-provide-for-the-processing-of-geothermal-oper/content.txt",
     "chars": 340
-  }
+  },
+  "text_file": "directives/2020/1783-a-directive-to-provide-for-the-processing-of-geothermal-oper/text.txt",
+  "text_chars": 33291,
+  "text_pages": 20,
+  "text_extraction": "ok"
 }

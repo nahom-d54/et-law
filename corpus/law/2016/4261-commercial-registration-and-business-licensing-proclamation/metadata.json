@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2016/4261-commercial-registration-and-business-licensing-proclamation/content.txt",
     "chars": 1021
-  }
+  },
+  "text_file": "law/2016/4261-commercial-registration-and-business-licensing-proclamation/text.txt",
+  "text_chars": 102196,
+  "text_pages": 34,
+  "text_extraction": "ok"
 }

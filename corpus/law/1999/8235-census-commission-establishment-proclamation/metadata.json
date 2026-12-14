@@ -59,5 +59,9 @@
   "content": {
     "file": "law/1999/8235-census-commission-establishment-proclamation/content.txt",
     "chars": 734
-  }
+  },
+  "text_file": "law/1999/8235-census-commission-establishment-proclamation/text.txt",
+  "text_chars": 27620,
+  "text_pages": 6,
+  "text_extraction": "ok"
 }

@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2020/3517-the-civil-aviation-amendment-proclamation/content.txt",
     "chars": 620
-  }
+  },
+  "text_file": "law/2020/3517-the-civil-aviation-amendment-proclamation/text.txt",
+  "text_chars": 201991,
+  "text_pages": 12,
+  "text_extraction": "ok"
 }

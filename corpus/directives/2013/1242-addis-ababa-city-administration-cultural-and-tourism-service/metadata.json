@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2013/1242-addis-ababa-city-administration-cultural-and-tourism-service/content.txt",
     "chars": 772
-  }
+  },
+  "text_file": "directives/2013/1242-addis-ababa-city-administration-cultural-and-tourism-service/text.txt",
+  "text_chars": 207944,
+  "text_pages": 184,
+  "text_extraction": "ok"
 }

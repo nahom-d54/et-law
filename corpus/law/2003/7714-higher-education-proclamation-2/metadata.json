@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2003/7714-higher-education-proclamation-2/content.txt",
     "chars": 929
-  }
+  },
+  "text_file": "law/2003/7714-higher-education-proclamation-2/text.txt",
+  "text_chars": 138912,
+  "text_pages": 29,
+  "text_extraction": "ok"
 }

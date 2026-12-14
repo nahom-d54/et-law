@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2001/7711-sales-and-excise-tax-amendment-proclamation/content.txt",
     "chars": 196
-  }
+  },
+  "text_file": "law/2001/7711-sales-and-excise-tax-amendment-proclamation/text.txt",
+  "text_chars": 2654,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

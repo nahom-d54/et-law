@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2009/1203-health-institutions-internal-revenue-collection-and-use-manu/content.txt",
     "chars": 437
-  }
+  },
+  "text_file": "directives/2009/1203-health-institutions-internal-revenue-collection-and-use-manu/text.txt",
+  "text_chars": 39666,
+  "text_pages": 44,
+  "text_extraction": "ok"
 }

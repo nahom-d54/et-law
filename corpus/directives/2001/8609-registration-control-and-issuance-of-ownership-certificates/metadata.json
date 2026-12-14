@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2001/8609-registration-control-and-issuance-of-ownership-certificates/content.txt",
     "chars": 337
-  }
+  },
+  "text_file": "directives/2001/8609-registration-control-and-issuance-of-ownership-certificates/text.txt",
+  "text_chars": 261,
+  "text_pages": 67,
+  "text_extraction": "ok"
 }

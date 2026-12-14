@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2020/1531-guidelines-issued-to-determine-the-operation-of-the-tax-comp/content.txt",
     "chars": 507
-  }
+  },
+  "text_file": "directives/2020/1531-guidelines-issued-to-determine-the-operation-of-the-tax-comp/text.txt",
+  "text_chars": 209,
+  "text_pages": 10,
+  "text_extraction": "ok"
 }

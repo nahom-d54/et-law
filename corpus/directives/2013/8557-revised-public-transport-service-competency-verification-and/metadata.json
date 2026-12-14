@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2013/8557-revised-public-transport-service-competency-verification-and/content.txt",
     "chars": 985
-  }
+  },
+  "text_file": "directives/2013/8557-revised-public-transport-service-competency-verification-and/text.txt",
+  "text_chars": 274,
+  "text_pages": 83,
+  "text_extraction": "ok"
 }

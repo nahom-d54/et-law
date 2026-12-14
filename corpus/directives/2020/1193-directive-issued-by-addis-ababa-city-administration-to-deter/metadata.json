@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2020/1193-directive-issued-by-addis-ababa-city-administration-to-deter/content.txt",
     "chars": 1112
-  }
+  },
+  "text_file": "directives/2020/1193-directive-issued-by-addis-ababa-city-administration-to-deter/text.txt",
+  "text_chars": 11119,
+  "text_pages": 12,
+  "text_extraction": "ok"
 }

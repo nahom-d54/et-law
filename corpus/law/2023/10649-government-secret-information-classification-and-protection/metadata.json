@@ -65,5 +65,9 @@
   "content": {
     "file": "law/2023/10649-government-secret-information-classification-and-protection/content.txt",
     "chars": 908
-  }
+  },
+  "text_file": "law/2023/10649-government-secret-information-classification-and-protection/text.txt",
+  "text_chars": 24605,
+  "text_pages": 13,
+  "text_extraction": "ok"
 }

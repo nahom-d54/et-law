@@ -64,5 +64,9 @@
   "content": {
     "file": "directives/2024/1906-a-directive-to-provide-the-amount-of-electrcity-and-water-co/content.txt",
     "chars": 630
-  }
+  },
+  "text_file": "directives/2024/1906-a-directive-to-provide-the-amount-of-electrcity-and-water-co/text.txt",
+  "text_chars": 2806,
+  "text_pages": 3,
+  "text_extraction": "ok"
 }

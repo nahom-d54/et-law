@@ -64,5 +64,9 @@
   "content": {
     "file": "directives/2017/1632-directive-issued-to-determine-the-manner-in-which-foreign-na/content.txt",
     "chars": 999
-  }
+  },
+  "text_file": "directives/2017/1632-directive-issued-to-determine-the-manner-in-which-foreign-na/text.txt",
+  "text_chars": 359,
+  "text_pages": 8,
+  "text_extraction": "ok"
 }

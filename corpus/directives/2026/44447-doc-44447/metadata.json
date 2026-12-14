@@ -66,5 +66,9 @@
   "content": {
     "file": "directives/2026/44447-doc-44447/content.txt",
     "chars": 987
-  }
+  },
+  "text_file": "directives/2026/44447-doc-44447/text.txt",
+  "text_chars": 9805,
+  "text_pages": 11,
+  "text_extraction": "ok"
 }

@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2019/1426-accounting-manual-directive-no-74-2013/content.txt",
     "chars": 290
-  }
+  },
+  "text_file": "directives/2019/1426-accounting-manual-directive-no-74-2013/text.txt",
+  "text_chars": 25101,
+  "text_pages": 25,
+  "text_extraction": "ok"
 }

@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2018/8531-vehicle-service-provision-and-competency-verification-licens/content.txt",
     "chars": 1016
-  }
+  },
+  "text_file": "directives/2018/8531-vehicle-service-provision-and-competency-verification-licens/text.txt",
+  "text_chars": 234,
+  "text_pages": 92,
+  "text_extraction": "ok"
 }

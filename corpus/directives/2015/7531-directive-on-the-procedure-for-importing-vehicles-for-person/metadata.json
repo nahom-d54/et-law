@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2015/7531-directive-on-the-procedure-for-importing-vehicles-for-person/content.txt",
     "chars": 302
-  }
+  },
+  "text_file": "directives/2015/7531-directive-on-the-procedure-for-importing-vehicles-for-person/text.txt",
+  "text_chars": 212,
+  "text_pages": 6,
+  "text_extraction": "ok"
 }

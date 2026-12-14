@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2020/1472-implementation-guidelines-for-making-receipts-printed-on-poi/content.txt",
     "chars": 450
-  }
+  },
+  "text_file": "directives/2020/1472-implementation-guidelines-for-making-receipts-printed-on-poi/text.txt",
+  "text_chars": 100235,
+  "text_pages": 6,
+  "text_extraction": "ok"
 }

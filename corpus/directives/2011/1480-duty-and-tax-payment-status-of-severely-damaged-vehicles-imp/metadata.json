@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2011/1480-duty-and-tax-payment-status-of-severely-damaged-vehicles-imp/content.txt",
     "chars": 342
-  }
+  },
+  "text_file": "directives/2011/1480-duty-and-tax-payment-status-of-severely-damaged-vehicles-imp/text.txt",
+  "text_chars": 334,
+  "text_pages": 19,
+  "text_extraction": "ok"
 }

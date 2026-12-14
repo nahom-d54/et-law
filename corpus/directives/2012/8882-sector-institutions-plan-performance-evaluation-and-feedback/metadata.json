@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2012/8882-sector-institutions-plan-performance-evaluation-and-feedback/content.txt",
     "chars": 756
-  }
+  },
+  "text_file": "directives/2012/8882-sector-institutions-plan-performance-evaluation-and-feedback/text.txt",
+  "text_chars": 218,
+  "text_pages": 21,
+  "text_extraction": "ok"
 }

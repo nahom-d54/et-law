@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2007/12932-development-conservation-and-utilization-of-wild-life-procla/content.txt",
     "chars": 876
-  }
+  },
+  "text_file": "law/2007/12932-development-conservation-and-utilization-of-wild-life-procla/text.txt",
+  "text_chars": 36034,
+  "text_pages": 12,
+  "text_extraction": "ok"
 }

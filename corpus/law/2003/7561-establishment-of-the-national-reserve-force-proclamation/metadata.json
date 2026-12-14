@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2003/7561-establishment-of-the-national-reserve-force-proclamation/content.txt",
     "chars": 460
-  }
+  },
+  "text_file": "law/2003/7561-establishment-of-the-national-reserve-force-proclamation/text.txt",
+  "text_chars": 20028,
+  "text_pages": 5,
+  "text_extraction": "ok"
 }

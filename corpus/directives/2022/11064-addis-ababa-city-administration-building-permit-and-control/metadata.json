@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2022/11064-addis-ababa-city-administration-building-permit-and-control/content.txt",
     "chars": 943
-  }
+  },
+  "text_file": "directives/2022/11064-addis-ababa-city-administration-building-permit-and-control/text.txt",
+  "text_chars": 194041,
+  "text_pages": 176,
+  "text_extraction": "ok"
 }

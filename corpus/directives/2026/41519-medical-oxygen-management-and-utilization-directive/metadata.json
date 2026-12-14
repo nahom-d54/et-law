@@ -56,5 +56,9 @@
     "text": "directives/2026/41519-medical-oxygen-management-and-utilization-directive/text.txt",
     "content": null
   },
-  "fetched_at": "2026-12-14T16:38:14.919Z"
+  "fetched_at": "2026-12-14T16:38:14.919Z",
+  "text_file": "directives/2026/41519-medical-oxygen-management-and-utilization-directive/text.txt",
+  "text_chars": 13537,
+  "text_pages": 16,
+  "text_extraction": "ok"
 }

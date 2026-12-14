@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2013/10793-management-and-control-of-artifact-registration-information/content.txt",
     "chars": 703
-  }
+  },
+  "text_file": "directives/2013/10793-management-and-control-of-artifact-registration-information/text.txt",
+  "text_chars": 10995,
+  "text_pages": 11,
+  "text_extraction": "ok"
 }

@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2020/10731-financial-transparency-and-accountability-internal-directive/content.txt",
     "chars": 240
-  }
+  },
+  "text_file": "directives/2020/10731-financial-transparency-and-accountability-internal-directive/text.txt",
+  "text_chars": 220,
+  "text_pages": 34,
+  "text_extraction": "ok"
 }

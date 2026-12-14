@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2016/36071-federal-tax-administration-proclamation-3/content.txt",
     "chars": 707
-  }
+  },
+  "text_file": "law/2016/36071-federal-tax-administration-proclamation-3/text.txt",
+  "text_chars": 128868,
+  "text_pages": 153,
+  "text_extraction": "ok"
 }

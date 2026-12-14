@@ -59,5 +59,9 @@
   "content": {
     "file": "law/2015/4957-kyoto-protocol-amendment-ratification-proclamation/content.txt",
     "chars": 500
-  }
+  },
+  "text_file": "law/2015/4957-kyoto-protocol-amendment-ratification-proclamation/text.txt",
+  "text_chars": 3027,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

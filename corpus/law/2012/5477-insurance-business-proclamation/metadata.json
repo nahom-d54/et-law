@@ -63,5 +63,9 @@
   "content": {
     "file": "law/2012/5477-insurance-business-proclamation/content.txt",
     "chars": 555
-  }
+  },
+  "text_file": "law/2012/5477-insurance-business-proclamation/text.txt",
+  "text_chars": 103812,
+  "text_pages": 35,
+  "text_extraction": "ok"
 }

@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2020/4150-mining-operations-amendment-proclamation/content.txt",
     "chars": 232
-  }
+  },
+  "text_file": "law/2020/4150-mining-operations-amendment-proclamation/text.txt",
+  "text_chars": 49413,
+  "text_pages": 3,
+  "text_extraction": "ok"
 }

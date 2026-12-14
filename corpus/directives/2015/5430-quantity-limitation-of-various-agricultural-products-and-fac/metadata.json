@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2015/5430-quantity-limitation-of-various-agricultural-products-and-fac/content.txt",
     "chars": 584
-  }
+  },
+  "text_file": "directives/2015/5430-quantity-limitation-of-various-agricultural-products-and-fac/text.txt",
+  "text_chars": 321,
+  "text_pages": 6,
+  "text_extraction": "ok"
 }

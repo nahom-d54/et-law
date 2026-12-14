@@ -57,5 +57,9 @@
   "content": {
     "file": "law/2016/5827-authentication-and-registration-of-documents-proclamation/content.txt",
     "chars": 1130
-  }
+  },
+  "text_file": "law/2016/5827-authentication-and-registration-of-documents-proclamation/text.txt",
+  "text_chars": 38591,
+  "text_pages": 16,
+  "text_extraction": "ok"
 }

@@ -62,5 +62,9 @@
   "content": {
     "file": "directives/2014/1204-addis-ababa-city-administration-health-office-training-works/content.txt",
     "chars": 539
-  }
+  },
+  "text_file": "directives/2014/1204-addis-ababa-city-administration-health-office-training-works/text.txt",
+  "text_chars": 16083,
+  "text_pages": 15,
+  "text_extraction": "ok"
 }

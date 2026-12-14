@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2022/9705-required-skills-directive-no-857-2014/content.txt",
     "chars": 424
-  }
+  },
+  "text_file": "directives/2022/9705-required-skills-directive-no-857-2014/text.txt",
+  "text_chars": 132,
+  "text_pages": 89,
+  "text_extraction": "ok"
 }

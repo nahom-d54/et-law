@@ -59,5 +59,9 @@
   "content": {
     "file": "law/1995/8287-federal-negarit-gazeta-establishment-proclamation/content.txt",
     "chars": 227
-  }
+  },
+  "text_file": "law/1995/8287-federal-negarit-gazeta-establishment-proclamation/text.txt",
+  "text_chars": 3362,
+  "text_pages": 2,
+  "text_extraction": "ok"
 }

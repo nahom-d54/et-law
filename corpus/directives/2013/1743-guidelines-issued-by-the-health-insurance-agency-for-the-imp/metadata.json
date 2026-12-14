@@ -60,5 +60,9 @@
   "content": {
     "file": "directives/2013/1743-guidelines-issued-by-the-health-insurance-agency-for-the-imp/content.txt",
     "chars": 124
-  }
+  },
+  "text_file": "directives/2013/1743-guidelines-issued-by-the-health-insurance-agency-for-the-imp/text.txt",
+  "text_chars": 34581,
+  "text_pages": 42,
+  "text_extraction": "ok"
 }

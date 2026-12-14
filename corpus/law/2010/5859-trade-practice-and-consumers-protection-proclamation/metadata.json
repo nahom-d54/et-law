@@ -63,5 +63,9 @@
   "content": {
     "file": "law/2010/5859-trade-practice-and-consumers-protection-proclamation/content.txt",
     "chars": 1162
-  }
+  },
+  "text_file": "law/2010/5859-trade-practice-and-consumers-protection-proclamation/text.txt",
+  "text_chars": 82283,
+  "text_pages": 32,
+  "text_extraction": "ok"
 }
