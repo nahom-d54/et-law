@@ -1,0 +1,61 @@
+{
+  "id": 36097,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Federal Democratic Republic of Ethiopia Council of Ministers State of Emergency Proclamation Enacted to Protect Public Peace and Security Proclamation No. 6/2023, Ratification Proclamation",
+    "am": "የአስቸኳይ ጊዜ አዋጅ ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No.1299/2023 · አዋጅ ቁጥር 1299/2016",
+  "date": "2023-11-09",
+  "date_ethiopian": "ጥቅምት 29÷ 2016",
+  "ethiopian_year": 2016,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-federal-democratic-republic-of-ethiopia-council-of-ministers-state-of-emergency-proclamation-enacted-to-protect-public-peace-and-security-proclamation-no-6-2023-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-federal-democratic-republic-of-ethiopia-council-of-ministers-state-of-emergency-proclamation-enacted-to-protect-public-peace-and-security-proclamation-no-6-2023-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/1299.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Public Safety & Security"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4556,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/1299.pdf",
+    "source": "catalog",
+    "file": "law/2023/36097-the-federal-democratic-republic-of-ethiopia-council-of-minis/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 163641,
+    "sha256": "fa16ba927f73a04d15b48eeaa5c4a7d134a9a9d0446a1c62dede17112b7b0183"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36097,
+    "path": "/law/the-federal-democratic-republic-of-ethiopia-council-of-ministers-state-of-emergency-proclamation-enacted-to-protect-public-peace-and-security-proclamation-no-6-2023-ratification-proclamation/",
+    "featured_media": 36099,
+    "modified": "2025-08-21T17:29:35"
+  },
+  "paths": {
+    "dir": "law/2023/36097-the-federal-democratic-republic-of-ethiopia-council-of-minis",
+    "pdf": "law/2023/36097-the-federal-democratic-republic-of-ethiopia-council-of-minis/source.pdf",
+    "metadata": "law/2023/36097-the-federal-democratic-republic-of-ethiopia-council-of-minis/metadata.json",
+    "text": "law/2023/36097-the-federal-democratic-republic-of-ethiopia-council-of-minis/text.txt",
+    "content": "law/2023/36097-the-federal-democratic-republic-of-ethiopia-council-of-minis/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:43.017Z",
+  "content": {
+    "file": "law/2023/36097-the-federal-democratic-republic-of-ethiopia-council-of-minis/content.txt",
+    "chars": 798
+  }
+}

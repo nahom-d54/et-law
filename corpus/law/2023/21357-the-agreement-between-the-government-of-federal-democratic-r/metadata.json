@@ -1,0 +1,61 @@
+{
+  "id": 21357,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Agreement between The Government of Federal Democratic Republic of Ethiopia and The Government of the Republic of Korea on Mutual Waiver of Visa Requirements For Holders of Diplomatic and Service Passport Ratification",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በደቡብ ኮሪያ ሪፐብሊክ መንግሥታት መካከል ዲፕሎማቲክ እና ሰርቪስ ፓስፖርት ለያዙ ሰዎች ቪዛን ለማስቀረት የተደረገው ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1305/2023 · አዋጅ ቁጥር 1305/2016",
+  "date": "2023-11-17",
+  "date_ethiopian": "ህዳር 7፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-agreement-between-the-government-of-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-korea-on-mutual-waiver-of-visa-requirements-for-holders-of-diplomatic-and-service/",
+    "canonical": "https://justice.gov.et/am/law/the-agreement-between-the-government-of-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-korea-on-mutual-waiver-of-visa-requirements-for-holders-of-diplomatic-and-service/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1305-2016-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1305-2016-1.pdf",
+    "source": "catalog",
+    "file": "law/2023/21357-the-agreement-between-the-government-of-federal-democratic-r/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 748901,
+    "sha256": "9c33efac368a3fbf3d16702ce658ddb578e408b95679b2ecd4c70a8705f44e93"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 21357,
+    "path": "/law/the-agreement-between-the-government-of-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-korea-on-mutual-waiver-of-visa-requirements-for-holders-of-diplomatic-and-service/",
+    "featured_media": 21363,
+    "modified": "2025-05-07T22:32:27"
+  },
+  "paths": {
+    "dir": "law/2023/21357-the-agreement-between-the-government-of-federal-democratic-r",
+    "pdf": "law/2023/21357-the-agreement-between-the-government-of-federal-democratic-r/source.pdf",
+    "metadata": "law/2023/21357-the-agreement-between-the-government-of-federal-democratic-r/metadata.json",
+    "text": "law/2023/21357-the-agreement-between-the-government-of-federal-democratic-r/text.txt",
+    "content": "law/2023/21357-the-agreement-between-the-government-of-federal-democratic-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:46.243Z",
+  "content": {
+    "file": "law/2023/21357-the-agreement-between-the-government-of-federal-democratic-r/content.txt",
+    "chars": 639
+  }
+}

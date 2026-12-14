@@ -1,0 +1,61 @@
+{
+  "id": 21370,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Proclamation to Amend the Establishment No. 1142/2019 of the Ethiopian Institution of Ombudsman Proclamation",
+    "am": "የኢትዮጵያ ሕዝብ ዕንባ ጠባቂ ተቋም ማቋቋሚያ አዋጅ 1142/2011ን ለማሻሻል የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1307/2023 · አዋጅ ቁጥር 1307/2016",
+  "date": "2024-01-16",
+  "date_ethiopian": "ጥር 7፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/proclamation-to-amend-the-establishment-no-1142-2019-of-the-ethiopian-institution-of-ombudsman-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/proclamation-to-amend-the-establishment-no-1142-2019-of-the-ethiopian-institution-of-ombudsman-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1307-2016-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1307-2016-1.pdf",
+    "source": "catalog",
+    "file": "law/2024/21370-proclamation-to-amend-the-establishment-no-1142-2019-of-the/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1059258,
+    "sha256": "c9ff51100a60619bed32b3c56e3cd3cdfa5ad8bf340caf17bd900b7392dd7a27"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 21370,
+    "path": "/law/proclamation-to-amend-the-establishment-no-1142-2019-of-the-ethiopian-institution-of-ombudsman-proclamation/",
+    "featured_media": 21372,
+    "modified": "2025-04-18T05:44:43"
+  },
+  "paths": {
+    "dir": "law/2024/21370-proclamation-to-amend-the-establishment-no-1142-2019-of-the",
+    "pdf": "law/2024/21370-proclamation-to-amend-the-establishment-no-1142-2019-of-the/source.pdf",
+    "metadata": "law/2024/21370-proclamation-to-amend-the-establishment-no-1142-2019-of-the/metadata.json",
+    "text": "law/2024/21370-proclamation-to-amend-the-establishment-no-1142-2019-of-the/text.txt",
+    "content": "law/2024/21370-proclamation-to-amend-the-establishment-no-1142-2019-of-the/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:50.979Z",
+  "content": {
+    "file": "law/2024/21370-proclamation-to-amend-the-establishment-no-1142-2019-of-the/content.txt",
+    "chars": 992
+  }
+}

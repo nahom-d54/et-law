@@ -1,0 +1,61 @@
+{
+  "id": 38015,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Fee Rates Payable for Service Provided by the Federal Documents Authentication and Registration Service Council of Ministers Regulation No. 543/2024",
+    "am": "የሰነዶች ማረጋገጥና ምዝገባ አገልግሎት ለሚሰጣቸው የሰነድ ማረጋገጥና መመዝገብ አገልግሎቶች የሚከፈል የአገልግሎት ክፍያን ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ ቁጥር 543/2016"
+  },
+  "document_number": "Proclamation No. 543/2024 · 543/2016",
+  "date": "2024-03-22",
+  "date_ethiopian": "መጋቢት 13፥2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/fee-rates-payable-for-service-provided-by-the-federal-documents-authentication-and-registration-service-council-of-ministers-regulation-no-543-2024/",
+    "canonical": "https://justice.gov.et/am/law/fee-rates-payable-for-service-provided-by-the-federal-documents-authentication-and-registration-service-council-of-ministers-regulation-no-543-2024/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/08/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-543-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Financial Services"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4579,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/08/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-543-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/38015-fee-rates-payable-for-service-provided-by-the-federal-docume/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 453804,
+    "sha256": "1a6c7aff1ba81bfd91c6ab3b3fc2d2a1c69c1f372c1fc48f3df1bf3f43691a6d"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 38015,
+    "path": "/law/fee-rates-payable-for-service-provided-by-the-federal-documents-authentication-and-registration-service-council-of-ministers-regulation-no-543-2024/",
+    "featured_media": 38016,
+    "modified": "2025-08-27T21:36:40"
+  },
+  "paths": {
+    "dir": "law/2024/38015-fee-rates-payable-for-service-provided-by-the-federal-docume",
+    "pdf": "law/2024/38015-fee-rates-payable-for-service-provided-by-the-federal-docume/source.pdf",
+    "metadata": "law/2024/38015-fee-rates-payable-for-service-provided-by-the-federal-docume/metadata.json",
+    "text": "law/2024/38015-fee-rates-payable-for-service-provided-by-the-federal-docume/text.txt",
+    "content": "law/2024/38015-fee-rates-payable-for-service-provided-by-the-federal-docume/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:55.763Z",
+  "content": {
+    "file": "law/2024/38015-fee-rates-payable-for-service-provided-by-the-federal-docume/content.txt",
+    "chars": 320
+  }
+}

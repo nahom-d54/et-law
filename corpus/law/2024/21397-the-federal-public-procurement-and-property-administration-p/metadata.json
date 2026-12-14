@@ -1,0 +1,61 @@
+{
+  "id": 21397,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Federal Public Procurement and Property Administration Proclamation",
+    "am": "የፌዴራል የመንግሥት ግዥ እና ንብረት አስተዳደር አዋጅ"
+  },
+  "document_number": "Proclamation No.1333/2024 · አዋጅ ቁጥር 1333/2016",
+  "date": "2024-09-09",
+  "date_ethiopian": "ጷጉሜ 4፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-federal-public-procurement-and-property-administration-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/the-federal-public-procurement-and-property-administration-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1333-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Property & Ownership"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4449,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1333-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/21397-the-federal-public-procurement-and-property-administration-p/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2107737,
+    "sha256": "ed2ad4fa058f708f9a4a1efc730121c576a3574d7d19b17e0ea635e9c2ff48a5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 21397,
+    "path": "/law/the-federal-public-procurement-and-property-administration-proclamation/",
+    "featured_media": 22002,
+    "modified": "2026-10-23T19:23:26"
+  },
+  "paths": {
+    "dir": "law/2024/21397-the-federal-public-procurement-and-property-administration-p",
+    "pdf": "law/2024/21397-the-federal-public-procurement-and-property-administration-p/source.pdf",
+    "metadata": "law/2024/21397-the-federal-public-procurement-and-property-administration-p/metadata.json",
+    "text": "law/2024/21397-the-federal-public-procurement-and-property-administration-p/text.txt",
+    "content": "law/2024/21397-the-federal-public-procurement-and-property-administration-p/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:13.819Z",
+  "content": {
+    "file": "law/2024/21397-the-federal-public-procurement-and-property-administration-p/content.txt",
+    "chars": 791
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 8437,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Broadcasting Corporation Re-Establishment Proclamation",
+    "am": "የኢትዮጵያ ብሮድካስቲንግ ኮርፖሬሽንን እንደገና ለማቋቋም የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1278/2023 · አዋጅ ቁጥር 1278/2015",
+  "date": "2023-02-27",
+  "date_ethiopian": "የካቲት 20፥ 2015",
+  "ethiopian_year": 2015,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-broadcasting-corporation-re-establishment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-broadcasting-corporation-re-establishment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1278-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions",
+      "Telecommunications & Media"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4469,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1278-2015.pdf",
+    "source": "catalog",
+    "file": "law/2023/8437-ethiopian-broadcasting-corporation-re-establishment-proclama/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 779297,
+    "sha256": "301aec7e65ebe102f41e722a6cb34044064ef29f72ff2c2dcfd7b69cd02bc122"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8437,
+    "path": "/law/ethiopian-broadcasting-corporation-re-establishment-proclamation/",
+    "featured_media": 8440,
+    "modified": "2025-05-05T01:04:37"
+  },
+  "paths": {
+    "dir": "law/2023/8437-ethiopian-broadcasting-corporation-re-establishment-proclama",
+    "pdf": "law/2023/8437-ethiopian-broadcasting-corporation-re-establishment-proclama/source.pdf",
+    "metadata": "law/2023/8437-ethiopian-broadcasting-corporation-re-establishment-proclama/metadata.json",
+    "text": "law/2023/8437-ethiopian-broadcasting-corporation-re-establishment-proclama/text.txt",
+    "content": "law/2023/8437-ethiopian-broadcasting-corporation-re-establishment-proclama/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:27.794Z",
+  "content": {
+    "file": "law/2023/8437-ethiopian-broadcasting-corporation-re-establishment-proclama/content.txt",
+    "chars": 1129
+  }
+}

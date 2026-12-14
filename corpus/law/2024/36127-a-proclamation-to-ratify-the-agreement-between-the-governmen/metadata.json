@@ -1,0 +1,63 @@
+{
+  "id": 36127,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Agreement Between the Government of the Federal Democratic Republic of Ethiopia and the Government of the Republic of Lebanon on the Employment of Ethiopian Workers in Lebanon",
+    "am": "በኢትዮጵያ ፌደራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስትና በሊባኖስ ሪፐብሊክ መንግሥት መካከል በስራ ስምሪት ዘርፍ የተፈረመውን ስምምነት ለማፀደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No.1311/2024 · አዋጅ ቁጥር 1311/2016",
+  "date": "2024-02-20",
+  "date_ethiopian": "የካቲት 12÷ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-lebanon-on-the-employment-of-ethiopian-workers-in-leb/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-lebanon-on-the-employment-of-ethiopian-workers-in-leb/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/1311.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Labor & Employment",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4455,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/1311.pdf",
+    "source": "catalog",
+    "file": "law/2024/36127-a-proclamation-to-ratify-the-agreement-between-the-governmen/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 142690,
+    "sha256": "c68e82e01e1c8a47f7742ce92546d2f6a54e83a10042f75e20b0e3b72c4f96a2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36127,
+    "path": "/law/a-proclamation-to-ratify-the-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-lebanon-on-the-employment-of-ethiopian-workers-in-leb/",
+    "featured_media": 36129,
+    "modified": "2026-11-17T14:07:24"
+  },
+  "paths": {
+    "dir": "law/2024/36127-a-proclamation-to-ratify-the-agreement-between-the-governmen",
+    "pdf": "law/2024/36127-a-proclamation-to-ratify-the-agreement-between-the-governmen/source.pdf",
+    "metadata": "law/2024/36127-a-proclamation-to-ratify-the-agreement-between-the-governmen/metadata.json",
+    "text": "law/2024/36127-a-proclamation-to-ratify-the-agreement-between-the-governmen/text.txt",
+    "content": "law/2024/36127-a-proclamation-to-ratify-the-agreement-between-the-governmen/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:53.819Z",
+  "content": {
+    "file": "law/2024/36127-a-proclamation-to-ratify-the-agreement-between-the-governmen/content.txt",
+    "chars": 785
+  }
+}

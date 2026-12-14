@@ -1,0 +1,65 @@
+{
+  "id": 10614,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Blood and Tissue Bank Service Establishment Council of Ministers Regulation",
+    "am": "የኢትዮጵያ የደም እና ሕብረ-ህዋስ ባንክ አገልግሎት ማቋቋሚያ ደንብ"
+  },
+  "document_number": "Regulation No. 528/2023 · ደንብ ቁጥር 528/2015",
+  "date": "2023-02-08",
+  "date_ethiopian": "የካቲት 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-blood-and-tissue-bank-service-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-528-2023/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-blood-and-tissue-bank-service-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-528-2023/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-528-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Health",
+      "Health & Humanitarian Affairs",
+      "Health & Pharmaceuticals"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4219,
+      4515,
+      4470,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-528-2015.pdf",
+    "source": "catalog",
+    "file": "law/2023/10614-ethiopian-blood-and-tissue-bank-service-establishment-counci/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1239581,
+    "sha256": "36bf40bad67566ca1d19eda6ea4e6a3d0d982ced799d325d5dba066eb6c5fb83"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10614,
+    "path": "/law/ethiopian-blood-and-tissue-bank-service-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-528-2023/",
+    "featured_media": 10615,
+    "modified": "2025-04-16T06:16:50"
+  },
+  "paths": {
+    "dir": "law/2023/10614-ethiopian-blood-and-tissue-bank-service-establishment-counci",
+    "pdf": "law/2023/10614-ethiopian-blood-and-tissue-bank-service-establishment-counci/source.pdf",
+    "metadata": "law/2023/10614-ethiopian-blood-and-tissue-bank-service-establishment-counci/metadata.json",
+    "text": "law/2023/10614-ethiopian-blood-and-tissue-bank-service-establishment-counci/text.txt",
+    "content": "law/2023/10614-ethiopian-blood-and-tissue-bank-service-establishment-counci/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:24.756Z",
+  "content": {
+    "file": "law/2023/10614-ethiopian-blood-and-tissue-bank-service-establishment-counci/content.txt",
+    "chars": 222
+  }
+}

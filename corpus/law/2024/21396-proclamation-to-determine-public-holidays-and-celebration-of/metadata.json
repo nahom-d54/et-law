@@ -1,0 +1,61 @@
+{
+  "id": 21396,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Proclamation to Determine Public Holidays and Celebration of Public Holidays",
+    "am": "የሕዝብ በዓላትን እና የበዓላትን አከባበር ለመወሰን የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No.1334/2024 · አዋጅ ቁጥር 1334/2016",
+  "date": "2024-08-14",
+  "date_ethiopian": "ነሐሴ 8፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/proclamation-to-determine-public-holidays-and-celebration-of-public-holidays/",
+    "canonical": "https://justice.gov.et/am/law/proclamation-to-determine-public-holidays-and-celebration-of-public-holidays/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1334-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Traditional & Customary Practices"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4467,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1334-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/21396-proclamation-to-determine-public-holidays-and-celebration-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 674271,
+    "sha256": "71a2c1ff92e25e0c138bce486eb8d87ba490ff33dde5053eff433d07e9a751b2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 21396,
+    "path": "/law/proclamation-to-determine-public-holidays-and-celebration-of-public-holidays/",
+    "featured_media": 22009,
+    "modified": "2025-05-07T23:54:45"
+  },
+  "paths": {
+    "dir": "law/2024/21396-proclamation-to-determine-public-holidays-and-celebration-of",
+    "pdf": "law/2024/21396-proclamation-to-determine-public-holidays-and-celebration-of/source.pdf",
+    "metadata": "law/2024/21396-proclamation-to-determine-public-holidays-and-celebration-of/metadata.json",
+    "text": "law/2024/21396-proclamation-to-determine-public-holidays-and-celebration-of/text.txt",
+    "content": "law/2024/21396-proclamation-to-determine-public-holidays-and-celebration-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:10.893Z",
+  "content": {
+    "file": "law/2024/21396-proclamation-to-determine-public-holidays-and-celebration-of/content.txt",
+    "chars": 698
+  }
+}

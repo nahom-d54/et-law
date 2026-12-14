@@ -1,0 +1,61 @@
+{
+  "id": 36119,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Agreement Between the Federal Democratic Republic of Ethiopia and the Government of the Republic of India on Mutual Visa Exemption for Holders of Diplomatic Passport",
+    "am": "ከኢትዮጵያ ፌደራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግሥት እና ከህንድ ሪፐብሊክ መንግሥት መካከል ዲፕሎማቲክ ፓስፖርት ያዙ ዜጎች ቪዛን ለማስቀረት የተፈረመ ስምምነትን ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No.1306/2023 · አዋጅ ቁጥር 1306/2016",
+  "date": "2023-11-10",
+  "date_ethiopian": "ጥቅምት 30÷ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-india-on-mutual-visa-exemption-for-holders-of-diplomatic-passport-2/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-india-on-mutual-visa-exemption-for-holders-of-diplomatic-passport-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/13061.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "National Identity & International Affairs"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4505,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/13061.pdf",
+    "source": "catalog",
+    "file": "law/2023/36119-a-proclamation-to-ratify-the-agreement-between-the-federal-d/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 746789,
+    "sha256": "b04d3c6bd9ab68a497e57d949bf6059d7a88fdf6492f2ae70bb396194c381561"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36119,
+    "path": "/law/a-proclamation-to-ratify-the-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-republic-of-india-on-mutual-visa-exemption-for-holders-of-diplomatic-passport-2/",
+    "featured_media": 36121,
+    "modified": "2026-11-17T14:07:39"
+  },
+  "paths": {
+    "dir": "law/2023/36119-a-proclamation-to-ratify-the-agreement-between-the-federal-d",
+    "pdf": "law/2023/36119-a-proclamation-to-ratify-the-agreement-between-the-federal-d/source.pdf",
+    "metadata": "law/2023/36119-a-proclamation-to-ratify-the-agreement-between-the-federal-d/metadata.json",
+    "text": "law/2023/36119-a-proclamation-to-ratify-the-agreement-between-the-federal-d/text.txt",
+    "content": "law/2023/36119-a-proclamation-to-ratify-the-agreement-between-the-federal-d/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:43.712Z",
+  "content": {
+    "file": "law/2023/36119-a-proclamation-to-ratify-the-agreement-between-the-federal-d/content.txt",
+    "chars": 979
+  }
+}

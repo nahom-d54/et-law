@@ -1,0 +1,67 @@
+{
+  "id": 10598,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Public Servant Social Security Administration Establishment Council of Ministers Regulation",
+    "am": "የመንግሥት ሠራተኞች ማህበራዊ ዋስትና አስተዳደር ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 522/2022 · ደንብ ቁጥር 522/2015",
+  "date": "2022-11-11",
+  "date_ethiopian": "ኅዳር 2፥ 2015",
+  "ethiopian_year": 2015,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/public-servant-social-security-administration-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-522-2023/",
+    "canonical": "https://justice.gov.et/am/law/public-servant-social-security-administration-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-522-2023/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-522-2015-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Employment Contracts & Rights",
+      "Labor & Employment",
+      "Public Service Employment",
+      "Social Security & Pensions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4480,
+      4455,
+      4566,
+      4483,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-522-2015-1.pdf",
+    "source": "catalog",
+    "file": "law/2022/10598-public-servant-social-security-administration-establishment/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 536951,
+    "sha256": "7813285add0d5431bd6aea96fd6e8435c33d67a0e64d671f24939b47e5c7f74e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10598,
+    "path": "/law/public-servant-social-security-administration-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-522-2023/",
+    "featured_media": 10599,
+    "modified": "2025-04-16T06:12:38"
+  },
+  "paths": {
+    "dir": "law/2022/10598-public-servant-social-security-administration-establishment",
+    "pdf": "law/2022/10598-public-servant-social-security-administration-establishment/source.pdf",
+    "metadata": "law/2022/10598-public-servant-social-security-administration-establishment/metadata.json",
+    "text": "law/2022/10598-public-servant-social-security-administration-establishment/text.txt",
+    "content": "law/2022/10598-public-servant-social-security-administration-establishment/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:20.644Z",
+  "content": {
+    "file": "law/2022/10598-public-servant-social-security-administration-establishment/content.txt",
+    "chars": 222
+  }
+}

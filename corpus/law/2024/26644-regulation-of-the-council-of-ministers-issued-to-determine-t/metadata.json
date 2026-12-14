@@ -1,0 +1,63 @@
+{
+  "id": 26644,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Regulation of the Council of Ministers Issued to Determine the Organization and Powers and Functions of the Refugees and Returnees Service",
+    "am": "የስደተኞችና ተመላሾች አገልግሎትን አደረጃጀት እና ሥልጣንና ተግባር ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 546/2024 · ደንብ ቁጥር 546 /2016",
+  "date": "2024-06-05",
+  "date_ethiopian": "ግንቦት 28፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/regulation-of-the-council-of-ministers-issued-to-determine-the-organization-and-powers-and-functions-of-the-refugees-and-returnees-service/",
+    "canonical": "https://justice.gov.et/am/law/regulation-of-the-council-of-ministers-issued-to-determine-the-organization-and-powers-and-functions-of-the-refugees-and-returnees-service/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-546-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4768,
+      4462,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-546-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/26644-regulation-of-the-council-of-ministers-issued-to-determine-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2353857,
+    "sha256": "e56d2d73dc9cad6414bbeec4dcdcbb14264e7a16a2f86b8a670ff68040a9ded3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 26644,
+    "path": "/law/regulation-of-the-council-of-ministers-issued-to-determine-the-organization-and-powers-and-functions-of-the-refugees-and-returnees-service/",
+    "featured_media": 26645,
+    "modified": "2025-04-17T05:38:53"
+  },
+  "paths": {
+    "dir": "law/2024/26644-regulation-of-the-council-of-ministers-issued-to-determine-t",
+    "pdf": "law/2024/26644-regulation-of-the-council-of-ministers-issued-to-determine-t/source.pdf",
+    "metadata": "law/2024/26644-regulation-of-the-council-of-ministers-issued-to-determine-t/metadata.json",
+    "text": "law/2024/26644-regulation-of-the-council-of-ministers-issued-to-determine-t/text.txt",
+    "content": "law/2024/26644-regulation-of-the-council-of-ministers-issued-to-determine-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:59.247Z",
+  "content": {
+    "file": "law/2024/26644-regulation-of-the-council-of-ministers-issued-to-determine-t/content.txt",
+    "chars": 210
+  }
+}

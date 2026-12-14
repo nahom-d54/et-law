@@ -1,0 +1,63 @@
+{
+  "id": 8507,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Extradition Treaty between the Government of the Federal Democratic Republic of Ethiopia and the Government of the United Arab Emirates Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግሥት እና በተባበሩት አረብ ኤምሬቶች መንግሥት መካከል የተደረገውን የአሳልፎ መስጠት ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1291/2023 · አዋጅ ቁጥር 1291/2015",
+  "date": "2023-06-20",
+  "date_ethiopian": "ሰኔ 13፥ 2015",
+  "ethiopian_year": 2015,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/extradition-treaty-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-united-arab-emirates-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/extradition-treaty-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-united-arab-emirates-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1291-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Law Enforcement Cooperation",
+      "Treaties & Conventions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4575,
+      4460,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1291-2015.pdf",
+    "source": "catalog",
+    "file": "law/2023/8507-extradition-treaty-between-the-government-of-the-federal-dem/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 764609,
+    "sha256": "dcbe16e5367cfa514bd271e84a243902625650bfe4b632ca0e4a7e09da3dc2a0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8507,
+    "path": "/law/extradition-treaty-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-united-arab-emirates-ratification-proclamation/",
+    "featured_media": 8508,
+    "modified": "2025-05-05T01:33:55"
+  },
+  "paths": {
+    "dir": "law/2023/8507-extradition-treaty-between-the-government-of-the-federal-dem",
+    "pdf": "law/2023/8507-extradition-treaty-between-the-government-of-the-federal-dem/source.pdf",
+    "metadata": "law/2023/8507-extradition-treaty-between-the-government-of-the-federal-dem/metadata.json",
+    "text": "law/2023/8507-extradition-treaty-between-the-government-of-the-federal-dem/text.txt",
+    "content": "law/2023/8507-extradition-treaty-between-the-government-of-the-federal-dem/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:32.282Z",
+  "content": {
+    "file": "law/2023/8507-extradition-treaty-between-the-government-of-the-federal-dem/content.txt",
+    "chars": 574
+  }
+}

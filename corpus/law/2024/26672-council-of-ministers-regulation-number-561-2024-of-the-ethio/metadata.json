@@ -1,0 +1,63 @@
+{
+  "id": 26672,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Council of Ministers Regulation Number 561/2024 of the Ethiopian Education and Training Qualifications Framework",
+    "am": "የኢትዮጵያ የትምህርትና ሥልጠና የብቃት ማረጋገጫ ማዕቀፍ የሚኒስተሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 561/2024 · ደንብ ቁጥር 561/2016",
+  "date": "2024-12-02",
+  "date_ethiopian": "ህዳር 23፥ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/council-of-ministers-regulation-number-561-2024-of-the-ethiopian-education-and-training-qualifications-framework/",
+    "canonical": "https://justice.gov.et/am/law/council-of-ministers-regulation-number-561-2024-of-the-ethiopian-education-and-training-qualifications-framework/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-561-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4768,
+      4462,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-561-2017.pdf",
+    "source": "catalog",
+    "file": "law/2024/26672-council-of-ministers-regulation-number-561-2024-of-the-ethio/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 824547,
+    "sha256": "4548718c59227c3cdfa28a0cacd165d1f130317f77e19d12d6b3822b114c6eeb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 26672,
+    "path": "/law/council-of-ministers-regulation-number-561-2024-of-the-ethiopian-education-and-training-qualifications-framework/",
+    "featured_media": 26678,
+    "modified": "2025-04-17T09:33:56"
+  },
+  "paths": {
+    "dir": "law/2024/26672-council-of-ministers-regulation-number-561-2024-of-the-ethio",
+    "pdf": "law/2024/26672-council-of-ministers-regulation-number-561-2024-of-the-ethio/source.pdf",
+    "metadata": "law/2024/26672-council-of-ministers-regulation-number-561-2024-of-the-ethio/metadata.json",
+    "text": "law/2024/26672-council-of-ministers-regulation-number-561-2024-of-the-ethio/text.txt",
+    "content": "law/2024/26672-council-of-ministers-regulation-number-561-2024-of-the-ethio/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:18.065Z",
+  "content": {
+    "file": "law/2024/26672-council-of-ministers-regulation-number-561-2024-of-the-ethio/content.txt",
+    "chars": 906
+  }
+}

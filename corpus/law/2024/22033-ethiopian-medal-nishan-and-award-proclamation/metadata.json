@@ -1,0 +1,61 @@
+{
+  "id": 22033,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Medal, Nishan and Award Proclamation",
+    "am": "የኢትዮጵያ የሜዳል፣ ኒሻን እና ሽልማት አዋጅ"
+  },
+  "document_number": "Proclamation No. 1325/2024 · አዋጅ ቁጥር 1325/2017",
+  "date": "2024-09-17",
+  "date_ethiopian": "መስከረም 7፥ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-medal-nishan-and-award-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-medal-nishan-and-award-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1325-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Culture, Sports & Recreation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4574,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1325-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/22033-ethiopian-medal-nishan-and-award-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 775015,
+    "sha256": "e138bcae00116a7f9be9ae4784412d3476875368b217c8bbd9ca6e403e52069e"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22033,
+    "path": "/law/ethiopian-medal-nishan-and-award-proclamation/",
+    "featured_media": 22117,
+    "modified": "2025-05-13T01:42:04"
+  },
+  "paths": {
+    "dir": "law/2024/22033-ethiopian-medal-nishan-and-award-proclamation",
+    "pdf": "law/2024/22033-ethiopian-medal-nishan-and-award-proclamation/source.pdf",
+    "metadata": "law/2024/22033-ethiopian-medal-nishan-and-award-proclamation/metadata.json",
+    "text": "law/2024/22033-ethiopian-medal-nishan-and-award-proclamation/text.txt",
+    "content": "law/2024/22033-ethiopian-medal-nishan-and-award-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:16.090Z",
+  "content": {
+    "file": "law/2024/22033-ethiopian-medal-nishan-and-award-proclamation/content.txt",
+    "chars": 998
+  }
+}

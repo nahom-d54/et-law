@@ -1,0 +1,63 @@
+{
+  "id": 22124,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Information Technology Products SecurityClearance and Control Proclamation",
+    "am": "የኢንፎርሜሽን ቴክኖሎጂ ምርቶች የደህንነት ማረጋገጫና  ቁጥጥር አዋጅ"
+  },
+  "document_number": "Proclamation No. 1310/2023 · አዋጅ ቁጥር  1310/2016",
+  "date": "2024-03-06",
+  "date_ethiopian": "የካቲት 27፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/information-technology-products-security-clearance-and-control-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/information-technology-products-security-clearance-and-control-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1310-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Information and Communication Technology (ICT)",
+      "Technology & Innovation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4762,
+      4886,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1310-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/22124-information-technology-products-security-clearance-and-contr/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 247498,
+    "sha256": "bd20a7a903f74238081d3bb506220c482a7ed257ceb9fb3eb801bdfcd94dd57f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22124,
+    "path": "/law/information-technology-products-security-clearance-and-control-proclamation/",
+    "featured_media": 22125,
+    "modified": "2025-05-07T22:43:13"
+  },
+  "paths": {
+    "dir": "law/2024/22124-information-technology-products-security-clearance-and-contr",
+    "pdf": "law/2024/22124-information-technology-products-security-clearance-and-contr/source.pdf",
+    "metadata": "law/2024/22124-information-technology-products-security-clearance-and-contr/metadata.json",
+    "text": "law/2024/22124-information-technology-products-security-clearance-and-contr/text.txt",
+    "content": "law/2024/22124-information-technology-products-security-clearance-and-contr/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:54.086Z",
+  "content": {
+    "file": "law/2024/22124-information-technology-products-security-clearance-and-contr/content.txt",
+    "chars": 1301
+  }
+}

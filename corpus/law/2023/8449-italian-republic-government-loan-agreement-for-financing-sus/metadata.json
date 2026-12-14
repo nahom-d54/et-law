@@ -1,0 +1,63 @@
+{
+  "id": 8449,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Italian Republic Government Loan Agreement for Financing Sustainable Development Goals Performance Fund Project Ratification Proclamation",
+    "am": "የጤናውን ዘርፍ ዘላቂ የልማት ግቦች ለማሳካ ለሚከናወነው ፕሮጀክት ማስፈፀሚያ የሚውል ብድር ከጣሊያን ሪፐብሊክ መንግሥት ለማግኘት የተፈረመ የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1280/2023 · አዋጅ ቁጥር 1280/2015",
+  "date": "2023-01-16",
+  "date_ethiopian": "ጥር 8፥ 2015",
+  "ethiopian_year": 2015,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/italian-republic-government-loan-agreement-for-financing-sustainable-development-goals-performance-fund-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/italian-republic-government-loan-agreement-for-financing-sustainable-development-goals-performance-fund-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1280-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Healthcare Services",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      36327,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1280-2015.pdf",
+    "source": "catalog",
+    "file": "law/2023/8449-italian-republic-government-loan-agreement-for-financing-sus/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 147197,
+    "sha256": "ea674a58e6d817baf35bc11b866f00ff385bb903cf9ec473b154565175f18cc7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8449,
+    "path": "/law/italian-republic-government-loan-agreement-for-financing-sustainable-development-goals-performance-fund-project-ratification-proclamation/",
+    "featured_media": 8452,
+    "modified": "2025-05-05T01:06:28"
+  },
+  "paths": {
+    "dir": "law/2023/8449-italian-republic-government-loan-agreement-for-financing-sus",
+    "pdf": "law/2023/8449-italian-republic-government-loan-agreement-for-financing-sus/source.pdf",
+    "metadata": "law/2023/8449-italian-republic-government-loan-agreement-for-financing-sus/metadata.json",
+    "text": "law/2023/8449-italian-republic-government-loan-agreement-for-financing-sus/text.txt",
+    "content": "law/2023/8449-italian-republic-government-loan-agreement-for-financing-sus/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:23.075Z",
+  "content": {
+    "file": "law/2023/8449-italian-republic-government-loan-agreement-for-financing-sus/content.txt",
+    "chars": 818
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 21395,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Memorandum of Understanding Between the Government of the Federal Democratic Republic of Ethiopia and the Government of the State of Kuwait on the Employment of the Domestic Workers Ratification Proclamation",
+    "am": "በኢትዮጵያ እና በኩዌት መካከል በሥራ ስምሪት ዘርፍ የተፈረመ የመግባቢያ ሰነድ ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1337/2024 · አዋጅ ቁጥር 1337/2016",
+  "date": "2024-07-23",
+  "date_ethiopian": "ሐምሌ 16፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/memorandum-of-understanding-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-state-of-kuwait-on-the-employment-of-the-domestic-workers-ratification-procl/",
+    "canonical": "https://justice.gov.et/am/law/memorandum-of-understanding-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-state-of-kuwait-on-the-employment-of-the-domestic-workers-ratification-procl/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1337-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1337-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/21395-memorandum-of-understanding-between-the-government-of-the-fe/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 613993,
+    "sha256": "703d6c69b75a404654bacf9bdda50d0a7b73b3f0b0500ef0bc96ee94829bf354"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 21395,
+    "path": "/law/memorandum-of-understanding-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-state-of-kuwait-on-the-employment-of-the-domestic-workers-ratification-procl/",
+    "featured_media": 22011,
+    "modified": "2025-05-08T00:02:04"
+  },
+  "paths": {
+    "dir": "law/2024/21395-memorandum-of-understanding-between-the-government-of-the-fe",
+    "pdf": "law/2024/21395-memorandum-of-understanding-between-the-government-of-the-fe/source.pdf",
+    "metadata": "law/2024/21395-memorandum-of-understanding-between-the-government-of-the-fe/metadata.json",
+    "text": "law/2024/21395-memorandum-of-understanding-between-the-government-of-the-fe/text.txt",
+    "content": "law/2024/21395-memorandum-of-understanding-between-the-government-of-the-fe/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:09.049Z",
+  "content": {
+    "file": "law/2024/21395-memorandum-of-understanding-between-the-government-of-the-fe/content.txt",
+    "chars": 760
+  }
+}

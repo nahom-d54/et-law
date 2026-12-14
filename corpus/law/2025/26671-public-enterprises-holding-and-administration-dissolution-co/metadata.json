@@ -1,0 +1,61 @@
+{
+  "id": 26671,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Public Enterprises Holding and Administration Dissolution Council of Ministers Regulation",
+    "am": "የመንግሥት የልማት ድርጅቶች ይዞታና አስተዳደር ማፍረሻ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 563/2025 · ደንብ ቁጥር 563/2016",
+  "date": "2025-01-24",
+  "date_ethiopian": "ጥር 16፥ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/public-enterprises-holding-and-administration-dissolution-council-of-ministers-regulation/",
+    "canonical": "https://justice.gov.et/am/law/public-enterprises-holding-and-administration-dissolution-council-of-ministers-regulation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-563-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4443,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-563-2017.pdf",
+    "source": "catalog",
+    "file": "law/2025/26671-public-enterprises-holding-and-administration-dissolution-co/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 433676,
+    "sha256": "72b28643716128d253db1397480e8b3b8aa6d12e6c2db325149ec1b7c25908a9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 26671,
+    "path": "/law/public-enterprises-holding-and-administration-dissolution-council-of-ministers-regulation/",
+    "featured_media": 26679,
+    "modified": "2025-04-17T09:36:15"
+  },
+  "paths": {
+    "dir": "law/2025/26671-public-enterprises-holding-and-administration-dissolution-co",
+    "pdf": "law/2025/26671-public-enterprises-holding-and-administration-dissolution-co/source.pdf",
+    "metadata": "law/2025/26671-public-enterprises-holding-and-administration-dissolution-co/metadata.json",
+    "text": "law/2025/26671-public-enterprises-holding-and-administration-dissolution-co/text.txt",
+    "content": "law/2025/26671-public-enterprises-holding-and-administration-dissolution-co/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:23.786Z",
+  "content": {
+    "file": "law/2025/26671-public-enterprises-holding-and-administration-dissolution-co/content.txt",
+    "chars": 212
+  }
+}

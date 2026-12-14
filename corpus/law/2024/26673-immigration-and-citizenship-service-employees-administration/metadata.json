@@ -1,0 +1,63 @@
+{
+  "id": 26673,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Immigration and Citizenship Service Employees Administration Regulation",
+    "am": "የኢሚግሬሽንና ዜግነት አገልግሎት የሠራተኞች መተዳደሪያ ደንብ"
+  },
+  "document_number": "Regulation No. 560/2024 · ደንብ ቁጥር 560/2016",
+  "date": "2024-10-29",
+  "date_ethiopian": "ጥቅምት 19፥ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/immigration-and-citizenship-service-employees-administration-regulation/",
+    "canonical": "https://justice.gov.et/am/law/immigration-and-citizenship-service-employees-administration-regulation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-560-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4768,
+      4462,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-560-2017.pdf",
+    "source": "catalog",
+    "file": "law/2024/26673-immigration-and-citizenship-service-employees-administration/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1219853,
+    "sha256": "4ffd80e8343fbd7f397dba20760a12e77debd90ea376d9893049a64aed3cab17"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 26673,
+    "path": "/law/immigration-and-citizenship-service-employees-administration-regulation/",
+    "featured_media": 26677,
+    "modified": "2025-04-17T09:32:18"
+  },
+  "paths": {
+    "dir": "law/2024/26673-immigration-and-citizenship-service-employees-administration",
+    "pdf": "law/2024/26673-immigration-and-citizenship-service-employees-administration/source.pdf",
+    "metadata": "law/2024/26673-immigration-and-citizenship-service-employees-administration/metadata.json",
+    "text": "law/2024/26673-immigration-and-citizenship-service-employees-administration/text.txt",
+    "content": "law/2024/26673-immigration-and-citizenship-service-employees-administration/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:17.208Z",
+  "content": {
+    "file": "law/2024/26673-immigration-and-citizenship-service-employees-administration/content.txt",
+    "chars": 234
+  }
+}

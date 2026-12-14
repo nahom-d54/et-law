@@ -1,0 +1,63 @@
+{
+  "id": 22132,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Memorandum of Understanding between the  Government of the Federal Democratic Republic  of Ethiopia and the Government of the Hashemite  Kingdom of Jordan on the Employment of  Ethiopian Workers Ratification Proclamation",
+    "am": "በኢትዮጵያ እና በጆርዳን መካከል በስራ ስምሪት ዘርፍ የተፈረመ የመግባቢያ ሰነድ ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1319/2024 · አዋጅ ቁጥር 1319/2016",
+  "date": "2024-07-09",
+  "date_ethiopian": "ሐምሌ 2፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/memorandum-of-understanding-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-hashemite-kingdom-of-jordan-on-the-employment-of-ethiopian-workers-ratificat/",
+    "canonical": "https://justice.gov.et/am/law/memorandum-of-understanding-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-hashemite-kingdom-of-jordan-on-the-employment-of-ethiopian-workers-ratificat/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1318-2016-1.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Employment Contracts & Rights",
+      "Labor & Employment"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4480,
+      4455,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1318-2016-1.pdf",
+    "source": "catalog",
+    "file": "law/2024/22132-memorandum-of-understanding-between-the-government-of-the-fe/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 447858,
+    "sha256": "a6031dda7651fe21d10481b3d7331e2e64cfa53612c5b77980bf0aceed846b3b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22132,
+    "path": "/law/memorandum-of-understanding-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-hashemite-kingdom-of-jordan-on-the-employment-of-ethiopian-workers-ratificat/",
+    "featured_media": 22147,
+    "modified": "2025-05-07T23:08:09"
+  },
+  "paths": {
+    "dir": "law/2024/22132-memorandum-of-understanding-between-the-government-of-the-fe",
+    "pdf": "law/2024/22132-memorandum-of-understanding-between-the-government-of-the-fe/source.pdf",
+    "metadata": "law/2024/22132-memorandum-of-understanding-between-the-government-of-the-fe/metadata.json",
+    "text": "law/2024/22132-memorandum-of-understanding-between-the-government-of-the-fe/text.txt",
+    "content": "law/2024/22132-memorandum-of-understanding-between-the-government-of-the-fe/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:01.090Z",
+  "content": {
+    "file": "law/2024/22132-memorandum-of-understanding-between-the-government-of-the-fe/content.txt",
+    "chars": 692
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 22154,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Personal Data Protection Proclamation",
+    "am": "የግል ዳታ ጥበቃ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1321 /2024 · አዋጅ ቁጥር 1321 /2016",
+  "date": "2024-07-24",
+  "date_ethiopian": "ሐምሌ 17፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/personal-data-protection-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/personal-data-protection-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1321-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Consumer Protection"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4451,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1321-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/22154-personal-data-protection-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 2070403,
+    "sha256": "f4e1eb0c4a6948d34accc3a93dbe32010af851f6cfb7f4b17a66ba94e2df0bf6"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22154,
+    "path": "/law/personal-data-protection-proclamation/",
+    "featured_media": 22155,
+    "modified": "2025-05-07T23:18:14"
+  },
+  "paths": {
+    "dir": "law/2024/22154-personal-data-protection-proclamation",
+    "pdf": "law/2024/22154-personal-data-protection-proclamation/source.pdf",
+    "metadata": "law/2024/22154-personal-data-protection-proclamation/metadata.json",
+    "text": "law/2024/22154-personal-data-protection-proclamation/text.txt",
+    "content": "law/2024/22154-personal-data-protection-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:09.098Z",
+  "content": {
+    "file": "law/2024/22154-personal-data-protection-proclamation/content.txt",
+    "chars": 845
+  }
+}

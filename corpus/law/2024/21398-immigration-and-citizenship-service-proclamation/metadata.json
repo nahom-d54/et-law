@@ -1,0 +1,61 @@
+{
+  "id": 21398,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Immigration and Citizenship Service Proclamation",
+    "am": "የኢሚግሬሽንና ዜግነት አገልግሎት አዋጅ"
+  },
+  "document_number": "Proclamation No. 1338/2024 · አዋጅ ቁጥር 1338/2016",
+  "date": "2024-08-01",
+  "date_ethiopian": "ሐምሌ 25፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/immigration-and-citizenship-service-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/immigration-and-citizenship-service-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1338-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4462,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1338-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/21398-immigration-and-citizenship-service-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 219626,
+    "sha256": "99fa586eccd90f0d249c064683ca8edc86b2bdf3fc56a107599cd4a4ac6d7c0b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 21398,
+    "path": "/law/immigration-and-citizenship-service-proclamation/",
+    "featured_media": 21994,
+    "modified": "2026-10-23T19:23:29"
+  },
+  "paths": {
+    "dir": "law/2024/21398-immigration-and-citizenship-service-proclamation",
+    "pdf": "law/2024/21398-immigration-and-citizenship-service-proclamation/source.pdf",
+    "metadata": "law/2024/21398-immigration-and-citizenship-service-proclamation/metadata.json",
+    "text": "law/2024/21398-immigration-and-citizenship-service-proclamation/text.txt",
+    "content": "law/2024/21398-immigration-and-citizenship-service-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:10.877Z",
+  "content": {
+    "file": "law/2024/21398-immigration-and-citizenship-service-proclamation/content.txt",
+    "chars": 696
+  }
+}

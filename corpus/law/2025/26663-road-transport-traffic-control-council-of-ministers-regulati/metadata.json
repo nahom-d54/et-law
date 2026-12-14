@@ -1,0 +1,61 @@
+{
+  "id": 26663,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Road Transport Traffic Control Council of Ministers Regulation",
+    "am": "የመንገድ ትራንስፖርት ትራፊክ መቆጣጠሪያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No.557/2024 · ደንብ ቁጥር 557/2016",
+  "date": "2025-04-17",
+  "date_ethiopian": "ነሐሴ 13፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/road-transport-traffic-control-council-of-ministers-regulation/",
+    "canonical": "https://justice.gov.et/am/law/road-transport-traffic-control-council-of-ministers-regulation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-557-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Transportation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4315,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-557-2016.pdf",
+    "source": "catalog",
+    "file": "law/2025/26663-road-transport-traffic-control-council-of-ministers-regulati/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1198998,
+    "sha256": "94209f80ab6adea3cfc45c5e4ebd4eb55b250d364771fd9992497b1d68948695"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 26663,
+    "path": "/law/road-transport-traffic-control-council-of-ministers-regulation/",
+    "featured_media": 26664,
+    "modified": "2026-10-23T19:23:32"
+  },
+  "paths": {
+    "dir": "law/2025/26663-road-transport-traffic-control-council-of-ministers-regulati",
+    "pdf": "law/2025/26663-road-transport-traffic-control-council-of-ministers-regulati/source.pdf",
+    "metadata": "law/2025/26663-road-transport-traffic-control-council-of-ministers-regulati/metadata.json",
+    "text": "law/2025/26663-road-transport-traffic-control-council-of-ministers-regulati/text.txt",
+    "content": "law/2025/26663-road-transport-traffic-control-council-of-ministers-regulati/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:36.408Z",
+  "content": {
+    "file": "law/2025/26663-road-transport-traffic-control-council-of-ministers-regulati/content.txt",
+    "chars": 130
+  }
+}

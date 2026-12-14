@@ -1,0 +1,61 @@
+{
+  "id": 21392,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Value Added Tax Proclamation",
+    "am": "የተጨማሪ እሴት ታክስ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1341/2024 · አዋጅ ቁጥር 1341/2016",
+  "date": "2024-08-21",
+  "date_ethiopian": "ነሐሴ 25፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/value-added-tax-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/value-added-tax-proclamation-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1341-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4490,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1341-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/21392-value-added-tax-proclamation-2/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1927414,
+    "sha256": "9d00e447235c3c34b49018bbae05bccc238c137fe7316444ed9b664975ef1ae0"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 21392,
+    "path": "/law/value-added-tax-proclamation-2/",
+    "featured_media": 22016,
+    "modified": "2025-05-08T00:09:05"
+  },
+  "paths": {
+    "dir": "law/2024/21392-value-added-tax-proclamation-2",
+    "pdf": "law/2024/21392-value-added-tax-proclamation-2/source.pdf",
+    "metadata": "law/2024/21392-value-added-tax-proclamation-2/metadata.json",
+    "text": "law/2024/21392-value-added-tax-proclamation-2/text.txt",
+    "content": "law/2024/21392-value-added-tax-proclamation-2/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:12.305Z",
+  "content": {
+    "file": "law/2024/21392-value-added-tax-proclamation-2/content.txt",
+    "chars": 1327
+  }
+}

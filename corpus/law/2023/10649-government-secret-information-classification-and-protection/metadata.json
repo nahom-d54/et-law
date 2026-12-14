@@ -1,0 +1,69 @@
+{
+  "id": 10649,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Government Secret Information Classification and Protection Council of Minister Regulation",
+    "am": "የሚስጥራዊ መረጃዎች ምደባ እና ጥበቃ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 539/2023 · ደንብ ቁጥር 539/2015",
+  "date": "2023-09-06",
+  "date_ethiopian": "ጳጉሜ 1፥ 2015",
+  "ethiopian_year": 2015,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/government-secret-information-classification-and-protection-council-of-minister-regulation-council-of-ministers-regulation-no-539-2023/",
+    "canonical": "https://justice.gov.et/am/law/government-secret-information-classification-and-protection-council-of-minister-regulation-council-of-ministers-regulation-no-539-2023/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-539-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative",
+      "Cybersecurity",
+      "Information and Communications Technology (ICT) Regulations",
+      "National Security"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4439,
+      4783,
+      4599,
+      4569,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-539-2015.pdf",
+    "source": "catalog",
+    "file": "law/2023/10649-government-secret-information-classification-and-protection/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1091311,
+    "sha256": "44feafcdea43fe36b3bfbcc8fe93c3e779889e587b9ba429ee4c97494bdcb3f3"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10649,
+    "path": "/law/government-secret-information-classification-and-protection-council-of-minister-regulation-council-of-ministers-regulation-no-539-2023/",
+    "featured_media": 10650,
+    "modified": "2025-04-16T06:36:42"
+  },
+  "paths": {
+    "dir": "law/2023/10649-government-secret-information-classification-and-protection",
+    "pdf": "law/2023/10649-government-secret-information-classification-and-protection/source.pdf",
+    "metadata": "law/2023/10649-government-secret-information-classification-and-protection/metadata.json",
+    "text": "law/2023/10649-government-secret-information-classification-and-protection/text.txt",
+    "content": "law/2023/10649-government-secret-information-classification-and-protection/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:38.771Z",
+  "content": {
+    "file": "law/2023/10649-government-secret-information-classification-and-protection/content.txt",
+    "chars": 908
+  }
+}

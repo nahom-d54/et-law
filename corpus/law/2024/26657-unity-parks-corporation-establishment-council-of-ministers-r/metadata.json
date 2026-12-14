@@ -1,0 +1,61 @@
+{
+  "id": 26657,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Unity Parks Corporation Establishment Council of Ministers Regulation",
+    "am": "የአንድነት ፓርኮች ኮርፖሬሽን ማቋቋሚያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 553/2024 · ደንብ ቁጥር 553/2016",
+  "date": "2024-07-30",
+  "date_ethiopian": "ሐምሌ 23፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/unity-parks-corporation-establishment-council-of-ministers-regulation/",
+    "canonical": "https://justice.gov.et/am/law/unity-parks-corporation-establishment-council-of-ministers-regulation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-553-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      26425,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-553-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/26657-unity-parks-corporation-establishment-council-of-ministers-r/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 635495,
+    "sha256": "c511a5a345b47014767f0d933240493a6118c02588168fb83b2545542042f9d2"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 26657,
+    "path": "/law/unity-parks-corporation-establishment-council-of-ministers-regulation/",
+    "featured_media": 26658,
+    "modified": "2025-04-17T07:33:50"
+  },
+  "paths": {
+    "dir": "law/2024/26657-unity-parks-corporation-establishment-council-of-ministers-r",
+    "pdf": "law/2024/26657-unity-parks-corporation-establishment-council-of-ministers-r/source.pdf",
+    "metadata": "law/2024/26657-unity-parks-corporation-establishment-council-of-ministers-r/metadata.json",
+    "text": "law/2024/26657-unity-parks-corporation-establishment-council-of-ministers-r/text.txt",
+    "content": "law/2024/26657-unity-parks-corporation-establishment-council-of-ministers-r/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:09.178Z",
+  "content": {
+    "file": "law/2024/26657-unity-parks-corporation-establishment-council-of-ministers-r/content.txt",
+    "chars": 167
+  }
+}

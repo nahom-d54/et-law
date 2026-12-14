@@ -1,0 +1,61 @@
+{
+  "id": 3653,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Road Transport Proclamation",
+    "am": "የመንገድ ትራንስፖርት አዋጅ"
+  },
+  "document_number": "Proclamation No.1274/2022 · አዋጅ ቁጥር 1274/2014",
+  "date": "2022-07-15",
+  "date_ethiopian": "ሐምሌ 8፥ 2014",
+  "ethiopian_year": 2014,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/road-transport-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/road-transport-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1274-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Transport and Logistics"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4553,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1274-2014.pdf",
+    "source": "catalog",
+    "file": "law/2022/3653-road-transport-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1037244,
+    "sha256": "44d8092e1c9911bd6d55dd4d1862e300bf50b1f4ef5b4094b1d45361f4e3a632"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 3653,
+    "path": "/law/road-transport-proclamation/",
+    "featured_media": 3664,
+    "modified": "2026-10-23T19:15:30"
+  },
+  "paths": {
+    "dir": "law/2022/3653-road-transport-proclamation",
+    "pdf": "law/2022/3653-road-transport-proclamation/source.pdf",
+    "metadata": "law/2022/3653-road-transport-proclamation/metadata.json",
+    "text": "law/2022/3653-road-transport-proclamation/text.txt",
+    "content": "law/2022/3653-road-transport-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:15.651Z",
+  "content": {
+    "file": "law/2022/3653-road-transport-proclamation/content.txt",
+    "chars": 715
+  }
+}

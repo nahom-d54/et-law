@@ -1,0 +1,63 @@
+{
+  "id": 9925,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Vehicles Weight and Dimension Determination and Regulation Council of Ministers Regulation",
+    "am": "የተሽከርካሪ መኪናዎች ክብደትና መጠንን ለመወሰንና ለመቆጣጠር የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No 491/2022 · ደንብ ቁጥር 491/2014",
+  "date": "2022-03-09",
+  "date_ethiopian": "የካቲት 30፥ 2014",
+  "ethiopian_year": 2014,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/vehicles-weight-and-dimension-determination-and-regulation-council-of-ministers-regulation-council-of-ministers-regulation-no-491-2022/",
+    "canonical": "https://justice.gov.et/am/law/vehicles-weight-and-dimension-determination-and-regulation-council-of-ministers-regulation-council-of-ministers-regulation-no-491-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/03/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-491-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Public Safety & Security",
+      "Transport and Logistics"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4556,
+      4553,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/03/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-491-2014.pdf",
+    "source": "catalog",
+    "file": "law/2022/9925-vehicles-weight-and-dimension-determination-and-regulation-c/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1541292,
+    "sha256": "15610db3c7a02734199af32e7ef6fb69d844ffdc706cbb4dddd6f7972b478b4b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9925,
+    "path": "/law/vehicles-weight-and-dimension-determination-and-regulation-council-of-ministers-regulation-council-of-ministers-regulation-no-491-2022/",
+    "featured_media": 17319,
+    "modified": "2025-04-16T05:53:38"
+  },
+  "paths": {
+    "dir": "law/2022/9925-vehicles-weight-and-dimension-determination-and-regulation-c",
+    "pdf": "law/2022/9925-vehicles-weight-and-dimension-determination-and-regulation-c/source.pdf",
+    "metadata": "law/2022/9925-vehicles-weight-and-dimension-determination-and-regulation-c/metadata.json",
+    "text": "law/2022/9925-vehicles-weight-and-dimension-determination-and-regulation-c/text.txt",
+    "content": "law/2022/9925-vehicles-weight-and-dimension-determination-and-regulation-c/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:16:55.930Z",
+  "content": {
+    "file": "law/2022/9925-vehicles-weight-and-dimension-determination-and-regulation-c/content.txt",
+    "chars": 120
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 10362,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Organization, Powers and Duties of the Mineral Industry Development Institute Regulation",
+    "am": "የማዕድን ኢንዱስትሪ ልማት ኢንስቲትዩት አደረጃጀት፣ሥልጣንና ተግባር መወሰኛ ደንብ"
+  },
+  "document_number": "Regulation No. 508/2022 · ደንብ ቁጥር 508/2014",
+  "date": "2022-04-20",
+  "date_ethiopian": "ሚያዝያ 12፥ 2014",
+  "ethiopian_year": 2014,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/organization-powers-and-duties-of-the-mineral-industry-development-institute-council-of-ministers-regulation-customs-regulation-council-of-ministers-regulation-no-508-2022/",
+    "canonical": "https://justice.gov.et/am/law/organization-powers-and-duties-of-the-mineral-industry-development-institute-council-of-ministers-regulation-customs-regulation-council-of-ministers-regulation-no-508-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-508-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative",
+      "Industry & Manufacturing"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4439,
+      4773,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-508-2014.pdf",
+    "source": "catalog",
+    "file": "law/2022/10362-organization-powers-and-duties-of-the-mineral-industry-devel/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 888552,
+    "sha256": "89290034394dfd1593f7da9545760df6271138dfb5a50da4e218b74cba3c0fe7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10362,
+    "path": "/law/organization-powers-and-duties-of-the-mineral-industry-development-institute-council-of-ministers-regulation-customs-regulation-council-of-ministers-regulation-no-508-2022/",
+    "featured_media": 10364,
+    "modified": "2025-04-16T06:03:52"
+  },
+  "paths": {
+    "dir": "law/2022/10362-organization-powers-and-duties-of-the-mineral-industry-devel",
+    "pdf": "law/2022/10362-organization-powers-and-duties-of-the-mineral-industry-devel/source.pdf",
+    "metadata": "law/2022/10362-organization-powers-and-duties-of-the-mineral-industry-devel/metadata.json",
+    "text": "law/2022/10362-organization-powers-and-duties-of-the-mineral-industry-devel/text.txt",
+    "content": "law/2022/10362-organization-powers-and-duties-of-the-mineral-industry-devel/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:06.200Z",
+  "content": {
+    "file": "law/2022/10362-organization-powers-and-duties-of-the-mineral-industry-devel/content.txt",
+    "chars": 217
+  }
+}

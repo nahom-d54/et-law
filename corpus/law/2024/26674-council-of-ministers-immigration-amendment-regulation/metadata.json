@@ -1,0 +1,63 @@
+{
+  "id": 26674,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Council of Ministers Immigration Amendment Regulation No 559/2024",
+    "am": "የኢሚግሬሽን የሚኒስትሮች ምክር ቤት ማሻሻያ ደንብ ቁጥር ፭፻፶፱/ ፪ሺ፲፯"
+  },
+  "document_number": "Regulation No 559/2024 · ደንብ ቁጥር 559/2017",
+  "date": "2024-10-28",
+  "date_ethiopian": "ጥቅምት 18፥ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/council-of-ministers-immigration-amendment-regulation/",
+    "canonical": "https://justice.gov.et/am/law/council-of-ministers-immigration-amendment-regulation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-559-2017.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Citizenship & Immigration",
+      "Refugee & Immigration Policies"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4768,
+      4462,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-559-2017.pdf",
+    "source": "catalog",
+    "file": "law/2024/26674-council-of-ministers-immigration-amendment-regulation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 843650,
+    "sha256": "e09fc4056f8394120bad3339fa6721fb7f2df55ac43c45e496833a64d3df67be"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 26674,
+    "path": "/law/council-of-ministers-immigration-amendment-regulation/",
+    "featured_media": 26676,
+    "modified": "2025-04-17T09:30:37"
+  },
+  "paths": {
+    "dir": "law/2024/26674-council-of-ministers-immigration-amendment-regulation",
+    "pdf": "law/2024/26674-council-of-ministers-immigration-amendment-regulation/source.pdf",
+    "metadata": "law/2024/26674-council-of-ministers-immigration-amendment-regulation/metadata.json",
+    "text": "law/2024/26674-council-of-ministers-immigration-amendment-regulation/text.txt",
+    "content": "law/2024/26674-council-of-ministers-immigration-amendment-regulation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:16.422Z",
+  "content": {
+    "file": "law/2024/26674-council-of-ministers-immigration-amendment-regulation/content.txt",
+    "chars": 184
+  }
+}

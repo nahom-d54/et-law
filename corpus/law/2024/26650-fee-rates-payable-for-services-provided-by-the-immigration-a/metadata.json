@@ -1,0 +1,61 @@
+{
+  "id": 26650,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Fee Rates Payable for Services provided by the Immigration and Nationality Service Council of Ministers Regulation",
+    "am": "‹በኢሚግሬሽንና ዜግነት አገልግሎት ለሚሰጡ አገልግሎቶች የሚከፈል የአገልግሎት ክፍያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 550./2024 · ደንብ ቁጥር 550 /2016",
+  "date": "2024-07-07",
+  "date_ethiopian": "ሐምሌ 1፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/fee-rates-payable-for-services-provided-by-the-immigration-and-nationality-service-council-of-ministers-regulation/",
+    "canonical": "https://justice.gov.et/am/law/fee-rates-payable-for-services-provided-by-the-immigration-and-nationality-service-council-of-ministers-regulation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-550-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Citizenship & Immigration"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4768,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-550-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/26650-fee-rates-payable-for-services-provided-by-the-immigration-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 911913,
+    "sha256": "6e4efd7184ac0f3344fbcb431f3f4c632c64014da8bcf6ec22821b6519f9bdef"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 26650,
+    "path": "/law/fee-rates-payable-for-services-provided-by-the-immigration-and-nationality-service-council-of-ministers-regulation/",
+    "featured_media": 26651,
+    "modified": "2025-08-22T12:31:17"
+  },
+  "paths": {
+    "dir": "law/2024/26650-fee-rates-payable-for-services-provided-by-the-immigration-a",
+    "pdf": "law/2024/26650-fee-rates-payable-for-services-provided-by-the-immigration-a/source.pdf",
+    "metadata": "law/2024/26650-fee-rates-payable-for-services-provided-by-the-immigration-a/metadata.json",
+    "text": "law/2024/26650-fee-rates-payable-for-services-provided-by-the-immigration-a/text.txt",
+    "content": "law/2024/26650-fee-rates-payable-for-services-provided-by-the-immigration-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:59.963Z",
+  "content": {
+    "file": "law/2024/26650-fee-rates-payable-for-services-provided-by-the-immigration-a/content.txt",
+    "chars": 171
+  }
+}

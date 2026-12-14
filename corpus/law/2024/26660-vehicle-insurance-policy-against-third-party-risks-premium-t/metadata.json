@@ -1,0 +1,63 @@
+{
+  "id": 26660,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Vehicle Insurance Policy Against Third Party Risks Premium Tariff and Amount of Compensation Fee Regulation",
+    "am": "በሦስተኛ ወገን የተሽከርካሪ አደጋ የመድን ፖሊሲ የአረቦን ተመን እና የካሳ መጠን ክፍያ የሚኒስትሮች ምክር ቤት ደንብየሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No.554/2024 · ደንብ ቁጥር 554/2016",
+  "date": "2024-07-30",
+  "date_ethiopian": "ሐምሌ 23፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/vehicle-insurance-policy-against-third-party-risks-premium-tariff-and-amount-of-compensation-fee-regulation/",
+    "canonical": "https://justice.gov.et/am/law/vehicle-insurance-policy-against-third-party-risks-premium-tariff-and-amount-of-compensation-fee-regulation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-554-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Insurance Regulations",
+      "Law Enforcement & Policing"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4452,
+      4608,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-554-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/26660-vehicle-insurance-policy-against-third-party-risks-premium-t/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 679155,
+    "sha256": "b648d69b74dc0aaede28c2fe3da4f3ce9f79016b645ccf036daed9e08d0c8a36"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 26660,
+    "path": "/law/vehicle-insurance-policy-against-third-party-risks-premium-tariff-and-amount-of-compensation-fee-regulation/",
+    "featured_media": 26661,
+    "modified": "2025-04-17T07:43:37"
+  },
+  "paths": {
+    "dir": "law/2024/26660-vehicle-insurance-policy-against-third-party-risks-premium-t",
+    "pdf": "law/2024/26660-vehicle-insurance-policy-against-third-party-risks-premium-t/source.pdf",
+    "metadata": "law/2024/26660-vehicle-insurance-policy-against-third-party-risks-premium-t/metadata.json",
+    "text": "law/2024/26660-vehicle-insurance-policy-against-third-party-risks-premium-t/text.txt",
+    "content": "law/2024/26660-vehicle-insurance-policy-against-third-party-risks-premium-t/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:09.400Z",
+  "content": {
+    "file": "law/2024/26660-vehicle-insurance-policy-against-third-party-risks-premium-t/content.txt",
+    "chars": 231
+  }
+}

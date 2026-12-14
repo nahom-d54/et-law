@@ -1,0 +1,63 @@
+{
+  "id": 10608,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Definition of Organization, Powers and Duties of the Ethiopian Enterprise Development Regulation",
+    "am": "የኢትዮጵያ ኢንተርፕራይዝ ልማት አደረጃጀት፣ ሥልጣንና ተግባር መወሰኛ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 526/2022 · ደንብ ቁጥር 526/2015",
+  "date": "2022-11-28",
+  "date_ethiopian": "ኅዳር 19፥ 2015",
+  "ethiopian_year": 2015,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/definition-of-organization-powers-and-duties-of-the-ethiopian-enterprise-development-regulation-council-of-ministers-regulation-no-526-2023/",
+    "canonical": "https://justice.gov.et/am/law/definition-of-organization-powers-and-duties-of-the-ethiopian-enterprise-development-regulation-council-of-ministers-regulation-no-526-2023/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-526-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Investment & Trade Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4491,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-526-2015.pdf",
+    "source": "catalog",
+    "file": "law/2022/10608-definition-of-organization-powers-and-duties-of-the-ethiopia/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 824569,
+    "sha256": "8c4d64052bb2f3f215a613e431e4b2df0ff02ab2045b97a1c459d693bf1a9751"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10608,
+    "path": "/law/definition-of-organization-powers-and-duties-of-the-ethiopian-enterprise-development-regulation-council-of-ministers-regulation-no-526-2023/",
+    "featured_media": 10610,
+    "modified": "2025-04-16T06:15:55"
+  },
+  "paths": {
+    "dir": "law/2022/10608-definition-of-organization-powers-and-duties-of-the-ethiopia",
+    "pdf": "law/2022/10608-definition-of-organization-powers-and-duties-of-the-ethiopia/source.pdf",
+    "metadata": "law/2022/10608-definition-of-organization-powers-and-duties-of-the-ethiopia/metadata.json",
+    "text": "law/2022/10608-definition-of-organization-powers-and-duties-of-the-ethiopia/text.txt",
+    "content": "law/2022/10608-definition-of-organization-powers-and-duties-of-the-ethiopia/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:22.655Z",
+  "content": {
+    "file": "law/2022/10608-definition-of-organization-powers-and-duties-of-the-ethiopia/content.txt",
+    "chars": 167
+  }
+}

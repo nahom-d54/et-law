@@ -1,0 +1,61 @@
+{
+  "id": 4683,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "African Road Safety Charter Ratification Proclamation",
+    "am": "የአፍሪካ የመንገድ ደህንነት ቻርተርን ለማጽደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1259/2021 · አዋጅ ቁጥር 1259/2013",
+  "date": "2021-07-15",
+  "date_ethiopian": "ሀምሌ 08፥ 2013",
+  "ethiopian_year": 2013,
+  "status": null,
+  "urls": {
+    "page": "https://justice.gov.et/law/african-road-safety-charter-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/african-road-safety-charter-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1259-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Transportation"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4315,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1259-2013.pdf",
+    "source": "catalog",
+    "file": "law/2021/4683-african-road-safety-charter-ratification-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 196729,
+    "sha256": "b08c399e83b201628f1843c502e65700a634a18771a015522aff0e6bd2a6da7f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 4683,
+    "path": "/law/african-road-safety-charter-ratification-proclamation/",
+    "featured_media": 4684,
+    "modified": "2026-11-17T14:07:40"
+  },
+  "paths": {
+    "dir": "law/2021/4683-african-road-safety-charter-ratification-proclamation",
+    "pdf": "law/2021/4683-african-road-safety-charter-ratification-proclamation/source.pdf",
+    "metadata": "law/2021/4683-african-road-safety-charter-ratification-proclamation/metadata.json",
+    "text": "law/2021/4683-african-road-safety-charter-ratification-proclamation/text.txt",
+    "content": "law/2021/4683-african-road-safety-charter-ratification-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:16:49.208Z",
+  "content": {
+    "file": "law/2021/4683-african-road-safety-charter-ratification-proclamation/content.txt",
+    "chars": 925
+  }
+}

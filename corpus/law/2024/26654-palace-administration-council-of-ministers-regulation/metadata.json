@@ -1,0 +1,61 @@
+{
+  "id": 26654,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Palace Administration Council of Ministers Regulation",
+    "am": "የቤተ-መንግስት አስተዳደር የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No 552/2024 · ደንብ ቁጥር 552/2016",
+  "date": "2024-07-16",
+  "date_ethiopian": "ሐምሌ 9፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/palace-administration-council-of-ministers-regulation/",
+    "canonical": "https://justice.gov.et/am/law/palace-administration-council-of-ministers-regulation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-552-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Administrative Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-552-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/26654-palace-administration-council-of-ministers-regulation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 610606,
+    "sha256": "e49f68e1ed7384e67c9063db61e43d8b3297ddee1088bc3e483995686ab400ec"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 26654,
+    "path": "/law/palace-administration-council-of-ministers-regulation/",
+    "featured_media": 26655,
+    "modified": "2025-04-17T06:10:21"
+  },
+  "paths": {
+    "dir": "law/2024/26654-palace-administration-council-of-ministers-regulation",
+    "pdf": "law/2024/26654-palace-administration-council-of-ministers-regulation/source.pdf",
+    "metadata": "law/2024/26654-palace-administration-council-of-ministers-regulation/metadata.json",
+    "text": "law/2024/26654-palace-administration-council-of-ministers-regulation/text.txt",
+    "content": "law/2024/26654-palace-administration-council-of-ministers-regulation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:06.284Z",
+  "content": {
+    "file": "law/2024/26654-palace-administration-council-of-ministers-regulation/content.txt",
+    "chars": 142
+  }
+}

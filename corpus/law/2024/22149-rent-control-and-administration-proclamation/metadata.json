@@ -1,0 +1,61 @@
+{
+  "id": 22149,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Rent Control and Administration Proclamation",
+    "am": "የመኖሪያ ቤት ኪራይ ቁጥጥር እና አስተዳደር አዋጅ"
+  },
+  "document_number": "Proclamation No. 1320/2024 · አዋጅ ቁጥር 1320/2016",
+  "date": "2024-05-09",
+  "date_ethiopian": "ግንቦት 1፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/rent-control-and-administration-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/rent-control-and-administration-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1320-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Administrative Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1320-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/22149-rent-control-and-administration-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1388637,
+    "sha256": "7949296a7835326f6c2626cd2f7cf2a847debc919936ccd971dbf91c53d68803"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22149,
+    "path": "/law/rent-control-and-administration-proclamation/",
+    "featured_media": 22150,
+    "modified": "2025-05-07T23:14:58"
+  },
+  "paths": {
+    "dir": "law/2024/22149-rent-control-and-administration-proclamation",
+    "pdf": "law/2024/22149-rent-control-and-administration-proclamation/source.pdf",
+    "metadata": "law/2024/22149-rent-control-and-administration-proclamation/metadata.json",
+    "text": "law/2024/22149-rent-control-and-administration-proclamation/text.txt",
+    "content": "law/2024/22149-rent-control-and-administration-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:56.837Z",
+  "content": {
+    "file": "law/2024/22149-rent-control-and-administration-proclamation/content.txt",
+    "chars": 718
+  }
+}

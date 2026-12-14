@@ -1,0 +1,63 @@
+{
+  "id": 22161,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Inter-Governmental Authority on Development Establishment",
+    "am": "በይነ-መንግሥታዊ የልማት ባለሥልጣንን ማቋቋሚያ ስምምነትን ማጸደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1323/2024 · አዋጅ ቁጥር 1323/2016",
+  "date": "2024-07-19",
+  "date_ethiopian": "ሐምሌ 12፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/inter-governmental-authority-on-development-establishment/",
+    "canonical": "https://justice.gov.et/am/law/inter-governmental-authority-on-development-establishment/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1323-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4439,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1323-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/22161-inter-governmental-authority-on-development-establishment/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 491568,
+    "sha256": "706f64df9f6fbab4d38c614d52ce246d3d1739a629f61ea5117768f3c2a4fe03"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22161,
+    "path": "/law/inter-governmental-authority-on-development-establishment/",
+    "featured_media": 22162,
+    "modified": "2025-05-07T23:23:16"
+  },
+  "paths": {
+    "dir": "law/2024/22161-inter-governmental-authority-on-development-establishment",
+    "pdf": "law/2024/22161-inter-governmental-authority-on-development-establishment/source.pdf",
+    "metadata": "law/2024/22161-inter-governmental-authority-on-development-establishment/metadata.json",
+    "text": "law/2024/22161-inter-governmental-authority-on-development-establishment/text.txt",
+    "content": "law/2024/22161-inter-governmental-authority-on-development-establishment/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:06.764Z",
+  "content": {
+    "file": "law/2024/22161-inter-governmental-authority-on-development-establishment/content.txt",
+    "chars": 672
+  }
+}

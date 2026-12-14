@@ -1,0 +1,63 @@
+{
+  "id": 8479,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Loan Agreement for Financing Second Ethiopia Resilient Landscapes and Livelihoods Project Ratification Proclamation",
+    "am": "ለሁለተኛው ምዕራፍ የዘላቂ መሬት አያያዝ ፕሮጀክት ማስፈፀሚያ የሚውል ብድር ከዓለም አቀፍ የልማት ማህበር ለማግኘት የተፈረመው የብድር ስምምነት ማፅደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1285/2023 · አዋጅ ቁጥር 1285/2015",
+  "date": "2023-04-27",
+  "date_ethiopian": "ሚያዚያ 19፥ 2015",
+  "ethiopian_year": 2015,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-loan-agreement-for-financing-second-ethiopia-resilient-landscapes-and-livelihoods-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-loan-agreement-for-financing-second-ethiopia-resilient-landscapes-and-livelihoods-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1285-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Land Tenure & Ownership",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4474,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1285-2015.pdf",
+    "source": "catalog",
+    "file": "law/2023/8479-international-development-association-loan-agreement-for-fin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 339189,
+    "sha256": "f351e4c92e672a280ee5852e6971b4d25fa6f77f9d6ce2211273814471bac429"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8479,
+    "path": "/law/international-development-association-loan-agreement-for-financing-second-ethiopia-resilient-landscapes-and-livelihoods-project-ratification-proclamation/",
+    "featured_media": 8481,
+    "modified": "2025-05-05T01:17:28"
+  },
+  "paths": {
+    "dir": "law/2023/8479-international-development-association-loan-agreement-for-fin",
+    "pdf": "law/2023/8479-international-development-association-loan-agreement-for-fin/source.pdf",
+    "metadata": "law/2023/8479-international-development-association-loan-agreement-for-fin/metadata.json",
+    "text": "law/2023/8479-international-development-association-loan-agreement-for-fin/text.txt",
+    "content": "law/2023/8479-international-development-association-loan-agreement-for-fin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:30.834Z",
+  "content": {
+    "file": "law/2023/8479-international-development-association-loan-agreement-for-fin/content.txt",
+    "chars": 861
+  }
+}

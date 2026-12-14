@@ -1,0 +1,61 @@
+{
+  "id": 36183,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Civil Servants Proclamation",
+    "am": "የፌዴራል መንግሥት ሠራተኞች አዋጅ"
+  },
+  "document_number": "Proclamation No.1353/2024 · አዋጅ ቁጥር 1353/2016",
+  "date": "2024-12-10",
+  "date_ethiopian": "ኅዳር 10÷ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-civil-servants-proclamation-5/",
+    "canonical": "https://justice.gov.et/am/law/federal-civil-servants-proclamation-5/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/1353.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Public Service Employment"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4566,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/1353.pdf",
+    "source": "catalog",
+    "file": "law/2024/36183-federal-civil-servants-proclamation-5/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1561555,
+    "sha256": "067f7c09e940540a3ca5a1422799abdb83443f78cb6a8cf1d8e28d88f9f3cd70"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36183,
+    "path": "/law/federal-civil-servants-proclamation-5/",
+    "featured_media": 36185,
+    "modified": "2026-11-17T14:05:48"
+  },
+  "paths": {
+    "dir": "law/2024/36183-federal-civil-servants-proclamation-5",
+    "pdf": "law/2024/36183-federal-civil-servants-proclamation-5/source.pdf",
+    "metadata": "law/2024/36183-federal-civil-servants-proclamation-5/metadata.json",
+    "text": "law/2024/36183-federal-civil-servants-proclamation-5/text.txt",
+    "content": "law/2024/36183-federal-civil-servants-proclamation-5/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:19.070Z",
+  "content": {
+    "file": "law/2024/36183-federal-civil-servants-proclamation-5/content.txt",
+    "chars": 1413
+  }
+}

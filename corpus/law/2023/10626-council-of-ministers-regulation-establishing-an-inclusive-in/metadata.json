@@ -1,0 +1,65 @@
+{
+  "id": 10626,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Council of Ministers Regulation Establishing an Inclusive Interim Administration in the Tigray Regional State",
+    "am": "የትግራይ ክልል አካታች ጊዜያዊ አስተዳደር የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 533/2023 · ደንብ ቁጥር 533/2015",
+  "date": "2023-06-22",
+  "date_ethiopian": "ሰኔ 15፥ 2015",
+  "ethiopian_year": 2015,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/council-of-ministers-regulation-establishing-an-inclusive-interim-administration-in-the-tigray-regional-state-council-of-ministers-regulation-no-533-2023/",
+    "canonical": "https://justice.gov.et/am/law/council-of-ministers-regulation-establishing-an-inclusive-interim-administration-in-the-tigray-regional-state-council-of-ministers-regulation-no-533-2023/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-533-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative",
+      "Federalism & Regional States"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4439,
+      4441,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-533-2015.pdf",
+    "source": "catalog",
+    "file": "law/2023/10626-council-of-ministers-regulation-establishing-an-inclusive-in/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1011782,
+    "sha256": "3e9f0031c6ff00eb83a006e434b9c228c78149bc37532df4177ff68f15fa76fd"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10626,
+    "path": "/law/council-of-ministers-regulation-establishing-an-inclusive-interim-administration-in-the-tigray-regional-state-council-of-ministers-regulation-no-533-2023/",
+    "featured_media": 10632,
+    "modified": "2025-04-16T16:56:38"
+  },
+  "paths": {
+    "dir": "law/2023/10626-council-of-ministers-regulation-establishing-an-inclusive-in",
+    "pdf": "law/2023/10626-council-of-ministers-regulation-establishing-an-inclusive-in/source.pdf",
+    "metadata": "law/2023/10626-council-of-ministers-regulation-establishing-an-inclusive-in/metadata.json",
+    "text": "law/2023/10626-council-of-ministers-regulation-establishing-an-inclusive-in/text.txt",
+    "content": "law/2023/10626-council-of-ministers-regulation-establishing-an-inclusive-in/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:32.559Z",
+  "content": {
+    "file": "law/2023/10626-council-of-ministers-regulation-establishing-an-inclusive-in/content.txt",
+    "chars": 781
+  }
+}

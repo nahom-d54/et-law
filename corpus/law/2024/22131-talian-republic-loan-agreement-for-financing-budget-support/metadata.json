@@ -1,0 +1,61 @@
+{
+  "id": 22131,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Italian Republic Loan Agreement for financing  Budget Support Programme dedicated to  Ethiopian Energy Sector Ratification  Proclamation",
+    "am": "ለኢነርጂ ዘርፍ የበጀት ድጋፍ ፕሮግራም ማስፈጸሚያ የሚውል ብድር ከጣሊያን ሪፐብሊክ መንግሥት  ለማግኘት የተፈረመው የብድር ስምምነት ማጽደቂያ  አዋጅ"
+  },
+  "document_number": "Proclamation No. 1318/2024 · አዋጅ ቁጥር 1318/2016",
+  "date": "2024-07-10",
+  "date_ethiopian": "ሐምሌ 3፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/talian-republic-loan-agreement-for-financing-budget-support-programme-dedicated-to-ethiopian-energy-sector-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/talian-republic-loan-agreement-for-financing-budget-support-programme-dedicated-to-ethiopian-energy-sector-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1318-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Energy & Utilities"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4517,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1318-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/22131-talian-republic-loan-agreement-for-financing-budget-support/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 447858,
+    "sha256": "a6031dda7651fe21d10481b3d7331e2e64cfa53612c5b77980bf0aceed846b3b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22131,
+    "path": "/law/talian-republic-loan-agreement-for-financing-budget-support-programme-dedicated-to-ethiopian-energy-sector-ratification-proclamation/",
+    "featured_media": 22143,
+    "modified": "2025-05-07T23:06:13"
+  },
+  "paths": {
+    "dir": "law/2024/22131-talian-republic-loan-agreement-for-financing-budget-support",
+    "pdf": "law/2024/22131-talian-republic-loan-agreement-for-financing-budget-support/source.pdf",
+    "metadata": "law/2024/22131-talian-republic-loan-agreement-for-financing-budget-support/metadata.json",
+    "text": "law/2024/22131-talian-republic-loan-agreement-for-financing-budget-support/text.txt",
+    "content": "law/2024/22131-talian-republic-loan-agreement-for-financing-budget-support/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:06.125Z",
+  "content": {
+    "file": "law/2024/22131-talian-republic-loan-agreement-for-financing-budget-support/content.txt",
+    "chars": 786
+  }
+}

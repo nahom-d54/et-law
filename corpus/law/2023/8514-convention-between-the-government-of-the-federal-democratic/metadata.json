@@ -1,0 +1,63 @@
+{
+  "id": 8514,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Convention between the Government of the Federal Democratic Republic of Ethiopia and the Grand Duchy of Luxembourg for the Avoidance of Double Taxation and the Prevention of Fiscal Evasion With Respect to Taxes on Income Ratification Proclamation",
+    "am": "በገቢ ላይ የሚከፈለውን ግብር በሚመለከት ተደራራቢ ግብርን ለማስቀረት እና በታክስ ላይ የሚፈፀምን ማጭበርበር ለመከላከል በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በግራንድ ዱች ኦፍ ሉግዘምበርግ መንግሥታት መካከል የተደረገውን ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1295/2023 · አዋጅ ቁጥር 1295/2015",
+  "date": "2023-07-07",
+  "date_ethiopian": "ሰኔ 30፥ 2015",
+  "ethiopian_year": 2015,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/convention-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-grand-duchy-of-luxembourg-for-the-avoidance-of-double-taxation-and-the-prevention-of-fiscal-evasion-with-respec/",
+    "canonical": "https://justice.gov.et/am/law/convention-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-grand-duchy-of-luxembourg-for-the-avoidance-of-double-taxation-and-the-prevention-of-fiscal-evasion-with-respec/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2023/07/seasiisia-seusiNse%C2%A1-1295-2015-2.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Finance",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4563,
+      4490,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2023/07/seasiisia-seusiNse%C2%A1-1295-2015-2.pdf",
+    "source": "catalog",
+    "file": "law/2023/8514-convention-between-the-government-of-the-federal-democratic/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 472692,
+    "sha256": "6987510ec116db6ab20305f3e66fe05ca67d53fce0065708b5f36091cb8c73ab"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8514,
+    "path": "/law/convention-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-grand-duchy-of-luxembourg-for-the-avoidance-of-double-taxation-and-the-prevention-of-fiscal-evasion-with-respec/",
+    "featured_media": 21169,
+    "modified": "2025-05-05T01:25:59"
+  },
+  "paths": {
+    "dir": "law/2023/8514-convention-between-the-government-of-the-federal-democratic",
+    "pdf": "law/2023/8514-convention-between-the-government-of-the-federal-democratic/source.pdf",
+    "metadata": "law/2023/8514-convention-between-the-government-of-the-federal-democratic/metadata.json",
+    "text": "law/2023/8514-convention-between-the-government-of-the-federal-democratic/text.txt",
+    "content": "law/2023/8514-convention-between-the-government-of-the-federal-democratic/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:34.137Z",
+  "content": {
+    "file": "law/2023/8514-convention-between-the-government-of-the-federal-democratic/content.txt",
+    "chars": 650
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 26666,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Fee Rates Payable for Various Services Provided by the Petroleum and Energy Authority Council of Ministers Regulation",
+    "am": "በነዳጅ እና ኢነርጂ ባለሥልጣን የሚሰጣቸው ልዩ ልዩ አገልግሎቶች የሚከፈል የአገልግሎት ክፍያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No.558/2024 · ደንብ ቁጥር 558/2016",
+  "date": "2024-08-29",
+  "date_ethiopian": "ነሐሴ 23፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/fee-rates-payable-for-various-services-provided-by-the-petroleum-and-energy-authority-council-of-ministers-regulation/",
+    "canonical": "https://justice.gov.et/am/law/fee-rates-payable-for-various-services-provided-by-the-petroleum-and-energy-authority-council-of-ministers-regulation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-558-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Energy & Mining"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4473,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-558-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/26666-fee-rates-payable-for-various-services-provided-by-the-petro/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 459093,
+    "sha256": "91bd35e44d8792feca4b25ade1e913d955fc4c4bc4ad862e642dd1f55ef84505"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 26666,
+    "path": "/law/fee-rates-payable-for-various-services-provided-by-the-petroleum-and-energy-authority-council-of-ministers-regulation/",
+    "featured_media": 26667,
+    "modified": "2025-04-17T08:49:59"
+  },
+  "paths": {
+    "dir": "law/2024/26666-fee-rates-payable-for-various-services-provided-by-the-petro",
+    "pdf": "law/2024/26666-fee-rates-payable-for-various-services-provided-by-the-petro/source.pdf",
+    "metadata": "law/2024/26666-fee-rates-payable-for-various-services-provided-by-the-petro/metadata.json",
+    "text": "law/2024/26666-fee-rates-payable-for-various-services-provided-by-the-petro/text.txt",
+    "content": "law/2024/26666-fee-rates-payable-for-various-services-provided-by-the-petro/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:13.002Z",
+  "content": {
+    "file": "law/2024/26666-fee-rates-payable-for-various-services-provided-by-the-petro/content.txt",
+    "chars": 172
+  }
+}

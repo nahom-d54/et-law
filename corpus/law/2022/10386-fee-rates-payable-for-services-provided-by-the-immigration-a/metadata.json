@@ -1,0 +1,67 @@
+{
+  "id": 10386,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Fee Rates Payable for Services Provided by the Immigration and Nationality Service Council of Ministers Regulation",
+    "am": "በኢሚግሬሽንና ዜግነት አገልግሎት ለሚሰጡ አገልግሎቶች የሚከፈል የአገልግሎት ክፍያ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 516 /2022 · ደንብ ቁጥር 516/2014",
+  "date": "2022-06-21",
+  "date_ethiopian": "ሰኔ 14፥ 2014",
+  "ethiopian_year": 2014,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/fee-rates-payable-for-services-provided-by-the-immigration-and-nationality-service-council-of-ministers-regulation-customs-regulation-council-of-ministers-regulation-no-516-2022/",
+    "canonical": "https://justice.gov.et/am/law/fee-rates-payable-for-services-provided-by-the-immigration-and-nationality-service-council-of-ministers-regulation-customs-regulation-council-of-ministers-regulation-no-516-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/06/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-516-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Commercial & Business",
+      "Refugee & Immigration Policies",
+      "Revenue",
+      "Taxation & Revenue"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4453,
+      4462,
+      4239,
+      4490,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/06/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-516-2014.pdf",
+    "source": "catalog",
+    "file": "law/2022/10386-fee-rates-payable-for-services-provided-by-the-immigration-a/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1076722,
+    "sha256": "eda6b54ce3e96dc38cb27de7e312cf38ed78ed5420d069dbf2eb0566a68c4e33"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10386,
+    "path": "/law/fee-rates-payable-for-services-provided-by-the-immigration-and-nationality-service-council-of-ministers-regulation-customs-regulation-council-of-ministers-regulation-no-516-2022/",
+    "featured_media": 17338,
+    "modified": "2025-05-28T12:53:27"
+  },
+  "paths": {
+    "dir": "law/2022/10386-fee-rates-payable-for-services-provided-by-the-immigration-a",
+    "pdf": "law/2022/10386-fee-rates-payable-for-services-provided-by-the-immigration-a/source.pdf",
+    "metadata": "law/2022/10386-fee-rates-payable-for-services-provided-by-the-immigration-a/metadata.json",
+    "text": "law/2022/10386-fee-rates-payable-for-services-provided-by-the-immigration-a/text.txt",
+    "content": "law/2022/10386-fee-rates-payable-for-services-provided-by-the-immigration-a/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:12.148Z",
+  "content": {
+    "file": "law/2022/10386-fee-rates-payable-for-services-provided-by-the-immigration-a/content.txt",
+    "chars": 171
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 21176,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Higher Education Technical and Vocational Training Research Institution and Industry Linkage Proclamation",
+    "am": "የከፍተኛ ትምህርት፣ ቴክኒክና ሙያ ሥልጠና፣ምርምር ተቋማት እና ኢንዱስትሪ ትስስር አዋጅ"
+  },
+  "document_number": "Proclamation No.1298/2023 · አዋጅ ቁጥር 1298/2015",
+  "date": "2023-12-07",
+  "date_ethiopian": "ህዳር 27፥ 2023",
+  "ethiopian_year": 2016,
+  "status": "Repealed",
+  "urls": {
+    "page": "https://justice.gov.et/law/higher-education-technical-and-vocational-training-research-institution-and-industry-linkage-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/higher-education-technical-and-vocational-training-research-institution-and-industry-linkage-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1298-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Education"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4205,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1298-2015.pdf",
+    "source": "catalog",
+    "file": "law/2023/21176-higher-education-technical-and-vocational-training-research/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1087522,
+    "sha256": "05b919f522b6019a550344baa8b5b3343f936001733d30c34fe955e60dc6dfea"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 21176,
+    "path": "/law/higher-education-technical-and-vocational-training-research-institution-and-industry-linkage-proclamation/",
+    "featured_media": 21178,
+    "modified": "2025-05-07T22:25:15"
+  },
+  "paths": {
+    "dir": "law/2023/21176-higher-education-technical-and-vocational-training-research",
+    "pdf": "law/2023/21176-higher-education-technical-and-vocational-training-research/source.pdf",
+    "metadata": "law/2023/21176-higher-education-technical-and-vocational-training-research/metadata.json",
+    "text": "law/2023/21176-higher-education-technical-and-vocational-training-research/text.txt",
+    "content": "law/2023/21176-higher-education-technical-and-vocational-training-research/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:48.636Z",
+  "content": {
+    "file": "law/2023/21176-higher-education-technical-and-vocational-training-research/content.txt",
+    "chars": 1205
+  }
+}

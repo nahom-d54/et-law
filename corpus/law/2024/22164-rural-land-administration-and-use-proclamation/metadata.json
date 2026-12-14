@@ -1,0 +1,61 @@
+{
+  "id": 22164,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Rural Land Administration and Use Proclamation",
+    "am": "የገጠር መሬት አስተዳደርና አጠቃቀም አዋጅ"
+  },
+  "document_number": "Proclamation No. 1324/2024 · አዋጅ ቁጥር 1324/2016",
+  "date": "2024-08-14",
+  "date_ethiopian": "ነሐሴ 8፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/rural-land-administration-and-use-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/rural-land-administration-and-use-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1324-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Rural & Urban Land Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4475,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1324-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/22164-rural-land-administration-and-use-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 403791,
+    "sha256": "33dc8b8e5d6311994451896e206393f2d049ee1c91d46c3cedff3e816ae8fce9"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22164,
+    "path": "/law/rural-land-administration-and-use-proclamation/",
+    "featured_media": 22165,
+    "modified": "2025-05-07T23:26:23"
+  },
+  "paths": {
+    "dir": "law/2024/22164-rural-land-administration-and-use-proclamation",
+    "pdf": "law/2024/22164-rural-land-administration-and-use-proclamation/source.pdf",
+    "metadata": "law/2024/22164-rural-land-administration-and-use-proclamation/metadata.json",
+    "text": "law/2024/22164-rural-land-administration-and-use-proclamation/text.txt",
+    "content": "law/2024/22164-rural-land-administration-and-use-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:10.964Z",
+  "content": {
+    "file": "law/2024/22164-rural-land-administration-and-use-proclamation/content.txt",
+    "chars": 1021
+  }
+}

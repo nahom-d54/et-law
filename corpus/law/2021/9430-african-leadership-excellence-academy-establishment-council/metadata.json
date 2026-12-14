@@ -1,0 +1,65 @@
+{
+  "id": 9430,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "African Leadership Excellence Academy Establishment Council of Ministers Regulation",
+    "am": "የአፍሪካ አመራር ልህቀት አካዳሚን ለማቋቋም የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 484/2021 · ደንብ ቁጥር 484/2013",
+  "date": "2021-07-16",
+  "date_ethiopian": "ሐምሌ 9፥ 2013",
+  "ethiopian_year": 2013,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/african-leadership-excellence-academy-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-484-2021/",
+    "canonical": "https://justice.gov.et/am/law/african-leadership-excellence-academy-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-484-2021/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-484-2013.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations",
+      "Education & Training",
+      "Social & Welfare"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4590,
+      4576,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-484-2013.pdf",
+    "source": "catalog",
+    "file": "law/2021/9430-african-leadership-excellence-academy-establishment-council/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 895992,
+    "sha256": "4d933793bf7d61b135b7a6ff22270ff61407b79682b22b54bf868ec4dc470f5a"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 9430,
+    "path": "/law/african-leadership-excellence-academy-establishment-council-of-ministers-regulation-council-of-ministers-regulation-no-484-2021/",
+    "featured_media": 9431,
+    "modified": "2025-04-16T05:48:40"
+  },
+  "paths": {
+    "dir": "law/2021/9430-african-leadership-excellence-academy-establishment-council",
+    "pdf": "law/2021/9430-african-leadership-excellence-academy-establishment-council/source.pdf",
+    "metadata": "law/2021/9430-african-leadership-excellence-academy-establishment-council/metadata.json",
+    "text": "law/2021/9430-african-leadership-excellence-academy-establishment-council/text.txt",
+    "content": "law/2021/9430-african-leadership-excellence-academy-establishment-council/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:16:49.422Z",
+  "content": {
+    "file": "law/2021/9430-african-leadership-excellence-academy-establishment-council/content.txt",
+    "chars": 1267
+  }
+}

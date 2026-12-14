@@ -1,0 +1,61 @@
+{
+  "id": 10633,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Roles, Responsibilities and other Benefits of Academic Technical Assistants Working in Public Governmental Higher Education Institution and Teaching Hospitals Council of Ministers Regulation",
+    "am": "በከፍተኛ የመንግሥት ትምህርት ተቋማት እና በማስተማሪያ ሆስፒታሎች የሚሰሩ የአካዳሚክ ቴክኒክ ረዳቶችን ተግባርና ኃላፊነት እና ጥቅማጥቅምን ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 534/2023 · ደንብ ቁጥር 534/2015",
+  "date": "2023-05-03",
+  "date_ethiopian": "ሚያዝያ 25፥ 2015",
+  "ethiopian_year": 2015,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-roles-responsibilities-and-other-benefits-of-academic-technical-assistants-working-in-public-governmental-higher-education-institution-and-teaching-hospitals-council-of-ministers-regulation-counci/",
+    "canonical": "https://justice.gov.et/am/law/the-roles-responsibilities-and-other-benefits-of-academic-technical-assistants-working-in-public-governmental-higher-education-institution-and-teaching-hospitals-council-of-ministers-regulation-counci/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-534-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Education & Academic Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4471,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-534-2015.pdf",
+    "source": "catalog",
+    "file": "law/2023/10633-the-roles-responsibilities-and-other-benefits-of-academic-te/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 816652,
+    "sha256": "2a51a45d43d41f7430fa44aaf750155545bc2e02c90cbed1140021bde3078c01"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10633,
+    "path": "/law/the-roles-responsibilities-and-other-benefits-of-academic-technical-assistants-working-in-public-governmental-higher-education-institution-and-teaching-hospitals-council-of-ministers-regulation-counci/",
+    "featured_media": 10636,
+    "modified": "2025-04-16T06:34:27"
+  },
+  "paths": {
+    "dir": "law/2023/10633-the-roles-responsibilities-and-other-benefits-of-academic-te",
+    "pdf": "law/2023/10633-the-roles-responsibilities-and-other-benefits-of-academic-te/source.pdf",
+    "metadata": "law/2023/10633-the-roles-responsibilities-and-other-benefits-of-academic-te/metadata.json",
+    "text": "law/2023/10633-the-roles-responsibilities-and-other-benefits-of-academic-te/text.txt",
+    "content": "law/2023/10633-the-roles-responsibilities-and-other-benefits-of-academic-te/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:30.967Z",
+  "content": {
+    "file": "law/2023/10633-the-roles-responsibilities-and-other-benefits-of-academic-te/content.txt",
+    "chars": 131
+  }
+}

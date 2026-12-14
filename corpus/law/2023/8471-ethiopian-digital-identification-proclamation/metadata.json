@@ -1,0 +1,61 @@
+{
+  "id": 8471,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian Digital Identification Proclamation",
+    "am": "የኢትየጵያ ዲጂታል መታወቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1284/2023 · አዋጅ ቁጥር 1284/2015",
+  "date": "2023-04-18",
+  "date_ethiopian": "ሚያዚያ 9፥ 2015",
+  "ethiopian_year": 2015,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-digital-identification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-digital-identification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1284-2015.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Information and Communications Technology (ICT) Regulations"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4599,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1284-2015.pdf",
+    "source": "catalog",
+    "file": "law/2023/8471-ethiopian-digital-identification-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1018101,
+    "sha256": "6d5ec803498bac59458841e86332609011c1d358ff879dc90ddc6656f6532820"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 8471,
+    "path": "/law/ethiopian-digital-identification-proclamation/",
+    "featured_media": 8474,
+    "modified": "2025-05-05T01:16:31"
+  },
+  "paths": {
+    "dir": "law/2023/8471-ethiopian-digital-identification-proclamation",
+    "pdf": "law/2023/8471-ethiopian-digital-identification-proclamation/source.pdf",
+    "metadata": "law/2023/8471-ethiopian-digital-identification-proclamation/metadata.json",
+    "text": "law/2023/8471-ethiopian-digital-identification-proclamation/text.txt",
+    "content": "law/2023/8471-ethiopian-digital-identification-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:29.464Z",
+  "content": {
+    "file": "law/2023/8471-ethiopian-digital-identification-proclamation/content.txt",
+    "chars": 1712
+  }
+}

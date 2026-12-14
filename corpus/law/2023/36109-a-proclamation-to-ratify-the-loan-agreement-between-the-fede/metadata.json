@@ -1,0 +1,61 @@
+{
+  "id": 36109,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Loan Agreement Between the Federal Democratic Republic of Ethiopia and the Government of Italian Republic",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በጣሊያን ሪፐብሊክ መንግሥት መካከል የተደረገውን የብድር ስምምነት ለማፅደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No.1304/2023 · አዋጅ ቁጥር 1304/2016",
+  "date": "2023-12-06",
+  "date_ethiopian": "ኅዳር 27÷ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-government-of-italian-republic-3/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-government-of-italian-republic-3/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/1304.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/1304.pdf",
+    "source": "catalog",
+    "file": "law/2023/36109-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 977470,
+    "sha256": "a904ac4778cb601b280cbdf6f223846d66b42ef13ae7345c186d33b8875292dc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36109,
+    "path": "/law/a-proclamation-to-ratify-the-loan-agreement-between-the-federal-democratic-republic-of-ethiopia-and-the-government-of-italian-republic-3/",
+    "featured_media": 36111,
+    "modified": "2026-11-17T14:07:29"
+  },
+  "paths": {
+    "dir": "law/2023/36109-a-proclamation-to-ratify-the-loan-agreement-between-the-fede",
+    "pdf": "law/2023/36109-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/source.pdf",
+    "metadata": "law/2023/36109-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/metadata.json",
+    "text": "law/2023/36109-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/text.txt",
+    "content": "law/2023/36109-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:47.188Z",
+  "content": {
+    "file": "law/2023/36109-a-proclamation-to-ratify-the-loan-agreement-between-the-fede/content.txt",
+    "chars": 805
+  }
+}

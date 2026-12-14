@@ -1,0 +1,63 @@
+{
+  "id": 22129,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Loan Agreement for Financing Ethiopia Education and Skills for Employability Project Ratification Proclamation",
+    "am": "ለኢትዮጵያ ትምሀርትና ስልጠና ተግባራት ፕሮጀክት ማስፈጸሚያ የሚውል ብድር ከአለም ዐቀፉ የልማት ማህበር ለማግኘት የተፈረመው ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1316/2024 · አዋጅ ቁጥር 1316/2016",
+  "date": "2024-07-10",
+  "date_ethiopian": "ሐምሌ 3፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-loan-agreement-for-financing-ethiopia-education-and-skills-for-employability-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-loan-agreement-for-financing-ethiopia-education-and-skills-for-employability-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1316-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Employment Contracts & Rights",
+      "Labor & Employment"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4480,
+      4455,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1316-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/22129-international-development-association-loan-agreement-for-fin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 630167,
+    "sha256": "b5db7909455f65deb1387fa841ec9a4cb500b11bd76f4ce2733f589ff6eaa0dc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22129,
+    "path": "/law/international-development-association-loan-agreement-for-financing-ethiopia-education-and-skills-for-employability-project-ratification-proclamation/",
+    "featured_media": 22137,
+    "modified": "2025-05-07T22:55:30"
+  },
+  "paths": {
+    "dir": "law/2024/22129-international-development-association-loan-agreement-for-fin",
+    "pdf": "law/2024/22129-international-development-association-loan-agreement-for-fin/source.pdf",
+    "metadata": "law/2024/22129-international-development-association-loan-agreement-for-fin/metadata.json",
+    "text": "law/2024/22129-international-development-association-loan-agreement-for-fin/text.txt",
+    "content": "law/2024/22129-international-development-association-loan-agreement-for-fin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:03.805Z",
+  "content": {
+    "file": "law/2024/22129-international-development-association-loan-agreement-for-fin/content.txt",
+    "chars": 694
+  }
+}

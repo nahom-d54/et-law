@@ -1,0 +1,63 @@
+{
+  "id": 3575,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Military Framework Agreement between the Government of the Federal Democratic Republic  Ethiopia and the Government of the Republic of Turkey Ratification Proclamation",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግስት እና በቱርክ ሪፐብሊክ መንግሥት መካከል የተደረገውን የወታደራዊ ማዕቀፍ ስምምነት ለማጸደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1269/2022 · አዋጅ ቁጥር 1269/2014",
+  "date": "2022-06-22",
+  "date_ethiopian": "ሰኔ 15፥ 2014",
+  "ethiopian_year": 2014,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/military-framework-agreement-between-the-government-of-the-federal-democratic-republic-ethiopia-and-the-government-of-the-republic-of-turkey-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/military-framework-agreement-between-the-government-of-the-federal-democratic-republic-ethiopia-and-the-government-of-the-republic-of-turkey-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1269-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade",
+      "National Security"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      4569,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8A%A0%E1%8B%8B%E1%8C%85-%E1%89%81%E1%8C%A5%E1%88%AD-1269-2014.pdf",
+    "source": "catalog",
+    "file": "law/2022/3575-military-framework-agreement-between-the-government-of-the-f/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 827356,
+    "sha256": "d0b91f5e2f1b3365e85bc9dc9b1565b340405715a638637e06e7b90d4a4617d5"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 3575,
+    "path": "/law/military-framework-agreement-between-the-government-of-the-federal-democratic-republic-ethiopia-and-the-government-of-the-republic-of-turkey-ratification-proclamation/",
+    "featured_media": 3583,
+    "modified": "2025-05-05T00:47:04"
+  },
+  "paths": {
+    "dir": "law/2022/3575-military-framework-agreement-between-the-government-of-the-f",
+    "pdf": "law/2022/3575-military-framework-agreement-between-the-government-of-the-f/source.pdf",
+    "metadata": "law/2022/3575-military-framework-agreement-between-the-government-of-the-f/metadata.json",
+    "text": "law/2022/3575-military-framework-agreement-between-the-government-of-the-f/text.txt",
+    "content": "law/2022/3575-military-framework-agreement-between-the-government-of-the-f/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:12.196Z",
+  "content": {
+    "file": "law/2022/3575-military-framework-agreement-between-the-government-of-the-f/content.txt",
+    "chars": 537
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 22026,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Italian Republic Loan Agreement for financing Support to Job Creation Oriented Skills and Infrastructure Development Project” Ratification Proclamation",
+    "am": "ለሥራ ፈጠራ ክህሎት እና የመሰረተ ልማት ግንባታዎች ፕሮጀክት ማስፈጸሚያ የሚውል ብድር ከጣሊያን ሪፐብሊክ መንግሥት ለማግኘት የተፈረመው የብድር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No.1329/2024 · አዋጅ ቁጥር 1329/2016",
+  "date": "2024-07-10",
+  "date_ethiopian": "ሃምሌ 3፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/italian-republic-loan-agreement-for-financing-support-to-job-creation-oriented-skills-and-infrastructure-development-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/italian-republic-loan-agreement-for-financing-support-to-job-creation-oriented-skills-and-infrastructure-development-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1329-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Community Development",
+      "Development"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4769,
+      4242,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1329-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/22026-italian-republic-loan-agreement-for-financing-support-to-job/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 549681,
+    "sha256": "2d62b4fe0136806181bf7ea45cea272fd70691c43fc91cb87dc91c5b8c35f890"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22026,
+    "path": "/law/italian-republic-loan-agreement-for-financing-support-to-job-creation-oriented-skills-and-infrastructure-development-project-ratification-proclamation/",
+    "featured_media": 22109,
+    "modified": "2025-05-07T23:42:03"
+  },
+  "paths": {
+    "dir": "law/2024/22026-italian-republic-loan-agreement-for-financing-support-to-job",
+    "pdf": "law/2024/22026-italian-republic-loan-agreement-for-financing-support-to-job/source.pdf",
+    "metadata": "law/2024/22026-italian-republic-loan-agreement-for-financing-support-to-job/metadata.json",
+    "text": "law/2024/22026-italian-republic-loan-agreement-for-financing-support-to-job/text.txt",
+    "content": "law/2024/22026-italian-republic-loan-agreement-for-financing-support-to-job/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:01.996Z",
+  "content": {
+    "file": "law/2024/22026-italian-republic-loan-agreement-for-financing-support-to-job/content.txt",
+    "chars": 766
+  }
+}

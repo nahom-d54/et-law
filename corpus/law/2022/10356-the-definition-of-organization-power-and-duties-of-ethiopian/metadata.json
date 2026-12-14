@@ -1,0 +1,65 @@
+{
+  "id": 10356,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Definition of Organization, Power and Duties of Ethiopian Technology Authority Regulation",
+    "am": "የኢትዮጵያ ቴክኖሎጂ ባለሥልጣን አደረጃጀት፣ ሥልጣንና ተግባር መወሰኛ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 507/2022 · ደንብ ቁጥር 507/2014",
+  "date": "2022-04-20",
+  "date_ethiopian": "ሚያዝያ 12፥ 2014",
+  "ethiopian_year": 2014,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-definition-of-organization-power-and-duties-of-ethiopian-technology-authority-council-of-ministers-regulation-council-of-ministers-regulation-no-507-2022/",
+    "canonical": "https://justice.gov.et/am/law/the-definition-of-organization-power-and-duties-of-ethiopian-technology-authority-council-of-ministers-regulation-council-of-ministers-regulation-no-507-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-507-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative",
+      "Science & Technology"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4439,
+      4518,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/02/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-507-2014.pdf",
+    "source": "catalog",
+    "file": "law/2022/10356-the-definition-of-organization-power-and-duties-of-ethiopian/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 965113,
+    "sha256": "ef1f627716a9e9805fdee998325ba5f758cbfbd72269afc87824974b821aeddf"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10356,
+    "path": "/law/the-definition-of-organization-power-and-duties-of-ethiopian-technology-authority-council-of-ministers-regulation-council-of-ministers-regulation-no-507-2022/",
+    "featured_media": 10358,
+    "modified": "2025-04-16T06:02:33"
+  },
+  "paths": {
+    "dir": "law/2022/10356-the-definition-of-organization-power-and-duties-of-ethiopian",
+    "pdf": "law/2022/10356-the-definition-of-organization-power-and-duties-of-ethiopian/source.pdf",
+    "metadata": "law/2022/10356-the-definition-of-organization-power-and-duties-of-ethiopian/metadata.json",
+    "text": "law/2022/10356-the-definition-of-organization-power-and-duties-of-ethiopian/text.txt",
+    "content": "law/2022/10356-the-definition-of-organization-power-and-duties-of-ethiopian/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:05.812Z",
+  "content": {
+    "file": "law/2022/10356-the-definition-of-organization-power-and-duties-of-ethiopian/content.txt",
+    "chars": 217
+  }
+}

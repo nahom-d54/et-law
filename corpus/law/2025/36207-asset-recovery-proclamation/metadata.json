@@ -1,0 +1,61 @@
+{
+  "id": 36207,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Asset Recovery Proclamation",
+    "am": "የኢትዮጵያ ፌደራላዊ ዲሞክራሲያዊ ሪፐብሊክ የንብረት ማስመለስ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1364/2025 · አዋጅ ቁጥር 1364/2017",
+  "date": "2025-05-02",
+  "date_ethiopian": "ሚያዝያ 24÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/asset-recovery-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/asset-recovery-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/1364.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Administrative Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/1364.pdf",
+    "source": "catalog",
+    "file": "law/2025/36207-asset-recovery-proclamation/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 6727262,
+    "sha256": "66182d372c8aad0ded626b5a6ccc4af9e82e36a01c0d6c505bd01631f927cbbc"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36207,
+    "path": "/law/asset-recovery-proclamation/",
+    "featured_media": 36209,
+    "modified": "2026-11-17T14:04:31"
+  },
+  "paths": {
+    "dir": "law/2025/36207-asset-recovery-proclamation",
+    "pdf": "law/2025/36207-asset-recovery-proclamation/source.pdf",
+    "metadata": "law/2025/36207-asset-recovery-proclamation/metadata.json",
+    "text": "law/2025/36207-asset-recovery-proclamation/text.txt",
+    "content": "law/2025/36207-asset-recovery-proclamation/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:36.743Z",
+  "content": {
+    "file": "law/2025/36207-asset-recovery-proclamation/content.txt",
+    "chars": 1400
+  }
+}

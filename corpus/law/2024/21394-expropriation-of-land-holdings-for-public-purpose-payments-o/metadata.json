@@ -1,0 +1,61 @@
+{
+  "id": 21394,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Expropriation of Land Holdings for Public Purpose, Payments of Compensation and Resettlement (Amendment) Proclamation",
+    "am": "ለህዝብ ጥቅም ሲባል የመሬት ይዞታ የሚለቀቅበት፤ ካሣ የሚከፈልበት እና ተነሺዎች መልሰው የሚቋቋሙበትን ሁኔታ ለመወሰን የወጣ"
+  },
+  "document_number": "Proclamation No. 1336/2024 · አዋጅ ቁጥር 1336/2016",
+  "date": "2024-07-11",
+  "date_ethiopian": "ሐምሌ 4፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/expropriation-of-land-holdings-for-public-purpose-payments-of-compensation-and-resettlement-amendment-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/expropriation-of-land-holdings-for-public-purpose-payments-of-compensation-and-resettlement-amendment-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1336-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Land Tenure & Ownership"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4474,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1336-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/21394-expropriation-of-land-holdings-for-public-purpose-payments-o/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 166884,
+    "sha256": "b98cd45a4914196a7f87eae64fb3687982427b3267f96dbe26f6311606b16b7b"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 21394,
+    "path": "/law/expropriation-of-land-holdings-for-public-purpose-payments-of-compensation-and-resettlement-amendment-proclamation/",
+    "featured_media": 22013,
+    "modified": "2025-05-07T23:55:48"
+  },
+  "paths": {
+    "dir": "law/2024/21394-expropriation-of-land-holdings-for-public-purpose-payments-o",
+    "pdf": "law/2024/21394-expropriation-of-land-holdings-for-public-purpose-payments-o/source.pdf",
+    "metadata": "law/2024/21394-expropriation-of-land-holdings-for-public-purpose-payments-o/metadata.json",
+    "text": "law/2024/21394-expropriation-of-land-holdings-for-public-purpose-payments-o/text.txt",
+    "content": "law/2024/21394-expropriation-of-land-holdings-for-public-purpose-payments-o/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:06.223Z",
+  "content": {
+    "file": "law/2024/21394-expropriation-of-land-holdings-for-public-purpose-payments-o/content.txt",
+    "chars": 310
+  }
+}

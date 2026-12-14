@@ -1,0 +1,61 @@
+{
+  "id": 36154,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation Issued To Provide For The Development And Enforcement Framework Of Ethiopian Standard",
+    "am": "በኢትዮጵያ ደረጃዎችን አዘገጃጀት እና ማስተግበሪያ ሥርዓት ለመደንገግ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No.1343/2024 · አዋጅ ቁጥር 1343/2016",
+  "date": "2024-10-23",
+  "date_ethiopian": "ጥቅምት 16÷ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-issued-to-provide-for-the-development-and-enforcement-framework-of-ethiopian-standard/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-issued-to-provide-for-the-development-and-enforcement-framework-of-ethiopian-standard/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/13061.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Administrative Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/13061.pdf",
+    "source": "catalog",
+    "file": "law/2024/36154-a-proclamation-issued-to-provide-for-the-development-and-enf/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 746789,
+    "sha256": "b04d3c6bd9ab68a497e57d949bf6059d7a88fdf6492f2ae70bb396194c381561"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36154,
+    "path": "/law/a-proclamation-issued-to-provide-for-the-development-and-enforcement-framework-of-ethiopian-standard/",
+    "featured_media": 36156,
+    "modified": "2026-11-17T14:05:55"
+  },
+  "paths": {
+    "dir": "law/2024/36154-a-proclamation-issued-to-provide-for-the-development-and-enf",
+    "pdf": "law/2024/36154-a-proclamation-issued-to-provide-for-the-development-and-enf/source.pdf",
+    "metadata": "law/2024/36154-a-proclamation-issued-to-provide-for-the-development-and-enf/metadata.json",
+    "text": "law/2024/36154-a-proclamation-issued-to-provide-for-the-development-and-enf/text.txt",
+    "content": "law/2024/36154-a-proclamation-issued-to-provide-for-the-development-and-enf/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:16.186Z",
+  "content": {
+    "file": "law/2024/36154-a-proclamation-issued-to-provide-for-the-development-and-enf/content.txt",
+    "chars": 1336
+  }
+}

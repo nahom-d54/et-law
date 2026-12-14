@@ -1,0 +1,61 @@
+{
+  "id": 26641,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "The Powers, Duties and Organization of the Environmental Protection Authority Council of Minister Regulation",
+    "am": "የአካባቢ ጥበቃ ባለሥልጣን አደረጃጀት፣ ሥልጣንና ተግባርን ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 545/2024 · ደንብ ቁጥር 545/2016",
+  "date": "2024-05-23",
+  "date_ethiopian": "ግንቦት 15፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/the-powers-duties-and-organization-of-the-environmental-protection-authority-council-of-minister-regulation/",
+    "canonical": "https://justice.gov.et/am/law/the-powers-duties-and-organization-of-the-environmental-protection-authority-council-of-minister-regulation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-545-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Environmental Protection & Sustainability"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4476,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-545-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/26641-the-powers-duties-and-organization-of-the-environmental-prot/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1028295,
+    "sha256": "d2cfac27dfc94de0d10770ad7b7dbae9c128fde08aecb1bef031620df3c36d55"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 26641,
+    "path": "/law/the-powers-duties-and-organization-of-the-environmental-protection-authority-council-of-minister-regulation/",
+    "featured_media": 26642,
+    "modified": "2025-04-17T05:31:15"
+  },
+  "paths": {
+    "dir": "law/2024/26641-the-powers-duties-and-organization-of-the-environmental-prot",
+    "pdf": "law/2024/26641-the-powers-duties-and-organization-of-the-environmental-prot/source.pdf",
+    "metadata": "law/2024/26641-the-powers-duties-and-organization-of-the-environmental-prot/metadata.json",
+    "text": "law/2024/26641-the-powers-duties-and-organization-of-the-environmental-prot/text.txt",
+    "content": "law/2024/26641-the-powers-duties-and-organization-of-the-environmental-prot/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:57.842Z",
+  "content": {
+    "file": "law/2024/26641-the-powers-duties-and-organization-of-the-environmental-prot/content.txt",
+    "chars": 215
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "id": 36144,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Loan Agreement Between the Government of the Federal Democratic Republic of Ethiopia and International Development Association",
+    "am": "በኢትዮጵያ ፌደራላዊ ዲሞክራሲያዊ ሪፐብሊክ እና በዓለም አቀፍ የልማት ማህበር መካከል የተደረገውን የብድር ስምምነት ለማፅደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1331/2024 · አዋጅ ቁጥር 1331/2016",
+  "date": "2024-06-25",
+  "date_ethiopian": "ሰኔ 21÷ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-loan-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-international-development-association/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-loan-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-international-development-association/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/1331.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Banking & Finance",
+      "Loans & Financing Agreements"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4492,
+      4571,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/1331.pdf",
+    "source": "catalog",
+    "file": "law/2024/36144-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 149531,
+    "sha256": "40b19d05ed3ccedaece2a05b1b3e1653c6ebc4affb96953589c301798e8194a7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36144,
+    "path": "/law/a-proclamation-to-ratify-the-loan-agreement-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-international-development-association/",
+    "featured_media": 36146,
+    "modified": "2026-11-17T14:07:18"
+  },
+  "paths": {
+    "dir": "law/2024/36144-a-proclamation-to-ratify-the-loan-agreement-between-the-gove",
+    "pdf": "law/2024/36144-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/source.pdf",
+    "metadata": "law/2024/36144-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/metadata.json",
+    "text": "law/2024/36144-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/text.txt",
+    "content": "law/2024/36144-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:59.646Z",
+  "content": {
+    "file": "law/2024/36144-a-proclamation-to-ratify-the-loan-agreement-between-the-gove/content.txt",
+    "chars": 855
+  }
+}

@@ -1,0 +1,61 @@
+{
+  "id": 22024,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Loan Agreement for financing Power Sector Reform, Investment and Modernization in Ethiopia Project as Phase 1 of a Multiphase Programmatic Approach (MPA) Ratification Proclamation",
+    "am": "ለፓወር ሴክተር ሪፎርም፣ ኢንቨስትመንትና ሞደርናይዜሽን ፕሮጀክት ምዕራፍ አንድ ፕሮጀክት ማስፈጸሚያ የሚውል ብድር ከዓለም አቀፍ የልማት ማህበር ለማግኘት የተፈረመው የብድር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1330/2024 · አዋጅ ቁጥር 1330/2016",
+  "date": "2024-07-10",
+  "date_ethiopian": "ሐምሌ 3፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-loan-agreement-for-financing-power-sector-reform-investment-and-modernization-in-ethiopia-project-as-phase-1-of-a-multiphase-programmatic-approach-mpa-ratificatio/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-loan-agreement-for-financing-power-sector-reform-investment-and-modernization-in-ethiopia-project-as-phase-1-of-a-multiphase-programmatic-approach-mpa-ratificatio/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1330-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Investment & Finance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4884,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1330-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/22024-international-development-association-loan-agreement-for-fin/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 1073058,
+    "sha256": "f1584f051839021b7a9656bf476d67b63469249fe596c02569f26bd06536a00f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22024,
+    "path": "/law/international-development-association-loan-agreement-for-financing-power-sector-reform-investment-and-modernization-in-ethiopia-project-as-phase-1-of-a-multiphase-programmatic-approach-mpa-ratificatio/",
+    "featured_media": 22107,
+    "modified": "2025-05-07T23:45:42"
+  },
+  "paths": {
+    "dir": "law/2024/22024-international-development-association-loan-agreement-for-fin",
+    "pdf": "law/2024/22024-international-development-association-loan-agreement-for-fin/source.pdf",
+    "metadata": "law/2024/22024-international-development-association-loan-agreement-for-fin/metadata.json",
+    "text": "law/2024/22024-international-development-association-loan-agreement-for-fin/text.txt",
+    "content": "law/2024/22024-international-development-association-loan-agreement-for-fin/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:01.223Z",
+  "content": {
+    "file": "law/2024/22024-international-development-association-loan-agreement-for-fin/content.txt",
+    "chars": 833
+  }
+}

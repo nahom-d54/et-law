@@ -1,0 +1,63 @@
+{
+  "id": 26647,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Ethiopian National Accreditation Office Establishment(Amendment)Regulation",
+    "am": "የኢትዮጵያ ብሔራዊ አክሬዲቴሽን ጽህፈት ቤት ማቋቋሚያ (ማሻሻያ) ደንብ"
+  },
+  "document_number": "Regulation No. 547/2024 · ደንብ ቁጥር 547 /2016",
+  "date": "2024-05-30",
+  "date_ethiopian": "ግንቦት 22፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/ethiopian-national-accreditation-office-establishment-amendment-regulation/",
+    "canonical": "https://justice.gov.et/am/law/ethiopian-national-accreditation-office-establishment-amendment-regulation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-547-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Establishment of Organizations and Institutions"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      26425,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/si%E2%96%91seoseN-seusiNse%C2%A1-547-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/26647-ethiopian-national-accreditation-office-establishment-amendm/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 141915,
+    "sha256": "99cfe28bc2071f3ef04db0cc5e043d39897324d1ff992c38ab6f72054bbaa289"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 26647,
+    "path": "/law/ethiopian-national-accreditation-office-establishment-amendment-regulation/",
+    "featured_media": 26648,
+    "modified": "2025-04-17T05:56:31"
+  },
+  "paths": {
+    "dir": "law/2024/26647-ethiopian-national-accreditation-office-establishment-amendm",
+    "pdf": "law/2024/26647-ethiopian-national-accreditation-office-establishment-amendm/source.pdf",
+    "metadata": "law/2024/26647-ethiopian-national-accreditation-office-establishment-amendm/metadata.json",
+    "text": "law/2024/26647-ethiopian-national-accreditation-office-establishment-amendm/text.txt",
+    "content": "law/2024/26647-ethiopian-national-accreditation-office-establishment-amendm/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:58.122Z",
+  "content": {
+    "file": "law/2024/26647-ethiopian-national-accreditation-office-establishment-amendm/content.txt",
+    "chars": 168
+  }
+}

@@ -1,0 +1,65 @@
+{
+  "id": 10376,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Fee Rates Payable for Services Provided by the Authority for Civil Society Organization council of Ministers Regulation",
+    "am": "በኢ.ፌ.ዲ.ሪ የሲቪል ማኅበረሰብ ድርጅቶች ባለሥልጣን ለሚሰጡ አገልግሎቶች የሚከፈል የአገልግሎት ክፍያን ለመወሰን የወጣ የሚኒስትሮች ምክር ቤት ደንብ"
+  },
+  "document_number": "Regulation No. 514/2022 · ደንብ ቁጥር 514/2014",
+  "date": "2022-05-23",
+  "date_ethiopian": "ግንቦት 15፥ 2014",
+  "ethiopian_year": 2014,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/fee-rates-payable-for-services-provided-by-the-authority-for-civil-society-organization-council-of-ministers-regulation-customs-regulation-council-of-ministers-regulation-no-514-2022/",
+    "canonical": "https://justice.gov.et/am/law/fee-rates-payable-for-services-provided-by-the-authority-for-civil-society-organization-council-of-ministers-regulation-customs-regulation-council-of-ministers-regulation-no-514-2022/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2022/05/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-514-2014.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Regulations"
+    ],
+    "sectors": [
+      "Administrative Governance",
+      "Constitutional & Administrative",
+      "Public Service & Governance"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4442,
+      4439,
+      4443,
+      4522
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2022/05/%E1%8B%B0%E1%8A%95%E1%89%A5-%E1%89%81%E1%8C%A5%E1%88%AD-514-2014.pdf",
+    "source": "catalog",
+    "file": "law/2022/10376-fee-rates-payable-for-services-provided-by-the-authority-for/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 359587,
+    "sha256": "a8b29e7c37bedeea5f27f7cdd60472000da16084758ff64e452f692e1d79e9d7"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 10376,
+    "path": "/law/fee-rates-payable-for-services-provided-by-the-authority-for-civil-society-organization-council-of-ministers-regulation-customs-regulation-council-of-ministers-regulation-no-514-2022/",
+    "featured_media": 17329,
+    "modified": "2025-04-16T06:08:59"
+  },
+  "paths": {
+    "dir": "law/2022/10376-fee-rates-payable-for-services-provided-by-the-authority-for",
+    "pdf": "law/2022/10376-fee-rates-payable-for-services-provided-by-the-authority-for/source.pdf",
+    "metadata": "law/2022/10376-fee-rates-payable-for-services-provided-by-the-authority-for/metadata.json",
+    "text": "law/2022/10376-fee-rates-payable-for-services-provided-by-the-authority-for/text.txt",
+    "content": "law/2022/10376-fee-rates-payable-for-services-provided-by-the-authority-for/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:11.692Z",
+  "content": {
+    "file": "law/2022/10376-fee-rates-payable-for-services-provided-by-the-authority-for/content.txt",
+    "chars": 158
+  }
+}

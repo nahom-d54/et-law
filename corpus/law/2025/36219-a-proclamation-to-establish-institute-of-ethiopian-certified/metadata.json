@@ -1,0 +1,63 @@
+{
+  "id": 36219,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation To Establish Institute Of Ethiopian Certified Public Accountants",
+    "am": "የኢትዮጵያ የተመሠከረላቸው የሂሣብባለሙያዎች ኢንስቲትዩት ለማቋቋም የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1372/2025 · አዋጅ ቁጥር  1372/2017",
+  "date": "2025-04-16",
+  "date_ethiopian": "ሚያዝያ 8÷ 2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-establish-institute-of-ethiopian-certified-public-accountants/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-establish-institute-of-ethiopian-certified-public-accountants/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/1372.pdf.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Accounting & Taxation",
+      "Licensing & Permits"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4890,
+      37616,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/1372.pdf.pdf",
+    "source": "catalog",
+    "file": "law/2025/36219-a-proclamation-to-establish-institute-of-ethiopian-certified/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 9027756,
+    "sha256": "808562a83241f47fd7703083870a5c50143280a54ef92a3b6c4c15cbf16f923f"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36219,
+    "path": "/law/a-proclamation-to-establish-institute-of-ethiopian-certified-public-accountants/",
+    "featured_media": 36221,
+    "modified": "2026-11-17T14:04:36"
+  },
+  "paths": {
+    "dir": "law/2025/36219-a-proclamation-to-establish-institute-of-ethiopian-certified",
+    "pdf": "law/2025/36219-a-proclamation-to-establish-institute-of-ethiopian-certified/source.pdf",
+    "metadata": "law/2025/36219-a-proclamation-to-establish-institute-of-ethiopian-certified/metadata.json",
+    "text": "law/2025/36219-a-proclamation-to-establish-institute-of-ethiopian-certified/text.txt",
+    "content": "law/2025/36219-a-proclamation-to-establish-institute-of-ethiopian-certified/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:34.812Z",
+  "content": {
+    "file": "law/2025/36219-a-proclamation-to-establish-institute-of-ethiopian-certified/content.txt",
+    "chars": 787
+  }
+}

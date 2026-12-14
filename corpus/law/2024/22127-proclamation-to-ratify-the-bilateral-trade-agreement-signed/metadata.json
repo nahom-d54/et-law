@@ -1,0 +1,61 @@
+{
+  "id": 22127,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Bilateral Trade Agreement Signed Between the Government of the Federal Democratic Republic of Ethiopia and the Government of the Islamic Republic of Pakistan",
+    "am": "በኢትዮጵያ ፌዴራላዊ ዲሞክራሲያዊ ሪፐብሊክ መንግሥት እና በፓኪስታን እስላማዊ መንግሥት  መካከል የተፈረመውን የሁለትዮሽ የንግድ ስምምነት  ለማጸደቅ የወጣ አዋጅ"
+  },
+  "document_number": "Proclamation No.1312/2024 · አዋጅ ቁጥር 1312/2016",
+  "date": "2024-01-08",
+  "date_ethiopian": "ታህሣሥ 29፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/proclamation-to-ratify-the-bilateral-trade-agreement-signed-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-islamic-republic-of-pakistan/",
+    "canonical": "https://justice.gov.et/am/law/proclamation-to-ratify-the-bilateral-trade-agreement-signed-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-islamic-republic-of-pakistan/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1312-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "International Relations & Trade"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4520,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1312-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/22127-proclamation-to-ratify-the-bilateral-trade-agreement-signed/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 649534,
+    "sha256": "8273fa9aef18cb6973d6254a801003fecbe454974d287e13a72f8e129fc90ddf"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22127,
+    "path": "/law/proclamation-to-ratify-the-bilateral-trade-agreement-signed-between-the-government-of-the-federal-democratic-republic-of-ethiopia-and-the-government-of-the-islamic-republic-of-pakistan/",
+    "featured_media": 22133,
+    "modified": "2025-05-07T22:54:52"
+  },
+  "paths": {
+    "dir": "law/2024/22127-proclamation-to-ratify-the-bilateral-trade-agreement-signed",
+    "pdf": "law/2024/22127-proclamation-to-ratify-the-bilateral-trade-agreement-signed/source.pdf",
+    "metadata": "law/2024/22127-proclamation-to-ratify-the-bilateral-trade-agreement-signed/metadata.json",
+    "text": "law/2024/22127-proclamation-to-ratify-the-bilateral-trade-agreement-signed/text.txt",
+    "content": "law/2024/22127-proclamation-to-ratify-the-bilateral-trade-agreement-signed/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:50.959Z",
+  "content": {
+    "file": "law/2024/22127-proclamation-to-ratify-the-bilateral-trade-agreement-signed/content.txt",
+    "chars": 584
+  }
+}

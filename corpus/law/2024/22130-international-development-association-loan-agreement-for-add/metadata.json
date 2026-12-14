@@ -1,0 +1,63 @@
+{
+  "id": 22130,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "International Development Association Loan Agreement for Additional financing for the Trade Logistics Project Ratification Proclamation",
+    "am": "ለኢትዮጵያ ንግድ ሎጅስቲክስ ፕሮጀክት ማስፈጸሚያ የሚውል ብድር ከዓለም አቀፉ የልማት ማህበር ለማግኘት የተፈረመው የብድር ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1317/2024 · አዋጅ ቁጥር 1317/2016",
+  "date": "2024-07-09",
+  "date_ethiopian": "ሐምሌ 2፥ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/international-development-association-loan-agreement-for-additional-financing-for-the-trade-logistics-project-ratification-proclamation/",
+    "canonical": "https://justice.gov.et/am/law/international-development-association-loan-agreement-for-additional-financing-for-the-trade-logistics-project-ratification-proclamation/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1317-2016.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Development",
+      "Logistics & Supply Chain"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4242,
+      4782,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/04/seasiisia-seusiNse%C2%A1-1317-2016.pdf",
+    "source": "catalog",
+    "file": "law/2024/22130-international-development-association-loan-agreement-for-add/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 421791,
+    "sha256": "87a50143043a8940ecb695614c3c59e7c32d2b303d62b3a0397d339d45b01114"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 22130,
+    "path": "/law/international-development-association-loan-agreement-for-additional-financing-for-the-trade-logistics-project-ratification-proclamation/",
+    "featured_media": 22141,
+    "modified": "2025-05-07T22:59:32"
+  },
+  "paths": {
+    "dir": "law/2024/22130-international-development-association-loan-agreement-for-add",
+    "pdf": "law/2024/22130-international-development-association-loan-agreement-for-add/source.pdf",
+    "metadata": "law/2024/22130-international-development-association-loan-agreement-for-add/metadata.json",
+    "text": "law/2024/22130-international-development-association-loan-agreement-for-add/text.txt",
+    "content": "law/2024/22130-international-development-association-loan-agreement-for-add/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:18:00.989Z",
+  "content": {
+    "file": "law/2024/22130-international-development-association-loan-agreement-for-add/content.txt",
+    "chars": 640
+  }
+}

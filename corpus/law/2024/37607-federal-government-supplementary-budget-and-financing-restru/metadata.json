@@ -1,0 +1,61 @@
+{
+  "id": 37607,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "Federal Government Supplementary Budget and Financing Restructuring Proclamation",
+    "am": "የፌደራል መንግሥት የተጨማሪ በጀት እና የወጪ አሸፋፈን ማስተካከያ አዋጅ"
+  },
+  "document_number": "Proclamation no.1355/2017 · አዋጅ ቁጥር 1355/2017",
+  "date": "2024-02-28",
+  "date_ethiopian": "የካቲት 21፥2017",
+  "ethiopian_year": 2017,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/federal-government-supplementary-budget-and-financing-restructuring-proclamation-2/",
+    "canonical": "https://justice.gov.et/am/law/federal-government-supplementary-budget-and-financing-restructuring-proclamation-2/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/08/1355.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Finance & Budgeting"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4510,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/08/1355.pdf",
+    "source": "catalog",
+    "file": "law/2024/37607-federal-government-supplementary-budget-and-financing-restru/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 740250,
+    "sha256": "83deea643a2d0a3d394d934e7da6176715bef2365825fd43fb5195176118b978"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 37607,
+    "path": "/law/federal-government-supplementary-budget-and-financing-restructuring-proclamation-2/",
+    "featured_media": 37643,
+    "modified": "2026-11-17T14:07:21"
+  },
+  "paths": {
+    "dir": "law/2024/37607-federal-government-supplementary-budget-and-financing-restru",
+    "pdf": "law/2024/37607-federal-government-supplementary-budget-and-financing-restru/source.pdf",
+    "metadata": "law/2024/37607-federal-government-supplementary-budget-and-financing-restru/metadata.json",
+    "text": "law/2024/37607-federal-government-supplementary-budget-and-financing-restru/text.txt",
+    "content": "law/2024/37607-federal-government-supplementary-budget-and-financing-restru/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:53.946Z",
+  "content": {
+    "file": "law/2024/37607-federal-government-supplementary-budget-and-financing-restru/content.txt",
+    "chars": 422
+  }
+}

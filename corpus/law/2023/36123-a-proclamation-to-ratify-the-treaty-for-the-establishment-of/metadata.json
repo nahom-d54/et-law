@@ -1,0 +1,61 @@
+{
+  "id": 36123,
+  "type": "law",
+  "type_label": "Law",
+  "titles": {
+    "en": "A Proclamation to Ratify the Treaty for the Establishment of the African Medicines Agency (AMA)",
+    "am": "የአፍሪካ መድሐኒቶች ኤጀንሲን ማቋቋሚያ ስምምነት ማጽደቂያ አዋጅ"
+  },
+  "document_number": "Proclamation No. 1309/2023 · አዋጅ ቁጥር 1309/2016",
+  "date": "2023-12-22",
+  "date_ethiopian": "ታኅሣሥ 12÷ 2016",
+  "ethiopian_year": 2016,
+  "status": "In Force",
+  "urls": {
+    "page": "https://justice.gov.et/law/a-proclamation-to-ratify-the-treaty-for-the-establishment-of-the-african-medicines-agency-ama/",
+    "canonical": "https://justice.gov.et/am/law/a-proclamation-to-ratify-the-treaty-for-the-establishment-of-the-african-medicines-agency-ama/",
+    "pdf": "https://justice.gov.et/wp-content/uploads/2025/07/1309.pdf"
+  },
+  "taxonomies": {
+    "law_types": [
+      "Proclamations"
+    ],
+    "sectors": [
+      "Public Health"
+    ],
+    "regions": [],
+    "other": [],
+    "ids": [
+      4438,
+      17
+    ]
+  },
+  "attachment": {
+    "url": "https://justice.gov.et/wp-content/uploads/2025/07/1309.pdf",
+    "source": "catalog",
+    "file": "law/2023/36123-a-proclamation-to-ratify-the-treaty-for-the-establishment-of/source.pdf",
+    "mime": "application/pdf",
+    "bytes": 224850,
+    "sha256": "83d3b7e525809043f18244f384163fde507c1350a0ec8b70befb6d53bb5fb4fb"
+  },
+  "text": null,
+  "source": {
+    "catalog": "source.json",
+    "catalog_id": 36123,
+    "path": "/law/a-proclamation-to-ratify-the-treaty-for-the-establishment-of-the-african-medicines-agency-ama/",
+    "featured_media": 36125,
+    "modified": "2026-11-17T14:07:26"
+  },
+  "paths": {
+    "dir": "law/2023/36123-a-proclamation-to-ratify-the-treaty-for-the-establishment-of",
+    "pdf": "law/2023/36123-a-proclamation-to-ratify-the-treaty-for-the-establishment-of/source.pdf",
+    "metadata": "law/2023/36123-a-proclamation-to-ratify-the-treaty-for-the-establishment-of/metadata.json",
+    "text": "law/2023/36123-a-proclamation-to-ratify-the-treaty-for-the-establishment-of/text.txt",
+    "content": "law/2023/36123-a-proclamation-to-ratify-the-treaty-for-the-establishment-of/content.txt"
+  },
+  "fetched_at": "2026-12-14T16:17:50.894Z",
+  "content": {
+    "file": "law/2023/36123-a-proclamation-to-ratify-the-treaty-for-the-establishment-of/content.txt",
+    "chars": 1259
+  }
+}
